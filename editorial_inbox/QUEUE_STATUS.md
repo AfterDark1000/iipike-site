@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 14 · **Заблокированы:** 0 · **Опубликованы через site-first:** 290
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 290
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -28,6 +28,7 @@
 | [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ideogram-4-6-image-editing-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [John Deere купила нейросеть, которая пересчитает все яблоки в саду](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/john-deere-orchard-ai-acquisition-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Microsoft превращает документы Word и PDF в полноценные видеоролики](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-copilot-clipchamp-document-video-20261117.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
+| [Сбер научил ИИ находить ошибки, мешающие незрячим](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-ai-accessibility-testing-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-6-5-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tencent-hy4-flash-open-weights-20261118.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-generative-ai-pitch-pressure-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
