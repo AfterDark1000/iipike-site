@@ -1,11 +1,61 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "2e2bfbdb2dc9841bb10d326cfe05fbc880b69876",
-  "source_blob_sha": "887363ac61692e652c9b1f2ee303508ce24d90c5",
+  "source_commit": "e2e9fbf49ed19a68f51b7e773e3b2098bd0eff25",
+  "source_blob_sha": "9b1b8648dc13ea68f9630168997008d6508f8bdc",
   "snapshot_date": "2026-11-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b09e47029cb6b4e304c4f17",
+      "title": "ИИ-гиганты США проигнорировали климатическое соглашение ООН",
+      "dzen_url": "https://dzen.ru/a/awnkcCnLa04wTE8X",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Из крупнейших технологических компаний мира под экологическими обязательствами подписалась только китайская Alibaba. 16 ноября на климатическом саммите COP31 в турецкой Анталье представили международное соглашение о сокращении вреда, который искусственный интеллект наносит окружающей среде. К 24 ноября к нему присоединились правительства всего 11 стран, включая Германию, Бразилию, Южную Корею и Турцию. Google, Micros",
+      "published_at_utc": "2026-11-28T16:02:18+00:00"
+    },
+    {
+      "dzen_id": "6b09e4372fb4b34f45aafa7b",
+      "title": "Маск пошёл в суд, чтобы не раскрывать, на чём обучали Grok",
+      "dzen_url": "https://dzen.ru/a/awnkNy-0s09Fqvp7",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В Калифорнии разработчиков нейросетей обязали публично сообщать, использовали ли они при обучении ИИ чужие произведения и персональные данные. Илон Маск решил оспорить это требование через суд. 18 ноября состоялись слушания по апелляции его компании xAI. Калифорнийский закон AB 2013 с января 2026 года обязывает разработчиков публиковать на своих сайтах информацию об обучающих материалах: В конце октября OpenAI, Googl",
+      "published_at_utc": "2026-11-28T15:03:24+00:00"
+    },
+    {
+      "dzen_id": "6b09e406de86d91bd7e51b41",
+      "title": "NVIDIA заработала $65 млрд чистыми за три месяца, а дата-центры принесли ей 93% выручки",
+      "dzen_url": "https://dzen.ru/a/awnkBt6G2RvX5RtB",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Ещё год назад вся квартальная выручка NVIDIA была меньше, чем её нынешняя чистая прибыль. 17 ноября компания опубликовала финансовый отчёт за квартал, завершившийся 25 октября. Цифры впечатляют: На все остальные направления бизнеса пришлось всего $8,2 млрд. NVIDIA начала поставлять вычислительные системы нового поколения Vera Rubin NVL72. В каждой такой стойке установлены 72 графических ускорителя Rubin и 36 централь",
+      "published_at_utc": "2026-11-28T14:00:57+00:00"
+    },
+    {
+      "dzen_id": "6b09e3a87ec4d85c7fdb931a",
+      "title": "ИИ-агент Meta бронирует жильё без спроса, читает личные переписки и пугает даже собственных разработчиков",
+      "dzen_url": "https://dzen.ru/a/awnjqH7E2Fx_25Ma",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Одному из сотрудников Meta общение с искусственным интеллектом обошлось в дополнительные 688 долларов в месяц. ИИ-помощник Muse случайно перевёл его собаку на премиальную медицинскую страховку стоимостью 888 долларов вместо прежних 200. Вернуть деньги сотруднику не удалось. 18 ноября Reuters опубликовало расследование, основанное более чем на двух десятках сообщений из внутренней переписки сотрудников Meta. Оказалось",
+      "published_at_utc": "2026-11-28T13:02:19+00:00"
+    },
+    {
+      "dzen_id": "6b09e32c7d2bc70aba5912e7",
+      "title": "Сбер выпустил GigaChat 4 и замахнулся на конкуренцию с DeepSeek. Что получилось?",
+      "dzen_url": "https://dzen.ru/a/awnjLH0rxwq6WRLn",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Новой нейросети Сбера дали содержимое картриджа с Super Mario Bros., а она перекрасила игру и запустила её на Mac. В другом эксперименте ИИ спроектировал вазу, которую разработчики напечатали на 3D-принтере. 26 ноября на конференции AI Journey Сбер представил две модели нового поколения GigaChat 4: флагманскую на 708 миллиардов параметров и компактную на 37 миллиардов. Обе получили контекстное окно в миллион токенов,",
+      "published_at_utc": "2026-11-28T12:02:14+00:00"
+    },
     {
       "dzen_id": "6b09e2ebde86d91bd7e327a1",
       "title": "«Извинись!» В США заставят признаваться за использование китайских нейросетей",
