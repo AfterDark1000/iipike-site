@@ -40,3 +40,19 @@
 | hubspot.svg | [Brand reference](https://www.unfairly.ai/brand-guidelines/hubspot/) | `9f786003d080fc8a7ac0d315c3bd844e9fc71c6e` | Прежний локальный контур Simple Icons, заливка #FF4800 |
 
 Сторонние библиотеки: [SVG Logos](https://github.com/gilbarbara/logos), [Super Tiny Icons](https://github.com/edent/SuperTinyIcons), [SVGL](https://github.com/pheralb/svgl). Дополнительные ориентиры: [Mastercard Brand Center](https://www.mastercard.com/brandcenter/us/en/brand-requirements/mastercard.html), [eBay Playbook](https://playbook.ebay.com/foundations/logo), [Samsung Brand Identity](https://www.samsung.com/us/about-us/brand-identity/logo/), [Spotify Design Guidelines](https://developer.spotify.com/documentation/design).
+
+## Следующий пакет — 29.11.2026
+
+Пять буквенных эмблем заменены фирменной графикой (Airbnb, TSMC, Salesforce, Oracle, Canva); четыре монохромных знака заменены цветными вариантами (Snowflake, Cloudflare, Hugging Face, Zoom). Существующие цветные фирменные логотипы не изменялись. Источники — сторонние библиотеки, не прямые выгрузки из бренд-центров. SVG сохранены локально, удалены только XML-пролог и внешние пробелы; геометрия и цвета исходников сохранены. Неподтверждённые варианты не добавлялись.
+
+| Файл | Источник | Git blob SHA исходника |
+|---|---|---|
+| airbnb.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/airbnb-icon.svg) | `63adcb5b3ddf36cb029ec01a3acb07536f1bdbb0` |
+| tsmc.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/tsmc.svg) | `aa0504eccdc872d489a4eb5edb360472b7b50cb3` |
+| salesforce.svg | [SVG](https://github.com/pheralb/svgl/blob/main/static/library/salesforce.svg) | `27fed9a687735cd9a4984f8fbd855f0689e27d46` |
+| oracle.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/oracle.svg) | `8bda415cbcc23eeb4d8b2326a3fe82a6d1faad96` |
+| canva.svg | [SVG](https://github.com/pheralb/svgl/blob/main/static/library/canva.svg) | `a0b5e15c667222b45de7724427f0404e26b94000` |
+| snowflake.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/snowflake-icon.svg) | `6fd7525d6598d096a89b6988317b2bf68a3af4b5` |
+| cloudflare.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/cloudflare-icon.svg) | `de28d95883979f26b541d550eb505117e97cce12` |
+| hugging-face.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/hugging-face-icon.svg) | `7bd7224965c41ddddd7779caf03bf9ab1f0ed349` |
+| zoom.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/zoom-icon.svg) | `861afbfd37596e99bbde03c0fc7c611351fe2f01` |
