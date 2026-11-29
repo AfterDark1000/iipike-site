@@ -595,6 +595,69 @@ async function receiveCover(env, request, login) {
     note:"Candidate only. Not approved or published."});
 }
 
+// Owner-only manual covers for the ordinary approved site-first inbox.
+// Never modify a story, replace an existing cover, or publish directly.
+const INTAKE_REF = "editorial-intake";
+const COVER_SUFFIXES = ["webp","png","jpg","jpeg"];
+const validManualId = id => typeof id==="string" && id.length<=72 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
+async function manualCoverState(env,id){
+  if(!validManualId(id))return {status:400,error:"invalid_article_id"};
+  const head=await githubJson("/git/ref/heads/"+INTAKE_REF,env);
+  const base=head.data?.object?.sha;
+  if(head.status!==200||!SHA40.test(base))return {status:502,error:"cover_branch_unavailable"};
+  const at="?ref="+base,storyPath="editorial_inbox/stories/"+id+".json";
+  const [story,page,...covers]=await Promise.all([
+    githubJson("/contents/"+storyPath+at,env),
+    githubJson("/contents/articles/"+id+"/index.html?ref=main",env),
+    ...COVER_SUFFIXES.map(ext=>githubJson("/contents/editorial_inbox/covers/"+id+"."+ext+at,env))
+  ]);
+  if(page.status===200)return {status:409,error:"article_already_published"};
+  if(page.status!==404)return {status:502,error:"publication_lookup_failed"};
+  if(story.status===404)return {status:404,error:"story_not_found"};
+  if(story.status!==200||covers.some(c=>![200,404].includes(c.status)))return {status:502,error:"cover_lookup_failed"};
+  let doc;
+  try{doc=decodeGitHubContent(story.data)}catch{return {status:409,error:"invalid_story"}}
+  if(doc.id!==id||doc.status!=="editor_approved"||doc.approved_by!=="human_editor"||
+     typeof doc.title!=="string"||!doc.title.trim()||!SHA40.test(story.data.sha))
+    return {status:409,error:"story_not_approved"};
+  const present=covers.flatMap((c,i)=>c.status===200?[{ext:COVER_SUFFIXES[i],sha:c.data.sha}]:[]);
+  if(present.length)return {status:409,error:"cover_already_exists"};
+  return {status:200,id,title:doc.title,story_sha:story.data.sha,base};
+}
+async function receiveManualCover(env,request){
+  if(Number(request.headers.get("content-length")||0)>900_000)return fail(413,"image_too_large");
+  if(!(request.headers.get("content-type")||"").startsWith("multipart/form-data;"))return fail(415,"form_data_required");
+  let data;try{data=await request.formData()}catch{return fail(400,"bad_upload_form")}
+  const fields=[...data.keys()].sort().join(",");
+  const id=data.get("article_id"),expected=data.get("story_sha"),file=data.get("file");
+  if(fields!=="article_id,file,story_sha"||!validManualId(id)||!SHA40.test(expected)||
+     !file||typeof file.arrayBuffer!=="function"||file.size<15000||file.size>800000||
+     file.name!==id+".webp")return fail(400,"invalid_manual_cover");
+  const raw=new Uint8Array(await file.arrayBuffer());
+  let size;try{size=webpDimensions(raw)}catch{return fail(400,"invalid_webp")}
+  if(size.width<780||size.height<430)return fail(400,"webp_dimensions_invalid");
+  const state=await manualCoverState(env,id);
+  if(state.status!==200)return fail(state.status,state.error);
+  if(state.story_sha!==expected)return fail(409,"story_changed");
+  const parent=await githubJson("/git/commits/"+state.base,env);
+  const treeBase=parent.data?.tree?.sha;
+  if(parent.status!==200||!SHA40.test(treeBase))return fail(502,"cover_tree_unavailable");
+  const post=(path,body)=>githubJson(path,env,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
+  const sha=await blobSha(raw);
+  const blob=await post("/git/blobs",{content:encodeBinaryToBase64(raw),encoding:"base64"});
+  if(blob.status!==201||blob.data.sha!==sha)return fail(502,"image_sha_unverified");
+  const path="editorial_inbox/covers/"+id+".webp";
+  const tree=await post("/git/trees",{base_tree:treeBase,tree:[{path,mode:"100644",type:"blob",sha}]});
+  if(tree.status!==201||!SHA40.test(tree.data.sha))return fail(502,"cover_tree_write_failed");
+  const commit=await post("/git/commits",{message:"cover(owner): attach "+id,tree:tree.data.sha,parents:[state.base]});
+  if(commit.status!==201||!SHA40.test(commit.data.sha))return fail(502,"cover_commit_failed");
+  const write=await githubJson("/git/refs/heads/"+INTAKE_REF,env,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:commit.data.sha,force:false})});
+  if(write.status!==200||write.data?.object?.sha!==commit.data.sha)return fail([409,422].includes(write.status)?409:502,"cover_branch_changed");
+  const check=await githubJson("/contents/"+path+"?ref="+commit.data.sha,env);
+  if(check.status!==200||check.data.sha!==sha)return fail(502,"cover_saved_but_unverified");
+  return send({ok:true,status:"cover_attached",article_id:id,image_path:path,image_blob_sha:sha,commit_sha:commit.data.sha,width:size.width,height:size.height});
+}
+
 async function login(env) {
   const state=random(), verifier=random(), challenge=await digest(verifier);
   const signed=await ticket(env.SESSION_SIGNING_KEY,{kind:"oauth",state,verifier,exp:Math.floor(Date.now()/1000)+STATE_SECONDS});
@@ -793,7 +856,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,manual_cover_upload:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
@@ -918,6 +981,22 @@ export default {
         const merged=new Headers(result.headers);
         Object.entries(headers).forEach(([k,v])=>merged.set(k,v));
         return new Response(result.body,{status:result.status,headers:merged});
+      }
+      if(url.pathname==="/api/manual-cover" && request.method==="GET"){
+        if([...url.searchParams.keys()].length!==1||!url.searchParams.has("article_id"))return fail(400,"invalid_article_id",headers);
+        try{
+          const state=await manualCoverState(env,url.searchParams.get("article_id"));
+          return state.status===200?send({ok:true,id:state.id,title:state.title,story_sha:state.story_sha},200,headers):fail(state.status,state.error,headers);
+        }catch{return fail(502,"cover_lookup_failed",headers)}
+      }
+      if(url.pathname==="/api/manual-cover" && request.method==="POST"){
+        if(url.search)return fail(400,"unexpected_input",headers);
+        try{
+          const result=await receiveManualCover(env,request);
+          const merged=new Headers(result.headers);
+          Object.entries(headers).forEach(([k,v])=>merged.set(k,v));
+          return new Response(result.body,{status:result.status,headers:merged});
+        }catch{return fail(502,"cover_upload_unavailable",headers)}
       }
       if(url.pathname==="/api/cover-upload" && request.method==="POST"){
         const result=await receiveCover(env,request,session.login);
