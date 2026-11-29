@@ -121,6 +121,30 @@
           "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
         }
       ]
+    },
+    {
+      "key": "ant-group",
+      "name": "Ant Group",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        }
+      ]
+    },
+    {
+      "key": "inclusionai",
+      "name": "InclusionAI",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        }
+      ]
     }
   ],
   "products": [
@@ -316,6 +340,32 @@
         {
           "article_id": "kaspersky-ai-firewall-20261127",
           "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
+        }
+      ]
+    },
+    {
+      "key": "ming-image",
+      "name": "Ming-Image",
+      "company": "inclusionai",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        }
+      ]
+    },
+    {
+      "key": "ling",
+      "name": "Ling",
+      "company": "inclusionai",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
         }
       ]
     }
