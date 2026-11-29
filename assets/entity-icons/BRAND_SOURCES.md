@@ -56,3 +56,27 @@
 | cloudflare.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/cloudflare-icon.svg) | `de28d95883979f26b541d550eb505117e97cce12` |
 | hugging-face.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/hugging-face-icon.svg) | `7bd7224965c41ddddd7779caf03bf9ab1f0ed349` |
 | zoom.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/zoom-icon.svg) | `861afbfd37596e99bbde03c0fc7c611351fe2f01` |
+
+## Пакет 3 — 29.11.2026
+
+17 локальных файлов: девять буквенных заглушек заменены фирменными знаками; восемь ранее монохромных знаков заменены цветными. Cursor, Midjourney (компания и продукт) и Recraft оставлены в тёмной фирменной версии, остальные 13 файлов — цветные. Для двух карточек Midjourney намеренно используется один знак. Источники: SVG Logos, SVGL и [Lobe Icons](https://github.com/lobehub/lobe-icons), сторонние копии, а не прямые выгрузки бренд-центров. XML-пролог удалён для совместимости; у Midjourney и Recraft currentColor заменён на #151919, чтобы локальная SVG имела предсказуемую заливку. Геометрия сохранена. При отсутствии проверяемой цветной версии существующий знак сохранён.
+
+| Файл | Источник | Git blob SHA исходника |
+|---|---|---|
+| cursor.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/cursor-icon.svg) | `893fbdcad7845a40954ddfd83dbe6fd3ae8af208` |
+| midjourney-inc.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/midjourney.svg) | `e59e3b0709f80a32a042074719f5face5d1b4321` |
+| midjourney.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/midjourney.svg) | `e59e3b0709f80a32a042074719f5face5d1b4321` |
+| recraft.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/recraft.svg) | `f428ffa31e50a5aabb53ca9bd63ea49f2ea08279` |
+| fireworks-ai.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/fireworks-ai.svg) | `d732eeb4638d0734ba3d9a4b298dfa1e88093157` |
+| perplexity.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/perplexity-icon.svg) | `6dc75a75c5cc68016eeba1b891791cc7e495493a` |
+| mistral.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/mistral-ai-icon.svg) | `2bb14b9bc0f71587cd1568f996581a6aecf36335` |
+| opera.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/opera.svg) | `1e386e7212d238e6161a786c5c1cf71f9cca028e` |
+| binance.svg | [SVG](https://github.com/pheralb/svgl/blob/main/static/library/binance.svg) | `590f4eeccf24079c5c9f2dbd4fa4a95479bdf75d` |
+| baidu.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/baidu-color.svg) | `ead7f89822e32eae78cf7c97c5183e2507812873` |
+| qwen.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/qwen-color.svg) | `93d3311ac9caa6ab8d1887921922e0883daeec1c` |
+| kimi.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/kimi-color.svg) | `01cd62f2b3bdc74c5175ddbfbddff922109f988e` |
+| codex.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/codex-color.svg) | `c77ccfdd9073d71cfbc3521dd7f31efb2455d916` |
+| deepseek.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/deepseek-color.svg) | `3fc2302406e22f064f3efda71d8a7bcf0fc1dd41` |
+| minimax.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/minimax-color.svg) | `beb7adb86ec70eb994e17e95fbae1a08ef70c31d` |
+| kling.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/kling-color.svg) | `199e2804d1bcc06629ea78af1d1406fcf9213cb4` |
+| claude-code.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/claudecode-color.svg) | `ed1293c473d1b6fca5403f7abddaa9147fa46d72` |
