@@ -111,6 +111,20 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <div id="illustrationFeedback" class="copy-feedback" role="status" aria-live="polite">Проверяю опубликованную версию статьи…</div>
 <div id="illustrationGrid" class="illustration-grid"></div>
 </dialog>
+<dialog id="manualCoverDialog" aria-labelledby="manualCoverHeading">
+<div class="modal-head"><div><div class="eyebrow" style="color:#59726c">РУЧНАЯ ЗАГРУЗКА ОБЛОЖКИ</div><h2 id="manualCoverHeading">Прикрепить обложку</h2></div><div class="modal-controls"><button id="manualCoverClose" type="button" class="small">Закрыть ×</button></div></div>
+<div style="padding:18px;max-width:740px;margin:auto">
+<p id="manualCoverTitle" style="font-weight:650"></p>
+<p class="hint">Выбери исходный PNG, JPEG или WebP художника. Браузер сам подготовит горизонтальный WebP и правильное имя файла. После подтверждения обложка попадёт в очередь сайта.</p>
+<label for="manualCoverFile">Файл обложки</label>
+<input id="manualCoverFile" type="file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" disabled style="display:block;max-width:100%;margin:10px 0">
+<img id="manualCoverPreview" alt="Предпросмотр готовой обложки" hidden style="display:block;max-width:100%;width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:contain;background:#eee">
+<p id="manualCoverStatus" role="status" aria-live="polite" style="overflow-wrap:anywhere"></p>
+<button id="manualCoverSubmit" type="button" class="primary" disabled>Прикрепить к статье</button>
+</div>
+</dialog>
+<style>#manualCoverPreview[hidden]{display:none!important}#manualCoverDialog{width:min(760px,calc(100vw - 24px))}#manualCoverDialog input:disabled{opacity:.5}</style>
+<script src="/admin/manual-cover.js"></script>
 <script src="/admin/dzen-tables.js"></script>
 <script>
 (function(){
@@ -165,7 +179,11 @@ var manual=append(statusOps,el("button","small","Уже опубликована
 var primaryOps=group("action-primary");var b=append(primaryOps,el("button","small primary","Текст для Дзена"));b.addEventListener("click",function(){openText(o)});
 if(o.cover||o.sitePublished){var assetOps=group("action-assets");if(o.cover){var down=append(assetOps,el("button","small","Обложка ↓"));down.addEventListener("click",function(){downloadCover(o)})}if(o.sitePublished){var illustrations=append(assetOps,el("button","small","Иллюстрации ↓"));illustrations.addEventListener("click",function(){openIllustrations(o)})}}
 if(o.dzen&&href(o.other)){var linkOps=group("action-link");anchor(linkOps,"Дзен ↗",o.other)}else if(o.other&&href(o.other)){var siteOps=group("action-link");anchor(siteOps,"На сайте ↗",o.other)}
-}else{anchor(ops,type==="done"?"Статья ↗":"В GitHub ↗",o.url);if(o.cover)anchor(ops,"Обложка ↗",o.cover)}
+}else{anchor(ops,type==="done"?"Статья ↗":"В GitHub ↗",o.url);if(o.cover)anchor(ops,"Обложка ↗",o.cover);
+if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
+var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
+if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
+}}
 if(type==="done"||type==="dzen"&&o.sitePublished){var editId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(editId&&/^[a-z0-9-]+$/.test(editId)){var edit=append(ops,el("a",null,"✎ Править статью"));edit.href="/admin/article-edit/?id="+encodeURIComponent(editId)}}
 return row}
 function render(){panel.replaceChildren();if(!data){empty(panel,"Нет данных. Попробуй обновить.");return}
@@ -357,6 +375,7 @@ finally{setTimeout(function(){button.textContent="Скачать выбранн�
 document.querySelectorAll("[data-tab]").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll("[data-tab]").forEach(function(t){t.setAttribute("aria-selected",String(t===b))});current=b.dataset.tab;render()})});
 document.getElementById("refresh").addEventListener("click",refresh);
 window.addEventListener('hpii-admin-authorized',refresh);
+window.addEventListener('hpii-cover-attached',refresh);
 })();
 </script>
 </body>
