@@ -41,7 +41,7 @@ class PublicEntityCatalogTests(unittest.TestCase):
             self.assertNotIn("lab/entities/", text)
             self.assertNotIn('src="https://', text)
 
-    def test_search_catalog_has_alphabetical_tiles(self):
+    def test_search_catalog_keeps_all_tiles(self):
         html = (ROOT / "entities/index.html").read_text(encoding="utf-8")
         self.assertIn('id="entity-filter"', html)
         self.assertIn('assets/entity-search.js', html)
@@ -49,6 +49,26 @@ class PublicEntityCatalogTests(unittest.TestCase):
         self.assertIn(f"Продукты — {len(self.registry['products'])}", html)
         self.assertEqual(html.count('class="topic-index-link entity-tile"'), len(self.registry['companies']) + len(self.registry['products']))
         self.assertTrue((ROOT / "assets/entity-search.js").is_file())
+
+    def test_popular_entities_ranked_and_remaining_collapsed_alphabetically(self):
+        html = (ROOT / "entities/index.html").read_text(encoding="utf-8")
+        sections = re.findall(r'<section data-entity-section>(.*?)</section>', html, re.S)
+        self.assertEqual(len(sections), 2)
+        for section, kind, limit in zip(sections, ("companies", "products"), (12, 9)):
+            featured = re.search(r'<nav class="topic-index-grid" data-entity-featured[^>]*>(.*?)</nav>', section, re.S)
+            self.assertIsNotNone(featured)
+            keys = lambda part: re.findall(r'href="' + kind + r'/([^/]+)/"', part)
+            ordered = sorted(self.registry[kind], key=lambda e: (e["name"].casefold(), e["key"]))
+            ranked = sorted(ordered, key=lambda e: (-len(e["article_ids"]), e["name"].casefold(), e["key"]))
+            leaders = [e["key"] for e in ranked[:limit]]
+            rest = [e["key"] for e in ordered if e["key"] not in leaders]
+            self.assertEqual(keys(featured.group(1)), leaders)
+            if rest:
+                details = re.search(r'<details class="entity-more" data-entity-more>(.*?)</details>', section, re.S)
+                self.assertIsNotNone(details, "Native disclosure must be closed by default")
+                self.assertIn(f"Показать остальные ({len(rest)})", details.group(1))
+                self.assertEqual(keys(details.group(1)), rest)
+            self.assertCountEqual(keys(section), [e["key"] for e in ordered])
 
     def test_all_icons_exist_and_are_local_svg(self):
         for kind in ("companies", "products"):
