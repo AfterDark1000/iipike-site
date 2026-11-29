@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 311 · **В каталоге Дзена подтверждены:** 275 · **Не подтверждены, уже на сайте:** 19 · **Не подтверждены, ждут сайт:** 17
+**Всего одобренных:** 311 · **В каталоге Дзена подтверждены:** 275 · **Не подтверждены, уже на сайте:** 20 · **Не подтверждены, ждут сайт:** 16
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -33,6 +33,7 @@
 | 17 | [Ubisoft научит игровых персонажей помнить вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ubisoft-motherbrain-npc-memory-20261119.md) | 29.11.2026, 08:15 | [На сайте](https://iipike.ru/articles/ubisoft-motherbrain-npc-memory-20261119/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ubisoft-motherbrain-npc-memory-20261119.webp) |
 | 18 | [John Deere купила нейросеть, которая пересчитает все яблоки в саду](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/john-deere-orchard-ai-acquisition-20261119.md) | 29.11.2026, 21:30 | [На сайте](https://iipike.ru/articles/john-deere-orchard-ai-acquisition-20261119/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/john-deere-orchard-ai-acquisition-20261119.webp) |
 | 19 | [Нейросети экономят фармацевтам годы исследований](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-pharma-drug-discovery-20261120.md) | 29.11.2026, 22:30 | [На сайте](https://iipike.ru/articles/ai-pharma-drug-discovery-20261120/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-pharma-drug-discovery-20261120.webp) |
+| 20 | [Китайский ИИ для дизайна обошёл FLUX и Qwen](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ming-image-02-design-20261126.md) | 30.11.2026, 00:45 | [На сайте](https://iipike.ru/articles/ming-image-02-design-20261126/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ming-image-02-design-20261126.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -49,14 +50,13 @@
 | 7 | [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ideogram-4-6-image-editing-20261119.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 8 | [Касперский поставит охранника между сотрудниками и нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/kaspersky-ai-firewall-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 9 | [Microsoft превращает документы Word и PDF в полноценные видеоролики](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/microsoft-copilot-clipchamp-document-video-20261117.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 10 | [Китайский ИИ для дизайна обошёл FLUX и Qwen](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ming-image-02-design-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 11 | [Сбер научил ИИ находить ошибки, мешающие незрячим](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-ai-accessibility-testing-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 12 | [Сбер показал трёх разных роботов с одним мозгом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-greenvla-2-robot-family-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 13 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-kandinsky-6-5-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 14 | [Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tencent-hy4-flash-open-weights-20261118.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 15 | [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ubisoft-generative-ai-pitch-pressure-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 16 | [Нейросети добрались до британских судов. Юристы ссылаются на выдуманные законы, а полиция генерирует показания](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/uk-courts-ai-fabricated-evidence-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 17 | [США сбивают темп китайской ИИ-гонки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/us-china-ai-chip-distillation-curbs-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 10 | [Сбер научил ИИ находить ошибки, мешающие незрячим](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-ai-accessibility-testing-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 11 | [Сбер показал трёх разных роботов с одним мозгом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-greenvla-2-robot-family-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 12 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sber-kandinsky-6-5-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 13 | [Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tencent-hy4-flash-open-weights-20261118.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 14 | [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ubisoft-generative-ai-pitch-pressure-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 15 | [Нейросети добрались до британских судов. Юристы ссылаются на выдуманные законы, а полиция генерирует показания](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/uk-courts-ai-fabricated-evidence-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 16 | [США сбивают темп китайской ИИ-гонки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/us-china-ai-chip-distillation-curbs-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
