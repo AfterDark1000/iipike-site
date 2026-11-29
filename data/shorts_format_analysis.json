@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-11-28T10:54:20Z",
+  "generated_at_utc": "2026-11-29T11:00:03Z",
   "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,242 +9,252 @@
   },
   "videos": [
     {
-      "id": "NPAgsWWqaY0",
-      "url": "https://www.youtube.com/shorts/NPAgsWWqaY0",
-      "title": "When you have AirPods in 😳😭😂 #shorts #funny #comedy #apple #tech #technology #humor #friend",
-      "channel": "Matt & Justus",
-      "published_at": "2026-11-22T18:36:31Z",
-      "duration_seconds": 57,
-      "views": 891016,
-      "likes": 47701,
-      "subscribers": 5490000,
+      "id": "ME4f7Hb5R9g",
+      "url": "https://www.youtube.com/shorts/ME4f7Hb5R9g",
+      "title": "🎈 CAN A BALLOON SURVIVE THIS CRAZY EXPERIMENT? 😱🔥 #viral #shortvideo #shorts #explore #feed",
+      "channel": "Navneet Mandal Vlogs",
+      "published_at": "2026-11-28T00:59:34Z",
+      "duration_seconds": 33,
+      "views": 33488,
+      "likes": 878,
+      "subscribers": 1080,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-28T10:54:20Z",
+      "statistics_checked_at": "2026-11-29T11:00:03Z",
       "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": 1877.9,
-      "rank_score": 13.43,
-      "viral_status": "unconfirmed",
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 1000.0,
+      "rank_score": 13.81,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "In a home setting, a couple sits on a couch while a man wearing a grey wig and pink shirt sits nearby at a table with a laptop, pretending to be on a phone call with AirPods, constantly interrupting and dismissing the couple's conversation.",
-        "observed_audio": "Dialogue featuring an interaction between a couple discussing personal feelings and a third person pretending to be on the phone who inserts rude comments and opinions.",
-        "hook_0_3s": "Text overlay reading \"When you have AirPods in\" appears while a man and woman sit on a couch, immediately followed by cutaways to a man wearing a grey wig talking loudly.",
+        "observed_visuals": "An instructional video clip showing a red balloon held over a flame popping, followed by a person reacting, showing a life-hack video of filling the balloon with water, then the person testing it in real life successfully without popping.",
+        "observed_audio": "Upbeat background music, spoken commentary in Hindi, and sound effects corresponding to the actions on screen.",
+        "hook_0_3s": "A red balloon is brought close to a burning candle, creating immediate tension about whether it will pop.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Couple sitting on the couch; text overlay on screen.",
-            "editing": "Direct cut to the scene with title card text.",
+            "visible_action": "A red balloon is held near a candle flame in a split-screen or inserted tutorial clip.",
+            "editing": "Direct cut",
             "confidence": "seen"
           },
           {
             "time": "00:02",
-            "visible_action": "Cut to a man in a pink shirt and grey wig sitting at a table with a laptop.",
-            "editing": "Jump cut between the couch and the table.",
+            "visible_action": "A young man sitting at a table with a small oil lamp reacts and talks to the camera.",
+            "editing": "Jump cut from tutorial to reaction",
             "confidence": "seen"
           },
           {
-            "time": "00:07",
-            "visible_action": "Man points to his ear indicating AirPods.",
-            "editing": "Close-up cut on the ear.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Skit-based comedy focusing on situational absurdity and passive-aggressive interruptions mediated by wearable tech (AirPods).",
-        "transfer_to_hpii": "Demonstrating how AI tools or autonomous assistants can act inappropriately or overhear private conversations while pretending not to listen.",
-        "what_not_to_copy": "Excessive repetition of the same comedic beats and crude insults.",
-        "limitations": "Audio contains rapid cuts and overlapping dialogue, making exact word-for-word transcriptions secondary to the structural mechanic.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-11-28T10:54:24Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "vfQkgHKrN8Y",
-      "url": "https://www.youtube.com/shorts/vfQkgHKrN8Y",
-      "title": "Science Experiments With Unexpected Material Reactions! 🔬 #science #experiments #diy #ideas",
-      "channel": "Beamish",
-      "published_at": "2026-11-26T01:00:31Z",
-      "duration_seconds": 174,
-      "views": 314624,
-      "likes": 4048,
-      "subscribers": 2750000,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-28T10:54:20Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 672.0,
-      "rank_score": 12.59,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Различные DIY-эксперименты и лайфхаки с инструментами, металлом, магнитами, жидкостями, горелками и трюками физики (уровни, слои жидкостей, парящие конструкции, левитация предметов).",
-        "observed_audio": "Звуки работы с инструментами, пайки, капель, переливания жидкостей, шуршания и фоновая музыка.",
-        "hook_0_3s": "Панорама на сито с гвоздями, куда подносят нагретый паяльник.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Показ сита с гвоздями, поднесение паяльника",
-            "editing": "Быстрая склейка уровня",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:05",
-            "visible_action": "Нагрев вилки горелкой",
-            "editing": "Склейка на новый объект",
+            "time": "00:09",
+            "visible_action": "Tutorial snippet showing a balloon being filled with water from a tap.",
+            "editing": "Quick cut",
             "confidence": "seen"
           },
           {
             "time": "00:11",
-            "visible_action": "Манипуляции с разводным ключом",
-            "editing": "Склейка",
+            "visible_action": "The person in the room fills his own red balloon with water over a sink.",
+            "editing": "Cut to live reaction/testing",
             "confidence": "seen"
           },
           {
-            "time": "00:16",
-            "visible_action": "Демонстрация слоев жидкостей в стакане",
-            "editing": "Склейка",
+            "time": "00:26",
+            "visible_action": "The person holds the water-filled balloon over the burning lamp, testing the hack.",
+            "editing": "Direct shot",
             "confidence": "seen"
           },
           {
-            "time": "00:23",
-            "visible_action": "Падение шариков через чашки на деревянный стержень",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:36",
-            "visible_action": "Сборка конструкции с лезвиями",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:51",
-            "visible_action": "Лимон с содой капает на скомканную бумагу, вызывая возгорание",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:05",
-            "visible_action": "Сравнение губок с водой и без под горелкой",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:19",
-            "visible_action": "Сборка импровизированной мини-зажигалки шприца",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:34",
-            "visible_action": "Демонстрация деревянной тенсегрити-конструкции",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:49",
-            "visible_action": "Вращение лимона и фрукта на палке с цепью",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "02:03",
-            "visible_action": "Магнитные батарейки держат металлическую крышку",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "02:16",
-            "visible_action": "Переворачивание стакана с водой поверх темной жидкости",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "02:39",
-            "visible_action": "Сверление пробки бутылки и фиксация зажигалки",
-            "editing": "Склейка",
+            "time": "00:30",
+            "visible_action": "A balloon dropped on the ground bursting and splashing.",
+            "editing": "Final clip ending cut",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Компиляция коротких демонстраций «уровней» или лайфхаков с быстрыми визуальными хуками и постоянной сменой динамичных кадров каждые 3–5 секунд.",
-        "transfer_to_hpii": "Использовать динамичный формат нарезки быстрых «уровней сложности» для подачи новостей об искусственном интеллекте (например, Уровень 1 — базовые промпты, Уровень 2 — сложные агенты, Уровень 3 — автономные ИИ-системы).",
-        "what_not_to_copy": "Не копировать физические эксперименты с паяльниками, зажигалками и химикатами, не относящиеся к теме ИИ.",
-        "limitations": "Быстрые переходы между разнородными лайфхаками затрудняют детальный анализ каждого отдельного физического процесса.",
+        "format_mechanic": "Reaction and verification format where a life-hack/experiment from another video is tested step-by-step by the creator with commentary.",
+        "transfer_to_hpii": "Demonstrating an AI capability or trend (e.g., a viral AI trick or prompt) on one side, and testing whether it actually works in real-time with genuine reactions on the other side.",
+        "what_not_to_copy": "Do not replicate balloons, candles, water filling, or specific physical science experiments unrelated to AI news.",
+        "limitations": "Audio translation is summarized through general context; exact translation of every single spoken Hindi word may vary slightly.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-28T10:54:31Z",
+      "analyzed_at_utc": "2026-11-29T11:00:09Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "2IRMtB50DFI",
-      "url": "https://www.youtube.com/shorts/2IRMtB50DFI",
-      "title": "Why Do Mosquito Bites Itch? 🦟😱 | 3D Animation #3danimation",
-      "channel": "Hasan ali",
-      "published_at": "2026-11-23T08:17:50Z",
-      "duration_seconds": 50,
-      "views": 8972,
-      "likes": 176,
-      "subscribers": 45200,
+      "id": "PmxiIHX5mvM",
+      "url": "https://www.youtube.com/shorts/PmxiIHX5mvM",
+      "title": "ek tir se do nisane end tk dekho #explore #comedy #funny",
+      "channel": "Chaudhari Pradip",
+      "published_at": "2026-11-27T06:29:27Z",
+      "duration_seconds": 11,
+      "views": 32620,
+      "likes": null,
+      "subscribers": 663,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-28T10:54:20Z",
+      "statistics_checked_at": "2026-11-29T11:00:03Z",
       "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 2.9,
-      "rank_score": 5.27,
-      "viral_status": "unconfirmed",
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 895.6,
+      "rank_score": 13.32,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Анимационное 3D-видео с участием персонажа-человека на кровати, демонстрирующего укус комара и процесс впрыскивания слюны, а также работу кровеносной и нервной систем в разрезе. Присутствуют плашки с текстом на английском языке и стрелки-указатели.",
-        "observed_audio": "Голос за кадром на хинди, объясняющий биологические процессы укуса комара и реакцию организма, сопровождающийся динамичным звуковым оформлением.",
-        "hook_0_3s": "Крупный план руки человека с красным пятном укуса и текстовая плашка на английском о том, что происходит при укусе комара.",
+        "observed_visuals": "Двое молодых мужчин на улице: один в красной футболке держит игрушечный лук со стрелами, другой в желтой кофте с прической-пучком смотрит рядом. На заднем плане стоят девушки у лавочки. Затем показывают мужчину в черном жилете и очках на лавочке, в которого прилетает стрела с присоской.",
+        "observed_audio": "Разговор на иностранном языке (хинди/урду), звуковые эффекты попадания предмета.",
+        "hook_0_3s": "Парень в красном держит игрушечный лук и целится, заявляя о неожиданном эффекте выстрела.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Персонаж сидит на кровати, показывая на руку, наложен крупный план с текстом.",
-            "editing": "Быстрая смена кадров, добавление графических плашек.",
+            "time": "00:00-00:03",
+            "visible_action": "Мужчина в красном держит игрушечный лук, рядом мужчина в желтом координирует процесс.",
+            "editing": "Статичный кадр с крупным планом.",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:07",
-            "visible_action": "Приближение камеры к руке, появление красного волдыря и анимированной стрелки.",
-            "editing": "Зум-ин, появление графических элементов.",
+            "time": "00:04-00:06",
+            "visible_action": "Смена кадра на лавочку в парке, куда прилетает игрушечная стрела в голову сидящего мужчины.",
+            "editing": "Прямая склейка.",
             "confidence": "seen"
           },
           {
-            "time": "00:07 - 00:13",
-            "visible_action": "Анимация комара, демонстрирующая микро-иглы, проникающие под кожу.",
-            "editing": "Переход к 3D-моделированию процесса.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:13 - 00:20",
-            "visible_action": "Макро-анимация слоев кожи и впрыскивания слюны.",
-            "editing": "Анимированные вставки работы тканей.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:30",
-            "visible_action": "Демонстрация кровеносных сосудов, реакции иммунной системы и выделения гистамина.",
-            "editing": "3D-визуализация внутренних процессов организма.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:30 - 00:50",
-            "visible_action": "Возврат к персонажу на кровати, демонстрация нервных импульсов к мозгу и совет использовать лед.",
-            "editing": "Монтаж с инфографикой и финальным экраном подписки.",
+            "time": "00:07-00:10",
+            "visible_action": "Мужчины с луком пугаются и убегают после реакции пострадавшего.",
+            "editing": "Прямая склейка с возвратом к первому плану.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Научно-популярный 3D-эксплейнер с визуализацией микропроцессов внутри тела и практическим советом в конце.",
-        "transfer_to_hpii": "Использовать 3D-анимацию «в разрезе» для демонстрации влияния ИИ-алгоритмов на бизнес-процессы компании или мозг человека при обработке информации.",
-        "what_not_to_copy": "Не копировать тему насекомых, медицинские подробности и конкретный текст сценария про укусы.",
-        "limitations": "Анализ выполнен по визуальному ряду и звуковой дорожке без учета скрытых метаданных.",
+        "format_mechanic": "Комедийный скетч с неожиданным попаданием и реакцией персонажей.",
+        "transfer_to_hpii": "Использовать механику неожиданного бага или сбоя от новой нейросети: разработчик запускает простую задачу, а результат непредсказуемо прилетает в совершенно другую систему или сервис.",
+        "what_not_to_copy": "Буквальное воспроизведение сцены с игрушечным луком, стрельбой и дешевым реквизитом.",
+        "limitations": "Перевод реплик не производился детально из-за отсутствия точного знания диалекта.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-28T10:54:35Z",
+      "analyzed_at_utc": "2026-11-29T11:00:13Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "jAQiW86Zigk",
+      "url": "https://www.youtube.com/shorts/jAQiW86Zigk",
+      "title": "Why Is Slurping Noodles NOT Rude in Japan?! 🍜🤯",
+      "channel": "Wait, That's Weird!",
+      "published_at": "2026-11-26T18:18:17Z",
+      "duration_seconds": 25,
+      "views": 4539,
+      "likes": 46,
+      "subscribers": 32,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-11-29T11:00:03Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 2.0,
+      "rank_score": 6.29,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "Анимация в стиле стикменов. Сцена в рамэн-кафе, главный герой ест суп с лапшой, пытаясь есть бесшумно, пока остальные громко хлюпают. Далее демонстрируются виды лапши и объясняются причины хлюпанья (охлаждение, аромат), после чего герой пытается хлюпнуть и неудачно пачкается.",
+        "observed_audio": "Динамичная закадровая озвучка на английском языке с поясняющими звуковыми эффектами хлюпанья и шума.",
+        "hook_0_3s": "Стикменоподобный персонаж за столом в рамэн-кафе с миской лапши, крупные титры с вопросом о правилах этикета.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Показ персонажей за стойкой рамэн-кафе, у персонажей по бокам надписи 'SLURP!'",
+            "editing": "Статичный анимированный кадр с крупным текстом-субтитром",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:05",
+            "visible_action": "Центральный персонаж ест бесшумно, соседи хлюпают",
+            "editing": "Переход к анимации с поясняющим текстом",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09",
+            "visible_action": "Список видов лапши (Ramen, Soba, Udon)",
+            "editing": "Смена кадра на белый фон со списком",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:14",
+            "visible_action": "Графическая демонстрация потоков воздуха при хлюпанье для охлаждения лапши",
+            "editing": "Анимация со стрелками и термометром",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:22",
+            "visible_action": "Герой делает попытку громко хлюпнуть и пачкает лицо лапшой",
+            "editing": "Финальный гэговый кадр с надписью 'SPLAT!'",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Образовательный анимационный скетч с контрастом между социальными нормами и личным опытом персонажа, объясняющий причину привычки через наглядную графику.",
+        "transfer_to_hpii": "Использовать контраст 'официально принятый стандарт против реального поведения пользователя' при разборе технологических инноваций в новостях об ИИ, визуализируя скрытые процессы (например, почему модель генерирует бред) через простую анимацию.",
+        "what_not_to_copy": "Не копировать стилистику рисованных стикменов, тему японской еды и звуковые эффекты хлюпанья.",
+        "limitations": "Анализ выполнен по кадрам рисованного видеоряда, точная скорость и ритм монтажа могут отличаться в оригинале из-за дискретности выборки.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-11-29T11:00:17Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "Bt8e_HmS3Ho",
+      "url": "https://www.youtube.com/shorts/Bt8e_HmS3Ho",
+      "title": "The Strange Twist in the Flock Camera Story #shorts",
+      "channel": "Danjuma Consult Tech",
+      "published_at": "2026-11-24T06:00:09Z",
+      "duration_seconds": 55,
+      "views": 6,
+      "likes": 0,
+      "subscribers": 13,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-11-29T11:00:03Z",
+      "is_confirmed_short": false,
+      "search_family": "story",
+      "format_family_guess": "story",
+      "growth_views_per_hour": 0.0,
+      "rank_score": 0.05,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "На протяжении всего видео показывается ночной фасад здания с лестницей и фонарем, поверх которого наложены анимированные заголовки, плашки и иконки. Кадр статичен (цикл одной и той же фоновой фотографии).",
+        "observed_audio": "Мужской закадровый голос на английском языке произносит утренний выпуск новостей с ровной новостной интонацией.",
+        "hook_0_3s": "На экране статичное ночное здание, плашка 'MORNING BRIEF', 'A strange twist', и голос начинает: 'Good morning, it's Tuesday...'",
+        "timeline": [
+          {
+            "time": "00:00 - 00:10",
+            "visible_action": "Статичный кадр ночного дома, появляются всплывающие плашки с текстом о камерах.",
+            "editing": "Статичное изображение с наложенной текстовой графикой и появлением плашек.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:11 - 00:20",
+            "visible_action": "Тот же статичный кадр дома, смена плашек с текстом про Стокгольм и критику систем.",
+            "editing": "Появление новых текстовых блоков поверх фона.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:21 - 00:32",
+            "visible_action": "Тот же фон, появление плашек о протестах в Монреале.",
+            "editing": "Смена текстовых плашек под закадровый голос.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:33 - 00:42",
+            "visible_action": "Тот же фон, вывод плашки с реакцией индустрии.",
+            "editing": "Смена текстовых плашек.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:43 - 00:54",
+            "visible_action": "Тот же фон, появление белого информационного блока с выводами и галочками.",
+            "editing": "Появление финального графического блока и исчезновение в конце.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Формат утреннего новостного дайджеста с неизменным фоновым изображением и последовательным появлением текстовых плашек под динамичный закадровый голос.",
+        "transfer_to_hpii": "Использовать статичный фон с пошаговой визуализацией ключевых тезисов на текстовых плашках и списком выводов с галочками для разбора новостей об искусственном интеллекте.",
+        "what_not_to_copy": "Не копировать конкретную тему про камеры наблюдения, фотографии домов и текст сценария.",
+        "limitations": "Визуальный ряд ограничен одной статичной фотографией здания, реальные видеоматериалы или спикеры в кадре отсутствуют.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-11-29T11:00:21Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
