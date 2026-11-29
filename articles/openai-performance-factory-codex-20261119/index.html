@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Внутренняя система Performance Factory на базе Codex расследует проблемы производительности ChatGPT и предлагает исправления, которые утверждают инженеры."><meta property="og:type" content="article">
+<meta property="og:title" content="OpenAI поручила нейросетям чинить тормоза ChatGPT"><meta property="og:description" content="Внутренняя система Performance Factory на базе Codex расследует проблемы производительности ChatGPT и предлагает исправления, которые утверждают инженеры.">
+<meta property="og:image" content="https://iipike.ru/assets/editorial/openai-performance-factory-codex-20261119.webp">
+<meta property="og:url" content="https://iipike.ru/articles/openai-performance-factory-codex-20261119/"><meta property="article:published_time" content="2026-11-29T02:01:05Z">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI поручила нейросетям чинить тормоза ChatGPT", "mainEntityOfPage": "https://iipike.ru/articles/openai-performance-factory-codex-20261119/", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "Хроники Пикирующего ИИ"}, "datePublished": "2026-11-29T02:01:05Z", "image": "https://iipike.ru/assets/editorial/openai-performance-factory-codex-20261119.webp"}</script>
+<link rel="canonical" href="https://iipike.ru/articles/openai-performance-factory-codex-20261119/"><title>OpenAI поручила нейросетям чинить тормоза ChatGPT — ХПИИ</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/entities.css">
+<link rel="alternate" type="application/rss+xml" href="../../feed.xml" title="Новости ХПИИ">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml"></head>
+<body><header class="header"><div class="wrap bar">
+<a class="logo" href="../../index.html"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu"><a href="../">Статьи</a><a href="../../index.html">Главная</a></nav></div></header>
+<main class="wrap"><div class="article-title"><a href="../">← Все статьи</a>
+<p class="kicker"><a href="../../rubrics/news/">Новости ИИ</a></p><h1>OpenAI поручила нейросетям чинить тормоза ChatGPT</h1>
+<p class="summary">Внутренняя система Performance Factory на базе Codex расследует проблемы производительности ChatGPT и предлагает исправления, которые утверждают инженеры.</p><p class="date">Опубликовано: 29 ноября 2026 · 07:01</p><nav class="topic-links" aria-label="Темы статьи"><a href="../../topics/agents/">ИИ-агенты</a><a href="../../topics/development/">Разработка и код</a><a href="../../topics/infrastructure/">Инфраструктура ИИ</a></nav><nav class="article-entity-links" aria-label="Компании и продукты статьи"><span class="article-entity-links-label">Компании и продукты</span><a href="../../entities/companies/openai/"><img src="../../assets/entity-icons/openai.svg" alt="" loading="lazy">OpenAI</a><a href="../../entities/products/chatgpt/"><img src="../../assets/entity-icons/chatgpt.svg" alt="" loading="lazy">ChatGPT</a><a href="../../entities/products/codex/"><img src="../../assets/entity-icons/codex.svg" alt="" loading="lazy">Codex</a></nav></div>
+<figure class="cover"><img src="../../assets/editorial/openai-performance-factory-codex-20261119.webp" alt="Обложка: OpenAI поручила нейросетям чинить тормоза ChatGPT" width="1600" height="900"></figure>
+<section class="article-body"><aside class="sources"><h3>Первоисточник</h3>
+<a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" target="_blank" rel="noopener noreferrer">OpenAI — How our Performance Factory keeps ChatGPT fast ↗</a>
+</aside><article class="article-text"><p class="lead">Пока вы ждёте ответа ChatGPT, другой искусственный интеллект уже может разбираться, почему тот так долго думает.</p>
+<p>19 ноября <strong>OpenAI</strong> рассказала о своей внутренней системе <strong>Performance Factory</strong>, в которой ИИ-агенты на базе Codex занимаются поиском и устранением проблем с производительностью.</p>
+<p>За три с небольшим месяца система провела более <strong>1700 расследований</strong> и установила причины свыше 600 проблем.</p>
+<h2>Один ищет, другой проверяет</h2>
+<p>Как только система мониторинга замечает падение производительности, за работу берётся агент. Он изучает программный код и технические журналы, выясняя, когда возникла проблема и какие изменения могли её вызвать.</p>
+<p>Затем подключается второй агент, задача которого заключается в поиске ошибок в выводах первого.</p>
+<p>Например, в одном из расследований Codex связал сбои в чатах с проблемами загрузки изображений. Проверяющий агент обнаружил, что подозреваемый сервис уже восстановил работу, а ошибки продолжались.</p>
+<p>Расследование пришлось возобновить.</p>
+<p>После установления причины Codex пишет исправление и передаёт его инженеру. Тот решает, внедрять изменения или нет. После обновления очередной агент проверяет, исчезла ли проблема.</p>
+<h2>Чинить сложнее, чем искать поломки</h2>
+<p>В разговоре с VentureBeat разработчики поделились результатами:</p>
+<ul class="editorial-list"><li>Около 400 предложений по исправлению ошибок.</li><li>Около 50 внедрённых решений с учётом предложений ИИ.</li><li>Примерно 15 исправлений, внедрённых непосредственно в том виде, в котором их написал Codex.</li></ul>
+<p>Темпы разработки с использованием ИИ уже заставили OpenAI создать собственный Git-сервер, поскольку прежняя инфраструктура перестала справляться с объёмом изменений программного кода.</p>
+<a class="editorial-related-card" href="https://iipike.ru/articles/codex-git-server/" aria-label="По теме: Codex так разогнал разработку, что OpenAI пришлось создавать новый Git-сервер"><img loading="lazy" decoding="async" src="../../assets/imported/codex-git-server.webp" alt=""><span class="editorial-related-card-copy"><span class="editorial-related-card-eyebrow">По теме</span><span class="editorial-related-card-title">Codex так разогнал разработку, что OpenAI пришлось создавать новый Git-сервер</span><span class="editorial-related-card-meta">Новости ИИ · 3 ноября 2026</span></span></a>
+<p>Теперь компания изучает возможность разрешить агентам самостоятельно внедрять исправления с низким риском, без участия программистов.</p></article></section></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
+<script defer src="../../assets/social-footer.js"></script></body></html>

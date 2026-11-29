@@ -9944,5 +9944,32 @@
     "products": [
       "gpt-6"
     ]
+  },
+  {
+    "title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
+    "summary": "Внутренняя система Performance Factory на базе Codex расследует проблемы производительности ChatGPT и предлагает исправления, которые утверждают инженеры.",
+    "published": "2026-11-29",
+    "source_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+    "cover": "assets/editorial/openai-performance-factory-codex-20261119.webp",
+    "rubric": "news",
+    "vk_title": "🔧 OpenAI наняла ИИ чинить собственный ИИ",
+    "vk_summary": "Агенты Codex ежедневно проводят около 17 расследований проблем с производительностью ChatGPT. Они ищут причины сбоев, проверяют друг друга и пишут исправления, которые пока утверждают инженеры.",
+    "published_at_utc": "2026-11-29T02:01:05Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-19",
+    "id": "openai-performance-factory-codex-20261119",
+    "url": "articles/openai-performance-factory-codex-20261119/",
+    "topics": [
+      "agents",
+      "development",
+      "infrastructure"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "chatgpt",
+      "codex"
+    ]
   }
 ]
