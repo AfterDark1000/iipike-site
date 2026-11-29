@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 18 · **Заблокированы:** 0 · **Опубликованы через site-first:** 292
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 19 · **Заблокированы:** 0 · **Опубликованы через site-first:** 292
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -24,6 +24,7 @@
 | [В Британии создали ходунки, которые разговаривают с человеком](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/bristol-smart-walker-saw-20261118.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Google придумала, как снизить расходы на работу ИИ-агентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-tool-retrieval-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Школы США готовы отказаться от Google из-за навязанных нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-school-search-ai-petition-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
+| [Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/hugging-face-malicious-gguf-models-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ideogram-4-6-image-editing-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [John Deere купила нейросеть, которая пересчитает все яблоки в саду](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/john-deere-orchard-ai-acquisition-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Касперский поставит охранника между сотрудниками и нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kaspersky-ai-firewall-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
