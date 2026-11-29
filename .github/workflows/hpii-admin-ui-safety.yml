@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'admin/index.html'
+      - 'admin/manual-cover.js'
       - 'admin/dzen-tables.js'
       - 'tests/dzen-tables.test.cjs'
       - 'tests/dzen-tables-browser.html'
@@ -48,6 +49,7 @@ jobs:
           node --test admin-auth-worker/tests/article-edit.test.mjs
           node --check admin/pool/pool-data.mjs
           node --check admin/dzen-tables.js
+          node --check admin/manual-cover.js
           node --test tests/dzen-tables.test.cjs
           node --test tests/pool-view.test.mjs
           node --test tests/auto-editor-queue.test.mjs

@@ -29,6 +29,18 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertIn("https://raw.githubusercontent.com/AfterDark1000/iipike-site/editorial-intake/", self.html)
         self.assertNotIn('url.replace(/^https:', self.html)
 
+    def test_manual_cover_is_owner_only_and_uses_exact_waiting_story(self):
+        self.assertIn('type==="problem"&&!o.cover', self.html)
+        self.assertIn('window.HpiiManualCover.open(sid,o.title)', self.html)
+        self.assertIn('id="manualCoverDialog"', self.html)
+        script=(ROOT/"admin/manual-cover.js").read_text(encoding="utf-8")
+        self.assertIn('canvas.toBlob',script)
+        self.assertIn('id+".webp"',script)
+        self.assertIn('window.HpiiAdminAuth.fetchApi("/api/manual-cover"',script)
+        self.assertIn('result.status!=="cover_attached"',script)
+        self.assertNotIn("api.github.com",script)
+        self.assertNotIn("publish",script.split("const messages=")[0])
+
     def test_existing_release_files_untouched(self):
         self.assertTrue((ROOT / ".github/workflows/site-first-scheduled-release.yml").is_file())
         self.assertTrue((ROOT / ".github/workflows/dzen-reading-queue.yml").is_file())
