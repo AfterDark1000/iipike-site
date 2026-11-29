@@ -279,21 +279,38 @@ def inject_article_entity_nav(page, slug, registry):
 
 def render_index(registry):
     sections = []
-    for kind, title in (("companies", "Компании"), ("products", "Продукты")):
-        items = sorted(registry[kind], key=lambda entry: entry["name"].casefold())
-        links = "".join(
-            '<a class="topic-index-link entity-tile" href="' +
-            kind + '/' + e(entry["key"]) + '/">' +
-            icon_markup(entry["key"], "../") +
-            '<span class="entity-tile__copy"><strong>' + e(entry["name"]) +
-            '</strong><span>' + str(len(entry["article_ids"])) +
-            ' материалов в подборке</span></span></a>'
-            for entry in items
-        )
+    for kind, title, limit in (("companies", "Компании", 12), ("products", "Продукты", 9)):
+        items = sorted(registry[kind], key=lambda entry: (entry["name"].casefold(), entry["key"]))
+        ranked = sorted(items, key=lambda entry: (-len(entry["article_ids"]), entry["name"].casefold(), entry["key"]))
+        featured = ranked[:limit]
+        featured_keys = {entry["key"] for entry in featured}
+        remaining = [entry for entry in items if entry["key"] not in featured_keys]
+
+        def links(entries):
+            return "".join(
+                '<a class="topic-index-link entity-tile" href="' +
+                kind + '/' + e(entry["key"]) + '/">' +
+                icon_markup(entry["key"], "../") +
+                '<span class="entity-tile__copy"><strong>' + e(entry["name"]) +
+                '</strong><span>Материалов: ' + str(len(entry["article_ids"])) +
+                '</span></span></a>'
+                for entry in entries
+            )
+
+        extra = ""
+        if remaining:
+            extra = (
+                '<details class="entity-more" data-entity-more>'
+                '<summary><span class="entity-more-closed">Показать остальные (' +
+                str(len(remaining)) + ')</span><span class="entity-more-open">Свернуть список</span>'
+                '<span class="entity-more-arrow" aria-hidden="true">⌄</span></summary>'
+                '<nav class="topic-index-grid" aria-label="' + title + ' — остальные">' +
+                links(remaining) + '</nav></details>'
+            )
         sections.append(
             '<section data-entity-section><h2>' + title + ' — ' + str(len(items)) + '</h2>'
-            '<nav class="topic-index-grid" aria-label="' + title + '">' +
-            links + '</nav></section>'
+            '<nav class="topic-index-grid" data-entity-featured aria-label="' + title + ' — популярные">' +
+            links(featured) + '</nav>' + extra + '</section>'
         )
     total = len(registry["companies"]) + len(registry["products"])
     content = (
@@ -301,13 +318,13 @@ def render_index(registry):
         '<h1>Компании и продукты</h1>'
         '<p class="rubric-deck">Новости об участниках индустрии ИИ. '
         'В каталог попадают только материалы с подтверждённой редакцией связью; '
-        'подборки пополняются постепенно.</p></div><span class="rubric-count">Названий: ' + str(total) + '</span></div>'
+        'сначала показаны лидеры по числу материалов.</p></div><span class="rubric-count">Названий: ' + str(total) + '</span></div>'
         '<div class="entity-search" role="search">'
         '<label for="entity-filter">Найти компанию или продукт</label>'
         '<input id="entity-filter" type="search" autocomplete="off" '
         'placeholder="Например, NVIDIA, Claude, Grok">'
         '<p id="entity-filter-status" aria-live="polite">В справочнике ' +
-        str(total) + ' названий</p></div>' + "".join(sections)
+        str(total) + ' названий · поиск по всему каталогу</p></div>' + "".join(sections)
         + '<script defer src="../assets/entity-search.js"></script>'
     )
     return shell("Компании и продукты",
