@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_education_experiments_20261129",
+    "title": "ИИ переделывает образование",
+    "primary_sequence": 679,
+    "note": "Интерактивные уроки по эволюции и переработка учебника по инвестициям. Перед выпуском проверить оригиналы, результаты и реальный вклад ИИ; продолжать накопление.",
+    "state": "collecting",
+    "members": [
+      {
+        "sequence": 679,
+        "pool_id": "n-1d983de93937541d"
+      },
+      {
+        "sequence": 681,
+        "pool_id": "n-be3e1047b4b76d17"
+      }
+    ]
+  }
+}
