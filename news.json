@@ -10035,5 +10035,32 @@
       "anthropic"
     ],
     "products": []
+  },
+  {
+    "title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
+    "summary": "InclusionAI представила Ming-Image-0.2-Design, модель с открытыми весами для дизайна, занявшую первое место среди открытых генераторов изображений в рейтинге Artificial Analysis.",
+    "published": "2026-11-30",
+    "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+    "cover": "assets/editorial/ming-image-02-design-20261126.webp",
+    "rubric": "news",
+    "vk_title": "🎨 Китайцы выпустили открытую нейросеть для ДИЗАЙНЕРОВ",
+    "vk_summary": "Ming-Image-0.2-Design обошла открытые модели FLUX и Qwen в рейтинге Artificial Analysis. Она создаёт рекламные изображения, макеты сайтов и визуализации интерьеров. Коммерческое использование разрешено.",
+    "published_at_utc": "2026-11-29T19:45:39Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-26",
+    "id": "ming-image-02-design-20261126",
+    "url": "articles/ming-image-02-design-20261126/",
+    "topics": [
+      "images",
+      "models"
+    ],
+    "companies": [
+      "black-forest-labs",
+      "alibaba"
+    ],
+    "products": [
+      "flux",
+      "qwen"
+    ]
   }
 ]
