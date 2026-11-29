@@ -76,7 +76,7 @@ def excluded_ids(root):
     return set(data["article_ids"])
 
 
-def approved_dzen_source(root, row, *, staged=None):
+def approved_dzen_source(root, row, *, staged=None, keep_linked=False):
     """Only completed site-first publications with approved original Markdown."""
     if not isinstance(row, dict):
         return None
@@ -84,9 +84,10 @@ def approved_dzen_source(root, row, *, staged=None):
     matched = ARTICLE_URL.fullmatch(rel) if isinstance(rel, str) else None
     if not matched or row.get("id") != matched[1]:
         return None
-    if row.get("dzen_id") or row.get("site_first_dzen_id"):
-        # Historical Dzen copies and known manually mirrored Dzen items
-        # must never be presented as new imports.
+    if row.get("dzen_id") or (row.get("site_first_dzen_id") and not keep_linked):
+        # Historical imports are never exported. After the explicit draft
+        # cutover, linked RSS items keep their stable GUID for corrections;
+        # manually published exceptions are separately excluded by ID.
         return None
     stamp = row.get("published_at_utc")
     try:
@@ -236,7 +237,7 @@ def render_bundle(root, records, *, staged=None, settings=None):
             except (ValueError, AttributeError):
                 continue
         try:
-            result = approved_dzen_source(root, row, staged=staged)
+            result = approved_dzen_source(root, row, staged=staged, keep_linked=draft)
         except (OSError, ValueError) as error:
             if not draft:
                 raise
