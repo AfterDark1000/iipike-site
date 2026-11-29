@@ -2,63 +2,71 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/awbOSHI030jmtETg",
-      "title": "Сотрудники OpenAI и Anthropic сомневаются, что новые модели можно безопасно выпускать",
-      "published_at": "2026-11-28T09:00:33.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-11-28T12:46:02.943Z",
+      "url": "https://dzen.ru/a/awwWdzqfw0iHPdGY",
+      "title": "«Работа для них как обязаловка»: работодатель рассказал, почему уволил 50-летних. Есть вопросики",
+      "published_at": "2026-11-29T12:24:27.000Z",
+      "source_name": "Блог НЕгуры",
+      "first_seen_at": "2026-11-29T12:59:27.751Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/awbNVDUPSiJpo0-4",
-      "title": "Claude помог математику с гипотезой Римана: доказательство проверили независимые системы",
-      "published_at": "2026-11-28T07:00:53.000Z",
+      "url": "https://dzen.ru/a/awbNgxynngNiWhFc",
+      "title": "Google показала Genie 4: нейросеть создаёт миры, по которым можно ходить",
+      "published_at": "2026-11-29T09:01:01.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-11-28T12:46:02.943Z",
+      "first_seen_at": "2026-11-29T12:59:26.765Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/awbNK9uO1SJj1k7H",
-      "title": "Нейросети для соцсетей: как готовить посты, а не штампы",
-      "published_at": "2026-11-28T05:00:47.000Z",
+      "url": "https://dzen.ru/a/awbOHBmRNyo5Emow",
+      "title": "Школа показала шестилетней ученице её взрослое ИИ-фото - родители узнали об этом дома",
+      "published_at": "2026-11-29T07:01:43.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-11-28T12:46:02.943Z",
+      "first_seen_at": "2026-11-29T12:59:26.765Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/awbM784IrDozKfSY",
+      "title": "Нейросеть для школы: как попросить ИИ помочь с учёбой",
+      "published_at": "2026-11-29T05:01:07.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-11-29T12:59:26.765Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-11-28T12:46:01.978Z",
+      "attempted_at": "2026-11-29T12:59:25.292Z",
       "failures": 0,
-      "next_at": "2026-11-28T13:46:01.978Z"
+      "next_at": "2026-11-29T13:59:25.292Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-11-28T12:46:02.943Z",
+      "attempted_at": "2026-11-29T12:59:26.765Z",
       "failures": 0,
-      "next_at": "2026-11-28T13:46:02.943Z"
+      "next_at": "2026-11-29T13:59:26.765Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-11-28T12:46:03.238Z",
+      "attempted_at": "2026-11-29T12:59:27.299Z",
       "failures": 0,
-      "next_at": "2026-11-28T13:46:03.238Z"
+      "next_at": "2026-11-29T13:59:27.299Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-11-28T12:46:03.542Z",
+      "attempted_at": "2026-11-29T12:59:27.751Z",
       "failures": 0,
-      "next_at": "2026-11-28T13:46:03.542Z"
+      "next_at": "2026-11-29T13:59:27.751Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-11-28T12:46:03.858Z",
+      "attempted_at": "2026-11-29T12:59:28.281Z",
       "failures": 0,
-      "next_at": "2026-11-28T13:46:03.858Z"
+      "next_at": "2026-11-29T13:59:28.281Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 46146262135,
+    "id": 46265057734,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 3
+    "added": 4
   }
 }
