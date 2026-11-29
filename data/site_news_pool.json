@@ -9505,12 +9505,12 @@
       "summary": "27 ноября. Kaspersky AI Firewall анализирует запросы и ответы моделей, защищает конфиденциальные данные и блокирует вредоносные инструкции.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-27T16:03:09+00:00",
       "review_started_at": "2026-11-29T10:12:43.315599+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Официальный анонс 27.11 https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami и документация https://www.kaspersky.ru/enterprise-security/ai-firewall открыты. Подтверждены фильтрация запросов/ответов, маскирование данных, блокировка, маршрутизация, защита от prompt/RAG-инъекций, локальная установка, 16 CPU/32 ГБ RAM, пилотное тестирование (не массовый релиз). Опрос 1900 ИТ/ИБ-специалистов в 19 странах, российская подвыборка не раскрыта; 97%, 51%, 44%, 43% по данным компании. Цитата техдиректора Антона Иванова повторяет описание функций, поэтому не включена. Перелинковка MiniMax dzen_id 6b09e5d01388550080801771, https://dzen.ru/a/awnl0BOIVQCAgBdx, точный материал minimax-data-retention-leak-20261126 в news.json. 497 записей каталога, 511 сайта, 309 названий intake; дублей не найдено. @kaspersky подтверждён профилем X. Комплект на утверждении."
+      "closed_at": "2026-11-29T12:48:58+00:00",
+      "article_id": "kaspersky-ai-firewall-20261127",
+      "note": "Главред утвердил №635. Статья, Threads/X, VK и перелинковка сохранены и перечитаны. В X/VK уточнён статус: приглашение к пилотному тестированию, а не подтверждённые испытания у клиентов."
     },
     {
       "id": "n-332ffb097de319de",
