@@ -125,6 +125,23 @@ jobs:
                   'docs/AUTO_EDITOR_INSTRUCTIONS.md',
                   'docs/RUBRIC_MADE_WITH_AI.md',
               })
+          # Reviewed Dzen native-draft migration: validate the exact feed and
+          # only the media paths actually derived from published approved input.
+          if 'scripts/build_dzen_rss.py' in changed:
+              from pathlib import Path
+              from scripts.build_dzen_rss import render_bundle
+              root = Path('.')
+              records = json.load(open('news.json', encoding='utf-8'))
+              xml, images = render_bundle(root, records)
+              assert (root / 'dzen-rss.xml').read_text(encoding='utf-8') == xml
+              for path, body in images.items():
+                  assert path.is_file() and path.read_bytes() == body, str(path)
+              exact.update({
+                  'scripts/build_dzen_rss.py', 'tests/test_dzen_rss.py',
+                  'data/dzen_rss_export.json', 'data/dzen_rss_exclusions.json',
+                  'dzen-rss.xml',
+              })
+              exact.update(str(p) for p in images)
           prefixes = ('entities/', 'assets/entity-icons/', 'briefs/')
           # Article HTML changes are restricted to the IDs already reviewed
           # in the public registry; their exact header-only diff is tested.
