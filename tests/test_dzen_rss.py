@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from xml.etree import ElementTree as ET
 
-from scripts.build_dzen_rss import CONTENT_NS, cdata, read_settings, render
+from scripts.build_dzen_rss import CONTENT_NS, cdata, read_settings, render, render_bundle
 
 UTC = dt.timezone.utc
 DZEN_LINK = "https://dzen.ru/a/auxfoJL-EAlB7Skz"
@@ -116,6 +116,57 @@ class DzenRssTests(unittest.TestCase):
         self.save_config()
         self.assertEqual(len(self.items(render(self.root, [self.row]))), 1)
         self.assertEqual(len(self.items(render(self.root, [self.row]))), 1)
+
+    def test_native_draft_jpeg_cover_inline_and_table_with_stable_guid(self):
+        import io
+        from PIL import Image
+        from scripts.site_rich_text import markdown_to_blocks
+        Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
+        path = self.root / "assets/editorial/inline" / SLUG / "frame.webp"
+        path.parent.mkdir(parents=True)
+        Image.new("RGBA", (500, 300), (255, 0, 0, 100)).save(path, "WEBP")
+        self.source["article_markdown"] = (
+            SOURCE + "\n\n![Кадр](illustrations/" + SLUG + "/frame.webp)"
+            + "\n\n| Модель | Результат |\n| --- | --- |\n| A | 42 |"
+        )
+        self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
+        self.approved_path.write_text(json.dumps(self.source), encoding="utf-8")
+        self.settings.update(mode="draft", cutover_at_utc=PUB)
+        self.save_config()
+        xml, images = render_bundle(self.root, [self.row])
+        item = self.items(xml)[0]
+        self.assertEqual([x.text for x in item.findall("category")],
+                         ["native-draft", "format-article"])
+        self.assertEqual(item.findtext("guid"), "https://iipike.ru/" + self.row["url"])
+        self.assertEqual(item.find("enclosure").get("type"), "image/jpeg")
+        self.assertEqual(len(images), 2)
+        for target, contents in images.items():
+            with Image.open(io.BytesIO(contents)) as image:
+                self.assertEqual(image.format, "JPEG")
+                self.assertGreaterEqual(image.width, 700)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(contents)
+        body = item.findtext("{" + CONTENT_NS + "}encoded")
+        self.assertIn("<b>OpenAI</b>", body)
+        self.assertIn('href="' + DZEN_LINK + '"', body)
+        self.assertIn("Модель: A · Результат: 42", body)
+        self.assertIn("<figcaption>Кадр</figcaption>", body)
+        self.assertNotIn(".webp\" ", body)
+        self.assertNotIn("<table", body)
+        self.assertNotIn('src="../../', body)
+        self.assertEqual(render(self.root, [self.row]), xml)
+        exclusion = self.root / "data/dzen_rss_exclusions.json"
+        exclusion.write_text(json.dumps({"schema_version": 1, "article_ids": [SLUG]}))
+        xml, images = render_bundle(self.root, [self.row])
+        self.assertEqual(self.items(xml), [])
+        self.assertEqual(images, {})
+
+    def test_draft_bad_media_does_not_block_site_generation(self):
+        self.settings.update(mode="draft", cutover_at_utc=PUB)
+        self.save_config()
+        xml, images = render_bundle(self.root, [self.row])
+        self.assertEqual(self.items(xml), [])
+        self.assertEqual(images, {})
 
     def test_cutover_cannot_be_active_without_timestamp(self):
         self.settings["mode"] = "active"
