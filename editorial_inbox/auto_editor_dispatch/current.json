@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-11-29T20:16:53.815755+00:00",
-  "valid_until": "2026-11-29T21:46:53.815755+00:00",
+  "prepared_at": "2026-11-29T20:31:55.451785+00:00",
+  "valid_until": "2026-11-29T22:01:55.451785+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -140,9 +140,9 @@
     "editorial_inbox/auto_copyedit_responses": "9b75f7b90fa2f3d35c6135276b2febee3d3332af"
   },
   "rules": {
-    "docs/AUTO_EDITOR_INSTRUCTIONS.md": "b2ffa5026a149c901dc22e039a99c59f5e539d30",
+    "docs/AUTO_EDITOR_INSTRUCTIONS.md": "553af9de7468091a0a988f387db592727351b359",
     "docs/AUTO_EDITOR_STAGE2.md": "974245625b6671c909dac07d3d259de7161628ab",
     "docs/AUTO_COPYEDITOR_FEEDBACK.md": "8f4f0c49a0997f0309cd29becf22bda6fc0889b0",
-    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "86b80c5c7de854ac40e50e32b71f39b829df5188"
+    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "c2528e46978337c5b08d21f40626551e20a1bcd2"
   }
 }
