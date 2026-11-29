@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor47-650-checkpoint-b1.json",
+  "request_sha256": "50c2d89730599390f8779ee7b3f4acf17a4d01b1a9ff7d47e9eee3c17629c457",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-699839fb3828135a",
+  "pool_sequence": 650,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-29T13:35:08.952011+00:00",
+  "note": "Первоисточник от 27.11.2026 https://malspark.com/blog/malicious-gguf-models-hugging-face/ : 26.11 проверены 3 273 389 публичных репозиториев, пять опасных GGUF-репозиториев, 2428 загрузок на 27.11; число заражений неизвестно. Два файла содержали троян Windows, побуждавший через ответы пользователя запустить вредонос; три содержали скрытые инструкции для агентов с доступом к инструментам. 28.11 все пять заблокированы по проверке https://onthewire.ai/article/open-source-security-project-malspark-says-five-gguf-models-on-hugging-face-were . Сканер автора https://github.com/Root0ne/gguf-radar . @huggingface подтверждён, аккаунт исследователя напрямую не подтверждён. Каталог Дзена 497 записей и сайт 511 записей: точного дубля не найдено; тематическая связь Bitdefender о скрытых инструкциях, dzen_id 6b000d8e270b29709ae3d8ed, https://dzen.ru/a/awANjicLKXCa49jt (прямое открытие недоступно, подтверждено каталогом). Комплект на утверждении."
+}
