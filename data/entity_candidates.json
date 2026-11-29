@@ -145,6 +145,18 @@
           "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
         }
       ]
+    },
+    {
+      "key": "malspark",
+      "name": "Malspark",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "hugging-face-malicious-gguf-models-20261127",
+          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ]
     }
   ],
   "products": [
@@ -366,6 +378,19 @@
         {
           "article_id": "ming-image-02-design-20261126",
           "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        }
+      ]
+    },
+    {
+      "key": "gguf-radar",
+      "name": "gguf-radar",
+      "company": "malspark",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "hugging-face-malicious-gguf-models-20261127",
+          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
         }
       ]
     }
