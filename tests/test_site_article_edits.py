@@ -23,6 +23,10 @@ class ArticleEditTests(unittest.TestCase):
                 src=ROOT/rel
                 if src.is_file():
                     dest=root/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dest)
+            # This fixture predates the real Dzen cutover; use isolated
+            # standby to test the historical article-edit integration.
+            (root/"data/dzen_rss_export.json").write_text(json.dumps({
+                "schema_version":1,"mode":"standby","cutover_at_utc":None,"max_items":40}))
             marker=ROOT/DIR/"applied"/(SID+".json")
             if marker.is_file():
                 target=root/DIR/"applied"/marker.name

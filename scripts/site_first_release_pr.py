@@ -43,6 +43,7 @@ MANUAL_REISSUE_RECEIPT = "data/site_retractions/receipts/retract-20261122-counte
 
 RETRY_BLOCKING_PATHS = (
     "news.json", "data/entity_registry.json",
+    "data/dzen_rss_export.json", "data/dzen_rss_exclusions.json", "scripts/build_dzen_rss.py",
     "scripts/site_first_release_pr.py", "scripts/site_publication_queue.py",
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
@@ -216,7 +217,7 @@ def proposed_changes():
     output = git("status", "--porcelain", "--untracked-files=all").stdout.splitlines()
     allowed = ("editorial_inbox/stories/", "editorial_inbox/covers/",
                "editorial_inbox/illustrations/",
-               "assets/editorial/", "assets/vk/", "content/approved/", "articles/",
+               "assets/editorial/", "assets/vk/", "assets/dzen/", "content/approved/", "articles/",
                "rubrics/", "topics/", "entities/")
     exact = {"news.json", "feed.xml", "dzen-rss.xml", "vk-rss.xml", "sitemap.xml", "index.html",
              "data/entity_registry.json"}
@@ -322,6 +323,13 @@ def auto_publish_site(story_id, base_sha, source_paths):
     # Allow regeneration but never require an unrelated site release to
     # change an otherwise valid Dzen export.
     optional_files = {"dzen-rss.xml", "vk-rss.xml", f"assets/vk/{story_id}.jpg"}
+    # JPEG derivatives are allowed only for the newly approved cover and
+    # exact compiler-approved inline illustration names.
+    optional_files.add(f"assets/dzen/{story_id}/cover.jpg")
+    optional_files.update(
+        f"assets/dzen/{story_id}/inline-{Path(public).name}.jpg"
+        for _, public in inline_pairs
+    )
     unexpected = changed - expected_files - optional_files - rubric_files - topic_files
     # Continuations must be exact generator outputs for compiler-approved listings.
     from scripts.site_rubrics import _LISTING_FILENAME
