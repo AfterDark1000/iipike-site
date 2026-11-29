@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e2e9fbf49ed19a68f51b7e773e3b2098bd0eff25",
-  "source_blob_sha": "9b1b8648dc13ea68f9630168997008d6508f8bdc",
-  "snapshot_date": "2026-11-28",
+  "source_commit": "ca8a63d0b6e6797d7d58e568b9b925b459acdaf6",
+  "source_blob_sha": "3f7aaa333284cecc33e9b4e9585c3c7a31db7e3a",
+  "snapshot_date": "2026-11-29",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b09e64586374908c7e31150",
+      "title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
+      "dzen_url": "https://dzen.ru/a/awnmRYY3SQjH4xFQ",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Пока вы ждёте ответа ChatGPT, другой искусственный интеллект уже может разбираться, почему тот так долго думает. 19 ноября OpenAI рассказала о своей внутренней системе Performance Factory, в которой ИИ-агенты на базе Codex занимаются поиском и устранением проблем с производительностью. За три с небольшим месяца система провела более 1700 расследований и установила причины свыше 600 проблем. Как только система монитор",
+      "published_at_utc": "2026-11-29T08:02:38+00:00"
+    },
+    {
+      "dzen_id": "6b09e5d01388550080801771",
+      "title": "Китайская MiniMax попалась на хранении секретных данных, которые обещала не сохранять",
+      "dzen_url": "https://dzen.ru/a/awnl0BOIVQCAgBdx",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Секретная ссылка, которую исследователи отправили нейросети MiniMax, спустя несколько недель обнаружилась в корпоративном мессенджере Feishu. Её открывали с устройств в Пекине и Шанхае. 26 ноября руководитель исследовательского подразделения компании Dragos Эйч Ди Мур рассказал Reuters, что именно китайская MiniMax фигурировала в недавнем расследовании утечек данных пользователей нейросетей. По результатам этого расс",
+      "published_at_utc": "2026-11-29T07:01:41+00:00"
+    },
+    {
+      "dzen_id": "6b09e5985afe6d0c9820f6b1",
+      "title": "Meta приняла собственный ИИ за хакера, а тот помог подать на неё в суд на 75 тысяч долларов",
+      "dzen_url": "https://dzen.ru/a/awnlmFr-bQyYIPax",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американскому предпринимателю понадобилась помощь сенатора, чтобы разобраться с последствиями работы нейросети. Джо Томас из Южной Каролины занимается изготовлением столешниц из эпоксидной смолы. Уже несколько месяцев он использует ИИ-агента Muse от Meta, которого назвал Baby Mia в честь своей внучки. Нейросеть занимается перепиской, рекламой, создаёт и публикует видеоролики в Facebook. Когда Томас предоставил агенту",
+      "published_at_utc": "2026-11-29T06:02:05+00:00"
+    },
+    {
+      "dzen_id": "6b09e538fbf7b928316a0aa3",
+      "title": "Два юриста Минюста США рискуют карьерой из-за нейросетей",
+      "dzen_url": "https://dzen.ru/a/awnlOPv3uSgxagqj",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Один из сотрудников американского Минюста загрузил в общедоступную нейросеть даже медицинские данные своих коллег. 17 ноября Управление профессиональной ответственности Министерства юстиции США опубликовало результаты двух внутренних расследований, связанных с использованием искусственного интеллекта. Помощник федерального прокурора представил суду документ с выдуманными цитатами и искажённым содержанием судебных реш",
+      "published_at_utc": "2026-11-29T05:01:06+00:00"
+    },
+    {
+      "dzen_id": "6b09e5063ffc4c0c791ed02b",
+      "title": "В США прокуроры начали ловить адвокатов на использовании ChatGPT",
+      "dzen_url": "https://dzen.ru/a/awnlBj_8TAx5HtAr",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американский судья пригрозил адвокатам запретом на юридическую практику в округе после серии ходатайств, написанных с помощью нейросети. 17 ноября издание 404 Media рассказало, как федеральные прокуроры в Техасе взяли на вооружение Pangram, сервис для распознавания текстов, созданных искусственным интеллектом. Адвокаты добивались освобождения своего клиента из-под стражи до вынесения приговора. Прокуратура прогнала и",
+      "published_at_utc": "2026-11-29T04:02:33+00:00"
+    },
+    {
+      "dzen_id": "6b09e4a45012800e34a99d35",
+      "title": "Создатель The Sims превратит ваши воспоминания в игру с ИИ",
+      "dzen_url": "https://dzen.ru/a/awnkpFASgA40qZ01",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Уилл Райт уже придумал необычный сюжет для своей новой игры: его бабушка выходит на теннисный корт против Серены Уильямс. 18 ноября создатель The Sims, SimCity и Spore рассказал о разработке MyMems, мобильной игры, в которой искусственный интеллект создаёт виртуальный мир на основе воспоминаний самого игрока. Расскажите смартфону историю из своего детства, и она превратится в часть игровой карты. Знакомые, родственни",
+      "published_at_utc": "2026-11-29T03:02:51+00:00"
+    },
     {
       "dzen_id": "6b09e47029cb6b4e304c4f17",
       "title": "ИИ-гиганты США проигнорировали климатическое соглашение ООН",
