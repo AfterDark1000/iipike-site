@@ -2,11 +2,11 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 17 · **Заблокированы:** 0 · **Опубликованы через site-first:** 294
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 16 · **Заблокированы:** 0 · **Опубликованы через site-first:** 295
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.11.2026 22:30 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **30.11.2026 00:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
@@ -27,7 +27,6 @@
 | [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ideogram-4-6-image-editing-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Касперский поставит охранника между сотрудниками и нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kaspersky-ai-firewall-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Microsoft превращает документы Word и PDF в полноценные видеоролики](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-copilot-clipchamp-document-video-20261117.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Китайский ИИ для дизайна обошёл FLUX и Qwen](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ming-image-02-design-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил ИИ находить ошибки, мешающие незрячим](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-ai-accessibility-testing-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер показал трёх разных роботов с одним мозгом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-greenvla-2-robot-family-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-6-5-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
@@ -40,6 +39,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Китайский ИИ для дизайна обошёл FLUX и Qwen](https://iipike.ru/articles/ming-image-02-design-20261126/) | 30.11.2026 00:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ming-image-02-design-20261126.webp) |
 | [Нейросети экономят фармацевтам годы исследований](https://iipike.ru/articles/ai-pharma-drug-discovery-20261120/) | 29.11.2026 22:30 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-pharma-drug-discovery-20261120.webp) |
 | [John Deere купила нейросеть, которая пересчитает все яблоки в саду](https://iipike.ru/articles/john-deere-orchard-ai-acquisition-20261119/) | 29.11.2026 21:30 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/john-deere-orchard-ai-acquisition-20261119.webp) |
 | [Ubisoft научит игровых персонажей помнить вас](https://iipike.ru/articles/ubisoft-motherbrain-npc-memory-20261119/) | 29.11.2026 08:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ubisoft-motherbrain-npc-memory-20261119.webp) |
