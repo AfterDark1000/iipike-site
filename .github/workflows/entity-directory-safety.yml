@@ -18,6 +18,7 @@ on:
       - 'scripts/upgrade_article_navigation.py'
       - 'tests/test_entity_backfill.py'
       - 'assets/entity-search.js'
+      - 'tests/entity-search.test.cjs'
       - 'scripts/build_sitemap.py'
       - 'scripts/publish_approved_article.py'
       - 'tests/test_site_entities.py'
@@ -50,6 +51,7 @@ jobs:
           python3 scripts/build_rubrics.py --check
           python3 scripts/build_home_published.py --check
           python3 -m unittest discover -s tests -p 'test_*.py' -q
+          node --test tests/entity-search.test.cjs
       - name: Restrict production changes to reviewed taxonomy and navigation
         run: |
           git fetch origin main --unshallow || git fetch origin main
@@ -69,7 +71,7 @@ jobs:
                    '.github/workflows/site-first-inbox-safety.yml',
                    'scripts/backfill_article_entities.py',
                    'scripts/upgrade_article_navigation.py',
-                   'tests/test_entity_backfill.py', 'assets/entity-search.js',
+                   'tests/test_entity_backfill.py', 'assets/entity-search.js', 'tests/entity-search.test.cjs',
                    'scripts/build_sitemap.py', 'scripts/publish_approved_article.py',
                    'tests/test_site_entities.py', 'tests/test_article_entity_tags.py',
                    'tests/test_approved_publisher.py',
