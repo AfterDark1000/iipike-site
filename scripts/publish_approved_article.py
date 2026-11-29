@@ -30,7 +30,7 @@ from scripts.site_entities import (render_article_entity_nav, load_registry,
                                    validate_editor_entities, append_editor_entities,
                                    validate_public_registry, render_all_entities,
                                    entity_urls)
-from scripts.build_dzen_rss import render as render_dzen_rss
+from scripts.build_dzen_rss import render_bundle as render_dzen_rss_bundle
 from scripts.site_topics import (validate_topics, infer_topics, render_topic_links,
                                  render_all_topics, active_topics)
 BASE = "https://iipike.ru"
@@ -527,12 +527,14 @@ def publish(root, slug, apply=False):
         validate_public_registry(next_registry, updated)
     catalog = catalog_entries(root) if data.get("dzen_id") or data.get("related_dzen_ids") else {}
     dossier_ids = load_ids(root)
+    dzen_xml, dzen_images = render_dzen_rss_bundle(root, updated, staged=data)
     outputs = {
+        **dzen_images,
         dest: render_article(data, updated, catalog, registry=next_registry, dossier_ids=dossier_ids),
         entries_path: json.dumps(updated, ensure_ascii=False, indent=2) + "\n",
         **render_catalog_pages(updated, root),
         root / "feed.xml": render_feed(updated, (root / "feed.xml").read_text(encoding="utf-8")),
-        root / "dzen-rss.xml": render_dzen_rss(root, updated, staged=data),
+        root / "dzen-rss.xml": dzen_xml,
         root / "sitemap.xml": render_sitemap(updated, root=root),
         root / "index.html": update_home((root / "index.html").read_text(encoding="utf-8"), updated, root=root),
     }
@@ -558,7 +560,11 @@ def publish(root, slug, apply=False):
     if apply:
         for path, contents in outputs.items():
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(contents, encoding="utf-8")
+            if isinstance(contents, bytes):
+                if not path.is_file() or path.read_bytes() != contents:
+                    path.write_bytes(contents)
+            else:
+                path.write_text(contents, encoding="utf-8")
         print(f"Generated approved article and indexes: {BASE}/articles/{slug}/")
     else:
         print(f"DRY RUN only: {slug}; {len(outputs)} files would change, nothing written")
