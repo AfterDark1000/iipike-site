@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_indie_visual_cinema_20261129",
+    "title": "Как энтузиасты создают графику и кино с ИИ",
+    "primary_sequence": 680,
+    "note": "Моделирование в Blender, фильм ужасов из программного кода и короткометражка с Claude Code. Проверить оригиналы и заявленные сроки; сравнить с ai-four-visual-experiments-20261115. До отдельного согласия не открывать редактору.",
+    "state": "collecting",
+    "members": [
+      {
+        "sequence": 680,
+        "pool_id": "n-0fc8911020569e9c"
+      },
+      {
+        "sequence": 682,
+        "pool_id": "n-32df1575c07bafca"
+      },
+      {
+        "sequence": 684,
+        "pool_id": "n-611c1f7cf1fbdcbc"
+      }
+    ]
+  }
+}
