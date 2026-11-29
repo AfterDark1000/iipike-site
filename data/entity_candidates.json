@@ -109,6 +109,18 @@
           "source_url": "https://www.verticalslice.news/ubisofts-internal-pitching-process-is-becoming-increasingly-ai-pilled/"
         }
       ]
+    },
+    {
+      "key": "kaspersky",
+      "name": "Лаборатория Касперского",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "kaspersky-ai-firewall-20261127",
+          "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
+        }
+      ]
     }
   ],
   "products": [
@@ -291,6 +303,19 @@
         {
           "article_id": "sber-greenvla-2-robot-family-20261126",
           "source_url": "https://sberbusiness.live/news/sber-predstavil-novoe-semeistvo-ii-robotov"
+        }
+      ]
+    },
+    {
+      "key": "kaspersky-ai-firewall",
+      "name": "Kaspersky AI Firewall",
+      "company": "kaspersky",
+      "status": "candidate",
+      "first_seen": "2026-11-29",
+      "evidence": [
+        {
+          "article_id": "kaspersky-ai-firewall-20261127",
+          "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
         }
       ]
     }
