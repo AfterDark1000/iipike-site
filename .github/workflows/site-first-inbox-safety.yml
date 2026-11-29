@@ -41,6 +41,8 @@ on:
       - 'scripts/build_dzen_rss.py'
       - 'tests/test_dzen_rss.py'
       - 'data/dzen_rss_export.json'
+      - 'data/dzen_rss_exclusions.json'
+      - 'assets/dzen/**'
       - 'dzen-rss.xml'
       - '.github/workflows/site-first-scheduled-release.yml'
       - 'tests/test_site_publication_queue.py'
@@ -181,7 +183,15 @@ jobs:
           encoded = '{http://purl.org/rss/1.0/modules/content/}encoded'
           item = next(x for x in dzen.findall('./channel/item')
                       if x.findtext('guid', '').endswith('/articles/'+slug+'/'))
-          assert 'Технический <strong>полный абзац</strong>' in item.findtext(encoded)
+          assert 'Технический <b>полный абзац</b>' in item.findtext(encoded)
+          assert {x.text for x in item.findall('category')} >= {'native-draft', 'format-article'}
+          from PIL import Image
+          for image in (root/'assets/dzen'/slug).glob('*.jpg'):
+              with Image.open(image) as pic:
+                  assert pic.format == 'JPEG' and pic.width >= 700
+          assert (root/'assets/dzen'/slug/'cover.jpg').is_file()
+          assert (root/'assets/dzen'/slug/'inline-first.webp.jpg').is_file()
+          assert (root/'assets/dzen'/slug/'inline-second.webp.jpg').is_file()
           assert item.findtext('pubDate')
           print('PASS: Dzen full-text RSS exported atomically with site publication')
           print('PASS: site-first HTML, RSS, rubrics and Sitemap compiled without any external publication')
