@@ -235,7 +235,13 @@ def render_bundle(root, records, *, staged=None, settings=None):
                     continue
             except (ValueError, AttributeError):
                 continue
-        result = approved_dzen_source(root, row, staged=staged)
+        try:
+            result = approved_dzen_source(root, row, staged=staged)
+        except (OSError, ValueError) as error:
+            if not draft:
+                raise
+            print("::warning::DZEN_RSS_ITEM_SKIPPED " + str(sid) + ": " + str(error), file=sys.stderr)
+            continue
         if result is None:
             continue
         when, data, blocks, cover_path = result
@@ -255,11 +261,15 @@ def render_bundle(root, records, *, staged=None, settings=None):
         if draft:
             # Derivatives are staged together with the feed and article.
             relative = "assets/dzen/" + sid + "/cover.jpg"
-            target, contents = jpeg_copy(root, cover_path, relative)
-            item_images = {target: contents}
+            try:
+                target, contents = jpeg_copy(root, cover_path, relative)
+                item_images = {target: contents}
+                body = draft_html(root, sid, blocks, item_images)
+            except (OSError, ValueError) as error:
+                print("::warning::DZEN_RSS_ITEM_SKIPPED " + sid + ": " + str(error), file=sys.stderr)
+                continue
             cover = BASE + "/" + relative
             length, mime = len(contents), "image/jpeg"
-            body = draft_html(root, sid, blocks, item_images)
             images.update(item_images)
             categories = "<category>native-draft</category><category>format-article</category>"
         else:
