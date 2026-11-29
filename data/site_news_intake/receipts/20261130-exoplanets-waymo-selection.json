@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "request": "20261130-exoplanets-waymo-selection.json",
+  "request_sha256": "df0fb77f5a8e05d9b90af66e7b66419dbb5447389a8959ec048b124cbbadc458",
+  "status": "imported",
+  "added": [
+    {
+      "sequence": 706,
+      "id": "n-6981706c4e635ee9",
+      "title": "Поиск экзопланет с Codex и Astra"
+    },
+    {
+      "sequence": 707,
+      "id": "n-16fa12906bdf3f35",
+      "title": "Waymo отзывает роботакси из-за выездов на закрытые полосы автомагистралей"
+    }
+  ],
+  "duplicates": [],
+  "error": null
+}
