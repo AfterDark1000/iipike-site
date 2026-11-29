@@ -304,5 +304,55 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(pool, original)
 
 
+
+    def test_reject_duplicate_request(self):
+        import json
+        from scripts import briefs_claim
+        pool, routes = fixture()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pool, item = claim_short(pool, routes=routes, root=root, now=NOW)
+            original = pool["items"][3]
+            route_doc = {"schema_version": 1, "approved_date": "2026-11-19",
+                         "source": "test", "source_pool_sha": "test", "note": "test",
+                         "items": list(routes.values())}
+            for path, obj in ((briefs_claim.POOL, pool),
+                              (Path("data/editorial_routing.json"), route_doc)):
+                dest = root / path
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(json.dumps(obj), encoding="utf-8")
+            req = root / briefs_claim.REQUESTS / "reject-short-001.json"
+            req.parent.mkdir(parents=True)
+            body = {"schema_version": 1, "action": "reject_duplicate",
+                    "worker": "hpii-short-editor", "pool_id": item["id"],
+                    "pool_sequence": item["sequence"], "claimed_at": NOW,
+                    "duplicate_of": original["id"], "duplicate_sequence": original["sequence"],
+                    "human_authorized": True}
+            req.write_text(json.dumps({**body, "human_authorized": False}))
+            with self.assertRaisesRegex(ValueError, "human authorization"):
+                briefs_claim.read_request(req)
+            req.write_text(json.dumps(body))
+            for wrong in ({"duplicate_of": item["id"], "duplicate_sequence": item["sequence"]},
+                          {"duplicate_sequence": 99}, {"claimed_at": "2026-11-20T05:00:00+00:00"}):
+                with self.assertRaises(ValueError):
+                    briefs_claim.return_to_long(pool, route_doc, {"items": []},
+                                                {"items": []}, {**body, **wrong}, now=NOW)
+            with self.assertRaisesRegex(ValueError, "Approved"):
+                briefs_claim.return_to_long(pool, route_doc, {"items": []},
+                                            {"items": [{"pool_id": item["id"]}]}, body, now=NOW)
+            receipt = briefs_claim.consume(root, now=NOW)[req.name]
+            self.assertEqual(receipt["status"], "closed_duplicate")
+            self.assertEqual(receipt["duplicate_of"], original["id"])
+            saved = json.loads((root / briefs_claim.POOL).read_text())
+            self.assertEqual(saved["items"][0]["status"], "rejected")
+            self.assertEqual(saved["items"][0]["closed_at"], NOW)
+            self.assertEqual(saved["items"][1:], pool["items"][1:])
+            after_routes = json.loads((root / "data/editorial_routing.json").read_text())
+            self.assertEqual(after_routes["items"][0]["lane"], "hold")
+            self.assertEqual(after_routes["items"][0]["decision"], "reject_after_verification")
+            self.assertEqual(after_routes["items"][1:], route_doc["items"][1:])
+            self.assertEqual(briefs_claim.consume(root, now=NOW), {})
+
+
 if __name__ == "__main__":
     unittest.main()
