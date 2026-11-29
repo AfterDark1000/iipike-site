@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261129-1347-chat.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-6150fcc960b8d04e",
+      "pool_sequence": 642,
+      "title": "В Гонконге хотят создать институт наблюдения за самостоятельной экономической деятельностью ИИ",
+      "source_url": "https://www.asiaresearchnews.com/content/four-universities-co-host-international-workshop-technologies-ai-governance-lingnan",
+      "claimed_at": "2026-11-29T08:47:52+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-8ab31f8c5f1b96bb",
+      "pool_sequence": 644,
+      "title": "Кирилл Дмитриев предложил использовать нейросети для подготовки международных соглашений",
+      "source_url": "https://zn.ua/POLITICS/mirnye-sohlashenija-s-pomoshchju-nejrosetej-dmitriev-rasskazal-kak-hotovitsja-k-perehovoram.html",
+      "claimed_at": "2026-11-29T08:47:52+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-ec47de7eaabf43de",
+      "pool_sequence": 649,
+      "title": "Российские исследовательские центры ИИ зарегистрировали около 30 программных разработок",
+      "source_url": "https://www.interfax.ru/amp/1132010",
+      "claimed_at": "2026-11-29T08:47:52+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-49a0b0da24d2d359",
+      "pool_sequence": 654,
+      "title": "OpenAI разрабатывает Athena, чтобы ИИ-агенты меньше ошибались в работе с корпоративными данными",
+      "source_url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork",
+      "claimed_at": "2026-11-29T08:47:52+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-aa1371a3feb20925",
+      "pool_sequence": 659,
+      "title": "Китайская Moonshot AI предложила учёным до $20 тысяч на использование Kimi",
+      "source_url": "https://www.kimi.ai/news/kimi-for-science-program",
+      "claimed_at": "2026-11-29T08:47:52+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
