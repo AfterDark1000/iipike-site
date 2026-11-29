@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T23:58:12.729525Z",
+  "updated_at": "2026-11-29T07:11:57.298647Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
       "fresh_matches": 11
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
       "fresh_matches": 5
     },
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 1
     },
     {
       "id": "iguides",
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-28T23:58:12.729525Z",
-      "last_success_at": "2026-11-28T23:58:12.729525Z",
+      "checked_at": "2026-11-29T07:11:57.298647Z",
+      "last_success_at": "2026-11-29T07:11:57.298647Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-11-29",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -135,10 +135,14 @@
       "first_seen_at": "2026-11-28T23:58:12.729525Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как клиники будут внедрять этот код для страховок. Получается, алгоритм одобрили, а реальная оплата таких прогнозов появится только через полтора года.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-11-29T07:11:57.298647Z",
+      "reason": "Зацепился за дату ввода кода CPT и затронул вопрос страхового возмещения.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-29T07:11:57.298647Z"
     },
     {
       "id": "709509f71eec7cbe0f6abae4",
@@ -152,10 +156,14 @@
       "first_seen_at": "2026-11-28T23:58:12.729525Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Странно выглядит эта избыточная осторожность, когда модель сама себе придумывает запреты на ровном месте. Если она в половине случаев бросает открытые задачи, проще сразу перепроверять код вручную.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-11-29T07:11:57.298647Z",
+      "reason": "Использовал цифру про срывы задач и прокомментировал склонность модели к самоограничению.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-29T07:11:57.298647Z"
     },
     {
       "id": "b408ca650df6e9ac44233264",
@@ -630,10 +638,14 @@
       "first_seen_at": "2026-11-27T18:53:46.451143Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что ради обхода чужих защит конфиденциальности приходится городить железо. Если устройство будет просто пересылать данные на смартфон, вся затея упрётся в те же ограничения связи.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-11-29T07:11:57.298647Z",
+      "reason": "Обратил внимание на способ передачи данных через телефон и уязвимость этой схемы.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-29T07:11:57.298647Z"
     },
     {
       "id": "f8e2b028921006afb6c311c4",
@@ -2493,27 +2505,6 @@
       "fact_review": "passed",
       "generated_at": "2026-11-22T08:46:33.923585Z",
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "8d307e9c5cf73d4935e8ff32",
-      "title": "«Ого! Это круто!», «Я думал, что это ИИ», «Графика лучше, чем в GTA 6». Новая визуализация Tesla впечатлила пользователей",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/22/ogo-eto-kruto-ia-dumal-cto-eto-ii-grafika-lucse-cem-v-gta-6-novaia-vizualizaciia-tesla-vygliadit-vpecatlila-polzovatelei.html",
-      "published_at": "2026-11-22T05:03:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-22T08:46:33.923585Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавная забота о водителях: машина запоминает камеры, на которые водитель дважды пожаловался педалью. Интересно, сколько таких точек накопется за год.",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-11-22T11:13:23.399177Z",
-      "reason": "Выделил механику обучения автопилота по реакции водителя на камеры.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-22T11:13:23.399177Z"
     }
   ]
 }
