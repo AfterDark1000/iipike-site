@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 2 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 290
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 291
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.11.2026 00:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **29.11.2026 07:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [OpenAI поручила нейросетям чинить тормоза ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-performance-factory-codex-20261119.json) | 🌙 Ночная пауза | **Не ранее 29.11.2026 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-performance-factory-codex-20261119.webp) |
-| **2** | [Ubisoft научит игровых персонажей помнить вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-motherbrain-npc-memory-20261119.json) | 🌙 Ночная пауза | **Не ранее 29.11.2026 08:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ubisoft-motherbrain-npc-memory-20261119.webp) |
+| **1** | [Ubisoft научит игровых персонажей помнить вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-motherbrain-npc-memory-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 29.11.2026 08:07 (Усть-Катав)**; пауза до 29.11.2026 08:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ubisoft-motherbrain-npc-memory-20261119.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -39,6 +38,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [OpenAI поручила нейросетям чинить тормоза ChatGPT](https://iipike.ru/articles/openai-performance-factory-codex-20261119/) | 29.11.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-performance-factory-codex-20261119.webp) |
 | [SethBling трижды обыграл ИИ в Minecraft, но уступил Astra в общем зачёте](https://iipike.ru/articles/legendu-minecraft-otpravili-sorevnovatsya-s-ii-ag-4026a4cf1fa73bf7/) | 29.11.2026 00:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/legendu-minecraft-otpravili-sorevnovatsya-s-ii-ag-4026a4cf1fa73bf7.webp) |
 | [Онколог 15 лет шёл к своим выводам, а нейросеть выдала ему те же идеи](https://iipike.ru/articles/ai2-theorizer-scientific-hypotheses-20261119/) | 28.11.2026 23:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai2-theorizer-scientific-hypotheses-20261119.webp) |
 | [Microsoft выпустила нейросеть, которая не умеет болтать](https://iipike.ru/articles/microsoft-decision-1-1-20261117/) | 28.11.2026 21:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-decision-1-1-20261117.webp) |
