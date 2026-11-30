@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 8 · **Готовы:** 0 · **Ждут интервал:** 8 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 297
+**В очереди:** 10 · **Готовы:** 0 · **Ждут интервал:** 10 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 9 · **Заблокированы:** 0 · **Опубликованы через site-first:** 297
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -20,12 +20,14 @@
 | **6** | [Касперский поставит охранника между сотрудниками и нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kaspersky-ai-firewall-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 17:22 (Усть-Катав)**; пауза до 30.11.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/kaspersky-ai-firewall-20261127.webp) |
 | **7** | [18-летний студент собрал 53000 нерешённых математических задач и позвал на помощь нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/left-to-solve-ai-math-problems-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 18:22 (Усть-Катав)**; пауза до 30.11.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/left-to-solve-ai-math-problems-20261126.webp) |
 | **8** | [Microsoft превращает документы Word и PDF в полноценные видеоролики](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-copilot-clipchamp-document-video-20261117.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 19:22 (Усть-Катав)**; пауза до 30.11.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-copilot-clipchamp-document-video-20261117.webp) |
+| **9** | [OpenAI обвинила Apple в краже секретов своего будущего гаджета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-apple-trade-secrets-countersuit-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 20:22 (Усть-Катав)**; пауза до 30.11.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-apple-trade-secrets-countersuit-20261127.webp) |
+| **10** | [YouTube лишил монетизации блогера, которому нейросеть помогает говорить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/youtube-als-ai-voice-monetization-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 21:22 (Усть-Катав)**; пауза до 30.11.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/youtube-als-ai-voice-monetization-20261127.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
 | Материал | Состояние | Причина | Обложка |
 |---|---|---|---|
-| [OpenAI обвинила Apple в краже секретов своего будущего гаджета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-apple-trade-secrets-countersuit-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
+| [Размер имеет значение? Российские учёные проверили это на нейросетях](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/airi-zerohero-small-ai-agents-20261128.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил ИИ находить ошибки, мешающие незрячим](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-ai-accessibility-testing-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер показал трёх разных роботов с одним мозгом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-greenvla-2-robot-family-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-6-5-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
@@ -34,7 +36,6 @@
 | [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-generative-ai-pitch-pressure-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Нейросети добрались до британских судов. Юристы ссылаются на выдуманные законы, а полиция генерирует показания](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-courts-ai-fabricated-evidence-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [США сбивают темп китайской ИИ-гонки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-china-ai-chip-distillation-curbs-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [YouTube лишил монетизации блогера, которому нейросеть помогает говорить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/youtube-als-ai-voice-monetization-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
