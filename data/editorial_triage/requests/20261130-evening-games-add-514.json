@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_created_worlds_2_20261129",
+    "title": "Игры, которые сделали с помощью ИИ — выпуск №2",
+    "primary_sequence": 664,
+    "note": "Гонки на Sharp PC-E500, интерактивный сад Godot и America Inc. Перед выпуском проверить оригинальные демонстрации, участие ИИ, доступность и отсутствие повторов с первой подборкой. №514: игрок работает на нейросеть, авторское обсуждение https://news.ycombinator.com/item?id=50599762. До открытия проверить все демо.",
+    "state": "collecting",
+    "members": [
+      {
+        "sequence": 514,
+        "pool_id": "n-92e4f5865f0df2f9"
+      },
+      {
+        "sequence": 664,
+        "pool_id": "n-a071a97020bbe7c1"
+      },
+      {
+        "sequence": 677,
+        "pool_id": "n-2fe6c0e365fd48ac"
+      },
+      {
+        "sequence": 683,
+        "pool_id": "n-95300310ac6f2924"
+      }
+    ]
+  }
+}
