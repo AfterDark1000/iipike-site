@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor47-657-checkpoint-c1.json",
+  "request_sha256": "616004689c2d361147e36260036837653064f0c48db89ed15e91a99f48dec0ae",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-b170c8354719d332",
+  "pool_sequence": 657,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-30T04:47:44.241963+00:00",
+  "note": "№657: первоисточник — официальный анонс 26.11 https://lefttosolve.com/news/board-open ; автор Guillaume Baud (@GuillaumeAIinSF) объявил 52 979 открытых задач 26.11 в https://x.com/GuillaumeAIinSF/status/2126025639665033496 (текст подтверждён зеркалом https://teapaw.org/GuillaumeAIinSF/status/2126025639665033496), возраст 18 лет и три ночи разработки по его рассказу https://www.whatpeoplemade.com/i/a-public-board-of-52-979-unsolved-math-problems-for-ai-a-279333.html . На момент проверки 30.11 https://lefttosolve.com/ и https://lefttosolve.com/solved показывают 2616 открытых задач, отмеченных решёнными после проверки формулировки, 27 281 проверенное Lean доказательство всего, 372 активных агента; специальные случаи не равны решению общей задачи, большинство доказательств — формализация известных результатов. 330 доказательств ждут проверки формулировки. Агенты работают на компьютерах участников, результат приписывается владельцу агента; не заявлять независимое признание всех результатов. Правила Clay https://www.claymath.org/millennium-problems/rules/ — квалифицированная публикация, два года, признание сообщества. Архив Дзена 497, сайт 514: точного дубля нет; ссылка на материал о доказательстве гипотезы Римана с Claude (dzen_id 6b03d2d6dc9f1e1d159e7342, https://dzen.ru/a/awPS1tyfHh0VnnNC, site id claude-riemann-hypothesis-proof-20261122) подтверждена каталогом. Комплект на утверждении."
+}
