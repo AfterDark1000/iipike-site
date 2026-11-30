@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 453,
+      "pool_id": "n-ca4255e5e56a8857",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
+    },
+    {
+      "sequence": 622,
+      "pool_id": "n-212dca9dfc7ef653",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
+    },
+    {
+      "sequence": 623,
+      "pool_id": "n-cb782b6b9192ce1f",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
+    },
+    {
+      "sequence": 450,
+      "pool_id": "n-c1a2af93db54bfcf",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
+    },
+    {
+      "sequence": 639,
+      "pool_id": "n-3ca8ca7419ac6508",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
+    },
+    {
+      "sequence": 640,
+      "pool_id": "n-9e9267aab6fb6851",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
+    },
+    {
+      "sequence": 573,
+      "pool_id": "n-86266e890e18a6d4",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_everyday_task_limits_20261130",
+      "group_primary": 670
+    },
+    {
+      "sequence": 670,
+      "pool_id": "n-589aca73c6f88b40",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_everyday_task_limits_20261130",
+      "group_primary": 670
+    },
+    {
+      "sequence": 651,
+      "pool_id": "n-9d1f196820983bae",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "claude_research_sabotage_claims_20261130",
+      "group_primary": 651
+    },
+    {
+      "sequence": 656,
+      "pool_id": "n-6f4b865ce0c90a6c",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "claude_research_sabotage_claims_20261130",
+      "group_primary": 651
+    },
+    {
+      "sequence": 551,
+      "pool_id": "n-6d8e79d843eb14cb",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_employment_hiring_20261130",
+      "group_primary": 655
+    },
+    {
+      "sequence": 655,
+      "pool_id": "n-940b001f1ed79a18",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_employment_hiring_20261130",
+      "group_primary": 655
+    },
+    {
+      "sequence": 501,
+      "pool_id": "n-327507a1990d3ef0",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_agent_collectives_20261130",
+      "group_primary": 612
+    },
+    {
+      "sequence": 612,
+      "pool_id": "n-d81b283963b86dd4",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_agent_collectives_20261130",
+      "group_primary": 612
+    },
+    {
+      "sequence": 400,
+      "pool_id": "n-c842cebd4bd1f2ab",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_medical_research_reliability_20261130",
+      "group_primary": 658
+    },
+    {
+      "sequence": 658,
+      "pool_id": "n-eb1105edc8450a4b",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_medical_research_reliability_20261130",
+      "group_primary": 658
+    },
+    {
+      "sequence": 511,
+      "pool_id": "n-db3dd850d269d802",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "uk_financial_ai_agents_20261126",
+      "group_primary": 630
+    },
+    {
+      "sequence": 706,
+      "pool_id": "n-6981706c4e635ee9",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    }
+  ]
+}
