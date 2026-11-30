@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor50-210-approve-20261130.json",
+  "request_sha256": "ea04a3774b3eee2a402dd2f837a838de2a3c2d59e42959595e2acde1ee4beb34",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-ec4495fd1e81c0db",
+  "pool_sequence": 210,
+  "pool_status": "approved",
+  "claimed_at": "2026-11-30T16:27:20.439786+00:00",
+  "note": "30.11: главред утвердил исходный текст с новым заголовком и подтверждённой перелинковкой. Статья, Threads, X сохранены и перечитаны. Все четыре сюжета 210/216/484/724 вошли в материал.",
+  "merged_members": [
+    {
+      "pool_id": "n-5c4bc6a893df28fb",
+      "pool_sequence": 216,
+      "article_id": "ai-four-digital-housekeeping-20261130"
+    },
+    {
+      "pool_id": "n-a57bc798cc95bee6",
+      "pool_sequence": 484,
+      "article_id": "ai-four-digital-housekeeping-20261130"
+    },
+    {
+      "pool_id": "n-79281eb29c9b16ff",
+      "pool_sequence": 724,
+      "article_id": "ai-four-digital-housekeeping-20261130"
+    }
+  ]
+}
