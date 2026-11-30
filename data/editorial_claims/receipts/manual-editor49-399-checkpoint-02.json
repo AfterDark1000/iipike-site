@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor49-399-checkpoint-02.json",
+  "request_sha256": "92e519903640c97ec38d272979c28710cdddd205c10f854d22398e9d484c818b",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-365717b4bf299dbd",
+  "pool_sequence": 399,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-30T15:16:49.720115+00:00",
+  "note": "30.11: проверены Stanford HAI 20.11, SAIL 16.10, arXiv:2610.21266 от 15.10, таблица 11 (76,9% QA), 280 пациентов, 60 тыс. камера-часов, 84,8% распознавания. Ретроспективное исследование; раннее выявление не доказано. Дублей нет; прямой содержательной перелинковки не найдено. @StanfordHAI подтверждён. Комплект на утверждении."
+}
