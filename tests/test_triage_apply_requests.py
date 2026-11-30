@@ -160,6 +160,48 @@ class TriageRequestTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 t.validate_owner_close(dict(req, approval="inferred"))
 
+    def test_owner_transfer_updates_priority_and_protects_work(self):
+        pool, routes = fixture()
+        pool["items"][1].update(status="in_review", review_started_at=NOW)
+        routes["items"][2].update(decision="linked_secondary", lane="hold",
+                                  group="old_group", group_primary=1)
+        original = copy.deepcopy(pool)
+        req = {"schema_version": 1, "action": "owner_move_route",
+               "worker": "hpii-admin-owner", "approval": "explicit_owner_admin_confirmation",
+               "decision": "hot",
+               "items": [{"pool_id": i["id"], "sequence": i["sequence"]} for i in pool["items"]]}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for rel, payload in ((t.POOL, pool), (t.ROUTES, routes)):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(json.dumps(payload), encoding="utf-8")
+            path = root / t.REQUESTS / "owner-move-test.json"
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps(req), encoding="utf-8")
+            receipt = t.consume(root)[path.name]
+            self.assertEqual(receipt["status"], "partial_conflict")
+            self.assertEqual(receipt["applied"], [1])
+            self.assertEqual(len(receipt["skipped"]), 2)
+            saved = json.loads((root / t.POOL).read_text())
+            routed = json.loads((root / t.ROUTES).read_text())
+            self.assertEqual(saved["items"][0]["priority"], "high")
+            self.assertEqual(saved["items"][0]["status"], "queued")
+            self.assertEqual(saved["items"][1:], original["items"][1:])
+            self.assertEqual(routed["items"][0]["decision"], "hot")
+            self.assertEqual(routed["items"][1:], routes["items"][1:])
+            self.assertEqual(t.consume(root), {})
+            for decision, lane, priority in [("short","short","normal"),("defer","hold","low"),
+                    ("manual","hold","normal"),("full","long","normal")]:
+                moved, changed, summary = t.move_route(saved, routed, {"schema_version":1,"items":[]},
+                    dict(req, decision=decision, items=req["items"][:1]), root=root, source="test")
+                self.assertEqual(summary["applied"], [1])
+                self.assertEqual(moved["items"][0], dict(original["items"][0], priority=priority))
+                self.assertEqual(changed["items"][0]["lane"], lane)
+                self.assertEqual(changed["items"][0]["decision"], decision)
+            with self.assertRaises(ValueError):
+                t.validate_owner_operation(dict(req, decision="linked_primary"))
+
     def test_wrong_id_skipped_without_replacing_route(self):
         pool, routes = fixture()
         bad = request([{"pool_id": "n-1234567890abcdef",
