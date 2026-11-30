@@ -241,6 +241,18 @@
           "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
         }
       ]
+    },
+    {
+      "key": "meshy",
+      "name": "Meshy",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "meshy-agent-desktop-3d-printing-20261130",
+          "source_url": "https://www.meshy.ai/agent-desktop"
+        }
+      ]
     }
   ],
   "products": [
@@ -552,6 +564,19 @@
         {
           "article_id": "richmond-datareel-ai-film-analysis-20261120",
           "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
+        }
+      ]
+    },
+    {
+      "key": "meshy-agent",
+      "name": "Meshy Agent",
+      "company": "meshy",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "meshy-agent-desktop-3d-printing-20261130",
+          "source_url": "https://www.meshy.ai/agent-desktop"
         }
       ]
     }
