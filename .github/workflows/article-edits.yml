@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - run: python3 -m unittest discover -s tests -p 'test_site_article_edits.py' -v
   apply:
     if: github.event_name != 'pull_request'
@@ -36,6 +37,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - name: Validate and commit one correction
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
