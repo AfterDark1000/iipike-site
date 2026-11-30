@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "article_id": "sber-ai-journey-2026-overview-20261128",
+  "approved_at": "2026-11-30",
+  "superseded_stories": [
+    "sber-kandinsky-6-5-20261126",
+    "sber-evolution-agent-skills-20261128",
+    "sber-greenvla-2-robot-family-20261126",
+    "sber-ai-accessibility-testing-20261127",
+    "sber-optical-tensor-processor-20261128"
+  ],
+  "absorbed_pool_sequences": [
+    602,
+    633,
+    634,
+    643,
+    660,
+    673,
+    694,
+    708,
+    716
+  ],
+  "published_context_sequence": 590,
+  "triage_hold_request": "20261130-sber-ai-journey-2026-merged-hold.json",
+  "note": "По решению главреда объединено в одну статью; исходные JSON сохранены без изменений. Четыре свободные записи удержаны штатной triage-заявкой. GigaChat 4 не изменён.",
+  "sources": [
+    "https://sberbusiness.live/news/ai-journey-2026-kakie-novinki-prezentoval-sber",
+    "https://giga.chat/blog/posts/gigachat-4-tech-report",
+    "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=c2fa347a-81d3-4f70-a7f4-96d52478a7e8&regionID=77&type=NEWS",
+    "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=c0ba97e4-4e9c-49ca-a3f7-d3fe189b1559&regionID=77&type=NEWS",
+    "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=d57581da-41bb-4ae6-b643-ef2fb87f3f8a&regionID=77&type=NEWS",
+    "https://www.sberbank.ru/ru/sberpress/tekhnologii/article?blockID=69b149cd-6db4-45aa-ade1-b6920d771b11&lang=ru&newsID=36b3834e-ce29-419f-86b0-a0aac7133a55&regionID=77&type=NEWS",
+    "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=1dd4ce7d-5953-4bed-9e9f-92d30cb7078c&regionID=77&type=NEWS",
+    "https://giga.chat/blog/posts/giga-am-v4",
+    "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=5527f9c6-6756-4d4b-8764-1a01ea987842&regionID=77&type=NEWS",
+    "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=6edd2177-6c51-4bbd-819c-b2cf7dc1ece5&regionID=77&type=NEWS"
+  ]
+}
