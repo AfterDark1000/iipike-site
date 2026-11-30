@@ -10062,5 +10062,30 @@
       "flux",
       "qwen"
     ]
+  },
+  {
+    "title": "Claude переписал собственный API и сократил нагрузку на процессоры на 70%",
+    "summary": "Anthropic перенесла Messages API с Python на Rust при помощи Claude. Первую версию ядра ИИ написал за неделю, проверка заняла месяцы. Расход процессорных ресурсов на запрос сократился на 70%, памяти — более чем на 80%.",
+    "published": "2026-11-30",
+    "source_url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "cover": "assets/editorial/anthropic-claude-api-rust-migration-20261125.webp",
+    "rubric": "news",
+    "vk_title": "⚡ Claude помог сократить расход оперативной памяти БОЛЕЕ ЧЕМ НА 80%",
+    "vk_summary": "Anthropic поручила своей нейросети перенос системы обработки запросов с Python на Rust. Первую версию ядра ИИ написал за неделю, но на проверку и устранение ошибок ушло несколько месяцев. Переход завершили без остановки сервиса.",
+    "published_at_utc": "2026-11-30T05:01:01Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-25",
+    "id": "anthropic-claude-api-rust-migration-20261125",
+    "url": "articles/anthropic-claude-api-rust-migration-20261125/",
+    "topics": [
+      "agents",
+      "development"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
