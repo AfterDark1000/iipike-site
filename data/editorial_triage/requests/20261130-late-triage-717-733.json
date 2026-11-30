@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 718,
+      "pool_id": "n-c27332189c7b694b",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 719,
+      "pool_id": "n-079eb55ba17dd3b6",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 721,
+      "pool_id": "n-33e5f23ea74e74a0",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 729,
+      "pool_id": "n-9663cd76ae694962",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 731,
+      "pool_id": "n-2943f3b86a9f35c6",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 722,
+      "pool_id": "n-ea45aa17f7510f24",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 726,
+      "pool_id": "n-357dfc9cdadffc92",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 728,
+      "pool_id": "n-3f4be2780e88c64a",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 733,
+      "pool_id": "n-0b595345d05560a1",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 720,
+      "pool_id": "n-8d17a7a0550aa854",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 723,
+      "pool_id": "n-9c951fcac068ad34",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 717,
+      "pool_id": "n-283cbac4fbce1dc7",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
+    },
+    {
+      "sequence": 727,
+      "pool_id": "n-84d520649e20dc76",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_employment_hiring_20261130",
+      "group_primary": 655
+    },
+    {
+      "sequence": 730,
+      "pool_id": "n-d9d5ae83b82f6db7",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "russia_sovereign_ai_models_20261127",
+      "group_primary": 641
+    },
+    {
+      "sequence": 652,
+      "pool_id": "n-bd0ed2699aaa4269",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_cryptography_incident_20261130",
+      "group_primary": 652
+    },
+    {
+      "sequence": 725,
+      "pool_id": "n-e39c473d0ec6d067",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_cryptography_incident_20261130",
+      "group_primary": 652
+    }
+  ]
+}
