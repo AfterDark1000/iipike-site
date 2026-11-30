@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:08:37.512455Z",
+  "updated_at": "2026-11-30T08:07:07.888702Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,21 +9,21 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
-      "last_success_at": "2026-11-30T04:08:37.512455Z",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
+      "last_success_at": "2026-11-30T08:07:07.888702Z",
       "error": null,
-      "fresh_matches": 6
+      "fresh_matches": 2
     },
     {
       "id": "overclockers",
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
-      "last_success_at": "2026-11-29T22:51:51.824950Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
+      "last_success_at": "2026-11-30T08:07:07.888702Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "mk",
@@ -31,9 +31,9 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
       "last_success_at": "2026-11-29T22:51:51.824950Z",
-      "error": "Лента недоступна или не распознана (URLError)",
+      "error": "Лента недоступна или не распознана (TimeoutError)",
       "fresh_matches": null
     },
     {
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
-      "last_success_at": "2026-11-30T04:08:37.512455Z",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
+      "last_success_at": "2026-11-30T08:07:07.888702Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 4
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
-      "last_success_at": "2026-11-30T04:08:37.512455Z",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
+      "last_success_at": "2026-11-30T08:07:07.888702Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -63,11 +63,11 @@
       "name": "iGuides",
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-11-30T04:08:37.512455Z",
-      "last_success_at": "2026-11-29T22:51:51.824950Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-11-30T08:07:07.888702Z",
+      "last_success_at": "2026-11-30T08:07:07.888702Z",
+      "error": null,
+      "fresh_matches": 1
     }
   ],
   "generator": {
@@ -77,10 +77,69 @@
   },
   "usage": {
     "date": "2026-11-30",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "16677564fdfdf5e7a85657e4",
+      "title": "90% пользователей Claude из России потеряли доступ к чат-боту",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/161952-90-polzovatelej-claude-iz-rossii-poteryali-dostup-k-chat-botu/",
+      "published_at": "2026-11-30T08:01:41Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T08:07:07.888702Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Среди тех, кому пришло требование подтвердить личность, пройти проверку смогли меньше пяти процентов. Интересно, сколько из этих пятидесяти процентов контактов в итоге действительно перенесут рабочие процессы на китайское железо, а не останутся на старых запасах.",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T08:07:07.888702Z",
+      "reason": "Зацепился за цифру успешных прохождений верификации и планы бизнеса по переходу на китайские модели.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-30T08:07:07.888702Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "3d79a1ebd6ef64a5ea738cd1",
+      "title": "Искусственный интеллект взломал интернет-шифрование? Ученые встревожены",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/161951-iskusstvennyj-intellekt-vzlomal-internet-shifrovanie-uchenye-vstrevozheny/",
+      "published_at": "2026-11-30T08:00:29Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T08:07:07.888702Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Слухи про взлом RSA строятся лишь на догадках из соцсетей от пары экспертов. Полезного тут пока ровно столько же, сколько в любой другой панике вокруг свежих пресс-релизов.",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T08:07:07.888702Z",
+      "reason": "Отказ от конспирологии вокруг слухов о взломе шифрования силами ИИ.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-30T08:07:07.888702Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "e3b526c9633bedfd4f8ca210",
+      "title": "Россияне стали чаще указывать ИИ-навыки в резюме: подробности",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/161942-rossiyane-stali-chashe-ukazyvat-ii-navyki-v-rezyume-podrobnosti/",
+      "published_at": "2026-11-30T06:55:22Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T08:07:07.888702Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "2a4b2f805ef3579e1ea02e10",
       "title": "Claude помог обнаружить уязвимость, позволяющую удалённо включать тормоза чужого прицепа",
@@ -261,10 +320,14 @@
       "first_seen_at": "2026-11-29T16:29:19.437071Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-11-30T08:07:07.888702Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-11-30T08:07:07.888702Z"
     },
     {
       "id": "a16e97b75a0569872def2b24",
@@ -2568,23 +2631,6 @@
       "source_name": "Hi-Tech Mail",
       "source_url": "https://hi-tech.mail.ru/news/161312-v-konkurse-epic-ai-megajam-2026-lidiruet-igra-sozdannaya-bez-ii/",
       "published_at": "2026-11-23T08:11:06Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-23T12:21:22.752682Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "0fcf5994adf413e7e4baaf96",
-      "title": "ИИ уменьшает чувство одиночества: доказано учеными",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/161302-ii-umenshaet-chuvstvo-odinochestva-dokazano-uchenymi/",
-      "published_at": "2026-11-23T07:29:03Z",
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "dzen_url": null,
       "first_seen_at": "2026-11-23T12:21:22.752682Z",
