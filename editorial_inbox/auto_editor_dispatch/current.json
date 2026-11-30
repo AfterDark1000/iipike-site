@@ -1,133 +1,158 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-11-30T16:17:10.462093+00:00",
-  "valid_until": "2026-11-30T17:47:10.462093+00:00",
+  "prepared_at": "2026-11-30T16:32:22.001140+00:00",
+  "valid_until": "2026-11-30T18:02:22.001140+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
-    "waiting_review": 1,
+    "waiting_review": 0,
     "limit": 5
   },
   "job": {
     "receipt": {
       "schema_version": 1,
-      "request": "dispatch-20261127-094650.json",
-      "request_sha256": "1bb887b93b10ef59eb2e3e701fa96725c68d82b10a98bcccf62963b16412176c",
+      "request": "dispatch-20261127-064651.json",
+      "request_sha256": "60fe267907f54d2a98dd6fd3d4ade553d997a7f370cc37cfcb0ed17a671eea2e",
       "status": "reserved",
-      "pool_id": "n-ed80d1bd7d710065",
-      "pool_sequence": 354,
-      "article_id": "issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065",
+      "pool_id": "n-5b0dcaf377b0a4d1",
+      "pool_sequence": 353,
+      "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
       "priority": "normal",
-      "title": "Исследователи MIT связали дата-центры с загрязнением воздуха далеко за их пределами",
-      "source_url": "https://ainewsbites.com/mit-data-centers-distant-air-pollution",
-      "claimed_at": "2026-11-27T09:59:52+00:00",
+      "title": "Google предложила обучать большие нейросети на компьютерах в разных частях мира",
+      "source_url": "https://ainewsbites.com/google-streaming-diloco-distributed-llm-training",
+      "claimed_at": "2026-11-27T06:55:54+00:00",
       "worker": "hpii-auto-editor"
     },
     "candidate": {
-      "id": "n-ed80d1bd7d710065",
-      "sequence": 354,
-      "title": "Исследователи MIT связали дата-центры с загрязнением воздуха далеко за их пределами",
-      "source_url": "https://ainewsbites.com/mit-data-centers-distant-air-pollution",
-      "summary": "19 ноября. Сообщается об исследовании косвенного воздействия дата-центров на загрязнение воздуха; вторичный источник.",
+      "id": "n-5b0dcaf377b0a4d1",
+      "sequence": 353,
+      "title": "Google предложила обучать большие нейросети на компьютерах в разных частях мира",
+      "source_url": "https://ainewsbites.com/google-streaming-diloco-distributed-llm-training",
+      "summary": "19 ноября. Сообщается о Streaming DiLoCo в MaxText для распределённого обучения; вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
       "status": "in_review",
       "added_at": "2026-11-20T04:03:18+00:00",
-      "review_started_at": "2026-11-27T09:59:52+00:00",
+      "review_started_at": "2026-11-27T06:55:54+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": "AUTO_EDITOR claim=dispatch-20261127-094650.json; article_id=issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065"
+      "note": "AUTO_EDITOR claim=dispatch-20261127-064651.json; article_id=google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1"
     },
     "draft": {
       "schema_version": 1,
-      "request": "dispatch-20261127-094650.json",
-      "pool_id": "n-ed80d1bd7d710065",
-      "pool_sequence": 354,
-      "article_id": "issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065",
-      "status": "drafting",
-      "revision": 2,
-      "created_at": "2026-11-27T09:59:52+00:00",
-      "updated_at": "2026-11-27T15:00:00Z",
+      "request": "dispatch-20261127-064651.json",
+      "pool_id": "n-5b0dcaf377b0a4d1",
+      "pool_sequence": 353,
+      "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
+      "status": "ready_for_review",
+      "revision": 1,
+      "created_at": "2026-11-27T06:55:54+00:00",
+      "updated_at": "2026-11-27T09:42:00Z",
       "content": {
-        "title": "Дата-центры могут вредить здоровью людей за сотни километров от серверов",
-        "dzen_title": "Дата-центры могут вредить здоровью людей за сотни километров от серверов",
-        "summary": "Исследователи MIT оценили последствия загрязнения воздуха при выработке электричества для американских дата-центров: около 650 преждевременных смертей за 2023 год.",
+        "title": "Google нашла способ обучать нейросети почти в 10 раз быстрее при медленной связи",
+        "dzen_title": "Google нашла способ обучать нейросети почти в 10 раз быстрее при медленной связи",
+        "summary": "Google встроила Streaming DiLoCo в MaxText. В эксперименте с двумя группами TPU и ограниченной пропускной способностью сети шаг обучения сократился с 55,11 до 5,76 секунды.",
         "rubric": "news",
         "section": "НОВОСТИ ИИ",
         "topics": [
           "infrastructure"
         ],
-        "companies": [],
-        "products": [],
-        "source_url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
-        "source_title": "MIT News — Study reveals data centers’ long-distance damage to air quality",
+        "companies": [
+          "google",
+          "alibaba"
+        ],
+        "products": [
+          "tpu",
+          "qwen"
+        ],
+        "source_url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+        "source_title": "Google Developers Blog — Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
         "event_date": "2026-11-19",
         "related_dzen_ids": [
-          "6b0805496439085d025c9365"
+          "6af2ef52c39de244cb16e843"
         ],
         "site_crosslinks": {},
-        "article_markdown": "В Айове и Южной Дакоте расчётная смертность на душу населения от загрязнения воздуха, связанного с работой дата-центров, оказалась выше, чем в Вирджинии и Техасе, где сосредоточена значительная часть их энергопотребления.\n\n19 ноября исследователи Массачусетского технологического института (MIT) представили оценку: выработка электричества для всех американских дата-центров могла привести примерно к 650 преждевременным смертям в 2023 году.\n\n## Почему страдают люди вдали от серверов\n\nКогда дата-центрам Вирджинии требуется больше электричества, дополнительную нагрузку могут принимать электростанции долины Огайо. Среди них есть старые угольные и газовые станции. Ветер переносит продукты их выбросов в другие регионы.\n\nВ сельскохозяйственных районах аммиак, попадающий в воздух при использовании удобрений, способствует образованию мелких частиц. Они повышают риск заболеваний сердца и лёгких.\n\n## Как учёные получили эту цифру\n\nИсследователи сравнили два сценария почасовой работы электросети: с потреблением дата-центров и без него. Затем рассчитали распространение загрязнений и последствия для здоровья на основе эпидемиологических данных.\n\nИз 650 расчётных преждевременных смертей 513 связаны с мелкими частицами PM2.5, ещё 137 с приземным озоном. Это модельная оценка для 48 смежных штатов США, включая энергопотребление обычных дата-центров.\n\nРост вычислительной инфраструктуры создаёт и другую проблему: [нехватку свободной мощности электросетей](https://dzen.ru/a/awgFSWQ5CF0CXJNl).\n\nСледующим этапом исследователи планируют изучить влияние собственных электростанций дата-центров на качество воздуха.",
-        "threads_text": "В Айове и Южной Дакоте расчётный риск смерти от загрязнения воздуха, связанного с энергопотреблением дата-центров, выше, чем в Вирджинии и Техасе.\n\nMIT оценил последствия для всех дата-центров США в 2023 году: около 650 преждевременных смертей. Электростанции могут находиться далеко от серверов, а ветер переносит их выбросы.\n\nОблако оказалось вполне материальным.",
-        "x_text": "Исследователи @MIT оценили, что загрязнение воздуха от выработки электричества для всех дата-центров США могло привести к 650 преждевременным смертям в 2023 году. Выбросы электростанций распространяются далеко за пределы регионов с серверами.",
-        "vk_title": "Дата-центры загрязняют воздух даже в СОСЕДНИХ штатах",
-        "vk_summary": "Исследователи MIT оценили последствия загрязнения воздуха при выработке электричества для всех дата-центров США: около 650 преждевременных смертей в 2023 году. Загрязнение от электростанций распространяется далеко за пределы регионов, где работают серверы."
+        "article_markdown": "За 65 шагов обучения двум группам вычислительных ускорителей пришлось обменяться всего 67 гигабайтами данных вместо 4,26 терабайта.\n\n19 ноября Google рассказала, как встроила алгоритм Streaming DiLoCo в свой открытый инструмент обучения нейросетей MaxText. Он позволяет распределять вычисления между площадками с относительно медленной связью.\n\n## Зачем вообще ускорителям разговаривать друг с другом?\n\nДопустим, у компании уже есть два дата-центра в разных городах. Хотелось бы задействовать оборудование обоих для обучения одной большой модели. Но в обычной схеме группы ускорителей должны постоянно согласовывать результаты вычислений. Пока данные идут по сети, дорогое оборудование может простаивать.\n\nУ DiLoCo другой принцип: группы некоторое время обучают свои копии модели самостоятельно, а затем согласуют накопленные изменения. Исследователи Google DeepMind описали этот метод ещё в 2023 году.\n\nВ потоковой версии алгоритма обмен разбили на небольшие порции. Пока ускорители продолжают считать, сеть передаёт изменения очередного фрагмента модели.\n\n## Что получилось на практике\n\nGoogle испытала метод на Qwen3-32B, используя две группы ускорителей TPU v5p-32. Скорость связи между ними искусственно ограничили до 10 Гбит/с. В обычной схеме шаг обучения занял 55,11 секунды, с потоковым обменом — 5,76 секунды.\n\nБез ограничения канала разница практически исчезала. Преимущество метода проявляется там, где вычислительные мощности есть, а сеть не справляется с их постоянной синхронизацией.\n\nGoogle продолжает развивать и сами ускорители: в ноябре компания [представила два новых TPU](https://dzen.ru/a/avLvUsOd4kTLFuhD). А потоковый DiLoCo уже доступен разработчикам в версии MaxText 0.2.5.",
+        "threads_text": "Два дата-центра могут учить одну нейросеть, но медленная связь между ними заставляет дорогие ускорители простаивать.\n\nGoogle испытала потоковый DiLoCo: при ограничении сети до 10 Гбит/с шаг обучения сократился с 55 до 5,76 секунды. Изменения модели теперь передаются небольшими порциями, пока ускорители продолжают считать.\n\nКогда главное узкое место — кабель.",
+        "x_text": "@Google встроила Streaming DiLoCo в MaxText. При ограничении связи между двумя группами TPU до 10 Гбит/с шаг обучения сократился с 55,11 до 5,76 секунды. Алгоритм передаёт изменения модели небольшими порциями, не останавливая вычисления ради полного обмена.",
+        "vk_title": "⚡ Google ускорила обучение нейросети почти В 10 РАЗ при медленной связи",
+        "vk_summary": "Google внедрила Streaming DiLoCo в MaxText. При ограничении связи между двумя группами TPU до 10 Гбит/с шаг обучения сократился с 55,11 до 5,76 секунды. Метод позволяет ускорителям продолжать вычисления, пока по сети передаются небольшие фрагменты изменений модели."
       },
       "research": {
         "sources": [
           {
-            "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
-            "title": "MIT News — Study reveals data centers’ long-distance damage to air quality",
+            "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
+            "title": "Google Developers Blog: Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
             "date": "2026-11-19"
           },
           {
-            "url": "https://cs3.mit.edu/publication/118903",
-            "title": "Spatially distributed air quality and health impacts of data center electricity demand in the United States",
-            "date": "2026-11-19",
-            "doi": "10.1088/1748-9326/aebbd4"
+            "url": "https://arxiv.org/abs/2311.08105",
+            "title": "DiLoCo: Distributed Low-Communication Training of Language Models",
+            "date": "2023-11-14"
+          },
+          {
+            "url": "https://arxiv.org/abs/2501.18512",
+            "title": "Streaming DiLoCo with overlapping communication: Towards a Distributed Free Lunch",
+            "date": "2025-01-30"
           }
         ],
         "fact_checks": [
-          "MIT News: 650 оценочных преждевременных смертей, 513 PM2.5 и 137 озон; все дата-центры США, 2023 год.",
-          "Модель почасовой генерации и атмосферного переноса; долина Огайо, сельскохозяйственный аммиак.",
-          "Аннотация MIT CS3 подтверждает 513 (95% ДИ 469–557) и 137 (90–183), 48 смежных штатов; модель сравнивает генерацию с нагрузкой дата-центров и без неё.",
-          "MIT News подтверждает географию, долину Огайо, аммиак и планы изучить собственную генерацию.",
-          "main:news.json подтверждает ebrd-ai-data-center-power-limits-20261117 и site_first_dzen_id 6b0805496439085d025c9365, URL https://dzen.ru/a/awgFSWQ5CF0CXJNl; смыслового дубля не обнаружено."
+          "Google Developers Blog, Fig. 1: 4258.8 GB vs 67.0 GB за 65 шагов; округление 4,26 ТБ.",
+          "Fig. 2: 55,11 с против 5,76 с при искусственном ограничении 10 Гбит/с; 9,57×; без ограничения ~5,6–5,9 с.",
+          "Qwen3-32B, 2× TPU v5p-32; речь о лабораторном ограничении сети, а не подтверждённом эксперименте между конкретными городами.",
+          "DiLoCo опубликован в 2023, Streaming DiLoCo в 2025; событие 19.11.2026 — реализация в MaxText, доступная в v0.2.5.",
+          "Архив main:news.json: google-tpu-8tx-8i-max-20261109, site_first_dzen_id=6af2ef52c39de244cb16e843, site_first_dzen_url=https://dzen.ru/a/avLvUsOd4kTLFuhD; опубликованный HTML существует в main."
         ],
-        "notes": "Первоисточник и научная аннотация проверены. MIT уже в очереди кандидатов, добавлено доказательство для существующего ключа. Ссылка Дзена подтверждена архивом. Независимый штатный валидатор Python не запускался; проверены поля, идентичность, лимиты и базовая разметка. До подтверждения штатной проверки сохраняется drafting."
+        "notes": "Смысловой дубль DiLoCo/MaxText в опубликованном news.json не найден. Ссылка Дзена взята из подтверждённой site-first карты, не из предположения. Прямой веб-доступ к страницам Дзена и сайта в текущем сеансе ограничен. Проверка SHA реестра и ключей Google, Alibaba, TPU, Qwen выполнена."
       },
       "entity_candidates": {
-        "companies": [
+        "companies": [],
+        "products": [
           {
-            "key": "mit",
-            "name": "Massachusetts Institute of Technology (MIT)",
+            "key": "maxtext",
+            "name": "MaxText",
+            "company": "google",
             "status": "candidate",
-            "first_seen": "2026-11-13",
+            "first_seen": "2026-11-27",
             "evidence": [
               {
-                "article_id": "issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065",
-                "source_url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119"
+                "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
+                "source_url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/"
               }
             ]
           }
-        ],
-        "products": []
+        ]
       },
       "cover_brief": {
-        "fact": "Энергопотребление дата-центров связано с загрязнением воздуха в удалённых регионах.",
-        "hook": "Серверный комплекс и удалённая электростанция, дым над сельским ландшафтом.",
-        "constraints": "Не изображать дым из серверов; 650 — модельная оценка для всех дата-центров США."
+        "fact": "При 10 Гбит/с шаг обучения Qwen3-32B на двух группах TPU сократился с 55,11 до 5,76 с.",
+        "hook": "Два вычислительных комплекса, соединённые узким каналом; данные идут порциями, пока вычисления продолжаются.",
+        "constraints": "Горизонтальная авторская обложка. Не обещать ускорение всех моделей в десять раз и не изображать подтверждённое обучение на разных континентах."
       },
       "editor_notes": [
-        "Фактчекинг и литературная доработка завершены; остаётся штатная техническая валидация."
+        "Восстановлено по существующему резерву №353; новое резервирование не создавалось.",
+        "Компактная проверка схемы, длины соцтекстов, источников и идентичности; независимая CI после записи."
       ]
     },
-    "draft_sha": "322c4b0fd3ef3c5c6e7a2f373ef879b5f653a828",
-    "decision_name": "issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065-r2.json",
-    "decision_sha": null,
-    "kind": "resume"
+    "draft_sha": "2c7bdd6e4d4c11ee6ef68e01f534cc801dbf60c3",
+    "decision_name": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1-r1.json",
+    "decision_sha": "66b486c07afe45191b48dadfaf1337ba2c437912",
+    "kind": "revise",
+    "decision": {
+      "schema_version": 1,
+      "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
+      "revision": 1,
+      "updated_at": "2026-11-27T09:42:00Z",
+      "action": "revise",
+      "note": "Перепиши более простым и разговорным языком.",
+      "decided_by": "AfterDark1000",
+      "decided_at": "2026-11-30T16:29:55.735Z",
+      "draft_blob_sha": "2c7bdd6e4d4c11ee6ef68e01f534cc801dbf60c3",
+      "status": "feedback_pending_revision",
+      "channel": "hpii-admin-oauth-gateway"
+    }
   },
   "main_guard": {
-    "data/site_news_pool.json": "a712f23b18352be83995e9a7d40847e1f3a479aa",
+    "data/site_news_pool.json": "5144c05abc2b0c6824970bf8169ab7d046442c7b",
     "data/editorial_routing.json": "8b710e0d056d8e421fbcea58e1551bde2e964145",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
@@ -135,7 +160,7 @@
   },
   "intake_guard": {
     "editorial_inbox/auto_drafts": "a300a295ad4a4b0c82ec3a82ec0a1b4c0da8ff14",
-    "editorial_inbox/auto_decisions": "bc3fc8afbf407127fa8aee2ca663afecc05005db",
+    "editorial_inbox/auto_decisions": "b769a8ccbd47c55f2b6ef632162ae7b177786a46",
     "editorial_inbox/auto_copyedits": "0b5bc56cdd1ca23d8dcaf2bf408cf05bdb28e341",
     "editorial_inbox/auto_copyedit_responses": "9b75f7b90fa2f3d35c6135276b2febee3d3332af"
   },
