@@ -48,6 +48,7 @@ function selectionControls(){
   byId("selection-count").textContent="Выбрано: "+chosen.length;
   byId("clear-selection").disabled=locked||chosen.length===0;
   byId("close-selected").disabled=locked||chosen.length===0||chosen.length>100;
+  byId("move-selected").disabled=byId("close-selected").disabled;
   byId("check-cleanup").hidden=!state.pending;
   byId("check-cleanup").disabled=state.cleanupBusy;
 }
@@ -65,20 +66,27 @@ function cleanupMessage(value){byId("cleanup-status").textContent=value}
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function waitCleanup(){
   if(!state.pending)return;
-  const id=state.pending.request_id;
+  const id=state.pending.request_id,decision=state.pending.decision;
+  const endpoint=decision?"/api/pool-move":"/api/pool-close";
   for(let attempt=0;attempt<20;attempt++){
-    const result=await window.HpiiAdminAuth.fetchApi("/api/pool-close?request_id="+encodeURIComponent(id));
+    const result=await window.HpiiAdminAuth.fetchApi(endpoint+"?request_id="+encodeURIComponent(id));
     if(result.status==="complete"){
       const rec=result.receipt;
       const applied=rec.applied||[],unchanged=rec.unchanged||[],skipped=rec.skipped||[];
       const reasons={missing_or_changed_id:"запись изменилась",already_reserved_or_closed:"уже в работе или согласована",protected_collection_or_brief:"связана с подборкой или короткой новостью"};
       let msg=rec.status==="rejected"?"Операция отклонена: "+(rec.error||"проверка не пройдена"):
-        "Удалено из активного пула: "+applied.length+". Уже закрыто: "+unchanged.length+".";
-      if(skipped.length)msg+="\nНе удалены: "+skipped.map(x=>"#"+x.sequence+" ("+(reasons[x.reason]||x.reason)+")").join(", ");
+        (decision?"Переведено: "+applied.length+" · "+DECISION_LABELS[decision]+". Без изменений: "+unchanged.length+".":"Удалено из активного пула: "+applied.length+". Уже закрыто: "+unchanged.length+".");
+      if(skipped.length)msg+="\n"+(decision?"Не переведены: ":"Не удалены: ")+skipped.map(x=>"#"+x.sequence+" ("+(reasons[x.reason]||x.reason)+")").join(", ");
       rememberPending(null);state.selected.clear();
       // The confirmed receipt is authoritative even if the raw CDN lags.
       const closed=new Set([...applied,...unchanged]);
-      if(state.rows)state.rows=state.rows.map(r=>closed.has(r.sequence)?{...r,status:"rejected",active:false}:r);
+      if(state.rows)state.rows=state.rows.map(r=>{
+        if(!closed.has(r.sequence))return r;
+        if(!decision)return {...r,status:"rejected",active:false};
+        const lane=decision==="hot"||decision==="full"?"long":decision==="short"?"short":"hold";
+        const priority=decision==="hot"?"high":decision==="defer"?"low":"normal";
+        return {...r,decision,lane,priority,category:decision==="hot"?"hot":lane==="long"?"full":lane,effective_high:priority==="high"};
+      });
       cleanupMessage(msg);render();await refresh();return;
     }
     if(result.status!=="pending")throw Error("Неожиданный ответ сервера");
@@ -91,7 +99,7 @@ async function submitPending(){
   state.cleanupBusy=true;render();
   cleanupMessage("Сохраняю решение и проверяю актуальное состояние пула…");
   try{
-    const result=await window.HpiiAdminAuth.fetchApi("/api/pool-close",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(state.pending)});
+    const result=await window.HpiiAdminAuth.fetchApi(state.pending.decision?"/api/pool-move":"/api/pool-close",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(state.pending)});
     if(result.status!=="queued"||result.request_id!==state.pending.request_id)throw Error("Заявка не подтверждена");
     await waitCleanup();
   }catch(e){cleanupMessage("Подтверждение не получено: "+e.message+". Нажми «Проверить операцию» для безопасного повтора той же заявки.")}
@@ -105,6 +113,25 @@ function requestClose(rows){
   rememberPending({request_id,items:rows.map(r=>({pool_id:r.id,sequence:r.sequence}))});
   void submitPending();
 }
+let moveRows=[];
+function openMove(rows){
+  if(state.busy||state.cleanupBusy||state.pending||!rows.length||rows.length>100)return;
+  moveRows=rows.slice();
+  byId("move-description").textContent=rows.length===1?"#"+rows[0].sequence+" — "+rows[0].title:"Выбрано новостей: "+rows.length;
+  byId("move-decision").value=rows.length===1&&["hot","full","short","defer","manual"].includes(rows[0].decision)?rows[0].decision:"hot";
+  byId("move-dialog").showModal();
+}
+byId("move-cancel").addEventListener("click",()=>byId("move-dialog").close());
+byId("move-dialog").addEventListener("close",()=>{moveRows=[]});
+byId("move-confirm").addEventListener("click",()=>{
+  if(state.busy||state.cleanupBusy||state.pending||!moveRows.length||!window.HpiiAdminAuth)return;
+  const decision=byId("move-decision").value;
+  if(!["hot","full","short","defer","manual"].includes(decision))return;
+  const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
+  rememberPending({request_id,items:moveRows.map(r=>({pool_id:r.id,sequence:r.sequence})),decision});
+  byId("move-dialog").close();
+  void submitPending();
+});
 function oneCard(row) {
   const card = el("article", "item");
   const content = append(card, el("div"));
@@ -143,6 +170,9 @@ function oneCard(row) {
     check.setAttribute("aria-label","Выбрать новость #"+row.sequence);
     append(label,el("span",null,"Выбрать"));
     check.addEventListener("change",()=>{if(check.checked)state.selected.add(row.id);else state.selected.delete(row.id);card.classList.toggle("selected",check.checked);selectionControls()});
+    const move=append(actions,el("button","secondary-btn","Перевести"));
+    move.type="button";move.disabled=check.disabled;
+    move.addEventListener("click",()=>openMove([row]));
     const remove=append(actions,el("button","danger-btn","Удалить"));
     remove.type="button";remove.disabled=check.disabled;
     remove.addEventListener("click",()=>requestClose([row]));
@@ -238,6 +268,7 @@ byId("select-visible").addEventListener("change",event=>{
   render();
 });
 byId("clear-selection").addEventListener("click",()=>{state.selected.clear();render()});
+byId("move-selected").addEventListener("click",()=>openMove(selectedRows()));
 byId("close-selected").addEventListener("click",()=>requestClose(selectedRows()));
 byId("check-cleanup").addEventListener("click",()=>void submitPending());
 byId("refresh").addEventListener("click", refresh);

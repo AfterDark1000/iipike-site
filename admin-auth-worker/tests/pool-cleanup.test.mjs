@@ -34,3 +34,25 @@ test("owner cleanup queues immutable exact IDs, rejects malformed or foreign req
  receipt={request:filename,status:"applied",applied:[123],unchanged:[],skipped:[]};
  assert.deepEqual(await (await call("/api/pool-close?request_id="+id)).json(),{ok:true,status:"complete",receipt});
 });
+
+test("owner route transfer supports only standalone categories and independent receipts",async t=>{
+ const filename="owner-move-"+id+".json";let saved=null;
+ const box=obj=>Response.json({type:"file",sha:"b".repeat(40),content:Buffer.from(JSON.stringify(obj)).toString("base64")});
+ t.mock.method(globalThis,"fetch",async(input,opts={})=>{
+  const p=new URL(input);
+  if(p.pathname.endsWith("/contents/data/editorial_triage/requests/"+filename)){
+   if(opts.method==="PUT"){saved=JSON.parse(Buffer.from(JSON.parse(opts.body).content,"base64"));return Response.json({commit:{sha:"a".repeat(40)}},{status:201})}
+   return saved?box(saved):Response.json({}, {status:404});
+  }
+  if(p.pathname.endsWith("/contents/data/editorial_triage/receipts/"+filename))return box({request:filename,status:"applied",applied:[123],unchanged:[],skipped:[]});
+  throw Error("Unexpected path "+p.pathname);
+ });
+ const move=decision=>call("/api/pool-move",{method:"POST",body:JSON.stringify({request_id:id,items,decision})});
+ assert.equal((await move("linked_primary")).status,400);
+ assert.equal((await move("hot")).status,202);
+ assert.equal(saved.action,"owner_move_route");assert.equal(saved.decision,"hot");
+ assert.deepEqual(saved.items,items);
+ assert.equal((await move("hot")).status,202);
+ assert.equal((await move("short")).status,409);
+ assert.equal((await (await call("/api/pool-move?request_id="+id)).json()).status,"complete");
+});

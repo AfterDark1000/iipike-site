@@ -128,6 +128,7 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <label class="pick"><input id="select-visible" type="checkbox" disabled> Выбрать показанные</label>
 <span id="selection-count" class="note">Выбрано: 0</span>
 <button id="clear-selection" class="secondary-btn" type="button" disabled>Снять выбор</button>
+<button id="move-selected" class="secondary-btn" type="button" disabled>Перевести выбранные</button>
 <button id="close-selected" class="danger-btn" type="button" disabled>Удалить выбранные</button>
 <button id="check-cleanup" class="secondary-btn" type="button" hidden>Проверить операцию</button>
 </div>
@@ -141,5 +142,22 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <p><a href="https://github.com/AfterDark1000/iipike-site/blob/main/data/site_news_pool.json" target="_blank" rel="noopener noreferrer">Исходный пул ↗</a><a href="https://github.com/AfterDark1000/iipike-site/blob/main/data/editorial_routing.json" target="_blank" rel="noopener noreferrer">Решения сортировщика ↗</a></p>
 </footer>
 </main>
+<dialog id="move-dialog" aria-labelledby="move-title" style="border:1px solid #c5d2cf;border-radius:14px;width:min(460px,calc(100% - 28px));padding:22px">
+<h2 id="move-title" style="margin:0 0 12px">Перевести новости</h2>
+<p id="move-description"></p>
+<label for="move-decision">Категория</label>
+<select id="move-decision" style="display:block;width:100%;padding:10px;margin:8px 0 14px">
+<option value="hot">🔥 Горячие</option>
+<option value="full">Полные статьи</option>
+<option value="short">Короткие новости</option>
+<option value="defer">Отложенные</option>
+<option value="manual">Ручной разбор</option>
+</select>
+<p class="note">Изменится маршрут обработки, номер новости останется прежним.</p>
+<div style="display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap">
+<button id="move-cancel" class="secondary-btn" type="button">Отмена</button>
+<button id="move-confirm" class="refresh" type="button">Перевести</button>
+</div>
+</dialog>
 </body>
 </html>

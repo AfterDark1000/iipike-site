@@ -887,12 +887,15 @@ function validPoolClose(body){
   }
   return true;
 }
-async function poolCloseRequest(env,body,headers){
-  if(!validPoolClose(body))return fail(400,"invalid_pool_cleanup",headers);
-  const name="owner-close-"+body.request_id+".json";
+async function poolCloseRequest(env,body,headers,move=false){
+  if(move&&(!body||Object.keys(body).sort().join(",")!=="decision,items,request_id"||
+    !["hot","full","short","defer","manual"].includes(body.decision)))return fail(400,"invalid_pool_route",headers);
+  const target=move?{request_id:body.request_id,items:body.items}:body;
+  if(!validPoolClose(target))return fail(400,"invalid_pool_cleanup",headers);
+  const name=(move?"owner-move-":"owner-close-")+body.request_id+".json";
   const path="/contents/data/editorial_triage/requests/"+name;
-  const payload={schema_version:1,action:"owner_close_stale",worker:"hpii-admin-owner",
-    approval:"explicit_owner_admin_confirmation",items:body.items};
+  const payload={schema_version:1,action:move?"owner_move_route":"owner_close_stale",worker:"hpii-admin-owner",
+    approval:"explicit_owner_admin_confirmation",items:body.items,...(move?{decision:body.decision}:{})};
   try{
     const existing=await githubJson(path+"?ref=main",env);
     if(existing.status===200){
@@ -900,17 +903,17 @@ async function poolCloseRequest(env,body,headers){
         return fail(409,"pool_request_conflict",headers);
     }else if(existing.status===404){
       const written=await githubJson(path,env,{method:"PUT",headers:{"content-type":"application/json"},
-        body:JSON.stringify({branch:"main",message:"editorial: owner closes stale pool candidates",content:encodeGitHubContent(payload)})});
+        body:JSON.stringify({branch:"main",message:move?"editorial: owner transfers pool category":"editorial: owner closes stale pool candidates",content:encodeGitHubContent(payload)})});
       if(![200,201].includes(written.status)||!SHA40.test(written.data?.commit?.sha))
         return fail([409,422].includes(written.status)?409:502,"pool_request_write_failed",headers);
     }else return fail(502,"pool_request_lookup_failed",headers);
     return send({ok:true,status:"queued",request_id:body.request_id},202,headers);
   }catch{return fail(502,"pool_request_unavailable",headers)}
 }
-async function poolCloseReceipt(env,id,headers){
+async function poolCloseReceipt(env,id,headers,move=false){
   if(typeof id!=="string"||!/^[a-f0-9]{32}$/.test(id))return fail(400,"invalid_pool_request_id",headers);
   try{
-    const name="owner-close-"+id+".json";
+    const name=(move?"owner-move-":"owner-close-")+id+".json";
     const response=await githubJson("/contents/data/editorial_triage/receipts/"+name+"?ref=main",env);
     if(response.status===404)return send({ok:true,status:"pending"},200,headers);
     if(response.status!==200)return fail(502,"pool_receipt_unavailable",headers);
@@ -938,7 +941,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,manual_cover_upload:true,manual_dzen_link:true,pool_cleanup:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,manual_cover_upload:true,manual_dzen_link:true,pool_cleanup:true,pool_route_transfer:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
@@ -1064,16 +1067,16 @@ export default {
         Object.entries(headers).forEach(([k,v])=>merged.set(k,v));
         return new Response(result.body,{status:result.status,headers:merged});
       }
-      if(url.pathname==="/api/pool-close" && request.method==="GET"){
+      if(["/api/pool-close","/api/pool-move"].includes(url.pathname) && request.method==="GET"){
         if([...url.searchParams.keys()].length!==1||!url.searchParams.has("request_id"))return fail(400,"invalid_pool_request_id",headers);
-        return poolCloseReceipt(env,url.searchParams.get("request_id"),headers);
+        return poolCloseReceipt(env,url.searchParams.get("request_id"),headers,url.pathname==="/api/pool-move");
       }
-      if(url.pathname==="/api/pool-close" && request.method==="POST"){
+      if(["/api/pool-close","/api/pool-move"].includes(url.pathname) && request.method==="POST"){
         if(url.search)return fail(400,"unexpected_input",headers);
         if((request.headers.get("content-type")||"").split(";")[0].trim()!=="application/json")return fail(415,"json_required",headers);
         const raw=await request.text();if(raw.length>16000)return fail(413,"request_too_large",headers);
         let body;try{body=JSON.parse(raw)}catch{return fail(400,"bad_json",headers)}
-        return poolCloseRequest(env,body,headers);
+        return poolCloseRequest(env,body,headers,url.pathname==="/api/pool-move");
       }
       if(url.pathname==="/api/dzen-link" && request.method==="POST"){
         if(url.search)return fail(400,"unexpected_input",headers);
