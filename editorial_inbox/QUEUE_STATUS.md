@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 11 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 299
+**В очереди:** 12 · **Готовы:** 0 · **Ждут интервал:** 12 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 7 · **Заблокированы:** 0 · **Опубликованы через site-first:** 299
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -23,6 +23,7 @@
 | **9** | [YouTube лишил монетизации блогера, которому нейросеть помогает говорить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/youtube-als-ai-voice-monetization-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 22:52 (Усть-Катав)**; пауза до 30.11.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/youtube-als-ai-voice-monetization-20261127.webp) |
 | **10** | [Размер имеет значение? Российские учёные проверили это на нейросетях](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/airi-zerohero-small-ai-agents-20261128.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 23:52 (Усть-Катав)**; пауза до 30.11.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/airi-zerohero-small-ai-agents-20261128.webp) |
 | **11** | [Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tencent-hy4-flash-open-weights-20261118.json) | ⏳ Ждёт часовой интервал | **Не ранее 01.12.2026 00:52 (Усть-Катав)**; пауза до 30.11.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tencent-hy4-flash-open-weights-20261118.webp) |
+| **12** | [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-generative-ai-pitch-pressure-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 01.12.2026 07:07 (Усть-Катав)**; пауза до 30.11.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ubisoft-generative-ai-pitch-pressure-20261126.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,7 +35,6 @@
 | [Сбер показал трёх разных роботов с одним мозгом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-greenvla-2-robot-family-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер научил Kandinsky собирать людей с разных фотографий в одном видео](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-6-5-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Сбер создал процессор, который считает светом. Зачем?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-optical-tensor-processor-20261128.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Ubisoft обвиняют в навязывании нейросетей разработчикам игр](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubisoft-generative-ai-pitch-pressure-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Нейросети добрались до британских судов. Юристы ссылаются на выдуманные законы, а полиция генерирует показания](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-courts-ai-fabricated-evidence-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 
 ## Опубликованы через site-first — новые сверху
