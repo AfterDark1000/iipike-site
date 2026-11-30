@@ -121,6 +121,45 @@ class TriageRequestTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "priority"):
                 t.read_request(path)
 
+    def test_owner_cleanup_preserves_history_and_protects_reserved_groups(self):
+        pool, routes = fixture()
+        pool["items"][0]["note"] = "Сохранить старую пометку"
+        pool["items"][1].update(status="in_review", review_started_at=NOW)
+        routes["items"][2].update(decision="linked_secondary", lane="hold",
+                                  group="old_group", group_primary=1)
+        original = copy.deepcopy(pool)
+        req = {"schema_version": 1, "action": "owner_close_stale",
+               "worker": "hpii-admin-owner", "approval": "explicit_owner_admin_confirmation",
+               "items": [{"pool_id": i["id"], "sequence": i["sequence"]} for i in pool["items"]]}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for rel, payload in ((t.POOL, pool), (t.ROUTES, routes)):
+                path = root / rel
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(json.dumps(payload), encoding="utf-8")
+            path = root / t.REQUESTS / "owner-close-test.json"
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps(req), encoding="utf-8")
+            receipt = t.consume(root)[path.name]
+            self.assertEqual(receipt["status"], "partial_conflict")
+            self.assertEqual(receipt["applied"], [1])
+            self.assertEqual([s["reason"] for s in receipt["skipped"]],
+                             ["already_reserved_or_closed", "protected_collection_or_brief"])
+            saved = json.loads((root / t.POOL).read_text())
+            self.assertEqual(saved["items"][0]["status"], "rejected")
+            self.assertIn("Сохранить старую пометку", saved["items"][0]["note"])
+            self.assertIn("устарела", saved["items"][0]["note"])
+            self.assertEqual(saved["items"][1:], original["items"][1:])
+            self.assertEqual([i["id"] for i in saved["items"]], [i["id"] for i in original["items"]])
+            self.assertEqual(json.loads((root / t.ROUTES).read_text()), routes)
+            self.assertEqual(t.consume(root), {})
+            self.assertEqual(t.close_stale(saved, routes, {"schema_version":1,"items":[]}, req, root=root)[1]["unchanged"], [1])
+            duplicate = dict(req, items=[req["items"][0], req["items"][0]])
+            with self.assertRaises(ValueError):
+                t.validate_owner_close(duplicate)
+            with self.assertRaises(ValueError):
+                t.validate_owner_close(dict(req, approval="inferred"))
+
     def test_wrong_id_skipped_without_replacing_route(self):
         pool, routes = fixture()
         bad = request([{"pool_id": "n-1234567890abcdef",
