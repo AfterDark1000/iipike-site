@@ -6190,12 +6190,12 @@
       "summary": "20 ноября: переговоры о роботизированном оружии затянулись.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-21T03:51:43+00:00",
       "review_started_at": "2026-11-30T18:31:11.549761+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "30.11: объединение №414/504. Reuters 20.11 обновлён итогом 21.11. Первичные: МИД Швейцарии 21.11 https://www.admin.ch/en/newnsb/cpYJGLEaQYIi (128 сторон CCW, мандат 2027–2028, юридическая форма не определена); МККК 21.11 https://www.icrc.org/en/statement/icrc-renews-urgent-call-legally-binding-rules-autonomous-weapons (163 государства поддержали резолюцию Первого комитета ГА ООН, призыв к обязательному договору); FAQ ООН https://www.un.org/en/node/250267. Reuters 21.11, Swissinfo 26.11 подтверждают компромисс, США/Россия против обязательного договора. Продолжение №163 (не дубль): каталог Дзена 6afd498af4a35255c9a8a352; связь с Vals AI 6b09e1047d2bc70aba54f961. Подтверждены @UN и @ICRC. Комплект на утверждении."
+      "closed_at": "2026-11-30T18:42:01+00:00",
+      "article_id": "un-autonomous-weapons-two-year-mandate-20261121",
+      "note": "30.11: главред утвердил материал с новым заголовком. Статья и соцтексты сохранены и перечитаны. Объединены №414 и №504."
     },
     {
       "id": "n-56f701d3eeb5b56b",
@@ -7540,12 +7540,12 @@
       "summary": "22 ноября. Предупреждение на фоне переговоров о международном регулировании автономного оружия.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-23T08:48:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-11-30T18:42:01+00:00",
+      "article_id": "un-autonomous-weapons-two-year-mandate-20261121",
+      "note": "Объединено с №414, article_id=un-autonomous-weapons-two-year-mandate-20261121"
     },
     {
       "id": "n-cc5e8f65eaaca95a",

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor50-414-approve-20261130.json",
+  "request_sha256": "c88e31f0cda0810b72d9b8a275ba084308eca81fdbbc0fc0854f73fa9f3771a5",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-7950aa0b4339a1bd",
+  "pool_sequence": 414,
+  "pool_status": "approved",
+  "claimed_at": "2026-11-30T18:31:11.549761+00:00",
+  "note": "30.11: главред утвердил материал с новым заголовком. Статья и соцтексты сохранены и перечитаны. Объединены №414 и №504.",
+  "merged_members": [
+    {
+      "pool_id": "n-eddbf49d13f44b73",
+      "pool_sequence": 504,
+      "article_id": "un-autonomous-weapons-two-year-mandate-20261121"
+    }
+  ]
+}
