@@ -77,7 +77,8 @@ jobs:
                           and payload.get("article_editing") is True
                           and payload.get("manual_cover_upload") is True
                           and payload.get("manual_dzen_link") is True
-                          and payload.get("pool_cleanup") is True):
+                          and payload.get("pool_cleanup") is True
+                          and payload.get("pool_route_transfer") is True):
                       print("LIVE_GATEWAY_COVER_AND_FIRST_CAR_BINDING_READY")
                       break
               except Exception as exc:
