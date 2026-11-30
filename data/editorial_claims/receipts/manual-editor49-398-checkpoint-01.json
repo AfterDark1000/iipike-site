@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor49-398-checkpoint-01.json",
+  "request_sha256": "8b26f9c9c1660ea3dc530622557b5e1f2b0ad0a4e748ba11e6294aabe610e450",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-3381c1b46b2b81fa",
+  "pool_sequence": 398,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-30T15:09:02.539759+00:00",
+  "note": "30.11: Frostbite, первоисточник Architect Labs 18.11 https://architectlabs.com/blog/frostbite; Tom’s Hardware 22.11 подтверждает статус pre-silicon. 4,59x perf/W на 25 задачах, 3,83x на 15 отложенных, сравнение с неназванным ядром. Дублей не найдено; ссылка Dzen 6ae049b399791f7d2c3b3793 подтверждена каталогом. @architectlabs подтверждён зеркалом анонса. Комплект на утверждении."
+}
