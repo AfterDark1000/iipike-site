@@ -138,6 +138,27 @@ class SiteFirstDzenLinkSyncTests(unittest.TestCase):
         self.assertLess(workflow.index('MAIN_CHANGED_DURING_SYNC:'), workflow.index('git add -- news.json articles'))
         self.assertLess(workflow.index('git add -- news.json articles'), workflow.index('git push origin HEAD:refs/heads/main'))
 
+    def test_manual_link_with_renamed_title_requires_verified_publication(self):
+        p = self.root / "data/dzen_link_requests" / (SLUG + ".json")
+        p.parent.mkdir(parents=True)
+        p.write_text(json.dumps({"schema_version": 1, "article_id": SLUG,
+                                 "dzen_url": URL, "confirmed_by": "AfterDark1000"}))
+        renamed = dict(self.catalog_row, title="Другой заголовок", status="published_observed_in_feed")
+        def match(*entries):
+            return sync.matches(self.root, self.records, {"schema_version": 1, "entries": list(entries)})
+        self.assertEqual(match(renamed)[SLUG]["dzen_id"], ID)
+        self.assertEqual(match(dict(renamed, status="draft")), {})
+        self.assertEqual(match(dict(renamed, url_evidence="unverified")), {})
+        self.assertEqual(match(dict(renamed, published_at_utc="2026-11-04T00:00:00Z")), {})
+        self.assertEqual(match(renamed, renamed), {})
+        self.assertEqual(match(), {})
+        self.records.append({"id": "another", "dzen_id": ID, "dzen_url": URL})
+        self.assertEqual(match(renamed), {})
+        self.records.pop()
+        (p.parent / "other.json").write_text(json.dumps({"schema_version": 1, "article_id": "other",
+            "dzen_url": URL, "confirmed_by": "AfterDark1000"}))
+        self.assertEqual(match(renamed), {})
+
     def test_invalid_catalog_rejected(self):
         for catalog in ({}, {"schema_version": 1, "entries": "bad"}):
             with self.assertRaisesRegex(ValueError, "Invalid published"):

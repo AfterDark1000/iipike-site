@@ -124,6 +124,16 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 </div>
 </dialog>
 <style>#manualCoverPreview[hidden]{display:none!important}#manualCoverDialog{width:min(760px,calc(100vw - 24px))}#manualCoverDialog input:disabled{opacity:.5}</style>
+<dialog id="dzenLinkDialog" aria-labelledby="dzenLinkHeading">
+<div class="modal-head"><div><div class="eyebrow" style="color:#59726c">РУЧНАЯ ПРИВЯЗКА ДЗЕНА</div><h2 id="dzenLinkHeading">Связать публикации</h2></div><div class="modal-controls"><button id="dzenLinkClose" type="button" class="small">Закрыть ×</button></div></div>
+<div style="padding:18px;max-width:680px;margin:auto">
+<p id="dzenLinkTitle" style="font-weight:650"></p>
+<p class="hint">Вставь ссылку именно на опубликованную копию этой статьи в Дзене. Заголовки могут различаться. Система сверит ссылку с каталогом нашего канала; публикации и заголовки не изменятся.</p>
+<label for="dzenLinkUrl">Ссылка на публикацию</label>
+<input id="dzenLinkUrl" type="url" placeholder="https://dzen.ru/a/…" style="display:block;width:100%;font:inherit;padding:10px;margin:10px 0">
+<p id="dzenLinkStatus" role="status" aria-live="polite"></p>
+<button id="dzenLinkSave" class="primary" type="button">Подтвердить соответствие</button>
+</div></dialog>
 <script src="/admin/manual-cover.js"></script>
 <script src="/admin/dzen-tables.js"></script>
 <script>
@@ -163,6 +173,28 @@ return {id:match?match[1]:"",title:l.title,md:l.url,time:clean(c[2]),other:other
 function stat(md,key){var m=new RegExp("\\*\\*"+key+":\\*\\*\\s*(\\d+)").exec(md);return m?Number(m[1]):0}
 function label(target,title){append(target,el("div","section-head",title))}
 function empty(target,text){append(target,el("div","empty",text))}
+var canonicalLinks=new Map();
+var linkDialog=document.getElementById("dzenLinkDialog"),linkInput=document.getElementById("dzenLinkUrl"),linkSave=document.getElementById("dzenLinkSave"),linkStatus=document.getElementById("dzenLinkStatus"),linkTarget=null,linkBusy=false;
+function openDzenLink(o){
+ if(linkBusy||!o.id||!window.HpiiAdminAuth)return;
+ linkTarget=o;document.getElementById("dzenLinkTitle").textContent=o.title;
+ linkInput.value=o.dzen&&/^https:\/\/dzen\.ru\/a\//.test(o.other||"")?o.other:"";
+ linkStatus.textContent="";linkSave.disabled=false;linkInput.disabled=false;linkDialog.showModal();
+}
+document.getElementById("dzenLinkClose").addEventListener("click",function(){if(!linkBusy)linkDialog.close()});
+linkDialog.addEventListener("cancel",function(e){if(linkBusy)e.preventDefault()});
+linkSave.addEventListener("click",async function(){
+ if(linkBusy||!linkTarget)return;
+ var url;try{var u=new URL(linkInput.value.trim());if(u.origin!=="https://dzen.ru"||!/^\/a\/[A-Za-z0-9_-]{16}\/?$/.test(u.pathname)||u.username||u.password)throw Error();url=u.origin+u.pathname.replace(/\/$/,"")}catch(_){linkStatus.textContent="Нужна прямая ссылка на опубликованную статью Дзена.";return}
+ linkBusy=true;linkSave.disabled=true;linkInput.disabled=true;linkStatus.textContent="Сохраняю подтверждение…";
+ try{
+  var res=await window.HpiiAdminAuth.fetchApi("/api/dzen-link",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:linkTarget.id,dzen_url:url})});
+  if(res.status!=="queued"&&res.status!=="linked")throw Error("Подтверждение не получено");
+  linkStatus.textContent=res.status==="linked"?"Связь уже зарегистрирована.":"Заявка сохранена. Связь появится после проверки каталога Дзена и очередной синхронизации. Если публикация ещё не попала в каталог, заявка останется на проверке.";
+  if(res.status==="linked")void refresh();
+ }catch(e){var errors={dzen_url_already_linked:"Эта ссылка уже привязана к другой статье.",article_already_linked:"У статьи уже есть другая подтверждённая ссылка.",route_not_found:"Сервер ещё не обновлён."};linkStatus.textContent=errors[e.message]||("Не удалось сохранить: "+e.message);linkSave.disabled=false;linkInput.disabled=false}
+ finally{linkBusy=false}
+});
 function item(target,o,type){var row=append(target,el("article","item"+(type==="dzen"?" item-dzen":"")));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
 if(type==="dzen"){var check=el("input");check.type="checkbox";check.checked=selected.has(o.id);check.title="Включить обложку в ZIP";check.setAttribute("aria-label","Выбрать обложку: "+o.title);check.disabled=!o.cover;check.addEventListener("change",function(){if(check.checked)selected.add(o.id);else selected.delete(o.id)});heading.appendChild(check);heading.appendChild(document.createTextNode(" "))}
 if(title){var a=append(heading,el("a",null,o.title));a.href=title;a.target="_blank";a.rel="noopener"}else heading.appendChild(document.createTextNode(o.title));
@@ -173,6 +205,7 @@ var ops=append(row,el("div","actions"));
 function group(name){return append(ops,el("div","action-group "+name))}
 function anchor(target,text,url){if(!href(url))return;var a=append(target,el("a",null,text));a.href=url;a.target="_blank";a.rel="noopener"}
 if(type==="dzen"){
+if(o.sitePublished&&o.id&&!canonicalLinks.has(o.id)){var bind=append(group("action-link"),el("button","small","Привязать Дзен"));bind.addEventListener("click",function(){openDzenLink(o)})}
 if(!o.dzen){var statusOps=group("action-status");if(marks[o.id]){var revert=append(statusOps,el("button","small","Вернуть в список"));revert.addEventListener("click",function(){setMark(o.id,null)})}else{
 var schedule=append(statusOps,el("button","small","В отложенных"));schedule.addEventListener("click",function(){setMark(o.id,"scheduled")});
 var manual=append(statusOps,el("button","small","Уже опубликована"));manual.addEventListener("click",function(){setMark(o.id,"published_manual")})}}
@@ -210,6 +243,9 @@ if(!md[0].includes("## Следующие выпуски")||!md[1].includes("## 
 data={q:siteRows(md[0],"queue"),problem:siteRows(md[0],"attention"),done:siteRows(md[0],"done"),dp:dzenRows(md[1],1),di:dzenRows(md[1],2),dd:dzenRows(md[1],3)};
 document.getElementById("kQueue").textContent=data.q.length;document.getElementById("kProblem").textContent=data.problem.length;
 document.getElementById("kDone").textContent=data.done.length;
+canonicalLinks=new Map();
+try{var n=await fetch("https://raw.githubusercontent.com/AfterDark1000/iipike-site/main/news.json?v="+Date.now(),{cache:"no-store"});if(n.ok){(await n.json()).forEach(function(r){if(r.site_first_dzen_id&&/^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/.test(r.site_first_dzen_url||""))canonicalLinks.set(r.id,r.site_first_dzen_url)});
+data.dp=data.dp.filter(function(o){if(!canonicalLinks.has(o.id))return true;o.dzen=true;o.other=canonicalLinks.get(o.id);data.dd.unshift(o);return false});data.dd.forEach(function(o){if(canonicalLinks.has(o.id))o.other=canonicalLinks.get(o.id)})}}catch(_){}
 try{var catResult=await fetch("https://raw.githubusercontent.com/AfterDark1000/dzen-telegram-crosspost/main/editorial_full_catalog.json?v="+Date.now(),{cache:"no-store"});if(catResult.ok)reconcileDzenCatalog(await catResult.json())}catch(_){/* The GitHub queue is still usable when the catalog cannot be reached. */}
 document.getElementById("updated").textContent="Прочитаны журналы GitHub · "+new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"})+" · время загрузки, не выпуска";
 render()}catch(err){data=null;panel.replaceChildren();notice(panel,"Не удалось прочитать живые отчёты: "+err.message+". Ни один статус не подменяется демонстрацией.","error");document.getElementById("updated").textContent="Данные недоступны · проверь ссылки на журналы";["kQueue","kProblem","kDone","kDzen"].forEach(function(id){document.getElementById(id).textContent="—"})}finally{refreshButton.disabled=false}}
