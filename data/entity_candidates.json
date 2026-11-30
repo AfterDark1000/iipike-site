@@ -229,6 +229,18 @@
           "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
         }
       ]
+    },
+    {
+      "key": "university-of-richmond",
+      "name": "University of Richmond",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "richmond-datareel-ai-film-analysis-20261120",
+          "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
+        }
+      ]
     }
   ],
   "products": [
@@ -527,6 +539,19 @@
         {
           "article_id": "stanford-tracer-icu-delirium-20261120",
           "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
+        }
+      ]
+    },
+    {
+      "key": "datareel",
+      "name": "DataReel",
+      "company": "university-of-richmond",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "richmond-datareel-ai-film-analysis-20261120",
+          "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
         }
       ]
     }
