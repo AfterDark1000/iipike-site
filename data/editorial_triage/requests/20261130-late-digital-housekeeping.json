@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_digital_housekeeping_20261126",
+    "title": "ИИ наводит порядок в цифровом хозяйстве",
+    "state": "ready_for_editor",
+    "primary_sequence": 210,
+    "members": [
+      {
+        "sequence": 210,
+        "pool_id": "n-ec4495fd1e81c0db"
+      },
+      {
+        "sequence": 216,
+        "pool_id": "n-5c4bc6a893df28fb"
+      },
+      {
+        "sequence": 484,
+        "pool_id": "n-a57bc798cc95bee6"
+      },
+      {
+        "sequence": 724,
+        "pool_id": "n-79281eb29c9b16ff"
+      }
+    ],
+    "note": "№210 панель памяти и заброшенных задач Muse; №216 автоматическая перелинковка сайта с Claude и Google Search Console; №484 разбор 14 тысяч фотографий с ошибочной рекомендацией удалить любимый снимок; №724 AI Bridge 1.0.1 для Mac: ночной анализ сессий Claude Code и предложения изменений инструкций, которые утверждает человек. Результаты со слов авторов, не подтверждены независимо. Проверить оригинальные демонстрации, журнал релизов AI Bridge, требования, реальные функции, безопасность данных и границы автоматизации. Открыто по явному утверждению главреда."
+  }
+}
