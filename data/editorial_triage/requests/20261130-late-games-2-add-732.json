@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_created_worlds_2_20261129",
+    "title": "Игры, которые сделали с помощью ИИ — выпуск №2",
+    "primary_sequence": 664,
+    "note": "№514 игра о подчинённом агенте: https://news.ycombinator.com/item?id=50599762; №664 POKERACER на Sharp PC-E500: https://x.com/litchi_dev/status/2126152588177641911; №677 сад Godot: https://x.com/KanaWorks_AI/status/2125773511738511621; №683 America Inc., 3109 округов: https://x.com/nathan_liow/status/2126091529097826683; №732 эксперимент Карпати с картой Civilization на данных США, предыстория №683, рассматривается вместе с ним: https://ailately.com/rn/2026-11-29-12. Авторские тексты частично через зеркала; редактору проверить оригиналы, демонстрации, сроки, роль ИИ и отсутствие повторов. Игры/ролики непосредственно не запускались.",
+    "state": "ready_for_editor",
+    "members": [
+      {
+        "sequence": 514,
+        "pool_id": "n-92e4f5865f0df2f9"
+      },
+      {
+        "sequence": 664,
+        "pool_id": "n-a071a97020bbe7c1"
+      },
+      {
+        "sequence": 677,
+        "pool_id": "n-2fe6c0e365fd48ac"
+      },
+      {
+        "sequence": 683,
+        "pool_id": "n-95300310ac6f2924"
+      },
+      {
+        "sequence": 732,
+        "pool_id": "n-4aebf536fc91ea2f"
+      }
+    ]
+  }
+}
