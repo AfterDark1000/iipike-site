@@ -21,6 +21,7 @@ if str(ROOT) not in sys.path:
 
 from scripts.publish_approved_article import approved_article, render_article
 from scripts.site_related import catalog_entries, verified
+from scripts.site_article_edits import original_markdown
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 
@@ -56,7 +57,7 @@ def site_first(root, record):
     # current releases keep the verbatim approved Markdown.
     source_matches = (
         isinstance(data.get("article_markdown"), str)
-        and data["article_markdown"] == inbound.get("article_markdown")
+        and original_markdown(root, data) == inbound.get("article_markdown")
     ) or (
         "article_markdown" not in data
         and isinstance(data.get("paragraphs"), list)
@@ -68,6 +69,23 @@ def site_first(root, record):
             and inbound.get("approved_by") == "human_editor"
             and data.get("title") == record.get("title") == inbound.get("title")
             and data.get("published_at_utc") == record.get("published_at_utc"))
+
+
+def manual_requests(root):
+    """Owner-confirmed correspondence, not evidence of publication by itself."""
+    result = {}
+    for path in sorted((root / "data/dzen_link_requests").glob("*.json")):
+        try:
+            req = json.loads(path.read_text(encoding="utf-8"))
+            if (set(req) != {"schema_version", "article_id", "dzen_url", "confirmed_by"}
+                    or req["schema_version"] != 1 or req["article_id"] != path.stem
+                    or not SLUG.fullmatch(path.stem) or req["confirmed_by"] != "AfterDark1000"
+                    or not re.fullmatch(r"https://dzen\.ru/a/[A-Za-z0-9_-]{16}", req["dzen_url"])):
+                raise ValueError("Invalid request")
+            result[path.stem] = req["dzen_url"]
+        except (ValueError, TypeError, OSError, KeyError):
+            print("DZEN_MANUAL_INVALID: " + path.stem)
+    return result
 
 
 def matches(root, current, catalog):
@@ -89,12 +107,48 @@ def matches(root, current, catalog):
                 raise ValueError("Dzen ID assigned to multiple article types")
             claimed_ids[ident] = r["id"]
     matched = {}
+    requests = manual_requests(root)
+    # Explicit requests take priority. Two requests for the same URL are
+    # ambiguous; neither is applied until the owner corrects the requests.
+    requested_urls = set(requests.values())
+    by_url = {}
+    for entries in trusted.values():
+        for entry in entries:
+            if entry.get("status") == "published_observed_in_feed":
+                by_url.setdefault(entry["dzen_url"], []).append(entry)
+    claimed_urls = {url: r["id"] for r in current for url in
+                    (r.get("dzen_url"), r.get("site_first_dzen_url")) if url}
     for record in current:
+        sid = record["id"]
+        if sid not in requests or not site_first(root, record):
+            continue
+        url = requests[sid]
+        options = by_url.get(url, [])
+        if (list(requests.values()).count(url) != 1 or len(options) != 1
+                or claimed_urls.get(url, sid) != sid):
+            print("DZEN_MANUAL_PENDING_OR_CONFLICT: " + sid)
+            continue
+        entry = options[0]
+        try:
+            eligible = utc(entry["published_at_utc"]) >= utc(record["published_at_utc"]) - dt.timedelta(minutes=10)
+        except (ValueError, TypeError):
+            eligible = False
+        if not eligible or claimed_ids.get(entry["dzen_id"], sid) != sid:
+            print("DZEN_MANUAL_REJECTED: " + sid)
+            continue
+        matched[sid] = entry
+        claimed_ids[entry["dzen_id"]] = sid
+        claimed_urls[url] = sid
+    for record in current:
+        if record["id"] in requests:
+            continue
         if not site_first(root, record):
             continue
         published = utc(record["published_at_utc"])
         options = []
         for entry in trusted.get(clean_title(record["title"]), []):
+            if entry["dzen_url"] in requested_urls:
+                continue
             try:
                 when = utc(entry["published_at_utc"])
             except (ValueError, TypeError):
