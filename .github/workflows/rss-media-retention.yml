@@ -1,0 +1,74 @@
+name: HPII — retain verified RSS media (NO PUBLICATION)
+on:
+  schedule:
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/rss_media_retention.py'
+      - 'tests/test_rss_media_retention.py'
+      - 'data/rss_media_confirmed.json'
+      - '.github/workflows/rss-media-retention.yml'
+permissions:
+  contents: read
+concurrency:
+  group: hpii-rss-media-retention
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - run: python3 -m unittest discover -s tests -p 'test_rss_media_retention.py' -v
+      - run: python3 scripts/rss_media_retention.py
+  cleanup:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - name: Recheck fresh main and remove only confirmed expired derivatives
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git reset --hard origin/main
+          python3 scripts/rss_media_retention.py --apply
+          if git diff --quiet; then
+            echo 'RSS_MEDIA_RETENTION: nothing safe to remove'
+            exit 0
+          fi
+          git add -u -- assets/vk/ assets/dzen/
+          python3 - <<'PY'
+          import subprocess
+          from scripts.rss_media_retention import media_key
+          lines = subprocess.check_output(['git','diff','--cached','--name-status'],text=True).splitlines()
+          assert lines
+          for line in lines:
+              status, path = line.split('\t')
+              assert status == 'D', line
+              media_key(path)
+          PY
+          git diff --quiet
+          busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed") | select((now - (.created_at | fromdateiso8601)) < 2700)] | length')
+          if [ "$busy" -gt 0 ]; then echo 'Pages busy: defer cleanup'; exit 0; fi
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then echo 'Main changed: defer cleanup'; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(media): prune verified expired RSS JPEG copies [skip ci]'
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
