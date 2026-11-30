@@ -4,7 +4,16 @@ on:
     branches: [main]
     paths:
       - 'scripts/sync_site_first_dzen.py'
+      - 'data/dzen_link_requests/**'
+      - 'tests/test_sync_site_first_dzen.py'
       - '.github/workflows/site-first-dzen-links.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/sync_site_first_dzen.py'
+      - 'tests/test_sync_site_first_dzen.py'
+      - '.github/workflows/site-first-dzen-links.yml'
+      - 'data/dzen_link_requests/**'
   schedule:
     - cron: '17 */2 * * *'
   workflow_dispatch:
@@ -16,7 +25,19 @@ concurrency:
   group: hpii-dzen-site-link-sync
   cancel-in-progress: false
 jobs:
+  verify-requests:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - run: python3 -m unittest discover -s tests -p 'test_*.py' -q
   sync-links:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
