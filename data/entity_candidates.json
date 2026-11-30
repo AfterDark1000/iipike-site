@@ -253,6 +253,18 @@
           "source_url": "https://www.meshy.ai/agent-desktop"
         }
       ]
+    },
+    {
+      "key": "cybernucleus",
+      "name": "CyberNucleus Pty Ltd",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "ai-four-digital-housekeeping-20261130",
+          "source_url": "https://aibridge.sh/changelog"
+        }
+      ]
     }
   ],
   "products": [
@@ -577,6 +589,19 @@
         {
           "article_id": "meshy-agent-desktop-3d-printing-20261130",
           "source_url": "https://www.meshy.ai/agent-desktop"
+        }
+      ]
+    },
+    {
+      "key": "ai-bridge",
+      "name": "AI Bridge",
+      "company": "cybernucleus",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "ai-four-digital-housekeeping-20261130",
+          "source_url": "https://aibridge.sh/changelog"
         }
       ]
     }
