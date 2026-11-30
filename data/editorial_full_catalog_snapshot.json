@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "ca8a63d0b6e6797d7d58e568b9b925b459acdaf6",
-  "source_blob_sha": "3f7aaa333284cecc33e9b4e9585c3c7a31db7e3a",
-  "snapshot_date": "2026-11-29",
+  "source_commit": "94ecf08972a8ed4f8a0b94fe385c4ae0a7541282",
+  "source_blob_sha": "d63a4fd6c18c960377b2e91f3ba0f2c934b99ca4",
+  "snapshot_date": "2026-11-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b0d82da4c2dc51eded76ce4",
+      "title": "Китайцы обучили огромную нейросеть без NVIDIA и выложили её в открытый доступ",
+      "dzen_url": "https://dzen.ru/a/aw2C2kwtxR7e12zk",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для обучения новой китайской нейросети понадобилось 8192 ускорителя, и все они производства Huawei. 17 ноября исследователи из China Telecom опубликовали технический отчёт о разработке семейства моделей Xing 4. А теперь в открытом доступе появились и веса Xing4.1-Preview, нейросети на 285 миллиардов параметров. При обучении использовали китайские ускорители Ascend 910C и программную платформу MindSpore. Причём разраб",
+      "published_at_utc": "2026-11-30T19:31:57+00:00"
+    },
+    {
+      "dzen_id": "6b0d826c0bebac3c9399b696",
+      "title": "Илон Маск запустит миллион спутников для ИИ",
+      "dzen_url": "https://dzen.ru/a/aw2CbAvrrDyTmbaW",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Если проект реализуют полностью, число спутников на орбите Земли вырастет примерно в 50 раз. 25 ноября Федеральная комиссия по связи США (FCC) одобрила проект Starmind компании SpaceX. Илон Маск получил разрешение на развёртывание крупнейшей спутниковой группировки в истории. На высоте от 500 до 1000 километров будут работать вычислительные модули для искусственного интеллекта. Электричество они станут получать от со",
+      "published_at_utc": "2026-11-30T18:31:01+00:00"
+    },
+    {
+      "dzen_id": "6b0d8232ec7e9a1d6042cc29",
+      "title": "Яндекс показал ИИ-секретаря за 20 тысяч рублей, а для поручений Алисе нужна подписка",
+      "dzen_url": "https://dzen.ru/a/aw2CMux-mh1gQswp",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Гаджет крепится к одежде и превращает встречи в расшифровки, договорённости и список задач. 24 ноября Яндекс представил Яндекс Пин, носимое устройство с Алисой AI. Круглый корпус диаметром 34 мм и толщиной 12 мм весит около 16 граммов. Его можно носить на шнурке или крепить к одежде клипсой и магнитом. Запись запускается физической кнопкой. Пин расшифровывает речь почти в реальном времени, сам отделяет одну встречу о",
+      "published_at_utc": "2026-11-30T17:31:05+00:00"
+    },
+    {
+      "dzen_id": "6b0d820346026249a83aa088",
+      "title": "Сотня ИИ-агентов местами превзошла профессиональных аудиторов KPMG",
+      "dzen_url": "https://dzen.ru/a/aw2CA0YCYkmoOqCI",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Четыре месяца понадобилось одной из крупнейших аудиторских компаний мира, чтобы подготовить команду электронных ревизоров. KPMG поручила более чем 100 ИИ-агентам проверить финансовую отчётность крупной британской компании. Параллельно ту же работу выполняли профессиональные аудиторы. Нейросети самостоятельно обменивались информацией, изучали документы, определяли дальнейшие шаги проверки и готовили предварительные за",
+      "published_at_utc": "2026-11-30T16:31:17+00:00"
+    },
+    {
+      "dzen_id": "6b0d81c14c2dc51eded45811",
+      "title": "AMD отправила в производство чип с доработками от нейросети OpenAI",
+      "dzen_url": "https://dzen.ru/a/aw2BwUwtxR7e1FgR",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Искусственный интеллект нашёл способ улучшить электронные схемы, над которыми инженеры AMD работали годами. 18 ноября OpenAI рассказала о результатах совместной работы с AMD над конструкцией флагманских графических процессоров. Нейросети поручили переписывать код, описывающий электронные схемы чипа, и проверять результат с помощью профессиональных инструментов Synopsys. Улучшения по параметрам энергопотребления, прои",
+      "published_at_utc": "2026-11-30T15:31:20+00:00"
+    },
+    {
+      "dzen_id": "6b0d8168a014ea4e04a15c98",
+      "title": "Половина молодых людей, ежедневно пользующихся ИИ, уже пробовала с ним дружить",
+      "dzen_url": "https://dzen.ru/a/aw2BaKAU6k4EoVyY",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В Австралии и Японии половина опрошенной молодёжи уже использовала нейросеть в качестве друга или собеседника. Социологическая компания Gallup и исследовательская лаборатория Digital Wellness Lab опубликовали...",
+      "published_at_utc": "2026-11-30T14:01:25+00:00"
+    },
     {
       "dzen_id": "6b09e64586374908c7e31150",
       "title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
