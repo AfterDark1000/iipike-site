@@ -1,263 +1,167 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-11-29T11:00:03Z",
-  "status": "ok",
+  "generated_at_utc": "2026-11-30T12:22:25Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "ME4f7Hb5R9g",
-      "url": "https://www.youtube.com/shorts/ME4f7Hb5R9g",
-      "title": "🎈 CAN A BALLOON SURVIVE THIS CRAZY EXPERIMENT? 😱🔥 #viral #shortvideo #shorts #explore #feed",
-      "channel": "Navneet Mandal Vlogs",
-      "published_at": "2026-11-28T00:59:34Z",
-      "duration_seconds": 33,
-      "views": 33488,
-      "likes": 878,
-      "subscribers": 1080,
+      "id": "vfQkgHKrN8Y",
+      "url": "https://www.youtube.com/shorts/vfQkgHKrN8Y",
+      "title": "Science Experiments With Unexpected Material Reactions! 🔬 #science #experiments #diy #ideas",
+      "channel": "Beamish",
+      "published_at": "2026-11-26T01:00:31Z",
+      "duration_seconds": 174,
+      "views": 337186,
+      "likes": 4288,
+      "subscribers": 2760000,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-29T11:00:03Z",
+      "statistics_checked_at": "2026-11-30T12:22:25Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": 1000.0,
-      "rank_score": 13.81,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "An instructional video clip showing a red balloon held over a flame popping, followed by a person reacting, showing a life-hack video of filling the balloon with water, then the person testing it in real life successfully without popping.",
-        "observed_audio": "Upbeat background music, spoken commentary in Hindi, and sound effects corresponding to the actions on screen.",
-        "hook_0_3s": "A red balloon is brought close to a burning candle, creating immediate tension about whether it will pop.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "A red balloon is held near a candle flame in a split-screen or inserted tutorial clip.",
-            "editing": "Direct cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:02",
-            "visible_action": "A young man sitting at a table with a small oil lamp reacts and talks to the camera.",
-            "editing": "Jump cut from tutorial to reaction",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:09",
-            "visible_action": "Tutorial snippet showing a balloon being filled with water from a tap.",
-            "editing": "Quick cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:11",
-            "visible_action": "The person in the room fills his own red balloon with water over a sink.",
-            "editing": "Cut to live reaction/testing",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26",
-            "visible_action": "The person holds the water-filled balloon over the burning lamp, testing the hack.",
-            "editing": "Direct shot",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:30",
-            "visible_action": "A balloon dropped on the ground bursting and splashing.",
-            "editing": "Final clip ending cut",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Reaction and verification format where a life-hack/experiment from another video is tested step-by-step by the creator with commentary.",
-        "transfer_to_hpii": "Demonstrating an AI capability or trend (e.g., a viral AI trick or prompt) on one side, and testing whether it actually works in real-time with genuine reactions on the other side.",
-        "what_not_to_copy": "Do not replicate balloons, candles, water filling, or specific physical science experiments unrelated to AI news.",
-        "limitations": "Audio translation is summarized through general context; exact translation of every single spoken Hindi word may vary slightly.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-11-29T11:00:09Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "growth_views_per_hour": 601.5,
+      "rank_score": 11.99,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     },
     {
-      "id": "PmxiIHX5mvM",
-      "url": "https://www.youtube.com/shorts/PmxiIHX5mvM",
-      "title": "ek tir se do nisane end tk dekho #explore #comedy #funny",
-      "channel": "Chaudhari Pradip",
-      "published_at": "2026-11-27T06:29:27Z",
-      "duration_seconds": 11,
-      "views": 32620,
+      "id": "cAZ8j2UhMh0",
+      "url": "https://www.youtube.com/shorts/cAZ8j2UhMh0",
+      "title": "Gen z daughter vs Millennial mom😂 #shorts #funny #relatable #genz #genalpha",
+      "channel": "The Happy Hour",
+      "published_at": "2026-11-23T15:43:28Z",
+      "duration_seconds": 46,
+      "views": 382099,
       "likes": null,
-      "subscribers": 663,
+      "subscribers": 104000,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-29T11:00:03Z",
+      "statistics_checked_at": "2026-11-30T12:22:25Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 895.6,
-      "rank_score": 13.32,
+      "growth_views_per_hour": 57.2,
+      "rank_score": 11.42,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Двое молодых мужчин на улице: один в красной футболке держит игрушечный лук со стрелами, другой в желтой кофте с прической-пучком смотрит рядом. На заднем плане стоят девушки у лавочки. Затем показывают мужчину в черном жилете и очках на лавочке, в которого прилетает стрела с присоской.",
-        "observed_audio": "Разговор на иностранном языке (хинди/урду), звуковые эффекты попадания предмета.",
-        "hook_0_3s": "Парень в красном держит игрушечный лук и целится, заявляя о неожиданном эффекте выстрела.",
-        "timeline": [
-          {
-            "time": "00:00-00:03",
-            "visible_action": "Мужчина в красном держит игрушечный лук, рядом мужчина в желтом координирует процесс.",
-            "editing": "Статичный кадр с крупным планом.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04-00:06",
-            "visible_action": "Смена кадра на лавочку в парке, куда прилетает игрушечная стрела в голову сидящего мужчины.",
-            "editing": "Прямая склейка.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:07-00:10",
-            "visible_action": "Мужчины с луком пугаются и убегают после реакции пострадавшего.",
-            "editing": "Прямая склейка с возвратом к первому плану.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Комедийный скетч с неожиданным попаданием и реакцией персонажей.",
-        "transfer_to_hpii": "Использовать механику неожиданного бага или сбоя от новой нейросети: разработчик запускает простую задачу, а результат непредсказуемо прилетает в совершенно другую систему или сервис.",
-        "what_not_to_copy": "Буквальное воспроизведение сцены с игрушечным луком, стрельбой и дешевым реквизитом.",
-        "limitations": "Перевод реплик не производился детально из-за отсутствия точного знания диалекта.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-11-29T11:00:13Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "jAQiW86Zigk",
-      "url": "https://www.youtube.com/shorts/jAQiW86Zigk",
-      "title": "Why Is Slurping Noodles NOT Rude in Japan?! 🍜🤯",
-      "channel": "Wait, That's Weird!",
-      "published_at": "2026-11-26T18:18:17Z",
-      "duration_seconds": 25,
-      "views": 4539,
-      "likes": 46,
-      "subscribers": 32,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-29T11:00:03Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 2.0,
-      "rank_score": 6.29,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Анимация в стиле стикменов. Сцена в рамэн-кафе, главный герой ест суп с лапшой, пытаясь есть бесшумно, пока остальные громко хлюпают. Далее демонстрируются виды лапши и объясняются причины хлюпанья (охлаждение, аромат), после чего герой пытается хлюпнуть и неудачно пачкается.",
-        "observed_audio": "Динамичная закадровая озвучка на английском языке с поясняющими звуковыми эффектами хлюпанья и шума.",
-        "hook_0_3s": "Стикменоподобный персонаж за столом в рамэн-кафе с миской лапши, крупные титры с вопросом о правилах этикета.",
+        "observed_visuals": "Мать в традиционном индийском наряде и дочь-подросток в современной одежде разыгрывают диалоговые сценки в комнате. На видео наложены субтитры с подписью.",
+        "observed_audio": "Разговор двух женщин на хинди с эмоциональными интонациями, слышен закадровый или разговорный звук диалога.",
+        "hook_0_3s": "Мама и дочка стоят напротив друг друга в комнате, начиная диалог на повышенных тонах с активной жестикуляцией.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Показ персонажей за стойкой рамэн-кафе, у персонажей по бокам надписи 'SLURP!'",
-            "editing": "Статичный анимированный кадр с крупным текстом-субтитром",
+            "visible_action": "Мать и дочь стоят в комнате, общаясь и жестикулируя",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:05",
-            "visible_action": "Центральный персонаж ест бесшумно, соседи хлюпают",
-            "editing": "Переход к анимации с поясняющим текстом",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:09",
-            "visible_action": "Список видов лапши (Ramen, Soba, Udon)",
-            "editing": "Смена кадра на белый фон со списком",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:14",
-            "visible_action": "Графическая демонстрация потоков воздуха при хлюпанье для охлаждения лапши",
-            "editing": "Анимация со стрелками и термометром",
+            "time": "00:10",
+            "visible_action": "Женщины стоят возле дивана, мама хлопает в ладоши",
+            "editing": "Смена ракурса/монтажная склейка",
             "confidence": "seen"
           },
           {
             "time": "00:22",
-            "visible_action": "Герой делает попытку громко хлюпнуть и пачкает лицо лапшой",
-            "editing": "Финальный гэговый кадр с надписью 'SPLAT!'",
+            "visible_action": "Дочь сидит на диване с микрофоном, мама сидит рядом",
+            "editing": "Прямая склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:33",
+            "visible_action": "Дочь держит розовую бутылку, затем встает и идет на кухню, мама следует за ней",
+            "editing": "Быстрое движение камеры, склейка",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Образовательный анимационный скетч с контрастом между социальными нормами и личным опытом персонажа, объясняющий причину привычки через наглядную графику.",
-        "transfer_to_hpii": "Использовать контраст 'официально принятый стандарт против реального поведения пользователя' при разборе технологических инноваций в новостях об ИИ, визуализируя скрытые процессы (например, почему модель генерирует бред) через простую анимацию.",
-        "what_not_to_copy": "Не копировать стилистику рисованных стикменов, тему японской еды и звуковые эффекты хлюпанья.",
-        "limitations": "Анализ выполнен по кадрам рисованного видеоряда, точная скорость и ритм монтажа могут отличаться в оригинале из-за дискретности выборки.",
+        "format_mechanic": "Комедийный скетч-диалог поколений через непонимание сленга и привычек, построенный на контрасте реакций старшего и младшего возраста.",
+        "transfer_to_hpii": "Создать ролик, где разработчик старшего поколения пытается понять сленг современных ИИ-моделей (галлюцинации, промпты, токены), а ИИ-ассистент поправляет его с юмором.",
+        "what_not_to_copy": "Не копировать сюжетные диалоги про хлопки, еду и бытовые сленговые слова напрямую, а также дизайн интерьера.",
+        "limitations": "Перевод реплик с хинди inferred, так как точный лингвистический анализ не проводился.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-29T11:00:17Z",
+      "analyzed_at_utc": "2026-11-30T12:23:35Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "Bt8e_HmS3Ho",
-      "url": "https://www.youtube.com/shorts/Bt8e_HmS3Ho",
-      "title": "The Strange Twist in the Flock Camera Story #shorts",
-      "channel": "Danjuma Consult Tech",
-      "published_at": "2026-11-24T06:00:09Z",
-      "duration_seconds": 55,
-      "views": 6,
-      "likes": 0,
-      "subscribers": 13,
+      "id": "zaWs6MDH5hQ",
+      "url": "https://www.youtube.com/shorts/zaWs6MDH5hQ",
+      "title": "ചന്ദ്രൻ എന്താ നമ്മുടെ കൂടെ വരുന്നത്? 🌕|നമ്മൾ എവിടെ പോയാലും ചന്ദ്രൻ കൂടെയുണ്ടോ? 😳 |Moon Follows You?!",
+      "channel": "enthyeee ",
+      "published_at": "2026-11-30T11:30:12Z",
+      "duration_seconds": 47,
+      "views": 880,
+      "likes": null,
+      "subscribers": 197,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-29T11:00:03Z",
+      "statistics_checked_at": "2026-11-30T12:22:25Z",
       "is_confirmed_short": false,
-      "search_family": "story",
-      "format_family_guess": "story",
-      "growth_views_per_hour": 0.0,
-      "rank_score": 0.05,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": null,
+      "rank_score": 7.29,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "На протяжении всего видео показывается ночной фасад здания с лестницей и фонарем, поверх которого наложены анимированные заголовки, плашки и иконки. Кадр статичен (цикл одной и той же фоновой фотографии).",
-        "observed_audio": "Мужской закадровый голос на английском языке произносит утренний выпуск новостей с ровной новостной интонацией.",
-        "hook_0_3s": "На экране статичное ночное здание, плашка 'MORNING BRIEF', 'A strange twist', и голос начинает: 'Good morning, it's Tuesday...'",
+        "observed_visuals": "Animated video featuring a character in a bus at night, discussing why the moon seems to follow them, using visual physics diagrams and illustrations.",
+        "observed_audio": "Voiceover narration in Malayalam accompanied by background sound effects and music.",
+        "hook_0_3s": "Close-up animation of a character's eye with overlay text asking if you noticed something while traveling at night.",
         "timeline": [
           {
-            "time": "00:00 - 00:10",
-            "visible_action": "Статичный кадр ночного дома, появляются всплывающие плашки с текстом о камерах.",
-            "editing": "Статичное изображение с наложенной текстовой графикой и появлением плашек.",
+            "time": "00:00",
+            "visible_action": "Close up of animated character's face and eye",
+            "editing": "Jump cut to wider angle",
             "confidence": "seen"
           },
           {
-            "time": "00:11 - 00:20",
-            "visible_action": "Тот же статичный кадр дома, смена плашек с текстом про Стокгольм и критику систем.",
-            "editing": "Появление новых текстовых блоков поверх фона.",
+            "time": "00:02",
+            "visible_action": "Character sitting inside a bus at night looking out the window at the moon",
+            "editing": "Cut to bus driving exterior",
             "confidence": "seen"
           },
           {
-            "time": "00:21 - 00:32",
-            "visible_action": "Тот же фон, появление плашек о протестах в Монреале.",
-            "editing": "Смена текстовых плашек под закадровый голос.",
+            "time": "00:04",
+            "visible_action": "Bus driving past houses and palm trees with the moon in the background",
+            "editing": "Direct cut",
             "confidence": "seen"
           },
           {
-            "time": "00:33 - 00:42",
-            "visible_action": "Тот же фон, вывод плашки с реакцией индустрии.",
-            "editing": "Смена текстовых плашек.",
+            "time": "00:07",
+            "visible_action": "Arrows pointing left and right showing the moon staying in position",
+            "editing": "Cut back to bus interior",
             "confidence": "seen"
           },
           {
-            "time": "00:43 - 00:54",
-            "visible_action": "Тот же фон, появление белого информационного блока с выводами и галочками.",
-            "editing": "Появление финального графического блока и исчезновение в конце.",
+            "time": "00:14",
+            "visible_action": "Conductor asking for a ticket",
+            "editing": "Cut to exterior parallax illustration",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:22",
+            "visible_action": "Explanation of parallax with graphs and diagrams",
+            "editing": "Fast transitions between scientific graphics",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Формат утреннего новостного дайджеста с неизменным фоновым изображением и последовательным появлением текстовых плашек под динамичный закадровый голос.",
-        "transfer_to_hpii": "Использовать статичный фон с пошаговой визуализацией ключевых тезисов на текстовых плашках и списком выводов с галочками для разбора новостей об искусственном интеллекте.",
-        "what_not_to_copy": "Не копировать конкретную тему про камеры наблюдения, фотографии домов и текст сценария.",
-        "limitations": "Визуальный ряд ограничен одной статичной фотографией здания, реальные видеоматериалы или спикеры в кадре отсутствуют.",
+        "format_mechanic": "Explaining an everyday phenomenon using animated characters, visual analogies, and scientific breakdown steps.",
+        "transfer_to_hpii": "Apply this format to explain AI hallucinations or the illusion of sentience, showing how simple inputs create complex misinterpretations.",
+        "what_not_to_copy": "Do not copy the exact topic about the moon or character designs.",
+        "limitations": "Audio language is not fully translated in visuals except for English subtitles.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-29T11:00:21Z",
+      "analyzed_at_utc": "2026-11-30T12:23:40Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "vfQkgHKrN8Y",
+      "code": "analysis_failed"
+    }
+  ]
 }
