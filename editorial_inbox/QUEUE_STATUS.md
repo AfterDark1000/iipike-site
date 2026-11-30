@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 14 · **Заблокированы:** 0 · **Опубликованы через site-first:** 296
+**В очереди:** 6 · **Готовы:** 0 · **Ждут интервал:** 6 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 12 · **Заблокированы:** 0 · **Опубликованы через site-first:** 296
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -16,13 +16,13 @@
 | **2** | [В Британии создали ходунки, которые разговаривают с человеком](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/bristol-smart-walker-saw-20261118.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 12:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/bristol-smart-walker-saw-20261118.webp) |
 | **3** | [Google придумала, как снизить расходы на работу ИИ-агентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-tool-retrieval-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 13:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-tool-retrieval-20261119.webp) |
 | **4** | [Школы США готовы отказаться от Google из-за навязанных нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-school-search-ai-petition-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 14:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-school-search-ai-petition-20261126.webp) |
+| **5** | [Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/hugging-face-malicious-gguf-models-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 15:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/hugging-face-malicious-gguf-models-20261127.webp) |
+| **6** | [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ideogram-4-6-image-editing-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 16:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ideogram-4-6-image-editing-20261119.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
 | Материал | Состояние | Причина | Обложка |
 |---|---|---|---|
-| [Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/hugging-face-malicious-gguf-models-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Ideogram обошла Google и OpenAI в редактировании фотографий](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ideogram-4-6-image-editing-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Касперский поставит охранника между сотрудниками и нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kaspersky-ai-firewall-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [18-летний студент собрал 53000 нерешённых математических задач и позвал на помощь нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/left-to-solve-ai-math-problems-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Microsoft превращает документы Word и PDF в полноценные видеоролики](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-copilot-clipchamp-document-video-20261117.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
