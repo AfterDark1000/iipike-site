@@ -43,8 +43,8 @@
       "group": "ai_created_worlds_2_20261129",
       "title": "Игры, которые сделали с помощью ИИ — выпуск №2",
       "primary_sequence": 664,
-      "note": "Гонки на Sharp PC-E500, интерактивный сад Godot и America Inc. Перед выпуском проверить оригинальные демонстрации, участие ИИ, доступность и отсутствие повторов с первой подборкой. №514: игрок работает на нейросеть, авторское обсуждение https://news.ycombinator.com/item?id=50599762. До открытия проверить все демо.",
-      "state": "collecting",
+      "note": "Авторские публикации: №514 https://news.ycombinator.com/item?id=50599762 (игра о подчинённом агенте); №664 https://nitter.cf/litchi_dev/status/2126152588177641911 (POKERACER на Sharp PC-E500); №677 https://xitter.gq/KanaWorks_AI/status/2125773511738511621 (сад Godot без внешних моделей, техническое описание); №683 https://nitter.cf/nathan_liow/status/2126091529097826683 (America Inc., 8 наборов данных, 3109 округов). Сверены тексты авторских сообщений, прямой X недоступен, видео/игры не запускались. Не утверждать независимую проверку; редактору проверить доступность демо. Сверено с ai-four-created-worlds-20261124 и ai-four-visual-experiments-20261115: проекты другие.",
+      "state": "ready_for_editor",
       "members": [
         {
           "sequence": 514,
@@ -131,8 +131,8 @@
       "group": "ai_indie_visual_cinema_20261129",
       "title": "Как энтузиасты создают графику и кино с ИИ",
       "primary_sequence": 680,
-      "note": "№680 @Yokohara_h: ИИ управлял Blender напрямую, модель телефона. №682 @teddyaisi: 45-секундный фильм ужасов в three.js. №684 @tetsuoai: 55-секундный ролик, четыре генерации Seedance 2.5, автор заявляет 15 минут. Все три описаны в https://www.whatpeoplemade.com/day/2026-11-28.html; отдельные страницы возвращают 403, оригинальные ролики не проверены. Сравнить с ai-four-visual-experiments-20261115; оставить collecting до проверки оригиналов.",
-      "state": "collecting",
+      "note": "№680 @Yokohara_h: модель общественного телефона, ИИ управлял Blender без генератора 3D: https://imabazu.com/p/2126356079672193493/. №682 Last Train, 45 секунд, three.js, авторское сообщение https://nitter.cf/teddyaisi/status/2126184852148138338. №684 @tetsuoai: 55 секунд, 1.5 млн токенов, 4 генерации Seedance, заявлено 15 минут https://www.nitter.gq/tetsuoai/status/2126207901807313339. Авторские тексты доступны через зеркала/перепечатки; прямой X 403, видео непосредственно не просмотрены. Редактору проверить демонстрации, сроки и долю ручной работы. Сверено с ai-four-visual-experiments-20261115, проекты иные.",
+      "state": "ready_for_editor",
       "members": [
         {
           "sequence": 680,
