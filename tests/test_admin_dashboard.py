@@ -23,7 +23,9 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertNotIn("github_pat_", self.html)
         self.assertNotIn("api.github.com/repos/", self.html)
         self.assertNotIn('method="post"', self.html.lower())
-        self.assertNotIn('method:"POST"', self.html)
+        # Owner mutations are restricted to the authenticated gateway.
+        self.assertEqual(self.html.count('method:"POST"'), 1)
+        self.assertIn('window.HpiiAdminAuth.fetchApi("/api/dzen-link"', self.html)
         self.assertIn("localStorage.setItem(MARKS_KEY", self.html)
         self.assertIn("Отметки для Дзена сохраняются только в текущем браузере", self.html)
         self.assertIn("https://raw.githubusercontent.com/AfterDark1000/iipike-site/editorial-intake/", self.html)
@@ -40,6 +42,12 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertIn('result.status!=="cover_attached"',script)
         self.assertNotIn("api.github.com",script)
         self.assertNotIn("publish",script.split("const messages=")[0])
+
+    def test_manual_dzen_link_uses_published_article_and_canonical_mapping(self):
+        for phrase in ('id="dzenLinkDialog"', 'o.sitePublished&&o.id&&!canonicalLinks.has(o.id)',
+                       'window.HpiiAdminAuth.fetchApi("/api/dzen-link"',
+                       'res.status==="linked"', 'canonicalLinks.set(r.id,r.site_first_dzen_url)'):
+            self.assertIn(phrase, self.html)
 
     def test_existing_release_files_untouched(self):
         self.assertTrue((ROOT / ".github/workflows/site-first-scheduled-release.yml").is_file())
