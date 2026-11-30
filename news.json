@@ -10356,5 +10356,31 @@
     "products": [
       "chatgpt"
     ]
+  },
+  {
+    "title": "Одна картина, 350 попыток и $715. Зачем Claude так мучился?",
+    "summary": "Эллиот Бонневиль поручил Claude Code нарисовать картину программным кодом. Десять агентов-художников, 350 итераций и $715 по тарифам API; фактическая сумма расходов неизвестна.",
+    "published": "2026-11-30",
+    "source_url": "https://elliotbonneville.com/a-715-painting/",
+    "cover": "assets/editorial/claude-code-715-painting-20261128.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎨 Десять ИИ-художников рисовали ОДНУ картину два дня",
+    "vk_summary": "Эллиот Бонневиль поручил Claude Code создать картину мазок за мазком при помощи программного кода. Десять ИИ-агентов подготовили сотни вариантов за два дня. По тарифам API вычисления стоили бы $715.",
+    "published_at_utc": "2026-11-30T16:45:51Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-28",
+    "id": "claude-code-715-painting-20261128",
+    "url": "articles/claude-code-715-painting-20261128/",
+    "topics": [
+      "images",
+      "agents"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude",
+      "claude-code"
+    ]
   }
 ]
