@@ -161,8 +161,17 @@ def apply_request(pool, routes_doc, collections_doc, request, *, source):
             if (current is not None and
                     current.get("group") not in (None, group)):
                 raise ValueError("Item is already reserved for another group")
-            if current and current["decision"] == "hot" or item["priority"] == "high":
-                raise ValueError("Hot stories must remain standalone")
+            # An already-ready promoted leader can be replayed or updated
+            # without dropping its priority. New groups cannot absorb hot items.
+            promoted_leader = (old is not None and old["state"] == "ready_for_editor"
+                               and col["state"] == "ready_for_editor"
+                               and seq == old["primary_sequence"]
+                               and current is not None and current.get("group") == group
+                               and current["decision"] == "linked_primary"
+                               and current["lane"] == "long")
+            if ((current and current["decision"] == "hot")
+                    or (item["priority"] == "high" and not promoted_leader)):
+                raise ValueError("Hot stories must remain standalone or an existing ready primary")
         # An already registered collection must not be silently reattached elsewhere.
         if old is None and any(x.get("group") == group for x in newroutes["items"]
                                if x["sequence"] not in {m["sequence"] for m in col["members"]}):

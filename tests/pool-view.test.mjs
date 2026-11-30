@@ -71,3 +71,14 @@ test("rejects malformed input and mismatched routing instead of inventing status
   assert.throws(()=>buildRows({...sample,items:[sample.items[0],sample.items[0]]},routes),
     /Повтор новости/);
 });
+
+test("promoted linked primary stays linked and appears in hot filter", () => {
+  const pool = {...sample,items:sample.items.map(x=>x.sequence===1?{...x,priority:"high"}:x)};
+  const routing = {...routes,items:routes.items.map(x=>x.sequence===1?{...x,decision:"linked_primary",group:"group_a",group_primary:1}:x)};
+  const rows = buildRows(pool,routing);
+  assert.equal(rows[0].decision,"linked_primary");
+  assert.equal(rows[0].group,"group_a");
+  assert.equal(rows[0].group_primary,1);
+  assert.deepEqual(ids(selectRows(rows,{view:"hot"})),[1,2,58]);
+  assert.equal(counts(rows).hot,3);
+});

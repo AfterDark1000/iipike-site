@@ -37,6 +37,8 @@ def read_request(path):
     doc = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
         return validate_owner_operation(doc)
+    if isinstance(doc, dict) and doc.get("action") == "promote_linked_primary":
+        return validate_promotion(doc)
     if isinstance(doc, dict) and doc.get("action") in {
             "collection_upsert", "collection_release_member"}:
         return editorial_collections.validate_request(doc)
@@ -119,22 +121,93 @@ def protected_owner_ids(routes_doc, collections, root):
     return protected
 
 
+def validate_promotion(doc):
+    """Approved sorter request, bound to the exact existing group."""
+    if (type(doc) is not dict or set(doc) != {"schema_version", "action", "worker", "approval", "items"}
+            or type(doc["schema_version"]) is not int or doc["schema_version"] != 1
+            or doc["action"] != "promote_linked_primary"
+            or doc["worker"] != "hpii-morning-triage"
+            or doc["approval"] != "explicit_chief_editor_chat_command"
+            or type(doc["items"]) is not list or not 1 <= len(doc["items"]) <= 100):
+        raise ValueError("Invalid linked promotion approval")
+    ids, seqs = set(), set()
+    for row in doc["items"]:
+        if (type(row) is not dict or set(row) != {"pool_id", "sequence", "group"}
+                or type(row["pool_id"]) is not str or not POOL_ID.fullmatch(row["pool_id"])
+                or type(row["sequence"]) is not int or row["sequence"] < 1
+                or type(row["group"]) is not str or not row["group"]
+                or row["pool_id"] in ids or row["sequence"] in seqs):
+            raise ValueError("Invalid or duplicate linked promotion item")
+        ids.add(row["pool_id"])
+        seqs.add(row["sequence"])
+    return doc
+
+
+def promote_primaries(pool, routes_doc, collections, items, *, root):
+    """Only priority changes; all group routes, members and reservations survive."""
+    editorial_collections.validate_document(collections, pool, routes_doc)
+    updated = copy.deepcopy(pool)
+    by_id = {i["id"]: i for i in updated["items"]}
+    routes = {r["pool_id"]: r for r in routes_doc["items"]}
+    managed = {c["group"]: c for c in collections["items"]}
+    briefs = editorial_routing.reserved_brief_ids(root)
+    applied, unchanged, skipped = [], [], []
+    for row in items:
+        sid, seq = row["pool_id"], row["sequence"]
+        item, route = by_id.get(sid), routes.get(sid, {})
+        group = route.get("group")
+        col = managed.get(group)
+        reason = None
+        if not item or item["sequence"] != seq:
+            reason = "missing_or_changed_id"
+        elif item["status"] != "queued":
+            reason = "already_reserved_or_closed"
+        elif (not group or route.get("decision") != "linked_primary"
+              or route.get("lane") != "long" or route.get("group_primary") != seq
+              or ("group" in row and row["group"] != group)
+              or (col and (col["state"] != "ready_for_editor" or col["primary_sequence"] != seq))):
+            reason = "not_ready_linked_primary"
+        elif sid in briefs:
+            reason = "protected_collection_or_brief"
+        elif any(r.get("group_primary") != seq or
+                 (r["pool_id"] != sid and (r["decision"] != "linked_secondary" or r["lane"] != "hold"))
+                 for r in routes.values() if r.get("group") == group):
+            reason = "inconsistent_linked_group"
+        if reason:
+            skipped.append({"sequence": seq, "reason": reason})
+        elif item["priority"] == "high":
+            unchanged.append(seq)
+        else:
+            item["priority"] = "high"
+            applied.append(seq)
+    editorial_collections.validate_document(collections, updated, routes_doc)
+    return updated, {"applied": applied, "unchanged": unchanged, "skipped": skipped}
+
+
 def move_route(pool, routes_doc, collections, request, *, root, source):
     validate_owner_operation(request)
     if request["action"] != "owner_move_route":
         raise ValueError("Expected owner route transfer")
     editorial_collections.validate_document(collections, pool, routes_doc)
     protected = protected_owner_ids(routes_doc, collections, root)
-    allowed, skipped = [], []
+    allowed, skipped, promotions = [], [], []
     decision = request["decision"]
+    by_route = {r["pool_id"]: r for r in routes_doc["items"]}
     for row in request["items"]:
-        if row["pool_id"] in protected:
+        if (decision == "hot" and row["pool_id"] in protected
+                and by_route.get(row["pool_id"], {}).get("decision") == "linked_primary"):
+            promotions.append(row)
+        elif row["pool_id"] in protected:
             skipped.append({"sequence": row["sequence"], "reason": "protected_collection_or_brief"})
         else:
             allowed.append({**row, "decision": decision, "lane": DECISION_LANE[decision],
                             "priority": OWNER_ROUTES[decision]})
     updated, routed, summary = apply_request(pool, routes_doc, {"items": allowed}, source=source)
     summary["skipped"].extend(skipped)
+    if promotions:
+        updated, promotion_summary = promote_primaries(updated, routed, collections, promotions, root=root)
+        for key in summary:
+            summary[key].extend(promotion_summary[key])
     editorial_collections.validate_document(collections, updated, routed)
     return updated, routed, summary
 
@@ -255,6 +328,9 @@ def consume(root=ROOT):
             elif request["action"] == "owner_move_route":
                 next_pool, next_route, summary = move_route(pool, route, collections, request, root=root, source=source)
                 next_collections = collections
+            elif request["action"] == "promote_linked_primary":
+                next_pool, summary = promote_primaries(pool, route, collections, request["items"], root=root)
+                next_route, next_collections = route, collections
             elif request["action"] in {"collection_upsert", "collection_release_member"}:
                 next_pool, next_route, next_collections, summary = (
                     editorial_collections.apply_request(
