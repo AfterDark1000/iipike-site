@@ -217,6 +217,18 @@
           "source_url": "https://architectlabs.com/blog/frostbite"
         }
       ]
+    },
+    {
+      "key": "stanford-university",
+      "name": "Stanford University",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "stanford-tracer-icu-delirium-20261120",
+          "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
+        }
+      ]
     }
   ],
   "products": [
@@ -502,6 +514,19 @@
         {
           "article_id": "architect-labs-frostbite-ai-cpu-20261118",
           "source_url": "https://architectlabs.com/blog/frostbite"
+        }
+      ]
+    },
+    {
+      "key": "tracer",
+      "name": "TRACER",
+      "company": "stanford-university",
+      "status": "candidate",
+      "first_seen": "2026-11-30",
+      "evidence": [
+        {
+          "article_id": "stanford-tracer-icu-delirium-20261120",
+          "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
         }
       ]
     }
