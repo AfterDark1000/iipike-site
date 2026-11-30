@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor50-337-approve-20261130.json",
+  "request_sha256": "a1c5f09424d1e6ecb5c6517a85b0ac4d68f54772584cb8a571611cc98cae41d7",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-def7dfc6bcfd4fb9",
+  "pool_sequence": 337,
+  "pool_status": "approved",
+  "claimed_at": "2026-11-30T18:03:28.154497+00:00",
+  "note": "30.11: главред утвердил подборку четырёх бесплатных инструментов и ссылки на Дзен в Threads и X. Статья и соцтексты сохранены и перечитаны. Все четыре сюжета 149/337/581/691 вошли в материал.",
+  "merged_members": [
+    {
+      "pool_id": "n-9c52b68e170321d3",
+      "pool_sequence": 149,
+      "article_id": "ai-four-free-indie-tools-20261130"
+    },
+    {
+      "pool_id": "n-c29e6ad33e5b930e",
+      "pool_sequence": 581,
+      "article_id": "ai-four-free-indie-tools-20261130"
+    },
+    {
+      "pool_id": "n-7346bab8215466a1",
+      "pool_sequence": 691,
+      "article_id": "ai-four-free-indie-tools-20261130"
+    }
+  ]
+}

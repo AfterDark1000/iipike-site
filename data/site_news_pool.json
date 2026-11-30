@@ -2230,12 +2230,12 @@
       "summary": "13 ноября; со слов автора; найти GitHub",
       "origin": "ХПИИ — добытчик, контрольный проход 15.11.2026",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-15T15:55:00.000Z",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "13 ноября; со слов автора; найти GitHub\n17.11.2026, решение главреда после полной ревизии: Вторая волна повышения приоритета — кандидат после первичной проверки; текущий normal пока сохраняется."
+      "closed_at": "2026-11-30T18:28:50+00:00",
+      "article_id": "ai-four-free-indie-tools-20261130",
+      "note": "13 ноября; со слов автора; найти GitHub\n17.11.2026, решение главреда после полной ревизии: Вторая волна повышения приоритета — кандидат после первичной проверки; текущий normal пока сохраняется.\nОбъединено с №337, article_id=ai-four-free-indie-tools-20261130"
     },
     {
       "id": "n-028901ede977a458",
@@ -5035,12 +5035,12 @@
       "summary": "17 ноября. Автор VoxaDub представил открытый инструмент перевода и озвучивания видео с клонированием голоса; со слов автора.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-20T04:03:18+00:00",
       "review_started_at": "2026-11-30T18:03:28.154497+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "30.11: группа 149/337/581/691. Проверены README четырёх репозиториев: kadirb4rut/voxadub (v0.1.0 03.11, MIT, offline, live experimental, LatentSync 18 GB); mileson/chaojifeng-video-content-creator (MIT, 148 эффектов, правила китайской речи, внешние агент/зависимости); TheAwaken1/os-studio (GPLv3, YuE2, NVIDIA 8 GB+, Windows/Linux, веса YuE2 и SheetSage2 CC BY-NC); xikhar/papercraft (MIT, шаблоны Three.js/Canvas, агентские навыки). Программы не запускались. Архив Дзена 500 записей, дубликатов в news.json нет. Связь с материалом о создании игр Claude: 6b05624962f36d5736f5681a; ссылка подтверждена каталогом. Подборка на утверждении."
+      "closed_at": "2026-11-30T18:28:50+00:00",
+      "article_id": "ai-four-free-indie-tools-20261130",
+      "note": "30.11: главред утвердил подборку четырёх бесплатных инструментов и ссылки на Дзен в Threads и X. Статья и соцтексты сохранены и перечитаны. Все четыре сюжета 149/337/581/691 вошли в материал."
     },
     {
       "id": "n-ab8d6d917647d202",
@@ -8695,12 +8695,12 @@
       "summary": "25 ноября. OS Studio на базе YuE для создания песен; оригинальный проект и условия установки требуют проверки.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-25T18:37:36+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-11-30T18:28:50+00:00",
+      "article_id": "ai-four-free-indie-tools-20261130",
+      "note": "Объединено с №337, article_id=ai-four-free-indie-tools-20261130"
     },
     {
       "id": "n-a287de1f422e01b0",
@@ -10345,12 +10345,12 @@
       "summary": "Papercraft; уточнить дату релиза.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-29T15:54:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-11-30T18:28:50+00:00",
+      "article_id": "ai-four-free-indie-tools-20261130",
+      "note": "Объединено с №337, article_id=ai-four-free-indie-tools-20261130"
     },
     {
       "id": "n-425e189f28844fec",
