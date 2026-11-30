@@ -2605,12 +2605,12 @@
       "summary": "15 ноября: вторичный источник сообщает об обзоре 52 исследований применения ИИ в школах, включая риски для самостоятельного обучения; найти оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-16T12:21:09+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-11-30T19:06:30+00:00",
+      "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+      "note": "Объединено с №418, article_id=ai-education-learning-evidence-dartmouth-20261120"
     },
     {
       "id": "n-46b77b9af60ea103",
@@ -3595,12 +3595,12 @@
       "summary": "17 ноября: обзор исследований ИИ в образовании указывает на дефицит оценки результатов и подотчётности.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-17T14:36:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-11-30T19:06:30+00:00",
+      "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+      "note": "Объединено с №418, article_id=ai-education-learning-evidence-dartmouth-20261120"
     },
     {
       "id": "n-ea8489c1d9b34b1c",
@@ -6250,12 +6250,12 @@
       "summary": "20 ноября: пилотные подходы к обучению с применением ИИ и без него.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-21T03:51:43+00:00",
       "review_started_at": "2026-11-30T18:47:05.006265+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "30.11: 174/241/418, доработано по замечанию главреда о чрезмерном сжатии. Повторно открыты Stanford SCALE 10.11 (52 исследования, https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review), Barcaui DOI 10.1016/j.ssaho.2025.102287 (120 участников, 85 на тесте 45 дней спустя, 57,5% vs 68,5%, 3,2 vs 5,8 ч), Rismanchian (3,2 млн взаимодействий ALEKS, -31,3% у старшеклассников), Kao et al. (90 десятиклассников), Google/Fab AI (12 школ Сьерра-Леоне), обзор этики https://link.springer.com/article/10.1007/s44163-026-02648-4 (17.11; 371 работа, 16 о подотчётности, поиск по метаданным без ручной валидации). Дартмут 20.11 https://home.dartmouth.edu/news/2026/11/dartmouth-pilot-new-approaches-ai-education; условия $1500 и дедлайн 17.01.2027 https://dcal.dartmouth.edu/resources/funding. Перелинковка 6afa9683f5a98257e9786090 подтверждена. Расширенная версия на утверждении, не сохранена в очереди."
+      "closed_at": "2026-11-30T19:06:30+00:00",
+      "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+      "note": "01.12: главред утвердил расширенный текст с новым заголовком и смысловыми выделениями. Статья и соцтексты сохранены и перечитаны. Объединены №174/241/418."
     },
     {
       "id": "n-de8cbacb06e1383a",
