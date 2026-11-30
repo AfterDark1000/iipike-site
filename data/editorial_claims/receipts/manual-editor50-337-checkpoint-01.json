@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor50-337-checkpoint-01.json",
+  "request_sha256": "29dd03a8b9c92adbf208cf32b08a2e261422951231753a5d93ba364cd7ed7820",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-def7dfc6bcfd4fb9",
+  "pool_sequence": 337,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-30T18:03:28.154497+00:00",
+  "note": "30.11: группа 149/337/581/691. Проверены README четырёх репозиториев: kadirb4rut/voxadub (v0.1.0 03.11, MIT, offline, live experimental, LatentSync 18 GB); mileson/chaojifeng-video-content-creator (MIT, 148 эффектов, правила китайской речи, внешние агент/зависимости); TheAwaken1/os-studio (GPLv3, YuE2, NVIDIA 8 GB+, Windows/Linux, веса YuE2 и SheetSage2 CC BY-NC); xikhar/papercraft (MIT, шаблоны Three.js/Canvas, агентские навыки). Программы не запускались. Архив Дзена 500 записей, дубликатов в news.json нет. Связь с материалом о создании игр Claude: 6b05624962f36d5736f5681a; ссылка подтверждена каталогом. Подборка на утверждении."
+}
