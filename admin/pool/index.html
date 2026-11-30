@@ -52,6 +52,15 @@ main{padding:22px 0 55px}
 .summary{font-size:14px;color:#475a64;margin:0 0 9px;overflow-wrap:anywhere}
 .actions{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;align-items:start;justify-content:flex-end;padding-top:3px}
 .actions a{white-space:nowrap}
+.cleanup-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0;padding:10px 12px;background:#f2f5f2;border-radius:9px}
+.cleanup-bar .note{flex:1;min-width:135px}.danger-btn{background:white;color:var(--danger);border:1px solid #d6aaa4;border-radius:8px;padding:7px 11px;font-weight:650}
+.danger-btn:hover:not(:disabled){background:#fff0ed}.danger-btn:disabled{opacity:.5;cursor:default}
+.pick{display:inline-flex;align-items:center;gap:5px;cursor:pointer;color:#40545c}.pick input{width:19px;height:19px;accent-color:var(--accent)}
+.added-date{font-size:12px;color:var(--muted)}.item.selected{border-color:#70afa3;background:#f5fbf8}
+.cleanup-status{padding:0 3px;color:#40545c;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cleanup-status:empty{display:none}
+.secondary-btn{border:1px solid var(--line);background:white;border-radius:8px;padding:7px 11px;color:var(--ink)}
+.secondary-btn:disabled{opacity:.5;cursor:default}
 details{margin-top:8px;font-size:13px;color:#50616a}
 summary{cursor:pointer;color:#176d7d;font-weight:650}
 .details-content{border-top:1px dashed var(--line);margin-top:10px;padding-top:10px;overflow-wrap:anywhere;white-space:pre-wrap}
@@ -115,12 +124,20 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <option value="new">Новые первыми</option>
 </select></div>
 </div>
+<div class="cleanup-bar" aria-label="Управление пулом">
+<label class="pick"><input id="select-visible" type="checkbox" disabled> Выбрать показанные</label>
+<span id="selection-count" class="note">Выбрано: 0</span>
+<button id="clear-selection" class="secondary-btn" type="button" disabled>Снять выбор</button>
+<button id="close-selected" class="danger-btn" type="button" disabled>Удалить выбранные</button>
+<button id="check-cleanup" class="secondary-btn" type="button" hidden>Проверить операцию</button>
+</div>
+<p id="cleanup-status" class="cleanup-status" role="status" aria-live="polite"></p>
 <div class="result-line" id="result-line" role="status" aria-live="polite">Читаю данные…</div>
 <div id="items" class="items" aria-live="off"></div>
 <button id="more" class="more" type="button" hidden>Показать ещё 40</button>
 </section>
 <footer>
-Данные только для просмотра, прямо из публичного GitHub. Кнопки и фильтры ничего не меняют в пуле. Время обновления — время загрузки в этот браузер.
+Удаление закрывает исходную новость как устаревшую, сохраняет номер и переносит в историю. Взятые в работу, согласованные и связанные с подборками новости защищены. Запись выполняется через защищённый сервер и подтверждается квитанцией. Фильтры ничего не меняют в пуле.
 <p><a href="https://github.com/AfterDark1000/iipike-site/blob/main/data/site_news_pool.json" target="_blank" rel="noopener noreferrer">Исходный пул ↗</a><a href="https://github.com/AfterDark1000/iipike-site/blob/main/data/editorial_routing.json" target="_blank" rel="noopener noreferrer">Решения сортировщика ↗</a></p>
 </footer>
 </main>
