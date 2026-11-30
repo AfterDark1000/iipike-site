@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 687,
+      "pool_id": "n-d392f6a24c3f63e8",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 699,
+      "pool_id": "n-dedeb18071189059",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 700,
+      "pool_id": "n-4a2b573d46531eb8",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 686,
+      "pool_id": "n-0ea8441e4b8f0646",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 694,
+      "pool_id": "n-04b8bd29ee179c0d",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 716,
+      "pool_id": "n-b7da3ba67396e046",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 688,
+      "pool_id": "n-301d86ffdc25fc9e",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 692,
+      "pool_id": "n-425e189f28844fec",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 696,
+      "pool_id": "n-078ccf2ef5c2d9af",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 706,
+      "pool_id": "n-6981706c4e635ee9",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 707,
+      "pool_id": "n-16fa12906bdf3f35",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 708,
+      "pool_id": "n-2ce3d3f31193a809",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 709,
+      "pool_id": "n-9d4e9c562e57fd09",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 712,
+      "pool_id": "n-cd3827675fd6fde1",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 714,
+      "pool_id": "n-9139b7038b86c6b6",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 704,
+      "pool_id": "n-03d0dea405ead97a",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 705,
+      "pool_id": "n-45fb6e6efe6d9a42",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 689,
+      "pool_id": "n-3254f6e99031ccfa",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 690,
+      "pool_id": "n-3039681bcedb7084",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 693,
+      "pool_id": "n-102a13e6078a7b6c",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 697,
+      "pool_id": "n-ce3222ec5d6c3bd0",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 713,
+      "pool_id": "n-7b6f97fe9b3cfa76",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 698,
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 701,
+      "pool_id": "n-4ca26d0f240503ce",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 702,
+      "pool_id": "n-88b8914b5b583ee2",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 703,
+      "pool_id": "n-057d4299e928b311",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 710,
+      "pool_id": "n-d9ea07ad51f9fa76",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 711,
+      "pool_id": "n-08f58cbf330d03ab",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 715,
+      "pool_id": "n-11b227befcd95705",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 695,
+      "pool_id": "n-bf6c9b6ab2be5c7e",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "uk_financial_ai_agents_20261126",
+      "group_primary": 630
+    }
+  ]
+}
