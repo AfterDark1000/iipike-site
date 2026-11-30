@@ -35,8 +35,8 @@ def read_request(path):
             not NAME.fullmatch(path.name) or path.stat().st_size > 180000):
         raise ValueError("Invalid immutable triage request name/size")
     doc = json.loads(path.read_text(encoding="utf-8"))
-    if isinstance(doc, dict) and doc.get("action") == "owner_close_stale":
-        return validate_owner_close(doc)
+    if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
+        return validate_owner_operation(doc)
     if isinstance(doc, dict) and doc.get("action") in {
             "collection_upsert", "collection_release_member"}:
         return editorial_collections.validate_request(doc)
@@ -80,10 +80,16 @@ def read_request(path):
     return doc
 
 
-def validate_owner_close(doc):
-    if (type(doc) is not dict or set(doc) != {"schema_version", "action", "worker", "approval", "items"}
+OWNER_ROUTES = {"hot": "high", "full": "normal", "short": "normal", "defer": "low", "manual": "normal"}
+
+
+def validate_owner_operation(doc):
+    move = isinstance(doc, dict) and doc.get("action") == "owner_move_route"
+    fields = {"schema_version", "action", "worker", "approval", "items"} | ({"decision"} if move else set())
+    if (type(doc) is not dict or set(doc) != fields
             or type(doc["schema_version"]) is not int or doc["schema_version"] != 1
-            or doc["action"] != "owner_close_stale" or doc["worker"] != "hpii-admin-owner"
+            or doc["action"] not in {"owner_close_stale", "owner_move_route"} or doc["worker"] != "hpii-admin-owner"
+            or (move and (type(doc["decision"]) is not str or doc["decision"] not in OWNER_ROUTES))
             or doc["approval"] != "explicit_owner_admin_confirmation"
             or type(doc["items"]) is not list or not 1 <= len(doc["items"]) <= 100):
         raise ValueError("Invalid owner cleanup request")
@@ -99,16 +105,47 @@ def validate_owner_close(doc):
     return doc
 
 
+def validate_owner_close(doc):
+    if not isinstance(doc, dict) or doc.get("action") != "owner_close_stale":
+        raise ValueError("Expected owner closure")
+    return validate_owner_operation(doc)
+
+
+def protected_owner_ids(routes_doc, collections, root):
+    protected = {r["pool_id"] for r in routes_doc["items"] if r.get("group")
+                 or r["decision"] in {"linked_primary", "linked_secondary"}}
+    protected.update(m["pool_id"] for c in collections["items"] for m in c["members"])
+    protected.update(editorial_routing.reserved_brief_ids(root))
+    return protected
+
+
+def move_route(pool, routes_doc, collections, request, *, root, source):
+    validate_owner_operation(request)
+    if request["action"] != "owner_move_route":
+        raise ValueError("Expected owner route transfer")
+    editorial_collections.validate_document(collections, pool, routes_doc)
+    protected = protected_owner_ids(routes_doc, collections, root)
+    allowed, skipped = [], []
+    decision = request["decision"]
+    for row in request["items"]:
+        if row["pool_id"] in protected:
+            skipped.append({"sequence": row["sequence"], "reason": "protected_collection_or_brief"})
+        else:
+            allowed.append({**row, "decision": decision, "lane": DECISION_LANE[decision],
+                            "priority": OWNER_ROUTES[decision]})
+    updated, routed, summary = apply_request(pool, routes_doc, {"items": allowed}, source=source)
+    summary["skipped"].extend(skipped)
+    editorial_collections.validate_document(collections, updated, routed)
+    return updated, routed, summary
+
+
 def close_stale(pool, routes_doc, collections, request, *, root, now=None):
     """Close only unreserved standalone raw items; preserve IDs and routes."""
     validate_owner_close(request)
     editorial_collections.validate_document(collections, pool, routes_doc)
     result = copy.deepcopy(pool)
     by_id = {x["id"]: x for x in result["items"]}
-    protected = {r["pool_id"] for r in routes_doc["items"] if r.get("group")
-                 or r["decision"] in {"linked_primary", "linked_secondary"}}
-    protected.update(m["pool_id"] for c in collections["items"] for m in c["members"])
-    protected.update(editorial_routing.reserved_brief_ids(root))
+    protected = protected_owner_ids(routes_doc, collections, root)
     applied, unchanged, skipped = [], [], []
     when = now or site_news_pool.stamp()
     for row in request["items"]:
@@ -215,6 +252,9 @@ def consume(root=ROOT):
             if request["action"] == "owner_close_stale":
                 next_pool, summary = close_stale(pool, route, collections, request, root=root)
                 next_route, next_collections = route, collections
+            elif request["action"] == "owner_move_route":
+                next_pool, next_route, summary = move_route(pool, route, collections, request, root=root, source=source)
+                next_collections = collections
             elif request["action"] in {"collection_upsert", "collection_release_member"}:
                 next_pool, next_route, next_collections, summary = (
                     editorial_collections.apply_request(
