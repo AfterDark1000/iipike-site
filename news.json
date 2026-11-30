@@ -10164,5 +10164,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Google придумала, как снизить расходы на работу ИИ-агентов",
+    "summary": "Google представила Tool Retrieval для Gemini API: ИИ-агенты загружают подробные описания инструментов по необходимости, сокращая расход входных токенов.",
+    "published": "2026-11-30",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "cover": "assets/editorial/google-gemini-tool-retrieval-20261119.webp",
+    "rubric": "news",
+    "vk_title": "💰 Google сокращает РАСХОДЫ на ИИ-агентов",
+    "vk_summary": "Gemini научилась подгружать инструкции к инструментам по мере необходимости. Разработчикам больше не придётся передавать нейросети полное описание всех доступных функций при каждом запросе.",
+    "published_at_utc": "2026-11-30T09:45:51Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-19",
+    "id": "google-gemini-tool-retrieval-20261119",
+    "url": "articles/google-gemini-tool-retrieval-20261119/",
+    "topics": [
+      "agents",
+      "development"
+    ],
+    "companies": [
+      "google"
+    ],
+    "products": [
+      "gemini"
+    ]
   }
 ]
