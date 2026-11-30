@@ -35,6 +35,8 @@ def read_request(path):
             not NAME.fullmatch(path.name) or path.stat().st_size > 180000):
         raise ValueError("Invalid immutable triage request name/size")
     doc = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(doc, dict) and doc.get("action") == "owner_close_stale":
+        return validate_owner_close(doc)
     if isinstance(doc, dict) and doc.get("action") in {
             "collection_upsert", "collection_release_member"}:
         return editorial_collections.validate_request(doc)
@@ -76,6 +78,66 @@ def read_request(path):
                 (dec != "hot" and row["priority"] == "high")):
             raise ValueError("Invalid priority for triage decision")
     return doc
+
+
+def validate_owner_close(doc):
+    if (type(doc) is not dict or set(doc) != {"schema_version", "action", "worker", "approval", "items"}
+            or type(doc["schema_version"]) is not int or doc["schema_version"] != 1
+            or doc["action"] != "owner_close_stale" or doc["worker"] != "hpii-admin-owner"
+            or doc["approval"] != "explicit_owner_admin_confirmation"
+            or type(doc["items"]) is not list or not 1 <= len(doc["items"]) <= 100):
+        raise ValueError("Invalid owner cleanup request")
+    ids, seqs = set(), set()
+    for row in doc["items"]:
+        if (type(row) is not dict or set(row) != {"pool_id", "sequence"}
+                or type(row["pool_id"]) is not str or not POOL_ID.fullmatch(row["pool_id"])
+                or type(row["sequence"]) is not int or row["sequence"] < 1
+                or row["pool_id"] in ids or row["sequence"] in seqs):
+            raise ValueError("Invalid or duplicate owner cleanup item")
+        ids.add(row["pool_id"])
+        seqs.add(row["sequence"])
+    return doc
+
+
+def close_stale(pool, routes_doc, collections, request, *, root, now=None):
+    """Close only unreserved standalone raw items; preserve IDs and routes."""
+    validate_owner_close(request)
+    editorial_collections.validate_document(collections, pool, routes_doc)
+    result = copy.deepcopy(pool)
+    by_id = {x["id"]: x for x in result["items"]}
+    protected = {r["pool_id"] for r in routes_doc["items"] if r.get("group")
+                 or r["decision"] in {"linked_primary", "linked_secondary"}}
+    protected.update(m["pool_id"] for c in collections["items"] for m in c["members"])
+    protected.update(editorial_routing.reserved_brief_ids(root))
+    applied, unchanged, skipped = [], [], []
+    when = now or site_news_pool.stamp()
+    for row in request["items"]:
+        sid, seq = row["pool_id"], row["sequence"]
+        item = by_id.get(sid)
+        reason = None
+        if not item or item["sequence"] != seq:
+            reason = "missing_or_changed_id"
+        elif item["status"] == "rejected":
+            unchanged.append(seq)
+            continue
+        elif item["status"] != "queued":
+            reason = "already_reserved_or_closed"
+        elif sid in protected:
+            reason = "protected_collection_or_brief"
+        if reason:
+            skipped.append({"sequence": seq, "reason": reason})
+            continue
+        # Keep original notes; the immutable receipt records the closure reason
+        # even when the existing note already uses the full schema allowance.
+        marker = "Закрыто владельцем через админку: новость устарела."
+        note = (item["note"] + "\n" if item["note"] else "") + marker
+        item.update(status="rejected", closed_at=when)
+        if len(note) <= 1500:
+            item["note"] = note
+        applied.append(seq)
+    site_news_pool.validate(result)
+    editorial_collections.validate_document(collections, result, routes_doc)
+    return result, {"applied": applied, "unchanged": unchanged, "skipped": skipped}
 
 
 def apply_request(pool, routes_doc, request, *, source):
@@ -150,7 +212,10 @@ def consume(root=ROOT):
         try:
             request = read_request(req_path)
             source = (REQUESTS / req_path.name).as_posix()
-            if request["action"] in {"collection_upsert", "collection_release_member"}:
+            if request["action"] == "owner_close_stale":
+                next_pool, summary = close_stale(pool, route, collections, request, root=root)
+                next_route, next_collections = route, collections
+            elif request["action"] in {"collection_upsert", "collection_release_member"}:
                 next_pool, next_route, next_collections, summary = (
                     editorial_collections.apply_request(
                         pool, route, collections, request, source=source))
