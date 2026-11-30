@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor49-401-checkpoint-03.json",
+  "request_sha256": "0c3473d4e2eac0ec1706ac8e0225b9f5ed1bfd30267684fe2bb32c27a8eb2cc4",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-e5996d780fecbb73",
+  "pool_sequence": 401,
+  "pool_status": "in_review",
+  "claimed_at": "2026-11-30T15:27:36.543374+00:00",
+  "note": "30.11: проверены официальный анонс 20.11 и https://datareel.distantviewing.org/ (более 2400 фильмов, 156 сериалов, анализ планов, поиск сцен, CSV). Счётчик фильмов расходится между версиями страницы, использовано округление. @urichmond подтверждён. Дублей нет; прямой содержательной перелинковки не найдено. Комплект на утверждении."
+}
