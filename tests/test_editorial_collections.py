@@ -87,6 +87,72 @@ class CollectionTests(unittest.TestCase):
         self.assertFalse(routing.long_allowed(p["items"][1], m))
         c.validate_document(coll, p, r)
 
+    def test_promoted_ready_leader_preserves_group_and_editor_routing(self):
+        pool, routes, cols = fixture()
+        value = collection(pool, state="ready_for_editor")
+        # Give the ready group a later primary, so FIFO would otherwise pick #1.
+        value["primary_sequence"] = 3
+        value["members"] = members(pool, (2, 3))
+        p, r, coll, _ = c.apply_request(pool, routes, cols, request(value), source="ready")
+        before = copy.deepcopy(p)
+        req = {"schema_version": 1, "action": "promote_linked_primary",
+               "worker": "hpii-morning-triage", "approval": "explicit_chief_editor_chat_command",
+               "items": [dict(members(p, (3,))[0], group=GROUP),
+                         dict(members(p, (2,))[0], group=GROUP)]}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for rel, payload in ((triage.POOL,p), (triage.ROUTES,r), (c.PATH,coll)):
+                dest = root / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(json.dumps(payload), encoding="utf-8")
+            path = root / triage.REQUESTS / "promote-test.json"
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps(req), encoding="utf-8")
+            receipt = triage.consume(root)[path.name]
+            self.assertEqual(receipt["applied"], [3])
+            self.assertEqual(receipt["skipped"][0]["sequence"], 2)
+            p = json.loads((root / triage.POOL).read_text())
+            self.assertEqual(json.loads((root / triage.ROUTES).read_text()), r)
+            self.assertEqual(json.loads((root / c.PATH).read_text()), coll)
+            self.assertEqual(p["items"][2], dict(before["items"][2], priority="high"))
+            self.assertEqual(p["items"][:2], before["items"][:2])
+            self.assertEqual(p["items"][3:], before["items"][3:])
+            self.assertEqual(triage.consume(root), {})
+            self.assertEqual(triage.promote_primaries(p,r,coll,req["items"][:1],root=root)[1]["unchanged"], [3])
+            mapped = {x["pool_id"]: x for x in r["items"]}
+            self.assertEqual(next_item(p, now=NOW, routing=mapped)[1]["sequence"], 3)
+            self.assertEqual(claim_ordinary(p, "promote-test.json", now=NOW, routing=mapped)[1]["pool_sequence"], 1)
+            replay = c.apply_request(p,r,coll,request(value),source="replay")
+            self.assertEqual(replay[:3], (p,r,coll))
+            changed = dict(value, note="Revised editorial note.")
+            self.assertEqual(c.apply_request(p,r,coll,request(changed),source="update")[0], p)
+            owner = {"schema_version":1,"action":"owner_move_route","worker":"hpii-admin-owner",
+                     "approval":"explicit_owner_admin_confirmation","decision":"hot",
+                     "items":members(before,(3,))}
+            out, rr, result = triage.move_route(before,r,coll,owner,root=root,source="owner")
+            self.assertEqual(out,p)
+            self.assertEqual(rr,r)
+            self.assertEqual(result["applied"],[3])
+            busy = copy.deepcopy(before)
+            busy["items"][2].update(status="in_review", review_started_at=NOW)
+            self.assertEqual(triage.promote_primaries(busy,r,coll,req["items"][:1],root=root)[1]["skipped"][0]["reason"],"already_reserved_or_closed")
+            self.assertEqual(triage.promote_primaries(before,r,coll,[dict(req["items"][0], group="other")],root=root)[1]["skipped"][0]["reason"],"not_ready_linked_primary")
+
+    def test_collecting_cannot_be_promoted_and_legacy_group_can(self):
+        pool,routes,cols = fixture()
+        p,r,coll,_ = c.apply_request(pool,routes,cols,request(collection(pool)),source="collecting")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rows = [dict(members(p,(1,))[0], group=GROUP)]
+            self.assertEqual(triage.promote_primaries(p,r,coll,rows,root=root)[0],p)
+            self.assertEqual(triage.promote_primaries(p,r,coll,rows,root=root)[1]["applied"],[])
+            r["items"][0].update(decision="linked_primary",lane="long")
+            promoted, summary = triage.promote_primaries(p,r,c.empty(),rows,root=root)
+            self.assertEqual(summary["applied"],[1])
+            self.assertEqual(promoted["items"][0]["priority"],"high")
+            r["items"][1]["group_primary"] = 2
+            self.assertEqual(triage.promote_primaries(p,r,c.empty(),rows,root=root)[1]["skipped"][0]["reason"],"inconsistent_linked_group")
+
     def test_incremental_append_is_not_fixed_to_four(self):
         pool, routes, cols = fixture()
         p, r, coll, _ = c.apply_request(

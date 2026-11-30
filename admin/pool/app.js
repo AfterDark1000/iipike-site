@@ -37,6 +37,7 @@ function tag(parent, text, className = "") {
 }
 const PENDING_KEY="hpii-pool-cleanup-pending-v1";
 function deletable(row){return row.status==="queued"&&!row.group&&!["linked_primary","linked_secondary"].includes(row.decision)}
+function promotable(row){return row.status==="queued"&&row.decision==="linked_primary"&&row.lane==="long"&&!!row.group&&row.group_primary===row.sequence&&!row.effective_high}
 function visibleRows(){return state.rows?selectRows(state.rows,state).slice(0,state.shown):[]}
 function selectedRows(){return visibleRows().filter(row=>deletable(row)&&state.selected.has(row.id))}
 function selectionControls(){
@@ -73,7 +74,7 @@ async function waitCleanup(){
     if(result.status==="complete"){
       const rec=result.receipt;
       const applied=rec.applied||[],unchanged=rec.unchanged||[],skipped=rec.skipped||[];
-      const reasons={missing_or_changed_id:"запись изменилась",already_reserved_or_closed:"уже в работе или согласована",protected_collection_or_brief:"связана с подборкой или короткой новостью"};
+      const reasons={missing_or_changed_id:"запись изменилась",already_reserved_or_closed:"уже в работе или согласована",protected_collection_or_brief:"связана с подборкой или короткой новостью",not_ready_linked_primary:"не свободная ведущая готовой группы",inconsistent_linked_group:"состав группы изменился"};
       let msg=rec.status==="rejected"?"Операция отклонена: "+(rec.error||"проверка не пройдена"):
         (decision?"Переведено: "+applied.length+" · "+DECISION_LABELS[decision]+". Без изменений: "+unchanged.length+".":"Удалено из активного пула: "+applied.length+". Уже закрыто: "+unchanged.length+".");
       if(skipped.length)msg+="\n"+(decision?"Не переведены: ":"Не удалены: ")+skipped.map(x=>"#"+x.sequence+" ("+(reasons[x.reason]||x.reason)+")").join(", ");
@@ -83,6 +84,7 @@ async function waitCleanup(){
       if(state.rows)state.rows=state.rows.map(r=>{
         if(!closed.has(r.sequence))return r;
         if(!decision)return {...r,status:"rejected",active:false};
+        if(decision==="hot"&&r.decision==="linked_primary")return {...r,priority:"high",category:"hot",effective_high:true};
         const lane=decision==="hot"||decision==="full"?"long":decision==="short"?"short":"hold";
         const priority=decision==="hot"?"high":decision==="defer"?"low":"normal";
         return {...r,decision,lane,priority,category:decision==="hot"?"hot":lane==="long"?"full":lane,effective_high:priority==="high"};
@@ -119,6 +121,9 @@ function openMove(rows){
   moveRows=rows.slice();
   byId("move-description").textContent=rows.length===1?"#"+rows[0].sequence+" — "+rows[0].title:"Выбрано новостей: "+rows.length;
   byId("move-decision").value=rows.length===1&&["hot","full","short","defer","manual"].includes(rows[0].decision)?rows[0].decision:"hot";
+  const linked=rows.some(r=>r.decision==="linked_primary");
+  for(const opt of byId("move-decision").options)opt.disabled=linked&&opt.value!=="hot";
+  if(linked)byId("move-decision").value="hot";
   byId("move-dialog").showModal();
 }
 byId("move-cancel").addEventListener("click",()=>byId("move-dialog").close());
@@ -126,7 +131,7 @@ byId("move-dialog").addEventListener("close",()=>{moveRows=[]});
 byId("move-confirm").addEventListener("click",()=>{
   if(state.busy||state.cleanupBusy||state.pending||!moveRows.length||!window.HpiiAdminAuth)return;
   const decision=byId("move-decision").value;
-  if(!["hot","full","short","defer","manual"].includes(decision))return;
+  if(!["hot","full","short","defer","manual"].includes(decision)||moveRows.some(r=>r.decision==="linked_primary"&&decision!=="hot"))return;
   const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
   rememberPending({request_id,items:moveRows.map(r=>({pool_id:r.id,sequence:r.sequence})),decision});
   byId("move-dialog").close();
@@ -176,6 +181,11 @@ function oneCard(row) {
     const remove=append(actions,el("button","danger-btn","Удалить"));
     remove.type="button";remove.disabled=check.disabled;
     remove.addEventListener("click",()=>requestClose([row]));
+  }else if(promotable(row)){
+    const move=append(actions,el("button","secondary-btn","В горячие"));
+    move.type="button";move.disabled=state.cleanupBusy||!!state.pending||state.busy;
+    move.addEventListener("click",()=>openMove([row]));
+    append(actions,el("span","note","Связи подборки сохраняются"));
   }else if(row.status==="queued")append(actions,el("span","note","В подборке · защищена"));
   const source = safeHttps(row.source_url);
   if (source) {

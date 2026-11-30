@@ -45,7 +45,7 @@ export function buildRows(pool, routing) {
     }
     const lane = route?.lane || "other";
     const decision = route?.decision || "";
-    const category = decision === "hot" ? "hot" :
+    const category = decision === "hot" || (decision === "linked_primary" && lane === "long" && item.priority === "high") ? "hot" :
       lane === "long" ? "full" :
       lane === "short" ? "short" :
       lane === "hold" ? "hold" : "other";
@@ -55,7 +55,7 @@ export function buildRows(pool, routing) {
       source_url: item.source_url || "", article_id: item.article_id || "",
       origin: item.origin || "", added_at: item.added_at || "",
       priority: item.priority || "normal", status: item.status,
-      lane, decision, category, group: route?.group || "",
+      lane, decision, category, group: route?.group || "", group_primary: route?.group_primary ?? null,
       active: activeStatuses.has(item.status),
       // Use the sorter decision as the source of truth for hot news.
       effective_high: item.priority === "high" || decision === "hot"
