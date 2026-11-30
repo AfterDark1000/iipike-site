@@ -839,6 +839,40 @@ async function articleEditAction(env,body,headers){
   }catch{return fail(502,"article_edit_unavailable",headers)}
 }
 
+// Owner-only request; link-sync independently checks publication evidence.
+const LINK_REQUESTS="/contents/data/dzen_link_requests/";
+const validDzenLink=url=>typeof url==="string"&&/^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/.test(url);
+async function dzenLinkRequest(env,body,headers){
+  if(!body||typeof body!=="object"||Object.keys(body).sort().join(",")!=="article_id,dzen_url"||
+     !validDossierId(body.article_id)||!validDzenLink(body.dzen_url))return fail(400,"invalid_dzen_link",headers);
+  const id=body.article_id,url=body.dzen_url;
+  try{
+    const [news,source,old]=await Promise.all([
+      githubJson("/contents/news.json?ref=main",env),
+      githubJson("/contents/content/approved/"+id+".json?ref=main",env),
+      githubJson(LINK_REQUESTS+id+".json?ref=main",env)]);
+    if(news.status!==200||![200,404].includes(old.status))return fail(502,"dzen_link_lookup_failed",headers);
+    const records=decodeGitHubContent(news.data),row=records.find(r=>r.id===id&&r.url==="articles/"+id+"/");
+    if(!row||source.status===404)return fail(404,"article_not_found",headers);
+    if(source.status!==200)return fail(502,"article_lookup_failed",headers);
+    const doc=decodeGitHubContent(source.data);
+    if(doc.slug!==id||doc.status!=="approved"||row.dzen_id||row.dzen_url)return fail(409,"not_site_first_article",headers);
+    if(row.site_first_dzen_id||row.site_first_dzen_url){
+      if(row.site_first_dzen_url===url)return send({ok:true,status:"linked",dzen_url:url},200,headers);
+      return fail(409,"article_already_linked",headers);
+    }
+    if(records.some(r=>r.id!==id&&(r.dzen_url===url||r.site_first_dzen_url===url)))return fail(409,"dzen_url_already_linked",headers);
+    if(old.status===200&&decodeGitHubContent(old.data).dzen_url===url)return send({ok:true,status:"queued",dzen_url:url},202,headers);
+    const payload={schema_version:1,article_id:id,dzen_url:url,confirmed_by:"AfterDark1000"};
+    const write=await githubJson(LINK_REQUESTS+id+".json",env,{
+      method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({
+        branch:"main",...(old.status===200?{sha:old.data.sha}:{}),
+        message:"editorial: request verified Dzen counterpart "+id,content:encodeGitHubContent(payload)})});
+    if(![200,201].includes(write.status)||!SHA40.test(write.data?.commit?.sha))return fail([409,422].includes(write.status)?409:502,"dzen_link_request_failed",headers);
+    return send({ok:true,status:"queued",dzen_url:url},202,headers);
+  }catch{return fail(502,"dzen_link_unavailable",headers)}
+}
+
 async function verifySession(req,env) {
   const header=req.headers.get("Authorization")||"";
   if (!header.startsWith("Bearer ")) return null;
@@ -856,7 +890,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,manual_cover_upload:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,manual_cover_upload:true,manual_dzen_link:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
@@ -981,6 +1015,14 @@ export default {
         const merged=new Headers(result.headers);
         Object.entries(headers).forEach(([k,v])=>merged.set(k,v));
         return new Response(result.body,{status:result.status,headers:merged});
+      }
+      if(url.pathname==="/api/dzen-link" && request.method==="POST"){
+        if(url.search)return fail(400,"unexpected_input",headers);
+        if((request.headers.get("content-type")||"").split(";")[0].trim()!=="application/json")return fail(415,"json_required",headers);
+        const raw=await request.text();
+        if(raw.length>2000)return fail(413,"request_too_large",headers);
+        let body;try{body=JSON.parse(raw)}catch{return fail(400,"bad_json",headers)}
+        return dzenLinkRequest(env,body,headers);
       }
       if(url.pathname==="/api/manual-cover" && request.method==="GET"){
         if([...url.searchParams.keys()].length!==1||!url.searchParams.has("article_id"))return fail(400,"invalid_article_id",headers);
