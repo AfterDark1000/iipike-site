@@ -10470,7 +10470,7 @@
       "review_started_at": "2026-11-30T10:11:07.953027+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "Первичные отчёты Koppar от 28.11 https://koppar.ai/blog/lte-modem-bring-up/ и 06.11 https://koppar.ai/blog/lte-modem-design-review/ проверены. ИИ спроектировал плату с готовым LTE-модулем; 12 проблем выявил обзор с Claude Code, дорожки переработаны вручную; работает экземпляр 2. RealPCB: Fable 5.2 единственная из 6 прошла допуски на данной плате. Перелинковка NVIDIA/Cadence подтверждена каталогом: 6ae049b399791f7d2c3b3793. X @koppar_ai найден по публичному профилю. Текст на утверждении."
     },
     {
       "id": "n-4a2b573d46531eb8",
