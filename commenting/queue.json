@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T16:06:36.370182Z",
+  "updated_at": "2026-11-30T21:22:35.120389Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-30T16:06:36.370182Z",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-30T16:06:36.370182Z",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-29T22:51:51.824950Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-30T16:06:36.370182Z",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 4
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-30T16:06:36.370182Z",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-11-30T16:06:36.370182Z",
-      "last_success_at": "2026-11-30T16:06:36.370182Z",
+      "checked_at": "2026-11-30T21:22:35.120389Z",
+      "last_success_at": "2026-11-30T21:22:35.120389Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -76,11 +76,70 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-11-30",
-    "attempted": 12
+    "date": "2026-12-01",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "edbb96902f6dfc903518a59e",
+      "title": "Lada Azimut поступает в продажу: три комплектации, два двигателя и голосовой помощник с ИИ",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/gadgets/lada_azimut_postupaet_v_prodazhu_tri_komplektatsii_dva_dvigatelya_i_golosovoy_pomoshchnik_s_ii/",
+      "published_at": "2026-11-30T21:00:00Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T21:22:35.120389Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "За автономный голосовой помощник отдельный плюс, потому что остаться без печки в глухой дороге из-за пропавшей связи — так себе удовольствие.",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T21:22:35.120389Z",
+      "reason": "Задета деталь про работу голосового помощника без интернета, оценено практическое удобство в дороге.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-30T21:22:35.120389Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "c15f40d2ca6c5428314dadfd",
+      "title": "ИИ Claude взломал одну из самых сложных систем шифрования в мире — защиту от квантовых компьютеров",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/11/30/ii-claude-vzlomal-odnu-iz-samyx-sloznyx-sistem-sifrovaniia-v-mire-zashhitu-ot-kvantovyx-kompiuterov.html",
+      "published_at": "2026-11-30T20:25:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T21:22:35.120389Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Удобно взламывать защиту с помощью технологии, которой еще нет на массовом рынке. Главное вовремя предупредить, пока никто не проверил.",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-30T21:22:35.120389Z",
+      "reason": "Выделено условие про будущий квантовый компьютер, добавлена ирония насчет опережающих заявлений.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-30T21:22:35.120389Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "2101e119d753509615140fe3",
+      "title": "Nvidia ограничит удалённый доступ к своим ускорителям для ИИ по всему миру",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/11/30/nvidia-ogranicit-udalennyi-dostup-k-svoim-uskoriteliam-dlia-ii-po-vsemu-miru.html",
+      "published_at": "2026-11-30T19:33:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-11-30T21:22:35.120389Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "9f9f869ee48bd77daf781930",
       "title": "ИИ помог раскрыть потенциал видеокарт NVIDIA — они стали быстрее на 27%",
@@ -135,10 +194,14 @@
       "first_seen_at": "2026-11-30T16:06:36.370182Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Сгоревший в процессе сборки экран возвращает в реальность лучше любых дипломов. Без таких факапов не обходится ни один нормальный проект.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-11-30T21:22:35.120389Z",
+      "reason": "Выбран реальный эпизод с поломкой матрицы во время тестов, показана ценность практического опыта.",
+      "fact_review": "passed",
+      "generated_at": "2026-11-30T21:22:35.120389Z"
     },
     {
       "id": "3816c832344cf86af045dbba",
@@ -2552,69 +2615,6 @@
       "fact_review": "passed",
       "generated_at": "2026-11-24T00:18:33.097351Z",
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9c3b077a23643e74c2efc64a",
-      "title": "Маск предупредил о перегреве ИИ-рынка: задержки с запуском дата-центров могут потребовать сотни миллиардов долларов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/23/mask-predupredil-o-peregreve-ii-rynka-zaderzki-data-centrov-mogut-potrebovat-sotni-milliardov-dollarov.html",
-      "published_at": "2026-11-23T19:20:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-23T21:17:15.902408Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Маск прямо говорит про кассовый разрыв из-за простаивающих дата-центров, но звучит так, будто железо просто застревает по дороге из магазина. На практике эти сотни миллиардов сгорят еще до того, как успеют охладить первые стойки.",
-      "attempts": 2,
-      "last_attempt_at": "2026-11-24T05:59:02.417088Z",
-      "reason": "Оценка Маском будущей нехватки денег из-за задержек с дата-центрами.",
-      "link_status": "dzen_link_missing",
-      "fact_review": "passed",
-      "generated_at": "2026-11-24T05:59:02.417088Z"
-    },
-    {
-      "id": "9fbb22dcb6643de8d270ab06",
-      "title": "Два штата США подали в суд на SpaceX из-за сексуализированных дипфейков, созданных Grok",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/23/dva-stata-ssa-podali-v-sud-na-spacex-iz-za-seksualizirovannyx-dipfeikov-sozdannyx-grok.html",
-      "published_at": "2026-11-23T18:29:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-23T21:17:15.902408Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-11-24T00:18:33.097351Z",
-      "reason": "Не прошёл проверку: В статье указано, что компания усилила защиту, но нет утверждения, что модерацию включили только после жалоб прокуроров.",
-      "fact_review": "rejected",
-      "generated_at": "2026-11-24T00:18:33.097351Z"
-    },
-    {
-      "id": "d2ef91aba1e9be7cc6e1c29b",
-      "title": "Дизайнер создал футболку с цифровым камуфляжем, скрывающим человека от распознавания с помощью ИИ",
-      "source_id": "techinsider",
-      "source_name": "TechInsider",
-      "source_url": "https://www.techinsider.ru/news/news-1750153-dizainer-sozdal-futbolku-s-cifrovym-kamuflyajem-skryvayushchim-cheloveka-ot-raspoznavaniya-s-pomoshchyu-ii/",
-      "published_at": "2026-11-23T17:54:00Z",
-      "channel_url": "https://dzen.ru/techinsider",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-23T21:17:15.902408Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно представлять человека, который ходит по улице с сорокосантиметровым квадратом наперевес, чтобы камера его потеряла. Главное теперь — не встретить детектор другой версии, который к такому фокусу не готов.",
-      "attempts": 2,
-      "last_attempt_at": "2026-11-24T05:59:02.417088Z",
-      "reason": "Забавная деталь с картонкой перед собой и уязвимость конкретного детектора.",
-      "link_status": "dzen_link_missing",
-      "fact_review": "passed",
-      "generated_at": "2026-11-24T05:59:02.417088Z"
     }
   ]
 }
