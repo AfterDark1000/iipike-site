@@ -10238,5 +10238,28 @@
     "products": [
       "gigachat"
     ]
+  },
+  {
+    "title": "Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face",
+    "summary": "Исследователь Malspark обнаружил пять опасных моделей GGUF на Hugging Face, набравших 2428 скачиваний. Все пять репозиториев заблокированы.",
+    "published": "2026-11-30",
+    "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "cover": "assets/editorial/hugging-face-malicious-gguf-models-20261127.webp",
+    "rubric": "news",
+    "vk_title": "🦠 Хакеры спрятали ТРОЯНЫ в файлах нейросетей",
+    "vk_summary": "На Hugging Face обнаружили пять опасных ИИ-моделей. Две содержали вредоносную программу для Windows, способную красть пароли и майнить криптовалюту. До публикации исследования модели скачали 2428 раз.",
+    "published_at_utc": "2026-11-30T13:15:47Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-27",
+    "id": "hugging-face-malicious-gguf-models-20261127",
+    "url": "articles/hugging-face-malicious-gguf-models-20261127/",
+    "topics": [
+      "cybersecurity",
+      "models"
+    ],
+    "companies": [
+      "hugging-face"
+    ],
+    "products": []
   }
 ]
