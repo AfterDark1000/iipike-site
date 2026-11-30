@@ -6,6 +6,8 @@ from pathlib import Path
 from scripts.site_article_edits import apply_request, git_blob, original_markdown, process, DIR
 from scripts.publish_approved_article import approved_article
 from scripts.site_rich_text import markdown_to_blocks
+from scripts.build_dzen_rss import CONTENT_NS, render_bundle
+from xml.etree import ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 SID="russian-ai-subscriptions-investigation-20261127"
@@ -23,10 +25,16 @@ class ArticleEditTests(unittest.TestCase):
                 src=ROOT/rel
                 if src.is_file():
                     dest=root/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src,dest)
-            # This fixture predates the real Dzen cutover; use isolated
-            # standby to test the historical article-edit integration.
+            # Independent test cutover: the real article predates production
+            # RSS activation. Simulate a draft item that has acquired a
+            # confirmed Dzen counterpart; its GUID and content must survive.
             (root/"data/dzen_rss_export.json").write_text(json.dumps({
-                "schema_version":1,"mode":"standby","cutover_at_utc":None,"max_items":40}))
+                "schema_version":1,"mode":"draft",
+                "cutover_at_utc":original["published_at_utc"],"max_items":40}))
+            records=json.loads((root/"news.json").read_text())
+            row=next(r for r in records if r["id"]==SID)
+            row.setdefault("site_first_dzen_id","0123456789abcdef01234567")
+            (root/"news.json").write_text(json.dumps(records,ensure_ascii=False))
             marker=ROOT/DIR/"applied"/(SID+".json")
             if marker.is_file():
                 target=root/DIR/"applied"/marker.name
@@ -35,6 +43,13 @@ class ArticleEditTests(unittest.TestCase):
             assets=ROOT/"assets/editorial/inline"/SID
             if assets.exists():
                 shutil.copytree(assets,root/"assets/editorial/inline"/SID)
+            before_xml, derivatives=render_bundle(root,records)
+            before_items=ET.fromstring(before_xml).findall("./channel/item")
+            self.assertEqual(len(before_items),1)
+            self.assertTrue(derivatives)
+            for dest,value in derivatives.items():
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_bytes(value)
             path=root/"content/approved"/(SID+".json")
             body=original["article_markdown"]
             source_original=original.get("original_article_markdown",body)
@@ -50,7 +65,16 @@ class ArticleEditTests(unittest.TestCase):
                 dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(value)
             self.assertEqual(approved_article(root,SID)["article_markdown"],req["article_markdown"])
             self.assertEqual(original_markdown(root,new),source_original)
-            self.assertIn("Контрольная тестовая правка.",(root/"dzen-rss.xml").read_text())
+            after_items=ET.parse(root/"dzen-rss.xml").findall("./channel/item")
+            self.assertEqual(len(after_items),1)
+            self.assertEqual(after_items[0].findtext("guid"),before_items[0].findtext("guid"))
+            self.assertEqual(after_items[0].findtext("pubDate"),before_items[0].findtext("pubDate"))
+            self.assertEqual({c.text for c in after_items[0].findall("category")},
+                             {"native-draft","format-article"})
+            self.assertIn("<b>Контрольная тестовая правка.</b>",
+                          after_items[0].findtext("{"+CONTENT_NS+"}encoded"))
+            for dest,value in derivatives.items():
+                self.assertEqual(dest.read_bytes(),value)
             self.assertIn("<strong>",(root/"articles"/SID/"index.html").read_text())
             with self.assertRaisesRegex(ValueError,"changed since opening"):
                 apply_request(root,SID,req)
