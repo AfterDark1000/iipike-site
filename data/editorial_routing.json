@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-11-30",
-  "source": "data/editorial_triage/requests/20261130-sber-ai-journey-2026-merged-hold.json",
+  "source": "data/editorial_triage/requests/owner-move-03905e2830f6816784da5f3b3e7d193b.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -1662,10 +1662,10 @@
       "decision": "full"
     },
     {
-      "sequence": 401,
       "pool_id": "n-e5996d780fecbb73",
-      "lane": "long",
-      "decision": "full"
+      "sequence": 401,
+      "decision": "hot",
+      "lane": "long"
     },
     {
       "sequence": 402,
