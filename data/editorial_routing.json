@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-11-30",
-  "source": "data/editorial_triage/requests/owner-move-03905e2830f6816784da5f3b3e7d193b.json",
+  "source": "data/editorial_triage/requests/20261130-evening-revision-merges.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -1276,8 +1276,8 @@
     {
       "sequence": 337,
       "pool_id": "n-def7dfc6bcfd4fb9",
-      "lane": "hold",
-      "decision": "defer",
+      "lane": "long",
+      "decision": "linked_primary",
       "group": "ai_free_indie_tools_20261126",
       "group_primary": 337
     },
@@ -1658,8 +1658,10 @@
     {
       "sequence": 400,
       "pool_id": "n-c842cebd4bd1f2ab",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_medical_research_reliability_20261130",
+      "group_primary": 658
     },
     {
       "pool_id": "n-e5996d780fecbb73",
@@ -1966,8 +1968,10 @@
     {
       "sequence": 450,
       "pool_id": "n-c1a2af93db54bfcf",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
     },
     {
       "sequence": 451,
@@ -1984,8 +1988,10 @@
     {
       "sequence": 453,
       "pool_id": "n-ca4255e5e56a8857",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
     },
     {
       "sequence": 454,
@@ -2280,8 +2286,10 @@
     {
       "sequence": 501,
       "pool_id": "n-327507a1990d3ef0",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_agent_collectives_20261130",
+      "group_primary": 612
     },
     {
       "sequence": 502,
@@ -2342,8 +2350,10 @@
     {
       "sequence": 511,
       "pool_id": "n-db3dd850d269d802",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "uk_financial_ai_agents_20261126",
+      "group_primary": 630
     },
     {
       "sequence": 512,
@@ -2360,8 +2370,10 @@
     {
       "sequence": 514,
       "pool_id": "n-92e4f5865f0df2f9",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_created_worlds_2_20261129",
+      "group_primary": 664
     },
     {
       "sequence": 515,
@@ -2570,8 +2582,10 @@
     {
       "sequence": 551,
       "pool_id": "n-6d8e79d843eb14cb",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_employment_hiring_20261130",
+      "group_primary": 655
     },
     {
       "sequence": 552,
@@ -2702,8 +2716,10 @@
     {
       "sequence": 573,
       "pool_id": "n-86266e890e18a6d4",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_everyday_task_limits_20261130",
+      "group_primary": 670
     },
     {
       "sequence": 574,
@@ -2937,7 +2953,9 @@
       "sequence": 612,
       "pool_id": "n-d81b283963b86dd4",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_agent_collectives_20261130",
+      "group_primary": 612
     },
     {
       "sequence": 613,
@@ -2999,13 +3017,17 @@
       "sequence": 622,
       "pool_id": "n-212dca9dfc7ef653",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
     },
     {
       "sequence": 623,
       "pool_id": "n-cb782b6b9192ce1f",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_20261130",
+      "group_primary": 622
     },
     {
       "sequence": 624,
@@ -3102,14 +3124,18 @@
     {
       "sequence": 639,
       "pool_id": "n-3ca8ca7419ac6508",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
     },
     {
       "sequence": 640,
       "pool_id": "n-9e9267aab6fb6851",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
     },
     {
       "sequence": 641,
@@ -3177,7 +3203,9 @@
       "sequence": 651,
       "pool_id": "n-9d1f196820983bae",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "claude_research_sabotage_claims_20261130",
+      "group_primary": 651
     },
     {
       "sequence": 652,
@@ -3201,13 +3229,17 @@
       "sequence": 655,
       "pool_id": "n-940b001f1ed79a18",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_employment_hiring_20261130",
+      "group_primary": 655
     },
     {
       "sequence": 656,
       "pool_id": "n-6f4b865ce0c90a6c",
       "lane": "hold",
-      "decision": "manual"
+      "decision": "linked_secondary",
+      "group": "claude_research_sabotage_claims_20261130",
+      "group_primary": 651
     },
     {
       "sequence": 657,
@@ -3219,7 +3251,9 @@
       "sequence": 658,
       "pool_id": "n-eb1105edc8450a4b",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_medical_research_reliability_20261130",
+      "group_primary": 658
     },
     {
       "sequence": 659,
@@ -3293,7 +3327,9 @@
       "sequence": 670,
       "pool_id": "n-589aca73c6f88b40",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_everyday_task_limits_20261130",
+      "group_primary": 670
     },
     {
       "sequence": 671,
@@ -3526,8 +3562,8 @@
     {
       "sequence": 706,
       "pool_id": "n-6981706c4e635ee9",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 707,
