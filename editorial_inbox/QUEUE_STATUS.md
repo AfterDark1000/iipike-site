@@ -2,24 +2,22 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 17 · **Заблокированы:** 0 · **Опубликованы через site-first:** 295
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 296
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **30.11.2026 00:45 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **30.11.2026 10:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| — | Готовых к выбору материалов нет | — | — | — |
+| **1** | [Четыре необычных мира, которые энтузиасты создали с помощью нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-created-worlds-20261124.json) | ⏳ Ждёт часовой интервал | **Не ранее 30.11.2026 11:07 (Усть-Катав)**; пауза до 30.11.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-four-created-worlds-20261124.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
 | Материал | Состояние | Причина | Обложка |
 |---|---|---|---|
-| [Четыре необычных мира, которые энтузиасты создали с помощью нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-created-worlds-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Claude переписал собственный API и сократил нагрузку на процессоры на 70%](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-api-rust-migration-20261125.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [В Британии создали ходунки, которые разговаривают с человеком](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/bristol-smart-walker-saw-20261118.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Google придумала, как снизить расходы на работу ИИ-агентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-tool-retrieval-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
 | [Школы США готовы отказаться от Google из-за навязанных нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-school-search-ai-petition-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
@@ -40,6 +38,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Claude переписал собственный API и сократил нагрузку на процессоры на 70%](https://iipike.ru/articles/anthropic-claude-api-rust-migration-20261125/) | 30.11.2026 10:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-api-rust-migration-20261125.webp) |
 | [Китайский ИИ для дизайна обошёл FLUX и Qwen](https://iipike.ru/articles/ming-image-02-design-20261126/) | 30.11.2026 00:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ming-image-02-design-20261126.webp) |
 | [Нейросети экономят фармацевтам годы исследований](https://iipike.ru/articles/ai-pharma-drug-discovery-20261120/) | 29.11.2026 22:30 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-pharma-drug-discovery-20261120.webp) |
 | [John Deere купила нейросеть, которая пересчитает все яблоки в саду](https://iipike.ru/articles/john-deere-orchard-ai-acquisition-20261119/) | 29.11.2026 21:30 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/john-deere-orchard-ai-acquisition-20261119.webp) |
