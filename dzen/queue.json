@@ -2,71 +2,79 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/awwWdzqfw0iHPdGY",
-      "title": "«Работа для них как обязаловка»: работодатель рассказал, почему уволил 50-летних. Есть вопросики",
-      "published_at": "2026-11-29T12:24:27.000Z",
+      "url": "https://dzen.ru/a/aw0pORrB2EsNYsir",
+      "title": "«Выбери работу по душе» - самый дорогой обман в вашей карьере. Фальшивый мудрец и бесплатный труд",
+      "published_at": "2026-11-30T13:02:21.000Z",
       "source_name": "Блог НЕгуры",
-      "first_seen_at": "2026-11-29T12:59:27.751Z",
+      "first_seen_at": "2026-11-30T14:57:25.691Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/awbNgxynngNiWhFc",
-      "title": "Google показала Genie 4: нейросеть создаёт миры, по которым можно ходить",
-      "published_at": "2026-11-29T09:01:01.000Z",
+      "url": "https://dzen.ru/a/aw0_F96G2RvXm9uO",
+      "title": "Робот у шеи и камера в упор. Как устроен Facial Rover",
+      "published_at": "2026-11-30T12:01:27.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-11-29T12:59:26.765Z",
+      "first_seen_at": "2026-11-30T14:57:25.007Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/awbOHBmRNyo5Emow",
-      "title": "Школа показала шестилетней ученице её взрослое ИИ-фото - родители узнали об этом дома",
-      "published_at": "2026-11-29T07:01:43.000Z",
+      "url": "https://dzen.ru/a/aw04Nd6G2RvXiJwn",
+      "title": "Школы Лос-Анджелеса убрали ИИ-подсказки из поиска Google",
+      "published_at": "2026-11-30T10:01:38.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-11-29T12:59:26.765Z",
+      "first_seen_at": "2026-11-30T14:57:25.007Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/awbM784IrDozKfSY",
-      "title": "Нейросеть для школы: как попросить ИИ помочь с учёбой",
-      "published_at": "2026-11-29T05:01:07.000Z",
+      "url": "https://dzen.ru/a/aw03YxwyKwoo897p",
+      "title": "GPT-6.2 предложила форму белков. Что показала пробирка",
+      "published_at": "2026-11-30T08:47:36.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-11-29T12:59:26.765Z",
+      "first_seen_at": "2026-11-30T14:57:25.007Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/aw01ZLX3pgOSi43d",
+      "title": "ИИ-агент оплатил пиццу в Британии. Как прошла покупка без карты",
+      "published_at": "2026-11-30T08:43:59.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-11-30T14:57:25.007Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-11-29T12:59:25.292Z",
+      "attempted_at": "2026-11-30T14:57:24.003Z",
       "failures": 0,
-      "next_at": "2026-11-29T13:59:25.292Z"
+      "next_at": "2026-11-30T15:57:24.003Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-11-29T12:59:26.765Z",
+      "attempted_at": "2026-11-30T14:57:25.007Z",
       "failures": 0,
-      "next_at": "2026-11-29T13:59:26.765Z"
+      "next_at": "2026-11-30T15:57:25.007Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-11-29T12:59:27.299Z",
+      "attempted_at": "2026-11-30T14:57:25.317Z",
       "failures": 0,
-      "next_at": "2026-11-29T13:59:27.299Z"
+      "next_at": "2026-11-30T15:57:25.317Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-11-29T12:59:27.751Z",
+      "attempted_at": "2026-11-30T14:57:25.691Z",
       "failures": 0,
-      "next_at": "2026-11-29T13:59:27.751Z"
+      "next_at": "2026-11-30T15:57:25.691Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-11-29T12:59:28.281Z",
+      "attempted_at": "2026-11-30T14:57:26.104Z",
       "failures": 0,
-      "next_at": "2026-11-29T13:59:28.281Z"
+      "next_at": "2026-11-30T15:57:26.104Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 46265057734,
+    "id": 46444681281,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 4
+    "added": 5
   }
 }
