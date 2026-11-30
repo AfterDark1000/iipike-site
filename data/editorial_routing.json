@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-11-30",
-  "source": "data/editorial_triage/requests/20261130-collection-ai_free_indie_tools-retry01.json",
+  "source": "data/editorial_triage/requests/20261130-sber-ai-journey-2026-merged-hold.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -3128,8 +3128,8 @@
     {
       "sequence": 643,
       "pool_id": "n-f6dc78f70163c210",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "defer"
     },
     {
       "sequence": 644,
@@ -3230,8 +3230,8 @@
     {
       "sequence": 660,
       "pool_id": "n-5c090a774c8e95ad",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "defer"
     },
     {
       "sequence": 661,
@@ -3538,8 +3538,8 @@
     {
       "sequence": 708,
       "pool_id": "n-2ce3d3f31193a809",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "defer"
     },
     {
       "sequence": 709,
@@ -3586,8 +3586,8 @@
     {
       "sequence": 716,
       "pool_id": "n-b7da3ba67396e046",
-      "lane": "long",
-      "decision": "hot"
+      "lane": "hold",
+      "decision": "defer"
     }
   ]
 }
