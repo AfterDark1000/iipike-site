@@ -10382,5 +10382,26 @@
       "claude",
       "claude-code"
     ]
+  },
+  {
+    "title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
+    "summary": "ИИ от Koppar спроектировал плату USB-модема по одностраничному заданию. После выявления 12 проблем и ручной доработки устройство заработало: 4G, SMS и звонки.",
+    "published": "2026-11-30",
+    "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+    "cover": "assets/editorial/koppar-ai-usb-modem-20261128.webp",
+    "rubric": "news",
+    "vk_title": "🔧 Нейросеть спроектировала РАБОЧИЙ USB-модем",
+    "vk_summary": "ИИ от Koppar разработал печатную плату по техническому заданию на одну страницу. После исправления 12 обнаруженных проблем устройство изготовили и испытали. Модем подключается к 4G, отправляет SMS и совершает звонки. Все файлы проекта опубликованы в открытом доступе.",
+    "published_at_utc": "2026-11-30T18:01:03Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-28",
+    "id": "koppar-ai-usb-modem-20261128",
+    "url": "articles/koppar-ai-usb-modem-20261128/",
+    "topics": [
+      "engineering",
+      "models"
+    ],
+    "companies": [],
+    "products": []
   }
 ]
