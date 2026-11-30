@@ -227,6 +227,10 @@
         {
           "article_id": "stanford-tracer-icu-delirium-20261120",
           "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
+        },
+        {
+          "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+          "source_url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
         }
       ]
     },
@@ -263,6 +267,18 @@
         {
           "article_id": "ai-four-digital-housekeeping-20261130",
           "source_url": "https://aibridge.sh/changelog"
+        }
+      ]
+    },
+    {
+      "key": "dartmouth-college",
+      "name": "Dartmouth College",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+          "source_url": "https://home.dartmouth.edu/news/2026/11/dartmouth-pilot-new-approaches-ai-education"
         }
       ]
     }
