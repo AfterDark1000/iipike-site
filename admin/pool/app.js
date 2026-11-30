@@ -5,7 +5,7 @@ const ROOT = "https://raw.githubusercontent.com/AfterDark1000/iipike-site/main/d
 const GITHUB = "https://github.com/AfterDark1000/iipike-site";
 const PAGE_SIZE = 40;
 const state = {rows: null, view: "active", search: "", sort: "priority", shown: PAGE_SIZE,
-  loadedAt: null, busy: false};
+  loadedAt: null, busy: false, selected: new Set(), cleanupBusy: false, pending: null};
 const byId = id => document.getElementById(id);
 
 function el(tag, className, text) {
@@ -35,11 +35,83 @@ function routeLabel(row) {
 function tag(parent, text, className = "") {
   return append(parent, el("span", "tag " + className, text));
 }
+const PENDING_KEY="hpii-pool-cleanup-pending-v1";
+function deletable(row){return row.status==="queued"&&!row.group&&!["linked_primary","linked_secondary"].includes(row.decision)}
+function visibleRows(){return state.rows?selectRows(state.rows,state).slice(0,state.shown):[]}
+function selectedRows(){return visibleRows().filter(row=>deletable(row)&&state.selected.has(row.id))}
+function selectionControls(){
+  const eligible=visibleRows().filter(deletable),chosen=selectedRows();
+  const locked=state.cleanupBusy||!!state.pending||state.busy;
+  byId("select-visible").disabled=locked||eligible.length===0;
+  byId("select-visible").checked=eligible.length>0&&chosen.length===eligible.length;
+  byId("select-visible").indeterminate=chosen.length>0&&chosen.length<eligible.length;
+  byId("selection-count").textContent="Выбрано: "+chosen.length;
+  byId("clear-selection").disabled=locked||chosen.length===0;
+  byId("close-selected").disabled=locked||chosen.length===0||chosen.length>100;
+  byId("check-cleanup").hidden=!state.pending;
+  byId("check-cleanup").disabled=state.cleanupBusy;
+}
+function rememberPending(value){
+  state.pending=value;
+  try{if(value)localStorage.setItem(PENDING_KEY,JSON.stringify(value));else localStorage.removeItem(PENDING_KEY)}catch{}
+}
+function restorePending(){
+  if(state.pending)return;
+  try{const x=JSON.parse(localStorage.getItem(PENDING_KEY)||"null");
+    if(x&&/^[a-f0-9]{32}$/.test(x.request_id)&&Array.isArray(x.items))state.pending=x;
+  }catch{}
+}
+function cleanupMessage(value){byId("cleanup-status").textContent=value}
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function waitCleanup(){
+  if(!state.pending)return;
+  const id=state.pending.request_id;
+  for(let attempt=0;attempt<20;attempt++){
+    const result=await window.HpiiAdminAuth.fetchApi("/api/pool-close?request_id="+encodeURIComponent(id));
+    if(result.status==="complete"){
+      const rec=result.receipt;
+      const applied=rec.applied||[],unchanged=rec.unchanged||[],skipped=rec.skipped||[];
+      const reasons={missing_or_changed_id:"запись изменилась",already_reserved_or_closed:"уже в работе или согласована",protected_collection_or_brief:"связана с подборкой или короткой новостью"};
+      let msg=rec.status==="rejected"?"Операция отклонена: "+(rec.error||"проверка не пройдена"):
+        "Удалено из активного пула: "+applied.length+". Уже закрыто: "+unchanged.length+".";
+      if(skipped.length)msg+="\nНе удалены: "+skipped.map(x=>"#"+x.sequence+" ("+(reasons[x.reason]||x.reason)+")").join(", ");
+      rememberPending(null);state.selected.clear();
+      // The confirmed receipt is authoritative even if the raw CDN lags.
+      const closed=new Set([...applied,...unchanged]);
+      if(state.rows)state.rows=state.rows.map(r=>closed.has(r.sequence)?{...r,status:"rejected",active:false}:r);
+      cleanupMessage(msg);render();await refresh();return;
+    }
+    if(result.status!=="pending")throw Error("Неожиданный ответ сервера");
+    if(attempt<19)await pause(2000);
+  }
+  cleanupMessage("Заявка сохранена, подтверждение ещё не получено. Нажми «Проверить операцию» позже. Повторная заявка не нужна.");
+}
+async function submitPending(){
+  if(!state.pending||state.cleanupBusy)return;
+  state.cleanupBusy=true;render();
+  cleanupMessage("Сохраняю решение и проверяю актуальное состояние пула…");
+  try{
+    const result=await window.HpiiAdminAuth.fetchApi("/api/pool-close",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(state.pending)});
+    if(result.status!=="queued"||result.request_id!==state.pending.request_id)throw Error("Заявка не подтверждена");
+    await waitCleanup();
+  }catch(e){cleanupMessage("Подтверждение не получено: "+e.message+". Нажми «Проверить операцию» для безопасного повтора той же заявки.")}
+  finally{state.cleanupBusy=false;render()}
+}
+function requestClose(rows){
+  if(state.busy||state.cleanupBusy||state.pending||!rows.length||rows.length>100||!window.HpiiAdminAuth)return;
+  const description=rows.length===1?"#"+rows[0].sequence+" — "+rows[0].title:rows.length+" новостей: "+rows.map(r=>"#"+r.sequence).join(", ");
+  if(!window.confirm("Удалить из активного пула?\n"+description+"\nЗаписи останутся в истории со статусом «Закрыта»."))return;
+  const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
+  rememberPending({request_id,items:rows.map(r=>({pool_id:r.id,sequence:r.sequence}))});
+  void submitPending();
+}
 function oneCard(row) {
   const card = el("article", "item");
   const content = append(card, el("div"));
   const top = append(content, el("div", "item-top"));
   append(top, el("span", "number", "#" + row.sequence));
+  if(row.added_at)append(top,el("span","added-date",dateLabel(row.added_at)));
+  if(state.selected.has(row.id))card.classList.add("selected");
   tag(top, STATUS_LABELS[row.status], row.status === "in_review" ? "work" :
     row.status === "approved" ? "ok" :
     row.status === "rejected" ? "closed" : "");
@@ -65,6 +137,16 @@ function oneCard(row) {
   info.forEach(t => append(details, el("div", "detail-line", t)));
   if (row.note) append(details, el("p", "detail-line", "Редакторская пометка:\n" + row.note));
   const actions = append(card, el("div", "actions"));
+  if(deletable(row)){
+    const label=append(actions,el("label","pick")),check=append(label,el("input"));
+    check.type="checkbox";check.checked=state.selected.has(row.id);check.disabled=state.cleanupBusy||!!state.pending||state.busy;
+    check.setAttribute("aria-label","Выбрать новость #"+row.sequence);
+    append(label,el("span",null,"Выбрать"));
+    check.addEventListener("change",()=>{if(check.checked)state.selected.add(row.id);else state.selected.delete(row.id);card.classList.toggle("selected",check.checked);selectionControls()});
+    const remove=append(actions,el("button","danger-btn","Удалить"));
+    remove.type="button";remove.disabled=check.disabled;
+    remove.addEventListener("click",()=>requestClose([row]));
+  }else if(row.status==="queued")append(actions,el("span","note","В подборке · защищена"));
   const source = safeHttps(row.source_url);
   if (source) {
     const link = append(actions, el("a", null, "Первоисточник ↗"));
@@ -109,6 +191,7 @@ function render() {
   const more = byId("more");
   more.hidden = visible.length >= selected.length;
   more.textContent = "Показать ещё " + Math.min(PAGE_SIZE, selected.length - visible.length);
+  selectionControls();
 }
 async function fetchJson(name) {
   const url = ROOT + name + "?v=" + Date.now();
@@ -119,6 +202,8 @@ async function fetchJson(name) {
 async function refresh() {
   if (state.busy) return;
   state.busy = true;
+  state.selected.clear();
+  render();
   const button = byId("refresh");
   button.disabled = true;
   byId("updated").textContent = "Получаю актуальный пул и маршруты из GitHub…";
@@ -144,22 +229,34 @@ async function refresh() {
   } finally {
     state.busy = false;
     button.disabled = false;
+    render();
   }
 }
+byId("select-visible").addEventListener("change",event=>{
+  state.selected.clear();
+  if(event.target.checked)visibleRows().filter(deletable).forEach(r=>state.selected.add(r.id));
+  render();
+});
+byId("clear-selection").addEventListener("click",()=>{state.selected.clear();render()});
+byId("close-selected").addEventListener("click",()=>requestClose(selectedRows()));
+byId("check-cleanup").addEventListener("click",()=>void submitPending());
 byId("refresh").addEventListener("click", refresh);
 byId("views").addEventListener("click", event => {
   const button = event.target.closest("button[data-view]");
   if (!button || !byId("views").contains(button)) return;
+  state.selected.clear();
   state.view = button.dataset.view;
   state.shown = PAGE_SIZE;
   render();
 });
 byId("search").addEventListener("input", event => {
+  state.selected.clear();
   state.search = event.target.value;
   state.shown = PAGE_SIZE;
   render();
 });
 byId("sort").addEventListener("change", event => {
+  state.selected.clear();
   state.sort = event.target.value;
   state.shown = PAGE_SIZE;
   render();
@@ -168,5 +265,10 @@ byId("more").addEventListener("click", () => {
   state.shown += PAGE_SIZE;
   render();
 });
-window.addEventListener("hpii-admin-authorized", refresh);
-if (document.documentElement.classList.contains("hpii-authorized")) refresh();
+function onAuthorized(){
+  restorePending();
+  if(state.pending){cleanupMessage("Есть незавершённая операция. Нажми «Проверить операцию».");selectionControls()}
+  void refresh();
+}
+window.addEventListener("hpii-admin-authorized", onAuthorized);
+if (document.documentElement.classList.contains("hpii-authorized")) onAuthorized();
