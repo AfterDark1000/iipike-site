@@ -48,7 +48,10 @@ jobs:
           set -euo pipefail
           git fetch origin main
           git reset --hard origin/main
-          python3 scripts/rss_media_retention.py --apply
+          evidence="$RUNNER_TEMP/rss-media-observations.json"
+          curl --fail --silent --show-error --max-time 30 --max-filesize 4000000 \
+            https://raw.githubusercontent.com/AfterDark1000/dzen-telegram-crosspost/main/rss_media_observations.json -o "$evidence"
+          python3 scripts/rss_media_retention.py --external-evidence "$evidence" --apply
           if git diff --quiet; then
             echo 'RSS_MEDIA_RETENTION: nothing safe to remove'
             exit 0

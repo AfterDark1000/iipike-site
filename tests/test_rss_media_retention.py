@@ -82,3 +82,26 @@ class RetentionTests(unittest.TestCase):
             with self.assertRaises(ValueError):validate()
             row["platform_image_url"]="https://sun1.userapi.com/photo.jpg"
             self.assertEqual(len(validate()),1)
+
+    def test_external_automatic_evidence_accepts_only_expected_platform_cdn(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            p=root/r.MANIFEST
+            p.parent.mkdir()
+            p.write_text(json.dumps({"schema_version":1,"items":[]}))
+            ext=root/"external.json"
+            row={"path":"assets/vk/story.jpg","sha256":"a"*64,
+                 "confirmed_at_utc":OLD,"publication_url":"https://vk.com/wall-242308928_1",
+                 "platform_image_url":"https://sun1.userapi.com/photo.jpg",
+                 "evidence":"automatic_verified_platform_copy"}
+            def validate():
+                ext.write_text(json.dumps({"schema_version":1,"items":[row]}))
+                return r.confirmations(root,external=ext)
+            self.assertEqual(len(validate()),1)
+            row["publication_url"]="https://vk.com/wall-1_1"
+            with self.assertRaises(ValueError):validate()
+            row.update(path="assets/dzen/story/cover.jpg",publication_url="https://dzen.ru/a/abcdefghijklmnop",
+                       platform_image_url="https://avatars.dzeninfra.ru/get-zen_doc/123/abc/scale_1200")
+            self.assertEqual(len(validate()),1)
+            row["platform_image_url"]+="?url=https://iipike.ru/image.jpg"
+            with self.assertRaises(ValueError):validate()

@@ -50,8 +50,15 @@ def host_in(host, domains):
     return any(host == d or host.endswith("." + d) for d in domains)
 
 
-def confirmations(root):
-    doc = json.loads((root / MANIFEST).read_text(encoding="utf-8"))
+def confirmations(root, *, external=None):
+    seen = read_confirmations(root / MANIFEST, automatic=False)
+    if external is not None:
+        seen.update(read_confirmations(external, automatic=True))
+    return seen
+
+
+def read_confirmations(path, *, automatic):
+    doc = json.loads(Path(path).read_text(encoding="utf-8"))
     if type(doc) is not dict or set(doc) != {"schema_version", "items"} or doc["schema_version"] != 1 or type(doc["items"]) is not list:
         raise ValueError("Invalid media confirmation registry")
     seen = {}
@@ -60,7 +67,7 @@ def confirmations(root):
             raise ValueError("Invalid media confirmation fields")
         path = row["path"]
         platform, _ = media_key(path)
-        if path in seen or not SHA.fullmatch(row["sha256"]) or row["evidence"] != "owner_verified_independent_platform_copy":
+        if path in seen or not SHA.fullmatch(row["sha256"]) or row["evidence"] != ("automatic_verified_platform_copy" if automatic else "owner_verified_independent_platform_copy"):
             raise ValueError("Invalid or duplicate media confirmation")
         stamp(row["confirmed_at_utc"])
         post = https_host(row["publication_url"])
@@ -69,6 +76,16 @@ def confirmations(root):
             valid = host_in(post, ("vk.com", "vk.ru")) and host_in(image, ("userapi.com", "vkuseraudio.net", "vk.com", "vk.ru"))
         else:
             valid = host_in(post, ("dzen.ru",)) and host_in(image, ("dzen.ru", "dzeninfra.ru", "yandex.net", "yandex.ru"))
+        if automatic:
+            image_path = urlsplit(row["platform_image_url"])
+            post_path = urlsplit(row["publication_url"]).path
+            if platform == "vk":
+                valid = (valid and host_in(image, ("userapi.com", "vkuseraudio.net"))
+                         and re.fullmatch(r"/wall-242308928_[1-9][0-9]*", post_path))
+            else:
+                valid = (valid and image in {"avatars.dzeninfra.ru", "avatars.mds.yandex.net", "avatars.mds.yandex.ru"}
+                         and re.fullmatch(r"/get-zen_doc/[A-Za-z0-9_./-]+", image_path.path)
+                         and not image_path.query and re.fullmatch(r"/a/[A-Za-z0-9_-]{16}", post_path))
         if not valid or row["platform_image_url"] == row["publication_url"]:
             raise ValueError("Evidence must identify an independent platform copy")
         seen[path] = row
@@ -92,12 +109,12 @@ def original_for(root, row, path):
     return p
 
 
-def plan(root, *, now=None):
+def plan(root, *, now=None, external=None):
     root = Path(root)
     now = now or dt.datetime.now(dt.timezone.utc)
     rows = json.loads((root / "news.json").read_text(encoding="utf-8"))
     by_id = {row["id"]: row for row in rows}
-    evidence = confirmations(root)
+    evidence = confirmations(root, external=external)
     # Both committed and freshly generated feeds must agree before deletion.
     # The generators also prove that all active media are present.
     dzen_xml, dzen_images = build_dzen_rss.render_bundle(root, rows)
@@ -127,6 +144,11 @@ def plan(root, *, now=None):
         if not proof:
             report["unconfirmed"] += 1
             continue
+        row = by_id.get(slug, {})
+        if (proof["evidence"] == "automatic_verified_platform_copy" and rel.startswith("assets/dzen/")
+                and (not row.get("site_first_dzen_id") or row.get("site_first_dzen_url") != proof["publication_url"])):
+            report["retained"] += 1
+            continue
         if (path.is_symlink() or path.parent.is_symlink() or
                 now - stamp(proof["confirmed_at_utc"]) < dt.timedelta(days=DAYS) or
                 hashlib.sha256(path.read_bytes()).hexdigest() != proof["sha256"] or
@@ -155,8 +177,9 @@ def plan(root, *, now=None):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--apply", action="store_true")
+    p.add_argument("--external-evidence", type=Path, help="Trusted read-only collector ledger")
     args = p.parse_args()
-    report = plan(ROOT)
+    report = plan(ROOT, external=args.external_evidence)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if args.apply:
         for rel in report["eligible"]:
