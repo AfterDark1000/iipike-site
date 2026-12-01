@@ -1,0 +1,323 @@
+name: Entity catalog reviewed batch 20261201 (temporary)
+on:
+  pull_request:
+    types: [opened, reopened]
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.head_ref == 'tech/entity-candidates-review-20261201' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tech/entity-candidates-review-20261201
+      - name: Generate reviewed entries using canonical renderer
+        run: |
+          python3 - <<'PY'
+          import json, copy, re
+          from pathlib import Path
+          from html import escape
+          from scripts.site_entities import validate_public_registry, render_all_entities
+          from scripts.backfill_article_entities import update_header
+          root = Path('.')
+          reg_path = root / 'data/entity_registry.json'
+          old = json.loads(reg_path.read_text())
+          reg = copy.deepcopy(old)
+          cand = json.loads((root/'data/entity_candidates.json').read_text())
+          rows = json.loads((root/'news.json').read_text())
+          known = {r['id']:r for r in rows}
+          # Explicit editorial selections: direct participants, not incidental
+          # investors, benchmark competitors, authorities or general mentions.
+          companies = {
+              "z-ai": "Разработки языковых моделей и сервисов Z.AI.",
+              "moonshot-ai": "Языковые модели и сервисы Moonshot AI.",
+              "ai2": "Исследования искусственного интеллекта и научные инструменты Allen Institute for AI.",
+              "john-deere": "Сельскохозяйственная техника и применение ИИ в аграрном производстве John Deere.",
+              "orchard-ai": "Компьютерное зрение и анализ урожая для садоводов Orchard AI.",
+              "ideogram": "Генерация и редактирование изображений Ideogram.",
+              "university-of-bristol": "Исследования и разработки искусственного интеллекта Бристольского университета.",
+              "kaspersky": "Кибербезопасность и защита при использовании ИИ от Лаборатории Касперского.",
+              "ant-group": "Проекты и разработки искусственного интеллекта Ant Group.",
+              "inclusionai": "Исследовательская команда Ant Group и её модели искусственного интеллекта.",
+              "malspark": "Исследовательский проект по безопасности программного обеспечения и ИИ-моделей Malspark.",
+              "koppar": "Проектирование электроники с помощью ИИ Koppar.",
+              "stanford-university": "Исследования искусственного интеллекта Стэнфордского университета.",
+              "cybernucleus": "Разработка инструментов управления ИИ-агентами CyberNucleus.",
+              "dartmouth-college": "Исследования и применение искусственного интеллекта в образовании Дартмутского колледжа."
+          }
+          restrict = {
+              "z-ai": [
+                  "us-china-ai-chip-distillation-curbs-20261126"
+              ],
+              "moonshot-ai": [
+                  "us-china-ai-chip-distillation-curbs-20261126"
+              ],
+              "ai2": [
+                  "ai2-theorizer-scientific-hypotheses-20261119"
+              ],
+              "john-deere": [
+                  "john-deere-orchard-ai-acquisition-20261119"
+              ],
+              "orchard-ai": [
+                  "john-deere-orchard-ai-acquisition-20261119"
+              ],
+              "ideogram": [
+                  "ideogram-4-6-image-editing-20261119"
+              ],
+              "university-of-bristol": [
+                  "bristol-smart-walker-saw-20261118"
+              ],
+              "kaspersky": [
+                  "kaspersky-ai-firewall-20261127"
+              ],
+              "ant-group": [
+                  "ming-image-02-design-20261126"
+              ],
+              "inclusionai": [
+                  "ming-image-02-design-20261126"
+              ],
+              "malspark": [
+                  "hugging-face-malicious-gguf-models-20261127"
+              ],
+              "koppar": [
+                  "koppar-ai-usb-modem-20261128"
+              ],
+              "stanford-university": [
+                  "ai-education-learning-evidence-dartmouth-20261120"
+              ],
+              "cybernucleus": [
+                  "ai-four-digital-housekeeping-20261130"
+              ],
+              "dartmouth-college": [
+                  "ai-education-learning-evidence-dartmouth-20261120"
+              ]
+          }
+          products = [
+              [
+                  "kimi",
+                  "kimi",
+                  "Kimi",
+                  "moonshot-ai",
+                  "Языковые модели и ассистент Kimi."
+              ],
+              [
+                  "astra-for-law",
+                  "astra-for-law",
+                  "Astra for Law",
+                  "openai",
+                  "Специализированный ИИ-инструмент для юридических задач."
+              ],
+              [
+                  "autocorrode",
+                  "autocorrode",
+                  "AutoCorrode",
+                  "amazon",
+                  "Открытые инструменты AWS для проверки формальных доказательств с ИИ."
+              ],
+              [
+                  "microsoft-decision",
+                  "microsoft-decision",
+                  "Microsoft Decision",
+                  "microsoft",
+                  "Модели для выбора решений и маршрутизации запросов."
+              ],
+              [
+                  "theorizer",
+                  "theorizer",
+                  "Theorizer",
+                  "ai2",
+                  "Научный ИИ-агент для формирования проверяемых гипотез."
+              ],
+              [
+                  "fruitscope-vision",
+                  "fruitscope-vision",
+                  "FruitScope Vision",
+                  "orchard-ai",
+                  "Система компьютерного зрения для оценки плодовых культур."
+              ],
+              [
+                  "canary-ai",
+                  "canary-ai",
+                  "Canary AI",
+                  "orchard-ai",
+                  "ИИ-помощник для анализа данных садового хозяйства."
+              ],
+              [
+                  "ideogram-4-6",
+                  "ideogram",
+                  "Ideogram",
+                  "ideogram",
+                  "Семейство моделей генерации и редактирования изображений Ideogram."
+              ],
+              [
+                  "saw-smart-walker",
+                  "saw-smart-walker",
+                  "SAW",
+                  "university-of-bristol",
+                  "Исследовательский прототип умных ходунков для пожилых людей."
+              ],
+              [
+                  "kaspersky-ai-firewall",
+                  "kaspersky-ai-firewall",
+                  "Kaspersky AI Firewall",
+                  "kaspersky",
+                  "Инструмент контроля безопасности запросов и ответов ИИ."
+              ],
+              [
+                  "ming-image",
+                  "ming-image",
+                  "Ming-Image",
+                  "inclusionai",
+                  "Семейство моделей генерации изображений и дизайна."
+              ],
+              [
+                  "ling",
+                  "ling",
+                  "Ling",
+                  "inclusionai",
+                  "Семейство языковых моделей команды InclusionAI."
+              ],
+              [
+                  "gguf-radar",
+                  "gguf-radar",
+                  "gguf-radar",
+                  "malspark",
+                  "Утилита проверки файлов моделей GGUF на вредоносное содержимое."
+              ],
+              [
+                  "ai-bridge",
+                  "ai-bridge",
+                  "AI Bridge",
+                  "cybernucleus",
+                  "Приложение для управления рабочими сессиями ИИ-агентов."
+              ]
+          ]
+          product_restrict = {
+              "kimi": [
+                  "us-china-ai-chip-distillation-curbs-20261126"
+              ],
+              "astra-for-law": [
+                  "openai-astra-for-law-20261117"
+              ],
+              "autocorrode": [
+                  "amazon-autocorrode-isabelle-20261118"
+              ],
+              "microsoft-decision": [
+                  "microsoft-decision-1-1-20261117"
+              ],
+              "theorizer": [
+                  "ai2-theorizer-scientific-hypotheses-20261119"
+              ],
+              "fruitscope-vision": [
+                  "john-deere-orchard-ai-acquisition-20261119"
+              ],
+              "canary-ai": [
+                  "john-deere-orchard-ai-acquisition-20261119"
+              ],
+              "ideogram-4-6": [
+                  "ideogram-4-6-image-editing-20261119"
+              ],
+              "saw-smart-walker": [
+                  "bristol-smart-walker-saw-20261118"
+              ],
+              "kaspersky-ai-firewall": [
+                  "kaspersky-ai-firewall-20261127"
+              ],
+              "ming-image": [
+                  "ming-image-02-design-20261126"
+              ],
+              "ling": [
+                  "ming-image-02-design-20261126"
+              ],
+              "gguf-radar": [
+                  "hugging-face-malicious-gguf-models-20261127"
+              ],
+              "ai-bridge": [
+                  "ai-four-digital-housekeeping-20261130"
+              ]
+          }
+          by_kind = {k:{e['key']:e for e in cand[k]} for k in ('companies','products')}
+          existing = {k:{e['key']:e for e in reg[k]} for k in ('companies','products')}
+          def evidence(kind, key, restrictions):
+              e = by_kind[kind].get(key)
+              if not e: raise ValueError('Missing reviewed candidate '+key)
+              return list(dict.fromkeys(x['article_id'] for x in e['evidence']
+                  if x['article_id'] in known and (key not in restrictions or x['article_id'] in restrictions[key])))
+          def add(kind, key, name, desc, ids, owner=None):
+              if not ids: return
+              if key not in existing[kind]:
+                  assert desc
+                  item = dict(key=key,name=name,description=desc,article_ids=[])
+                  if owner: item['company']=owner
+                  existing[kind][key]=item
+                  reg[kind].append(item)
+              item=existing[kind][key]
+              if owner and item['company']!=owner: raise ValueError('Owner mismatch '+key)
+              for ident in ids:
+                  if ident not in item['article_ids']: item['article_ids'].append(ident)
+          for key,desc in companies.items():
+              add('companies',key,by_kind['companies'][key]['name'],desc,evidence('companies',key,restrict))
+          for sources,key,name,owner,desc in products:
+              ids=list(dict.fromkeys(i for s in sources.split() for i in evidence('products',s,product_restrict)))
+              if not ids: continue
+              if owner not in existing['companies']:
+                  raise ValueError('Unregistered owner '+owner)
+              add('products',key,name,desc,ids,owner)
+              co=existing['companies'][owner]
+              add('companies',owner,co['name'],co['description'],ids)
+          reg['note']='Редакционная разметка опубликованного архива ХПИИ. Только проверенные связи с главными участниками и продуктами; случайные упоминания не размечаются.'
+          validate_public_registry(reg,rows)
+          from scripts.site_entities import build_entity_lookup
+          alias_path=root/'data/entity_aliases.json'
+          aliases=json.loads(alias_path.read_text())
+          for alias in ('Ideogram 4.6','ideogram-4-6'):
+              prior=aliases['products'].get(alias)
+              if prior and prior!='ideogram': raise ValueError('Alias conflict '+alias)
+              aliases['products'][alias]='ideogram'
+          build_entity_lookup(reg,aliases)
+          alias_path.write_text(json.dumps(aliases,ensure_ascii=False,indent=2)+'\n')
+          # Existing assignments are append-only; no story body is changed.
+          for kind in ('companies','products'):
+              for e in old[kind]:
+                  assert existing[kind][e['key']]['article_ids'][:len(e['article_ids'])]==e['article_ids']
+          affected={i for k in ('companies','products') for e in reg[k] for i in e['article_ids']}
+          headers=0
+          for ident in sorted(affected):
+              path=root / known[ident]['url'] / 'index.html'
+              before=path.read_text()
+              after=update_header(before,ident,reg,old)
+              if before!=after:
+                  path.write_text(after)
+                  headers+=1
+          # Use simple local letter emblems for new entries; never claim
+          # unverified graphics are official company logos.
+          for kind in ('companies','products'):
+              for e in reg[kind]:
+                  path=root/'assets/entity-icons'/(e['key']+'.svg')
+                  if not path.exists():
+                      initials=''.join(w[0] for w in re.findall(r'[\w]+', e['name'])[:2]).upper()
+                      if len(initials)==1: initials=e['name'][:2].upper()
+                      path.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#30465b"/><text x="32" y="34" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">'+escape(initials)+'</text></svg>\n')
+          reg_path.write_text(json.dumps(reg,ensure_ascii=False,indent=2)+'\n')
+          for path,content in render_all_entities(rows,root,reg).items():
+              path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_text(content)
+          print('CATALOG',len(reg['companies']),len(reg['products']),'HEADERS',headers)
+          PY
+          python3 scripts/build_sitemap.py
+          python3 -m scripts.site_entities --check
+          python3 scripts/build_sitemap.py --check
+      - name: Full regression tests
+        run: |
+          python3 -m pip install --disable-pip-version-check pillow
+          python3 -m unittest discover -s tests -p 'test_*.py' -q
+      - name: Commit only generated taxonomy changes to the review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/entity_registry.json data/entity_aliases.json assets/entity-icons entities articles sitemap.xml
+          git diff --cached --stat
+          git commit -m 'Expand reviewed company and product catalog'
+          git push origin HEAD:tech/entity-candidates-review-20261201
