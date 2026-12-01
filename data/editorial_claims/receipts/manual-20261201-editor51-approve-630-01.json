@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-approve-630-01.json",
+  "request_sha256": "6bcda274ce34eefcefa4accea8cbe8092b07da59b5ae94fa3d380732f07281db",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-aab1258c80561f1c",
+  "pool_sequence": 630,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T06:06:27.346836+00:00",
+  "note": "01.12: главред утвердил заголовок «Нейросети уже распоряжаются деньгами. Что может пойти не так?» и третью перелинковку на опубликованную статью о Muse в Великобритании. Текст и соцочереди сохранены и перечитаны. Объединены №630, 511, 525, 695. №565 — дубль №511 вне группы, маршрут hold/reject_after_verification оставлен без изменений.",
+  "merged_members": [
+    {
+      "pool_id": "n-db3dd850d269d802",
+      "pool_sequence": 511,
+      "article_id": "uk-financial-ai-agents-20261126"
+    },
+    {
+      "pool_id": "n-0b1f80050cfa5e93",
+      "pool_sequence": 525,
+      "article_id": "uk-financial-ai-agents-20261126"
+    },
+    {
+      "pool_id": "n-bf6c9b6ab2be5c7e",
+      "pool_sequence": 695,
+      "article_id": "uk-financial-ai-agents-20261126"
+    }
+  ]
+}
