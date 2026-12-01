@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-approve-619-01.json",
+  "request_sha256": "7142633d0e2dfc6e0f7938e86b69029e0f3caa98540be97253b7a06c8401711a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-1898b18fe11669de",
+  "pool_sequence": 619,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T05:21:27.982193+00:00",
+  "note": "01.12: главред утвердил новый заголовок «В России хотят установить пределы самостоятельности ИИ», основной текст и соцпосты сохранены без изменений, записи перечитаны. Объединены №619 и №603.",
+  "merged_members": [
+    {
+      "pool_id": "n-3dfeef75f5a74dcf",
+      "pool_sequence": 603,
+      "article_id": "russia-ai-agent-regulation-20261126"
+    }
+  ]
+}
