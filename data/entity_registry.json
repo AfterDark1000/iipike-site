@@ -1620,7 +1620,8 @@
       "name": "Moonshot AI",
       "description": "Языковые модели и сервисы Moonshot AI.",
       "article_ids": [
-        "us-chinese-ai-disclosure-proposal-20261118"
+        "us-chinese-ai-disclosure-proposal-20261118",
+        "us-china-ai-chip-distillation-curbs-20261126"
       ]
     },
     {
@@ -1797,6 +1798,118 @@
       "description": "Исследования электронной торговли и продвижение товаров с помощью ИИ WPIC.",
       "article_ids": [
         "china-ai-shopping-doubao-dongdong-20261111"
+      ]
+    },
+    {
+      "key": "z-ai",
+      "name": "Z.AI",
+      "description": "Разработки языковых моделей и сервисов Z.AI.",
+      "article_ids": [
+        "us-china-ai-chip-distillation-curbs-20261126"
+      ]
+    },
+    {
+      "key": "ai2",
+      "name": "Ai2 (Allen Institute for AI)",
+      "description": "Исследования искусственного интеллекта и научные инструменты Allen Institute for AI.",
+      "article_ids": [
+        "ai2-theorizer-scientific-hypotheses-20261119"
+      ]
+    },
+    {
+      "key": "john-deere",
+      "name": "John Deere",
+      "description": "Сельскохозяйственная техника и применение ИИ в аграрном производстве John Deere.",
+      "article_ids": [
+        "john-deere-orchard-ai-acquisition-20261119"
+      ]
+    },
+    {
+      "key": "orchard-ai",
+      "name": "Orchard AI",
+      "description": "Компьютерное зрение и анализ урожая для садоводов Orchard AI.",
+      "article_ids": [
+        "john-deere-orchard-ai-acquisition-20261119"
+      ]
+    },
+    {
+      "key": "ideogram",
+      "name": "Ideogram",
+      "description": "Генерация и редактирование изображений Ideogram.",
+      "article_ids": [
+        "ideogram-4-6-image-editing-20261119"
+      ]
+    },
+    {
+      "key": "university-of-bristol",
+      "name": "University of Bristol",
+      "description": "Исследования и разработки искусственного интеллекта Бристольского университета.",
+      "article_ids": [
+        "bristol-smart-walker-saw-20261118"
+      ]
+    },
+    {
+      "key": "kaspersky",
+      "name": "Лаборатория Касперского",
+      "description": "Кибербезопасность и защита при использовании ИИ от Лаборатории Касперского.",
+      "article_ids": [
+        "kaspersky-ai-firewall-20261127"
+      ]
+    },
+    {
+      "key": "ant-group",
+      "name": "Ant Group",
+      "description": "Проекты и разработки искусственного интеллекта Ant Group.",
+      "article_ids": [
+        "ming-image-02-design-20261126"
+      ]
+    },
+    {
+      "key": "inclusionai",
+      "name": "InclusionAI",
+      "description": "Исследовательская команда Ant Group и её модели искусственного интеллекта.",
+      "article_ids": [
+        "ming-image-02-design-20261126"
+      ]
+    },
+    {
+      "key": "malspark",
+      "name": "Malspark",
+      "description": "Исследовательский проект по безопасности программного обеспечения и ИИ-моделей Malspark.",
+      "article_ids": [
+        "hugging-face-malicious-gguf-models-20261127"
+      ]
+    },
+    {
+      "key": "koppar",
+      "name": "Koppar",
+      "description": "Проектирование электроники с помощью ИИ Koppar.",
+      "article_ids": [
+        "koppar-ai-usb-modem-20261128"
+      ]
+    },
+    {
+      "key": "stanford-university",
+      "name": "Stanford University",
+      "description": "Исследования искусственного интеллекта Стэнфордского университета.",
+      "article_ids": [
+        "ai-education-learning-evidence-dartmouth-20261120"
+      ]
+    },
+    {
+      "key": "cybernucleus",
+      "name": "CyberNucleus Pty Ltd",
+      "description": "Разработка инструментов управления ИИ-агентами CyberNucleus.",
+      "article_ids": [
+        "ai-four-digital-housekeeping-20261130"
+      ]
+    },
+    {
+      "key": "dartmouth-college",
+      "name": "Dartmouth College",
+      "description": "Исследования и применение искусственного интеллекта в образовании Дартмутского колледжа.",
+      "article_ids": [
+        "ai-education-learning-evidence-dartmouth-20261120"
       ]
     }
   ],
@@ -3030,7 +3143,8 @@
       "name": "Kimi",
       "description": "Языковые модели и ассистент Kimi.",
       "article_ids": [
-        "us-chinese-ai-disclosure-proposal-20261118"
+        "us-chinese-ai-disclosure-proposal-20261118",
+        "us-china-ai-chip-distillation-curbs-20261126"
       ],
       "company": "moonshot-ai"
     },
@@ -3105,6 +3219,123 @@
         "openai-child-safety-image-classifier-20261116"
       ],
       "company": "openai"
+    },
+    {
+      "key": "astra-for-law",
+      "name": "Astra for Law",
+      "description": "Специализированный ИИ-инструмент для юридических задач.",
+      "article_ids": [
+        "openai-astra-for-law-20261117"
+      ],
+      "company": "openai"
+    },
+    {
+      "key": "autocorrode",
+      "name": "AutoCorrode",
+      "description": "Открытые инструменты AWS для проверки формальных доказательств с ИИ.",
+      "article_ids": [
+        "amazon-autocorrode-isabelle-20261118"
+      ],
+      "company": "amazon"
+    },
+    {
+      "key": "microsoft-decision",
+      "name": "Microsoft Decision",
+      "description": "Модели для выбора решений и маршрутизации запросов.",
+      "article_ids": [
+        "microsoft-decision-1-1-20261117"
+      ],
+      "company": "microsoft"
+    },
+    {
+      "key": "theorizer",
+      "name": "Theorizer",
+      "description": "Научный ИИ-агент для формирования проверяемых гипотез.",
+      "article_ids": [
+        "ai2-theorizer-scientific-hypotheses-20261119"
+      ],
+      "company": "ai2"
+    },
+    {
+      "key": "fruitscope-vision",
+      "name": "FruitScope Vision",
+      "description": "Система компьютерного зрения для оценки плодовых культур.",
+      "article_ids": [
+        "john-deere-orchard-ai-acquisition-20261119"
+      ],
+      "company": "orchard-ai"
+    },
+    {
+      "key": "canary-ai",
+      "name": "Canary AI",
+      "description": "ИИ-помощник для анализа данных садового хозяйства.",
+      "article_ids": [
+        "john-deere-orchard-ai-acquisition-20261119"
+      ],
+      "company": "orchard-ai"
+    },
+    {
+      "key": "ideogram",
+      "name": "Ideogram",
+      "description": "Семейство моделей генерации и редактирования изображений Ideogram.",
+      "article_ids": [
+        "ideogram-4-6-image-editing-20261119"
+      ],
+      "company": "ideogram"
+    },
+    {
+      "key": "saw-smart-walker",
+      "name": "SAW",
+      "description": "Исследовательский прототип умных ходунков для пожилых людей.",
+      "article_ids": [
+        "bristol-smart-walker-saw-20261118"
+      ],
+      "company": "university-of-bristol"
+    },
+    {
+      "key": "kaspersky-ai-firewall",
+      "name": "Kaspersky AI Firewall",
+      "description": "Инструмент контроля безопасности запросов и ответов ИИ.",
+      "article_ids": [
+        "kaspersky-ai-firewall-20261127"
+      ],
+      "company": "kaspersky"
+    },
+    {
+      "key": "ming-image",
+      "name": "Ming-Image",
+      "description": "Семейство моделей генерации изображений и дизайна.",
+      "article_ids": [
+        "ming-image-02-design-20261126"
+      ],
+      "company": "inclusionai"
+    },
+    {
+      "key": "ling",
+      "name": "Ling",
+      "description": "Семейство языковых моделей команды InclusionAI.",
+      "article_ids": [
+        "ming-image-02-design-20261126"
+      ],
+      "company": "inclusionai"
+    },
+    {
+      "key": "gguf-radar",
+      "name": "gguf-radar",
+      "description": "Утилита проверки файлов моделей GGUF на вредоносное содержимое.",
+      "article_ids": [
+        "hugging-face-malicious-gguf-models-20261127"
+      ],
+      "company": "malspark"
+    },
+    {
+      "key": "ai-bridge",
+      "name": "AI Bridge",
+      "description": "Приложение для управления рабочими сессиями ИИ-агентов.",
+      "article_ids": [
+        "ai-four-digital-housekeeping-20261130"
+      ],
+      "company": "cybernucleus"
     }
   ]
 }
