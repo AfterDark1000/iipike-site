@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-04-checkpoint.json",
+  "request_sha256": "26faa7432ede8b2a8a3b54c508585518eb115043903923ff4031f8702448f56c",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-940b001f1ed79a18",
+  "pool_sequence": 655,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-01T11:05:56.642957+00:00",
+  "note": "01.12, смена 52: №655, №551, №727 связаны темой рынка труда. Проверены первоисточник Anthropic https://www.anthropic.com/research/working-with-ai (23.11, 66 интервью у 58 клиентов, 2/5/10/9 компаний, две трети снизили найм), Bloomberg 26.11 https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring и Reuters 27.11 https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/ (план, не принятое решение), официальная статистика SAP https://www.sap.com/about/company/corporate-factsheet.html, выступление Н. Кузьминой по Интерфаксу https://www.interfax.ru/amp/1132296 (30.11, менее 1%, около 30%; отдельный первоисточник ФНПР не найден). Перелинковка Apollo: сайт и каталог Дзена, ID 6b06b9b148baf03dabc79868. Рубрика news; текст на утверждении."
+}
