@@ -176,6 +176,34 @@ class DzenRssTests(unittest.TestCase):
         # Keep documented list restriction until the Dzen import pilot.
         self.assertIn("<ul><li>70% и 20%</li></ul>", body)
 
+    def test_pilot_only_in_draft_and_does_not_displace_real_item(self):
+        from PIL import Image
+        from scripts.build_dzen_rss import PILOT_ID, PILOT_DIR, PILOT_SOURCE
+        Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
+        folder = self.root / PILOT_DIR
+        folder.mkdir(parents=True)
+        (folder / "index.html").write_text('<meta name="robots" content="noindex,nofollow,noarchive">')
+        (self.root / PILOT_SOURCE).write_text(SOURCE + "\n\n- **Bold** and *italic*\n"
+            + "\n| A | B |\n| --- | --- |\n| 1 | 2 |\n"
+            + "\n| A | B |\n| --- | --- |\n| 1 | 2 |", encoding="utf-8")
+        Image.new("RGB", (960, 540), "red").save(self.root/"assets/editorial"/(PILOT_ID+".webp"),"WEBP")
+        self.settings.update(mode="draft", cutover_at_utc=PUB, max_items=1)
+        self.save_config()
+        before, _ = render_bundle(self.root, [self.row], settings=dict(self.settings, mode="active"))
+        self.assertEqual(len(self.items(before)), 1)
+        xml, images = render_bundle(self.root, [self.row])
+        items = self.items(xml)
+        self.assertEqual(len(items), 2)
+        self.assertIn("/lab/dzen-rss-test/", items[0].findtext("guid"))
+        body = items[0].findtext("{"+CONTENT_NS+"}encoded")
+        self.assertIn("<li><b>Bold</b> and <i>italic</i></li>", body)
+        self.assertIn("A: 1 · B: 2", body)
+        self.assertIn("<table><thead>", body)
+        self.assertEqual(items[1].findtext("guid"), "https://iipike.ru/"+self.row["url"])
+        (self.root / PILOT_SOURCE).unlink()
+        without, _ = render_bundle(self.root, [self.row])
+        self.assertEqual(len(self.items(without)), 1)
+
     def test_draft_bad_media_does_not_block_site_generation(self):
         self.settings.update(mode="draft", cutover_at_utc=PUB)
         self.save_config()

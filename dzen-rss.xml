@@ -1,5 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Хроники Пикирующего ИИ</title><link>https://iipike.ru/</link><description>Полные утверждённые статьи ХПИИ для RSS-трансляции в Дзен</description><language>ru</language><item><title>Что получится, если поручить искусственному интеллекту разработку процессора с нуля?</title><link>https://iipike.ru/articles/architect-labs-frostbite-ai-cpu-20261118/</link><guid isPermaLink="true">https://iipike.ru/articles/architect-labs-frostbite-ai-cpu-20261118/</guid><pubDate>Tue, 01 Dec 2026 19:15:54 GMT</pubDate><description>Architect Labs представила разработанную ИИ-агентами архитектуру процессора Frostbite. В моделировании она показала в 4,59 раза больше производительности на ватт, чем сопоставимое процессорное ядро. Физический чип пока не изготовлен.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/architect-labs-frostbite-ai-cpu-20261118/cover.jpg" length="444990" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/architect-labs-frostbite-ai-cpu-20261118/cover.jpg" alt="Что получится, если поручить искусственному интеллекту разработку процессора с нуля?"></p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Хроники Пикирующего ИИ</title><link>https://iipike.ru/</link><description>Полные утверждённые статьи ХПИИ для RSS-трансляции в Дзен</description><language>ru</language><item><title>ТЕСТ RSS ХПИИ — НЕ ПУБЛИКОВАТЬ (01)</title><link>https://iipike.ru/lab/dzen-rss-test/</link><guid isPermaLink="true">https://iipike.ru/lab/dzen-rss-test/</guid><pubDate>Tue, 01 Dec 2026 19:19:00 GMT</pubDate><description>Служебная проверка RSS. Не публиковать.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/cover.jpg" length="36395" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/cover.jpg" alt="ТЕСТ RSS ХПИИ — НЕ ПУБЛИКОВАТЬ (01)"></p>
+<p><b>Это служебный материал ХПИИ для проверки импорта из RSS. Первый абзац должен целиком отображаться жирным. НЕ ПУБЛИКОВАТЬ — даже если все испытания пройдены.</b></p>
+<h2>1. Абзацы, выделения и ссылки</h2>
+<p>Обычный текст. <b>Этот фрагмент жирный.</b> <i>Этот фрагмент курсивный.</i> Здесь снова обычный текст.</p>
+<p><b>Жирная фраза со <a class="editorial-inline-link" href="https://giga.chat">ссылкой на ГигаЧат</a> внутри.</b> Ссылка должна остаться кликабельной, квадратные скобки не должны быть видны.</p>
+<p><i>Курсивная фраза со <a class="editorial-inline-link" href="https://giga.chat">ссылкой</a> внутри.</i> Следом обычный текст.</p>
+<p><a class="editorial-inline-link" href="https://giga.chat"><b>Жирная ссылка</b></a> и <a class="editorial-inline-link" href="https://giga.chat"><i>курсивная ссылка</i></a>. <a class="editorial-inline-link" href="https://giga.chat">Ссылка с обычным текстом, <b>жирным</b> и <i>курсивом</i></a>.</p>
+<p>Спецсимволы: 2 &lt; 3, 5 &gt; 4, A &amp; B, «кавычки», &quot;двойные кавычки&quot;, 70%, $715.</p>
+<h3>1.1. Подзаголовок третьего уровня</h3>
+<p>Первый отдельный абзац. Здесь текст до пустой строки.</p>
+<p>Второй отдельный абзац. Он не должен сливаться с первым.</p>
+<h2>2. Списки — эксперимент с форматированием</h2>
+<ul><li>Обычный маркированный пункт.</li><li><b>Жирный пункт целиком.</b></li><li>Значение <b>70%</b>, а пояснение <i>курсивом</i>.</li><li><a class="editorial-inline-link" href="https://giga.chat">Ссылка в списке</a> и <b>жирное слово</b>.</li></ul>
+<ol><li>Первый нумерованный пункт.</li><li><b>Второй жирный пункт</b>, <i>курсивная вставка</i>.</li><li>Третий пункт со <a class="editorial-inline-link" href="https://giga.chat">ссылкой</a>.</li></ol>
+<h2>3. Цитаты</h2>
+<blockquote><p>Это обычная тестовая цитата.</p><p>— Техштаб ХПИИ</p></blockquote>
+<blockquote><p><b>Жирное выделение внутри цитаты.</b> <i>Курсив внутри цитаты.</i></p><p>— Условный автор</p></blockquote>
+<h2>4. Дополнительная картинка</h2>
+<p>После этого абзаца должна появиться одиночная иллюстрация с надписью IMAGE 01. Подпись: Одиночная иллюстрация 01.</p>
+<figure><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/inline-single.webp.jpg" alt="Одиночная иллюстрация 01"><figcaption>Одиночная иллюстрация 01</figcaption></figure>
+<p>Контрольный абзац после одиночной картинки. Картинка должна быть именно между этими абзацами.</p>
+<h2>5. Таблицы — три способа</h2>
+<h3>5.1. Таблица A: текущий текстовый экспорт</h3>
+<p>Испытание: Точность · Модель A: 81,5% · Модель B: 60,2%</p>
+<p>Испытание: Скорость · Модель A: 47,6% · Модель B: 40,4%</p>
+<p>Испытание: Цена · Модель A: $12 · Модель B: $30</p>
+<h3>5.2. Таблица B: прямой HTML, эксперимент</h3>
+<table><thead><tr><th>Испытание</th><th>Модель A</th><th>Модель B</th></tr></thead><tbody><tr><td>Точность</td><td>81,5%</td><td>60,2%</td></tr><tr><td>Скорость</td><td>47,6%</td><td>40,4%</td></tr><tr><td>Цена</td><td>$12</td><td>$30</td></tr></tbody></table>
+<h3>5.3. Таблица C: изображение</h3>
+<p>Ниже те же значения в виде готового JPEG после преобразования исходной картинки. Проверяем читаемость и расположение.</p>
+<figure><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/inline-table.webp.jpg" alt="Таблица C — тестовая картинка"><figcaption>Таблица C — тестовая картинка</figcaption></figure>
+<h2>6. Карусель из трёх картинок</h2>
+<p>На сайте три последовательные иллюстрации образуют карусель. В Дзене проверяем, образуется ли галерея или каждая картинка отображается отдельно, сохранились ли порядок и подписи.</p>
+<figure><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/inline-slide-1.webp.jpg" alt="Карусель — кадр 1 из 3"><figcaption>Карусель — кадр 1 из 3</figcaption></figure>
+<figure><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/inline-slide-2.webp.jpg" alt="Карусель — кадр 2 из 3"><figcaption>Карусель — кадр 2 из 3</figcaption></figure>
+<figure><img src="https://iipike.ru/assets/dzen/dzen-rss-test-20261202/inline-slide-3.webp.jpg" alt="Карусель — кадр 3 из 3"><figcaption>Карусель — кадр 3 из 3</figcaption></figure>
+<p>Контрольный абзац после всех трёх изображений.</p>
+<h2>7. Перелинковка и карточки</h2>
+<p>Вариант A: обычная <a class="editorial-inline-link" href="https://dzen.ru/a/aw2D06f05x1FjK1D">ссылка на опубликованную статью ХПИИ</a> внутри абзаца.</p>
+<p>Вариант B: отдельная строка с адресом.</p>
+<p>https://dzen.ru/a/aw2D06f05x1FjK1D</p>
+<p>Вариант C: отдельная кликабельная ссылка.</p>
+<p><a class="editorial-inline-link" href="https://dzen.ru/a/aw2D06f05x1FjK1D">https://dzen.ru/a/aw2D06f05x1FjK1D</a></p>
+<h2>8. Конец теста</h2>
+<p>Если видишь этот абзац, конец статьи не обрезан. <b>НЕ ПУБЛИКОВАТЬ.</b> Служебный черновик для проверки RSS.</p>]]></content:encoded></item><item><title>Что получится, если поручить искусственному интеллекту разработку процессора с нуля?</title><link>https://iipike.ru/articles/architect-labs-frostbite-ai-cpu-20261118/</link><guid isPermaLink="true">https://iipike.ru/articles/architect-labs-frostbite-ai-cpu-20261118/</guid><pubDate>Tue, 01 Dec 2026 19:15:54 GMT</pubDate><description>Architect Labs представила разработанную ИИ-агентами архитектуру процессора Frostbite. В моделировании она показала в 4,59 раза больше производительности на ватт, чем сопоставимое процессорное ядро. Физический чип пока не изготовлен.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/architect-labs-frostbite-ai-cpu-20261118/cover.jpg" length="444990" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/architect-labs-frostbite-ai-cpu-20261118/cover.jpg" alt="Что получится, если поручить искусственному интеллекту разработку процессора с нуля?"></p>
 <p><b>Первый проект процессора, подготовленный искусственным интеллектом, занимал 141 страницу, но в итоге отправился в корзину.</b></p>
 <p>18 ноября американский стартап <b>Architect Labs</b> представил <b>Frostbite</b>, новую архитектуру процессора общего назначения, разработанную командой ИИ-агентов.</p>
 <p>Искусственному интеллекту уже доверяют <a class="editorial-inline-link" href="https://dzen.ru/a/auBJs5l5H30sOzeT">проектирование отдельных элементов микросхем</a>. Здесь инженеры пошли дальше и поручили агентам разработать саму архитектуру, систему команд и компилятор.</p>
