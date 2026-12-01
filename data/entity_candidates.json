@@ -231,6 +231,10 @@
         {
           "article_id": "ai-education-learning-evidence-dartmouth-20261120",
           "source_url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+        },
+        {
+          "article_id": "ai-scientist-society-agent-swarms-20261121",
+          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
         }
       ]
     },
@@ -303,6 +307,42 @@
         {
           "article_id": "ai-low-compute-retro-hardware-20261121",
           "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
+        }
+      ]
+    },
+    {
+      "key": "alphaxiv",
+      "name": "alphaXiv",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-scientist-society-agent-swarms-20261121",
+          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
+        }
+      ]
+    },
+    {
+      "key": "replit",
+      "name": "Replit",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-scientist-society-agent-swarms-20261121",
+          "source_url": "https://frontier.replit.com/throwing-headcount-at-the-problem/"
+        }
+      ]
+    },
+    {
+      "key": "mit",
+      "name": "Massachusetts Institute of Technology",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-scientist-society-agent-swarms-20261121",
+          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
         }
       ]
     }
