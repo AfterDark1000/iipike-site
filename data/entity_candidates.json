@@ -281,6 +281,30 @@
           "source_url": "https://home.dartmouth.edu/news/2026/11/dartmouth-pilot-new-approaches-ai-education"
         }
       ]
+    },
+    {
+      "key": "ovhcloud",
+      "name": "OVHcloud",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "source_url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/"
+        }
+      ]
+    },
+    {
+      "key": "kittenml",
+      "name": "KittenML",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
+        }
+      ]
     }
   ],
   "products": [
@@ -618,6 +642,32 @@
         {
           "article_id": "ai-four-digital-housekeeping-20261130",
           "source_url": "https://aibridge.sh/changelog"
+        }
+      ]
+    },
+    {
+      "key": "olala-mini-7a1b",
+      "name": "Olala mini 7A1B",
+      "company": "ovhcloud",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "source_url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B-GGUF"
+        }
+      ]
+    },
+    {
+      "key": "kitten-tts-2-pico",
+      "name": "Kitten TTS 2 Pico",
+      "company": "kittenml",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
         }
       ]
     }
