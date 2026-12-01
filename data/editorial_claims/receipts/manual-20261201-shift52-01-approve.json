@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-01-approve.json",
+  "request_sha256": "0e9afee43dd5a8e6188c3a906678531393eab3092c582b895362fc8404095d47",
+  "worker": "hpii-manual-editor",
+  "status": "rejected",
+  "error": "Legacy group approval requires explicit included_pool_ids"
+}
