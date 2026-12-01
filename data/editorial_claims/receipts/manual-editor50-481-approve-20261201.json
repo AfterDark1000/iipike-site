@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor50-481-approve-20261201.json",
+  "request_sha256": "14064d1dcbc6806f30f618b46f3b85124f5071890a211ab8cb49336e2b0120a3",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-4fd24093a1461ec1",
+  "pool_sequence": 481,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T04:05:47.685732+00:00",
+  "note": "01.12: главред утвердил все четыре сюжета с новым общим вступлением и изменённой последовательностью первых двух разделов. Статья и соцтексты сохранены и перечитаны. Объединены №206/326/403/481.",
+  "merged_members": [
+    {
+      "pool_id": "n-e1a95e7aa23bbf8e",
+      "pool_sequence": 206,
+      "article_id": "ai-low-compute-retro-hardware-20261121"
+    },
+    {
+      "pool_id": "n-9cb421824ca38751",
+      "pool_sequence": 326,
+      "article_id": "ai-low-compute-retro-hardware-20261121"
+    },
+    {
+      "pool_id": "n-2e0248f14b028b8c",
+      "pool_sequence": 403,
+      "article_id": "ai-low-compute-retro-hardware-20261121"
+    }
+  ]
+}
