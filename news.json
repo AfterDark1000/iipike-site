@@ -10695,5 +10695,28 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана",
+    "summary": "Tencent открыла веса Hy4 flash с 220 млрд параметров и 12 млрд активных параметров на токен. Во внутреннем офисном тесте выполнение задач обходилось в 20 раз дешевле флагманской Hy4.",
+    "published": "2026-12-01",
+    "source_url": "https://github.com/Tencent-Hunyuan/Hy4-flash",
+    "cover": "assets/editorial/tencent-hy4-flash-open-weights-20261118.webp",
+    "rubric": "news",
+    "vk_title": "💸 Tencent выпустила ИИ в 20 раз ДЕШЕВЛЕ флагмана",
+    "vk_summary": "Китайская компания открыла веса Hy4 flash. Нейросеть содержит 220 миллиардов параметров и, судя по внутренним испытаниям Tencent, позволяет значительно сократить расходы на выполнение офисных задач.",
+    "published_at_utc": "2026-12-01T14:45:48Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-18",
+    "id": "tencent-hy4-flash-open-weights-20261118",
+    "url": "articles/tencent-hy4-flash-open-weights-20261118/",
+    "topics": [
+      "models",
+      "business"
+    ],
+    "companies": [
+      "tencent"
+    ],
+    "products": []
   }
 ]
