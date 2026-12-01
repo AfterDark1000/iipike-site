@@ -343,6 +343,10 @@
         {
           "article_id": "ai-scientist-society-agent-swarms-20261121",
           "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
+        },
+        {
+          "article_id": "medical-ai-test-reliability-20261127",
+          "source_url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
         }
       ]
     },
@@ -475,6 +479,42 @@
         {
           "article_id": "ai-employment-hiring-sap-anthropic-20261130",
           "source_url": "https://www.interfax.ru/amp/1132296"
+        }
+      ]
+    },
+    {
+      "key": "fau",
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "medical-ai-test-reliability-20261127",
+          "source_url": "https://www.nature.com/articles/s41746-026-03455-y"
+        }
+      ]
+    },
+    {
+      "key": "rwth-aachen",
+      "name": "RWTH Aachen University",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "medical-ai-test-reliability-20261127",
+          "source_url": "https://www.nature.com/articles/s41746-026-03455-y"
+        }
+      ]
+    },
+    {
+      "key": "dana-farber-cancer-institute",
+      "name": "Dana-Farber Cancer Institute",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "medical-ai-test-reliability-20261127",
+          "source_url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
         }
       ]
     }
