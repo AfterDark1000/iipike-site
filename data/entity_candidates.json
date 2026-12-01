@@ -441,6 +441,18 @@
           "source_url": "https://www.interfax.ru/russia/1131877"
         }
       ]
+    },
+    {
+      "key": "cirg",
+      "name": "Cryptography Incident Review Group (CIRG)",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "claude-post-quantum-cryptography-20261130",
+          "source_url": "https://cirg.org/statements/1/"
+        }
+      ]
     }
   ],
   "products": [
