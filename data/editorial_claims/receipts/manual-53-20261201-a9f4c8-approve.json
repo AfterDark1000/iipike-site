@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-53-20261201-a9f4c8-approve.json",
+  "request_sha256": "b954020980ee239372cef3af42955b2d1404a9e9b1eab3b9b228fa48da724ad7",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-eb1105edc8450a4b",
+  "pool_sequence": 658,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T15:20:08.893481+00:00",
+  "note": "Утверждено главредом 01.12.2026. Статья и социальные тексты сохранены, №400 включена в материал как контекст воспроизводимости медицинских исследований.",
+  "merged_members": [
+    {
+      "pool_id": "n-c842cebd4bd1f2ab",
+      "pool_sequence": 400,
+      "article_id": "medical-ai-test-reliability-20261127"
+    }
+  ]
+}
