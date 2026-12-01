@@ -84,3 +84,42 @@ class ArticleEditTests(unittest.TestCase):
             req["article_markdown"]=re.sub(r"^!\[[^\n]+\]\([^\n]+\)\s*$","",req["article_markdown"],count=1,flags=re.M)
             with self.assertRaisesRegex(ValueError,"images and their order"):
                 apply_request(root,SID,req)
+            from PIL import Image
+            name="owner-"+"b"*32+".webp"
+            upload=root/DIR/"uploads"/SID/name
+            upload.parent.mkdir(parents=True,exist_ok=True)
+            Image.new("RGB",(800,500),"#b8c1d0").save(upload,"WEBP")
+            asset=root/"assets/editorial/inline"/SID/name
+            jpeg=root/"assets/dzen"/SID/("inline-"+name+".jpg")
+            current=json.loads(path.read_text())["article_markdown"]
+            added=current+"\n\n![Новая картинка](illustrations/"+SID+"/"+name+")"
+            request={"schema_version":1,"article_id":SID,"request_id":"b"*32,
+                     "base_sha":git_blob(path),"article_markdown":added,
+                     "illustration":{"name":name,"sha":git_blob(upload)}}
+            bad=dict(request,illustration=dict(request["illustration"],sha="0"*40))
+            with self.assertRaisesRegex(ValueError,"hash"):
+                apply_request(root,SID,bad)
+            self.assertFalse(asset.exists())
+            bad=dict(request,article_markdown=current)
+            with self.assertRaisesRegex(ValueError,"exactly once"):
+                apply_request(root,SID,bad)
+            outputs=apply_request(root,SID,request)
+            self.assertFalse(asset.exists())
+            self.assertEqual(outputs[asset],upload.read_bytes())
+            self.assertIn(jpeg,outputs)
+            reqpath=root/DIR/"requests"/(SID+".json")
+            reqpath.parent.mkdir(parents=True,exist_ok=True)
+            reqpath.write_text(json.dumps(request),encoding="utf-8")
+            process(root)
+            self.assertFalse(upload.exists())
+            self.assertTrue(asset.is_file())
+            self.assertTrue(jpeg.is_file())
+            self.assertIn(name,(root/"articles"/SID/"index.html").read_text())
+            self.assertIn("inline-"+name+".jpg",(root/"dzen-rss.xml").read_text())
+            self.assertEqual(approved_article(root,SID)["article_markdown"],added)
+            again=dict(request,request_id="c"*32,base_sha=git_blob(path),article_markdown=added+"\n\nЕщё одна правка.")
+            again.pop("illustration")
+            self.assertIn(path,apply_request(root,SID,again))
+            again["article_markdown"]=current
+            with self.assertRaisesRegex(ValueError,"images and their order"):
+                apply_request(root,SID,again)

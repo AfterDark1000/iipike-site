@@ -75,6 +75,7 @@ jobs:
                           and payload.get("copyedit_review") is True
                           and payload.get("dossier_management") is True
                           and payload.get("article_editing") is True
+                          and payload.get("article_illustration_upload") is True
                           and payload.get("manual_cover_upload") is True
                           and payload.get("manual_dzen_link") is True
                           and payload.get("pool_cleanup") is True

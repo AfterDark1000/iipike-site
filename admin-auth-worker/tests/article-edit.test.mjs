@@ -49,3 +49,12 @@ test("owner article edits submit only a version-bound request, never rewrite the
   assert.equal((await send(d)).status,409);assert.equal(writes.length,1);
  }finally{globalThis.fetch=saved}
 });
+
+test("article illustration payload accepts only the bounded owner WebP shape",()=>{
+ const body={article_id:"one",base_sha:sha,article_markdown:"Текст"};
+ const image={name:"owner-"+"a".repeat(32)+".webp",base64:"AAAA"};
+ assert.ok(__test.validArticleEdit({...body,illustration:image}));
+ for(const bad of [{...image,name:"../one.webp"},{...image,name:"test.png"},{...image,base64:"!"},{...image,base64:"A".repeat(600004)},{...image,sha:"unexpected"}]){
+   assert.ok(!__test.validArticleEdit({...body,illustration:bad}));
+ }
+});
