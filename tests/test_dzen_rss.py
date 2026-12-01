@@ -147,7 +147,8 @@ class DzenRssTests(unittest.TestCase):
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(contents)
         body = item.findtext("{" + CONTENT_NS + "}encoded")
-        self.assertIn("<b>OpenAI</b>", body)
+        self.assertIn("<p><b>OpenAI изучила Firefox", body)
+        self.assertNotIn("<b><b>", body)
         self.assertIn('href="' + DZEN_LINK + '"', body)
         self.assertIn("Модель: A · Результат: 42", body)
         self.assertIn("<figcaption>Кадр</figcaption>", body)
@@ -160,6 +161,20 @@ class DzenRssTests(unittest.TestCase):
         xml, images = render_bundle(self.root, [self.row])
         self.assertEqual(self.items(xml), [])
         self.assertEqual(images, {})
+
+    def test_draft_lead_and_nested_markup(self):
+        from scripts.build_dzen_rss import draft_html
+        blocks = [{"type":"lead","text":"Первый **абзац** и [ссылка](https://example.org)"},
+                  {"type":"p","text":"**Обе модели в [ГигаЧате](https://giga.chat).**"},
+                  {"type":"p","text":"[**жирный** и *курсив*](https://example.org)"},
+                  {"type":"ul","items":["**70%** и *20%*"]}]
+        body = draft_html(self.root, SLUG, blocks, {})
+        self.assertIn("<p><b>Первый абзац и ", body)
+        self.assertIn("<p><b>Обе модели в <a ", body)
+        self.assertIn(">ГигаЧате</a>.</b></p>", body)
+        self.assertIn("><b>жирный</b> и <i>курсив</i></a>", body)
+        # Keep documented list restriction until the Dzen import pilot.
+        self.assertIn("<ul><li>70% и 20%</li></ul>", body)
 
     def test_draft_bad_media_does_not_block_site_generation(self):
         self.settings.update(mode="draft", cutover_at_utc=PUB)

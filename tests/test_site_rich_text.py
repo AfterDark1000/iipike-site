@@ -27,6 +27,26 @@ class SiteRichTextTests(unittest.TestCase):
         self.assertLess(result.index("<ul "), result.index("<ol "))
         self.assertLess(result.index("<ol "), result.index("<blockquote "))
 
+    def test_links_inside_emphasis_and_emphasis_inside_links(self):
+        cases = [
+            ("**Обе модели в [ГигаЧате](https://giga.chat).**",
+             '<strong>Обе модели в <a class="editorial-inline-link" href="https://giga.chat" target="_blank" rel="noopener noreferrer">ГигаЧате</a>.</strong>'),
+            ("*В [источнике](https://example.org)*",
+             '<em>В <a class="editorial-inline-link" href="https://example.org" target="_blank" rel="noopener noreferrer">источнике</a></em>'),
+            ("[**жирный** и *курсив*](https://example.org)",
+             '<a class="editorial-inline-link" href="https://example.org" target="_blank" rel="noopener noreferrer"><strong>жирный</strong> и <em>курсив</em></a>'),
+        ]
+        for source, expected in cases:
+            with self.subTest(source=source):
+                self.assertEqual(inline_html(source), expected)
+        for source in ("**[x](javascript:alert(1))**", "*[x](http://example.org)*"):
+            with self.assertRaises(ValueError):
+                inline_html(source)
+        self.assertIn("&lt;script&gt;", inline_html("**[<script>](https://example.org)**"))
+        dzen = "https://dzen.ru/a/auC5RL9TIlQwHobn"
+        local = "https://iipike.ru/articles/deepseek-shutdown-override/"
+        self.assertIn('href="'+local+'">текст</a>', inline_html("**[текст]("+dzen+")**", {dzen:local}))
+
     def test_inline_dzen_links_resolve_to_local_pages_without_changing_source(self):
         dzen = "https://dzen.ru/a/auC5RL9TIlQwHobn"
         other = "https://dzen.ru/a/atmwtd2iM0SVppvw"

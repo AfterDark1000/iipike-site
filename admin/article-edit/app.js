@@ -19,16 +19,17 @@ function controls(){
  for(const b of document.querySelectorAll("[data-wrap],#paragraph,#heading"))b.disabled=$("body").disabled;
  $("saveHint").textContent=state?.pending?"Правка в обработке. Старая статья пока сохранена.":dirty?"Есть несохранённые изменения":"";
 }
-function inline(parent,value){
+function inline(parent,value,links=true,depth=0){
+ if(depth>=3){parent.append(document.createTextNode(value));return}
  const re=/\[([^\]\n]+)\]\((https:\/\/[^)\s]+)\)|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
  let last=0,m;
  while((m=re.exec(value))){
   parent.append(document.createTextNode(value.slice(last,m.index)));
   if(m[1]!==undefined){
    let safe=false;try{const u=new URL(m[2]);safe=u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")}catch(_){}
-   if(safe){const a=node("a",m[1]);a.href=m[2];a.target="_blank";a.rel="noopener noreferrer";parent.append(a)}
+   if(safe&&links){const a=node("a");inline(a,m[1],false,depth+1);a.href=m[2];a.target="_blank";a.rel="noopener noreferrer";parent.append(a)}
    else parent.append(document.createTextNode(m[0]));
-  }else parent.append(node(m[3]!==undefined?"strong":"em",m[3]??m[4]));
+  }else{const e=node(m[3]!==undefined?"strong":"em");inline(e,m[3]??m[4],links,depth+1);parent.append(e)}
   last=re.lastIndex;
  }
  parent.append(document.createTextNode(value.slice(last)));

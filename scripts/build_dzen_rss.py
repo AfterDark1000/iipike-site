@@ -189,6 +189,10 @@ def draft_html(root, sid, blocks, images):
             alt = escape(block["alt"], quote=True)
             parts.append('<figure><img src="' + BASE + "/" + relative + '" alt="' + alt
                          + '"><figcaption>' + alt + '</figcaption></figure>')
+        elif kind == "lead":
+            # A site lead is bold by CSS; RSS must express it explicitly.
+            body = inline(block["text"]).replace("<b>", "").replace("</b>", "")
+            parts.append("<p><b>" + body + "</b></p>")
         elif kind == "table":
             # Native tables are not in the Dzen RSS HTML allowlist. Preserve
             # every cell as an explicitly labelled text row, not raw table HTML.
