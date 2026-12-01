@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 324
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 3 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 324
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -12,9 +12,9 @@
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Что не так с успехом Anthropic и почему он беспокоит одного из главных сторонников открытого ИИ?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/hugging-face-wolf-anthropic-concentration-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 02.12.2026 07:07 (Усть-Катав)**; пауза до 02.12.2026 01:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/hugging-face-wolf-anthropic-concentration-20261119.webp) |
-| **2** | [От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meshy-agent-desktop-3d-printing-20261130.json) | ⏳ Ждёт часовой интервал | **Не ранее 02.12.2026 08:07 (Усть-Катав)**; пауза до 02.12.2026 01:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meshy-agent-desktop-3d-printing-20261130.webp) |
-| **3** | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/richmond-datareel-ai-film-analysis-20261120.json) | ⏳ Ждёт часовой интервал | **Не ранее 02.12.2026 09:07 (Усть-Катав)**; пауза до 02.12.2026 01:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
+| **1** | [Что не так с успехом Anthropic и почему он беспокоит одного из главных сторонников открытого ИИ?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/hugging-face-wolf-anthropic-concentration-20261119.json) | 🌙 Ночная пауза | **Не ранее 02.12.2026 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/hugging-face-wolf-anthropic-concentration-20261119.webp) |
+| **2** | [От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meshy-agent-desktop-3d-printing-20261130.json) | 🌙 Ночная пауза | **Не ранее 02.12.2026 08:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meshy-agent-desktop-3d-printing-20261130.webp) |
+| **3** | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/richmond-datareel-ai-film-analysis-20261120.json) | 🌙 Ночная пауза | **Не ранее 02.12.2026 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
