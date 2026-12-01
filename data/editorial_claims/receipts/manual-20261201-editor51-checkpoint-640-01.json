@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-checkpoint-640-01.json",
+  "request_sha256": "2d8643c09392f0a9d073e618ecc8838c0b359cfe2e40b3e8ece56fae1f6f0835",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-9e9267aab6fb6851",
+  "pool_sequence": 640,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-01T06:33:05.973338+00:00",
+  "note": "№640/450/639/739: ORIDTP Nature 25.11, аннотация авторов PubMed 43086428 подтверждает 6 двойных агонистов, 8/15 двойных ингибиторов, 3 с противоопухолевым эффектом in vivo, объём опухоли на 94,2% ниже контроля у мышей. EVA Nature MI 27.11, официальный SJTU gift.sjtu.edu.cn/news/1253 и Hugging Face GENTEL-Lab/EVA подтверждают 114 млн РНК, 48 aptamer candidates, около 2x свечение/аффинность разных образцов, вакцинные последовательности только in silico. Полные тексты Nature не открылись. OpenAI MedChemBench 20.11: 99 задач, Astra GPT-6 95,4% баллов структура, около половины выбор/прогноз; исторический тест. Every Cure/OpenEvidence: оригинальный пресс-релиз Business Wire 16.11, перепечатка 30.11, подтверждено на AOL. Перелинковка Isomorphic Labs 6b000b2e4c30af749939460a сверена с каталогом и HTML сайта. Статья и соцпосты на утверждении, без публикации."
+}
