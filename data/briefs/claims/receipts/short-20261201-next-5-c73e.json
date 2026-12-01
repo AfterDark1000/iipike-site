@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "request": "short-20261201-next-5-c73e.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 3,
+  "items": [
+    {
+      "pool_id": "n-8d17a7a0550aa854",
+      "pool_sequence": 720,
+      "title": "Edimakor научился создавать видео с синхронной озвучкой и субтитрами",
+      "source_url": "https://www.prnewswire.com/news-releases/edimakor-v5-4-0-update-expands-ai-video-creation-with-cinematic-mode-ai-swap-new-text-and-ad-templates-302951851.html",
+      "claimed_at": "2026-12-01T04:24:13+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-f40bd75df73e5f02",
+      "pool_sequence": 738,
+      "title": "Криптобиржа Phemex запустила собственного торгового ИИ-агента",
+      "source_url": "https://markets.businessinsider.com/news/stocks/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500-000-price-pool-1036808184",
+      "claimed_at": "2026-12-01T04:24:13+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5a4bb70381b8d0e7",
+      "pool_sequence": 740,
+      "title": "Нейросеть научили пересматривать медицинские заключения прямо во время работы рентгенолога",
+      "source_url": "https://www.itnonline.com/content/jacobian-announces-update-agentic-ai-platform",
+      "claimed_at": "2026-12-01T04:24:13+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
