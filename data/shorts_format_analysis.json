@@ -1,167 +1,181 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-11-30T12:22:25Z",
-  "status": "partial",
+  "generated_at_utc": "2026-12-01T19:56:10Z",
+  "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "vfQkgHKrN8Y",
-      "url": "https://www.youtube.com/shorts/vfQkgHKrN8Y",
-      "title": "Science Experiments With Unexpected Material Reactions! 🔬 #science #experiments #diy #ideas",
-      "channel": "Beamish",
-      "published_at": "2026-11-26T01:00:31Z",
-      "duration_seconds": 174,
-      "views": 337186,
-      "likes": 4288,
-      "subscribers": 2760000,
+      "id": "u_4Gg2AJDck",
+      "url": "https://www.youtube.com/shorts/u_4Gg2AJDck",
+      "title": "😱 3 Simple Science Experiments That Look Like Magic✨🧪 #shorts",
+      "channel": "Prabu's Fact Zone",
+      "published_at": "2026-11-30T05:45:25Z",
+      "duration_seconds": 38,
+      "views": 45024,
+      "likes": null,
+      "subscribers": 53900,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-30T12:22:25Z",
+      "statistics_checked_at": "2026-12-01T19:56:10Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": 601.5,
-      "rank_score": 11.99,
+      "growth_views_per_hour": 1285.0,
+      "rank_score": 11.85,
       "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "cAZ8j2UhMh0",
-      "url": "https://www.youtube.com/shorts/cAZ8j2UhMh0",
-      "title": "Gen z daughter vs Millennial mom😂 #shorts #funny #relatable #genz #genalpha",
-      "channel": "The Happy Hour",
-      "published_at": "2026-11-23T15:43:28Z",
-      "duration_seconds": 46,
-      "views": 382099,
-      "likes": null,
-      "subscribers": 104000,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-30T12:22:25Z",
-      "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": 57.2,
-      "rank_score": 11.42,
-      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Мать в традиционном индийском наряде и дочь-подросток в современной одежде разыгрывают диалоговые сценки в комнате. На видео наложены субтитры с подписью.",
-        "observed_audio": "Разговор двух женщин на хинди с эмоциональными интонациями, слышен закадровый или разговорный звук диалога.",
-        "hook_0_3s": "Мама и дочка стоят напротив друг друга в комнате, начиная диалог на повышенных тонах с активной жестикуляцией.",
+        "observed_visuals": "Video demonstrates a compilation of DIY science experiments and optical illusion tricks, including dropping a paper clip onto a tissue in a glass of water, reversing arrows through a water glass, blowing up a balloon inside a bottle with a hole, paper towel water absorption between colored glasses, and a floating paper ghost held by a magnet.",
+        "observed_audio": "Voiceover commentary in a South Asian language explaining each experiment step-by-step, accompanied by upbeat background music and sound effect transitions.",
+        "hook_0_3s": "A close-up shot of hands placing a tissue with a paper clip onto a spoon over a glass of water, immediately raising curiosity about the trick.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Мать и дочь стоят в комнате, общаясь и жестикулируя",
-            "editing": "Прямая склейка",
+            "time": "00:00 - 00:03",
+            "visible_action": "Hands place a tissue paper on a spoon over a glass of water containing colored paper clips.",
+            "editing": "Direct cut, fast-paced educational compilation intro.",
             "confidence": "seen"
           },
           {
-            "time": "00:10",
-            "visible_action": "Женщины стоят возле дивана, мама хлопает в ладоши",
-            "editing": "Смена ракурса/монтажная склейка",
+            "time": "00:04 - 00:11",
+            "visible_action": "A countdown number 3 appears, followed by a demonstration where pouring water behind a paper with directional arrows visually flips their direction.",
+            "editing": "Animated countdown transition cut to demonstration.",
             "confidence": "seen"
           },
           {
-            "time": "00:22",
-            "visible_action": "Дочь сидит на диване с микрофоном, мама сидит рядом",
-            "editing": "Прямая склейка",
+            "time": "00:12 - 00:19",
+            "visible_action": "Countdown number 2. A man tries to inflate a balloon inside a plastic bottle with and without a hole punched at the bottom.",
+            "editing": "Fast-paced jump cuts showing failure and success.",
             "confidence": "seen"
           },
           {
-            "time": "00:33",
-            "visible_action": "Дочь держит розовую бутылку, затем встает и идет на кухню, мама следует за ней",
-            "editing": "Быстрое движение камеры, склейка",
+            "time": "00:20 - 00:25",
+            "visible_action": "Colored water transferring between glasses using paper towels as wicks.",
+            "editing": "Transition featuring like and heart emojis overlay.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:26 - 00:37",
+            "visible_action": "Countdown number 1. Crafting a small paper ghost with a thread attached, then using a magnet to make it float in the air.",
+            "editing": "Quick tutorial cuts culminating in a final reveal.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Комедийный скетч-диалог поколений через непонимание сленга и привычек, построенный на контрасте реакций старшего и младшего возраста.",
-        "transfer_to_hpii": "Создать ролик, где разработчик старшего поколения пытается понять сленг современных ИИ-моделей (галлюцинации, промпты, токены), а ИИ-ассистент поправляет его с юмором.",
-        "what_not_to_copy": "Не копировать сюжетные диалоги про хлопки, еду и бытовые сленговые слова напрямую, а также дизайн интерьера.",
-        "limitations": "Перевод реплик с хинди inferred, так как точный лингвистический анализ не проводился.",
+        "format_mechanic": "Compilation of quick DIY science tricks and optical illusions structured around a countdown format to retain viewer attention.",
+        "transfer_to_hpii": "Create a fast-paced countdown compilation format showcasing bizarre AI capabilities or prompt hacks to engage viewers immediately.",
+        "what_not_to_copy": "Do not copy physical science experiment steps or use unrelated voiceover content directly.",
+        "limitations": "Audio language is not fully transcribed, focusing only on visual sequence and structural pacing.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-30T12:23:35Z",
+      "analyzed_at_utc": "2026-12-01T19:56:15Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "zaWs6MDH5hQ",
-      "url": "https://www.youtube.com/shorts/zaWs6MDH5hQ",
-      "title": "ചന്ദ്രൻ എന്താ നമ്മുടെ കൂടെ വരുന്നത്? 🌕|നമ്മൾ എവിടെ പോയാലും ചന്ദ്രൻ കൂടെയുണ്ടോ? 😳 |Moon Follows You?!",
-      "channel": "enthyeee ",
-      "published_at": "2026-11-30T11:30:12Z",
-      "duration_seconds": 47,
-      "views": 880,
-      "likes": null,
-      "subscribers": 197,
+      "id": "OhK3zORvANo",
+      "url": "https://www.youtube.com/shorts/OhK3zORvANo",
+      "title": "All Human Body Organs Explained in 3D 😱 | Amazing Human Anatomy Facts | Full Body GuideEnglish",
+      "channel": "Vlog Se Gyan Tak – Chandan",
+      "published_at": "2026-11-28T05:21:09Z",
+      "duration_seconds": 177,
+      "views": 327639,
+      "likes": 12664,
+      "subscribers": 58800,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-11-30T12:22:25Z",
+      "statistics_checked_at": "2026-12-01T19:56:10Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
       "growth_views_per_hour": null,
-      "rank_score": 7.29,
-      "viral_status": "unconfirmed",
+      "rank_score": 9.75,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Animated video featuring a character in a bus at night, discussing why the moon seems to follow them, using visual physics diagrams and illustrations.",
-        "observed_audio": "Voiceover narration in Malayalam accompanied by background sound effects and music.",
-        "hook_0_3s": "Close-up animation of a character's eye with overlay text asking if you noticed something while traveling at night.",
+        "observed_visuals": "An animated skeleton with partial muscle overlay and a headband stands in a light blue medical-style room. The video presents various internal organs and anatomical systems with 3D CGI close-ups, while the skeleton points to different parts of the body.",
+        "observed_audio": "Voiceover in Hindi explaining the functions of different human organs accompanied by sound effects and background music.",
+        "hook_0_3s": "Skeleton character standing in a room with a light blue background, gesturing towards the body while voiceover introduces the human body.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Close up of animated character's face and eye",
-            "editing": "Jump cut to wider angle",
+            "visible_action": "Skeleton stands in medical room and points to its body.",
+            "editing": "Direct cut to internal body layout animation.",
             "confidence": "seen"
           },
           {
-            "time": "00:02",
-            "visible_action": "Character sitting inside a bus at night looking out the window at the moon",
-            "editing": "Cut to bus driving exterior",
+            "time": "00:08",
+            "visible_action": "Skeleton points to its brain.",
+            "editing": "Zoom into detailed 3D animation of the brain.",
             "confidence": "seen"
           },
           {
-            "time": "00:04",
-            "visible_action": "Bus driving past houses and palm trees with the moon in the background",
-            "editing": "Direct cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:07",
-            "visible_action": "Arrows pointing left and right showing the moon staying in position",
-            "editing": "Cut back to bus interior",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:14",
-            "visible_action": "Conductor asking for a ticket",
-            "editing": "Cut to exterior parallax illustration",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:22",
-            "visible_action": "Explanation of parallax with graphs and diagrams",
-            "editing": "Fast transitions between scientific graphics",
+            "time": "00:17",
+            "visible_action": "Skeleton points to its chest.",
+            "editing": "Zoom into 3D animation of the heart pumping blood.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Explaining an everyday phenomenon using animated characters, visual analogies, and scientific breakdown steps.",
-        "transfer_to_hpii": "Apply this format to explain AI hallucinations or the illusion of sentience, showing how simple inputs create complex misinterpretations.",
-        "what_not_to_copy": "Do not copy the exact topic about the moon or character designs.",
-        "limitations": "Audio language is not fully translated in visuals except for English subtitles.",
+        "format_mechanic": "Educational anatomical 3D CGI showcase paired with a skeleton guide character explaining organ functions using humor and direct address.",
+        "transfer_to_hpii": "Use an anthropomorphic guide character (like an AI assistant avatar) inside a simulated lab environment to break down complex machine learning architectures or data pipelines organ by organ.",
+        "what_not_to_copy": "Do not copy the medical organ anatomy or the exact framing of the skeleton pointing to organs.",
+        "limitations": "Audio translation and specific technical anatomical terms are inferred from context and voiceover tone.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-11-30T12:23:40Z",
+      "analyzed_at_utc": "2026-12-01T19:56:22Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "PmxiIHX5mvM",
+      "url": "https://www.youtube.com/shorts/PmxiIHX5mvM",
+      "title": "ek tir se do nisane end tk dekho #explore #comedy #funny",
+      "channel": "Chaudhari Pradip",
+      "published_at": "2026-11-27T06:29:27Z",
+      "duration_seconds": 11,
+      "views": 33158,
+      "likes": null,
+      "subscribers": 666,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-01T19:56:10Z",
+      "is_confirmed_short": false,
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 5.6,
+      "rank_score": 9.67,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Dva molodykh cheloveka stoyat v parke. Odin derzhit igrushuchnyy luk s streloy, vtoroy smotrit na nego. Na sleduyushchikh kadrakh pokazan muzhchina na skameike, v kotorogo popala strela s prisoskoi, a devushki na fone smeiutsya.",
+        "observed_audio": "Rech na inostrannom yazyke, smekh, zvuki popadaniya i emotsionalnye vozglasy.",
+        "hook_0_3s": "Demonstratsiya igrushuchnogo luka i uverennyy vyrazhenie litsa personazha, privlekayushchee vnimanie kozhnoi situatsii.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:02",
+            "visible_action": "Molodoi chelovek v krasnoi futbolke i ochkakh tselitsya iz igrushuchnogo luka, ryadom stoyit chelovek v zheltoi odezhde.",
+            "editing": "Staticheskiy plan s neznachitelnym priblizheniem.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:05",
+            "visible_action": "Dialog personazhey, odin iz nikh pytaetsya strelyat.",
+            "editing": "Skleyka srednego plana.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:06 - 00:10",
+            "visible_action": "Pokaz retsipienta na skameike, v golovu kotorogo popala strela, rezkaya reaktsiya i ubeganie strelkov.",
+            "editing": "Dinamichnaya smena kadrov (skleyka).",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Komediynyy sketch s neozhidannym i absurdnym finale, postroennyy na kontrastakh ozhidaniya i realnosti.",
+        "transfer_to_hpii": "ispolzovat strukturu 'neozhidannyy rezultat deystviya' dlya demonstratsii togo, kak noveishaya neiroset odnovremenno reshayut neskolko neobychnykh zadach, vyzyvaya udivlenie u polzovateley.",
+        "what_not_to_copy": "Nelzya kopirovat detskuyu igrushku, yavnuyu postanovku i stseny nASILiya/popadaniya predmetov v lyudey.",
+        "limitations": "Perevod rechi ne osuschestvlyalsya, opisanie osnovano tolko na vizualnom ryade i zvuchanii.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-01T19:56:26Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
-  "errors": [
-    {
-      "video_id": "vfQkgHKrN8Y",
-      "code": "analysis_failed"
-    }
-  ]
+  "errors": []
 }
