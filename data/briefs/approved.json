@@ -2753,6 +2753,54 @@
       "approval_ref": "https://github.com/AfterDark1000/iipike-site/issues/575",
       "approved_at_utc": "2026-11-30T08:55:42Z",
       "published_at_utc": "2026-11-30T08:55:42Z"
+    },
+    {
+      "pool_sequence": 720,
+      "pool_id": "n-8d17a7a0550aa854",
+      "slug": "edimakor-5-4-video-20261130",
+      "headline": "Edimakor научился создавать видео с озвучкой и движением губ",
+      "body": "В видеоредакторе HitPaw Edimakor 5.4.0 появился кинематографический режим генерации видео по текстовому описанию и нескольким изображениям. Нейросеть синхронизирует озвучку с движением губ персонажей и добавляет субтитры. В готовых роликах теперь можно заменять людей и их одежду, а также переносить движения из видео на статичные портреты.",
+      "topic": "Технологии",
+      "event_date": "2026-11-30",
+      "source": "HitPaw Edimakor",
+      "source_url": "https://www.prnewswire.com/news-releases/edimakor-v5-4-0-update-expands-ai-video-creation-with-cinematic-mode-ai-swap-new-text-and-ad-templates-302951851.html",
+      "status": "editor_approved",
+      "approved_by": "human_editor",
+      "approval_ref": "https://github.com/AfterDark1000/iipike-site/issues/592",
+      "approved_at_utc": "2026-12-01T05:30:54Z",
+      "published_at_utc": "2026-12-01T05:30:54Z"
+    },
+    {
+      "pool_sequence": 738,
+      "pool_id": "n-f40bd75df73e5f02",
+      "slug": "phemex-ai-trading-agent-20261130",
+      "headline": "Криптобиржа Phemex обзавелась собственным ИИ-трейдером",
+      "body": "Криптовалютная биржа Phemex запустила ИИ-агента, с которым можно обсуждать ситуацию на финансовых рынках обычным языком. Нейросеть анализирует рыночные данные, проверяет торговые стратегии на исторических котировках и подготавливает заявки на сделки. Перед исполнением каждой заявки пользователь должен её подтвердить.",
+      "topic": "Бизнес",
+      "event_date": "2026-11-30",
+      "source": "Phemex",
+      "source_url": "https://www.prnewswire.com/news-releases/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500-000-prize-pool-302952339.html",
+      "status": "editor_approved",
+      "approved_by": "human_editor",
+      "approval_ref": "https://github.com/AfterDark1000/iipike-site/issues/593",
+      "approved_at_utc": "2026-12-01T05:30:57Z",
+      "published_at_utc": "2026-12-01T05:30:57Z"
+    },
+    {
+      "pool_sequence": 740,
+      "pool_id": "n-5a4bb70381b8d0e7",
+      "slug": "jacobian-medikamind-draft-reporting-20261201",
+      "headline": "Нейросеть научили пересматривать медицинские заключения с учётом замечаний врача",
+      "body": "Компании Jacobian и MedikaMind представили систему совместной работы искусственного интеллекта и рентгенолога. Нейросеть анализирует медицинские снимки и составляет предварительное заключение. По мере поступления замечаний врача она повторно изучает снимки и обновляет документ. Окончательное заключение остаётся за специалистом. Технологию демонстрируют на выставке RSNA 2026 в рамках исследовательского проекта.",
+      "topic": "Технологии",
+      "event_date": "2026-12-01",
+      "source": "Jacobian",
+      "source_url": "https://www.prnewswire.com/apac/news-releases/jacobian-closes-the-loop-in-ai-powered-draft-reporting-302952301.html",
+      "status": "editor_approved",
+      "approved_by": "human_editor",
+      "approval_ref": "https://github.com/AfterDark1000/iipike-site/issues/594",
+      "approved_at_utc": "2026-12-01T05:30:58Z",
+      "published_at_utc": "2026-12-01T05:30:58Z"
     }
   ]
 }
