@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-01-approve-group.json",
+  "request_sha256": "ffaa7c9588696f3704089277e980463a8f43fc85b649071cf83e107680adbef4",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-fa0ea4c49b766f60",
+  "pool_sequence": 641,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T06:46:39.571679+00:00",
+  "note": "01.12: главред утвердил заголовок «Как доказать, что нейросеть действительно российская? Скоро это будут проверять», рубрику «Громко сказано», текст с двумя цитатами, перелинковку и соцпосты. Все записи перечитаны. Объединены №641, 598, 730.",
+  "merged_members": [
+    {
+      "pool_id": "n-8af76e99a2656b61",
+      "pool_sequence": 598,
+      "article_id": "russia-sovereign-ai-models-20261127"
+    },
+    {
+      "pool_id": "n-d9d5ae83b82f6db7",
+      "pool_sequence": 730,
+      "article_id": "russia-sovereign-ai-models-20261127"
+    }
+  ]
+}
