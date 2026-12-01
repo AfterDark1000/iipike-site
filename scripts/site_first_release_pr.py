@@ -47,7 +47,9 @@ RETRY_BLOCKING_PATHS = (
     "scripts/site_first_release_pr.py", "scripts/site_publication_queue.py",
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
-    "scripts/site_rich_text.py",
+    "scripts/site_rich_text.py", "lab/dzen-rss-test/",
+    "assets/editorial/inline/dzen-rss-test-20261202/",
+    "assets/editorial/dzen-rss-test-20261202.webp",
     ".github/workflows/site-first-scheduled-release.yml",
 )
 

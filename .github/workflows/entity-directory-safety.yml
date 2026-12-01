@@ -147,6 +147,17 @@ jobs:
                   'dzen-rss.xml',
               })
               exact.update(str(p) for p in images)
+              # Single isolated acceptance fixture, with no public news entry.
+              if (root / "lab/dzen-rss-test/pilot.md").is_file():
+                  assert not any(r["id"] == "dzen-rss-test-20261202" for r in records)
+                  for filename in ("news.json", "feed.xml", "vk-rss.xml", "sitemap.xml"):
+                      assert filename not in changed, filename
+                  exact.update({
+                      "lab/dzen-rss-test/pilot.md", "lab/dzen-rss-test/index.html",
+                      "assets/editorial/dzen-rss-test-20261202.webp",
+                      *("assets/editorial/inline/dzen-rss-test-20261202/" + name + ".webp"
+                        for name in ("single", "table", "slide-1", "slide-2", "slide-3")),
+                  })
           prefixes = ('entities/', 'assets/entity-icons/', 'briefs/')
           # Article HTML changes are restricted to the IDs already reviewed
           # in the public registry; their exact header-only diff is tested.
