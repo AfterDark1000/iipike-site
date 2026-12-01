@@ -183,7 +183,7 @@ jobs:
           encoded = '{http://purl.org/rss/1.0/modules/content/}encoded'
           item = next(x for x in dzen.findall('./channel/item')
                       if x.findtext('guid', '').endswith('/articles/'+slug+'/'))
-          assert 'Технический <b>полный абзац</b>' in item.findtext(encoded)
+          assert '<p><b>Технический полный абзац' in item.findtext(encoded)
           assert {x.text for x in item.findall('category')} >= {'native-draft', 'format-article'}
           from PIL import Image
           for image in (root/'assets/dzen'/slug).glob('*.jpg'):

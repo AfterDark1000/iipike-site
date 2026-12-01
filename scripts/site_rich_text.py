@@ -56,16 +56,22 @@ def safe_href(value):
     return value
 
 
-def inline_html(text, site_links=None):
+def inline_html(text, site_links=None, *, _links=True, _depth=0):
     """Escape ALL source HTML; selectively render a small Markdown subset."""
     if not isinstance(text, str):
         raise ValueError("Rich article fragment must be text")
+    if _depth >= 3:
+        return html.escape(text, quote=True)
     fragments = []
     pos = 0
     for match in _INLINE.finditer(text):
         fragments.append(html.escape(text[pos:match.start()], quote=True))
         if match.group("href") is not None:
             link = safe_href(match.group("href"))
+            if not _links:
+                fragments.append(html.escape(match.group(0), quote=True))
+                pos = match.end()
+                continue
             if site_links:
                 # Only canonical Dzen article paths can be mapped. Tracking
                 # parameters or fragments do not change article identity.
@@ -79,12 +85,12 @@ def inline_html(text, site_links=None):
             fragments.append(
                 '<a class="editorial-inline-link" href="' + html.escape(link, quote=True)
                 + '"' + attrs + '>'
-                + html.escape(match.group("label"), quote=True) + '</a>'
+                + inline_html(match.group("label"), site_links, _links=False, _depth=_depth+1) + '</a>'
             )
         elif match.group("strong") is not None:
-            fragments.append("<strong>" + html.escape(match.group("strong"), quote=True) + "</strong>")
+            fragments.append("<strong>" + inline_html(match.group("strong"), site_links, _links=_links, _depth=_depth+1) + "</strong>")
         else:
-            fragments.append("<em>" + html.escape(match.group("em"), quote=True) + "</em>")
+            fragments.append("<em>" + inline_html(match.group("em"), site_links, _links=_links, _depth=_depth+1) + "</em>")
         pos = match.end()
     fragments.append(html.escape(text[pos:], quote=True))
     return "".join(fragments)
