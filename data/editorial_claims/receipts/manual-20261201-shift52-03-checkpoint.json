@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-03-checkpoint.json",
+  "request_sha256": "86e10ac79f54531e5d909d32dacaca6330f2c416e5823c4eccb46de1e4138d46",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-bd0ed2699aaa4269",
+  "pool_sequence": 652,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-01T07:25:33.149108+00:00",
+  "note": "01.12, смена 52: №652 и №725 объединены по маршруту. Сюжет обновлён до фактической публикации 30.11: официальный репозиторий https://github.com/anthropics/formal-math/tree/main/lattices прочитан через GitHub (README, 4 статьи, внутренняя Claude, Lean), заключение CIRG https://cirg.org/statements/1/ (21 участник, предварительные результаты переданы 16.11, нынешние ML-KEM/ML-DSA не скомпрометированы, продолжать миграцию), Cloudflare https://blog.cloudflare.com/pq-is-still-safe от 01.12. Первоначальные слухи Ааронсона от 25.11 и Guardian 28.11 — предыстория; блог https://scottaaronson.blog/ подтверждает отсутствие конкретных данных об угрозах нынешним системам. Официальный X Anthropic 30.11 https://x.com/anthropicai/status/2127538548119339339 (403, подтверждён Reuters и IBM, репозиторий доступен). Перелинковка: гипотеза Римана, сайт и Dzen ID 6b03d2d6dc9f1e1d159e7342, текст HTML прочитан. Рубрика news, не skynet: теоретическое исследование, не инцидент. Материал на утверждении."
+}
