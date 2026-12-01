@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-03-approve-group.json",
+  "request_sha256": "a02c6dc8e75d711f933cc2021b61485cf828caf3a3e0ffc36138080f1f6ec0bb",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-bd0ed2699aaa4269",
+  "pool_sequence": 652,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T07:25:33.149108+00:00",
+  "note": "01.12: главред утвердил заголовок «Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование», новый лид, пояснение о необходимости квантового компьютера. Статья, цитата, перелинковка, Threads, X и VK сохранены и перечитаны. Объединены №652 и №725.",
+  "merged_members": [
+    {
+      "pool_id": "n-e39c473d0ec6d067",
+      "pool_sequence": 725,
+      "article_id": "claude-post-quantum-cryptography-20261130"
+    }
+  ]
+}

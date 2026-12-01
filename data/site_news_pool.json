@@ -9760,12 +9760,12 @@
       "summary": "28 ноября. Скотт Ааронсон рассказал о слухах относительно математических достижений ИИ. Подтверждения взлома современных криптографических систем нет.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-28T19:20:33+00:00",
       "review_started_at": "2026-12-01T07:25:33.149108+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "01.12, смена 52: №652 и №725 объединены по маршруту. Сюжет обновлён до фактической публикации 30.11: официальный репозиторий https://github.com/anthropics/formal-math/tree/main/lattices прочитан через GitHub (README, 4 статьи, внутренняя Claude, Lean), заключение CIRG https://cirg.org/statements/1/ (21 участник, предварительные результаты переданы 16.11, нынешние ML-KEM/ML-DSA не скомпрометированы, продолжать миграцию), Cloudflare https://blog.cloudflare.com/pq-is-still-safe от 01.12. Первоначальные слухи Ааронсона от 25.11 и Guardian 28.11 — предыстория; блог https://scottaaronson.blog/ подтверждает отсутствие конкретных данных об угрозах нынешним системам. Официальный X Anthropic 30.11 https://x.com/anthropicai/status/2127538548119339339 (403, подтверждён Reuters и IBM, репозиторий доступен). Перелинковка: гипотеза Римана, сайт и Dzen ID 6b03d2d6dc9f1e1d159e7342, текст HTML прочитан. Рубрика news, не skynet: теоретическое исследование, не инцидент. Материал на утверждении."
+      "closed_at": "2026-12-01T10:49:14+00:00",
+      "article_id": "claude-post-quantum-cryptography-20261130",
+      "note": "01.12: главред утвердил заголовок «Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование», новый лид, пояснение о необходимости квантового компьютера. Статья, цитата, перелинковка, Threads, X и VK сохранены и перечитаны. Объединены №652 и №725."
     },
     {
       "id": "n-08f091640aa6ea32",
@@ -10855,12 +10855,12 @@
       "summary": "Cryptography Incident Review Group. Новое развитие ранее известной истории; предполагаемый прорыв не подтверждён.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-30T15:42:56+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T10:49:14+00:00",
+      "article_id": "claude-post-quantum-cryptography-20261130",
+      "note": "Объединено с №652, article_id=claude-post-quantum-cryptography-20261130"
     },
     {
       "id": "n-357dfc9cdadffc92",
