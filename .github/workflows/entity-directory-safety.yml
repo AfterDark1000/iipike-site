@@ -144,7 +144,8 @@ jobs:
               exact.update({
                   'scripts/build_dzen_rss.py', 'tests/test_dzen_rss.py',
                   'data/dzen_rss_export.json', 'data/dzen_rss_exclusions.json',
-                  'dzen-rss.xml',
+                  'dzen-rss.xml', 'scripts/dzen_table_images.py',
+                  'docs/DZEN_RSS_ACCEPTANCE.md',
               })
               exact.update(str(p) for p in images)
               # Single isolated acceptance fixture, with no public news entry.
