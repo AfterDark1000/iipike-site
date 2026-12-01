@@ -453,6 +453,30 @@
           "source_url": "https://cirg.org/statements/1/"
         }
       ]
+    },
+    {
+      "key": "sap",
+      "name": "SAP",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-employment-hiring-sap-anthropic-20261130",
+          "source_url": "https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/"
+        }
+      ]
+    },
+    {
+      "key": "fnpr",
+      "name": "Федерация независимых профсоюзов России (ФНПР)",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-employment-hiring-sap-anthropic-20261130",
+          "source_url": "https://www.interfax.ru/amp/1132296"
+        }
+      ]
     }
   ],
   "products": [
