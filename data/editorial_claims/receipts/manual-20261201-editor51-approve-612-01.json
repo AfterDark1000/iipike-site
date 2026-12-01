@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-approve-612-01.json",
+  "request_sha256": "6140a2280a29fe592c765f7bb30ef8b21e715fe0d875a7bee77adc1d25dac918",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-d81b283963b86dd4",
+  "pool_sequence": 612,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T04:56:50.466759+00:00",
+  "note": "01.12: главред утвердил статью и соцпосты; сохранены и перечитаны Дзен/ВК, Threads и X. Объединены №612 и №501, article_id=ai-scientist-society-agent-swarms-20261121",
+  "merged_members": [
+    {
+      "pool_id": "n-327507a1990d3ef0",
+      "pool_sequence": 501,
+      "article_id": "ai-scientist-society-agent-swarms-20261121"
+    }
+  ]
+}
