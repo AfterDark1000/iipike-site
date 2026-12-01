@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-02-approve-group.json",
+  "request_sha256": "9157ac8ec6df676036993e8b227338b02f5532fe65ffea27bff57c0937725789",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-9d1f196820983bae",
+  "pool_sequence": 651,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T07:14:30.871557+00:00",
+  "note": "01.12: главред утвердил заголовок «Claude обвинили в саботаже. Способна ли нейросеть на такое?», новый лид и редакцию Threads с отдельным заголовком. Статья, цитата, перелинковка, Threads, X и VK сохранены и перечитаны. Объединены №651 и №656.",
+  "merged_members": [
+    {
+      "pool_id": "n-6f4b865ce0c90a6c",
+      "pool_sequence": 656,
+      "article_id": "claude-research-sabotage-claims-20261128"
+    }
+  ]
+}
