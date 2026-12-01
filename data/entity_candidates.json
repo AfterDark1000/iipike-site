@@ -345,6 +345,42 @@
           "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
         }
       ]
+    },
+    {
+      "key": "bank-of-england",
+      "name": "Bank of England",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+        }
+      ]
+    },
+    {
+      "key": "financial-conduct-authority",
+      "name": "Financial Conduct Authority",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "source_url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+        }
+      ]
+    },
+    {
+      "key": "hm-treasury",
+      "name": "HM Treasury",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "source_url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-techuk"
+        }
+      ]
     }
   ],
   "products": [
