@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-11-30",
-  "source": "data/editorial_triage/requests/20261130-late-games-2-add-732.json",
+  "approved_date": "2026-12-01",
+  "source": "data/editorial_triage/requests/20261201-morning-734-744.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -2146,8 +2146,10 @@
     {
       "sequence": 478,
       "pool_id": "n-490b2fd8a6f0f837",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "amazon_quick_office_20261130",
+      "group_primary": 734
     },
     {
       "sequence": 479,
@@ -2940,8 +2942,10 @@
     {
       "sequence": 609,
       "pool_id": "n-fbde4a33d01a6302",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "encrypted_ai_inference_20261130",
+      "group_primary": 735
     },
     {
       "sequence": 610,
@@ -3746,6 +3750,78 @@
       "pool_id": "n-0b595345d05560a1",
       "lane": "long",
       "decision": "full"
+    },
+    {
+      "sequence": 734,
+      "pool_id": "n-0ce1702b545b0efe",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "amazon_quick_office_20261130",
+      "group_primary": 734
+    },
+    {
+      "sequence": 735,
+      "pool_id": "n-17797784794141c7",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "encrypted_ai_inference_20261130",
+      "group_primary": 735
+    },
+    {
+      "sequence": 736,
+      "pool_id": "n-7edc284c0ec6d711",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 737,
+      "pool_id": "n-143c22de36fed963",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 738,
+      "pool_id": "n-f40bd75df73e5f02",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 739,
+      "pool_id": "n-cbcefeaecf286ab0",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_drug_design_limits_20261130",
+      "group_primary": 640
+    },
+    {
+      "sequence": 740,
+      "pool_id": "n-5a4bb70381b8d0e7",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 741,
+      "pool_id": "n-f91570da9f33f6ad",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 742,
+      "pool_id": "n-eb114d7b0983df70",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 743,
+      "pool_id": "n-7ccf4f60f4681c81",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 744,
+      "pool_id": "n-4f0c247ca97a3626",
+      "lane": "hold",
+      "decision": "reject_after_verification"
     }
   ]
 }
