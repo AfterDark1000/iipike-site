@@ -6775,12 +6775,12 @@
       "summary": "20 ноября: разбор препринта об изменении моделью своих весов, обновление препринта 18 ноября; вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-22T11:35:35+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T05:49:32+00:00",
+      "article_id": "anthropic-ai-self-improvement-20261130",
+      "note": "Объединено с №622, article_id=anthropic-ai-self-improvement-20261130"
     },
     {
       "id": "n-e175ec379fa37c64",
@@ -9310,12 +9310,12 @@
       "summary": "По сообщению агрегатора от 27 ноября, Корай Кавукчуоглу рассказал о самостоятельном планировании и запуске некоторых экспериментов агентами. Требуется оригинальное интервью и проверка даты.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-27T13:02:32+00:00",
       "review_started_at": "2026-12-01T05:35:29.580810+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Группа №622/453/623/717 проверена. Новейший повод — эссе Дарио Амодеи We Must Pace the Frontier, Part 2 от 30.11 (darioamodei.com/post/we-must-pace-the-frontier-part-2): экспериментальная пауза 14 дней после обучения перед использованием новой передовой модели для улучшения следующих; исключение безопасность после проверки; отрасли предлагает 60–90 дней; предобучение следующей модели отложено с ноября до января. №622: подкаст DeepMind 19.11, The Decoder 25.11, FT 29.11 (полный текст за paywall), доля вычислений у агентов не раскрыта, полной автономии нет. №453: arxiv.org/abs/2611.21885 v2 18.11, Qwen3.5-27B +6,6 п.п. на 490 задачах, меньшие модели не улучшились. №623: заявление 25.11 проверено через зеркало X. Перелинковка с OpenAI Пахоцкий 6b046c0ae9dfbb3c778aa612 и задержкой Anthropic 6ae0522ce601f329d6421ad9 проверена по каталогу и HTML сайта; Дзен напрямую не открывается. Новость о двухнедельной паузе не дублирует архив. Комплект на утверждение, без записи статьи."
+      "closed_at": "2026-12-01T05:49:32+00:00",
+      "article_id": "anthropic-ai-self-improvement-20261130",
+      "note": "01.12: главред утвердил заголовок «Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?», основной текст и соцпосты сохранены без изменений, записи перечитаны. Объединены №622, 453, 623, 717."
     },
     {
       "id": "n-cb782b6b9192ce1f",
@@ -9325,12 +9325,12 @@
       "summary": "По сообщению агрегатора от 27 ноября, Дарио Амодеи выступил за человеческий контроль и ограничения рекурсивного самоулучшения. Требуется оригинал интервью и проверка даты.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-27T13:02:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "Returned to ordinary full article queue by editor"
+      "closed_at": "2026-12-01T05:49:32+00:00",
+      "article_id": "anthropic-ai-self-improvement-20261130",
+      "note": "Returned to ordinary full article queue by editor\nОбъединено с №622, article_id=anthropic-ai-self-improvement-20261130"
     },
     {
       "id": "n-6ba0e9af7144e10c",
@@ -10735,12 +10735,12 @@
       "summary": "14-дневный период ожидания перед использованием новой модели для разработки следующего поколения.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-30T15:42:56+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T05:49:32+00:00",
+      "article_id": "anthropic-ai-self-improvement-20261130",
+      "note": "Объединено с №622, article_id=anthropic-ai-self-improvement-20261130"
     },
     {
       "id": "n-c27332189c7b694b",

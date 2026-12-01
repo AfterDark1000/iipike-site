@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-approve-622-01.json",
+  "request_sha256": "a432c20357cd508516f6f9c9a0d214a613a049b151d6319f988e74098774cf3d",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-212dca9dfc7ef653",
+  "pool_sequence": 622,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T05:35:29.580810+00:00",
+  "note": "01.12: главред утвердил заголовок «Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?», основной текст и соцпосты сохранены без изменений, записи перечитаны. Объединены №622, 453, 623, 717.",
+  "merged_members": [
+    {
+      "pool_id": "n-ca4255e5e56a8857",
+      "pool_sequence": 453,
+      "article_id": "anthropic-ai-self-improvement-20261130"
+    },
+    {
+      "pool_id": "n-cb782b6b9192ce1f",
+      "pool_sequence": 623,
+      "article_id": "anthropic-ai-self-improvement-20261130"
+    },
+    {
+      "pool_id": "n-283cbac4fbce1dc7",
+      "pool_sequence": 717,
+      "article_id": "anthropic-ai-self-improvement-20261130"
+    }
+  ]
+}
