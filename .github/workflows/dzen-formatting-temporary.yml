@@ -1,7 +1,7 @@
 name: HPII inline formatting audit (temporary)
 on:
   pull_request:
-    types: [opened, reopened]
+    types: [opened, reopened, synchronize]
     branches: [main]
 permissions:
   contents: write
@@ -56,7 +56,28 @@ jobs:
                               updated=updated.replace(a,b)
                               found=True
                           elif b in updated: found=True
-                      if not found: unresolved.append((slug,value[:160]))
+                      if not found:
+                          # A reviewed related card intentionally replaced the
+                          # original inline reference. Verify the exact rendered
+                          # paragraph with only its actual card URLs removed.
+                          from urllib.parse import urlsplit
+                          from scripts.site_related_cards import LINK
+                          def strip_card(match):
+                              url=match.group(2)
+                              parsed=urlsplit(url)
+                              target=links.get('https://dzen.ru'+parsed.path.rstrip('/')) if parsed.hostname=='dzen.ru' else ('https://iipike.ru'+parsed.path if parsed.hostname=='iipike.ru' else None)
+                              if target and '<a class="editorial-related-card" href="'+target+'"' in body:
+                                  return match.group(1)
+                              return match.group(0)
+                          without=LINK.sub(strip_card,value)
+                          if without!=value:
+                              for mapping in (links,None):
+                                  a,b=old.inline_html(without,mapping),inline_html(without,mapping)
+                                  if a in updated:
+                                      if a!=b: updated=updated.replace(a,b)
+                                      found=True
+                                  elif b in updated: found=True
+                          if not found: unresolved.append((slug,value[:160]))
               if updated!=body:
                   page.write_text(prefix+'<article class="article-text">'+updated+'</article>'+suffix)
                   changed.append(slug)
