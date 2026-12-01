@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {webcrypto} from "node:crypto";
+import {webcrypto,createHash} from "node:crypto";
+import {readFileSync} from "node:fs";
 import gateway,{__test} from "../src/index.mjs";
 globalThis.crypto ||= webcrypto;
 const env={ADMIN_ORIGIN:"https://iipike.ru",BACKEND_ORIGIN:"https://hpii-auth.example.workers.dev",GITHUB_CLIENT_ID:"fake-client",GITHUB_CLIENT_SECRET:"fake-secret",SESSION_SIGNING_KEY:"testing-only-secret-which-is-much-longer-than-32",GITHUB_REPO_TOKEN:"fake-token",ALLOWED_GITHUB_USER_ID:"284211090"};
@@ -47,5 +48,63 @@ test("owner article edits submit only a version-bound request, never rewrite the
   const res=await send(d);assert.equal(res.status,202);assert.equal((await res.json()).status,"queued");
   assert.equal(writes.length,1);assert.equal(pending.article_markdown,d.article_markdown);
   assert.equal((await send(d)).status,409);assert.equal(writes.length,1);
+ }finally{globalThis.fetch=saved}
+});
+
+test("article illustration payload accepts only the bounded owner WebP shape",()=>{
+ const body={article_id:"one",base_sha:sha,article_markdown:"Текст"};
+ const image={name:"owner-"+"a".repeat(32)+".webp",base64:"AAAA"};
+ assert.ok(__test.validArticleEdit({...body,illustration:image}));
+ for(const bad of [{...image,name:"../one.webp"},{...image,name:"test.png"},{...image,base64:"!"},{...image,base64:"A".repeat(600004)},{...image,sha:"unexpected"}]){
+   assert.ok(!__test.validArticleEdit({...body,illustration:bad}));
+ }
+});
+
+test("owner image and edit request commit atomically without overwriting published assets",async()=>{
+ const saved=globalThis.fetch,writes=[];
+ const name="owner-"+"d".repeat(32)+".webp";
+ const image=readFileSync(new URL("../../assets/editorial/ubisoft-motherbrain-npc-memory-20261119.webp",import.meta.url));
+ assert.ok(image.length<=450000);
+ const hash=createHash("sha1").update("blob "+image.length+"\0").update(image).digest("hex");
+ const upload="data/article_edits/uploads/one/"+name,asset="assets/editorial/inline/one/"+name;
+ const doc={slug:"one",status:"approved",title:"Статья",cover:"assets/editorial/one.webp",article_markdown:"Текст"};
+ let existing=false,conflict=false;
+ globalThis.fetch=async(url,opts={})=>{
+   const u=String(url);
+   if(u==="https://github.com/login/oauth/access_token")return Response.json({access_token:"user-token"});
+   if(u==="https://api.github.com/user")return Response.json({id:284211090,login:"AfterDark1000"});
+   assert.ok(u.startsWith(root));const p=u.slice(root.length);
+   if(p==="/git/ref/heads/main")return Response.json({object:{sha:head}});
+   if(p==="/contents/news.json?ref="+head)return box(rows,"d".repeat(40));
+   if(p==="/contents/content/approved/one.json?ref="+head)return box(doc,sha);
+   if(p==="/contents/data/article_edits/requests/one.json?ref="+head||p==="/contents/data/article_edits/receipts/one.json?ref="+head||p==="/contents/"+upload+"?ref="+head)return Response.json({}, {status:404});
+   if(p==="/contents/"+asset+"?ref="+head)return Response.json({}, {status:existing?200:404});
+   if(p==="/git/commits/"+head)return Response.json({tree:{sha:"e".repeat(40)}});
+   const payload=JSON.parse(opts.body);writes.push(p);
+   if(p==="/git/blobs"){assert.deepEqual(Buffer.from(payload.content,"base64"),image);return Response.json({sha:hash},{status:201})}
+   if(p==="/git/trees"){
+     assert.equal(payload.base_tree,"e".repeat(40));
+     assert.deepEqual(payload.tree[0],{path:upload,mode:"100644",type:"blob",sha:hash});
+     assert.equal(payload.tree[1].path,"data/article_edits/requests/one.json");
+     const req=JSON.parse(payload.tree[1].content);
+     assert.equal(req.base_sha,sha);assert.deepEqual(req.illustration,{name,sha:hash});assert.ok(req.article_markdown.includes(name));
+     return Response.json({sha:"f".repeat(40)},{status:201});
+   }
+   if(p==="/git/commits"){assert.deepEqual(payload.parents,[head]);return Response.json({sha:next},{status:201})}
+   if(p==="/git/refs/heads/main"){assert.deepEqual(payload,{sha:next,force:false});return conflict?Response.json({}, {status:422}):Response.json({object:{sha:next}})}
+   throw Error(p);
+ };
+ try{
+   const headers=await login();
+   const send=d=>call("/api/article-edit",{method:"POST",headers,body:JSON.stringify(d)});
+   const d={article_id:"one",base_sha:sha,article_markdown:"Текст\n\n![Картинка](illustrations/one/"+name+")",illustration:{name,base64:image.toString("base64")}};
+   assert.equal((await send({...d,base_sha:next})).status,409);
+   assert.equal((await send({...d,article_markdown:"Без изображения"})).status,400);
+   existing=true;assert.equal((await send(d)).status,409);existing=false;
+   assert.equal(writes.length,0);
+   conflict=true;assert.equal((await send(d)).status,409);
+   conflict=false;writes.length=0;
+   const res=await send(d);assert.equal(res.status,202,await res.clone().text());
+   assert.deepEqual(writes,["/git/blobs","/git/trees","/git/commits","/git/refs/heads/main"]);
  }finally{globalThis.fetch=saved}
 });
