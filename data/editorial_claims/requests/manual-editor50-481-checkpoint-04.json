@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "checkpoint",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-editor50-next-20261201-04.json",
+  "pool_id": "n-4fd24093a1461ec1",
+  "pool_sequence": 481,
+  "claimed_at": "2026-12-01T04:05:47.685732+00:00",
+  "expected_note": "",
+  "note": "01.12: группа 206/326/403/481. Проверены ClawDOS https://ricapar.net/ClawDOS/ (IBM XT 8088 4,77 МГц, 640 КБ, клиент 176 КБ, TLS-мост, удалённый Claude; реальное видео WarGames, пример 64 с в эмуляторе); автор Reddit 15.11 и https://github.com/WollyMonjac/Tiny-2.1 (367 тыс., 435 КБ с кодом, 540 КБ ОЗУ, 3500 фактов, MIT; исходный агрегатор 403); OVH 17.11 https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/ и карточки HF 19.11 Olala-v1.0-mini-7A1B / GGUF (6,8 млрд, 1 млрд активных, 50 токенов/с заявлено, 6–6,9 ГБ файлы CPU, отдельный fork llama.cpp, Apache 2.0); KittenTTS 19.11 публичный пост и https://huggingface.co/KittenML/kitten-tts-2-pico (4 МБ на язык int4, 8 языков, 4 русских голоса, Apache 2.0). Программы не запускались. Дзен 6adee4d2397db6616bdb31ee — Ollama/Phonon, подтверждён каталогом. Дублей в news.json нет. X @claudeai, @OVHcloud. На утверждении."
+}
