@@ -381,6 +381,42 @@
           "source_url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-techuk"
         }
       ]
+    },
+    {
+      "key": "shanghai-jiao-tong-university",
+      "name": "Shanghai Jiao Tong University",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://gift.sjtu.edu.cn/news/1253"
+        }
+      ]
+    },
+    {
+      "key": "every-cure",
+      "name": "Every Cure",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://www.businesswire.com/news/home/20261116021743/en/"
+        }
+      ]
+    },
+    {
+      "key": "openevidence",
+      "name": "OpenEvidence",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://www.businesswire.com/news/home/20261116021743/en/"
+        }
+      ]
     }
   ],
   "products": [
@@ -744,6 +780,45 @@
         {
           "article_id": "ai-low-compute-retro-hardware-20261121",
           "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
+        }
+      ]
+    },
+    {
+      "key": "oridtp",
+      "name": "ORIDTP",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "company": "tencent",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://www.nature.com/articles/s41586-026-11338-1"
+        }
+      ]
+    },
+    {
+      "key": "eva",
+      "name": "EVA",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "company": "shanghai-jiao-tong-university",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://www.nature.com/articles/s42256-026-01321-w"
+        }
+      ]
+    },
+    {
+      "key": "medchembench",
+      "name": "MedChemBench",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "company": "openai",
+      "evidence": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "source_url": "https://openai.com/index/introducing-medchembench/"
         }
       ]
     }
