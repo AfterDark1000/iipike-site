@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-shift52-04-approve-group.json",
+  "request_sha256": "a5b24f11a3732194a759196a481d16cceec795e070449953939a55a734d7cf18",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-940b001f1ed79a18",
+  "pool_sequence": 655,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T11:05:56.642957+00:00",
+  "note": "01.12: главред утвердил заголовок «Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше», новый лид и сокращённую редакцию без лишних оговорок. Статья, цитата, перелинковка, Threads, X и VK сохранены и перечитаны. Объединены №655, №551 и №727.",
+  "merged_members": [
+    {
+      "pool_id": "n-6d8e79d843eb14cb",
+      "pool_sequence": 551,
+      "article_id": "ai-employment-hiring-sap-anthropic-20261130"
+    },
+    {
+      "pool_id": "n-84d520649e20dc76",
+      "pool_sequence": 727,
+      "article_id": "ai-employment-hiring-sap-anthropic-20261130"
+    }
+  ]
+}
