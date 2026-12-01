@@ -120,6 +120,12 @@ class ArticleEditTests(unittest.TestCase):
             again=dict(request,request_id="c"*32,base_sha=git_blob(path),article_markdown=added+"\n\nЕщё одна правка.")
             again.pop("illustration")
             self.assertIn(path,apply_request(root,SID,again))
+            table_edit=dict(again, article_markdown=added+"\n\n| Тест | Число |\n| --- | --- |\n| Новый | 123 |")
+            table_outputs=apply_request(root,SID,table_edit)
+            new_tables=[p for p,v in table_outputs.items() if p.parent==root/"assets/dzen"/SID and p.name.startswith("table-")]
+            self.assertEqual(len(new_tables),1)
+            self.assertIn(new_tables[0].name,table_outputs[root/"dzen-rss.xml"])
+            self.assertIn('<table class="editorial-table">',table_outputs[root/"articles"/SID/"index.html"])
             again["article_markdown"]=current
             with self.assertRaisesRegex(ValueError,"images and their order"):
                 apply_request(root,SID,again)

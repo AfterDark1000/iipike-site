@@ -48,7 +48,7 @@ jobs:
             git reset --hard origin/main
             python3 scripts/site_article_edits.py
             git add -- content/approved/ articles/ dzen-rss.xml data/article_edits/ assets/editorial/inline/ assets/dzen/
-            if git diff --cached --name-only | grep -Ev '^(content/approved/[a-z0-9-]+\.json|articles/[a-z0-9-]+/index\.html|dzen-rss\.xml|data/article_edits/(receipts|applied)/[a-z0-9-]+\.json|data/article_edits/uploads/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/editorial/inline/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/dzen/[a-z0-9-]+/inline-owner-[a-f0-9]{32}\.webp\.jpg)$'; then
+            if git diff --cached --name-only | grep -Ev '^(content/approved/[a-z0-9-]+\.json|articles/[a-z0-9-]+/index\.html|dzen-rss\.xml|data/article_edits/(receipts|applied)/[a-z0-9-]+\.json|data/article_edits/uploads/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/editorial/inline/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/dzen/[a-z0-9-]+/inline-owner-[a-f0-9]{32}\.webp\.jpg|assets/dzen/[a-z0-9-]+/table-[0-9]{2,3}-[a-f0-9]{24}-part-[0-9]{3}-of-[0-9]{3}\.jpg)$'; then
               echo 'Unexpected edit output'; exit 1
             fi
             if git diff --cached --quiet; then echo 'No pending correction'; exit 0; fi

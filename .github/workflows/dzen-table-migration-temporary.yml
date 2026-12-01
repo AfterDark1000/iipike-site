@@ -1,0 +1,52 @@
+name: HPII production Dzen tables migration (temporary)
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.head_ref == 'fix/dzen-production-table-images-20261202' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/dzen-production-table-images-20261202
+          fetch-depth: 0
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - name: Rebuild and verify real RSS and full publisher suite
+        run: |
+          python3 scripts/build_dzen_rss.py 2> /tmp/dzen-warnings
+          cat /tmp/dzen-warnings
+          if grep -E 'DZEN_TABLE_TEXT_FALLBACK|DZEN_RSS_ITEM_SKIPPED' /tmp/dzen-warnings; then exit 1; fi
+          python3 scripts/build_dzen_rss.py --check
+          python3 - <<'PY'
+          import subprocess, re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          from scripts.build_dzen_rss import CONTENT_NS
+          old=ET.fromstring(subprocess.check_output(['git','show','f0aac3a38b95c82ec4a19fba9efb90539fbb4fb6:dzen-rss.xml']))
+          new=ET.parse('dzen-rss.xml').getroot()
+          a=[x for x in old.findall('./channel/item') if '/lab/dzen-rss-test/' not in x.findtext('guid')]
+          b=new.findall('./channel/item')
+          assert len(a)==len(b)
+          for x,y in zip(a,b):
+              assert [(k,x.findtext(k)) for k in ('title','link','guid','pubDate','description')]==[(k,y.findtext(k)) for k in ('title','link','guid','pubDate','description')]
+              assert ET.tostring(x.find('enclosure'))==ET.tostring(y.find('enclosure'))
+              assert [c.text for c in x.findall('category')]==[c.text for c in y.findall('category')]
+          tables=[x for x in b if re.search(r'/table-\d+-[0-9a-f]{24}-part-',x.findtext('{'+CONTENT_NS+'}encoded'))]
+          assert tables, 'No real tables in feed'
+          print('MIGRATION_OK real_items=',len(b),'table_articles=',len(tables),'table_images=',len(list(Path('assets/dzen').glob('*/table-*.jpg'))))
+          PY
+          python3 -m unittest discover -s tests -p 'test_*.py' -q
+      - name: Commit generated RSS and only table JPEGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add dzen-rss.xml 'assets/dzen/*/table-*.jpg'
+          git diff --cached --stat
+          if ! git diff --cached --quiet; then
+            git commit -m 'Generate production Dzen table JPEGs and retire test item'
+            git push origin HEAD:fix/dzen-production-table-images-20261202
+          fi

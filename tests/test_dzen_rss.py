@@ -139,7 +139,7 @@ class DzenRssTests(unittest.TestCase):
                          ["native-draft", "format-article"])
         self.assertEqual(item.findtext("guid"), "https://iipike.ru/" + self.row["url"])
         self.assertEqual(item.find("enclosure").get("type"), "image/jpeg")
-        self.assertEqual(len(images), 2)
+        self.assertEqual(len(images), 3)
         for target, contents in images.items():
             with Image.open(io.BytesIO(contents)) as image:
                 self.assertEqual(image.format, "JPEG")
@@ -150,7 +150,8 @@ class DzenRssTests(unittest.TestCase):
         self.assertIn("<p><b>OpenAI изучила Firefox", body)
         self.assertNotIn("<b><b>", body)
         self.assertIn('href="' + DZEN_LINK + '"', body)
-        self.assertIn("Модель: A · Результат: 42", body)
+        self.assertIn("<figcaption>Таблица 1</figcaption>", body)
+        self.assertRegex(body, r"table-01-[a-f0-9]{24}-part-001-of-001\.jpg")
         self.assertIn("<figcaption>Кадр</figcaption>", body)
         self.assertNotIn(".webp\" ", body)
         self.assertNotIn("<table", body)
@@ -173,36 +174,54 @@ class DzenRssTests(unittest.TestCase):
         self.assertIn("<p><b>Обе модели в <a ", body)
         self.assertIn(">ГигаЧате</a>.</b></p>", body)
         self.assertIn("><b>жирный</b> и <i>курсив</i></a>", body)
-        # Keep documented list restriction until the Dzen import pilot.
-        self.assertIn("<ul><li>70% и 20%</li></ul>", body)
+        self.assertIn("<ul><li><b>70%</b> и <i>20%</i></li></ul>", body)
 
-    def test_pilot_only_in_draft_and_does_not_displace_real_item(self):
+    def test_table_multipage_cache_and_changed_content(self):
+        from scripts.dzen_table_images import table_images, layout, table_links
+        from scripts.build_dzen_rss import draft_html
         from PIL import Image
-        from scripts.build_dzen_rss import PILOT_ID, PILOT_DIR, PILOT_SOURCE
-        Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
-        folder = self.root / PILOT_DIR
+        import io
+        from unittest.mock import patch
+        block = {"type":"table","headers":["Испытание","Результат"],
+                 "align":["left","right"],
+                 "rows":[["**Строка "+str(i)+"**","81,5%"] for i in range(65)]}
+        files = table_images(self.root, SLUG, block, 1)
+        self.assertGreater(len(files),1)
+        plan=layout(block)
+        self.assertEqual([r[0] for page,_ in plan[-1] for r in page],list(range(65)))
+        for path,raw in files:
+            with Image.open(io.BytesIO(raw)) as im:
+                self.assertLessEqual(im.height,2400)
+                self.assertGreaterEqual(im.width,1600)
+                self.assertEqual(im.format,"JPEG")
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_bytes(raw)
+        with patch("scripts.dzen_table_images.draw",side_effect=AssertionError("must reuse cache")):
+            self.assertEqual(table_images(self.root,SLUG,block,1),files)
+        self.assertEqual(table_images(self.root,SLUG,block,1,reuse=False),files)
+        images={}
+        body=draft_html(self.root,SLUG,[block],images)
+        self.assertEqual(list(images.items()),files)
+        self.assertIn("Таблица 1 — часть 1 из "+str(len(files)),body)
+        changed={**block,"rows":[["**Новая строка**","[42](https://example.org)"]]}
+        other=table_images(self.root,SLUG,changed,1)
+        self.assertNotEqual(files[0][0],other[0][0])
+        self.assertEqual(table_links(changed),["https://example.org"])
+        self.assertIn('href="https://example.org"',draft_html(self.root,SLUG,[changed],{}))
+        self.assertTrue(all(p.read_bytes()==raw for p,raw in files))
+        with patch("scripts.build_dzen_rss.table_images",side_effect=OSError("test")):
+            fallback=draft_html(self.root,SLUG,[changed],{})
+            self.assertIn("Испытание: <b>Новая строка</b>",fallback)
+        folder=self.root/"lab/dzen-rss-test"
         folder.mkdir(parents=True)
-        (folder / "index.html").write_text('<meta name="robots" content="noindex,nofollow,noarchive">')
-        (self.root / PILOT_SOURCE).write_text(SOURCE + "\n\n- **Bold** and *italic*\n"
-            + "\n| A | B |\n| --- | --- |\n| 1 | 2 |\n"
-            + "\n| A | B |\n| --- | --- |\n| 1 | 2 |", encoding="utf-8")
-        Image.new("RGB", (960, 540), "red").save(self.root/"assets/editorial"/(PILOT_ID+".webp"),"WEBP")
-        self.settings.update(mode="draft", cutover_at_utc=PUB, max_items=1)
+        (folder/"pilot.md").write_text(SOURCE)
+        (folder/"index.html").write_text('<meta name="robots" content="noindex,nofollow,noarchive">')
+        Image.new("RGB",(960,540),"blue").save(self.cover,"WEBP")
+        self.settings.update(mode="draft",cutover_at_utc=PUB)
         self.save_config()
-        before, _ = render_bundle(self.root, [self.row], settings=dict(self.settings, mode="active"))
-        self.assertEqual(len(self.items(before)), 1)
-        xml, images = render_bundle(self.root, [self.row])
-        items = self.items(xml)
-        self.assertEqual(len(items), 2)
-        self.assertIn("/lab/dzen-rss-test/", items[0].findtext("guid"))
-        body = items[0].findtext("{"+CONTENT_NS+"}encoded")
-        self.assertIn("<li><b>Bold</b> and <i>italic</i></li>", body)
-        self.assertIn("A: 1 · B: 2", body)
-        self.assertIn("<table><thead>", body)
-        self.assertEqual(items[1].findtext("guid"), "https://iipike.ru/"+self.row["url"])
-        (self.root / PILOT_SOURCE).unlink()
-        without, _ = render_bundle(self.root, [self.row])
-        self.assertEqual(len(self.items(without)), 1)
+        xml,_=render_bundle(self.root,[self.row])
+        self.assertEqual(len(self.items(xml)),1)
+        self.assertNotIn("/lab/dzen-rss-test/",xml)
 
     def test_draft_bad_media_does_not_block_site_generation(self):
         self.settings.update(mode="draft", cutover_at_utc=PUB)

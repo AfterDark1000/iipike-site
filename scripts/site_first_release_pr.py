@@ -47,9 +47,7 @@ RETRY_BLOCKING_PATHS = (
     "scripts/site_first_release_pr.py", "scripts/site_publication_queue.py",
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
-    "scripts/site_rich_text.py", "lab/dzen-rss-test/",
-    "assets/editorial/inline/dzen-rss-test-20261202/",
-    "assets/editorial/dzen-rss-test-20261202.webp",
+    "scripts/site_rich_text.py", "scripts/dzen_table_images.py",
     ".github/workflows/site-first-scheduled-release.yml",
 )
 
@@ -332,6 +330,21 @@ def auto_publish_site(story_id, base_sha, source_paths):
         f"assets/dzen/{story_id}/inline-{Path(public).name}.jpg"
         for _, public in inline_pairs
     )
+    # Only exact generated table derivatives of the newly approved story.
+    from scripts.dzen_table_images import TABLE_NAME, table_images
+    table_paths = {p for p in changed if p.startswith("assets/dzen/")
+                   and TABLE_NAME.fullmatch(Path(p).name)}
+    if table_paths:
+        root = Path(".")
+        doc = json.loads((root / "content/approved" / (story_id + ".json")).read_text(encoding="utf-8"))
+        generated = {}
+        for i, block in enumerate((b for b in doc["paragraphs"] if b["type"] == "table"), 1):
+            generated.update({p.as_posix(): raw for p, raw in table_images(root, story_id, block, i, reuse=False)})
+        for path in table_paths:
+            if (path not in generated or (root/path).read_bytes() != generated[path]
+                    or git("ls-tree", base_sha, "--", path).stdout.strip()):
+                raise ValueError("Refusing unexpected Dzen table derivative: " + path)
+        optional_files.update(table_paths)
     unexpected = changed - expected_files - optional_files - rubric_files - topic_files
     # Continuations must be exact generator outputs for compiler-approved listings.
     from scripts.site_rubrics import _LISTING_FILENAME

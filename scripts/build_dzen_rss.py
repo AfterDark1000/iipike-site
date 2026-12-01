@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset
+from scripts.dzen_table_images import table_images, table_links
 
 BASE = "https://iipike.ru"
 FILE = "dzen-rss.xml"
@@ -29,13 +30,6 @@ EXCLUSIONS = Path("data/dzen_rss_exclusions.json")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 CONTENT_NS = "http://purl.org/rss/1.0/modules/content/"
 MAX_BYTES = 10_000_000
-# A single chief-editor-requested draft-only acceptance fixture. Never a news
-# record. Removing the fixture Markdown disables it without changing live GUIDs.
-PILOT_ID = "dzen-rss-test-20261202"
-PILOT_DIR = Path("lab/dzen-rss-test")
-PILOT_SOURCE = PILOT_DIR / "pilot.md"
-PILOT_TITLE = "ТЕСТ RSS ХПИИ — НЕ ПУБЛИКОВАТЬ (01)"
-PILOT_DATE = "2026-12-01T19:19:00Z"
 ALLOWED_COVERS = {".png": "image/png", ".jpg": "image/jpeg",
                   ".jpeg": "image/jpeg", ".webp": "image/webp"}
 ARTICLE_URL = re.compile(r"articles/([a-z0-9]+(?:-[a-z0-9]+)*)/\Z")
@@ -176,7 +170,7 @@ def jpeg_copy(root, source, relative):
         return target, buffer.getvalue()
 
 
-def draft_html(root, sid, blocks, images, *, pilot_formats=False):
+def draft_html(root, sid, blocks, images):
     """Use the documented Dzen HTML subset and absolute media URLs."""
     def inline(value):
         return (inline_html(value)
@@ -203,25 +197,33 @@ def draft_html(root, sid, blocks, images, *, pilot_formats=False):
             parts.append("<p><b>" + body + "</b></p>")
         elif kind == "table":
             table_number += 1
-            if pilot_formats and table_number == 2:
-                # Deliberately test a native table ONLY in the isolated draft.
-                def row_html(row, tag):
-                    return "<tr>" + "".join("<"+tag+">"+inline(v)+"</"+tag+">" for v in row) + "</tr>"
-                parts.append("<table><thead>" + row_html(block["headers"], "th")
-                             + "</thead><tbody>" + "".join(row_html(row, "td") for row in block["rows"])
-                             + "</tbody></table>")
+            # Real draft test 01 confirmed images work, native tables do not.
+            try:
+                pages = table_images(root, sid, block, table_number)
+            except (OSError, ValueError) as error:
+                print("::warning::DZEN_TABLE_TEXT_FALLBACK " + sid + ": " + str(error), file=sys.stderr)
+                for row in block["rows"]:
+                    cells = [inline(header) + ": " + inline(value)
+                             for header, value in zip(block["headers"], row)]
+                    parts.append("<p>" + " · ".join(cells) + "</p>")
                 continue
-            # Native tables are not in the Dzen RSS HTML allowlist. Preserve
-            # every cell as an explicitly labelled text row, not raw table HTML.
-            for row in block["rows"]:
-                cells = [inline(header) + ": " + inline(value)
-                         for header, value in zip(block["headers"], row)]
-                parts.append("<p>" + " · ".join(cells) + "</p>")
+            for i, (target, contents) in enumerate(pages, 1):
+                images[target] = contents
+                caption = "Таблица " + str(table_number)
+                if len(pages) > 1:
+                    caption += " — часть " + str(i) + " из " + str(len(pages))
+                src = BASE + "/" + target.relative_to(root).as_posix()
+                parts.append('<figure><img src="' + src + '" alt="' + caption
+                             + '"><figcaption>' + caption + '</figcaption></figure>')
+            links = table_links(block)
+            if links:
+                parts.append("<p>Ссылки из таблицы: " + " · ".join(
+                    '<a href="' + escape(url, quote=True) + '">' + escape(url) + '</a>'
+                    for url in links) + "</p>")
         elif kind in ("ul", "ol"):
-            # Dzen's list items do not support nested formatting.
+            # Real draft test 01 confirmed nested emphasis and links.
             parts.append("<" + kind + ">" + "".join(
-                "<li>" + (inline(item) if pilot_formats else re.sub(r"</?(?:b|i|u|s)>", "", inline(item))) + "</li>"
-                for item in block["items"]) + "</" + kind + ">")
+                "<li>" + inline(item) + "</li>" for item in block["items"]) + "</" + kind + ">")
         elif kind == "quote":
             body = inline(block["text"])
             if block.get("attribution"):
@@ -231,36 +233,6 @@ def draft_html(root, sid, blocks, images, *, pilot_formats=False):
             tag = kind if kind in ("h2", "h3") else "p"
             parts.append("<" + tag + ">" + inline(block["text"]) + "</" + tag + ">")
     return "\n".join(parts)
-
-
-def pilot_item(root):
-    """Return the fixed, explicitly enabled, noindex acceptance item and media."""
-    source = root / PILOT_SOURCE
-    if not source.is_file():
-        return None, {}
-    page = root / PILOT_DIR / "index.html"
-    if source.is_symlink() or not page.is_file() or page.is_symlink():
-        raise ValueError("RSS pilot reference page missing")
-    if '<meta name="robots" content="noindex,nofollow,noarchive">' not in page.read_text(encoding="utf-8"):
-        raise ValueError("RSS pilot reference page must be noindex")
-    blocks = markdown_to_blocks(source.read_text(encoding="utf-8"))
-    relative = "assets/dzen/" + PILOT_ID + "/cover.jpg"
-    target, contents = jpeg_copy(root, root / "assets/editorial" / (PILOT_ID + ".webp"), relative)
-    images = {target: contents}
-    body = draft_html(root, PILOT_ID, blocks, images, pilot_formats=True)
-    cover = BASE + "/" + relative
-    url = BASE + "/" + PILOT_DIR.as_posix() + "/"
-    full = ('<p><img src="' + cover + '" alt="' + escape(PILOT_TITLE, quote=True)
-            + '"></p>\n' + body)
-    item = ("<item><title>" + escape(PILOT_TITLE) + "</title><link>" + url
-            + '</link><guid isPermaLink="true">' + url + "</guid><pubDate>"
-            + format_datetime(utc(PILOT_DATE), usegmt=True)
-            + "</pubDate><description>Служебная проверка RSS. Не публиковать.</description>"
-            + "<category>native-draft</category><category>format-article</category>"
-            + '<enclosure url="' + cover + '" length="' + str(len(contents))
-            + '" type="image/jpeg"/><content:encoded>' + cdata(full)
-            + "</content:encoded></item>")
-    return item, images
 
 
 def render_bundle(root, records, *, staged=None, settings=None):
@@ -342,16 +314,6 @@ def render_bundle(root, records, *, staged=None, settings=None):
             "<content:encoded>" + cdata(full) + "</content:encoded>"
             "</item>"
         )
-    # The pilot is an additional slot, never displacing real articles.
-    # Respect the absolute maximum of 100 and never export it in active mode.
-    if draft and len(items) < 100:
-        try:
-            pilot, pilot_images = pilot_item(root)
-            if pilot:
-                items.insert(0, pilot)
-                images.update(pilot_images)
-        except (OSError, ValueError) as error:
-            print("::warning::DZEN_RSS_PILOT_SKIPPED " + str(error), file=sys.stderr)
     feed = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:content="' + CONTENT_NS + '">'

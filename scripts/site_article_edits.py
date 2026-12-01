@@ -108,7 +108,8 @@ def apply_request(root, slug, req):
     from scripts.site_related import catalog_entries
     from scripts.site_entities import load_registry
     from scripts.site_dossier import load_ids
-    from scripts.build_dzen_rss import render as dzen_rss, render_bundle
+    from scripts.build_dzen_rss import render_bundle
+    from scripts.dzen_table_images import TABLE_NAME
     if not ID.fullmatch(slug) or len(slug) > 72 or not request_valid(req, slug):
         raise ValueError("Invalid article edit request")
     path = root / "content/approved" / (slug + ".json")
@@ -167,26 +168,29 @@ def apply_request(root, slug, req):
                           dossier_ids=load_ids(root))
     outputs = {}
     if asset is not None:
-        # The renderer reads local assets. Stage temporarily, then return bytes
-        # only after the complete article and RSS have passed validation.
         asset.parent.mkdir(parents=True, exist_ok=True)
         with asset.open("xb") as stream:
             stream.write(raw)
-        try:
-            rss, derivatives = render_bundle(root, records, staged=updated)
-            expected = root / "assets/dzen" / slug / ("inline-" + upload["name"] + ".jpg")
-            for dest, value in derivatives.items():
-                if dest == expected:
-                    if dest.exists() or dest.is_symlink():
-                        raise ValueError("New Dzen illustration would overwrite an asset")
-                    outputs[dest] = value
-                elif not dest.is_file() or dest.read_bytes() != value:
-                    raise ValueError("Unrelated Dzen JPEG missing or stale")
+    try:
+        rss, derivatives = render_bundle(root, records, staged=updated)
+        expected = (root / "assets/dzen" / slug / ("inline-" + upload["name"] + ".jpg")
+                    if upload else None)
+        for dest, value in derivatives.items():
+            if dest.is_symlink():
+                raise ValueError("Unexpected Dzen image symlink")
+            if dest.is_file():
+                if dest == expected or dest.read_bytes() != value:
+                    raise ValueError("Dzen derivative would overwrite an asset")
+            elif dest == expected or (dest.parent == root/"assets/dzen"/slug
+                                     and TABLE_NAME.fullmatch(dest.name)):
+                outputs[dest] = value
+            else:
+                raise ValueError("Unrelated Dzen JPEG missing or stale")
+        if asset is not None:
             outputs[asset] = raw
-        finally:
+    finally:
+        if asset is not None:
             asset.unlink()
-    else:
-        rss = dzen_rss(root, records, staged=updated)
     outputs.update({path:json_text(updated), page:html, root/"dzen-rss.xml":rss,
                     root/DIR/"applied"/(slug+".json"):json_text(marker)})
     return outputs
