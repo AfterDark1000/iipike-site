@@ -6730,12 +6730,12 @@
       "summary": "20 ноября: OpenAI представила MedChemBench из 99 задач по медицинской химии; результаты работы ИИ на разных этапах различаются, данные разработчика.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-22T11:35:35+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T06:41:55+00:00",
+      "article_id": "ai-drug-design-oridtp-20261125",
+      "note": "Объединено с №640, article_id=ai-drug-design-oridtp-20261125"
     },
     {
       "id": "n-d4ed742b780585e4",
@@ -9565,12 +9565,12 @@
       "summary": "27 ноября. Модель EVA позволяет создавать и оптимизировать разные типы РНК; в экспериментах некоторые разработанные молекулы показали примерно двукратное улучшение характеристик. Веса открыты.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-27T16:03:09+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T06:41:55+00:00",
+      "article_id": "ai-drug-design-oridtp-20261125",
+      "note": "Объединено с №640, article_id=ai-drug-design-oridtp-20261125"
     },
     {
       "id": "n-9e9267aab6fb6851",
@@ -9580,12 +9580,12 @@
       "summary": "25 ноября. Платформа ORIDTP использовалась для поиска терапевтических пептидов в исследованиях онкологических и метаболических заболеваний; получены результаты на мышах. Пограничная дата, уточнить точное время публикации.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-27T16:03:09+00:00",
       "review_started_at": "2026-12-01T06:33:05.973338+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "№640/450/639/739: ORIDTP Nature 25.11, аннотация авторов PubMed 43086428 подтверждает 6 двойных агонистов, 8/15 двойных ингибиторов, 3 с противоопухолевым эффектом in vivo, объём опухоли на 94,2% ниже контроля у мышей. EVA Nature MI 27.11, официальный SJTU gift.sjtu.edu.cn/news/1253 и Hugging Face GENTEL-Lab/EVA подтверждают 114 млн РНК, 48 aptamer candidates, около 2x свечение/аффинность разных образцов, вакцинные последовательности только in silico. Полные тексты Nature не открылись. OpenAI MedChemBench 20.11: 99 задач, Astra GPT-6 95,4% баллов структура, около половины выбор/прогноз; исторический тест. Every Cure/OpenEvidence: оригинальный пресс-релиз Business Wire 16.11, перепечатка 30.11, подтверждено на AOL. Перелинковка Isomorphic Labs 6b000b2e4c30af749939460a сверена с каталогом и HTML сайта. Статья и соцпосты на утверждении, без публикации."
+      "closed_at": "2026-12-01T06:41:55+00:00",
+      "article_id": "ai-drug-design-oridtp-20261125",
+      "note": "01.12: главред утвердил заголовок «ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?». Текст и соцпосты сохранены без изменений, записи перечитаны. Объединены №640, 450, 639, 739."
     },
     {
       "id": "n-fa0ea4c49b766f60",
@@ -11065,12 +11065,12 @@
       "summary": "Сотрудничество Every Cure и OpenEvidence.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-01T03:13:17+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-01T06:41:55+00:00",
+      "article_id": "ai-drug-design-oridtp-20261125",
+      "note": "Объединено с №640, article_id=ai-drug-design-oridtp-20261125"
     },
     {
       "id": "n-5a4bb70381b8d0e7",

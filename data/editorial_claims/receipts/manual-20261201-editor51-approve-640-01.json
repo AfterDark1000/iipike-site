@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261201-editor51-approve-640-01.json",
+  "request_sha256": "7b53b0459b1dd3f88f52e6eacefa317af152240b55b97151742e17dc580e4342",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-9e9267aab6fb6851",
+  "pool_sequence": 640,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T06:33:05.973338+00:00",
+  "note": "01.12: главред утвердил заголовок «ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?». Текст и соцпосты сохранены без изменений, записи перечитаны. Объединены №640, 450, 639, 739.",
+  "merged_members": [
+    {
+      "pool_id": "n-c1a2af93db54bfcf",
+      "pool_sequence": 450,
+      "article_id": "ai-drug-design-oridtp-20261125"
+    },
+    {
+      "pool_id": "n-3ca8ca7419ac6508",
+      "pool_sequence": 639,
+      "article_id": "ai-drug-design-oridtp-20261125"
+    },
+    {
+      "pool_id": "n-cbcefeaecf286ab0",
+      "pool_sequence": 739,
+      "article_id": "ai-drug-design-oridtp-20261125"
+    }
+  ]
+}
