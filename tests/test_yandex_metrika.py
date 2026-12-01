@@ -45,7 +45,8 @@ class YandexMetrikaTests(unittest.TestCase):
         for page in pages:
             # Isolated, noindex design prototypes are not reader analytics.
             # Their separate regression test below enforces this boundary.
-            if ROOT / "lab" / "design" in page.parents:
+            if (ROOT / "lab" / "design" in page.parents
+                    or page == ROOT / "lab" / "dzen-rss-test" / "index.html"):
                 continue
             # Campaign shortcuts are redirect-only and must not load the tracker.
             # A tracker on these pages would count a duplicate pageview.
@@ -70,6 +71,9 @@ class YandexMetrikaTests(unittest.TestCase):
         lab = ROOT / "lab" / "design"
         pages = sorted(lab.rglob("index.html"))
         self.assertTrue(pages, "Design laboratory pages missing")
+        pilot = ROOT / "lab" / "dzen-rss-test" / "index.html"
+        if pilot.is_file():
+            pages.append(pilot)
         for page in pages:
             with self.subTest(page=str(page.relative_to(ROOT))):
                 html = page.read_text(encoding="utf-8")

@@ -154,6 +154,7 @@ jobs:
                       assert filename not in changed, filename
                   exact.update({
                       "lab/dzen-rss-test/pilot.md", "lab/dzen-rss-test/index.html",
+                      "tests/test_yandex_metrika.py",
                       "assets/editorial/dzen-rss-test-20261202.webp",
                       *("assets/editorial/inline/dzen-rss-test-20261202/" + name + ".webp"
                         for name in ("single", "table", "slide-1", "slide-2", "slide-3")),
