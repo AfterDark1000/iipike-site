@@ -392,12 +392,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "hot",
+          "reason": "Официальное письмо подтверждено, срок ответа 4 декабря ещё впереди.",
+          "result": "27.11 председатель профильного комитета Палаты общин Liam Byrne попросил Anthropic предоставить полный неотредактированный отчёт METR или исключённые материалы и объяснить изъятия; ответ до 4.12. Отчёт 5.11 касается ускорения ИИ-исследований, не общего теста безопасности. METR 25.11 уточнила, что изъята конфиденциальная информация, потенциально ускоряющая другие разработки, в основном высокого уровня. Не утверждать принудительное раскрытие или уже полученный ответ. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+              "finding": "Официальное письмо от 27.11, проверено визуально"
+            },
+            {
+              "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+              "finding": "Отчёт и уточнение METR 25.11"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-bd5069223ab03377": {
@@ -407,12 +423,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Со слов автора; статус игр неизвестен.",
       "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Найден пересказ оригинального сообщения, независимых доказательств происхождения игр нет.",
+          "result": "Подборка воспроизводит японский пост Tiramisu от 26.11: 10 фрагментированных программ с devkit DSi восстановлены с Claude, пять предположительно неизданные японские версии выпущенных в Северной Америке DSiWare; принадлежность Suzaku предположение автора. Оригинальный профиль X недоступен, архив, список игр и независимое подтверждение не найдены. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-restored-10-fragmented-dsi-games-5-unreleased-jap-396009.html",
+              "finding": "Републикация оригинального японского сообщения"
+            },
+            {
+              "url": "https://x.com/Tiramisu090401",
+              "finding": "Профиль недоступен"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-7c03f4edc95b20a7": {
@@ -422,12 +454,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Заявленный рейтинг требует проверки.",
       "task": "Найти репозиторий Chatarunga, методику оценки рейтинга, стоимость и вклад ИИ.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Открытый шахматный движок существует, рейтинг и стоимость необходимо атрибутировать.",
+          "result": "Автор Deedy сообщил 27.11 о ~$50 вычислительных затрат с Fable, Neon, Astra и Modal. Репозиторий MIT содержит Rust UCI движок и логи матчей. Заявленные 3533 — оценка автора, не подтверждённая позиция CCRL; актуальный README для v2.0.0 оценивает 3440–3480 (1 CPU) и 3520 ±50 (4 CPU), для v9 другие диапазоны. Не выдавать $50 за полную стоимость труда или топ-50 за установленный рейтинг. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://github.com/deedy/chess-chatarunga",
+              "finding": "Код, логи и методика калибровки рейтинга"
+            },
+            {
+              "url": "https://www.xitter.cf/deedydas/status/2126140365208224057",
+              "finding": "Зеркало авторского сообщения о стоимости и исходном рейтинге"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-39b3935330ef3123": {
@@ -437,12 +485,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании заявлен запуск модели, независимой проверки нет.",
       "task": "Найти оригинальный эксперимент, проверить размер, квантизацию, ресурсы Colab и условия запуска.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Авторский репозиторий подтверждает наличие запускаемого инструмента и условия опыта.",
+          "result": "26.11 Алексей Фатеев сообщил о запуске GLM-5.3-Flash 321B-A18B в Colab G4: RTX PRO 6000 Blackwell 96 GB VRAM, 176 GiB RAM, 2.51 bpw EXL3, Project Maya и DFlash2. Авторская скорость 102.3 токена/с при 131K контексте, 10.05 compute units/ч; Pro 200 CU около 20 часов по его расчёту. Это облачная платная вычислительная среда, не обычный бесплатный Colab. Код доступен, самостоятельно не запускался, скорость и тарифы не независимо проверены. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://github.com/alesha-pro/tools",
+              "finding": "Оригинальный репозиторий, раздел colab-g4-glm53"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/run-a-321b-model-on-colab-at-102-tok-s-224264.html",
+              "finding": "Републикация сообщения автора от 26.11"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-cd4cc2e3ea009477": {
@@ -452,12 +516,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Статус MCP-коннектора требует проверки.",
       "task": "Найти исходную демонстрацию, репозиторий или официальную документацию; отличить прототип от доступной интеграции.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "reject",
+          "reason": "Функция реальна, но новостной повод устарел: обычная демонстрация уже объявленного MCP.",
+          "result": "Suno анонсировала MCP beta 28.10, справка 18.11 подтверждает все тарифы включая Free, расход кредитов; подключение к Claude официальное. Подборка 28.11 описывает использование для музыкальных заставок, нового релиза не показывает. Отклонить как отдельную новость, возможность годится для практического материала. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://suno.com/release-notes/suno-mcp-beta?trk=article-ssr-frontend-pulse_little-text-block",
+              "finding": "Официальный анонс 28.10"
+            },
+            {
+              "url": "https://help.suno.com/en/articles/14486145",
+              "finding": "FAQ от 18.11"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-11-28.html",
+              "finding": "Пользовательская демонстрация, вторичная подборка"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-2e1ee355f78bfdf3": {
@@ -467,12 +551,36 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "short",
+          "reason": "Прогноз подтверждается несколькими пересказами интервью ТАСС, не продуктовый анонс.",
+          "result": "28.11 Лю Бо, представитель UBTech, по пересказам интервью ТАСС на AI Journey предположил распространение домашних гуманоидов через 10–15 лет и снижение цены примерно до 50–80 тыс. юаней (около $10 тыс.). Исходный BK55 недоступен, оригинальное интервью ТАСС не открыто; доступна цитата в перепечатке и индекс сообщения ТАСС. Не обещание UBTech выпустить робота по этой цене. №696 — отдельный промышленный релиз. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://bk55.ru/news/article/263240",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://modelora.ru/news/lyu-bo-na-ai-journey-chelovekopodobnye-2026-11-28",
+              "finding": "Пересказ интервью и прямая цитата"
+            },
+            {
+              "url": "https://max.datool.ru/channels/nauka_tass/",
+              "finding": "Индекс сообщения ТАСС от 28.11"
+            },
+            {
+              "url": "https://vecherka-spb.ru/2026/11/28/gumanoidi-mogut-stat-chlenami-semi-cherez-1015-let-",
+              "finding": "Перепечатка, тот же источник ТАСС"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-4ca26d0f240503ce": {
@@ -482,12 +590,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании требуется первоисточник.",
       "task": "Найти официальный анонс Tencent, дату, возможности и доступность Chatterfly.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "short",
+          "reason": "Продукт подтверждён; статус доступности требует точной формулировки.",
+          "result": "30.11 СМИ сообщили о выпуске на macOS, Windows, iOS и Android; официальный сайт описывает преобразование речи в отредактированный текст, контекст и выполнение задач, но сохраняет маркировку ограниченного тестирования. В сентябре уже было закрытое тестирование. Не обещать доступ всем, цену или поддержку русского. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://chatterfly.tencent.com/",
+              "finding": "Официальный продукт и маркировка ограниченного теста"
+            },
+            {
+              "url": "https://www.ithome.com/1/034/342.htm",
+              "finding": "30.11: четыре платформы"
+            },
+            {
+              "url": "https://www.ithome.com/1/004/273.htm",
+              "finding": "18.09: предшествующее тестирование"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-9c951fcac068ad34": {
@@ -497,12 +625,24 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Проект в работе, со слов автора.",
       "task": "Найти оригинальный проект и его статус; проверить демонстрацию переноса и замену сервера.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Автор подтверждает работу над переносом, но демонстрация готовой игры отсутствует.",
+          "result": "В ветке Reddit пользователь Background-Basil-871 описал поэтапную реконструкцию мобильной игры под Windows с Claude и Ghidra, имитацию сервера. Название игры, код и демонстрация результата не представлены; ссылка ведёт на другой его проект. Дата исходного комментария относительно 30.11 не установлена точно. Вернуться при появлении демонстрации. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1y95wv2/weekly_showcase_thread_what_are_you_building_with/",
+              "finding": "Комментарий автора о незавершённом переносе и имитации сервера"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b01ef78729701a43": {
@@ -512,12 +652,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Экспериментальная архитектура wtable-lm; готовые веса не представлены, заявленная замена весов требует проверки.",
       "task": "Проверить архитектуру проекта, результаты испытаний, готовые веса, обоснованность замены значительной части весов таблицами и реальный вклад Gemini. Рассмотреть связь с №410.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Есть датированный препринт и открытый код, исходный тезис требует исправления.",
+          "result": "30.11 опубликован нерецензированный препринт Youngseong Kim. Компилятор, спроектированный LLM (Gemini 4 Neon по описаниям проекта), строит таблицы статистики корпуса 31.8B токенов, 7.96 GiB, более 97% хранимых байтов; отдельно обучается новый трансформер 103M параметров на 10B токенов. Не замена весов существующей модели. В сравнении автора PPL 16.43 против 17.88 на BPE, средняя точность +1.24 п.п. Код и результаты есть, готовые веса не найдены, независимое воспроизведение не установлено. №410 — другой эксперимент, тематическая связь, не дубль. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.preprints.org/manuscript/202611.3172",
+              "finding": "Препринт 30.11, архитектура и результаты"
+            },
+            {
+              "url": "https://github.com/Kim-Ai-gpu/wtable-lm",
+              "finding": "Код, таблицы результатов и состав модели"
+            },
+            {
+              "url": "https://nowucca.com/research/weights-as-code/",
+              "finding": "Вторичное описание проекта называет Gemini 4 Neon"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b9b7bee890a15259": {
@@ -527,12 +687,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Оригинальное сообщение Hacker News недоступно; намеренный саботаж не доказан.",
       "task": "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
-        "claimed_at": "2026-12-02T08:25:09+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Исходный пост недоступен, доказательств намеренного саботажа нет.",
+          "result": "HN и альтернативный API не открылись; поиск по ID и обстоятельствам не нашёл совпадающей публикации, истории проекта, логов или реакции OpenAI. Утверждение остаётся неподтверждённым. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50722618",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://hn.algolia.com/api/v1/items/50722618",
+              "finding": "Недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
       "resolutions": []
     }
   }
