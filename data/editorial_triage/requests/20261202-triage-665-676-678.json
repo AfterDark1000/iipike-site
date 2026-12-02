@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "action": "verification_approve",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 665,
+      "pool_id": "n-475b3d0c2acb66bc",
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом: самостоятельная статья о создании аниме ARK∀IVE. Семь минут и 90 тыс. иен за генерацию изображений и видео — со слов автора; подписки отдельно, труд не учтён, фильм и смета независимо не проверены.",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/k_matsumaru/status/2125516971068551417",
+          "finding": "Републикация авторского поста от 25.11 и ответов"
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/7-minute-full-ai-anime-submitted-to-higgsfield-talent-co-551417.html",
+          "finding": "Индекс авторской демонстрации"
+        }
+      ]
+    },
+    {
+      "sequence": 676,
+      "pool_id": "n-7c03f4edc95b20a7",
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом: самостоятельная статья о шахматном движке Chatarunga. $50 — заявленные вычислительные расходы, не полная стоимость; рейтинг — оценка автора, не официальная позиция CCRL. Уточнить версию движка и условия матчей.",
+      "sources": [
+        {
+          "url": "https://github.com/deedy/chess-chatarunga",
+          "finding": "Код, логи и методика калибровки рейтинга"
+        },
+        {
+          "url": "https://www.xitter.cf/deedydas/status/2126140365208224057",
+          "finding": "Зеркало авторского сообщения о стоимости и исходном рейтинге"
+        }
+      ]
+    },
+    {
+      "sequence": 678,
+      "pool_id": "n-39b3935330ef3123",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждено главредом: не выпускать отдельно, сохранить для будущей тематической подборки технических экспериментов с запуском и оптимизацией нейросетей. Платный Colab G4, 96 ГБ VRAM, сжатые веса; скорость и расходы по данным автора, независимо не проверены.",
+      "sources": [
+        {
+          "url": "https://github.com/alesha-pro/tools",
+          "finding": "Оригинальный репозиторий, раздел colab-g4-glm53"
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/run-a-321b-model-on-colab-at-102-tok-s-224264.html",
+          "finding": "Републикация сообщения автора от 26.11"
+        }
+      ]
+    }
+  ]
+}
