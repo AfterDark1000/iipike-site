@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261202-verifier-facts-claim-02.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    248,
+    200,
+    189,
+    179,
+    176,
+    166,
+    160,
+    127,
+    126,
+    117
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-c1684ee960f7e3e3",
+      "sequence": 248,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании указан вторичный источник и необходимость проверки оригинала.",
+      "task": "Найти результаты MLPerf и сообщение NVIDIA, сверить условия сравнения и двукратное ускорение.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-58fac6f176a3c475",
+      "sequence": 200,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описание опирается на заявление компании; заметка требует контроль первоисточника.",
+      "task": "Найти анонс True Voice AI, проверить доступность, дату и заявленные возможности.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b3dc26ac1c991fb8",
+      "sequence": 189,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; условия и показатели требуют проверки.",
+      "task": "Найти сообщение компании/инвесторов, проверить раунд, сумму и технологию.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-f82f1ee6a6370b15",
+      "sequence": 179,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется подтвердить предупреждение ФБР; возможный дубль ARTEX.",
+      "task": "Найти оригинальное предупреждение и сравнить с уже опубликованными сюжетами ARTEX.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-d70326574af2f61d",
+      "sequence": 176,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; требуется контроль первоисточника.",
+      "task": "Найти сообщение SK hynix, проверить сумму в вонах, программу и сроки.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-201bb67fb5c534e7",
+      "sequence": 166,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется уточнить дату выступления и цитаты.",
+      "task": "Найти оригинал выступления CoRL и сверить дату, слова Лекуна и контекст.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-32b37ac6f0f1162d",
+      "sequence": 160,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании указан вторичный источник и необходимость проверки деталей экзамена.",
+      "task": "Найти официальное сообщение полиции/организаторов, проверить баллы, участников и способ применения ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c40b1f8c279a4e20",
+      "sequence": 127,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Guardian; требуется контекст и точные формулировки.",
+      "task": "Найти парламентскую запись или заявление сенатора, проверить статус предложения.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-dc0eca653e182ace",
+      "sequence": 126,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Times of India; требуется первоисточник и дата.",
+      "task": "Найти сообщение CEPT и материалы презентации; проверить результаты и роль ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-70e2db13922263ef",
+      "sequence": 117,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; требуется официальный релиз и дата.",
+      "task": "Найти релиз Vercel и документацию UI SDK; уточнить набор действий и новизну.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}

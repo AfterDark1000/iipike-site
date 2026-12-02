@@ -32,8 +32,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник; требуется официальный релиз и дата.",
       "task": "Найти релиз Vercel и документацию UI SDK; уточнить набор действий и новизну.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -44,8 +47,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник Times of India; требуется первоисточник и дата.",
       "task": "Найти сообщение CEPT и материалы презентации; проверить результаты и роль ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -56,8 +62,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник Guardian; требуется контекст и точные формулировки.",
       "task": "Найти парламентскую запись или заявление сенатора, проверить статус предложения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -68,8 +77,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании указан вторичный источник и необходимость проверки деталей экзамена.",
       "task": "Найти официальное сообщение полиции/организаторов, проверить баллы, участников и способ применения ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -80,8 +92,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании требуется уточнить дату выступления и цитаты.",
       "task": "Найти оригинал выступления CoRL и сверить дату, слова Лекуна и контекст.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -92,8 +107,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник; требуется контроль первоисточника.",
       "task": "Найти сообщение SK hynix, проверить сумму в вонах, программу и сроки.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -104,8 +122,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании требуется подтвердить предупреждение ФБР; возможный дубль ARTEX.",
       "task": "Найти оригинальное предупреждение и сравнить с уже опубликованными сюжетами ARTEX.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -116,8 +137,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник; условия и показатели требуют проверки.",
       "task": "Найти сообщение компании/инвесторов, проверить раунд, сумму и технологию.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -128,8 +152,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Описание опирается на заявление компании; заметка требует контроль первоисточника.",
       "task": "Найти анонс True Voice AI, проверить доступность, дату и заявленные возможности.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -140,8 +167,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании указан вторичный источник и необходимость проверки оригинала.",
       "task": "Найти результаты MLPerf и сообщение NVIDIA, сверить условия сравнения и двукратное ускорение.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-02.json",
+        "claimed_at": "2026-12-02T10:58:02+00:00"
+      },
       "history": [],
       "resolutions": []
     },
