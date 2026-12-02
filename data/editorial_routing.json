@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-01",
-  "source": "data/editorial_triage/requests/20261201-morning-734-744.json",
+  "approved_date": "2026-12-02",
+  "source": "data/editorial_triage/requests/20261202-morning-745-764.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -3822,6 +3822,130 @@
       "pool_id": "n-4f0c247ca97a3626",
       "lane": "hold",
       "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 745,
+      "pool_id": "n-d5a55367a744cfc8",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 746,
+      "pool_id": "n-47bb3376ffa7931e",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 747,
+      "pool_id": "n-be9370131d0f76e4",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 748,
+      "pool_id": "n-3d1a1ef5df524250",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 749,
+      "pool_id": "n-10fac881cc4375c8",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 750,
+      "pool_id": "n-0215805a314c94b7",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 751,
+      "pool_id": "n-93a1969b5b120009",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 752,
+      "pool_id": "n-31edce895a6f5a2c",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 753,
+      "pool_id": "n-aa5acb6882197e3f",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 754,
+      "pool_id": "n-332ac729f6e41f4a",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 755,
+      "pool_id": "n-8e4bba6cb4448b8e",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 756,
+      "pool_id": "n-b01ef78729701a43",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 757,
+      "pool_id": "n-1e42ee986beb0abb",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 758,
+      "pool_id": "n-5d6f7dd7213044b5",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 759,
+      "pool_id": "n-b074ce64c7f19bb4",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 760,
+      "pool_id": "n-155510cc3f028ba3",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 761,
+      "pool_id": "n-d0b0b777ba36f18e",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_quantum_computing_two_ways_20261201",
+      "group_primary": 761
+    },
+    {
+      "sequence": 762,
+      "pool_id": "n-276b263bbdcc9f8a",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_quantum_computing_two_ways_20261201",
+      "group_primary": 761
+    },
+    {
+      "sequence": 763,
+      "pool_id": "n-be9d2a00d3a7425a",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 764,
+      "pool_id": "n-b9b7bee890a15259",
+      "lane": "hold",
+      "decision": "manual"
     }
   ]
 }
