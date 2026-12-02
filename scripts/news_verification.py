@@ -17,6 +17,9 @@ ADMIN = "explicit_owner_admin_confirmation"
 ACTIONS = {"verification_bootstrap", "verification_claim", "verification_result",
            "verification_release", "verification_approve", "verification_send"}
 DECISIONS = {"hot", "full", "short", "merge", "manual", "reject", "defer"}
+SORTER = "hpii-morning-triage"
+CONCLUSIONS = {"confirmed", "partly_confirmed", "correction_required", "unconfirmed", "refuted"}
+FACT_FIELDS = {"conclusion", "facts", "corrections", "limitations", "questions", "duplicate", "sources"}
 UNKNOWN = "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка"
 INITIAL = {
     87: ("В оригинальном письме ИИ напрямую не назван; связь с ИИ не доказана.",
@@ -173,6 +176,24 @@ def proposal(row):
         pair(row["target"])
     elif "target" in row: raise ValueError("Unexpected merge target")
 
+def fact_result(row):
+    if row.get("conclusion") not in CONCLUSIONS:
+        raise ValueError("Invalid factual conclusion")
+    for key in ("facts", "corrections", "limitations", "questions"):
+        text(row.get(key), 1)
+    sources(row.get("sources"))
+    duplicate = row.get("duplicate")
+    if duplicate is not None:
+        if not isinstance(duplicate, dict):
+            raise ValueError("Invalid factual duplicate reference")
+        if set(duplicate) == {"pool_id", "sequence"}:
+            pair(duplicate)
+        elif set(duplicate) == {"url"}:
+            site_news_pool.canonical_url(duplicate["url"])
+        else:
+            raise ValueError("Duplicate requires exact pool identity or original URL")
+
+
 def validate(doc,pool,routes):
     if doc is None: return
     if not isinstance(doc,dict) or set(doc)!={"schema_version","cards"} or doc["schema_version"]!=1 or not isinstance(doc["cards"],dict):
@@ -187,7 +208,19 @@ def validate(doc,pool,routes):
         if type(c["revision"]) is not int or c["revision"]<1: raise ValueError("Invalid verification revision")
         if not isinstance(c["history"],list) or not isinstance(c["resolutions"],list): raise ValueError("Invalid history")
         for record in c["history"]:
-            proposal(record);text(record.get("result"));site_news_pool.utc_time(record["checked_at"])
+            if "conclusion" in record:
+                if set(record) != FACT_FIELDS | {"checked_at", "revision", "request"}:
+                    raise ValueError("Invalid factual history fields")
+                fact_result(record)
+                duplicate = record["duplicate"]
+                if duplicate and "pool_id" in duplicate:
+                    target_id, target_seq = pair(duplicate)
+                    if target_id == rid or by_id.get(target_id, {}).get("sequence") != target_seq:
+                        raise ValueError("Invalid factual duplicate identity")
+            else:
+                # Historical editorial proposals are retained verbatim, not treated as factual verdicts.
+                proposal(record);text(record.get("result"))
+            site_news_pool.utc_time(record["checked_at"])
         for record in c["resolutions"]:
             proposal(record);site_news_pool.utc_time(record["approved_at"])
         lock=c["reservation"]
@@ -211,8 +244,9 @@ def enroll(doc,item,now,reason,task,sent=True):
 
 def pending(c):
     h=c["history"]; r=c["resolutions"]
-    return bool(h and h[-1]["decision"]!="manual" and
-        (not r or h[-1]["revision"]>r[-1]["revision"]) and
+    # All completed checks, including old manual results and unresolved factual
+    # conclusions, wait for the sorter. A later approved manual route permits retry.
+    return bool(h and (not r or h[-1]["revision"]>r[-1]["revision"]) and
         h[-1]["revision"]==c["revision"])
 
 def is_free(item,route,protected):
@@ -242,7 +276,7 @@ def request_shape(req):
         elif "items" in req: raise ValueError("Unexpected claim items")
     else:
         expected=common|{"items"}|({"approval"} if action=="verification_approve" else set())
-        if set(req)!=expected or (action=="verification_approve" and (req["worker"],req["approval"]) not in ((WORKER,CHIEF),(OWNER,ADMIN))) or (action!="verification_approve" and req["worker"]!=WORKER):
+        if set(req)!=expected or (action=="verification_approve" and (req["worker"],req["approval"]) != (SORTER,CHIEF)) or (action!="verification_approve" and req["worker"]!=WORKER):
             raise ValueError("Invalid verification approval/worker")
         if not isinstance(req["items"],list) or not 1<=len(req["items"])<= (100 if action=="verification_approve" else 10):
             raise ValueError("Invalid verification batch")
@@ -255,11 +289,11 @@ def request_shape(req):
             if action=="verification_release":
                 if set(row)!=fields|{"claim"}: raise ValueError("Invalid release fields")
             elif action=="verification_result":
-                if set(row) not in (fields|{"claim","decision","reason","result","sources"},fields|{"claim","decision","reason","result","sources","target"}): raise ValueError("Invalid result fields")
-                proposal(row);text(row.get("result"))
+                if set(row) != fields | {"claim"} | FACT_FIELDS: raise ValueError("Invalid factual result fields")
+                fact_result(row)
             else:
-                if set(row) not in (fields,fields|{"decision","reason","sources"},fields|{"decision","reason","sources","target"}): raise ValueError("Invalid approval fields")
-                if "decision" in row: proposal(row)
+                if set(row) not in (fields|{"decision","reason","sources"},fields|{"decision","reason","sources","target"}): raise ValueError("Explicit sorter decision required")
+                proposal(row)
             if action in ("verification_result","verification_release") and (not isinstance(row.get("claim"),str) or not row["claim"]): raise ValueError("Missing reservation token")
     return req
 
@@ -290,7 +324,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
         for row in req["items"]:
             rid,seq=pair(row);item=by_id.get(rid);route=routes.get(rid)
             c=doc["cards"].get(rid)
-            if not item or item["sequence"]!=seq or item["status"]!="queued" or rid in protected or (c and c["reservation"]):
+            if not item or item["sequence"]!=seq or item["status"]!="queued" or rid in protected or (c and (c["reservation"] or pending(c))):
                 skip(seq,"not_free_verification");continue
             routes[rid]={"pool_id":rid,"sequence":seq,"decision":"manual","lane":"hold"}
             item["priority"]="normal"
@@ -332,17 +366,20 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
                     skip(seq,"foreign_verification_reservation");continue
                 c["revision"]+=1;c["reservation"]=None
                 if action=="verification_result":
-                    result={k:copy.deepcopy(v) for k,v in row.items() if k in ("decision","reason","result","sources","target")}
+                    duplicate = row["duplicate"]
+                    if duplicate and "pool_id" in duplicate:
+                        target_id, target_seq = pair(duplicate)
+                        if target_id == rid or by_id.get(target_id, {}).get("sequence") != target_seq:
+                            # Reject the request atomically, retaining the original reservation.
+                            raise ValueError("Invalid factual duplicate identity")
+                    result={k:copy.deepcopy(row[k]) for k in FACT_FIELDS}
                     c["history"].append({**result,"checked_at":now,"revision":c["revision"],"request":source})
                 record(c);continue
             if c["reservation"]:
                 skip(seq,"verification_reserved");continue
-            if "decision" in row:
-                choice={k:copy.deepcopy(v) for k,v in row.items() if k in ("decision","reason","sources","target")}
-            elif pending(c):
-                choice={k:copy.deepcopy(v) for k,v in c["history"][-1].items() if k in ("decision","reason","sources","target")}
-            else:
-                skip(seq,"no_current_proposal");continue
+            if not pending(c):
+                skip(seq,"no_current_factual_result");continue
+            choice={k:copy.deepcopy(v) for k,v in row.items() if k in ("decision","reason","sources","target")}
             dec=choice["decision"]
             if dec=="merge":
                 target_id,target_seq=pair(choice["target"]);target=by_id.get(target_id);tr=routes.get(target_id)
@@ -368,7 +405,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
             record(c)
     if action in ("verification_approve","verification_send") and summary["applied"]:
         routes_doc["items"]=sorted(routes.values(),key=lambda x:x["sequence"])
-        routes_doc.update(source=source,approved_date=now[:10],note="Approved verification routing; no publication.")
+        routes_doc.update(source=source,approved_date=now[:10],note="Explicitly approved sorter routing or quarantine assignment; no publication.")
     site_news_pool.validate(pool);editorial_routing.validate_document(routes_doc,pool)
     validate(doc,pool,routes)
     return doc,pool,routes_doc,summary
