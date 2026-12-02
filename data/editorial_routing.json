@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-02",
-  "source": "data/editorial_triage/requests/20261202-second-triage-verification.json",
+  "source": "data/editorial_triage/requests/20261202-second-triage-linked.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -1726,8 +1726,10 @@
     {
       "sequence": 410,
       "pool_id": "n-e8720308bcbc644a",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_model_weight_architecture_20261202",
+      "group_primary": 756
     },
     {
       "sequence": 411,
@@ -2254,10 +2256,12 @@
       "decision": "short"
     },
     {
-      "pool_id": "n-80d81a9d6dbf6dc1",
       "sequence": 495,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-80d81a9d6dbf6dc1",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_actor_digital_legacy_20261202",
+      "group_primary": 767
     },
     {
       "sequence": 496,
@@ -3324,10 +3328,12 @@
       "decision": "hot"
     },
     {
-      "pool_id": "n-c494dbaa87d16d59",
       "sequence": 668,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-c494dbaa87d16d59",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_monitoring_limits_20261202",
+      "group_primary": 736
     },
     {
       "pool_id": "n-0d00942bc20a2bb8",
@@ -3515,7 +3521,9 @@
       "sequence": 696,
       "pool_id": "n-078ccf2ef5c2d9af",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ubtech_industrial_home_robots_20261202",
+      "group_primary": 696
     },
     {
       "sequence": 697,
@@ -3524,10 +3532,12 @@
       "decision": "short"
     },
     {
-      "pool_id": "n-2e1ee355f78bfdf3",
       "sequence": 698,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ubtech_industrial_home_robots_20261202",
+      "group_primary": 696
     },
     {
       "sequence": 699,
@@ -3771,7 +3781,9 @@
       "sequence": 736,
       "pool_id": "n-7edc284c0ec6d711",
       "lane": "long",
-      "decision": "full"
+      "decision": "linked_primary",
+      "group": "ai_monitoring_limits_20261202",
+      "group_primary": 736
     },
     {
       "sequence": 737,
@@ -3890,10 +3902,12 @@
       "decision": "hot"
     },
     {
-      "pool_id": "n-b01ef78729701a43",
       "sequence": 756,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-b01ef78729701a43",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_model_weight_architecture_20261202",
+      "group_primary": 756
     },
     {
       "sequence": 757,
@@ -3958,6 +3972,14 @@
       "pool_id": "n-1aadb4967e0f0c2b",
       "lane": "hold",
       "decision": "defer"
+    },
+    {
+      "sequence": 767,
+      "pool_id": "n-155f36b4520bdc21",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_actor_digital_legacy_20261202",
+      "group_primary": 767
     },
     {
       "sequence": 768,
