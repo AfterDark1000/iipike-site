@@ -272,12 +272,36 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Описание прямо оговаривает, что причинность не установлена.",
       "task": "Найти исследование, проверить выборку, дизайн и статистическую связь; не подменять корреляцию причинностью.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Научная статья от 15.10, ноябрьский пресс-релиз не новый результат; полезно в обзоре доказательности медицинских советов.",
+          "result": "World Journal of Pediatrics, DOI 10.1007/s12519-026-01107-5, опубликовано 15.10.2026. Поперечный опрос 2025: 5170 родителей, 8282 ребёнка 1–17 лет. По пресс-релизу скорректированные показатели для паротита 76,6/72,7%, гриппа 56,7/49%, COVID-19 40,6/30,9%, для кори-краснухи ясной связи нет. Самоотчёт, нет данных о содержании или времени консультации, причинность не доказана. PubMed индекс подтверждает наличие ассоциаций, полный DOI недоступен; пресс-релиз AlphaGalileo помечен withdrawn, поэтому перепроверить цифры в оригинале перед публикацией. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42881346/",
+              "finding": "Индекс научной статьи; полный текст не загрузился"
+            },
+            {
+              "url": "https://doi.org/10.1007/s12519-026-01107-5",
+              "finding": "DOI недоступен"
+            },
+            {
+              "url": "https://www.alphagalileo.org/en-gb/Item-Display/ItemId/281153",
+              "finding": "Пресс-релиз с выборкой и цифрами, пометка withdrawn"
+            },
+            {
+              "url": "https://www.24-7pressrelease.com/press-release/540775/generative-ai-health-advice-use-associated-with-higher-uptake-of-selected-childhood-vaccines-in-japan",
+              "finding": "Исходный адрес из пула; ноябрьский пресс-релиз"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b582209a734afa3f": {
@@ -287,12 +311,36 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Требуется проверить исходную работу, дату и экспериментальное подтверждение.",
       "task": "Найти работу о B13Se, проверить объём поиска и отделить расчётный кандидат от подтверждённого сверхпроводника.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Научный результат подтверждён июньским препринтом; новый ноябрьский статус журнала пока не подтверждён первоисточником.",
+          "result": "19.06 arXiv:2606.21251, авторы сообщают об ускоренном с помощью DeepH скрининге двух миллионов материалов и расчётном кандидате B13Se с Tc выше 40 K при обычном давлении. Синтез и измеренная сверхпроводимость не установлены. 25.11 Quantum Zeitgeist ссылается на DOI 10.1103/3ks4-64cq, вторичный индекс указывает принятие PRL 24.11; APS и DOI недоступны. Не считать июньский результат новым ноябрьским открытием; вернуться при подтверждении журнальной публикации или использовать как пример вычислительного поиска. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2606.21251",
+              "finding": "Июньский первоисточник и расчётные результаты"
+            },
+            {
+              "url": "https://quantumzeitgeist.com/suzhou-ai-spots-superconductor-screening-two/",
+              "finding": "25.11, ссылка на DOI"
+            },
+            {
+              "url": "https://link.aps.org/doi/10.1103/3ks4-64cq",
+              "finding": "Страница журнала недоступна"
+            },
+            {
+              "url": "https://spezia.ai/fields/science",
+              "finding": "Вторичный индекс: принятие PRL 24.11, не подтверждено напрямую"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-ed828116a8a94542": {
@@ -302,12 +350,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании отмечен возможный дубль математических достижений OpenAI.",
       "task": "Найти научную работу и заявления участников; проверить роль модели и пересечения с архивом.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Препринт и прямое раскрытие вклада модели подтверждены; самостоятельный научный сюжет.",
+          "result": "25.11 Venkatesa Chandrasekaran разместил An algebraic quantization of gravity from the null cone; версия 2 от 30.11. В благодарностях прямо описаны несколько месяцев совместной работы над рядом расчётов и доказательств с GPT-6 Astra, примерно 400 млн токенов, ресурсы предоставила OpenAI. Автор предлагает математическую схему квантования вакуумной гравитации; не объявлять проблему решённой, не выдавать за подтверждённую теорию или полностью автономную работу ИИ. Независимый эксперт в BI отмечает ограниченность результата. Отличается от архивных материалов о математических доказательствах. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34924",
+              "finding": "Оригинал и даты двух версий"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.34924v2",
+              "finding": "Раздел Acknowledgements, роль Astra"
+            },
+            {
+              "url": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
+              "finding": "Реакция стороннего физика"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-a70c5626e14b4e37": {
@@ -317,12 +385,36 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Описана отклонённая патентная заявка, действующего продукта нет.",
       "task": "Найти патент и решение ведомства; проверить даты, статус и не выдавать патент за запуск продукта.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Идентифицирован номер заявки, официальная публикация и решение ведомства не открылись.",
+          "result": "US20260370899A1 Creating a Channel of Video Experiences Tailored to a User, по Patentlyze подана 13.05.2025, опубликована 19.11.2026. Пересказ описывает индивидуальные видео, использование данных зрителя, возможный аватар и вставку рекламы; сообщается о final rejection, но дата решения и официальный документ не получены. Не считать действующим продуктом, выданным патентом или окончательным отказом без возможности обжалования. Вернуться при доступе к USPTO. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260370899",
+              "finding": "Официальный PDF недоступен"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20260370899A1/en",
+              "finding": "Страница патента недоступна"
+            },
+            {
+              "url": "https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/",
+              "finding": "Номер, даты, пересказ и сообщение об отказе"
+            },
+            {
+              "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+              "finding": "Вторичный материал 25.11"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-3bf35be479130de8": {
@@ -332,12 +424,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Сведения со слов автора, требуется независимое подтверждение.",
       "task": "Найти исходное сообщение и доступные подтверждения платежей, сумму и роль агента.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Первичный рассказ найден, но платёж и автономность заказчика не доказаны.",
+          "result": "На HN dev_chad написал о 2000 переводах по $5; в ответах утверждает, что сделал сайт отеля, называет агента Patch 0.1.7 и говорит, что обработка платежей завершилась. Нет выписки, платёжного провайдера, личности владельца агента или независимой проверки. Объяснение дробления лимитом $5 — гипотеза комментаторов. Сумма $10 тыс. арифметическая, не подтверждённый доход. Кандидат в накопитель о денежных операциях агентов только с явной оговоркой. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50672702",
+              "finding": "Оригинальный пост и ответы автора"
+            },
+            {
+              "url": "https://explainx.ai/blog/dev-chad-skilldb-ai-agent-client-2000-five-dollar-payments-claimed-vs-verified-2026",
+              "finding": "Вторичный разбор заявления"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-1ad33237563f49f3": {
@@ -347,12 +455,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании требуется уточнить роль генеративного ИИ.",
       "task": "Найти официальный анонс Bandai Namco/Mnet, формат шоу, сроки и реальную роль ИИ.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Кастинг подтверждён, использование генеративного ИИ не установлено; сохранить для контекстного сопоставления с ИИ-музыкой.",
+          "result": "27.11 Bandai Namco и CJ ENM объявили запуск проекта виртуальных идолов Mnet, международный кастинг и план эфира в 2028. Официальный PDF описывает CG, xR и разработку персонажей, человеческое исполнение подразумевается форматом кастинга; генеративный ИИ не указан. Не называть участников нейросетями. №527 — отдельный кандидат о полностью ИИ-группе, может образовать сравнение при проверке. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.bandainamcoent.co.jp/pdfs/HP_20261127.pdf",
+              "finding": "Официальный двухстраничный анонс 27.11, просмотрены обе страницы"
+            },
+            {
+              "url": "https://www.mnetplus.world/event/ja/virtual-idol-apply",
+              "finding": "Официальная страница кастинга, подробности в доступном представлении не загрузились"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-74e299a515043204": {
@@ -362,12 +486,24 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Со слов автора; дата погранична.",
       "task": "Найти оригинальную демонстрацию, дату, испытания DRS и вклад Claude.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Есть републикация авторской подписи, но оригинальная демонстрация и результаты замеров не проверены.",
+          "result": "26.11 пользователь DemiOxlade описал проверку созданной с Claude системы DRS на картинге SODI. Индекс WhatPeopleMade приводит японскую подпись; при открытии страницы ошибка. Оригинальный пост, фактическая конструкция и количественные замеры не получены. Не утверждать выигрыш скорости или безопасность. Потенциальный кандидат в подборку практических физических экспериментов. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/kart-racer-tests-a-claude-designed-drs-system-839616.html",
+              "finding": "Поисковая копия содержит авторскую подпись; прямое открытие недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-02efb5dc6ada0c2d": {
@@ -377,12 +513,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Число агентов и иерархия сообщены самим автором.",
       "task": "Найти оригинальное заявление, демонстрацию и уточнить, что считается агентом и реальной работой.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Подтверждён авторский рассказ, но нет аудита 140 агентов и отдельного нового достижения; полезно для обзора управления агентами.",
+          "result": "27.11 автор описал примерно 140 Grok Bots и прямой контакт примерно с 8; по одному боту на рабочий процесс, иерархические отчёты. Найден и более ранний пересказ статьи автора с датой 09.11, значит не считать доказанным запуск штата 27.11. Оригинальный X недоступен, выдержка и ссылка сохранены в агрегаторе; профили ботов, реальные результаты и независимый аудит не установлены. Не относить выручку AppSumo к работе этих агентов. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://x.com/aymanalabdul/status/2126437065327857783",
+              "finding": "Прямой пост недоступен"
+            },
+            {
+              "url": "https://usage.incidental.site/cases/x-aymanalabdul-2126437065327857783.html",
+              "finding": "Датированная републикация авторской выдержки"
+            },
+            {
+              "url": "https://botinpractice.com/cases/x-aymanalabdul-one-person-company/",
+              "finding": "Более ранний пересказ, указан 09.11"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-475b3d0c2acb66bc": {
@@ -392,12 +548,28 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Стоимость и процесс сообщены автором; дата вне первоначального окна.",
       "task": "Найти оригинал и готовый фильм, проверить дату, стоимость, подписки и вклад ИИ.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Найден авторский пост о законченном фильме; стоимость ограничена генерацией изображения и видео.",
+          "result": "25.11 Кейго Мацумару опубликовал сообщение об ARK∀IVE для Higgsfield Talent Contest, длительность семь минут, изображения, видео и звук созданы с ИИ в индивидуальном производстве. 90 тыс. иен — только генерация изображений и видео, подписки дополнительно, труд не учтён. Пост и обсуждение доступны через зеркало; видеопоток не просмотрен и смета не проверена. Уже открытый накопитель визуальных проектов не расширять; возможен следующий обзор бюджетов производства. Дата старая относительно окна, но материал включён главредом явно. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.nitter.gq/k_matsumaru/status/2125516971068551417",
+              "finding": "Републикация авторского поста от 25.11 и ответов"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/7-minute-full-ai-anime-submitted-to-higgsfield-talent-co-551417.html",
+              "finding": "Индекс авторской демонстрации"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-c494dbaa87d16d59": {
@@ -407,12 +579,32 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
-        "claimed_at": "2026-12-02T09:42:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Первичная работа подтверждена; сильный самостоятельный материал о надёжности контроля.",
+          "result": "Препринт AISI от 25.11.2026; Qwen 3.8 27B в эксперименте, GPT-5.4 с уже выведенным из эксплуатации промптом OpenAI как монитор. При разных методах построения синтетических примеров доля пропущенных успешных атак 0,2–23%. Это один эксперимент с одной парой моделей, не частота реальных инцидентов и не доказательство намеренного саботажа. Сравнить с №731/736/763 как возможный обзор, но не задерживать свежий материал. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34934",
+              "finding": "Датированный препринт 25.11"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+              "finding": "Официальное объяснение методики и границ"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators",
+              "finding": "Официальное описание работы"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-0d00942bc20a2bb8": {
