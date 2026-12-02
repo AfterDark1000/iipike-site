@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "request": "manual-53-20261201-b71e29-approve.json",
+  "request_sha256": "56410be5ce82479a495f330bfb85b0dbd63ab55d0ab38b42dce8fab754eba390",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-a071a97020bbe7c1",
+  "pool_sequence": 664,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-01T18:14:28.203508+00:00",
+  "note": "Утверждено главредом 02.12.2026 с новым заголовком и первой строкой. Все пять записей вошли в четыре смысловых блока; Worker 755 поставлена первой. Статья и соцтексты сохранены.",
+  "merged_members": [
+    {
+      "pool_id": "n-92e4f5865f0df2f9",
+      "pool_sequence": 514,
+      "article_id": "ai-four-unusual-projects-worker755-20261127"
+    },
+    {
+      "pool_id": "n-2fe6c0e365fd48ac",
+      "pool_sequence": 677,
+      "article_id": "ai-four-unusual-projects-worker755-20261127"
+    },
+    {
+      "pool_id": "n-95300310ac6f2924",
+      "pool_sequence": 683,
+      "article_id": "ai-four-unusual-projects-worker755-20261127"
+    },
+    {
+      "pool_id": "n-4aebf536fc91ea2f",
+      "pool_sequence": 732,
+      "article_id": "ai-four-unusual-projects-worker755-20261127"
+    }
+  ]
+}
