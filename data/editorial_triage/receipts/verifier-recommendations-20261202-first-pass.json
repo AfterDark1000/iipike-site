@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "request": "verifier-recommendations-20261202-first-pass.json",
+  "request_sha256": "7b3e11822e04753ffa4f643eac2bcbd98dea14b36a92ebda241719637ef571a9",
+  "status": "applied",
+  "applied": [
+    675,
+    676,
+    678,
+    685,
+    698,
+    723,
+    756
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "recommendation_count": 4,
+  "recommendations": [
+    {
+      "recommendation_id": "a66ad3c4b2539815008c05234962c029535af0209ec384aa9f5a2c2338b289ae",
+      "saved_at": "2026-12-02T09:07:58+00:00",
+      "source": "data/editorial_triage/requests/verifier-recommendations-20261202-first-pass.json",
+      "kind": "merge",
+      "title": "Нейросети под капотом: эксперименты с архитектурой, весами и запуском",
+      "group": null,
+      "members": [
+        {
+          "pool_id": "n-e8720308bcbc644a",
+          "sequence": 410,
+          "verification_revision": null,
+          "evidence_status": "unverified",
+          "confirmed": "Отдельная свободная запись о WebGPU-демонстрации изменения небольшой части весов Qwen3.5-0.8B; сохранённой проверки нет.",
+          "remaining": "Проверить авторский источник, механизм изменения весов и демонстрацию.",
+          "sources": []
+        },
+        {
+          "pool_id": "n-39b3935330ef3123",
+          "sequence": 678,
+          "verification_revision": 3,
+          "evidence_status": "partly_confirmed",
+          "confirmed": "Сохранённая проверка: открытый репозиторий и описание запуска GLM-5.3-Flash 321B-A18B в платной облачной среде Colab G4.",
+          "remaining": "Скорость, расход compute units и тарифы не подтверждены независимо; не выдавать за бесплатный запуск.",
+          "sources": []
+        },
+        {
+          "pool_id": "n-b01ef78729701a43",
+          "sequence": 756,
+          "verification_revision": 3,
+          "evidence_status": "partly_confirmed",
+          "confirmed": "Сохранённая проверка: датированный препринт и открытый код wtable-lm; статистические таблицы и отдельно обучаемый трансформер.",
+          "remaining": "Не представлять опыт как замену весов существующей модели; проверить готовые веса, независимое воспроизведение и роль Gemini.",
+          "sources": []
+        }
+      ],
+      "rationale": "Три разных технических подхода к устройству и доступности нейросетей; не дубли и не одно исследование. Сопоставить с готовой подборкой ai_low_compute_retro_hardware_20261125, но не добавлять в неё автоматически и не задерживать №756/678, если самостоятельный выпуск ценнее.",
+      "readiness": "needs_verification",
+      "readiness_reason": "№410 ещё не проверен; ограничения №756 и №678 сохраняются. Выбор формата и ведущего за сортировщиком и главредом.",
+      "archive_context": [],
+      "member_snapshot": [
+        {
+          "pool_id": "n-e8720308bcbc644a",
+          "sequence": 410,
+          "status": "queued",
+          "route": {
+            "sequence": 410,
+            "pool_id": "n-e8720308bcbc644a",
+            "lane": "long",
+            "decision": "full"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": null
+        },
+        {
+          "pool_id": "n-39b3935330ef3123",
+          "sequence": 678,
+          "status": "queued",
+          "route": {
+            "sequence": 678,
+            "pool_id": "n-39b3935330ef3123",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        },
+        {
+          "pool_id": "n-b01ef78729701a43",
+          "sequence": 756,
+          "status": "queued",
+          "route": {
+            "sequence": 756,
+            "pool_id": "n-b01ef78729701a43",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        }
+      ],
+      "group_state": null
+    },
+    {
+      "recommendation_id": "4203b67364fd583cf90d3eb7104174abb1faf9b8dcf049c69acb688566625c4d",
+      "saved_at": "2026-12-02T09:07:58+00:00",
+      "source": "data/editorial_triage/requests/verifier-recommendations-20261202-first-pass.json",
+      "kind": "collection_new",
+      "title": "Игры, созданные или восстановленные с помощью ИИ — кандидаты в выпуск №3",
+      "group": null,
+      "members": [
+        {
+          "pool_id": "n-bd5069223ab03377",
+          "sequence": 675,
+          "verification_revision": 3,
+          "evidence_status": "unverified",
+          "confirmed": "Найден пересказ японского сообщения о восстановлении DSi-игр; происхождение и результат не подтверждены независимо.",
+          "remaining": "Найти оригинальный пост, архив, список игр и подтверждение происхождения.",
+          "sources": []
+        },
+        {
+          "pool_id": "n-7c03f4edc95b20a7",
+          "sequence": 676,
+          "verification_revision": 3,
+          "evidence_status": "partly_confirmed",
+          "confirmed": "Сохранённая проверка: существует открытый Rust UCI шахматный движок Chatarunga, код и логи матчей.",
+          "remaining": "$50 и рейтинг — заявления автора с оговорками; не утверждать независимую позицию CCRL.",
+          "sources": []
+        },
+        {
+          "pool_id": "n-9c951fcac068ad34",
+          "sequence": 723,
+          "verification_revision": 3,
+          "evidence_status": "partly_confirmed",
+          "confirmed": "Сохранённый комментарий автора о незавершённом переносе мобильной игры на Windows с Claude и Ghidra.",
+          "remaining": "Найти название, код, демонстрацию результата и уточнить дату.",
+          "sources": []
+        }
+      ],
+      "rationale": "Разные игровые задачи: создание движка, восстановление фрагментов и перенос игры. Действующие ai_created_worlds_20261125 и ai_created_worlds_2_20261129 уже ready_for_editor; это возможное продолжение серии, а не расширение готовых выпусков.",
+      "readiness": "needs_verification",
+      "readiness_reason": "№675 и завершение №723 не подтверждены; готовый выпуск пока не обоснован. №676 не задерживать, если редакторская ценность самостоятельной истории выше.",
+      "archive_context": [],
+      "member_snapshot": [
+        {
+          "pool_id": "n-bd5069223ab03377",
+          "sequence": 675,
+          "status": "queued",
+          "route": {
+            "sequence": 675,
+            "pool_id": "n-bd5069223ab03377",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        },
+        {
+          "pool_id": "n-7c03f4edc95b20a7",
+          "sequence": 676,
+          "status": "queued",
+          "route": {
+            "sequence": 676,
+            "pool_id": "n-7c03f4edc95b20a7",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        },
+        {
+          "pool_id": "n-9c951fcac068ad34",
+          "sequence": 723,
+          "status": "queued",
+          "route": {
+            "sequence": 723,
+            "pool_id": "n-9c951fcac068ad34",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        }
+      ],
+      "group_state": null
+    },
+    {
+      "recommendation_id": "cd23022bb80f418baec111ec06b5d9a38b5333fdbe93f23b9ca64f9e55e88424",
+      "saved_at": "2026-12-02T09:07:58+00:00",
+      "source": "data/editorial_triage/requests/verifier-recommendations-20261202-first-pass.json",
+      "kind": "merge",
+      "title": "UBTech: от промышленного Walker S3 до перспектив домашних гуманоидов",
+      "group": null,
+      "members": [
+        {
+          "pool_id": "n-078ccf2ef5c2d9af",
+          "sequence": 696,
+          "verification_revision": null,
+          "evidence_status": "unverified",
+          "confirmed": "В пуле есть отдельный свободный промышленный релиз Walker S3; сохранённой проверки нет.",
+          "remaining": "Проверить официальный релиз и реальные возможности Walker S3.",
+          "sources": []
+        },
+        {
+          "pool_id": "n-2e1ee355f78bfdf3",
+          "sequence": 698,
+          "verification_revision": 3,
+          "evidence_status": "partly_confirmed",
+          "confirmed": "Сохранённая проверка: перепечатки интервью представителя UBTech Лю Бо содержат прогноз 10–15 лет и цены около $10 тысяч.",
+          "remaining": "Открыть оригинальное интервью ТАСС; не превращать прогноз в обещание продукта или цены.",
+          "sources": []
+        }
+      ],
+      "rationale": "Одна компания, разные стадии: существующий промышленный продукт и прогноз домашнего применения. Сочетание имеет смысл как сопоставление реального и ожидаемого, не как единый релиз.",
+      "readiness": "needs_verification",
+      "readiness_reason": "Оригинал релиза №696 и интервью №698 нужно сверить, прежде чем предложить состав и ведущего.",
+      "archive_context": [],
+      "member_snapshot": [
+        {
+          "pool_id": "n-078ccf2ef5c2d9af",
+          "sequence": 696,
+          "status": "queued",
+          "route": {
+            "sequence": 696,
+            "pool_id": "n-078ccf2ef5c2d9af",
+            "lane": "long",
+            "decision": "full"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": null
+        },
+        {
+          "pool_id": "n-2e1ee355f78bfdf3",
+          "sequence": 698,
+          "status": "queued",
+          "route": {
+            "sequence": 698,
+            "pool_id": "n-2e1ee355f78bfdf3",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        }
+      ],
+      "group_state": null
+    },
+    {
+      "recommendation_id": "2a6675c322809e7f8e8fb150a0ae21f8df9b42dcff88085006c140696ba222f3",
+      "saved_at": "2026-12-02T09:07:58+00:00",
+      "source": "data/editorial_triage/requests/verifier-recommendations-20261202-first-pass.json",
+      "kind": "practical_review",
+      "title": "Что можно делать с ИИ-инструментами через Claude: музыка Suno и MCP",
+      "group": null,
+      "members": [
+        {
+          "pool_id": "n-cd4cc2e3ea009477",
+          "sequence": 685,
+          "verification_revision": 3,
+          "evidence_status": "confirmed",
+          "confirmed": "Сохранённая проверка: официальный анонс Suno MCP beta от 28.10 и FAQ от 18.11 подтверждают подключение к Claude, включая Free с расходом кредитов.",
+          "remaining": "Перед будущим обзором проверить актуальные тарифы, доступность и практический сценарий; новых фактов о релизе нет.",
+          "sources": []
+        }
+      ],
+      "rationale": "Устаревший самостоятельный новостной повод не уничтожает практическую ценность. Возможный пример для будущего обзора интеграций и рабочих сценариев; прежний результат reject сохраняется, но не следует утверждать его автоматически без рассмотрения этой рекомендации.",
+      "readiness": "candidate",
+      "readiness_reason": "Есть подтверждённый элемент обзора; тема и остальные участники ещё не определены.",
+      "archive_context": [],
+      "member_snapshot": [
+        {
+          "pool_id": "n-cd4cc2e3ea009477",
+          "sequence": 685,
+          "status": "queued",
+          "route": {
+            "sequence": 685,
+            "pool_id": "n-cd4cc2e3ea009477",
+            "lane": "hold",
+            "decision": "manual"
+          },
+          "protected": false,
+          "verification_reserved": false,
+          "verification_revision": 3
+        }
+      ],
+      "group_state": null
+    }
+  ]
+}
