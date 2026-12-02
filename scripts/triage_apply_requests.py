@@ -337,8 +337,8 @@ def consume(root=ROOT):
             action=request["action"]
             protected=protected_owner_ids(route,collections,root)
             active_cards={r["pool_id"] for r in route["items"]
-                          if r["decision"]=="manual" and r["lane"]=="hold"
-                          and next_ledger is not None and r["pool_id"] in next_ledger["cards"]}
+                          if r["decision"]=="manual" and r["lane"]=="hold" and not r.get("group")
+                          and next_ledger is not None}
             if action in verification.ACTIONS:
                 next_ledger,next_pool,next_route,summary=verification.apply(
                     next_ledger,pool,route,request,root=root,protected=protected,source=source)
@@ -370,9 +370,9 @@ def consume(root=ROOT):
                     current={r["pool_id"]:r for r in route["items"]}
                     for row in request["items"]:
                         rid=row["pool_id"]
-                        if rid in active_cards and (row["decision"]!="manual" or row.get("group") or next_ledger["cards"][rid]["reservation"]):
+                        if rid in active_cards and (row["decision"]!="manual" or row.get("group") or next_ledger["cards"].get(rid,{}).get("reservation")):
                             raise ValueError("Quarantine route/reservation requires verification approval")
-                        if row["decision"]=="manual" and rid not in active_cards and "verification_reason" not in row:
+                        if row["decision"]=="manual" and (rid not in active_cards or rid not in next_ledger["cards"]) and "verification_reason" not in row:
                             raise ValueError("New quarantine route requires reason and task")
                         if row["decision"]=="manual" and rid in protected:
                             raise ValueError("Protected group or brief cannot enter quarantine")
@@ -386,6 +386,8 @@ def consume(root=ROOT):
                             and row["decision"]=="manual" and "verification_reason" in row):
                             verification.enroll(next_ledger,items[row["pool_id"]],site_news_pool.stamp(),
                                 row["verification_reason"],row["verification_task"])
+                            if row["sequence"] in summary["unchanged"]:
+                                summary["unchanged"].remove(row["sequence"]);summary["applied"].append(row["sequence"])
             # Rejected requests cannot leave partial mutations for later requests.
             editorial_collections.validate_document(
                 next_collections, next_pool, next_route)

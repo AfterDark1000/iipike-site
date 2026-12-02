@@ -15,7 +15,7 @@ OWNER = "hpii-admin-owner"
 CHIEF = "explicit_chief_editor_chat_command"
 ADMIN = "explicit_owner_admin_confirmation"
 ACTIONS = {"verification_bootstrap", "verification_claim", "verification_result",
-           "verification_release", "verification_approve"}
+           "verification_release", "verification_approve", "verification_send"}
 DECISIONS = {"hot", "full", "short", "merge", "manual", "reject", "defer"}
 UNKNOWN = "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка"
 INITIAL = {
@@ -187,6 +187,14 @@ def request_shape(req):
     action=req["action"]; common={"schema_version","action","worker"}
     if action=="verification_bootstrap":
         if set(req)!=common|{"approval"} or req["worker"]!="hpii-morning-triage" or req["approval"]!=CHIEF: raise ValueError("Bootstrap requires explicit owner approval")
+    elif action=="verification_send":
+        if set(req)!=common|{"approval","items"} or req["worker"]!=OWNER or req["approval"]!=ADMIN or not isinstance(req["items"],list) or not 1<=len(req["items"])<=100:
+            raise ValueError("Explicit owner assignment required")
+        seen=set()
+        for row in req["items"]:
+            rid,seq=pair(row)
+            if set(row)!={"pool_id","sequence","reason","task"} or rid in seen: raise ValueError("Invalid verification assignment")
+            seen.add(rid);text(row["reason"]);text(row["task"])
     elif action=="verification_claim":
         if set(req) not in (common|{"count","mode"},common|{"count","mode","items"}) or req["worker"]!=WORKER or req["mode"] not in ("next","retry","exact") or type(req["count"]) is not int or not 1<=req["count"]<=10:
             raise ValueError("Invalid verification claim")
@@ -241,6 +249,15 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
             reason,task=INITIAL.get(item["sequence"],(UNKNOWN,
                 "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли."))
             record(enroll(doc,item,now,reason,task,sent=False))
+    elif action=="verification_send":
+        for row in req["items"]:
+            rid,seq=pair(row);item=by_id.get(rid);route=routes.get(rid)
+            c=doc["cards"].get(rid)
+            if not item or item["sequence"]!=seq or item["status"]!="queued" or rid in protected or (c and c["reservation"]):
+                skip(seq,"not_free_verification");continue
+            routes[rid]={"pool_id":rid,"sequence":seq,"decision":"manual","lane":"hold"}
+            item["priority"]="normal"
+            record(enroll(doc,item,now,row["reason"],row["task"]))
     elif action=="verification_claim":
         # One outstanding batch: recover it via receipt/registry, no double claim.
         locks=[c for c in doc["cards"].values() if c["reservation"]]
@@ -312,7 +329,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
             c["revision"]+=1
             c["resolutions"].append({**choice,"approved_at":now,"revision":c["revision"],"request":source})
             record(c)
-    if action=="verification_approve" and summary["applied"]:
+    if action in ("verification_approve","verification_send") and summary["applied"]:
         routes_doc["items"]=sorted(routes.values(),key=lambda x:x["sequence"])
         routes_doc.update(source=source,approved_date=now[:10],note="Approved verification routing; no publication.")
     site_news_pool.validate(pool);editorial_routing.validate_document(routes_doc,pool)
