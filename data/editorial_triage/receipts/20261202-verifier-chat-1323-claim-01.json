@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261202-verifier-chat-1323-claim-01.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    764,
+    756,
+    723,
+    701,
+    698,
+    685,
+    678,
+    676,
+    675,
+    669
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-b9b7bee890a15259",
+      "sequence": 764,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Оригинальное сообщение Hacker News недоступно; намеренный саботаж не доказан.",
+      "task": "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b01ef78729701a43",
+      "sequence": 756,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Экспериментальная архитектура wtable-lm; готовые веса не представлены, заявленная замена весов требует проверки.",
+      "task": "Проверить архитектуру проекта, результаты испытаний, готовые веса, обоснованность замены значительной части весов таблицами и реальный вклад Gemini. Рассмотреть связь с №410.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-9c951fcac068ad34",
+      "sequence": 723,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Проект в работе, со слов автора.",
+      "task": "Найти оригинальный проект и его статус; проверить демонстрацию переноса и замену сервера.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-4ca26d0f240503ce",
+      "sequence": 701,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется первоисточник.",
+      "task": "Найти официальный анонс Tencent, дату, возможности и доступность Chatterfly.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "sequence": 698,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-cd4cc2e3ea009477",
+      "sequence": 685,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Статус MCP-коннектора требует проверки.",
+      "task": "Найти исходную демонстрацию, репозиторий или официальную документацию; отличить прототип от доступной интеграции.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-39b3935330ef3123",
+      "sequence": 678,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании заявлен запуск модели, независимой проверки нет.",
+      "task": "Найти оригинальный эксперимент, проверить размер, квантизацию, ресурсы Colab и условия запуска.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7c03f4edc95b20a7",
+      "sequence": 676,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Заявленный рейтинг требует проверки.",
+      "task": "Найти репозиторий Chatarunga, методику оценки рейтинга, стоимость и вклад ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-bd5069223ab03377",
+      "sequence": 675,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; статус игр неизвестен.",
+      "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-0d00942bc20a2bb8",
+      "sequence": 669,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}

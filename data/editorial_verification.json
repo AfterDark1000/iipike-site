@@ -392,8 +392,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -404,8 +407,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Со слов автора; статус игр неизвестен.",
       "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -416,8 +422,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Заявленный рейтинг требует проверки.",
       "task": "Найти репозиторий Chatarunga, методику оценки рейтинга, стоимость и вклад ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -428,8 +437,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании заявлен запуск модели, независимой проверки нет.",
       "task": "Найти оригинальный эксперимент, проверить размер, квантизацию, ресурсы Colab и условия запуска.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -440,8 +452,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Статус MCP-коннектора требует проверки.",
       "task": "Найти исходную демонстрацию, репозиторий или официальную документацию; отличить прототип от доступной интеграции.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -452,8 +467,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -464,8 +482,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании требуется первоисточник.",
       "task": "Найти официальный анонс Tencent, дату, возможности и доступность Chatterfly.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -476,8 +497,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Проект в работе, со слов автора.",
       "task": "Найти оригинальный проект и его статус; проверить демонстрацию переноса и замену сервера.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -488,8 +512,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Экспериментальная архитектура wtable-lm; готовые веса не представлены, заявленная замена весов требует проверки.",
       "task": "Проверить архитектуру проекта, результаты испытаний, готовые веса, обоснованность замены значительной части весов таблицами и реальный вклад Gemini. Рассмотреть связь с №410.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -500,8 +527,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Оригинальное сообщение Hacker News недоступно; намеренный саботаж не доказан.",
       "task": "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-1323-claim-01.json",
+        "claimed_at": "2026-12-02T08:25:09+00:00"
+      },
       "history": [],
       "resolutions": []
     }
