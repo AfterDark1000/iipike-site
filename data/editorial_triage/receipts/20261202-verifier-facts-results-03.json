@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "request": "20261202-verifier-facts-results-03.json",
+  "request_sha256": "84c792cf9d4ab05e891811f28abc9521f4ad4b4fbff1108f868be2f7dfabd97d",
+  "status": "applied",
+  "applied": [
+    102,
+    87
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-09d7bbde32dccb5e",
+      "sequence": 102,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Blocks & Files; требуется контроль первоисточника и новостной ценности.",
+      "task": "Найти объявление Edelbyte или инвесторов, проверить сумму, дату и актуальность.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "conclusion": "confirmed",
+          "facts": "11.11.2026 Edelbyte публично объявила о выходе из скрытого режима разработки и совокупном финансировании $70 млн в seed и Series A. Официальный пресс-релиз на Newswire и сообщение Sequoia подтверждают событие и назначение платформы: поиск и аналитика больших массивов корпоративных данных для людей, приложений и ИИ-агентов. По CTech от 11.11, предыдущий seed — $25 млн во главе с Sequoia, Series A — $45 млн во главе с Quiet Capital. Компанию основали четыре бывших сотрудника Microsoft, работавших над Kusto.",
+          "sources": [
+            {
+              "url": "https://www.newswire.com/news/sequoia-backs-microsoft-veterans-edelbyte-with-70m-to-challenge-data-22887310",
+              "finding": "Пресс-релиз Edelbyte от 11.11: $70 млн совокупно, раунды seed и Series A, инвесторы и назначение платформы."
+            },
+            {
+              "url": "https://sequoiacap.com/article/partnering-with-edelbyte-data-infrastructure-that-keeps-up-with-ai-s-curiosity",
+              "finding": "Оригинальное заявление Sequoia от 11.11, подтверждение лидерства в seed и назначения платформы."
+            },
+            {
+              "url": "https://www.calcalistech.com/ctechnews/article/rk9dvkfrmx",
+              "finding": "11.11: разбивка $25 млн seed и $45 млн Series A, состав инвесторов."
+            },
+            {
+              "url": "https://www.blocksandfiles.com/data-management/2026/11/13/startup-edelbyte-has-70-million-to-develop-big-data-analytics-for-ai-agents/5309783",
+              "finding": "Исходная вторичная публикация от 13.11, подтверждает совокупное финансирование."
+            },
+            {
+              "url": "https://edelbyte.io/",
+              "finding": "Официальный сайт; содержательный текст в доступном представлении не загрузился."
+            }
+          ],
+          "limitations": "Разбивка $25/$45 млн подтверждается CTech, но не приведена в изученном официальном пресс-релизе. Sequoia прямо подтверждает лидерство в seed. Главная страница Edelbyte не отдала читаемый текст. Независимые испытания скорости, стоимости и названия клиентов не установлены. Проверены совпадения по названиям, ключевым словам и описаниям во всём пуле, news.json, editorial_full_catalog_snapshot.json, обеих очередях Дзена, очереди сайта и выпуска, briefs candidates/approved/released и именам stories в main/editorial-intake. Конкретный смысловой дубль не установлен; полные тексты всех архивных статей не перечитаны.",
+          "questions": "Не установлены точная дата закрытия предыдущего seed, независимые бенчмарки и условия общедоступного подключения платформы.",
+          "duplicate": null,
+          "corrections": "Датировать публичный анонс 11.11, а не 13.11 (дата Blocks & Files). $70 млн — общая сумма двух раундов, не единственный новый раунд. Заявленные показатели производительности и масштаба внедрения атрибутировать компании/инвесторам.",
+          "checked_at": "2026-12-02T11:10:07+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6c125407b75651f5",
+      "sequence": 87,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В оригинальном письме ИИ напрямую не назван; связь с ИИ не доказана.",
+      "task": "Найти письмо Xbox, проверить контекст прогноза и наличие прямой связи с ИИ.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "conclusion": "partly_confirmed",
+          "facts": "12.11.2026 Xbox Wire опубликовал письмо главы Microsoft Gaming Аши Шармы сотрудникам к 25-летию Xbox. В разделе The Next 25 она прогнозирует, что небольшим командам станет доступно создание миров, сейчас требующих сотен разработчиков и сотен миллионов долларов. Письмо рассуждает о снижении ресурсных ограничений игровой разработки. Прямого упоминания ИИ или генеративного ИИ в письме нет.",
+          "sources": [
+            {
+              "url": "https://news.xbox.com/en-us/2026/11/12/25-years-of-xbox/",
+              "finding": "Официальное письмо целиком, дата 12.11, раздел The Next 25 подтверждает прогноз и отсутствие прямого упоминания ИИ."
+            },
+            {
+              "url": "https://blogs.microsoft.com/blog/2026/02/20/asha-sharma-named-evp-and-ceo-microsoft-gaming/",
+              "finding": "Официальное сообщение Microsoft о назначении Шармы CEO Microsoft Gaming."
+            },
+            {
+              "url": "https://www.pcgamer.com/software/ai/xbox-ceo-looks-to-the-future-as-microsofts-console-turns-25-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations/",
+              "finding": "Вторичная публикация от 12.11 о том же письме; не заменяет прямого подтверждения связи с ИИ."
+            }
+          ],
+          "limitations": "Механизм достижения прогноза, сроки применительно к малым командам и конкретные технологии в письме не названы. Связь с ИИ в отдельных публикациях — интерпретация журналистов, а не прямое заявление автора. Проверены совпадения по названиям, ключевым словам и описаниям во всём пуле, news.json, editorial_full_catalog_snapshot.json, обеих очередях Дзена, очереди сайта и выпуска, briefs candidates/approved/released и именам stories в main/editorial-intake. Конкретный смысловой дубль не установлен; полные тексты всех архивных статей не перечитаны.",
+          "questions": "Не установлено, имела ли Шарма в виду именно генеративный ИИ в этом прогнозе.",
+          "duplicate": null,
+          "corrections": "Сам прогноз и дата подтверждены; причинную связь с ИИ не представлять как слова Шармы. Не выдавать прогноз за анонс ИИ-инструмента, план сокращения сотрудников или доказанный результат разработки.",
+          "checked_at": "2026-12-02T11:10:07+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-03.json"
+        }
+      ],
+      "resolutions": []
+    }
+  ]
+}
