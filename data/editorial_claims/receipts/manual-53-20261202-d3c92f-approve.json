@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-53-20261202-d3c92f-approve.json",
+  "request_sha256": "9a698dfe751e2758c4287191401bebc94d8d3201a42b7b71cbcb9fe6370d97b6",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-589aca73c6f88b40",
+  "pool_sequence": 670,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-02T05:53:02.714124+00:00",
+  "note": "Утверждено главредом 02.12.2026 с новым заголовком. Статья, таблица и соцпубликации сохранены; №573 включена в текст.",
+  "merged_members": [
+    {
+      "pool_id": "n-86266e890e18a6d4",
+      "pool_sequence": 573,
+      "article_id": "ai-everyday-task-limits-hfe-shellbench-20261124"
+    }
+  ]
+}
