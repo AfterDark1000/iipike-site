@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 767,
+      "pool_id": "n-155f36b4520bdc21",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_actor_digital_legacy_20261202",
+      "group_primary": 767,
+      "priority": "normal"
+    },
+    {
+      "sequence": 495,
+      "pool_id": "n-80d81a9d6dbf6dc1",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_actor_digital_legacy_20261202",
+      "group_primary": 767
+    },
+    {
+      "sequence": 696,
+      "pool_id": "n-078ccf2ef5c2d9af",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ubtech_industrial_home_robots_20261202",
+      "group_primary": 696,
+      "priority": "normal"
+    },
+    {
+      "sequence": 698,
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ubtech_industrial_home_robots_20261202",
+      "group_primary": 696
+    },
+    {
+      "sequence": 736,
+      "pool_id": "n-7edc284c0ec6d711",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_monitoring_limits_20261202",
+      "group_primary": 736,
+      "priority": "normal"
+    },
+    {
+      "sequence": 668,
+      "pool_id": "n-c494dbaa87d16d59",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_monitoring_limits_20261202",
+      "group_primary": 736
+    },
+    {
+      "sequence": 756,
+      "pool_id": "n-b01ef78729701a43",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_model_weight_architecture_20261202",
+      "group_primary": 756,
+      "priority": "normal"
+    },
+    {
+      "sequence": 410,
+      "pool_id": "n-e8720308bcbc644a",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_model_weight_architecture_20261202",
+      "group_primary": 756
+    }
+  ]
+}
