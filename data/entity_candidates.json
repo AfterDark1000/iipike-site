@@ -577,6 +577,30 @@
           "source_url": "https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses"
         }
       ]
+    },
+    {
+      "key": "beijing-xingchen-future-space-technology-research-institute",
+      "name": "北京星辰未来空间技术研究院",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "china-chenguang-orbital-ai-platform-20261127",
+          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
+        }
+      ]
+    },
+    {
+      "key": "beijing-guidao-chenguang-technology",
+      "name": "北京轨道辰光科技有限公司",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "china-chenguang-orbital-ai-platform-20261127",
+          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
+        }
+      ]
     }
   ],
   "products": [
@@ -992,6 +1016,32 @@
         {
           "article_id": "ai-indie-visual-cinema-20261127",
           "source_url": "https://imabazu.com/p/2126356079672193493/"
+        }
+      ]
+    },
+    {
+      "key": "chenguang-1",
+      "name": "Chenguang-1",
+      "company": "beijing-guidao-chenguang-technology",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "china-chenguang-orbital-ai-platform-20261127",
+          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
+        }
+      ]
+    },
+    {
+      "key": "suice",
+      "name": "SUICE",
+      "company": "beijing-xingchen-future-space-technology-research-institute",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "china-chenguang-orbital-ai-platform-20261127",
+          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
         }
       ]
     }
