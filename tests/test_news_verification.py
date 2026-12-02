@@ -36,43 +36,68 @@ class VerificationTests(unittest.TestCase):
         return self.submit(self.req("claim",count=10,mode="next"))
     def evidence(self):
         return [{"url":"https://example.org/original","finding":"Оригинальное заявление содержит подтверждение."}]
-    def result(self,c,decision="full",**kw):
-        return {**self.identity(), "revision":c["revision"],"claim":c["reservation"]["claim"],
-                "decision":decision,"reason":"Подтверждено исходным сообщением","result":"Проверены дата и цифры",
+    def result(self,c,conclusion="confirmed",**kw):
+        return {"pool_id":c["pool_id"],"sequence":c["sequence"],"revision":c["revision"],"claim":c["reservation"]["claim"],
+                "conclusion":conclusion,"facts":"Проверены дата и цифры","corrections":"Нет",
+                "limitations":"Независимого воспроизведения нет","questions":"Нет","duplicate":None,
                 "sources":self.evidence(),**kw}
+    def resolution(self,c,decision="full",**kw):
+        return {"pool_id":c["pool_id"],"sequence":c["sequence"],"revision":c["revision"],
+                "decision":decision,"reason":"Редакционное решение после проверки фактов",
+                "sources":self.evidence(),**kw}
+    def approve(self,*rows,worker=v.SORTER):
+        return self.submit({"schema_version":1,"action":"verification_approve","worker":worker,
+                            "approval":v.CHIEF,"items":list(rows)})
+    def assert_held(self,i=0):
+        pool=self.read(t.POOL);routes=r.validate_document(self.read(t.ROUTES),pool)
+        self.assertFalse(r.long_allowed(pool["items"][i],routes))
+        self.assertFalse(r.short_allowed(pool["items"][i],routes))
+
     def test_full_cycle_and_replay(self):
         self.assertEqual(self.submit(request([self.assignment()]))["applied"],[1])
-        pool=self.read(t.POOL);routes=r.validate_document(self.read(t.ROUTES),pool)
-        self.assertFalse(r.long_allowed(pool["items"][0],routes))
-        self.assertFalse(r.short_allowed(pool["items"][0],routes))
+        self.assert_held()
         c=self.claim()["items"][0];self.assertEqual(c["sequence"],1)
         self.assertTrue(self.claim()["work_in_progress"])
         self.assertEqual(self.submit(request([row(self.items[0],"hot")]))["status"],"rejected")
-        bad=self.result(c);bad["claim"]="foreign"
+        bad=self.result(c,claim="foreign")
         self.assertEqual(self.submit(self.req("result",items=[bad]))["status"],"partial_conflict")
-        self.assertEqual(self.submit(self.req("result",items=[self.result(c,"manual")]))["status"],"applied")
+        before=(self.read(t.POOL),self.read(t.ROUTES))
+        self.assertEqual(self.submit(self.req("result",items=[self.result(c,"unconfirmed")]))["status"],"applied")
+        self.assertEqual((self.read(t.POOL),self.read(t.ROUTES)),before)
+        self.assertIsNone(self.card()["reservation"]);self.assertTrue(v.pending(self.card()))
+        self.assert_held()
+        self.assertEqual(self.claim()["items"],[])
+        self.assertEqual(self.submit(self.req("claim",count=1,mode="exact",items=[self.identity()]))["items"],[])
+        self.assertEqual(self.submit(self.req("claim",count=10,mode="retry"))["items"],[])
+        self.assertEqual(self.approve(self.resolution(self.card()),worker=v.WORKER)["status"],"rejected")
+        self.assertEqual(self.submit(request([self.assignment()]))["status"],"rejected")
+        self.assertEqual(self.approve(self.resolution(self.card(),"manual"))["applied"],[1])
+        self.assert_held()
         self.assertEqual(self.claim()["items"],[])
         exact=self.submit(self.req("claim",count=1,mode="exact",items=[self.identity()]))["items"][0]
         self.assertEqual(len(exact["history"]),1)
         self.assertEqual(self.submit(self.req("result",items=[self.result(exact)]))["status"],"applied")
         c=self.card()
-        bad={**self.identity(),"revision":c["revision"]-1}
-        self.assertEqual(self.submit(self.req("approve",approval=v.CHIEF,items=[bad]))["status"],"partial_conflict")
-        self.assertEqual(self.submit(self.req("approve",approval=v.CHIEF,items=[{**self.identity(),"revision":c["revision"]}]))["status"],"applied")
+        self.assertEqual(self.approve(self.resolution(c,revision=c["revision"]-1))["status"],"partial_conflict")
+        self.assertEqual(self.approve(self.resolution(c))["status"],"applied")
         self.assertTrue(r.long_allowed(self.read(t.POOL)["items"][0],r.validate_document(self.read(t.ROUTES),self.read(t.POOL))))
-        self.assertEqual(len(self.card()["history"]),2);self.assertEqual(len(self.card()["resolutions"]),1)
-    def test_merge_and_owner_reject_and_bad_assignment(self):
+        self.assertEqual(len(self.card()["history"]),2);self.assertEqual(len(self.card()["resolutions"]),2)
+        self.assertEqual(self.approve(self.resolution(c))["status"],"partial_conflict")
+
+    def test_merge_reject_and_bad_assignment(self):
         self.assertEqual(self.submit(request([row(self.items[0],"manual")]))["status"],"rejected")
         self.submit(request([self.assignment(),self.assignment(2)]))
-        c=self.card();q={**self.identity(),"revision":c["revision"],"decision":"merge",
-              "reason":"Совместный подтверждённый сюжет","sources":self.evidence(),"target":self.identity(1)}
-        rec=self.submit(self.req("approve",approval=v.CHIEF,items=[q]))
-        self.assertEqual(rec["applied"],[1])
+        self.assertEqual(self.approve(self.resolution(self.card(),"merge",target=self.identity(1)))["status"],"partial_conflict")
+        cards=self.claim()["items"]
+        self.assertEqual(self.submit(self.req("result",items=[self.result(c) for c in cards]))["status"],"applied")
+        c=self.card();q=self.resolution(c,"merge",target=self.identity(1))
+        self.assertEqual(self.approve(q)["applied"],[1])
         routes=self.read(t.ROUTES)["items"]
         self.assertEqual(routes[0]["decision"],"linked_secondary");self.assertEqual(routes[1]["decision"],"linked_primary")
-        c=self.card(2);q={**self.identity(2),"revision":c["revision"],"decision":"reject","reason":"Подтверждённый смысловой дубль","sources":self.evidence()}
-        self.assertEqual(self.submit(self.req("approve",approval=v.CHIEF,items=[q]))["applied"],[3])
+        c=self.card(2);q=self.resolution(c,"reject")
+        self.assertEqual(self.approve(q)["applied"],[3])
         self.assertEqual(self.read(t.POOL)["items"][2]["status"],"rejected")
+
     def test_bootstrap_preserves_routes_pool_and_unknown(self):
         self.write(v.PATH,v.empty())
         self.routes["items"][0].update(decision="manual",lane="hold")
@@ -90,13 +115,49 @@ class VerificationTests(unittest.TestCase):
         old=self.read(t.POOL);routes=self.read(t.ROUTES)
         self.assertEqual(self.submit(req)["status"],"partial_conflict")
         self.assertEqual(self.read(t.POOL),old);self.assertEqual(self.read(t.ROUTES),routes)
-        results=[]
-        for c in claim["items"]:
-            item={**self.result(c),"pool_id":c["pool_id"],"sequence":c["sequence"]}
-            results.append(item)
-        self.assertEqual(set(self.submit(self.req("result",items=results))["applied"]),{1,2})
+        self.assertEqual(set(self.submit(self.req("result",items=[self.result(c) for c in claim["items"]]))["applied"]),{1,2})
+        self.assertEqual(self.submit(req)["status"],"partial_conflict")
+        self.assertEqual(self.approve(self.resolution(self.card()),worker=v.OWNER)["status"],"rejected")
+        self.assertEqual(self.submit({"schema_version":1,"action":"verification_approve","worker":v.OWNER,"approval":v.ADMIN,
+                                     "items":[self.resolution(self.card())]})["status"],"rejected")
         cards=[self.card(i) for i in (0,1)]
-        approval=self.req("approve",approval=v.CHIEF,items=[{**self.identity(i),"revision":c["revision"]} for i,c in enumerate(cards)])
-        self.assertEqual(self.submit(approval)["applied"],[1,2])
-        self.assertEqual(self.submit(approval)["status"],"partial_conflict")
+        self.assertEqual(self.approve(*(self.resolution(c) for c in cards))["applied"],[1,2])
         self.assertTrue(all(len(self.card(i)["history"])==1 for i in (0,1)))
+
+    def test_factual_fields_duplicate_and_legacy_write_blocked(self):
+        self.submit(request([self.assignment()]))
+        c=self.claim()["items"][0]
+        for bad in (self.result(c,decision="full"),self.result(c,conclusion="unknown"),
+                    self.result(c,duplicate=self.identity()),self.result(c,duplicate={**self.identity(1),"sequence":999}),
+                    self.result(c,corrections=""),self.result(c,sources=[])):
+            self.assertEqual(self.submit(self.req("result",items=[bad]))["status"],"rejected")
+            self.assertEqual(self.card(),c)
+        old={**self.identity(),"revision":c["revision"],"claim":c["reservation"]["claim"],
+             "decision":"full","reason":"Historical proposal","result":"Historical factual result","sources":self.evidence()}
+        self.assertEqual(self.submit(self.req("result",items=[old]))["status"],"rejected")
+        result=self.result(c,"correction_required",duplicate=self.identity(1))
+        self.assertEqual(self.submit(self.req("result",items=[result]))["applied"],[1])
+        h=self.card()["history"][-1]
+        self.assertEqual(h["duplicate"],self.identity(1))
+        self.assertNotIn("decision",h)
+        self.assertEqual(h["conclusion"],"correction_required")
+
+    def test_legacy_manual_history_is_preserved_and_waits_for_sorter(self):
+        self.submit(request([self.assignment()]))
+        ledger=self.read(v.PATH);c=ledger["cards"][self.items[0]["id"]]
+        c["revision"]=3
+        legacy={"decision":"manual","reason":"Historical proposal","result":"Historical factual result",
+                "sources":self.evidence(),"checked_at":NOW,"revision":3,"request":"old.json"}
+        c["history"].append(legacy);self.write(v.PATH,ledger)
+        before=self.read(v.PATH)
+        self.assertEqual(self.claim()["items"],[])
+        self.assertEqual(self.submit(self.req("claim",count=1,mode="exact",items=[self.identity()]))["items"],[])
+        self.assertEqual(self.read(v.PATH),before)
+        self.assertEqual(self.approve(self.resolution(self.card(),"defer"))["applied"],[1])
+        self.assertEqual(self.card()["history"],[legacy])
+        self.assert_held()
+
+    def test_all_conclusions_are_valid(self):
+        for conclusion in v.CONCLUSIONS:
+            v.fact_result({"conclusion":conclusion,"facts":"Нет","corrections":"Нет",
+                           "limitations":"Нет","questions":"Нет","duplicate":None,"sources":self.evidence()})
