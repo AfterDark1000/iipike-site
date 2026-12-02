@@ -1,0 +1,86 @@
+name: HPII — advance delayed site RSS (NO DIRECT SOCIAL POSTING)
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/social_release_delays.json'
+      - '.github/workflows/delayed-rss-refresh.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/social_release_delays.json'
+      - 'data/rss_release_watermarks.json'
+      - 'scripts/social_release_delay.py'
+      - 'scripts/refresh_delayed_rss.py'
+      - 'tests/test_social_release_delay.py'
+      - '.github/workflows/delayed-rss-refresh.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - run: |
+          python3 -m unittest discover -s tests -p 'test_social_release_delay.py' -v
+          python3 scripts/build_dzen_rss.py --check
+          python3 scripts/build_vk_rss.py --check
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    concurrency:
+      group: hpii-site-first-serial-publication
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pages: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: python3 -m pip install --disable-pip-version-check pillow
+      - name: Advance only due RSS items and rebuild Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git reset --hard origin/main
+          python3 scripts/refresh_delayed_rss.py
+          git add -- data/rss_release_watermarks.json dzen-rss.xml vk-rss.xml assets/dzen/ assets/vk/
+          if git diff --cached --quiet; then echo 'No due RSS updates'; exit 0; fi
+          python3 scripts/build_dzen_rss.py --check
+          python3 scripts/build_vk_rss.py --check
+          python3 - <<'PY'
+          import subprocess
+          from pathlib import Path
+          from scripts import build_dzen_rss, build_vk_rss
+          import json
+          root=Path('.')
+          rows=json.loads((root/'news.json').read_text())
+          _,d=build_dzen_rss.render_bundle(root,rows)
+          _,v=build_vk_rss.render(root,rows)
+          expected={p.as_posix() for p in {**d,**v}}
+          for line in subprocess.check_output(['git','diff','--cached','--name-status'],text=True).splitlines():
+              status,path=line.split('\t')
+              if path in {'data/rss_release_watermarks.json','dzen-rss.xml','vk-rss.xml'}:
+                  assert status=='M',line
+              else:
+                  assert status=='A' and path in expected,line
+          PY
+          git diff --cached --check
+          busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed") | select((now - (.created_at | fromdateiso8601)) < 2700)] | length')
+          if [ "$busy" -gt 0 ]; then echo 'Pages busy: defer RSS refresh'; exit 0; fi
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then echo 'Main changed: defer RSS refresh'; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'site: advance delayed RSS admission [skip ci]'
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

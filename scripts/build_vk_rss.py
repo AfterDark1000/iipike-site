@@ -18,6 +18,10 @@ import xml.etree.ElementTree as ET
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from scripts.social_release_delay import rss_watermark
 BASE = "https://iipike.ru"
 FILE = "vk-rss.xml"
 CONFIG = "data/vk_rss_export.json"
@@ -81,6 +85,7 @@ def eligible(root, rows, settings):
         return []
     cutover = timestamp(settings["cutover_at_utc"])
     excluded = excluded_article_ids(root)
+    watermark = rss_watermark(root, "vk") if settings["mode"] == "active" else None
     candidates = []
     seen = set()
     for row in rows:
@@ -105,7 +110,7 @@ def eligible(root, rows, settings):
             when = timestamp(row.get("published_at_utc"))
         except ValueError:
             continue
-        if when < cutover:
+        if when < cutover or (watermark is not None and when > watermark):
             continue
         # Only the VK feed sees VK-specific editorial copy. Historical rows
         # (and editors who omit those fields) keep their exact previous text.

@@ -179,6 +179,24 @@ jobs:
           assert 'https://iipike.ru/articles/'+slug+'/' in (root/'sitemap.xml').read_text()
           assert 'https://iipike.ru/articles/'+slug+'/' in (root/'feed.xml').read_text()
           from xml.etree import ElementTree as ET
+          from scripts.social_release_delay import load_policy, stamp
+          from scripts.refresh_delayed_rss import refresh
+          from datetime import timedelta
+          policy=load_policy(root)
+          if policy:
+              def present(feed):
+                  return any(x.findtext('guid','').endswith('/articles/'+slug+'/')
+                             for x in ET.parse(root/feed).findall('./channel/item'))
+              assert not present('dzen-rss.xml') and not present('vk-rss.xml')
+              pub=stamp(new['published_at_utc'])
+              hours=policy['hours']
+              first=pub+timedelta(hours=min(hours['dzen'],hours['vk']))
+              refresh(root,now=first-timedelta(seconds=1))
+              assert not present('dzen-rss.xml') and not present('vk-rss.xml')
+              refresh(root,now=pub+timedelta(hours=max(hours['dzen'],hours['vk'])))
+              assert present('dzen-rss.xml') and present('vk-rss.xml')
+              assert not refresh(root,now=pub+timedelta(days=7))
+              print('PASS: independent RSS release clock, exact delay and idle preservation')
           dzen = ET.parse(root/'dzen-rss.xml')
           encoded = '{http://purl.org/rss/1.0/modules/content/}encoded'
           item = next(x for x in dzen.findall('./channel/item')
@@ -193,7 +211,7 @@ jobs:
           assert (root/'assets/dzen'/slug/'inline-first.webp.jpg').is_file()
           assert (root/'assets/dzen'/slug/'inline-second.webp.jpg').is_file()
           assert item.findtext('pubDate')
-          print('PASS: Dzen full-text RSS exported atomically with site publication')
+          print('PASS: Dzen full-text RSS and all media exported atomically after admission')
           print('PASS: site-first HTML, RSS, rubrics and Sitemap compiled without any external publication')
           PY
       - uses: actions/setup-node@v4
