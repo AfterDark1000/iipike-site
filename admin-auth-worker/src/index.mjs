@@ -967,32 +967,16 @@ async function poolCloseReceipt(env,id,headers,move=false){
 
 function validVerificationOwner(body){
   if(!body||Object.keys(body).sort().join(",")!=="action,items,request_id"||
-    !["verification_send","verification_approve"].includes(body.action)||
+    body.action!=="verification_send"||
     typeof body.request_id!=="string"||!/^[a-f0-9]{32}$/.test(body.request_id)||
     !Array.isArray(body.items)||body.items.length<1||body.items.length>100)return false;
   const ids=new Set(),seqs=new Set();
   const long=(v,n=12,max=4000)=>typeof v==="string"&&v.trim().length>=n&&v.length<=max;
-  const pair=x=>x&&typeof x.pool_id==="string"&&/^n-[a-f0-9]{16}$/.test(x.pool_id)&&Number.isSafeInteger(x.sequence)&&x.sequence>0;
   for(const item of body.items){
-    if(!pair(item)||ids.has(item.pool_id)||seqs.has(item.sequence))return false;
+    if(!item||typeof item.pool_id!=="string"||!/^n-[a-f0-9]{16}$/.test(item.pool_id)||
+       !Number.isSafeInteger(item.sequence)||item.sequence<1||ids.has(item.pool_id)||seqs.has(item.sequence)||
+       Object.keys(item).sort().join(",")!=="pool_id,reason,sequence,task"||!long(item.reason)||!long(item.task))return false;
     ids.add(item.pool_id);seqs.add(item.sequence);
-    const keys=Object.keys(item).sort().join(",");
-    if(body.action==="verification_send"){
-      if(keys!=="pool_id,reason,sequence,task"||!long(item.reason)||!long(item.task))return false;
-      continue;
-    }
-    if(!Number.isSafeInteger(item.revision)||item.revision<1)return false;
-    if(keys==="pool_id,revision,sequence")continue;
-    if(!["decision,pool_id,reason,revision,sequence,sources","decision,pool_id,reason,revision,sequence,sources,target"].includes(keys)||
-       !["hot","full","short","merge","manual","reject","defer"].includes(item.decision)||!long(item.reason)||
-       !Array.isArray(item.sources)||item.sources.length<1||item.sources.length>15)return false;
-    if(item.decision==="merge"){
-      if(!pair(item.target)||Object.keys(item.target).sort().join(",")!=="pool_id,sequence")return false;
-    }else if("target" in item)return false;
-    for(const src of item.sources){
-      if(!src||Object.keys(src).sort().join(",")!=="finding,url"||!long(src.finding,8,1500)||typeof src.url!=="string"||src.url.length>2000)return false;
-      try{const u=new URL(src.url);if(u.protocol!=="https:"||u.username||u.password||u.port||/\s/.test(src.url))return false}catch{return false}
-    }
   }
   return true;
 }
