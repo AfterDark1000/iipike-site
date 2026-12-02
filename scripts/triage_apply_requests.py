@@ -37,9 +37,9 @@ def read_request(path):
         raise ValueError("Invalid immutable triage request name/size")
     doc = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(doc, dict) and doc.get("action") == recommendations.ACTION:
-        if not path.name.startswith(recommendations.PREFIX):
-            raise ValueError("Recommendation request needs verifier-recommendations- filename")
-        return recommendations.request_shape(doc)
+        # Previously issued SHA-bound receipts remain readable; new editorial
+        # recommendations from the fact-checker are no longer accepted.
+        raise ValueError("Verification recommendations retired; sorter owns editorial recommendations")
     if isinstance(doc, dict) and doc.get("action") in verification.ACTIONS:
         return verification.request_shape(doc)
     if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
@@ -380,8 +380,12 @@ def consume(root=ROOT):
                     current={r["pool_id"]:r for r in route["items"]}
                     for row in request["items"]:
                         rid=row["pool_id"]
-                        if rid in active_cards and (row["decision"]!="manual" or row.get("group") or next_ledger["cards"].get(rid,{}).get("reservation")):
-                            raise ValueError("Quarantine route/reservation requires verification approval")
+                        if rid in active_cards:
+                            card=next_ledger["cards"].get(rid)
+                            if (row["decision"]!="manual" or row.get("group") or
+                                (card and (card["reservation"] or
+                                 (verification.pending(card) and "verification_reason" in row)))):
+                                raise ValueError("Quarantine requires current, explicitly approved sorter decision")
                         if row["decision"]=="manual" and (rid not in active_cards or rid not in next_ledger["cards"]) and "verification_reason" not in row:
                             raise ValueError("New quarantine route requires reason and task")
                         if row["decision"]=="manual" and rid in protected:

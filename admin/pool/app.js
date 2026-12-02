@@ -209,6 +209,8 @@ function oneCard(row) {
 
 const verificationSelected=new Set();
 const verificationLabels={hot:"В горячие",full:"В полные",short:"В короткие",merge:"Объединить",manual:"Оставить на проверке",reject:"Отклонить",defer:"Отложить"};
+const factLabels={confirmed:"Подтверждено",partly_confirmed:"Подтверждено частично",correction_required:"Требуется исправление исходного описания",unconfirmed:"Не подтверждено",refuted:"Опровергнуто"};
+function factLabel(h){return factLabels[h.conclusion]||("Прежняя рекомендация: "+(verificationLabels[h.decision]||"не указана"))}
 let verificationLedger=null,verificationError="",verificationFilter="all";
 function quarantine(row){return row.status==="queued"&&row.decision==="manual"&&row.lane==="hold"&&!row.group}
 function cardFor(row){const c=verificationLedger?.cards?.[row.id];return c?.sequence===row.sequence?c:null}
@@ -216,31 +218,31 @@ function verificationState(c){
  if(c?.reservation)return "reserved";
  const h=c?.history?.at(-1),r=c?.resolutions?.at(-1);
  if(!h)return "new";
- if(h.decision!=="manual"&&h.revision===c.revision&&(!r||h.revision>r.revision))return "ready";
+ if(h.revision===c.revision&&(!r||h.revision>r.revision))return "ready";
  return "unresolved";
 }
 function verificationRows(){return (state.rows||[]).filter(quarantine)}
-function queueVerification(items,action="verification_approve"){
- if(state.busy||state.cleanupBusy||state.pending||!items.length||!window.HpiiAdminAuth)return;
- if(!confirm("Подтвердить решение по "+items.map(x=>"#"+x.sequence).join(", ")+"? Публикации не запускаются."))return;
- const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
- rememberPending({request_id,action,items});
- void submitPending();
-}
 function verificationDetail(parent,c){
  if(!c){append(parent,el("p","summary","Карточка ещё не подключена. Обнови данные после квитанции переноса."));return}
  append(parent,el("p","summary","Причина: "+c.reason));
  append(parent,el("p","summary","Задание: "+c.task));
  const last=c.history.at(-1),stateName=verificationState(c);
- append(parent,el("p","summary","Попыток: "+c.history.length+" · "+({new:"Не проверялась",reserved:"Резерв Проверятора",ready:"Решение готово",unresolved:"Не разрешено"}[stateName])));
- if(last)append(parent,el("p","summary","Последняя проверка: "+dateLabel(last.checked_at)+" · "+verificationLabels[last.decision]+" — "+last.reason));
+ append(parent,el("p","summary","Попыток: "+c.history.length+" · "+({new:"Не проверялась",reserved:"Резерв Проверятора",ready:"Ожидает сортировки",unresolved:"Возвращена на проверку"}[stateName])));
+ if(last)append(parent,el("p","summary","Последняя проверка: "+dateLabel(last.checked_at)+" · "+factLabel(last)+(last.reason?" — "+last.reason:"")));
  const more=append(parent,el("details"));append(more,el("summary",null,"История, доказательства и решения"));
  const box=append(more,el("div","details-content"));
  append(box,el("p","detail-line","Направлена: "+(c.sent_at?dateLabel(c.sent_at):"неизвестно")+" · подключена "+dateLabel(c.enrolled_at)));
  for(const h of [...c.history].reverse()){
-  append(box,el("h4",null,dateLabel(h.checked_at)+" · "+verificationLabels[h.decision]));
-  append(box,el("p","detail-line",h.result+"\n"+h.reason));
-  if(h.target)append(box,el("p","detail-line","Ведущая #"+h.target.sequence));
+  append(box,el("h4",null,dateLabel(h.checked_at)+" · "+factLabel(h)));
+  if(h.conclusion){
+   for(const [key,label] of [["facts","Установленные факты"],["corrections","Исправления"],["limitations","Ограничения"],["questions","Оставшиеся вопросы"]])append(box,el("p","detail-line",label+": "+h[key]));
+   if(h.duplicate?.pool_id)append(box,el("p","detail-line","Смысловой дубль: #"+h.duplicate.sequence+" ("+h.duplicate.pool_id+")"));
+   else if(h.duplicate?.url){const url=safeHttps(h.duplicate.url);if(url){const link=append(box,el("a","detail-line","Оригинал дубля: "+url));link.href=url;link.target="_blank";link.rel="noopener noreferrer"}}
+   else append(box,el("p","detail-line","Конкретный дубль не установлен; см. ограничения."));
+  }else{
+   append(box,el("p","detail-line",h.result+"\n"+h.reason));
+   if(h.target)append(box,el("p","detail-line","Прежнее предложение ведущей #"+h.target.sequence));
+  }
   for(const x of h.sources){const url=safeHttps(x.url);if(url){const a=append(box,el("a","detail-line",url));a.href=url;a.target="_blank";a.rel="noopener noreferrer"}append(box,el("p","detail-line",x.finding))}
  }
  for(const r of [...c.resolutions].reverse()){
@@ -249,33 +251,12 @@ function verificationDetail(parent,c){
   for(const x of r.sources||[]){const url=safeHttps(x.url);if(url){const a=append(box,el("a","detail-line",url));a.href=url;a.target="_blank";a.rel="noopener noreferrer"}append(box,el("p","detail-line",x.finding))}
  }
 }
-function overrideVerification(row,c){
- const choice=prompt("Решение: hot — горячие, full — полные, short — короткие, merge — объединить, manual — оставить, reject — отклонить, defer — отложить.",c.history.at(-1)?.decision||"manual");
- if(!Object.hasOwn(verificationLabels,choice))return;
- const reason=prompt("Обоснование решения (не менее 12 символов):");if(!reason||reason.trim().length<12)return;
- const url=prompt("Проверенный источник (HTTPS):",row.source_url);if(!safeHttps(url))return;
- const finding=prompt("Что подтверждает источник / почему не подтверждает:");if(!finding||finding.trim().length<8)return;
- const item={pool_id:row.id,sequence:row.sequence,revision:c.revision,decision:choice,reason:reason.trim(),sources:[{url,finding:finding.trim()}]};
- if(choice==="merge"){
-  const seq=Number(prompt("Номер свободного ведущего материала:"));
-  const target=state.rows.find(x=>x.sequence===seq&&x.status==="queued"&&x.lane==="long"&&!x.group);
-  if(!target||target.id===row.id){cleanupMessage("Нужен свободный ведущий без существующей группы.");return}
-  item.target={pool_id:target.id,sequence:target.sequence};
- }
- queueVerification([item]);
-}
 function verificationCard(row){
  const card=el("article","item"),content=append(card,el("div")),top=append(content,el("div","item-top"));
  append(top,el("span","number","#"+row.sequence));append(top,el("span","added-date",dateLabel(row.added_at)));
  append(content,el("h3",null,row.title));const c=cardFor(row);verificationDetail(content,c);
- const actions=append(card,el("div","actions")),locked=state.busy||state.cleanupBusy||!!state.pending||!!c?.reservation||!!verificationError;
- if(c&&verificationState(c)==="ready"){
-  const label=append(actions,el("label","pick")),check=append(label,el("input"));check.type="checkbox";check.checked=verificationSelected.has(row.id);check.disabled=locked;
-  append(label,el("span",null,"Выбрать решение"));
-  check.addEventListener("change",()=>{if(check.checked)verificationSelected.add(row.id);else verificationSelected.delete(row.id);byId("verify-batch").disabled=!verificationSelected.size||locked});
-  const ok=append(actions,el("button","secondary-btn","Утвердить"));ok.disabled=locked;ok.onclick=()=>queueVerification([{pool_id:row.id,sequence:row.sequence,revision:c.revision}]);
- }
- if(c){const b=append(actions,el("button","secondary-btn","Своё решение"));b.disabled=locked;b.onclick=()=>overrideVerification(row,c)}
+ const actions=append(card,el("div","actions"));
+ if(c&&verificationState(c)==="ready")append(actions,el("p","summary","Заключение сохранено. Маршрут определяет сортировщик после утверждения главредом."));
  const url=safeHttps(row.source_url);if(url){const a=append(actions,el("a",null,"Источник ↗"));a.href=url;a.target="_blank";a.rel="noopener noreferrer"}
  return card;
 }
@@ -285,8 +266,7 @@ function renderVerification(){
  byId("view-verify").textContent=String(all.length);
  byId("verification-tools").hidden=state.view!=="verify";
  if(state.view!=="verify")return false;
- byId("verify-summary").textContent=verificationError||("Всего: "+all.length+" · Не проверялись: "+n.new+" · Не разрешены: "+n.unresolved+" · Готовые решения: "+n.ready+" · В работе: "+n.reserved);
- byId("verify-batch").disabled=state.busy||state.cleanupBusy||!!state.pending||!verificationSelected.size||!!verificationError;
+ byId("verify-summary").textContent=verificationError||("Всего: "+all.length+" · Не проверялись: "+n.new+" · Возвращены на проверку: "+n.unresolved+" · Ожидают сортировки: "+n.ready+" · В работе: "+n.reserved);
  const q=state.search.trim().toLocaleLowerCase("ru-RU").replace(/^#/,"");
  const rows=all.filter(r=>(verificationFilter==="all"||verificationState(cardFor(r))===verificationFilter)&&(!q||String(r.sequence).includes(q)||r.title.toLocaleLowerCase("ru-RU").includes(q)));
  rows.sort((a,b)=>state.sort==="fifo"?a.sequence-b.sequence:b.sequence-a.sequence);
@@ -297,7 +277,6 @@ function renderVerification(){
  return true;
 }
 byId("verify-filter").addEventListener("change",e=>{verificationFilter=e.target.value;verificationSelected.clear();state.shown=PAGE_SIZE;render()});
-byId("verify-batch").addEventListener("click",()=>queueVerification(verificationRows().filter(r=>verificationSelected.has(r.id)&&verificationState(cardFor(r))==="ready").map(r=>({pool_id:r.id,sequence:r.sequence,revision:cardFor(r).revision}))));
 
 function render() {
   if (!state.rows) return;
@@ -390,7 +369,7 @@ byId("clear-selection").addEventListener("click",()=>{state.selected.clear();ren
 byId("move-selected").addEventListener("click",()=>openMove(selectedRows()));
 byId("close-selected").addEventListener("click",()=>requestClose(selectedRows()));
 byId("check-cleanup").addEventListener("click",()=>void submitPending());
-byId("check-verification").addEventListener("click",()=>void submitPending());
+byId("check-verification").addEventListener("click",()=>void (state.pending?.action==="verification_approve"?waitCleanup():submitPending()));
 byId("refresh").addEventListener("click", refresh);
 byId("views").addEventListener("click", event => {
   const button = event.target.closest("button[data-view]");

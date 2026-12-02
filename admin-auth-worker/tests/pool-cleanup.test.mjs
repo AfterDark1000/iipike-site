@@ -57,7 +57,7 @@ test("owner route transfer supports only standalone categories and independent r
  assert.equal((await (await call("/api/pool-move?request_id="+id)).json()).status,"complete");
 });
 
-test("verification owner endpoint requires session, preserves exact revision and is idempotent",async t=>{
+test("verification owner endpoint permits assignment only and preserves idempotent receipts",async t=>{
  const filename="owner-verification-"+id+".json";let saved=null,writes=0;
  const box=obj=>Response.json({type:"file",sha:"b".repeat(40),content:Buffer.from(JSON.stringify(obj)).toString("base64")});
  t.mock.method(globalThis,"fetch",async(input,opts={})=>{
@@ -69,12 +69,16 @@ test("verification owner endpoint requires session, preserves exact revision and
   if(p.pathname.endsWith("/contents/data/editorial_triage/receipts/"+filename))return box({request:filename,status:"applied",applied:[123],unchanged:[],skipped:[]});
   throw Error("Unexpected GitHub path "+p.pathname);
  });
- const body={request_id:id,action:"verification_approve",items:[{...items[0],revision:3}]};
+ const assignment={...items[0],reason:"Нужно проверить первоисточник",task:"Найти релиз и подтвердить цифры"};
+ const body={request_id:id,action:"verification_send",items:[assignment]};
  const send=(b=body,headers=auth())=>call("/api/pool-verify",{method:"POST",headers,body:JSON.stringify(b)});
  assert.equal((await send(body,{Origin:env.ADMIN_ORIGIN,"content-type":"application/json"})).status,401);
  assert.equal((await send({...body,items})).status,400);
+ assert.equal((await send({...body,action:"verification_approve",items:[{...items[0],revision:3}]})).status,400);
+ assert.equal((await send({...body,action:"verification_approve",items:[{...items[0],revision:3,decision:"full",reason:"Попытка обхода сортировщика",sources:[{url:"https://example.org/a",finding:"Проверено"}]}]})).status,400);
+ assert.equal(writes,0);
  assert.equal((await send()).status,202);assert.equal(saved.approval,"explicit_owner_admin_confirmation");
- assert.equal(saved.items[0].revision,3);assert.equal((await send()).status,202);assert.equal(writes,1);
- assert.equal((await send({...body,items:[{...items[0],revision:4}]})).status,409);
+ assert.deepEqual(saved.items,[assignment]);assert.equal((await send()).status,202);assert.equal(writes,1);
+ assert.equal((await send({...body,items:[{...assignment,task:"Другое конкретное задание"}]})).status,409);
  assert.equal((await (await call("/api/pool-verify?request_id="+id)).json()).status,"complete");
 });
