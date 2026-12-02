@@ -15,7 +15,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from scripts import site_news_pool, editorial_routing, editorial_collections
+from scripts import site_news_pool, editorial_routing, editorial_collections, news_verification as verification
 
 POOL = Path("data/site_news_pool.json")
 ROUTES = editorial_routing.ROUTES
@@ -35,6 +35,8 @@ def read_request(path):
             not NAME.fullmatch(path.name) or path.stat().st_size > 180000):
         raise ValueError("Invalid immutable triage request name/size")
     doc = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(doc, dict) and doc.get("action") in verification.ACTIONS:
+        return verification.request_shape(doc)
     if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
         return validate_owner_operation(doc)
     if isinstance(doc, dict) and doc.get("action") == "promote_linked_primary":
@@ -55,7 +57,7 @@ def read_request(path):
         if (type(row) is not dict or
                 not {"sequence", "pool_id", "lane", "decision"} <= set(row) or
                 not set(row) <= {"sequence", "pool_id", "lane", "decision", "priority",
-                                 "group", "group_primary"}):
+                                 "group", "group_primary", "verification_reason", "verification_task"}):
             raise ValueError("Invalid triage item fields")
         seq, rid, dec, lane = (
             row["sequence"], row["pool_id"], row["decision"], row["lane"])
@@ -74,6 +76,12 @@ def read_request(path):
                                type(row["group_primary"]) is not int or
                                row["group_primary"] < 1):
             raise ValueError("Invalid linked group metadata")
+        if ("verification_reason" in row) != ("verification_task" in row):
+            raise ValueError("Incomplete verification assignment")
+        if "verification_reason" in row:
+            if dec != "manual" or "group" in row: raise ValueError("Verification assignment only for standalone manual hold")
+            verification.text(row["verification_reason"])
+            verification.text(row["verification_task"])
         if "priority" in row and (
                 row["priority"] not in {"high", "normal", "low"} or
                 (dec == "hot" and row["priority"] != "high") or
@@ -268,7 +276,7 @@ def apply_request(pool, routes_doc, request, *, source):
         if item["status"] != "queued":
             skipped.append({"sequence": seq, "reason": "already_reserved_or_closed"})
             continue
-        clean_row = {k: v for k, v in row.items() if k != "priority"}
+        clean_row = {k: v for k, v in row.items() if k not in {"priority", "verification_reason", "verification_task"}}
         current = original_routing.get(item["id"])
         new_priority = ("high" if row["decision"] == "hot" else
                         row.get("priority", item["priority"]))
@@ -303,6 +311,9 @@ def consume(root=ROOT):
     editorial_collections.validate_document(collections, pool, route)
     orig_pool, orig_route, orig_collections = (
         copy.deepcopy(pool), copy.deepcopy(route), copy.deepcopy(collections))
+    ledger = verification.load(root)
+    original_ledger = copy.deepcopy(ledger)
+    verification.validate(ledger,pool,{r["pool_id"]:r for r in route["items"]})
     req_dir, rec_dir = root / REQUESTS, root / RECEIPTS
     outputs = {}
     if not req_dir.exists():
@@ -322,27 +333,64 @@ def consume(root=ROOT):
         try:
             request = read_request(req_path)
             source = (REQUESTS / req_path.name).as_posix()
-            if request["action"] == "owner_close_stale":
+            next_ledger=copy.deepcopy(ledger)
+            action=request["action"]
+            protected=protected_owner_ids(route,collections,root)
+            active_cards={r["pool_id"] for r in route["items"]
+                          if r["decision"]=="manual" and r["lane"]=="hold"
+                          and next_ledger is not None and r["pool_id"] in next_ledger["cards"]}
+            if action in verification.ACTIONS:
+                next_ledger,next_pool,next_route,summary=verification.apply(
+                    next_ledger,pool,route,request,root=root,protected=protected,source=source)
+                next_collections=collections
+            elif action == "owner_close_stale":
+                if any(x["pool_id"] in active_cards for x in request["items"]):
+                    raise ValueError("Use verification approval to close quarantine items")
                 next_pool, summary = close_stale(pool, route, collections, request, root=root)
                 next_route, next_collections = route, collections
             elif request["action"] == "owner_move_route":
+                if any(x["pool_id"] in active_cards for x in request["items"]):
+                    raise ValueError("Use verification approval to move quarantine items")
+                if next_ledger is not None and request["decision"]=="manual":
+                    raise ValueError("Use verification assignment with reason and task")
                 next_pool, next_route, summary = move_route(pool, route, collections, request, root=root, source=source)
                 next_collections = collections
             elif request["action"] == "promote_linked_primary":
                 next_pool, summary = promote_primaries(pool, route, collections, request["items"], root=root)
                 next_route, next_collections = route, collections
             elif request["action"] in {"collection_upsert", "collection_release_member"}:
+                members=request.get("collection",{}).get("members",[])
+                if any(x["pool_id"] in active_cards for x in members):
+                    raise ValueError("Quarantine items require verification approval before collection membership")
                 next_pool, next_route, next_collections, summary = (
                     editorial_collections.apply_request(
                         pool, route, collections, request, source=source))
             else:
+                if next_ledger is not None:
+                    current={r["pool_id"]:r for r in route["items"]}
+                    for row in request["items"]:
+                        rid=row["pool_id"]
+                        if rid in active_cards and (row["decision"]!="manual" or row.get("group") or next_ledger["cards"][rid]["reservation"]):
+                            raise ValueError("Quarantine route/reservation requires verification approval")
+                        if row["decision"]=="manual" and rid not in active_cards and "verification_reason" not in row:
+                            raise ValueError("New quarantine route requires reason and task")
+                        if row["decision"]=="manual" and rid in protected:
+                            raise ValueError("Protected group or brief cannot enter quarantine")
                 next_pool, next_route, summary = apply_request(
                     pool, route, request, source=source)
                 next_collections = collections
+                if next_ledger is not None:
+                    items={i["id"]:i for i in next_pool["items"]}
+                    for row in request["items"]:
+                        if (row["sequence"] in summary["applied"]+summary["unchanged"]
+                            and row["decision"]=="manual" and "verification_reason" in row):
+                            verification.enroll(next_ledger,items[row["pool_id"]],site_news_pool.stamp(),
+                                row["verification_reason"],row["verification_task"])
             # Rejected requests cannot leave partial mutations for later requests.
             editorial_collections.validate_document(
                 next_collections, next_pool, next_route)
-            pool, route, collections = next_pool, next_route, next_collections
+            verification.validate(next_ledger,next_pool,{r["pool_id"]:r for r in next_route["items"]})
+            pool, route, collections, ledger = next_pool, next_route, next_collections, next_ledger
             outcome = ("partial_conflict" if summary["skipped"] else
                        "applied" if summary["applied"] else "no_changes")
             receipt = {
@@ -370,6 +418,9 @@ def consume(root=ROOT):
     if route != orig_route:
         route_path.write_text(json.dumps(route, ensure_ascii=False, indent=2) + "\n",
                               encoding="utf-8")
+    verification.validate(ledger,pool,{r["pool_id"]:r for r in route["items"]})
+    if ledger != original_ledger:
+        (root/verification.PATH).write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     rec_dir.mkdir(parents=True, exist_ok=True)
     for name, doc in outputs.items():
         (rec_dir / name).write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n",
@@ -389,6 +440,7 @@ def main():
         collections = (json.loads(collections_path.read_text(encoding="utf-8"))
                        if collections_path.exists() else editorial_collections.empty())
         editorial_collections.validate_document(collections, pool, doc)
+        verification.validate(verification.load(ROOT),pool,{r["pool_id"]:r for r in doc["items"]})
         print({"routes": len(editorial_routing.validate_document(doc, pool, require_all=True)),
                "collections": len(collections["items"])})
         return
