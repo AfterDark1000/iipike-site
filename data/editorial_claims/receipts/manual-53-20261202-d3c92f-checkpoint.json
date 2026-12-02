@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-53-20261202-d3c92f-checkpoint.json",
+  "request_sha256": "1a75a013f8fc22f55f19fedd92870d3e9bc9857c0836e874b924de9250e949ac",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-589aca73c6f88b40",
+  "pool_sequence": 670,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-02T05:53:02.714124+00:00",
+  "note": "№670 и №573: подтверждены два самостоятельных исследования от 24.11.2026. HFE Google DeepMind: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/ и PDF https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf, таблица 4: 544 вопроса, 136 семейств, 18 моделей, GPT-6.2 Astra 97,8% одиночных ответов, 92,4% оценённая вероятность 16 правильных ответов в семействе; 73% ошибочных ответов связаны с визуальным восприятием. ShellBench: https://openclaw.ai/blog/shellbench/ и https://arxiv.org/html/2611.32946v1: 100 заданий, 53100 запусков, GPT-6 Astra 62,5% и 48,8% при успехе во всех 3 попытках; 422/531 (79,5%) не выполнили требование о школьном заборе ребёнка; сценарий симулированный. Связь с прежним бытовым тестом OpenAI подтверждена news.json и каталогом: https://dzen.ru/a/aulsUymTMhbxE8In, id 6ae96c5329933216f113c227. На утверждении. PDF текст доступен, рендер страниц недоступен."
+}
