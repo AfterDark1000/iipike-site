@@ -151,7 +151,7 @@ function oneCard(row) {
   const content = append(card, el("div"));
   const top = append(content, el("div", "item-top"));
   append(top, el("span", "number", "#" + row.sequence));
-  if(row.added_at)append(top,el("span","added-date",dateLabel(row.added_at)));
+  if(row.added_at)append(top,el("span","added-date","Добавлена "+dateLabel(row.added_at)));
   if(state.selected.has(row.id))card.classList.add("selected");
   tag(top, STATUS_LABELS[row.status], row.status === "in_review" ? "work" :
     row.status === "approved" ? "ok" :

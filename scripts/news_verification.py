@@ -89,6 +89,43 @@ INITIAL = {
           "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.")
 }
 
+INITIAL_IDS = {
+    87: "n-6c125407b75651f5",
+    102: "n-09d7bbde32dccb5e",
+    117: "n-70e2db13922263ef",
+    126: "n-dc0eca653e182ace",
+    127: "n-c40b1f8c279a4e20",
+    160: "n-32b37ac6f0f1162d",
+    166: "n-201bb67fb5c534e7",
+    176: "n-d70326574af2f61d",
+    179: "n-f82f1ee6a6370b15",
+    189: "n-b3dc26ac1c991fb8",
+    200: "n-58fac6f176a3c475",
+    248: "n-c1684ee960f7e3e3",
+    379: "n-6610da14dd501ccc",
+    495: "n-80d81a9d6dbf6dc1",
+    538: "n-9d8ef44660a0fb71",
+    549: "n-3dac9490ed39f049",
+    556: "n-d5f3ce6a4d9a56a9",
+    579: "n-de53a06b95fd4b91",
+    594: "n-b582209a734afa3f",
+    613: "n-ed828116a8a94542",
+    626: "n-a70c5626e14b4e37",
+    646: "n-3bf35be479130de8",
+    648: "n-1ad33237563f49f3",
+    662: "n-74e299a515043204",
+    663: "n-02efb5dc6ada0c2d",
+    665: "n-475b3d0c2acb66bc",
+    675: "n-bd5069223ab03377",
+    676: "n-7c03f4edc95b20a7",
+    678: "n-39b3935330ef3123",
+    685: "n-cd4cc2e3ea009477",
+    701: "n-4ca26d0f240503ce",
+    723: "n-9c951fcac068ad34",
+    756: "n-b01ef78729701a43",
+    764: "n-b9b7bee890a15259",
+}
+
 def empty():
     return {"schema_version":1, "cards":{}}
 
@@ -246,7 +283,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
             if not is_free(item,routes.get(rid),protected): continue
             if rid in doc["cards"]:
                 summary["unchanged"].append(item["sequence"]);continue
-            reason,task=INITIAL.get(item["sequence"],(UNKNOWN,
+            reason,task=INITIAL.get(item["sequence"] if INITIAL_IDS.get(item["sequence"])==rid else None,(UNKNOWN,
                 "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли."))
             record(enroll(doc,item,now,reason,task,sent=False))
     elif action=="verification_send":

@@ -41,6 +41,8 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_news_verification.py' -v
           python3 -m unittest discover -s tests -p 'test_editorial_routing.py' -v
           python3 -m unittest discover -s tests -p 'test_editorial_collections.py' -v
+          python3 -m pip install --disable-pip-version-check pillow
+          python3 -m unittest discover -s tests -p 'test_*.py' -q
   apply:
     if: ${{ github.event_name == 'push' }}
     runs-on: ubuntu-latest
