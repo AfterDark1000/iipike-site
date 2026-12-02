@@ -1,7 +1,9 @@
 name: HPII — advance delayed site RSS (NO DIRECT SOCIAL POSTING)
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    # Primary: cron-job.org workflow_dispatch at :12, :27, :42, :57.
+    # Independent hourly fallback; avoid the site scheduler's exact minutes.
+    - cron: '09 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
