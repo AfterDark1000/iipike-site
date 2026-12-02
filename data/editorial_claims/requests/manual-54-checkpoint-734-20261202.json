@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "checkpoint",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-54-next-20261202-e731ad.json",
+  "pool_id": "n-0ce1702b545b0efe",
+  "pool_sequence": 734,
+  "claimed_at": "2026-12-02T11:50:40.192194+00:00",
+  "expected_note": "",
+  "note": "№734 + №478 (группа amazon_quick_office_20261130): 30.11 AWS анонсировала Quick Docs, Sheets, Slides: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work — совместное редактирование людьми и агентами, отдельный курсор, отслеживаемые правки, комментарии, источники, подключение бизнес-данных, >500 функций и сводные таблицы. Docs preview с декабря для одобренных администраторов в 5 регионах, Sheets/Slides preview январь 2027: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/. 21.11 веб-версия, фоновые агенты после закрытия вкладки, обновление интеграций Office: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/. GeekWire 30.11: импорт/экспорт Office, правки видны, Amazon сама использует Microsoft 365: https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/. Связь Claude Sheets: https://dzen.ru/a/avgp1eQVKmhwRwki ID 6af829d5e4152a6870470922 подтверждена обоими каталогами. №478 включён в статью; при approve included_pool_ids=['n-490b2fd8a6f0f837']. На утверждении."
+}
