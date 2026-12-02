@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-02",
-  "source": "data/editorial_triage/requests/20261202-second-triage-independent.json",
+  "source": "data/editorial_triage/requests/20261202-triage-665-676-678.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -3306,10 +3306,10 @@
       "group_primary": 664
     },
     {
-      "sequence": 665,
       "pool_id": "n-475b3d0c2acb66bc",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 665,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 666,
@@ -3374,10 +3374,10 @@
       "decision": "manual"
     },
     {
-      "sequence": 676,
       "pool_id": "n-7c03f4edc95b20a7",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 676,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 677,
@@ -3388,10 +3388,10 @@
       "group_primary": 664
     },
     {
-      "sequence": 678,
       "pool_id": "n-39b3935330ef3123",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 678,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 679,

@@ -1100,7 +1100,7 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Стоимость и процесс сообщены автором; дата вне первоначального окна.",
       "task": "Найти оригинал и готовый фильм, проверить дату, стоимость, подписки и вклад ИИ.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -1122,7 +1122,25 @@
           "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом: самостоятельная статья о создании аниме ARK∀IVE. Семь минут и 90 тыс. иен за генерацию изображений и видео — со слов автора; подписки отдельно, труд не учтён, фильм и смета независимо не проверены.",
+          "sources": [
+            {
+              "url": "https://www.nitter.gq/k_matsumaru/status/2125516971068551417",
+              "finding": "Републикация авторского поста от 25.11 и ответов"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/7-minute-full-ai-anime-submitted-to-higgsfield-talent-co-551417.html",
+              "finding": "Индекс авторской демонстрации"
+            }
+          ],
+          "approved_at": "2026-12-02T11:44:52+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-triage-665-676-678.json"
+        }
+      ]
     },
     "n-c494dbaa87d16d59": {
       "pool_id": "n-c494dbaa87d16d59",
@@ -1228,7 +1246,7 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Заявленный рейтинг требует проверки.",
       "task": "Найти репозиторий Chatarunga, методику оценки рейтинга, стоимость и вклад ИИ.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -1250,7 +1268,25 @@
           "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом: самостоятельная статья о шахматном движке Chatarunga. $50 — заявленные вычислительные расходы, не полная стоимость; рейтинг — оценка автора, не официальная позиция CCRL. Уточнить версию движка и условия матчей.",
+          "sources": [
+            {
+              "url": "https://github.com/deedy/chess-chatarunga",
+              "finding": "Код, логи и методика калибровки рейтинга"
+            },
+            {
+              "url": "https://www.xitter.cf/deedydas/status/2126140365208224057",
+              "finding": "Зеркало авторского сообщения о стоимости и исходном рейтинге"
+            }
+          ],
+          "approved_at": "2026-12-02T11:44:52+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-triage-665-676-678.json"
+        }
+      ]
     },
     "n-39b3935330ef3123": {
       "pool_id": "n-39b3935330ef3123",
@@ -1259,7 +1295,7 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании заявлен запуск модели, независимой проверки нет.",
       "task": "Найти оригинальный эксперимент, проверить размер, квантизацию, ресурсы Colab и условия запуска.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -1281,7 +1317,25 @@
           "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом: не выпускать отдельно, сохранить для будущей тематической подборки технических экспериментов с запуском и оптимизацией нейросетей. Платный Colab G4, 96 ГБ VRAM, сжатые веса; скорость и расходы по данным автора, независимо не проверены.",
+          "sources": [
+            {
+              "url": "https://github.com/alesha-pro/tools",
+              "finding": "Оригинальный репозиторий, раздел colab-g4-glm53"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/run-a-321b-model-on-colab-at-102-tok-s-224264.html",
+              "finding": "Републикация сообщения автора от 26.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:44:52+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-triage-665-676-678.json"
+        }
+      ]
     },
     "n-cd4cc2e3ea009477": {
       "pool_id": "n-cd4cc2e3ea009477",
