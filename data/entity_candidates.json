@@ -553,6 +553,18 @@
           "source_url": "https://arxiv.org/html/2611.32946v1"
         }
       ]
+    },
+    {
+      "key": "blender-foundation",
+      "name": "Blender Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "ai-indie-visual-cinema-20261127",
+          "source_url": "https://imabazu.com/p/2126356079672193493/"
+        }
+      ]
     }
   ],
   "products": [
@@ -955,6 +967,19 @@
         {
           "article_id": "ai-drug-design-oridtp-20261125",
           "source_url": "https://openai.com/index/introducing-medchembench/"
+        }
+      ]
+    },
+    {
+      "key": "blender",
+      "name": "Blender",
+      "company": "blender-foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-02",
+      "evidence": [
+        {
+          "article_id": "ai-indie-visual-cinema-20261127",
+          "source_url": "https://imabazu.com/p/2126356079672193493/"
         }
       ]
     }
