@@ -8,8 +8,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В оригинальном письме ИИ напрямую не назван; связь с ИИ не доказана.",
       "task": "Найти письмо Xbox, проверить контекст прогноза и наличие прямой связи с ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-03.json",
+        "claimed_at": "2026-12-02T11:08:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -20,8 +23,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Вторичный источник Blocks & Files; требуется контроль первоисточника и новостной ценности.",
       "task": "Найти объявление Edelbyte или инвесторов, проверить сумму, дату и актуальность.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-03.json",
+        "claimed_at": "2026-12-02T11:08:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },

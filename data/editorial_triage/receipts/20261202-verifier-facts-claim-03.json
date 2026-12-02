@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "request": "20261202-verifier-facts-claim-03.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    102,
+    87
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-09d7bbde32dccb5e",
+      "sequence": 102,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Blocks & Files; требуется контроль первоисточника и новостной ценности.",
+      "task": "Найти объявление Edelbyte или инвесторов, проверить сумму, дату и актуальность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-03.json",
+        "claimed_at": "2026-12-02T11:08:10+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6c125407b75651f5",
+      "sequence": 87,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В оригинальном письме ИИ напрямую не назван; связь с ИИ не доказана.",
+      "task": "Найти письмо Xbox, проверить контекст прогноза и наличие прямой связи с ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-03.json",
+        "claimed_at": "2026-12-02T11:08:10+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
