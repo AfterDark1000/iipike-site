@@ -152,8 +152,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -164,8 +167,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -176,8 +182,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "В описании оценки роста атак требуют проверки.",
       "task": "Найти оригинальный материал WSJ и источники статистики; отделить подтверждённые случаи от оценок.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -188,8 +197,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -200,8 +212,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -212,8 +227,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Ссылка ведёт на архив TechCrunch; точная публикация не установлена.",
       "task": "Найти оригинальный материал и конкретное предложение актёрам, дату, участников и статус.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -224,8 +242,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Утверждение автора о подозрении в дистилляции; обстоятельства не подтверждены.",
       "task": "Найти оригинальное сообщение, документы и возможную позицию Anthropic; отличить подозрение от обвинения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -236,8 +257,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Дата исходной работы требует уточнения.",
       "task": "Найти работу Anorak, проверить дату, условия бенчмарков, ускорение и отсутствие переобучения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -248,8 +272,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Применение ИИ предположительное.",
       "task": "Найти отчёт об инциденте, проверить число серверов и организаций; установить доказательства применения ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -260,8 +287,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-02T10:47:07+00:00"
+      },
       "history": [],
       "resolutions": []
     },
