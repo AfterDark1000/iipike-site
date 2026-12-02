@@ -9,6 +9,8 @@ on:
     paths:
       - 'scripts/triage_apply_requests.py'
       - 'scripts/news_verification.py'
+      - 'scripts/verification_recommendations.py'
+      - 'tests/test_verification_recommendations.py'
       - 'data/editorial_verification.json'
       - 'tests/test_news_verification.py'
       - 'docs/NEWS_VERIFICATION_AGENT.md'
@@ -39,6 +41,7 @@ jobs:
           python3 scripts/editorial_collections.py --check
           python3 -m unittest discover -s tests -p 'test_triage_apply_requests.py' -v
           python3 -m unittest discover -s tests -p 'test_news_verification.py' -v
+          python3 -m unittest discover -s tests -p 'test_verification_recommendations.py' -v
           python3 -m unittest discover -s tests -p 'test_editorial_routing.py' -v
           python3 -m unittest discover -s tests -p 'test_editorial_collections.py' -v
           python3 -m pip install --disable-pip-version-check pillow

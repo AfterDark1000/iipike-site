@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts import site_news_pool, editorial_routing, editorial_collections, news_verification as verification
+from scripts import verification_recommendations as recommendations
 
 POOL = Path("data/site_news_pool.json")
 ROUTES = editorial_routing.ROUTES
@@ -35,6 +36,10 @@ def read_request(path):
             not NAME.fullmatch(path.name) or path.stat().st_size > 180000):
         raise ValueError("Invalid immutable triage request name/size")
     doc = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(doc, dict) and doc.get("action") == recommendations.ACTION:
+        if not path.name.startswith(recommendations.PREFIX):
+            raise ValueError("Recommendation request needs verifier-recommendations- filename")
+        return recommendations.request_shape(doc)
     if isinstance(doc, dict) and doc.get("action") in verification.ACTIONS:
         return verification.request_shape(doc)
     if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
@@ -339,7 +344,12 @@ def consume(root=ROOT):
             active_cards={r["pool_id"] for r in route["items"]
                           if r["decision"]=="manual" and r["lane"]=="hold" and not r.get("group")
                           and next_ledger is not None}
-            if action in verification.ACTIONS:
+            if action == recommendations.ACTION:
+                summary = recommendations.prepare(
+                    request, pool, route, collections, ledger, root=root,
+                    protected=protected, source=source)
+                next_pool, next_route, next_collections = pool, route, collections
+            elif action in verification.ACTIONS:
                 next_ledger,next_pool,next_route,summary=verification.apply(
                     next_ledger,pool,route,request,root=root,protected=protected,source=source)
                 next_collections=collections
