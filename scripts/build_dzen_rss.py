@@ -22,6 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset
 from scripts.dzen_table_images import table_images, table_links
+from scripts.social_release_delay import rss_watermark
 
 BASE = "https://iipike.ru"
 FILE = "dzen-rss.xml"
@@ -244,6 +245,7 @@ def render_bundle(root, records, *, staged=None, settings=None):
                if settings["mode"] in ("active", "draft") else None)
     draft = settings["mode"] == "draft"
     excluded = excluded_ids(root) if cutover else set()
+    watermark = rss_watermark(root, "dzen") if cutover else None
     candidates = []
     seen = set()
     for row in records:
@@ -270,6 +272,8 @@ def render_bundle(root, records, *, staged=None, settings=None):
             continue
         when, data, blocks, cover_path = result
         if cutover and when < cutover:
+            continue
+        if watermark is not None and when > watermark:
             continue
         candidates.append((when, row["id"], row, blocks, cover_path))
     candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)

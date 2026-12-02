@@ -48,6 +48,9 @@ RETRY_BLOCKING_PATHS = (
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
     "scripts/site_rich_text.py", "scripts/dzen_table_images.py",
+    "scripts/social_release_delay.py", "scripts/refresh_delayed_rss.py",
+    "data/social_release_delays.json", "data/rss_release_watermarks.json",
+    "scripts/build_vk_rss.py", "data/vk_rss_export.json", "data/vk_rss_exclusions.json",
     ".github/workflows/site-first-scheduled-release.yml",
 )
 
