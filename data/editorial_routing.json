@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-02",
-  "source": "data/editorial_triage/requests/manual-53-719-short-20261202-f6c821.json",
+  "source": "data/editorial_triage/requests/20261202-second-triage-independent.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -3165,7 +3165,7 @@
       "sequence": 643,
       "pool_id": "n-f6dc78f70163c210",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 644,
@@ -3277,7 +3277,7 @@
       "sequence": 660,
       "pool_id": "n-5c090a774c8e95ad",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 661,
@@ -3314,8 +3314,8 @@
     {
       "sequence": 666,
       "pool_id": "n-d5507a85f5327575",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "manual"
     },
     {
       "sequence": 667,
@@ -3587,7 +3587,7 @@
       "sequence": 708,
       "pool_id": "n-2ce3d3f31193a809",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 709,
@@ -3635,7 +3635,7 @@
       "sequence": 716,
       "pool_id": "n-b7da3ba67396e046",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 717,
@@ -3735,7 +3735,7 @@
       "sequence": 731,
       "pool_id": "n-2943f3b86a9f35c6",
       "lane": "long",
-      "decision": "hot"
+      "decision": "full"
     },
     {
       "sequence": 732,
@@ -3946,6 +3946,46 @@
       "pool_id": "n-b9b7bee890a15259",
       "lane": "hold",
       "decision": "manual"
+    },
+    {
+      "sequence": 765,
+      "pool_id": "n-905311b57ca30e70",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 766,
+      "pool_id": "n-1aadb4967e0f0c2b",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 768,
+      "pool_id": "n-774d1f0434289411",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "genetic_ai_clinical_validation_20261202",
+      "group_primary": 768
+    },
+    {
+      "sequence": 769,
+      "pool_id": "n-76c4cae3e665e2d5",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "genetic_ai_clinical_validation_20261202",
+      "group_primary": 768
+    },
+    {
+      "sequence": 770,
+      "pool_id": "n-d30b73017aebb3bc",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 771,
+      "pool_id": "n-efaaae11813b9129",
+      "lane": "short",
+      "decision": "short"
     }
   ]
 }
