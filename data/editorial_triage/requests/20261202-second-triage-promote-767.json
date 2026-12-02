@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 767,
+      "pool_id": "n-155f36b4520bdc21",
+      "group": "ai_actor_digital_legacy_20261202"
+    }
+  ]
+}
