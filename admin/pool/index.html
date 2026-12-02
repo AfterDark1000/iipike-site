@@ -133,7 +133,7 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <button id="close-selected" class="danger-btn" type="button" disabled>Удалить выбранные</button>
 <button id="check-cleanup" class="secondary-btn" type="button" hidden>Проверить операцию</button>
 </div>
-<div id="verification-tools" hidden class="cleanup-bar"><p id="verify-summary" class="note" role="status"></p><label for="verify-filter">Фильтр</label><select id="verify-filter"><option value="all">Все</option><option value="new">Не проверялись</option><option value="unresolved">Не разрешены</option><option value="ready">Решение готово</option><option value="reserved">В работе</option></select><button id="verify-batch" class="secondary-btn" type="button" disabled>Утвердить выбранные</button><button id="check-verification" class="secondary-btn" type="button" hidden>Проверить операцию</button></div>
+<div id="verification-tools" hidden class="cleanup-bar"><p id="verify-summary" class="note" role="status"></p><label for="verify-filter">Фильтр</label><select id="verify-filter"><option value="all">Все</option><option value="new">Не проверялись</option><option value="unresolved">Возвращены на проверку</option><option value="ready">Ожидают сортировки</option><option value="reserved">В работе</option></select><p class="note">Заключения сохраняются автоматически. Маршруты определяет сортировщик после утверждения главредом.</p><button id="check-verification" class="secondary-btn" type="button" hidden>Проверить операцию</button></div>
 <p id="cleanup-status" class="cleanup-status" role="status" aria-live="polite"></p>
 <div class="result-line" id="result-line" role="status" aria-live="polite">Читаю данные…</div>
 <div id="items" class="items" aria-live="off"></div>
