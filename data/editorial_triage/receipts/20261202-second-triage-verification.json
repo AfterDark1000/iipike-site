@@ -1,0 +1,2260 @@
+{
+  "schema_version": 1,
+  "request": "20261202-second-triage-verification.json",
+  "request_sha256": "c0919999ab0e540e63911997b45c01e7bfdf6767c8546b61bcc40966748e7e7c",
+  "status": "applied",
+  "applied": [
+    87,
+    102,
+    117,
+    126,
+    127,
+    160,
+    166,
+    176,
+    179,
+    189,
+    200,
+    248,
+    265,
+    338,
+    379,
+    449,
+    485,
+    495,
+    538,
+    549,
+    556,
+    557,
+    579,
+    594,
+    613,
+    626,
+    646,
+    648,
+    662,
+    663,
+    668,
+    669,
+    675,
+    685,
+    698,
+    701,
+    723,
+    756,
+    764
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-6c125407b75651f5",
+      "sequence": 87,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В оригинальном письме ИИ напрямую не назван; связь с ИИ не доказана.",
+      "task": "Найти письмо Xbox, проверить контекст прогноза и наличие прямой связи с ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "conclusion": "partly_confirmed",
+          "facts": "12.11.2026 Xbox Wire опубликовал письмо главы Microsoft Gaming Аши Шармы сотрудникам к 25-летию Xbox. В разделе The Next 25 она прогнозирует, что небольшим командам станет доступно создание миров, сейчас требующих сотен разработчиков и сотен миллионов долларов. Письмо рассуждает о снижении ресурсных ограничений игровой разработки. Прямого упоминания ИИ или генеративного ИИ в письме нет.",
+          "sources": [
+            {
+              "url": "https://news.xbox.com/en-us/2026/11/12/25-years-of-xbox/",
+              "finding": "Официальное письмо целиком, дата 12.11, раздел The Next 25 подтверждает прогноз и отсутствие прямого упоминания ИИ."
+            },
+            {
+              "url": "https://blogs.microsoft.com/blog/2026/02/20/asha-sharma-named-evp-and-ceo-microsoft-gaming/",
+              "finding": "Официальное сообщение Microsoft о назначении Шармы CEO Microsoft Gaming."
+            },
+            {
+              "url": "https://www.pcgamer.com/software/ai/xbox-ceo-looks-to-the-future-as-microsofts-console-turns-25-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations/",
+              "finding": "Вторичная публикация от 12.11 о том же письме; не заменяет прямого подтверждения связи с ИИ."
+            }
+          ],
+          "limitations": "Механизм достижения прогноза, сроки применительно к малым командам и конкретные технологии в письме не названы. Связь с ИИ в отдельных публикациях — интерпретация журналистов, а не прямое заявление автора. Проверены совпадения по названиям, ключевым словам и описаниям во всём пуле, news.json, editorial_full_catalog_snapshot.json, обеих очередях Дзена, очереди сайта и выпуска, briefs candidates/approved/released и именам stories в main/editorial-intake. Конкретный смысловой дубль не установлен; полные тексты всех архивных статей не перечитаны.",
+          "questions": "Не установлено, имела ли Шарма в виду именно генеративный ИИ в этом прогнозе.",
+          "duplicate": null,
+          "corrections": "Сам прогноз и дата подтверждены; причинную связь с ИИ не представлять как слова Шармы. Не выдавать прогноз за анонс ИИ-инструмента, план сокращения сотрудников или доказанный результат разработки.",
+          "checked_at": "2026-12-02T11:10:07+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-03.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "В письме Xbox от 12.11 прогноз малых команд подтверждён, но ИИ не упомянут; нет самостоятельного подтверждённого ИИ-события.",
+          "sources": [
+            {
+              "url": "https://news.xbox.com/en-us/2026/11/12/25-years-of-xbox/",
+              "finding": "Официальное письмо целиком, дата 12.11, раздел The Next 25 подтверждает прогноз и отсутствие прямого упоминания ИИ."
+            },
+            {
+              "url": "https://blogs.microsoft.com/blog/2026/02/20/asha-sharma-named-evp-and-ceo-microsoft-gaming/",
+              "finding": "Официальное сообщение Microsoft о назначении Шармы CEO Microsoft Gaming."
+            },
+            {
+              "url": "https://www.pcgamer.com/software/ai/xbox-ceo-looks-to-the-future-as-microsofts-console-turns-25-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations/",
+              "finding": "Вторичная публикация от 12.11 о том же письме; не заменяет прямого подтверждения связи с ИИ."
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-09d7bbde32dccb5e",
+      "sequence": 102,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Blocks & Files; требуется контроль первоисточника и новостной ценности.",
+      "task": "Найти объявление Edelbyte или инвесторов, проверить сумму, дату и актуальность.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "conclusion": "confirmed",
+          "facts": "11.11.2026 Edelbyte публично объявила о выходе из скрытого режима разработки и совокупном финансировании $70 млн в seed и Series A. Официальный пресс-релиз на Newswire и сообщение Sequoia подтверждают событие и назначение платформы: поиск и аналитика больших массивов корпоративных данных для людей, приложений и ИИ-агентов. По CTech от 11.11, предыдущий seed — $25 млн во главе с Sequoia, Series A — $45 млн во главе с Quiet Capital. Компанию основали четыре бывших сотрудника Microsoft, работавших над Kusto.",
+          "sources": [
+            {
+              "url": "https://www.newswire.com/news/sequoia-backs-microsoft-veterans-edelbyte-with-70m-to-challenge-data-22887310",
+              "finding": "Пресс-релиз Edelbyte от 11.11: $70 млн совокупно, раунды seed и Series A, инвесторы и назначение платформы."
+            },
+            {
+              "url": "https://sequoiacap.com/article/partnering-with-edelbyte-data-infrastructure-that-keeps-up-with-ai-s-curiosity",
+              "finding": "Оригинальное заявление Sequoia от 11.11, подтверждение лидерства в seed и назначения платформы."
+            },
+            {
+              "url": "https://www.calcalistech.com/ctechnews/article/rk9dvkfrmx",
+              "finding": "11.11: разбивка $25 млн seed и $45 млн Series A, состав инвесторов."
+            },
+            {
+              "url": "https://www.blocksandfiles.com/data-management/2026/11/13/startup-edelbyte-has-70-million-to-develop-big-data-analytics-for-ai-agents/5309783",
+              "finding": "Исходная вторичная публикация от 13.11, подтверждает совокупное финансирование."
+            },
+            {
+              "url": "https://edelbyte.io/",
+              "finding": "Официальный сайт; содержательный текст в доступном представлении не загрузился."
+            }
+          ],
+          "limitations": "Разбивка $25/$45 млн подтверждается CTech, но не приведена в изученном официальном пресс-релизе. Sequoia прямо подтверждает лидерство в seed. Главная страница Edelbyte не отдала читаемый текст. Независимые испытания скорости, стоимости и названия клиентов не установлены. Проверены совпадения по названиям, ключевым словам и описаниям во всём пуле, news.json, editorial_full_catalog_snapshot.json, обеих очередях Дзена, очереди сайта и выпуска, briefs candidates/approved/released и именам stories в main/editorial-intake. Конкретный смысловой дубль не установлен; полные тексты всех архивных статей не перечитаны.",
+          "questions": "Не установлены точная дата закрытия предыдущего seed, независимые бенчмарки и условия общедоступного подключения платформы.",
+          "duplicate": null,
+          "corrections": "Датировать публичный анонс 11.11, а не 13.11 (дата Blocks & Files). $70 млн — общая сумма двух раундов, не единственный новый раунд. Заявленные показатели производительности и масштаба внедрения атрибутировать компании/инвесторам.",
+          "checked_at": "2026-12-02T11:10:07+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-03.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Анонс 11.11, $70 млн совокупно за два раунда; без нового развития, не самостоятельная актуальная новость.",
+          "sources": [
+            {
+              "url": "https://www.newswire.com/news/sequoia-backs-microsoft-veterans-edelbyte-with-70m-to-challenge-data-22887310",
+              "finding": "Пресс-релиз Edelbyte от 11.11: $70 млн совокупно, раунды seed и Series A, инвесторы и назначение платформы."
+            },
+            {
+              "url": "https://sequoiacap.com/article/partnering-with-edelbyte-data-infrastructure-that-keeps-up-with-ai-s-curiosity",
+              "finding": "Оригинальное заявление Sequoia от 11.11, подтверждение лидерства в seed и назначения платформы."
+            },
+            {
+              "url": "https://www.calcalistech.com/ctechnews/article/rk9dvkfrmx",
+              "finding": "11.11: разбивка $25 млн seed и $45 млн Series A, состав инвесторов."
+            },
+            {
+              "url": "https://www.blocksandfiles.com/data-management/2026/11/13/startup-edelbyte-has-70-million-to-develop-big-data-analytics-for-ai-agents/5309783",
+              "finding": "Исходная вторичная публикация от 13.11, подтверждает совокупное финансирование."
+            },
+            {
+              "url": "https://edelbyte.io/",
+              "finding": "Официальный сайт; содержательный текст в доступном представлении не загрузился."
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-70e2db13922263ef",
+      "sequence": 117,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; требуется официальный релиз и дата.",
+      "task": "Найти релиз Vercel и документацию UI SDK; уточнить набор действий и новизну.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет существенных вопросов к основному событию; доступность отдельных адаптеров на 12.11 не установлена.",
+          "conclusion": "confirmed",
+          "corrections": "Дата релиза 12.11, не 14.11. Это библиотека механизмов поведения интерфейсов, а не универсальный набор внешних действий для любого ИИ-программиста. Бета, API могут меняться.",
+          "duplicate": null,
+          "limitations": "Самостоятельная установка и проверка всех механизмов не проводились; README отражает доступное состояние на момент проверки, не обязательно все адаптеры в день релиза. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "12.11.2026 Vercel выпустила UI SDK, открытую TypeScript-библиотеку для сборки компонентов из более 50 переиспользуемых механизмов взаимодействия: навигации, фокуса, выбора, всплывающих элементов, перетаскивания и т. п. Официальный анонс и GitHub README подтверждают beta-статус и адаптеры для разных фреймворков. Интерфейсы могут использовать агенты с заданными разрешениями.",
+          "sources": [
+            {
+              "url": "https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk",
+              "finding": "Официальный релиз 12.11: 50+ механизмов, агенты, beta"
+            },
+            {
+              "url": "https://github.com/vercel-labs/ui",
+              "finding": "Открытый репозиторий и документация, beta-статус"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Бета UI SDK от 12.11 — механизмы поведения компонентов интерфейса, не универсальные действия ИИ-программиста; узкий старый релиз.",
+          "sources": [
+            {
+              "url": "https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk",
+              "finding": "Официальный релиз 12.11: 50+ механизмов, агенты, beta"
+            },
+            {
+              "url": "https://github.com/vercel-labs/ui",
+              "finding": "Открытый репозиторий и документация, beta-статус"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-dc0eca653e182ace",
+      "sequence": 126,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Times of India; требуется первоисточник и дата.",
+      "task": "Найти сообщение CEPT и материалы презентации; проверить результаты и роль ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Есть ли отчёт об испытаниях и реальном применении? Была ли отдельная ноябрьская презентация?",
+          "conclusion": "correction_required",
+          "corrections": "15.11 — дата сообщения СМИ, а не установленная дата демонстрации Safeguard. Официальная презентация заявлена на 30.10. Не выдавать студенческий проект за внедрённую промышленную систему или доказанное снижение травматизма.",
+          "duplicate": null,
+          "limitations": "Точность обнаружения, испытания в реальных условиях, снижение травматизма и подробности других робототехнических проектов не установлены. Университетский анонс подтверждает проект, не все заявления СМИ. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "CEPT University подтверждает проект Safeguard студента Kirtan Prashant Gajjar под руководством Tapan Betai и Dwija Shah и дату публичной презентации 30.10.2026. Times of India 15.11 описывает применение компьютерного зрения для выявления касок и защитных жилетов на стройплощадках; статья содержит слова участников и преподавателей.",
+          "sources": [
+            {
+              "url": "https://cept.ac.in/events/2026/a-project-showcase-safeguard-eyes-that-never-blink",
+              "finding": "Официальная страница проекта, имя разработчика и 30.10"
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-cept-students-use-ai-robotics-to-make-construction-sites-safer/articleshow/135841243.cms",
+              "finding": "15.11: описание распознавания защитных средств и заявления участников"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Проект представлен 30.10, а 15.11 лишь публикация СМИ; промышленное внедрение и снижение травматизма не доказаны.",
+          "sources": [
+            {
+              "url": "https://cept.ac.in/events/2026/a-project-showcase-safeguard-eyes-that-never-blink",
+              "finding": "Официальная страница проекта, имя разработчика и 30.10"
+            },
+            {
+              "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-cept-students-use-ai-robotics-to-make-construction-sites-safer/articleshow/135841243.cms",
+              "finding": "15.11: описание распознавания защитных средств и заявления участников"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-c40b1f8c279a4e20",
+      "sequence": 127,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник Guardian; требуется контекст и точные формулировки.",
+      "task": "Найти парламентскую запись или заявление сенатора, проверить статус предложения.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Есть ли опубликованная полная запись интервью или отдельное парламентское выступление? Каков статус конкретных законодательных предложений?",
+          "conclusion": "confirmed",
+          "corrections": "Это позиция отдельного сенатора в политической дискуссии, не принятый закон или официальное решение всей партии либо правительства.",
+          "duplicate": null,
+          "limitations": "Оригинальная парламентская запись или собственная публикация сенатора с этими высказываниями не найдена; Guardian приводит прямые слова, независимой стенограммы нет. Парламентский сайт частично недоступен. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "The Guardian опубликовала прямые высказывания сенатора Либеральной партии Andrew McLachlan о необходимости защиты авторских прав художников и экологических интересов в дискуссии об ИИ. Он возражает против ослабления защиты творческих работ ради корпоративных инвестиций. Дата 15.11 по Австралии (14.11 UTC).",
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/australia-news/2026/nov/15/art-over-profit-ai-policy-debate-andrew-mclachlan",
+              "finding": "Датированная статья с прямыми высказываниями, контекст политической дискуссии"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Позиция отдельного сенатора середины ноября, не решение партии или правительства; нет нового события.",
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/australia-news/2026/nov/15/art-over-profit-ai-policy-debate-andrew-mclachlan",
+              "finding": "Датированная статья с прямыми высказываниями, контекст политической дискуссии"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-32b37ac6f0f1162d",
+      "sequence": 160,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании указан вторичный источник и необходимость проверки деталей экзамена.",
+      "task": "Найти официальное сообщение полиции/организаторов, проверить баллы, участников и способ применения ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Чем завершилось расследование и официальное решение об аннулировании квалификации?",
+          "conclusion": "confirmed",
+          "corrections": "Не путать с университетским вступительным экзаменом или школьными экзаменами. 15.11 — признание, а не дата самого теста. Списывание описывать как признание и предмет расследования, не судебно установленную виновность.",
+          "duplicate": null,
+          "limitations": "Оригинал письменного признания и отдельное сообщение полиции не опубликованы в доступных источниках; баллы и детали сообщены СМИ со ссылкой на участника/адвоката и полицию. Судебное решение не установлено. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "15.11 в Южной Корее участник признался в использовании электронных устройств и генеративного ИИ на двух этапах профессионального экзамена налоговых консультантов; на первом этапе в апреле получил 397,5/400, 159 из 160 правильных ответов. Полиция подтвердила получение письменного признания через адвоката в сообщении для СМИ. Администрация президента 15.11 сообщила об экстренном совещании из-за случая. Yonhap 26.11 сообщило о запросе ордера на арест.",
+          "sources": [
+            {
+              "url": "https://www.president.go.kr/actually/1MCrf4zQ",
+              "finding": "Официальное сообщение администрации президента 15.11 о совещании в связи со случаем на экзамене налоговых консультантов"
+            },
+            {
+              "url": "https://www.koreajoongangdaily.com/korea/top-scorer-on-tax-accountant-exam-admits-using-ai-to-cheat/12973195",
+              "finding": "15.11: цитата сообщения полиции, баллы, даты этапов и признание"
+            },
+            {
+              "url": "https://en.yna.co.kr/view/AEN20261126011900315?section=news",
+              "finding": "26.11: запрос ордера на арест"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Экзамен налоговых консультантов, 159/160 по признанию участника; признание 15.11 и развитие 26.11. Не школьный экзамен, не судебно установленная виновность.",
+          "sources": [
+            {
+              "url": "https://www.president.go.kr/actually/1MCrf4zQ",
+              "finding": "Официальное сообщение администрации президента 15.11 о совещании в связи со случаем на экзамене налоговых консультантов"
+            },
+            {
+              "url": "https://www.koreajoongangdaily.com/korea/top-scorer-on-tax-accountant-exam-admits-using-ai-to-cheat/12973195",
+              "finding": "15.11: цитата сообщения полиции, баллы, даты этапов и признание"
+            },
+            {
+              "url": "https://en.yna.co.kr/view/AEN20261126011900315?section=news",
+              "finding": "26.11: запрос ордера на арест"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-201bb67fb5c534e7",
+      "sequence": 166,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется уточнить дату выступления и цитаты.",
+      "task": "Найти оригинал выступления CoRL и сверить дату, слова Лекуна и контекст.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Найти запись выступления 12.11 и проверить точные высказывания об LLM, JEPA и масштабировании.",
+          "conclusion": "partly_confirmed",
+          "corrections": "15.11 — дата вторичного обзора, а не дата запланированного выступления. Не выдавать содержание лекции NTU за дословные цитаты из CoRL; не представлять мнение учёного как установленный научный факт.",
+          "duplicate": null,
+          "limitations": "Запись или стенограмма непосредственно выступления CoRL не найдена, программа доказывает запланированное участие, не весь фактический ход выступления. Лекция NTU — отдельное событие. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "Программа официального воркшопа CoRL 2026 подтверждает, что выступление Yann LeCun Enabling the next AI revolution было запланировано на 12.11 в Остине. Официальный отчёт NTU о его отдельной лекции 03.11 подтверждает позицию: модели мира как путь к интеллекту человеческого уровня вместо опоры на LLM.",
+          "sources": [
+            {
+              "url": "https://corl26ws-physwm.github.io/index.html",
+              "finding": "Программа воркшопа 12.11, выступление LeCun"
+            },
+            {
+              "url": "https://www.ntu.edu.sg/computing/news-events/news/detail/are-world-models-the-future-of-ai--insights-from-distinguished-speaker-yann-lecun-and-ccds-faculty",
+              "finding": "Отчёт организатора другой лекции от 03.11, позиция о моделях мира"
+            },
+            {
+              "url": "https://www.explainx.ai/catch-up-on-ai/2026-11-15",
+              "finding": "Исходный вторичный обзор"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Позиция Лекуна о моделях мира известна; подтверждена отдельная лекция, но не содержание конкретного CoRL; нового результата нет.",
+          "sources": [
+            {
+              "url": "https://corl26ws-physwm.github.io/index.html",
+              "finding": "Программа воркшопа 12.11, выступление LeCun"
+            },
+            {
+              "url": "https://www.ntu.edu.sg/computing/news-events/news/detail/are-world-models-the-future-of-ai--insights-from-distinguished-speaker-yann-lecun-and-ccds-faculty",
+              "finding": "Отчёт организатора другой лекции от 03.11, позиция о моделях мира"
+            },
+            {
+              "url": "https://www.explainx.ai/catch-up-on-ai/2026-11-15",
+              "finding": "Исходный вторичный обзор"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-d70326574af2f61d",
+      "sequence": 176,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; требуется контроль первоисточника.",
+      "task": "Найти сообщение SK hynix, проверить сумму в вонах, программу и сроки.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Что именно было новым в ноябрьском сообщении относительно июльского плана? Как соотносятся два бюджета?",
+          "conclusion": "correction_required",
+          "corrections": "Не считать сумму впервые объявленной 16.11: есть более раннее официальное сообщение от 02.07 в поисковой копии. Не считать расходы уже произведёнными; не складывать бюджеты программы и испытательного центра без уточнения пересечений.",
+          "duplicate": null,
+          "limitations": "Оригинальная корейская страница целиком недоступна, отдельный официальный ноябрьский релиз с детализацией финансирования не найден; ноябрьские детали подтверждаются Reuters со ссылкой на компанию. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "Reuters 16.11 передаёт заявление SK hynix о плане поддержки южнокорейских поставщиков материалов, оборудования и комплектующих на 1,4 трлн вон за пять лет (около $1,05 млрд по пересчёту Reuters). Отдельная совместная инфраструктура Trinity Fab в Йонине на 874,6 млрд вон, по Reuters, намечена к открытию в мае 2027. Поисковый индекс официальной корейской страницы SK hynix содержит дату 02.07.2026 и ту же пятилетнюю сумму, а также планы открытия Trinity Fab в 2027.",
+          "sources": [
+            {
+              "url": "https://news.skhynix.co.kr/fact-08/",
+              "finding": "Индекс официальной страницы: 02.07, 1,4 трлн вон на пять лет; полное открытие недоступно"
+            },
+            {
+              "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-spend-1-billion-over-five-years-support-chip-suppliers-5028220",
+              "finding": "Reuters 16.11 по местному времени, сумма, этапы и план Trinity Fab"
+            },
+            {
+              "url": "https://news.skhynix.com/en/partners-ask-sk-hynix-answers-at-2025-shared-growth-committee-general-meeting/",
+              "finding": "Более раннее описание Trinity Fab компанией; строительство началось в феврале 2025"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "План 1,4 трлн вон на пять лет фигурировал ещё 02.07; не новые ноябрьские инвестиции, не фактические расходы.",
+          "sources": [
+            {
+              "url": "https://news.skhynix.co.kr/fact-08/",
+              "finding": "Индекс официальной страницы: 02.07, 1,4 трлн вон на пять лет; полное открытие недоступно"
+            },
+            {
+              "url": "https://www.investing.com/news/stock-market-news/sk-hynix-to-spend-1-billion-over-five-years-support-chip-suppliers-5028220",
+              "finding": "Reuters 16.11 по местному времени, сумма, этапы и план Trinity Fab"
+            },
+            {
+              "url": "https://news.skhynix.com/en/partners-ask-sk-hynix-answers-at-2025-shared-growth-committee-general-meeting/",
+              "finding": "Более раннее описание Trinity Fab компанией; строительство началось в феврале 2025"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-f82f1ee6a6370b15",
+      "sequence": 179,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется подтвердить предупреждение ФБР; возможный дубль ARTEX.",
+      "task": "Найти оригинальное предупреждение и сравнить с уже опубликованными сюжетами ARTEX.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет существенных вопросов к дате и факту предупреждения; атрибуция отдельных атак зависит от первичных отчётов.",
+          "conclusion": "correction_required",
+          "corrections": "Не датировать предупреждение 16.11; это дата вторичной подборки. Не представлять ARTEX как новый инструмент ноября.",
+          "duplicate": null,
+          "limitations": "Изучена первая страница официального PDF, а не все технические приложения. Архивные сюжеты CERT-In 04.11, Censys 05.11 и Microsoft 25.11 относятся к отдельным сообщениям, хотя описывают тот же инструмент; конкретного дубля предупреждения ФБР не установлено. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "Официальное предупреждение FBI FLASH-20261113-001 Threat Overview of ARTEX Autonomous Penetration Testing Framework датировано 13.11.2026. ФБР сообщает о применении ARTEX злоумышленниками по меньшей мере с августа 2026. 17.11 ABC передало уточнение ФБР: предупреждение уже выпущено 13.11, нового не было.",
+          "sources": [
+            {
+              "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+              "finding": "Первичный документ ФБР, дата и общее описание проверены по первой странице PDF"
+            },
+            {
+              "url": "https://www.ic3.gov/Outreach/PrivateSectorEngagement",
+              "finding": "Официальный индекс предупреждений 13.11"
+            },
+            {
+              "url": "https://abcnews.com/Politics/open-source-ai-tool-automate-cyber-intrusions-fbi/story?id=138224347",
+              "finding": "17.11: передано уточнение ФБР о прежней дате предупреждения"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Предупреждение ФБР от 13.11, не от 16.11; более свежий материал microsoft-artex-ai-hackers-20261125 раскрывает тему ARTEX. Не точный дубль, но отдельный выпуск нецелесообразен.",
+          "sources": [
+            {
+              "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+              "finding": "Первичный документ ФБР, дата и общее описание проверены по первой странице PDF"
+            },
+            {
+              "url": "https://www.ic3.gov/Outreach/PrivateSectorEngagement",
+              "finding": "Официальный индекс предупреждений 13.11"
+            },
+            {
+              "url": "https://abcnews.com/Politics/open-source-ai-tool-automate-cyber-intrusions-fbi/story?id=138224347",
+              "finding": "17.11: передано уточнение ФБР о прежней дате предупреждения"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b3dc26ac1c991fb8",
+      "sequence": 189,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Вторичный источник; условия и показатели требуют проверки.",
+      "task": "Найти сообщение компании/инвесторов, проверить раунд, сумму и технологию.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Когда ожидаются доступные образцы, какие показатели подтверждены испытаниями?",
+          "conclusion": "confirmed",
+          "corrections": "Уточнить: финансирование разработки, а не доказанный массовый выпуск готовых сенсоров. 16.11 — дата вторичного обзора; публикации о раунде уже 15.11.",
+          "duplicate": null,
+          "limitations": "Условия сделки, фактическая производительность, выход годных чипов и серийные поставки не установлены. Страница инвесторов компании найдена в поисковом индексе, полное открытие не удалось. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "Инвестор South Park Commons подтвердил seed-раунд Bharat Semi на $24 млн, совместно возглавленный Info Edge, SPC и Indus Bridge Ventures. Цель — разработка датчиков изображений с обработкой ИИ непосредственно на чипе. Публикации TechCrunch и Business Standard датированы 15.11.",
+          "sources": [
+            {
+              "url": "https://blog.southparkcommons.com/p/november-2026-update",
+              "finding": "Оригинальное сообщение инвестора: сумма, тип раунда, соинвесторы, цель"
+            },
+            {
+              "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+              "finding": "Публикация 15.11, сумма и технологическая направленность"
+            },
+            {
+              "url": "https://bharatsemi.ai/investors",
+              "finding": "Поисковый индекс официальной страницы подтверждает сумму; полное открытие не удалось"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Старый seed-раунд $24 млн, сообщения 15.11; готовый продукт не представлен.",
+          "sources": [
+            {
+              "url": "https://blog.southparkcommons.com/p/november-2026-update",
+              "finding": "Оригинальное сообщение инвестора: сумма, тип раунда, соинвесторы, цель"
+            },
+            {
+              "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
+              "finding": "Публикация 15.11, сумма и технологическая направленность"
+            },
+            {
+              "url": "https://bharatsemi.ai/investors",
+              "finding": "Поисковый индекс официальной страницы подтверждает сумму; полное открытие не удалось"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-58fac6f176a3c475",
+      "sequence": 200,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описание опирается на заявление компании; заметка требует контроль первоисточника.",
+      "task": "Найти анонс True Voice AI, проверить доступность, дату и заявленные возможности.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Когда завершено внедрение в приложения, какие языки и регионы фактически поддерживаются?",
+          "conclusion": "confirmed",
+          "corrections": "Не утверждать общедоступный выпуск во всех приложениях 16.11. Поиск охватывает поддерживаемые сервисы и источники, не все фильмы и платформы.",
+          "duplicate": null,
+          "limitations": "Официальный пресс-релиз компании подтверждает заявленные функции и тестирование, но точность поиска и фактическую доступность сейчас независимо не проверяли. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "16.11 FreeCast объявила True Voice AI: разговорный голосовой и текстовый поиск фильмов, сериалов и спорта, включая фрагментарное описание сцены, актёра или сюжета. На дату анонса тестирование шло в веб-интерфейсе, внедрение в Watch App ожидалось в ближайшие дни.",
+          "sources": [
+            {
+              "url": "https://freecast.com/company/press-releases/freecast-introduces-true-voice-ai-one-search-across-the-world-of-entertainment",
+              "finding": "Датированный официальный анонс, веб-тестирование и планы Watch App"
+            },
+            {
+              "url": "https://www.businesswire.com/news/home/20261116578579/en/FreeCast-Introduces-True-Voice-AI-One-Search-Across-the-World-of-Entertainment",
+              "finding": "Распространение того же пресс-релиза, не независимая проверка"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Анонс 16.11, тестирование веб-версии, не общедоступный выпуск. Вернуться при широком запуске или обзоре сервисов поиска по сцене.",
+          "sources": [
+            {
+              "url": "https://freecast.com/company/press-releases/freecast-introduces-true-voice-ai-one-search-across-the-world-of-entertainment",
+              "finding": "Датированный официальный анонс, веб-тестирование и планы Watch App"
+            },
+            {
+              "url": "https://www.businesswire.com/news/home/20261116578579/en/FreeCast-Introduces-True-Voice-AI-One-Search-Across-the-World-of-Entertainment",
+              "finding": "Распространение того же пресс-релиза, не независимая проверка"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-c1684ee960f7e3e3",
+      "sequence": 248,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании указан вторичный источник и необходимость проверки оригинала.",
+      "task": "Найти результаты MLPerf и сообщение NVIDIA, сверить условия сравнения и двукратное ускорение.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет существенных открытых вопросов к заявленному сравнению; производительность в иных нагрузках не установлена.",
+          "conclusion": "correction_required",
+          "corrections": "Уточнить «до двух раз в отдельных тестах обучения MLPerf», не универсальное двукратное ускорение обучения всех моделей. 17.11 в пуле — дата вторичного обзора; результаты опубликованы 16.11.",
+          "duplicate": null,
+          "limitations": "Сравнение производителя по верифицированным результатам MLPerf, не независимый повтор эксперимента редакцией. Отдельные поздние результаты 2,4x в блоге NVIDIA не прошли проверку MLCommons; не смешивать их с официальными. Дубли: сверены ключевые слова и названия по всем статусам пула, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories main/editorial-intake; прочитаны четыре близких story-файла о Rubin, ARTEX и школьных экзаменах. Конкретный смысловой дубль не установлен; не все архивные полные тексты прочитаны.",
+          "facts": "MLCommons опубликовала MLPerf Training v6.1 16.11.2026. NVIDIA сравнила Vera Rubin NVL72 с оптимизированной GB300 NVL72 при одинаковом числе ускорителей: на DeepSeek-V3 671B (1024 GPU) получено округлённое 2x (4,14 против 8,03 минуты). На остальных шести задачах таблицы производителя 1,4–1,6x. Это результаты closed division.",
+          "sources": [
+            {
+              "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
+              "finding": "Официальная таблица 1, номера результатов, отдельная оговорка о неверифицированных тестах"
+            },
+            {
+              "url": "https://mlcommons.org/2026/11/mlperf-training-v6-1-results/",
+              "finding": "Организатор подтвердил дату 16.11 и участие Rubin"
+            },
+            {
+              "url": "https://results.mlcommons.org/training",
+              "finding": "Официальный каталог результатов; полная сверка отдельных submission ID не выполнена"
+            }
+          ],
+          "checked_at": "2026-12-02T11:02:43+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-02.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "MLPerf 16.11: до 2x на одной задаче, остальные 1,4–1,6x; сохранить для сравнительной статьи об ускорителях.",
+          "sources": [
+            {
+              "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1",
+              "finding": "Официальная таблица 1, номера результатов, отдельная оговорка о неверифицированных тестах"
+            },
+            {
+              "url": "https://mlcommons.org/2026/11/mlperf-training-v6-1-results/",
+              "finding": "Организатор подтвердил дату 16.11 и участие Rubin"
+            },
+            {
+              "url": "https://results.mlcommons.org/training",
+              "finding": "Официальный каталог результатов; полная сверка отдельных submission ID не выполнена"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-d34ce25785fdf87b",
+      "sequence": 265,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не утверждать, что Наделла предсказал неизбежное исчезновение труда или буквальное превращение труда в токены. Это условный сценарий и вопросы об устройстве экономики; дата первичной публикации 17.11 UTC (18.11 в некоторых часовых поясах).",
+          "limitations": "Полная запись конкретного круглого стола не найдена; официальная стенограмма относится к другому выступлению на той же конференции. Нет доказательства наступления AGI. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "correction_required",
+          "facts": "The Verge 17.11 в 23:41 UTC опубликовал репортаж с круглого стола после Microsoft Ignite. Наделла рассуждал условно о превращении человеческого капитала в token capital, роли фирм, риске концентрации экономической власти. Официальная стенограмма отдельного Q&A для инвесторов 17.11 подтверждает обсуждение человеческого и токенного капитала и необходимости сохранять контроль над данными и человеческое участие.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
+              "finding": "Репортаж участника круглого стола, контекст высказывания и дата"
+            },
+            {
+              "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/latest-from-satya",
+              "finding": "Официальная стенограмма отдельного Q&A 17.11; контекст термина token capital"
+            }
+          ],
+          "questions": "Доступна ли полная запись круглого стола?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Условные рассуждения Наделлы о token capital, не прогноз исчезновения человеческого труда. Развести репортаж круглого стола и отдельную официальную стенограмму.",
+          "sources": [
+            {
+              "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
+              "finding": "Репортаж участника круглого стола, контекст высказывания и дата"
+            },
+            {
+              "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/latest-from-satya",
+              "finding": "Официальная стенограмма отдельного Q&A 17.11; контекст термина token capital"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-ab8d6d917647d202",
+      "sequence": 338,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не отдельная новая языковая модель и не замена бухгалтера: отраслевой набор возможностей и плагин. Официальная демонстрация от 18.11; дата публикации самой страницы не установлена.",
+          "limitations": "Доступ зависит от тарифа, разрешений и подключений. Не тестировалось самостоятельно; гарантии точности и полной автоматизации нет. Справка отражает текущую версию, не обязательно состояние на 19.11. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "confirmed",
+          "facts": "Официальная страница ChatGPT for Accounting и Accounting plugin существуют; официальный ролик OpenAI датирован 18.11. Решение помогает обрабатывать счета, сверять записи и составлять отчёты с подключёнными приложениями. Справка описывает проверку человеком и условия установки в Business/Enterprise.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://openai.com/business/solutions/accounting/",
+              "finding": "Официальное описание решения"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=AhmCKHNqhB8",
+              "finding": "Официальный ролик OpenAI 18.11"
+            },
+            {
+              "url": "https://openai.com/business/plugins/accounting/",
+              "finding": "Описание плагина и ограничений доступа"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/20001709-using-chatgpt-for-accounting-work",
+              "finding": "Справка, проверка результатов человеком и условия установки"
+            }
+          ],
+          "questions": "Каков исходный охват при запуске и доступность по тарифам на дату анонса?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "ChatGPT for Accounting и плагин, демонстрация 18.11; не новая модель и не замена бухгалтера. Уточнить тарифы, доступ и контроль человеком.",
+          "sources": [
+            {
+              "url": "https://openai.com/business/solutions/accounting/",
+              "finding": "Официальное описание решения"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=AhmCKHNqhB8",
+              "finding": "Официальный ролик OpenAI 18.11"
+            },
+            {
+              "url": "https://openai.com/business/plugins/accounting/",
+              "finding": "Описание плагина и ограничений доступа"
+            },
+            {
+              "url": "https://help.openai.com/en/articles/20001709-using-chatgpt-for-accounting-work",
+              "finding": "Справка, проверка результатов человеком и условия установки"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-6610da14dd501ccc",
+      "sequence": 379,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании оценки роста атак требуют проверки.",
+      "task": "Найти оригинальный материал WSJ и источники статистики; отделить подтверждённые случаи от оценок.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не представлять сам способ мошенничества как впервые появившийся в ноябре 2026; оценки роста не приводить без проверяемой методики.",
+          "limitations": "Полный материал WSJ не доступен; точная дата, конкретные случаи 2026 и статистика роста из закрытой части не проверены. Сходство с ранее опубликованными материалами не доказывает дубль. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "partly_confirmed",
+          "facts": "WSJ, Angus Loten: доступная часть публикации подтверждает обсуждение использования голосовых и видеодипфейков для имитации руководителей и выманивания средств. Конкретный случай Arup в Гонконге документирован в мае 2024: потери HK$200 млн; это не новый случай ноября 2026.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.wsj.com/pro/cybersecurity/ai-is-sharpening-deepfake-voice-and-video-scams-3e2cb728",
+              "finding": "Доступное вступление, без полной статистики"
+            },
+            {
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe",
+              "finding": "17.05.2024, подтверждение случая Arup"
+            }
+          ],
+          "questions": "Какие новые случаи и цифры содержит полный текст, кто первоисточник статистики?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Новые случаи и статистика из WSJ не подтверждены; документированный случай Arup относится к 2024, нового события не установлено.",
+          "sources": [
+            {
+              "url": "https://www.wsj.com/pro/cybersecurity/ai-is-sharpening-deepfake-voice-and-video-scams-3e2cb728",
+              "finding": "Доступное вступление, без полной статистики"
+            },
+            {
+              "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe",
+              "finding": "17.05.2024, подтверждение случая Arup"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-0b6b96c55f96f5e5",
+      "sequence": 449,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не называть универсальным детектором дипфейков: сервис сверяет происхождение/совпадение с зарегистрированным оригиналом, не истинность содержания или личность говорящего. Не выдавать июльский базовый релиз за ноябрьский запуск.",
+          "limitations": "Nikkei недоступен полностью, точная дата начала эксплуатации X-функции и условия доступа не установлены. Независимых тестов точности нет. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "confirmed",
+          "facts": "Официальный сайт SIGNED SOUND компании Shachihata описывает сбор публикаций в X через API, ИИ-сводку подозрительных постов и сверку роликов с зарегистрированным оригиналом посредством звуковых водяных знаков и отпечатков. Базовый сервис представлен 07.07.2026, C2PA-подпись объявлена 02.09; Nikkei сообщил об X 21.11.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://lp.signed-sound.jp/",
+              "finding": "Официальное описание X API, механизма и явных ограничений"
+            },
+            {
+              "url": "https://prtimes.jp/main/html/rd/p/000000417.000005556.html",
+              "finding": "Датированный релиз Shachihata/Evixar 07.07"
+            },
+            {
+              "url": "https://asia.nikkei.com/business/companies/japan-stamp-maker-stomps-into-ai-realm-by-authenticating-videos-on-x",
+              "finding": "Недоступно полностью"
+            },
+            {
+              "url": "https://biztoc.com/x/099d15609b50012e",
+              "finding": "Индекс материала Nikkei от 21.11"
+            }
+          ],
+          "questions": "Когда именно функция X стала доступна клиентам и на каких условиях?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "SIGNED SOUND проверяет происхождение по зарегистрированному оригиналу, а не истинность содержания; базовый релиз июльский, точная дата X-функции неизвестна. Для обзора борьбы с дипфейками.",
+          "sources": [
+            {
+              "url": "https://lp.signed-sound.jp/",
+              "finding": "Официальное описание X API, механизма и явных ограничений"
+            },
+            {
+              "url": "https://prtimes.jp/main/html/rd/p/000000417.000005556.html",
+              "finding": "Датированный релиз Shachihata/Evixar 07.07"
+            },
+            {
+              "url": "https://asia.nikkei.com/business/companies/japan-stamp-maker-stomps-into-ai-realm-by-authenticating-videos-on-x",
+              "finding": "Недоступно полностью"
+            },
+            {
+              "url": "https://biztoc.com/x/099d15609b50012e",
+              "finding": "Индекс материала Nikkei от 21.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-6ac51d8d94a6c98d",
+      "sequence": 485,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не утверждать конкретную частоту уничтожения серверов или результаты тестов: доступного первичного отчёта нет.",
+          "limitations": "Оригинал HN и сайт проекта недоступны, код, условия среды, перечень моделей и статистика не изучены. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "partly_confirmed",
+          "facts": "Индекс Show HN и зеркало YAVCHN подтверждают публикацию с названием RMRFBench и ссылкой на rmrfbench.com; Build or Skip указывает дату 21.11. Вторичный обзор описывает бенчмарк безопасного удаления файлов в Linux.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50587178",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://rmrfbench.com",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://yavchn.com/story/hn/50587178",
+              "finding": "Зеркало заголовка и ссылки, обсуждение не загрузилось"
+            },
+            {
+              "url": "https://www.buildorskip.com/launch/50587178",
+              "finding": "Поисковая копия индекса указывает 21.11; страница при открытии недоступна"
+            },
+            {
+              "url": "https://rubric.hrih.si/editions/2026-11-22/",
+              "finding": "Вторичное описание цели бенчмарка"
+            }
+          ],
+          "questions": "Где исходный код, методика, набор тестов и результаты?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти исходный код RMRFBench, методику, список моделей и реальные результаты испытаний. Не утверждать частоту удаления серверов без первичного отчёта.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50587178",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://rmrfbench.com",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://yavchn.com/story/hn/50587178",
+              "finding": "Зеркало заголовка и ссылки, обсуждение не загрузилось"
+            },
+            {
+              "url": "https://www.buildorskip.com/launch/50587178",
+              "finding": "Поисковая копия индекса указывает 21.11; страница при открытии недоступна"
+            },
+            {
+              "url": "https://rubric.hrih.si/editions/2026-11-22/",
+              "finding": "Вторичное описание цели бенчмарка"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-80d81a9d6dbf6dc1",
+      "sequence": 495,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Ссылка ведёт на архив TechCrunch; точная публикация не установлена.",
+      "task": "Найти оригинальный материал и конкретное предложение актёрам, дату, участников и статус.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не весь Голливуд и не продажа лица в собственность: конкретный стартап предлагает лицензирование внешности; одна индивидуальная сделка. Размер вознаграждения не раскрыт. Дата 21.11 относится к статье.",
+          "limitations": "Договор не опубликован; информация о его условиях со слов сторон. Сам сериал не просмотрен. Page Six сообщает о человеческом творческом руководстве и сценарии, поэтому не считать производство полностью автономным. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "correction_required",
+          "facts": "TechCrunch 21.11 опубликовал интервью с актёром Аки Авни и представителями Shortical. Авни заключил отдельную лицензионную сделку на использование внешности в сериале Inevitable, премьера состоялась на предыдущей неделе. По словам компании, публичная программа лицензирования на 21.11 ещё не привела к подписанным контрактам.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+              "finding": "Интервью с актёром и компанией, статус программы и отдельной сделки"
+            },
+            {
+              "url": "https://pagesix.com/2026/11/17/hollywood/microdrama-star-acts-across-his-own-ai-double-and-claims-a-listers-will-all-do-the-same/",
+              "finding": "Сообщение от 17.11, слова CEO о человеческой творческой работе"
+            }
+          ],
+          "questions": "Условия лицензии, фактический размер выплат, новые подписанные договоры?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Подготовительный безопасный hold для утверждённой группы с ведущей №767. Одна лицензия внешности Аки Авни для Inevitable; не весь Голливуд и не продажа лица, договор и вознаграждение неизвестны.",
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+              "finding": "Интервью с актёром и компанией, статус программы и отдельной сделки"
+            },
+            {
+              "url": "https://pagesix.com/2026/11/17/hollywood/microdrama-star-acts-across-his-own-ai-double-and-claims-a-listers-will-all-do-the-same/",
+              "finding": "Сообщение от 17.11, слова CEO о человеческой творческой работе"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-9d8ef44660a0fb71",
+      "sequence": 538,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Утверждение автора о подозрении в дистилляции; обстоятельства не подтверждены.",
+      "task": "Найти оригинальное сообщение, документы и возможную позицию Anthropic; отличить подозрение от обвинения.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Формулировать как заявление пользователя о подозрении, не доказанное обвинение или установленная ошибочная блокировка.",
+          "limitations": "Письмо Anthropic, данные использования API, независимая проверка и официальный комментарий по этому случаю не получены. Точная календарная дата поста не сверена по абсолютной метке. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "partly_confirmed",
+          "facts": "Оригинальная ветка Hacker News найдена. Пользователь weli сообщает, что Anthropic заподозрила его компанию в дистилляции через API и дала 24 часа на объяснения; автор отрицает обучение собственных моделей и предполагает, что причиной стали регрессионные тесты.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50630809",
+              "finding": "Оригинальное сообщение и обсуждение; заявление автора, не документы компании"
+            }
+          ],
+          "questions": "Что именно написала Anthropic, чем закончилась проверка, подтверждается ли характер запросов?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальное письмо Anthropic, данные о характере запросов и исход разбирательства. Пока только заявление пользователя о подозрении в дистилляции.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50630809",
+              "finding": "Оригинальное сообщение и обсуждение; заявление автора, не документы компании"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3dac9490ed39f049",
+      "sequence": 549,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Дата исходной работы требует уточнения.",
+      "task": "Найти работу Anorak, проверить дату, условия бенчмарков, ускорение и отсутствие переобучения.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "24.11 — дата публикации Unite.AI, не первой версии исследования. Не обобщать результат на все видеомодели; 2,15 раза — комбинация методов.",
+          "limitations": "Авторские бенчмарки на одной архитектуре; независимое воспроизведение и универсальность не установлены. Небольшие изменения агрегированного качества не гарантируют отсутствие дефектов отдельных роликов. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "confirmed",
+          "facts": "Препринт PCRG arXiv:2611.22717 впервые подан 17.11, последняя версия 26.11. В авторских тестах метод без дополнительного обучения ускорил генерацию с референсами в 1,57 раза на V2V-Bench и 1,49 на VACE-Benchmark поверх уже оптимизированной MiniMax-H3. Комбинация с Veda дала 2,15 раза.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.22717",
+              "finding": "Даты первой и последней версий"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.22717v2",
+              "finding": "Метод без обучения, таблицы испытаний 1,57/1,49"
+            },
+            {
+              "url": "https://www.unite.ai/anorak-speeds-up-reference-guided-ai-video/",
+              "finding": "24.11, условия и ограничения измерений"
+            }
+          ],
+          "questions": "Есть ли независимые тесты на других архитектурах и открытая реализация?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "PCRG: авторские результаты 1,57x и 1,49x на оптимизированной MiniMax-H3; 2,15x только вместе с Veda. Не обобщать на все модели; независимых испытаний нет.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.22717",
+              "finding": "Даты первой и последней версий"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.22717v2",
+              "finding": "Метод без обучения, таблицы испытаний 1,57/1,49"
+            },
+            {
+              "url": "https://www.unite.ai/anorak-speeds-up-reference-guided-ai-video/",
+              "finding": "24.11, условия и ограничения измерений"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-d5f3ce6a4d9a56a9",
+      "sequence": 556,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Применение ИИ предположительное.",
+      "task": "Найти отчёт об инциденте, проверить число серверов и организаций; установить доказательства применения ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не датировать сами взломы 25.11: это дата вторичной публикации. Указывать предполагаемое, а не доказанное применение ИИ.",
+          "limitations": "Не установлены личности, мотивы, конкретные модели ИИ или окончание кампании; прямого доказательства использования ИИ нет. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "confirmed",
+          "facts": "Отчёт GreyNoise о GT13 опубликован 23.11; зафиксированная активность 17.10–02.11. Исследователи сообщают о 24 скомпрометированных серверах управления Check Point у как минимум 22 организаций в 17 странах/территориях. Применение LLM и агентов — предположение исследователей по наблюдаемому поведению.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+              "finding": "Первичный отчёт, числа, период наблюдения и оговорка об ИИ"
+            },
+            {
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
+              "finding": "Публикация 24.11, подтверждает передачу выводов GreyNoise"
+            }
+          ],
+          "questions": "Есть ли дополнительное подтверждение ИИ и сведения о завершении кампании?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Отчёт GreyNoise 23.11: 24 сервера минимум 22 организаций, активность 17.10–02.11. ИИ — предположение исследователей, не доказанный факт.",
+          "sources": [
+            {
+              "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+              "finding": "Первичный отчёт, числа, период наблюдения и оговорка об ИИ"
+            },
+            {
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
+              "finding": "Публикация 24.11, подтверждает передачу выводов GreyNoise"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-8e26e32ba1aa866c",
+      "sequence": 557,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Уточнить: объявлен общий объём программы, а не уже выплаченные гранты; запуск грантов в 2027.",
+          "limitations": "Условия распределения и фактически перечисленные суммы не установлены; пресс-релиз и официальный хаб не подтверждают выплаты. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "confirmed",
+          "facts": "На саммите AMET AI & Wearables в Стамбуле 24–25.11 Meta объявила грант $700 тыс. и запустила AI Impact Hub. Программа грантов намечена на 2027 год, охватывает Египет, Кению, Нигерию, Саудовскую Аравию, ЮАР, Турцию и ОАЭ.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.meta.com/amet/ai-impact",
+              "finding": "Официальный хаб, перенаправление на страницу Meta"
+            },
+            {
+              "url": "https://www.zawya.com/en/press-release/companies-news/two-uae-innovators-win-at-metas-amet-ai-awards-2026-2668438",
+              "finding": "Распространённый пресс-релиз подтверждает сумму, саммит и старт в 2027"
+            },
+            {
+              "url": "https://techafricanews.com/2026/11/25/meta-700000-ai-grant-innovation-africa-middle-east/",
+              "finding": "Датированная публикация, семь стран и будущий старт"
+            }
+          ],
+          "questions": "Когда откроется приём заявок, каковы условия и суммы на участника?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Meta объявила объём программы $700 тыс., не выплаты; гранты в 2027. Вернуться при открытии приёма заявок.",
+          "sources": [
+            {
+              "url": "https://www.meta.com/amet/ai-impact",
+              "finding": "Официальный хаб, перенаправление на страницу Meta"
+            },
+            {
+              "url": "https://www.zawya.com/en/press-release/companies-news/two-uae-innovators-win-at-metas-amet-ai-awards-2026-2668438",
+              "finding": "Распространённый пресс-релиз подтверждает сумму, саммит и старт в 2027"
+            },
+            {
+              "url": "https://techafricanews.com/2026/11/25/meta-700000-ai-grant-innovation-africa-middle-east/",
+              "finding": "Датированная публикация, семь стран и будущий старт"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-de53a06b95fd4b91",
+      "sequence": 579,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описание прямо оговаривает, что причинность не установлена.",
+      "task": "Найти исследование, проверить выборку, дизайн и статистическую связь; не подменять корреляцию причинностью.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Научная статья от 15.10, ноябрьский пресс-релиз не новый результат; полезно в обзоре доказательности медицинских советов.",
+          "result": "World Journal of Pediatrics, DOI 10.1007/s12519-026-01107-5, опубликовано 15.10.2026. Поперечный опрос 2025: 5170 родителей, 8282 ребёнка 1–17 лет. По пресс-релизу скорректированные показатели для паротита 76,6/72,7%, гриппа 56,7/49%, COVID-19 40,6/30,9%, для кори-краснухи ясной связи нет. Самоотчёт, нет данных о содержании или времени консультации, причинность не доказана. PubMed индекс подтверждает наличие ассоциаций, полный DOI недоступен; пресс-релиз AlphaGalileo помечен withdrawn, поэтому перепроверить цифры в оригинале перед публикацией. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42881346/",
+              "finding": "Индекс научной статьи; полный текст не загрузился"
+            },
+            {
+              "url": "https://doi.org/10.1007/s12519-026-01107-5",
+              "finding": "DOI недоступен"
+            },
+            {
+              "url": "https://www.alphagalileo.org/en-gb/Item-Display/ItemId/281153",
+              "finding": "Пресс-релиз с выборкой и цифрами, пометка withdrawn"
+            },
+            {
+              "url": "https://www.24-7pressrelease.com/press-release/540775/generative-ai-health-advice-use-associated-with-higher-uptake-of-selected-childhood-vaccines-in-japan",
+              "finding": "Исходный адрес из пула; ноябрьский пресс-релиз"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Статья 15.10, ноябрьский пресс-релиз отозван; ассоциация, не причинность. Сохранить для медицинского обзора, перепроверить цифры по оригиналу.",
+          "sources": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42881346/",
+              "finding": "Индекс научной статьи; полный текст не загрузился"
+            },
+            {
+              "url": "https://doi.org/10.1007/s12519-026-01107-5",
+              "finding": "DOI недоступен"
+            },
+            {
+              "url": "https://www.alphagalileo.org/en-gb/Item-Display/ItemId/281153",
+              "finding": "Пресс-релиз с выборкой и цифрами, пометка withdrawn"
+            },
+            {
+              "url": "https://www.24-7pressrelease.com/press-release/540775/generative-ai-health-advice-use-associated-with-higher-uptake-of-selected-childhood-vaccines-in-japan",
+              "finding": "Исходный адрес из пула; ноябрьский пресс-релиз"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b582209a734afa3f",
+      "sequence": 594,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Требуется проверить исходную работу, дату и экспериментальное подтверждение.",
+      "task": "Найти работу о B13Se, проверить объём поиска и отделить расчётный кандидат от подтверждённого сверхпроводника.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Научный результат подтверждён июньским препринтом; новый ноябрьский статус журнала пока не подтверждён первоисточником.",
+          "result": "19.06 arXiv:2606.21251, авторы сообщают об ускоренном с помощью DeepH скрининге двух миллионов материалов и расчётном кандидате B13Se с Tc выше 40 K при обычном давлении. Синтез и измеренная сверхпроводимость не установлены. 25.11 Quantum Zeitgeist ссылается на DOI 10.1103/3ks4-64cq, вторичный индекс указывает принятие PRL 24.11; APS и DOI недоступны. Не считать июньский результат новым ноябрьским открытием; вернуться при подтверждении журнальной публикации или использовать как пример вычислительного поиска. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2606.21251",
+              "finding": "Июньский первоисточник и расчётные результаты"
+            },
+            {
+              "url": "https://quantumzeitgeist.com/suzhou-ai-spots-superconductor-screening-two/",
+              "finding": "25.11, ссылка на DOI"
+            },
+            {
+              "url": "https://link.aps.org/doi/10.1103/3ks4-64cq",
+              "finding": "Страница журнала недоступна"
+            },
+            {
+              "url": "https://spezia.ai/fields/science",
+              "finding": "Вторичный индекс: принятие PRL 24.11, не подтверждено напрямую"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Июньский препринт, расчётный кандидат B13Se, не экспериментально подтверждённый сверхпроводник. Вернуться при подтверждении журнального статуса или физических испытаниях.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2606.21251",
+              "finding": "Июньский первоисточник и расчётные результаты"
+            },
+            {
+              "url": "https://quantumzeitgeist.com/suzhou-ai-spots-superconductor-screening-two/",
+              "finding": "25.11, ссылка на DOI"
+            },
+            {
+              "url": "https://link.aps.org/doi/10.1103/3ks4-64cq",
+              "finding": "Страница журнала недоступна"
+            },
+            {
+              "url": "https://spezia.ai/fields/science",
+              "finding": "Вторичный индекс: принятие PRL 24.11, не подтверждено напрямую"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-ed828116a8a94542",
+      "sequence": 613,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании отмечен возможный дубль математических достижений OpenAI.",
+      "task": "Найти научную работу и заявления участников; проверить роль модели и пересечения с архивом.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Препринт и прямое раскрытие вклада модели подтверждены; самостоятельный научный сюжет.",
+          "result": "25.11 Venkatesa Chandrasekaran разместил An algebraic quantization of gravity from the null cone; версия 2 от 30.11. В благодарностях прямо описаны несколько месяцев совместной работы над рядом расчётов и доказательств с GPT-6 Astra, примерно 400 млн токенов, ресурсы предоставила OpenAI. Автор предлагает математическую схему квантования вакуумной гравитации; не объявлять проблему решённой, не выдавать за подтверждённую теорию или полностью автономную работу ИИ. Независимый эксперт в BI отмечает ограниченность результата. Отличается от архивных материалов о математических доказательствах. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34924",
+              "finding": "Оригинал и даты двух версий"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.34924v2",
+              "finding": "Раздел Acknowledgements, роль Astra"
+            },
+            {
+              "url": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
+              "finding": "Реакция стороннего физика"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Препринт 25.11, версия 30.11; автор указывает примерно 400 млн токенов Astra за несколько месяцев. Не решённая проблема квантовой гравитации, не автономная работа ИИ.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34924",
+              "finding": "Оригинал и даты двух версий"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.34924v2",
+              "finding": "Раздел Acknowledgements, роль Astra"
+            },
+            {
+              "url": "https://www.businessinsider.com/stanford-physicist-openai-astra-quantum-gravity-smart-people-say-2026-11",
+              "finding": "Реакция стороннего физика"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-a70c5626e14b4e37",
+      "sequence": 626,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описана отклонённая патентная заявка, действующего продукта нет.",
+      "task": "Найти патент и решение ведомства; проверить даты, статус и не выдавать патент за запуск продукта.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Идентифицирован номер заявки, официальная публикация и решение ведомства не открылись.",
+          "result": "US20260370899A1 Creating a Channel of Video Experiences Tailored to a User, по Patentlyze подана 13.05.2025, опубликована 19.11.2026. Пересказ описывает индивидуальные видео, использование данных зрителя, возможный аватар и вставку рекламы; сообщается о final rejection, но дата решения и официальный документ не получены. Не считать действующим продуктом, выданным патентом или окончательным отказом без возможности обжалования. Вернуться при доступе к USPTO. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260370899",
+              "finding": "Официальный PDF недоступен"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20260370899A1/en",
+              "finding": "Страница патента недоступна"
+            },
+            {
+              "url": "https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/",
+              "finding": "Номер, даты, пересказ и сообщение об отказе"
+            },
+            {
+              "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+              "finding": "Вторичный материал 25.11"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Проверить официальный документ и актуальный статус заявки US20260370899A1 в USPTO, дату решения и возможность обжалования. Не действующий продукт.",
+          "sources": [
+            {
+              "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260370899",
+              "finding": "Официальный PDF недоступен"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20260370899A1/en",
+              "finding": "Страница патента недоступна"
+            },
+            {
+              "url": "https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/",
+              "finding": "Номер, даты, пересказ и сообщение об отказе"
+            },
+            {
+              "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+              "finding": "Вторичный материал 25.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3bf35be479130de8",
+      "sequence": 646,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Сведения со слов автора, требуется независимое подтверждение.",
+      "task": "Найти исходное сообщение и доступные подтверждения платежей, сумму и роль агента.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Первичный рассказ найден, но платёж и автономность заказчика не доказаны.",
+          "result": "На HN dev_chad написал о 2000 переводах по $5; в ответах утверждает, что сделал сайт отеля, называет агента Patch 0.1.7 и говорит, что обработка платежей завершилась. Нет выписки, платёжного провайдера, личности владельца агента или независимой проверки. Объяснение дробления лимитом $5 — гипотеза комментаторов. Сумма $10 тыс. арифметическая, не подтверждённый доход. Кандидат в накопитель о денежных операциях агентов только с явной оговоркой. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50672702",
+              "finding": "Оригинальный пост и ответы автора"
+            },
+            {
+              "url": "https://explainx.ai/blog/dev-chad-skilldb-ai-agent-client-2000-five-dollar-payments-claimed-vs-verified-2026",
+              "finding": "Вторичный разбор заявления"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти подтверждение платежей, платёжного провайдера или заказчика. 2000 переводов по $5 — заявление автора; причина дробления неизвестна. Для возможного накопителя №496.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50672702",
+              "finding": "Оригинальный пост и ответы автора"
+            },
+            {
+              "url": "https://explainx.ai/blog/dev-chad-skilldb-ai-agent-client-2000-five-dollar-payments-claimed-vs-verified-2026",
+              "finding": "Вторичный разбор заявления"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1ad33237563f49f3",
+      "sequence": 648,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется уточнить роль генеративного ИИ.",
+      "task": "Найти официальный анонс Bandai Namco/Mnet, формат шоу, сроки и реальную роль ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Кастинг подтверждён, использование генеративного ИИ не установлено; сохранить для контекстного сопоставления с ИИ-музыкой.",
+          "result": "27.11 Bandai Namco и CJ ENM объявили запуск проекта виртуальных идолов Mnet, международный кастинг и план эфира в 2028. Официальный PDF описывает CG, xR и разработку персонажей, человеческое исполнение подразумевается форматом кастинга; генеративный ИИ не указан. Не называть участников нейросетями. №527 — отдельный кандидат о полностью ИИ-группе, может образовать сравнение при проверке. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.bandainamcoent.co.jp/pdfs/HP_20261127.pdf",
+              "finding": "Официальный двухстраничный анонс 27.11, просмотрены обе страницы"
+            },
+            {
+              "url": "https://www.mnetplus.world/event/ja/virtual-idol-apply",
+              "finding": "Официальная страница кастинга, подробности в доступном представлении не загрузились"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Кастинг Bandai Namco и Mnet, планы на 2028; генеративный ИИ не заявлен. Сохранить как контекст сравнения с №527 после проверки последней.",
+          "sources": [
+            {
+              "url": "https://www.bandainamcoent.co.jp/pdfs/HP_20261127.pdf",
+              "finding": "Официальный двухстраничный анонс 27.11, просмотрены обе страницы"
+            },
+            {
+              "url": "https://www.mnetplus.world/event/ja/virtual-idol-apply",
+              "finding": "Официальная страница кастинга, подробности в доступном представлении не загрузились"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-74e299a515043204",
+      "sequence": 662,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; дата погранична.",
+      "task": "Найти оригинальную демонстрацию, дату, испытания DRS и вклад Claude.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Есть републикация авторской подписи, но оригинальная демонстрация и результаты замеров не проверены.",
+          "result": "26.11 пользователь DemiOxlade описал проверку созданной с Claude системы DRS на картинге SODI. Индекс WhatPeopleMade приводит японскую подпись; при открытии страницы ошибка. Оригинальный пост, фактическая конструкция и количественные замеры не получены. Не утверждать выигрыш скорости или безопасность. Потенциальный кандидат в подборку практических физических экспериментов. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/kart-racer-tests-a-claude-designed-drs-system-839616.html",
+              "finding": "Поисковая копия содержит авторскую подпись; прямое открытие недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальную демонстрацию DRS для картинга, устройство и измеренные результаты; не утверждать выигрыш скорости или безопасность.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/kart-racer-tests-a-claude-designed-drs-system-839616.html",
+              "finding": "Поисковая копия содержит авторскую подпись; прямое открытие недоступно"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-02efb5dc6ada0c2d",
+      "sequence": 663,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Число агентов и иерархия сообщены самим автором.",
+      "task": "Найти оригинальное заявление, демонстрацию и уточнить, что считается агентом и реальной работой.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Подтверждён авторский рассказ, но нет аудита 140 агентов и отдельного нового достижения; полезно для обзора управления агентами.",
+          "result": "27.11 автор описал примерно 140 Grok Bots и прямой контакт примерно с 8; по одному боту на рабочий процесс, иерархические отчёты. Найден и более ранний пересказ статьи автора с датой 09.11, значит не считать доказанным запуск штата 27.11. Оригинальный X недоступен, выдержка и ссылка сохранены в агрегаторе; профили ботов, реальные результаты и независимый аудит не установлены. Не относить выручку AppSumo к работе этих агентов. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://x.com/aymanalabdul/status/2126437065327857783",
+              "finding": "Прямой пост недоступен"
+            },
+            {
+              "url": "https://usage.incidental.site/cases/x-aymanalabdul-2126437065327857783.html",
+              "finding": "Датированная републикация авторской выдержки"
+            },
+            {
+              "url": "https://botinpractice.com/cases/x-aymanalabdul-one-person-company/",
+              "finding": "Более ранний пересказ, указан 09.11"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Авторский рассказ о 140 агентах встречался ещё 09.11; результаты не аудированы. Сохранить для практического обзора организации коллективов агентов.",
+          "sources": [
+            {
+              "url": "https://x.com/aymanalabdul/status/2126437065327857783",
+              "finding": "Прямой пост недоступен"
+            },
+            {
+              "url": "https://usage.incidental.site/cases/x-aymanalabdul-2126437065327857783.html",
+              "finding": "Датированная републикация авторской выдержки"
+            },
+            {
+              "url": "https://botinpractice.com/cases/x-aymanalabdul-one-person-company/",
+              "finding": "Более ранний пересказ, указан 09.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-c494dbaa87d16d59",
+      "sequence": 668,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Первичная работа подтверждена; сильный самостоятельный материал о надёжности контроля.",
+          "result": "Препринт AISI от 25.11.2026; Qwen 3.8 27B в эксперименте, GPT-5.4 с уже выведенным из эксплуатации промптом OpenAI как монитор. При разных методах построения синтетических примеров доля пропущенных успешных атак 0,2–23%. Это один эксперимент с одной парой моделей, не частота реальных инцидентов и не доказательство намеренного саботажа. Сравнить с №731/736/763 как возможный обзор, но не задерживать свежий материал. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34934",
+              "finding": "Датированный препринт 25.11"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+              "finding": "Официальное объяснение методики и границ"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators",
+              "finding": "Официальное описание работы"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Подготовительный hold для утверждённой группы с ведущей №736. AISI: разброс 0,2–23% пропусков успешных атак зависит от методики; не частота реальных инцидентов и не испытание Iris.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.34934",
+              "finding": "Датированный препринт 25.11"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+              "finding": "Официальное объяснение методики и границ"
+            },
+            {
+              "url": "https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators",
+              "finding": "Официальное описание работы"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-0d00942bc20a2bb8",
+      "sequence": 669,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "hot",
+          "reason": "Официальное письмо подтверждено, срок ответа 4 декабря ещё впереди.",
+          "result": "27.11 председатель профильного комитета Палаты общин Liam Byrne попросил Anthropic предоставить полный неотредактированный отчёт METR или исключённые материалы и объяснить изъятия; ответ до 4.12. Отчёт 5.11 касается ускорения ИИ-исследований, не общего теста безопасности. METR 25.11 уточнила, что изъята конфиденциальная информация, потенциально ускоряющая другие разработки, в основном высокого уровня. Не утверждать принудительное раскрытие или уже полученный ответ. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+              "finding": "Официальное письмо от 27.11, проверено визуально"
+            },
+            {
+              "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+              "finding": "Отчёт и уточнение METR 25.11"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "hot",
+          "reason": "Письмо комитета от 27.11 с ответом до 04.12, запрос полной версии METR об ускорении исследований ИИ. Продолжение anthropic-ai-self-improvement-20261130, не принудительное раскрытие и не полученный ответ.",
+          "sources": [
+            {
+              "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+              "finding": "Официальное письмо от 27.11, проверено визуально"
+            },
+            {
+              "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+              "finding": "Отчёт и уточнение METR 25.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-bd5069223ab03377",
+      "sequence": 675,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; статус игр неизвестен.",
+      "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Найден пересказ оригинального сообщения, независимых доказательств происхождения игр нет.",
+          "result": "Подборка воспроизводит японский пост Tiramisu от 26.11: 10 фрагментированных программ с devkit DSi восстановлены с Claude, пять предположительно неизданные японские версии выпущенных в Северной Америке DSiWare; принадлежность Suzaku предположение автора. Оригинальный профиль X недоступен, архив, список игр и независимое подтверждение не найдены. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-restored-10-fragmented-dsi-games-5-unreleased-jap-396009.html",
+              "finding": "Републикация оригинального японского сообщения"
+            },
+            {
+              "url": "https://x.com/Tiramisu090401",
+              "finding": "Профиль недоступен"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Установить происхождение DSi-игр, найти оригинал сообщения, список и доказательства восстановления. Не выдавать предположения автора за подтверждённые результаты.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-restored-10-fragmented-dsi-games-5-unreleased-jap-396009.html",
+              "finding": "Републикация оригинального японского сообщения"
+            },
+            {
+              "url": "https://x.com/Tiramisu090401",
+              "finding": "Профиль недоступен"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-cd4cc2e3ea009477",
+      "sequence": 685,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Статус MCP-коннектора требует проверки.",
+      "task": "Найти исходную демонстрацию, репозиторий или официальную документацию; отличить прототип от доступной интеграции.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "reject",
+          "reason": "Функция реальна, но новостной повод устарел: обычная демонстрация уже объявленного MCP.",
+          "result": "Suno анонсировала MCP beta 28.10, справка 18.11 подтверждает все тарифы включая Free, расход кредитов; подключение к Claude официальное. Подборка 28.11 описывает использование для музыкальных заставок, нового релиза не показывает. Отклонить как отдельную новость, возможность годится для практического материала. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://suno.com/release-notes/suno-mcp-beta?trk=article-ssr-frontend-pulse_little-text-block",
+              "finding": "Официальный анонс 28.10"
+            },
+            {
+              "url": "https://help.suno.com/en/articles/14486145",
+              "finding": "FAQ от 18.11"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-11-28.html",
+              "finding": "Пользовательская демонстрация, вторичная подборка"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Suno MCP beta от 28.10, демонстрация ноября не новый релиз; сохранить для практического обзора MCP, не задерживать №719.",
+          "sources": [
+            {
+              "url": "https://suno.com/release-notes/suno-mcp-beta?trk=article-ssr-frontend-pulse_little-text-block",
+              "finding": "Официальный анонс 28.10"
+            },
+            {
+              "url": "https://help.suno.com/en/articles/14486145",
+              "finding": "FAQ от 18.11"
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-11-28.html",
+              "finding": "Пользовательская демонстрация, вторичная подборка"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "sequence": 698,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "short",
+          "reason": "Прогноз подтверждается несколькими пересказами интервью ТАСС, не продуктовый анонс.",
+          "result": "28.11 Лю Бо, представитель UBTech, по пересказам интервью ТАСС на AI Journey предположил распространение домашних гуманоидов через 10–15 лет и снижение цены примерно до 50–80 тыс. юаней (около $10 тыс.). Исходный BK55 недоступен, оригинальное интервью ТАСС не открыто; доступна цитата в перепечатке и индекс сообщения ТАСС. Не обещание UBTech выпустить робота по этой цене. №696 — отдельный промышленный релиз. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://bk55.ru/news/article/263240",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://modelora.ru/news/lyu-bo-na-ai-journey-chelovekopodobnye-2026-11-28",
+              "finding": "Пересказ интервью и прямая цитата"
+            },
+            {
+              "url": "https://max.datool.ru/channels/nauka_tass/",
+              "finding": "Индекс сообщения ТАСС от 28.11"
+            },
+            {
+              "url": "https://vecherka-spb.ru/2026/11/28/gumanoidi-mogut-stat-chlenami-semi-cherez-1015-let-",
+              "finding": "Перепечатка, тот же источник ТАСС"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Подготовительный hold для утверждённой группы с ведущей №696. Прогноз представителя UBTech через 10–15 лет и около $10 тыс., не обещание готового продукта; оригинал интервью не открыт.",
+          "sources": [
+            {
+              "url": "https://bk55.ru/news/article/263240",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://modelora.ru/news/lyu-bo-na-ai-journey-chelovekopodobnye-2026-11-28",
+              "finding": "Пересказ интервью и прямая цитата"
+            },
+            {
+              "url": "https://max.datool.ru/channels/nauka_tass/",
+              "finding": "Индекс сообщения ТАСС от 28.11"
+            },
+            {
+              "url": "https://vecherka-spb.ru/2026/11/28/gumanoidi-mogut-stat-chlenami-semi-cherez-1015-let-",
+              "finding": "Перепечатка, тот же источник ТАСС"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-4ca26d0f240503ce",
+      "sequence": 701,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется первоисточник.",
+      "task": "Найти официальный анонс Tencent, дату, возможности и доступность Chatterfly.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "short",
+          "reason": "Продукт подтверждён; статус доступности требует точной формулировки.",
+          "result": "30.11 СМИ сообщили о выпуске на macOS, Windows, iOS и Android; официальный сайт описывает преобразование речи в отредактированный текст, контекст и выполнение задач, но сохраняет маркировку ограниченного тестирования. В сентябре уже было закрытое тестирование. Не обещать доступ всем, цену или поддержку русского. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://chatterfly.tencent.com/",
+              "finding": "Официальный продукт и маркировка ограниченного теста"
+            },
+            {
+              "url": "https://www.ithome.com/1/034/342.htm",
+              "finding": "30.11: четыре платформы"
+            },
+            {
+              "url": "https://www.ithome.com/1/004/273.htm",
+              "finding": "18.09: предшествующее тестирование"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Chatterfly существует, сообщения о четырёх платформах 30.11; официальный сайт ограниченного тестирования. Не обещать доступ всем, цену или русский язык.",
+          "sources": [
+            {
+              "url": "https://chatterfly.tencent.com/",
+              "finding": "Официальный продукт и маркировка ограниченного теста"
+            },
+            {
+              "url": "https://www.ithome.com/1/034/342.htm",
+              "finding": "30.11: четыре платформы"
+            },
+            {
+              "url": "https://www.ithome.com/1/004/273.htm",
+              "finding": "18.09: предшествующее тестирование"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-9c951fcac068ad34",
+      "sequence": 723,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Проект в работе, со слов автора.",
+      "task": "Найти оригинальный проект и его статус; проверить демонстрацию переноса и замену сервера.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "defer",
+          "reason": "Автор подтверждает работу над переносом, но демонстрация готовой игры отсутствует.",
+          "result": "В ветке Reddit пользователь Background-Basil-871 описал поэтапную реконструкцию мобильной игры под Windows с Claude и Ghidra, имитацию сервера. Название игры, код и демонстрация результата не представлены; ссылка ведёт на другой его проект. Дата исходного комментария относительно 30.11 не установлена точно. Вернуться при появлении демонстрации. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1y95wv2/weekly_showcase_thread_what_are_you_building_with/",
+              "finding": "Комментарий автора о незавершённом переносе и имитации сервера"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Комментарий разработчика о проекте в работе, нет названия игры, кода и готовой демонстрации. Вернуться при показе результата; кандидат в третий игровой накопитель.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1y95wv2/weekly_showcase_thread_what_are_you_building_with/",
+              "finding": "Комментарий автора о незавершённом переносе и имитации сервера"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b01ef78729701a43",
+      "sequence": 756,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Экспериментальная архитектура wtable-lm; готовые веса не представлены, заявленная замена весов требует проверки.",
+      "task": "Проверить архитектуру проекта, результаты испытаний, готовые веса, обоснованность замены значительной части весов таблицами и реальный вклад Gemini. Рассмотреть связь с №410.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "full",
+          "reason": "Есть датированный препринт и открытый код, исходный тезис требует исправления.",
+          "result": "30.11 опубликован нерецензированный препринт Youngseong Kim. Компилятор, спроектированный LLM (Gemini 4 Neon по описаниям проекта), строит таблицы статистики корпуса 31.8B токенов, 7.96 GiB, более 97% хранимых байтов; отдельно обучается новый трансформер 103M параметров на 10B токенов. Не замена весов существующей модели. В сравнении автора PPL 16.43 против 17.88 на BPE, средняя точность +1.24 п.п. Код и результаты есть, готовые веса не найдены, независимое воспроизведение не установлено. №410 — другой эксперимент, тематическая связь, не дубль. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.preprints.org/manuscript/202611.3172",
+              "finding": "Препринт 30.11, архитектура и результаты"
+            },
+            {
+              "url": "https://github.com/Kim-Ai-gpu/wtable-lm",
+              "finding": "Код, таблицы результатов и состав модели"
+            },
+            {
+              "url": "https://nowucca.com/research/weights-as-code/",
+              "finding": "Вторичное описание проекта называет Gemini 4 Neon"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Подготовительный hold для утверждённой группы с №410, ведущая №756. Новый трансформер 103M и таблицы около 8 ГБ, не замена весов существующей модели. Препринт, код, авторские результаты; готовые веса и независимое воспроизведение не установлены.",
+          "sources": [
+            {
+              "url": "https://www.preprints.org/manuscript/202611.3172",
+              "finding": "Препринт 30.11, архитектура и результаты"
+            },
+            {
+              "url": "https://github.com/Kim-Ai-gpu/wtable-lm",
+              "finding": "Код, таблицы результатов и состав модели"
+            },
+            {
+              "url": "https://nowucca.com/research/weights-as-code/",
+              "finding": "Вторичное описание проекта называет Gemini 4 Neon"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b9b7bee890a15259",
+      "sequence": 764,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Оригинальное сообщение Hacker News недоступно; намеренный саботаж не доказан.",
+      "task": "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Исходный пост недоступен, доказательств намеренного саботажа нет.",
+          "result": "HN и альтернативный API не открылись; поиск по ID и обстоятельствам не нашёл совпадающей публикации, истории проекта, логов или реакции OpenAI. Утверждение остаётся неподтверждённым. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50722618",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://hn.algolia.com/api/v1/items/50722618",
+              "finding": "Недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальное сообщение HN, технические логи, историю проекта и возможный комментарий OpenAI. Намеренный саботаж не доказан.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50722618",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://hn.algolia.com/api/v1/items/50722618",
+              "finding": "Недоступно"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    }
+  ]
+}

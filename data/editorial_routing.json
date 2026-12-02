@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-02",
-  "source": "data/editorial_triage/requests/20261202-triage-665-676-678.json",
+  "source": "data/editorial_triage/requests/20261202-second-triage-verification.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
   "items": [
@@ -92,10 +92,10 @@
       "decision": "short"
     },
     {
-      "sequence": 87,
       "pool_id": "n-6c125407b75651f5",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 87,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 88,
@@ -154,10 +154,10 @@
       "decision": "short"
     },
     {
-      "sequence": 102,
       "pool_id": "n-09d7bbde32dccb5e",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 102,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 103,
@@ -202,10 +202,10 @@
       "decision": "short"
     },
     {
-      "sequence": 117,
       "pool_id": "n-70e2db13922263ef",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 117,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 120,
@@ -220,16 +220,16 @@
       "decision": "defer"
     },
     {
-      "sequence": 126,
       "pool_id": "n-dc0eca653e182ace",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 126,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
-      "sequence": 127,
       "pool_id": "n-c40b1f8c279a4e20",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 127,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 131,
@@ -308,10 +308,10 @@
       "decision": "defer"
     },
     {
-      "sequence": 160,
       "pool_id": "n-32b37ac6f0f1162d",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 160,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 161,
@@ -334,10 +334,10 @@
       "group_primary": 165
     },
     {
-      "sequence": 166,
       "pool_id": "n-201bb67fb5c534e7",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 166,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 169,
@@ -378,10 +378,10 @@
       "decision": "defer"
     },
     {
-      "sequence": 176,
       "pool_id": "n-d70326574af2f61d",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 176,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 177,
@@ -396,10 +396,10 @@
       "decision": "short"
     },
     {
-      "sequence": 179,
       "pool_id": "n-f82f1ee6a6370b15",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 179,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 180,
@@ -454,10 +454,10 @@
       "group_primary": 165
     },
     {
-      "sequence": 189,
       "pool_id": "n-b3dc26ac1c991fb8",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 189,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 191,
@@ -502,10 +502,10 @@
       "decision": "short"
     },
     {
-      "sequence": 200,
       "pool_id": "n-58fac6f176a3c475",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 200,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 201,
@@ -736,10 +736,10 @@
       "decision": "short"
     },
     {
-      "sequence": 248,
       "pool_id": "n-c1684ee960f7e3e3",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 248,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 249,
@@ -826,10 +826,10 @@
       "decision": "full"
     },
     {
-      "sequence": 265,
       "pool_id": "n-d34ce25785fdf87b",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 265,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 266,
@@ -1286,10 +1286,10 @@
       "group_primary": 337
     },
     {
-      "sequence": 338,
       "pool_id": "n-ab8d6d917647d202",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 338,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 339,
@@ -1540,10 +1540,10 @@
       "decision": "short"
     },
     {
-      "sequence": 379,
       "pool_id": "n-6610da14dd501ccc",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 379,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 380,
@@ -1966,10 +1966,10 @@
       "decision": "short"
     },
     {
-      "sequence": 449,
       "pool_id": "n-0b6b96c55f96f5e5",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 449,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 450,
@@ -2254,10 +2254,10 @@
       "decision": "short"
     },
     {
-      "sequence": 495,
       "pool_id": "n-80d81a9d6dbf6dc1",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 495,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 496,
@@ -2576,10 +2576,10 @@
       "decision": "full"
     },
     {
-      "sequence": 549,
       "pool_id": "n-3dac9490ed39f049",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 549,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 550,
@@ -2620,16 +2620,16 @@
       "decision": "defer"
     },
     {
-      "sequence": 556,
       "pool_id": "n-d5f3ce6a4d9a56a9",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 556,
+      "decision": "full",
+      "lane": "long"
     },
     {
-      "sequence": 557,
       "pool_id": "n-8e26e32ba1aa866c",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 557,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 558,
@@ -2760,10 +2760,10 @@
       "decision": "short"
     },
     {
-      "sequence": 579,
       "pool_id": "n-de53a06b95fd4b91",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 579,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 580,
@@ -2846,10 +2846,10 @@
       "decision": "hot"
     },
     {
-      "sequence": 594,
       "pool_id": "n-b582209a734afa3f",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 594,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 595,
@@ -2968,10 +2968,10 @@
       "group_primary": 612
     },
     {
-      "sequence": 613,
       "pool_id": "n-ed828116a8a94542",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 613,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 614,
@@ -3192,10 +3192,10 @@
       "decision": "full"
     },
     {
-      "sequence": 648,
       "pool_id": "n-1ad33237563f49f3",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 648,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 649,
@@ -3292,10 +3292,10 @@
       "decision": "manual"
     },
     {
-      "sequence": 663,
       "pool_id": "n-02efb5dc6ada0c2d",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 663,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 664,
@@ -3324,16 +3324,16 @@
       "decision": "hot"
     },
     {
-      "sequence": 668,
       "pool_id": "n-c494dbaa87d16d59",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 668,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
-      "sequence": 669,
       "pool_id": "n-0d00942bc20a2bb8",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 669,
+      "decision": "hot",
+      "lane": "long"
     },
     {
       "sequence": 670,
@@ -3442,10 +3442,10 @@
       "group_primary": 680
     },
     {
-      "sequence": 685,
       "pool_id": "n-cd4cc2e3ea009477",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 685,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 686,
@@ -3524,10 +3524,10 @@
       "decision": "short"
     },
     {
-      "sequence": 698,
       "pool_id": "n-2e1ee355f78bfdf3",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 698,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 699,
@@ -3542,10 +3542,10 @@
       "decision": "hot"
     },
     {
-      "sequence": 701,
       "pool_id": "n-4ca26d0f240503ce",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 701,
+      "decision": "short",
+      "lane": "short"
     },
     {
       "sequence": 702,
@@ -3676,10 +3676,10 @@
       "decision": "full"
     },
     {
-      "sequence": 723,
       "pool_id": "n-9c951fcac068ad34",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 723,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 724,
@@ -3890,10 +3890,10 @@
       "decision": "hot"
     },
     {
-      "sequence": 756,
       "pool_id": "n-b01ef78729701a43",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 756,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 757,
