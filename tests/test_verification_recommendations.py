@@ -35,8 +35,20 @@ class RecommendationTests(unittest.TestCase):
                 "archive_context":[]}
     def submit(self,recs,name="verifier-recommendations-test.json"):
         req={"schema_version":1,"action":q.ACTION,"worker":v.WORKER,"recommendations":recs}
+        # Generate a historical receipt using the old pure implementation;
+        # production consume must preserve already-issued receipts, not create new ones.
         self.write(t.REQUESTS/name,req)
-        return t.consume(self.root)[name]
+        path=self.root/t.REQUESTS/name
+        try:
+            summary=q.prepare(req,self.pool,self.routes,json.loads((self.root/c.PATH).read_text()),self.ledger,
+                              root=self.root,protected=set(),source=str(t.REQUESTS/name))
+            receipt={"status":"applied",**summary}
+        except (ValueError,TypeError,KeyError) as exc:
+            receipt={"status":"rejected","error":str(exc)}
+        receipt.update(schema_version=1,request=name,request_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+        self.write(t.RECEIPTS/name,receipt)
+        self.assertEqual(t.consume(self.root),{})
+        return receipt
     def unchanged_files(self):
         return {str(p):(self.root/p).read_bytes() for p in (t.POOL,t.ROUTES,v.PATH,c.PATH)}
     def test_receipt_is_only_change_and_replay(self):
@@ -89,3 +101,13 @@ class RecommendationTests(unittest.TestCase):
         self.assertEqual(r["status"],"applied",r)
         self.assertEqual(r["recommendations"][0]["group_state"],"collecting")
         self.assertEqual(self.unchanged_files(),before)
+
+    def test_new_recommendation_request_rejected(self):
+        name="verifier-recommendations-retired.json"
+        self.write(t.REQUESTS/name,{"schema_version":1,"action":q.ACTION,"worker":v.WORKER,
+                                  "recommendations":[self.recommendation()]})
+        before=self.unchanged_files()
+        result=t.consume(self.root)[name]
+        self.assertEqual(result["status"],"rejected")
+        self.assertEqual(self.unchanged_files(),before)
+        self.assertEqual(t.consume(self.root),{})
