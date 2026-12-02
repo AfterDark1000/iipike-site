@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 2 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 325
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 326
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **02.12.2026 07:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **02.12.2026 08:15 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meshy-agent-desktop-3d-printing-20261130.json) | 🟢 Готова к выпуску | **Не ранее 02.12.2026 08:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meshy-agent-desktop-3d-printing-20261130.webp) |
-| **2** | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/richmond-datareel-ai-film-analysis-20261120.json) | 🟢 Готова к выпуску | **Не ранее 02.12.2026 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
+| **1** | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/richmond-datareel-ai-film-analysis-20261120.json) | ⏳ Ждёт часовой интервал | **Не ранее 02.12.2026 09:22 (Усть-Катав)**; пауза до 02.12.2026 09:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,6 +33,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?](https://iipike.ru/articles/meshy-agent-desktop-3d-printing-20261130/) | 02.12.2026 08:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meshy-agent-desktop-3d-printing-20261130.webp) |
 | [Что не так с успехом Anthropic и почему он беспокоит одного из главных сторонников открытого ИИ?](https://iipike.ru/articles/hugging-face-wolf-anthropic-concentration-20261119/) | 02.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/hugging-face-wolf-anthropic-concentration-20261119.webp) |
 | [Что получится, если поручить искусственному интеллекту разработку процессора с нуля?](https://iipike.ru/articles/architect-labs-frostbite-ai-cpu-20261118/) | 02.12.2026 00:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/architect-labs-frostbite-ai-cpu-20261118.webp) |
 | [ИИ будет круглосуточно наблюдать за пациентами реанимации. Зачем врачам такой помощник?](https://iipike.ru/articles/stanford-tracer-icu-delirium-20261120/) | 01.12.2026 23:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/stanford-tracer-icu-delirium-20261120.webp) |
