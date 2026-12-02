@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261202-verifier-chat-second-claim-01.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    668,
+    665,
+    663,
+    662,
+    648,
+    646,
+    626,
+    613,
+    594,
+    579
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-c494dbaa87d16d59",
+      "sequence": 668,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-475b3d0c2acb66bc",
+      "sequence": 665,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Стоимость и процесс сообщены автором; дата вне первоначального окна.",
+      "task": "Найти оригинал и готовый фильм, проверить дату, стоимость, подписки и вклад ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-02efb5dc6ada0c2d",
+      "sequence": 663,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Число агентов и иерархия сообщены самим автором.",
+      "task": "Найти оригинальное заявление, демонстрацию и уточнить, что считается агентом и реальной работой.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-74e299a515043204",
+      "sequence": 662,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; дата погранична.",
+      "task": "Найти оригинальную демонстрацию, дату, испытания DRS и вклад Claude.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1ad33237563f49f3",
+      "sequence": 648,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании требуется уточнить роль генеративного ИИ.",
+      "task": "Найти официальный анонс Bandai Namco/Mnet, формат шоу, сроки и реальную роль ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-3bf35be479130de8",
+      "sequence": 646,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Сведения со слов автора, требуется независимое подтверждение.",
+      "task": "Найти исходное сообщение и доступные подтверждения платежей, сумму и роль агента.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-a70c5626e14b4e37",
+      "sequence": 626,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описана отклонённая патентная заявка, действующего продукта нет.",
+      "task": "Найти патент и решение ведомства; проверить даты, статус и не выдавать патент за запуск продукта.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-ed828116a8a94542",
+      "sequence": 613,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "В описании отмечен возможный дубль математических достижений OpenAI.",
+      "task": "Найти научную работу и заявления участников; проверить роль модели и пересечения с архивом.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b582209a734afa3f",
+      "sequence": 594,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Требуется проверить исходную работу, дату и экспериментальное подтверждение.",
+      "task": "Найти работу о B13Se, проверить объём поиска и отделить расчётный кандидат от подтверждённого сверхпроводника.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-de53a06b95fd4b91",
+      "sequence": 579,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описание прямо оговаривает, что причинность не установлена.",
+      "task": "Найти исследование, проверить выборку, дизайн и статистическую связь; не подменять корреляцию причинностью.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261202-verifier-chat-second-claim-01.json",
+        "claimed_at": "2026-12-02T09:42:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
