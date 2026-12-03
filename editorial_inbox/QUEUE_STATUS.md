@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 12 · **Готовы:** 0 · **Ждут интервал:** 12 · **Срочная очередь:** 10 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 332
+**В очереди:** 13 · **Готовы:** 0 · **Ждут интервал:** 13 · **Срочная очередь:** 10 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 332
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -24,6 +24,7 @@
 | **10** | [⚡ Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-indie-visual-cinema-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 23:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-indie-visual-cinema-20261127.webp) |
 | **11** | [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatarunga-ai-chess-engine-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 00:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/chatarunga-ai-chess-engine-20261127.webp) |
 | **12** | [Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/south-korea-tax-exam-ai-cheating-20261203.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 07:07 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/south-korea-tax-exam-ai-cheating-20261203.webp) |
+| **13** | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 08:07 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-employee-ai-token-spend-20261119.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -39,7 +40,6 @@
 | [Claude перебрался на наручные часы и готов разговаривать даже без смартфона](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-apple-watch-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 11:31 · Срочно | Нет |
 | [Google добавит кнопку «не учиться» на ваших поисковых запросах, но есть подвох](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-search-ai-training-controls-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 11:50 · Срочно | Нет |
 | [Немое кино зазвучит. В CapCut пришла нейросеть для озвучки целых сцен](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/bytedance-seed-audio-1-5-capcut-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 12:21 · Срочно | Нет |
-| [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:59 | Нет |
 | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 11:56 | Нет |
 | [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 13:52 | Нет |
 
