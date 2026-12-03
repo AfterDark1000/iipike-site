@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261203-next-5-d31f.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-ab8d6d917647d202",
+      "pool_sequence": 338,
+      "title": "OpenAI представила ChatGPT для бухгалтеров",
+      "source_url": "https://openai.com/business/solutions/accounting",
+      "claimed_at": "2026-12-03T10:01:21+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5e2ed9175eef8752",
+      "pool_sequence": 405,
+      "title": "Клонирование голоса заработало прямо в браузере — без отправки записи на сервер",
+      "source_url": "https://huggingface.co/software-mansion/Reverb-TTS",
+      "claimed_at": "2026-12-03T10:01:21+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4ca26d0f240503ce",
+      "pool_sequence": 701,
+      "title": "Tencent представила голосового помощника Chatterfly",
+      "source_url": "https://aifeed.cc/edition?day=2026-11-29",
+      "claimed_at": "2026-12-03T10:01:21+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-079eb55ba17dd3b6",
+      "pool_sequence": 719,
+      "title": "76 генеративных нейросетей подключили к ChatGPT, Claude и Gemini через MCP",
+      "source_url": "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+      "claimed_at": "2026-12-03T10:01:21+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-b074ce64c7f19bb4",
+      "pool_sequence": 759,
+      "title": "Уральским школьникам и студентам предложили заработать на создании ИИ-агентов",
+      "source_url": "https://ku66.ru/news/v_ekaterinburge_shkolnikam_i_studentam_predlozhili_sozdat_ii_pomoshchnikov_luchshie_komandy_poluchat_po_100_tysyach_rublej",
+      "claimed_at": "2026-12-03T10:01:21+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
