@@ -1209,6 +1209,19 @@
           "source_url": "https://elevenlabs.io/blog/announcing-partnership-with-sir-michael-caine-to-newly-launched-iconic-marketplace"
         }
       ]
+    },
+    {
+      "key": "apple-watch",
+      "name": "Apple Watch",
+      "company": "apple",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "claude-apple-watch-20261201",
+          "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        }
+      ]
     }
   ]
 }
