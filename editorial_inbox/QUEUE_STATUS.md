@@ -2,20 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 329
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 3 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 16 · **Заблокированы:** 0 · **Опубликованы через site-first:** 330
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **03.12.2026 10:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **03.12.2026 11:15 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [⚡ В России хотят установить пределы самостоятельности ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-ai-agent-regulation-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 11:07 (Усть-Катав)**; пауза до 03.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/russia-ai-agent-regulation-20261126.webp) |
-| **2** | [⚡ Нейросети уже распоряжаются деньгами. Что может пойти не так?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-financial-ai-agents-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 12:07 (Усть-Катав)**; пауза до 03.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/uk-financial-ai-agents-20261126.webp) |
-| **3** | [⚡ Как доказать, что нейросеть действительно российская? Скоро это будут проверять](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-sovereign-ai-models-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 13:07 (Усть-Катав)**; пауза до 03.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/russia-sovereign-ai-models-20261127.webp) |
-| **4** | [⚡ Claude обвинили в саботаже. Способна ли нейросеть на такое?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-research-sabotage-claims-20261128.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 14:07 (Усть-Катав)**; пауза до 03.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-research-sabotage-claims-20261128.webp) |
+| **1** | [⚡ Нейросети уже распоряжаются деньгами. Что может пойти не так?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-financial-ai-agents-20261126.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 12:22 (Усть-Катав)**; пауза до 03.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/uk-financial-ai-agents-20261126.webp) |
+| **2** | [⚡ Как доказать, что нейросеть действительно российская? Скоро это будут проверять](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-sovereign-ai-models-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 13:22 (Усть-Катав)**; пауза до 03.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/russia-sovereign-ai-models-20261127.webp) |
+| **3** | [⚡ Claude обвинили в саботаже. Способна ли нейросеть на такое?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-research-sabotage-claims-20261128.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 14:22 (Усть-Катав)**; пауза до 03.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-research-sabotage-claims-20261128.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -35,6 +34,7 @@
 | [Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-quick-office-ai-agents-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:00 · Срочно | Нет |
 | [Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-metr-report-uk-parliament-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:41 · Срочно | Нет |
 | [Бельгийцы создали чат-бота, который отвечает на вопросы, не расшифровывая их](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/belfort-bel-0-encrypted-ai-inference-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:52 · Срочно | Нет |
+| [ChatGPT обзавёлся личным помощником за $20 в месяц, но сколько работы ему можно поручить?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-dots-plus-global-rollout-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 11:04 · Срочно | Нет |
 | [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatarunga-ai-chess-engine-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 08:49 | Нет |
 | [Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/south-korea-tax-exam-ai-cheating-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:35 | Нет |
 | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:59 | Нет |
@@ -43,6 +43,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [В России хотят установить пределы самостоятельности ИИ](https://iipike.ru/articles/russia-ai-agent-regulation-20261126/) | 03.12.2026 11:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/russia-ai-agent-regulation-20261126.webp) |
 | [936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы](https://iipike.ru/articles/ai-scientist-society-agent-swarms-20261121/) | 03.12.2026 10:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-scientist-society-agent-swarms-20261121.webp) |
 | [ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?](https://iipike.ru/articles/ai-drug-design-oridtp-20261125/) | 02.12.2026 17:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-drug-design-oridtp-20261125.webp) |
 | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://iipike.ru/articles/richmond-datareel-ai-film-analysis-20261120/) | 02.12.2026 09:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
