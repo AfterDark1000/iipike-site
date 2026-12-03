@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 14 · **Заблокированы:** 0 · **Опубликованы через site-first:** 328
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 328
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -16,22 +16,25 @@
 
 ## Требуют внимания — не участвуют в выборе
 
-| Материал | Состояние | Причина | Обложка |
-|---|---|---|---|
-| [Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-employment-hiring-sap-anthropic-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-everyday-task-limits-hfe-shellbench-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Появилась игра, в которой нейросеть командует человеком и оценивает его работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-unusual-projects-worker755-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-indie-visual-cinema-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-scientist-society-agent-swarms-20261121.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-ai-self-improvement-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Китай предложил учёным обучать нейросети прямо в космосе](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-chenguang-orbital-ai-platform-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-post-quantum-cryptography-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Claude обвинили в саботаже. Способна ли нейросеть на такое?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-research-sabotage-claims-20261128.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/equity-ai-digital-replica-rights-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Учёные выяснили, почему высокие баллы нейросетей в медицинских тестах могут вводить в заблуждение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/medical-ai-test-reliability-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [В России хотят установить пределы самостоятельности ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-ai-agent-regulation-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Как доказать, что нейросеть действительно российская? Скоро это будут проверять](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-sovereign-ai-models-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
-| [Нейросети уже распоряжаются деньгами. Что может пойти не так?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-financial-ai-agents-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | Нет |
+Обложки: сверху вниз, сначала срочные, затем по первому поступлению текста. Это порядок подготовки, не прогноз публикации.
+
+| Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
+|---|---|---|---|---|
+| [936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-scientist-society-agent-swarms-20261121.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:04 · Срочно | Нет |
+| [В России хотят установить пределы самостоятельности ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-ai-agent-regulation-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:30 · Срочно | Нет |
+| [Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-ai-self-improvement-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:49 · Срочно | Нет |
+| [Нейросети уже распоряжаются деньгами. Что может пойти не так?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-financial-ai-agents-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 11:26 · Срочно | Нет |
+| [Как доказать, что нейросеть действительно российская? Скоро это будут проверять](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-sovereign-ai-models-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 12:05 · Срочно | Нет |
+| [Claude обвинили в саботаже. Способна ли нейросеть на такое?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-research-sabotage-claims-20261128.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 12:22 · Срочно | Нет |
+| [Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-post-quantum-cryptography-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 15:48 · Срочно | Нет |
+| [Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-employment-hiring-sap-anthropic-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 16:16 · Срочно | Нет |
+| [Учёные выяснили, почему высокие баллы нейросетей в медицинских тестах могут вводить в заблуждение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/medical-ai-test-reliability-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 21:59 · Срочно | Нет |
+| [Появилась игра, в которой нейросеть командует человеком и оценивает его работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-unusual-projects-worker755-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 10:13 · Срочно | Нет |
+| [Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-everyday-task-limits-hfe-shellbench-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 11:39 · Срочно | Нет |
+| [Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-indie-visual-cinema-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 14:53 · Срочно | Нет |
+| [Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/equity-ai-digital-replica-rights-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 16:04 · Срочно | Нет |
+| [Китай предложил учёным обучать нейросети прямо в космосе](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-chenguang-orbital-ai-platform-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 16:45 · Срочно | Нет |
+| [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatarunga-ai-chess-engine-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 08:49 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
