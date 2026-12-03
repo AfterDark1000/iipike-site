@@ -13,7 +13,7 @@ function imageURL(name){
 }
 function clearUpload(){for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value=""}
 function pruneUploads(){uploads=uploads.filter(u=>{if(imageLines(left.value).some(l=>l.endsWith("](illustrations/"+state.id+"/"+u.name+")")))return true;URL.revokeObjectURL(u.url);return false})}
-function imageLines(text){return text.split("\n").map(x=>x.trim()).filter(x=>/^!\[[^\]]+\]\(illustrations\//.test(x))}
+function imageLines(text){return text.split("\n").map(x=>x.trim()).filter(x=>/^!\[[^\]]*\]\(illustrations\//.test(x))}
 function node(tag,value){const e=document.createElement(tag);if(value!==undefined)e.textContent=value;return e}
 function status(value,error=false){$("status").textContent=value;$("status").classList.toggle("error",error)}
 function setDirty(){dirty=!!state&&$("body").value!==state.markdown;controls()}
@@ -134,7 +134,7 @@ function render(){
   for(let i=0;i<lines.length;i++){
    const l=lines[i].trim(),offset=offsets[i];
    if(!l){flush();continue}
-   const image=/^!\[([^\]]+)\]\(illustrations\/([a-z0-9-]+)\/([a-z0-9][a-z0-9_-]*\.(?:png|webp|jpg|jpeg))\)$/.exec(l);
+   const image=/^!\[([^\]]*)\]\(illustrations\/([a-z0-9-]+)\/([a-z0-9][a-z0-9_-]*\.(?:png|webp|jpg|jpeg))\)$/.exec(l);
    if(image&&image[2]===state.id){flush();const img=node("img");img.src=imageURL(image[3]);img.alt=image[1];img.loading="eager";img.addEventListener("load",refreshMapping);append(img,offset);continue}
    if(/^#{2,3} /.test(l)){flush();const h=node(l.startsWith("### ")?"h3":"h2");inline(h,l.replace(/^#{2,3} /,""));append(h,offset);continue}
    if(/^> /.test(l)){flush();const q=node("blockquote");let content=l.slice(2);while(i+1<lines.length&&/^> /.test(lines[i+1].trim()))content+=" "+lines[++i].trim().slice(2);inline(q,content);append(q,offset);continue}
@@ -237,10 +237,10 @@ $("imageFile").addEventListener("change",async()=>{
  busy=true;controls();const rev=version,story=state.id,queued=state.target==="inbox",batch=[];
  try{
   for(const file of files){
-   const caption=prompt("Подпись / описание: "+file.name,"Дополнительная иллюстрация");
+   const caption=prompt("Подпись (необязательно): "+file.name,"");
    if(caption===null)continue;
    const alt=caption.trim();
-   if(!alt||alt.length>240||/[\[\]\r\n]/.test(alt))throw Error("Нужна подпись до 240 символов без квадратных скобок.");
+   if(alt.length>240||/[\[\]\r\n]/.test(alt))throw Error("Подпись — не более 240 символов без квадратных скобок.");
    batch.push(await prepareImage(file,alt,queued,story));
    if(rev!==version||!state)throw Error("Редактор был закрыт.");
   }
