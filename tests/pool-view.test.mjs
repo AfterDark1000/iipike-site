@@ -43,7 +43,7 @@ test("combines approved routing without modifying source data", () => {
 test("separates active, completed, and sorter lanes", () => {
   const rows = buildRows(sample, routes), n = counts(rows);
   assert.deepEqual(n,{all:8,queued:5,in_review:1,approved:1,rejected:1,
-    active:6,hot:2,full:1,short:2,hold:1});
+    active:6,bomb:0,hot:2,review:0,full:1,short:2,hold:1});
   assert.deepEqual(ids(selectRows(rows,{view:"active"})),[2,58,1,3,5,4]);
   assert.deepEqual(ids(selectRows(rows,{view:"hot"})),[2,58]);
   assert.deepEqual(ids(selectRows(rows,{view:"short"})),[3,5]);
@@ -81,4 +81,17 @@ test("promoted linked primary stays linked and appears in hot filter", () => {
   assert.equal(rows[0].group_primary,1);
   assert.deepEqual(ids(selectRows(rows,{view:"hot"})),[1,2,58]);
   assert.equal(counts(rows).hot,3);
+});
+
+
+test("bombs and ready reviews are separate, priority order is preserved", () => {
+  const routing = {...routes,items:routes.items.map(x=>x.sequence===1?{...x,decision:"linked_primary",group:"review_a",group_primary:1}:x.sequence===58?{...x,decision:"bomb"}:x)};
+  const rows = buildRows(sample,routing);
+  assert.deepEqual(ids(selectRows(rows,{view:"active"})),[58,2,1,3,5,4]);
+  assert.deepEqual(ids(selectRows(rows,{view:"bomb"})),[58]);
+  assert.deepEqual(ids(selectRows(rows,{view:"review"})),[1]);
+  assert.equal(counts(rows).bomb,1);
+  const promoted=buildRows({...sample,items:sample.items.map(x=>x.sequence===1?{...x,priority:"bomb"}:x)},routing);
+  assert.deepEqual(ids(selectRows(promoted,{view:"bomb"})),[1,58]);
+  assert.equal(promoted[0].decision,"linked_primary");
 });

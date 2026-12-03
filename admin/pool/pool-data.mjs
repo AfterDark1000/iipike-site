@@ -1,7 +1,7 @@
 // Read-only view-model for the public HPII raw news pool.
 // It never writes back to the editorial pool or routing files.
 const statuses = new Set(["queued", "in_review", "approved", "rejected"]);
-const laneWeights = {hot: 0, full: 1, short: 2, hold: 3, other: 4};
+const laneWeights = {bomb: 0, hot: 1, review: 2, full: 3, short: 4, hold: 5, other: 6};
 const activeStatuses = new Set(["queued", "in_review"]);
 
 export const STATUS_LABELS = Object.freeze({
@@ -9,7 +9,7 @@ export const STATUS_LABELS = Object.freeze({
   approved: "Согласована", rejected: "Закрыта"
 });
 export const DECISION_LABELS = Object.freeze({
-  hot: "Горячая", full: "Полная статья", short: "Короткая",
+  bomb: "Бомбическая", hot: "Горячая", full: "Полная статья", short: "Короткая",
   linked_primary: "Серия · основная", linked_secondary: "Серия · связанная",
   defer: "Отложена", manual: "Ручной разбор",
   reject_after_verification: "Закрыть после проверки"
@@ -45,7 +45,9 @@ export function buildRows(pool, routing) {
     }
     const lane = route?.lane || "other";
     const decision = route?.decision || "";
-    const category = decision === "hot" || (decision === "linked_primary" && lane === "long" && item.priority === "high") ? "hot" :
+    const category = (decision === "bomb" || (item.priority === "bomb" && (lane === "long" || lane === "other"))) ? "bomb" :
+      decision === "hot" || (decision === "linked_primary" && lane === "long" && item.priority === "high") ? "hot" :
+      decision === "linked_primary" && lane === "long" ? "review" :
       lane === "long" ? "full" :
       lane === "short" ? "short" :
       lane === "hold" ? "hold" : "other";
@@ -65,7 +67,7 @@ export function buildRows(pool, routing) {
 
 export function counts(rows) {
   const n = {all: rows.length, queued: 0, in_review: 0, approved: 0, rejected: 0,
-    active: 0, hot: 0, full: 0, short: 0, hold: 0};
+    active: 0, bomb: 0, hot: 0, review: 0, full: 0, short: 0, hold: 0};
   for (const row of rows) {
     n[row.status]++;
     if (row.active) {
