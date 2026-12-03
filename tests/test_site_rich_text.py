@@ -14,6 +14,22 @@ SAMPLE = [
 
 
 class SiteRichTextTests(unittest.TestCase):
+    def test_optional_image_alt_in_single_figure_and_carousel(self):
+        blocks = markdown_to_blocks("Вступление.\n\n![](illustrations/test/one.webp)\n\n![Подпись](illustrations/test/two.webp)\n\nКонец.")
+        self.assertEqual(blocks[1]["alt"], "")
+        self.assertIn('alt=""', render_blocks(blocks))
+        gallery = render_blocks(blocks, carousels=True)
+        self.assertIn("editorial-carousel", gallery)
+        self.assertIn("<figcaption>Подпись</figcaption>", gallery)
+        self.assertNotIn("<figcaption></figcaption>", gallery)
+        self.assertIn("Открыть оригинал: Иллюстрация 1", gallery)
+        self.assertIn('alt=""', gallery)
+        for alt in (None, "a" * 241, "a\nb"):
+            invalid = [dict(b) for b in blocks]
+            invalid[1]["alt"] = alt
+            with self.assertRaises(ValueError):
+                validate_blocks(invalid)
+
     def test_renders_real_semantic_html_with_inline_formatting(self):
         result = render_blocks(SAMPLE)
         self.assertIn('<p class="lead">ИИ проверил <strong>факты</strong>, но <em>выводы</em>', result)
