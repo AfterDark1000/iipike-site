@@ -45,6 +45,28 @@ def request(items):
 
 
 class TriageRequestTests(unittest.TestCase):
+    def test_bomb_sorter_and_owner_transfer(self):
+        from scripts import editorial_collections
+        pool, routes = fixture()
+        req = request([row(pool["items"][2], "bomb")])
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "bomb-request.json"
+            path.write_text(json.dumps(req), encoding="utf-8")
+            req = t.read_request(path)
+            updated, routing, out = t.apply_request(pool, routes, req, source="test.json")
+            self.assertEqual(out["applied"], [3])
+            self.assertEqual(updated["items"][2]["priority"], "bomb")
+            move = {"schema_version":1, "action":"owner_move_route", "worker":"hpii-admin-owner",
+                    "approval":"explicit_owner_admin_confirmation", "decision":"full",
+                    "items":[{"pool_id":pool["items"][2]["id"], "sequence":3}]}
+            updated, routing, out = t.move_route(updated, routing, editorial_collections.empty(), move, root=root, source="owner.json")
+            self.assertEqual(updated["items"][2]["priority"], "normal")
+            move["decision"] = "bomb"
+            updated, routing, out = t.move_route(updated, routing, editorial_collections.empty(), move, root=root, source="owner2.json")
+            self.assertEqual(updated["items"][2]["priority"], "bomb")
+            self.assertEqual(routing["items"][2]["decision"], "bomb")
+
     def test_apply_route_and_priority_without_changing_identity_or_status(self):
         pool, routes = fixture()
         before = copy.deepcopy(pool)

@@ -99,7 +99,7 @@ def close_collection_members(root, current, primary, req, now):
             continue
         if item["status"] != "queued":
             raise ValueError("Collection secondary is reserved or already closed: " + str(item["sequence"]))
-        if item["priority"] == "high":
+        if item["priority"] in ("bomb", "high"):
             raise ValueError("Refusing to absorb standalone high-priority candidate")
         marker = f'Объединено с №{primary["sequence"]}, article_id={req["article_id"]}'
         note = item["note"]

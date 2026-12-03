@@ -25,7 +25,7 @@ RECEIPTS = Path("data/editorial_triage/receipts")
 NAME = re.compile(r"[a-z0-9][a-z0-9._-]{4,100}\.json\Z")
 POOL_ID = re.compile(r"n-[0-9a-f]{16}\Z")
 DECISION_LANE = {
-    "hot": "long", "full": "long", "linked_primary": "long",
+    "bomb": "long", "hot": "long", "full": "long", "linked_primary": "long",
     "short": "short", "linked_secondary": "hold", "defer": "hold",
     "reject_after_verification": "hold", "manual": "hold",
 }
@@ -88,14 +88,16 @@ def read_request(path):
             verification.text(row["verification_reason"])
             verification.text(row["verification_task"])
         if "priority" in row and (
-                row["priority"] not in {"high", "normal", "low"} or
+                row["priority"] not in {"bomb", "high", "normal", "low"} or
+                (dec == "bomb" and row["priority"] != "bomb") or
                 (dec == "hot" and row["priority"] != "high") or
-                (dec != "hot" and row["priority"] == "high")):
+                (dec != "hot" and row["priority"] == "high") or
+                (dec != "bomb" and row["priority"] == "bomb")):
             raise ValueError("Invalid priority for triage decision")
     return doc
 
 
-OWNER_ROUTES = {"hot": "high", "full": "normal", "short": "normal", "defer": "low", "manual": "normal"}
+OWNER_ROUTES = {"bomb": "bomb", "hot": "high", "full": "normal", "short": "normal", "defer": "low", "manual": "normal"}
 
 
 def validate_owner_operation(doc):
@@ -136,7 +138,9 @@ def protected_owner_ids(routes_doc, collections, root):
 
 def validate_promotion(doc):
     """Approved sorter request, bound to the exact existing group."""
-    if (type(doc) is not dict or set(doc) != {"schema_version", "action", "worker", "approval", "items"}
+    if (type(doc) is not dict or set(doc) not in ({"schema_version", "action", "worker", "approval", "items"},
+                            {"schema_version", "action", "worker", "approval", "items", "decision"})
+            or doc.get("decision", "hot") not in ("hot", "bomb")
             or type(doc["schema_version"]) is not int or doc["schema_version"] != 1
             or doc["action"] != "promote_linked_primary"
             or doc["worker"] != "hpii-morning-triage"
@@ -156,7 +160,10 @@ def validate_promotion(doc):
     return doc
 
 
-def promote_primaries(pool, routes_doc, collections, items, *, root):
+def promote_primaries(pool, routes_doc, collections, items, *, root, decision="hot"):
+    if decision not in ("hot", "bomb"):
+        raise ValueError("Invalid primary priority")
+    priority = OWNER_ROUTES[decision]
     """Only priority changes; all group routes, members and reservations survive."""
     editorial_collections.validate_document(collections, pool, routes_doc)
     updated = copy.deepcopy(pool)
@@ -188,10 +195,10 @@ def promote_primaries(pool, routes_doc, collections, items, *, root):
             reason = "inconsistent_linked_group"
         if reason:
             skipped.append({"sequence": seq, "reason": reason})
-        elif item["priority"] == "high":
+        elif item["priority"] == priority:
             unchanged.append(seq)
         else:
-            item["priority"] = "high"
+            item["priority"] = priority
             applied.append(seq)
     editorial_collections.validate_document(collections, updated, routes_doc)
     return updated, {"applied": applied, "unchanged": unchanged, "skipped": skipped}
@@ -207,7 +214,7 @@ def move_route(pool, routes_doc, collections, request, *, root, source):
     decision = request["decision"]
     by_route = {r["pool_id"]: r for r in routes_doc["items"]}
     for row in request["items"]:
-        if (decision == "hot" and row["pool_id"] in protected
+        if (decision in ("hot", "bomb") and row["pool_id"] in protected
                 and by_route.get(row["pool_id"], {}).get("decision") == "linked_primary"):
             promotions.append(row)
         elif row["pool_id"] in protected:
@@ -218,7 +225,7 @@ def move_route(pool, routes_doc, collections, request, *, root, source):
     updated, routed, summary = apply_request(pool, routes_doc, {"items": allowed}, source=source)
     summary["skipped"].extend(skipped)
     if promotions:
-        updated, promotion_summary = promote_primaries(updated, routed, collections, promotions, root=root)
+        updated, promotion_summary = promote_primaries(updated, routed, collections, promotions, root=root, decision=decision)
         for key in summary:
             summary[key].extend(promotion_summary[key])
     editorial_collections.validate_document(collections, updated, routed)
@@ -283,8 +290,8 @@ def apply_request(pool, routes_doc, request, *, source):
             continue
         clean_row = {k: v for k, v in row.items() if k not in {"priority", "verification_reason", "verification_task"}}
         current = original_routing.get(item["id"])
-        new_priority = ("high" if row["decision"] == "hot" else
-                        row.get("priority", item["priority"]))
+        new_priority = (OWNER_ROUTES[row["decision"]] if row["decision"] in ("bomb", "hot") else
+                        row.get("priority", "normal" if item["priority"] == "bomb" else item["priority"]))
         if current == clean_row and item["priority"] == new_priority:
             unchanged.append(seq)
             continue
@@ -366,7 +373,7 @@ def consume(root=ROOT):
                 next_pool, next_route, summary = move_route(pool, route, collections, request, root=root, source=source)
                 next_collections = collections
             elif request["action"] == "promote_linked_primary":
-                next_pool, summary = promote_primaries(pool, route, collections, request["items"], root=root)
+                next_pool, summary = promote_primaries(pool, route, collections, request["items"], root=root, decision=request.get("decision", "hot"))
                 next_route, next_collections = route, collections
             elif request["action"] in {"collection_upsert", "collection_release_member"}:
                 members=request.get("collection",{}).get("members",[])

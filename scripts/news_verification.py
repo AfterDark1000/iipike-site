@@ -16,7 +16,7 @@ CHIEF = "explicit_chief_editor_chat_command"
 ADMIN = "explicit_owner_admin_confirmation"
 ACTIONS = {"verification_bootstrap", "verification_claim", "verification_result",
            "verification_release", "verification_approve", "verification_send"}
-DECISIONS = {"hot", "full", "short", "merge", "manual", "reject", "defer"}
+DECISIONS = {"bomb", "hot", "full", "short", "merge", "manual", "reject", "defer"}
 SORTER = "hpii-morning-triage"
 CONCLUSIONS = {"confirmed", "partly_confirmed", "correction_required", "unconfirmed", "refuted"}
 FACT_FIELDS = {"conclusion", "facts", "corrections", "limitations", "questions", "duplicate", "sources"}
@@ -384,7 +384,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
             if dec=="merge":
                 target_id,target_seq=pair(choice["target"]);target=by_id.get(target_id);tr=routes.get(target_id)
                 if (not target or target_id==rid or target["sequence"]!=target_seq or target["status"]!="queued"
-                    or not tr or tr["lane"]!="long" or tr["decision"] not in ("full","hot","linked_primary")
+                    or not tr or tr["lane"]!="long" or tr["decision"] not in ("full","hot","bomb","linked_primary")
                     or target_id in protected):
                     skip(seq,"merge_target_not_free_standalone");continue
                 # Existing groups/managed collections are protected. A new pair is safe.
@@ -394,6 +394,7 @@ def apply(doc,pool,routes_doc,req,*,root,protected,source,now=None):
                 routes[target_id]={**tr,"decision":"linked_primary","group":group,"group_primary":target_seq}
                 routes[rid]={"pool_id":rid,"sequence":seq,"decision":"linked_secondary","lane":"hold","group":group,"group_primary":target_seq}
                 if tr["decision"]=="hot":target["priority"]="high"
+                if tr["decision"]=="bomb":target["priority"]="bomb"
             elif dec=="reject":
                 item.update(status="rejected",closed_at=now)
                 routes[rid]={"pool_id":rid,"sequence":seq,"decision":"reject_after_verification","lane":"hold"}
