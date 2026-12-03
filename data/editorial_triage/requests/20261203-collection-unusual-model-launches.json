@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_unusual_model_launches_20261203",
+    "title": "Как энтузиасты заставляют нейросети работать там, где никто не ожидал",
+    "state": "collecting",
+    "primary_sequence": 674,
+    "members": [
+      {
+        "sequence": 674,
+        "pool_id": "n-13d84a0fbee44558"
+      },
+      {
+        "sequence": 678,
+        "pool_id": "n-39b3935330ef3123"
+      }
+    ],
+    "note": "№674: Алексей Фатеев, llm.asm, запуск без обычной ОС; в текущем описании 22 КБ, в исходной карточке 24 КБ — перепроверить версии. №678: тот же автор, GLM-5.3-Flash 321B-A18B в платном Colab G4, RTX PRO 6000 Blackwell 96 ГБ VRAM, 176 GiB RAM, сжатые веса; скорость и расходы со слов автора, не проверены независимо. Сохранить для тематической подборки, не выпускать отдельно; прежнюю подборку о старом железе не менять."
+  }
+}
