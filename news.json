@@ -11250,5 +11250,33 @@
       "apollo-global-management"
     ],
     "products": []
+  },
+  {
+    "title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
+    "summary": "В Worker 755 языковая модель выдаёт задания человеку и оценивает его работу. В подборке также гонки PokeRacer для карманного Sharp, японский сад из кода и карта США, ставшая основой экономической стратегии America Inc.",
+    "published": "2026-12-03",
+    "source_url": "https://github.com/gulivan/worker755",
+    "cover": "assets/editorial/ai-four-unusual-projects-worker755-20261127.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎮 ИИ написал ГОНКИ для компьютера из 80-х",
+    "vk_summary": "Энтузиасты создали гонки для карманного Sharp, японский сад из программного кода и экономическую стратегию на реальных данных США. В Worker 755 нейросеть даже стала начальником игрока.",
+    "published_at_utc": "2026-12-03T18:15:48Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-27",
+    "id": "ai-four-unusual-projects-worker755-20261127",
+    "url": "articles/ai-four-unusual-projects-worker755-20261127/",
+    "topics": [
+      "entertainment",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "google"
+    ],
+    "products": [
+      "claude",
+      "gemini"
+    ]
   }
 ]
