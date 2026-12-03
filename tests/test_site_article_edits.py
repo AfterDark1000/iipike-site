@@ -185,6 +185,24 @@ class QueuedArticleEditTests(unittest.TestCase):
             original=git("show","origin/editorial-intake:editorial_inbox/stories/"+slug+".json")
             with self.assertRaisesRegex(ValueError,"changed since opening"):
                 inbox_edit_plan(root,slug,dict(req,base_sha="0"*40),original)
+            # Batch validation must not mutate Git when any file is invalid.
+            second="owner-"+"4"*32+".webp"
+            second_file=upload.parent/second
+            second_file.write_bytes(upload.read_bytes())
+            batch_body=added+"\n\n![Вторая картинка](illustrations/"+slug+"/"+second+")"
+            batch=dict(req,article_markdown=batch_body,illustrations=[req["illustration"],{"name":second,"sha":git_blob(second_file)}])
+            batch.pop("illustration")
+            bad=dict(batch,illustrations=[batch["illustrations"][0],{"name":second,"sha":"0"*40}])
+            before_head=git("rev-parse","origin/editorial-intake")
+            with self.assertRaisesRegex(ValueError,"hash"):
+                apply_inbox_request(root,slug,bad)
+            self.assertEqual(git("rev-parse","origin/editorial-intake"),before_head)
+            self.assertEqual(apply_inbox_request(root,slug,batch),({},True))
+            self.assertEqual(git("show","origin/editorial-intake:editorial_inbox/illustrations/"+slug+"/"+second),second_file.read_bytes())
+            self.assertEqual(apply_inbox_request(root,slug,batch),({},True))
+            # Continue the existing receipt/replay tests with the batch.
+            req=batch
+            added=batch_body
             self.assertEqual(apply_inbox_request(root,slug,req),({},True))
             fresh=git("show","origin/editorial-intake:editorial_inbox/stories/"+slug+".json")
             self.assertEqual(json.loads(fresh),dict(doc,article_markdown=added))
@@ -206,6 +224,7 @@ class QueuedArticleEditTests(unittest.TestCase):
             rejected=dict(req,request_id="3"*32,base_sha="0"*40,
                           article_markdown=added+"\n\nИзменённый текст.",
                           illustration={"name":name,"sha":git_blob(upload)})
+            rejected.pop("illustrations",None)
             request.write_text(json.dumps(rejected))
             process(root)
             receipt=json.loads((root/DIR/"receipts"/request.name).read_text())
