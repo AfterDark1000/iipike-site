@@ -613,6 +613,18 @@
           "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
         }
       ]
+    },
+    {
+      "key": "belfort-labs",
+      "name": "Belfort Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "source_url": "https://belfortlabs.com/blog/bel-0"
+        }
+      ]
     }
   ],
   "products": [
@@ -1106,6 +1118,45 @@
         {
           "article_id": "amazon-quick-office-ai-agents-20261130",
           "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "key": "bel-0",
+      "name": "Bel-0",
+      "company": "belfort-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "source_url": "https://belfortlabs.com/blog/bel-0"
+        }
+      ]
+    },
+    {
+      "key": "bel-1",
+      "name": "Bel-1",
+      "company": "belfort-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "source_url": "https://belfortlabs.com/blog/bel-0"
+        }
+      ]
+    },
+    {
+      "key": "openai-private-inference",
+      "name": "Private Inference",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "source_url": "https://openai.com/business/private-intelligence/"
         }
       ]
     }
