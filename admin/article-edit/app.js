@@ -4,6 +4,13 @@ const $=id=>document.getElementById(id);
 const id=new URLSearchParams(location.search).get("id");
 const validId=x=>typeof x==="string"&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(x)&&x.length<=72;
 let state=null,busy=false,dirty=false,rows=[],version=0,upload=null,imagePosition=0;
+const RAW="https://raw.githubusercontent.com/AfterDark1000/iipike-site/";
+function inboxAsset(path){return RAW+state.inbox_ref+"/editorial_inbox/"+path}
+function imageURL(name){
+ if(upload?.name===name)return upload.url;
+ if(state.pending_illustration===name)return RAW+"main/data/article_edits/uploads/"+state.id+"/"+name;
+ return state.target==="inbox"?inboxAsset("illustrations/"+state.id+"/"+name):"/assets/editorial/inline/"+state.id+"/"+name;
+}
 function clearUpload(){if(upload?.url)URL.revokeObjectURL(upload.url);upload=null;$("imageFile").value=""}
 function imageLines(text){return text.split("\n").map(x=>x.trim()).filter(x=>/^!\[[^\]]+\]\(illustrations\//.test(x))}
 function node(tag,value){const e=document.createElement(tag);if(value!==undefined)e.textContent=value;return e}
@@ -126,7 +133,7 @@ function render(){
    const l=lines[i].trim(),offset=offsets[i];
    if(!l){flush();continue}
    const image=/^!\[([^\]]+)\]\(illustrations\/([a-z0-9-]+)\/([a-z0-9][a-z0-9_-]*\.(?:png|webp|jpg|jpeg))\)$/.exec(l);
-   if(image&&image[2]===state.id){flush();const img=node("img");img.src=upload?.name===image[3]?upload.url:state.pending_illustration===image[3]?"/data/article_edits/uploads/"+state.id+"/"+image[3]:"/assets/editorial/inline/"+state.id+"/"+image[3];img.alt=image[1];img.loading="eager";img.addEventListener("load",refreshMapping);append(img,offset);continue}
+   if(image&&image[2]===state.id){flush();const img=node("img");img.src=imageURL(image[3]);img.alt=image[1];img.loading="eager";img.addEventListener("load",refreshMapping);append(img,offset);continue}
    if(/^#{2,3} /.test(l)){flush();const h=node(l.startsWith("### ")?"h3":"h2");inline(h,l.replace(/^#{2,3} /,""));append(h,offset);continue}
    if(/^> /.test(l)){flush();const q=node("blockquote");let content=l.slice(2);while(i+1<lines.length&&/^> /.test(lines[i+1].trim()))content+=" "+lines[++i].trim().slice(2);inline(q,content);append(q,offset);continue}
    if(/^[-*] |^\d+\. /.test(l)){flush();const ordered=/^\d+\. /.test(l),pattern=ordered?/^\d+\. /:/^[-*] /,list=node(ordered?"ol":"ul");let v=l;while(true){const li=node("li");inline(li,v.replace(pattern,""));list.append(li);if(i+1>=lines.length||!pattern.test(lines[i+1].trim()))break;v=lines[++i].trim()}append(list,offset);continue}
@@ -153,12 +160,23 @@ async function load(){
   const result=await window.HpiiAdminAuth.fetchApi("/api/article-edit?article_id="+encodeURIComponent(id));
   if(v!==version)return;clearUpload();state=result;dirty=false;
   $("editor").hidden=false;$("title").textContent=result.title;
-  $("cover").src="/"+result.cover;$("body").value=result.pending?result.pending_markdown:result.markdown;
-  $("publicLink").href="/articles/"+id+"/";$("dzenWarning").hidden=!result.dzen_published;
+  const queued=result.target==="inbox";
+  const cover=$("cover");cover.hidden=!result.cover;
+  if(result.cover)cover.src=queued?inboxAsset("covers/"+result.cover):"/"+result.cover;
+  else cover.removeAttribute("src");
+  $("body").value=result.pending?result.pending_markdown:result.markdown;
+  $("publicLink").href=queued?"https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/"+id+".json":"/articles/"+id+"/";
+  $("publicLink").textContent=queued?"Открыть исходник в очереди ↗":"Открыть опубликованную статью ↗";
+  $("queueNote").hidden=!queued;$("dzenWarning").hidden=!result.dzen_published;
+  $("recoveryImage").hidden=true;
+  if(result.result?.status==="rejected"&&/^owner-[a-f0-9]{32}\.webp$/.test(result.result.retained_illustration||"")){
+    $("recoveryImage").href=RAW+"main/data/article_edits/uploads/"+id+"/"+result.result.retained_illustration;
+    $("recoveryImage").hidden=false;
+  }
   left.scrollTop=0;right.scrollTop=0;expected=new WeakMap();render();
   if(result.pending)status("Правка принята и ожидает проверки. Нажми «Проверить статус» после обработки.");
-  else if(result.result?.status==="rejected")status("Последняя правка отклонена: "+result.result.error+". Опубликованный текст не изменён.",true);
-  else if(result.result?.status==="applied")status("Правка сохранена в источнике сайта и RSS. Публичная страница и текст для Дзена обновляются отдельными сборками.");
+  else if(result.result?.status==="rejected")status("Последняя правка отклонена: "+result.result.error+". Текст не изменён.",true);
+  else if(result.result?.status==="applied")status(queued?"Правка сохранена в редакционной очереди. При выпуске будут использованы новый текст и картинки.":"Правка сохранена в источнике сайта и RSS. Публичная страница и текст для Дзена обновляются отдельными сборками.");
   else status("Можно редактировать.");
  }catch(e){status("Не удалось открыть: "+e.message,true)}
  finally{busy=false;controls()}
@@ -195,7 +213,7 @@ $("imageFile").addEventListener("change",async()=>{
   const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));
   const w=Math.max(700,Math.round(bitmap.width*scale));
   const h=Math.round(w*bitmap.height/bitmap.width);
-  if(h<100||h>2000||w*h>4000000)throw Error("Слишком вытянутые пропорции. Раздели изображение на части.");
+  if(h<(state.target==="inbox"?320:100)||h>2000||w*h>4000000)throw Error("Слишком вытянутые пропорции. Раздели изображение на части.");
   const canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
   const ctx=canvas.getContext("2d",{alpha:false});if(!ctx)throw Error("Не удалось подготовить изображение.");
   ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h);ctx.drawImage(bitmap,0,0,w,h);
@@ -206,6 +224,7 @@ $("imageFile").addEventListener("change",async()=>{
    if(blob.size<=450000){result=blob;break}
   }
   if(!result)throw Error("Не удалось сжать изображение до 450 КБ.");
+  if(state.target==="inbox"&&result.size<5000)throw Error("Для очереди требуется изображение от 5 КБ. Выбери более подробную картинку.");
   const bytes=new Uint8Array(await result.arrayBuffer());let binary="";
   for(let n=0;n<bytes.length;n+=8192)binary+=String.fromCharCode(...bytes.subarray(n,n+8192));
   if(rev!==version||!state)return;
@@ -226,11 +245,11 @@ $("reload").addEventListener("click",()=>{if(!dirty||confirm("Отменить �
 $("search").addEventListener("input",findRows);
 $("save").addEventListener("click",async()=>{
  if(!state||busy||state.pending||!dirty)return;
- if(!confirm("Сохранить изменения на сайте и в источнике для Дзена?"))return;
+ if(!confirm(state.target==="inbox"?"Сохранить изменения в редакционной очереди?":"Сохранить изменения на сайте и в источнике для Дзена?"))return;
  busy=true;controls();status("Отправляю исправление на проверку…");
  try{
-  const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:$("body").value,...(upload?{illustration:{name:upload.name,base64:upload.base64}}:{})})});
-  if(r.status==="queued"){state.pending=true;dirty=false;status("Правка принята. Сайт ещё не изменён. Нажми «Проверить статус» после обработки.")}
+  const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:$("body").value,...(state.target==="inbox"?{target:"inbox"}:{}),...(upload?{illustration:{name:upload.name,base64:upload.base64}}:{})})});
+  if(r.status==="queued"){state.pending=true;dirty=false;status(state.target==="inbox"?"Правка принята. Картинка сохранена в заявке. Нажми «Проверить статус» после обработки.":"Правка принята. Сайт ещё не изменён. Нажми «Проверить статус» после обработки.")}
   else if(r.status==="unchanged"){dirty=false;status("Текст уже совпадает с сохранённым.")}
  }catch(e){status("Сохранение не подтверждено: "+e.message+". Твой текст остался в редакторе.",true)}
  finally{busy=false;controls()}
