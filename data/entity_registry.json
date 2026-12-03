@@ -1906,7 +1906,8 @@
       "name": "Stanford University",
       "description": "Исследования искусственного интеллекта Стэнфордского университета.",
       "article_ids": [
-        "ai-education-learning-evidence-dartmouth-20261120"
+        "ai-education-learning-evidence-dartmouth-20261120",
+        "stanford-tracer-icu-delirium-20261120"
       ]
     },
     {
@@ -1923,6 +1924,102 @@
       "description": "Исследования и применение искусственного интеллекта в образовании Дартмутского колледжа.",
       "article_ids": [
         "ai-education-learning-evidence-dartmouth-20261120"
+      ]
+    },
+    {
+      "key": "ubisoft",
+      "name": "Ubisoft",
+      "description": "Разработчик видеоигр и участник дискуссии о применении генеративного ИИ в игровой индустрии.",
+      "article_ids": [
+        "ubisoft-generative-ai-pitch-pressure-20261126"
+      ]
+    },
+    {
+      "key": "airi",
+      "name": "AIRI",
+      "description": "Российский Институт искусственного интеллекта; исследования обучения и компактных моделей.",
+      "article_ids": [
+        "airi-zerohero-small-ai-agents-20261128"
+      ]
+    },
+    {
+      "key": "sierra",
+      "name": "Sierra",
+      "description": "Разработчик ИИ-агентов для обслуживания клиентов.",
+      "article_ids": [
+        "voice-ai-funding-crunchbase-20261118"
+      ]
+    },
+    {
+      "key": "deepgram",
+      "name": "Deepgram",
+      "description": "Разработчик технологий распознавания речи и голосового ИИ.",
+      "article_ids": [
+        "voice-ai-funding-crunchbase-20261118"
+      ]
+    },
+    {
+      "key": "architect-labs",
+      "name": "Architect Labs",
+      "description": "Разработчик экспериментальной процессорной архитектуры с применением ИИ-агентов.",
+      "article_ids": [
+        "architect-labs-frostbite-ai-cpu-20261118"
+      ]
+    },
+    {
+      "key": "university-of-richmond",
+      "name": "University of Richmond",
+      "description": "Исследования Университета Ричмонда, включая анализ кинематографа с помощью ИИ.",
+      "article_ids": [
+        "richmond-datareel-ai-film-analysis-20261120"
+      ]
+    },
+    {
+      "key": "meshy",
+      "name": "Meshy",
+      "description": "Разработчик инструментов генерации и проектирования трёхмерных моделей с помощью ИИ.",
+      "article_ids": [
+        "meshy-agent-desktop-3d-printing-20261130"
+      ]
+    },
+    {
+      "key": "ovhcloud",
+      "name": "OVHcloud",
+      "description": "Облачный провайдер и разработчик языковых моделей Olala.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ]
+    },
+    {
+      "key": "kittenml",
+      "name": "KittenML",
+      "description": "Команда разработчиков компактных моделей синтеза речи.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ]
+    },
+    {
+      "key": "shanghai-jiao-tong-university",
+      "name": "Shanghai Jiao Tong University",
+      "description": "Шанхайский университет Цзяотун; исследования ИИ в биологии и проектировании РНК.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ]
+    },
+    {
+      "key": "every-cure",
+      "name": "Every Cure",
+      "description": "Некоммерческая организация, исследующая новые применения существующих лекарств.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ]
+    },
+    {
+      "key": "openevidence",
+      "name": "OpenEvidence",
+      "description": "Медицинская ИИ-платформа и участник исследований новых применений лекарств.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
       ]
     }
   ],
@@ -3352,6 +3449,105 @@
         "ai-four-digital-housekeeping-20261130"
       ],
       "company": "cybernucleus"
+    },
+    {
+      "key": "hy4-flash",
+      "name": "Hy4 flash",
+      "description": "Открытая языковая модель Tencent для офисных задач и работы с инструментами.",
+      "article_ids": [
+        "tencent-hy4-flash-open-weights-20261118"
+      ],
+      "company": "tencent"
+    },
+    {
+      "key": "zerohero",
+      "name": "ZeroHero",
+      "description": "Исследовательский метод обучения компактных ИИ-агентов.",
+      "article_ids": [
+        "airi-zerohero-small-ai-agents-20261128"
+      ],
+      "company": "airi"
+    },
+    {
+      "key": "frostbite",
+      "name": "Frostbite",
+      "description": "Экспериментальная архитектура процессора, спроектированная с помощью ИИ-агентов; не серийный чип.",
+      "article_ids": [
+        "architect-labs-frostbite-ai-cpu-20261118"
+      ],
+      "company": "architect-labs"
+    },
+    {
+      "key": "tracer",
+      "name": "TRACER",
+      "description": "Экспериментальная система видеоанализа для наблюдения за пациентами реанимации.",
+      "article_ids": [
+        "stanford-tracer-icu-delirium-20261120"
+      ],
+      "company": "stanford-university"
+    },
+    {
+      "key": "datareel",
+      "name": "DataReel",
+      "description": "Открытый сервис анализа монтажа, операторских приёмов и сцен в кино.",
+      "article_ids": [
+        "richmond-datareel-ai-film-analysis-20261120"
+      ],
+      "company": "university-of-richmond"
+    },
+    {
+      "key": "meshy-agent",
+      "name": "Meshy Agent",
+      "description": "Настольный ИИ-агент для проектирования трёхмерных предметов и подготовки к 3D-печати.",
+      "article_ids": [
+        "meshy-agent-desktop-3d-printing-20261130"
+      ],
+      "company": "meshy"
+    },
+    {
+      "key": "olala-mini-7a1b",
+      "name": "Olala mini 7A1B",
+      "description": "Компактная языковая модель OVHcloud с возможностью локального запуска на CPU.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ],
+      "company": "ovhcloud"
+    },
+    {
+      "key": "kitten-tts-2-pico",
+      "name": "Kitten TTS 2 Pico",
+      "description": "Компактная модель синтеза речи семейства Kitten TTS 2.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ],
+      "company": "kittenml"
+    },
+    {
+      "key": "oridtp",
+      "name": "ORIDTP",
+      "description": "Исследовательская платформа проектирования терапевтических пептидов с двумя биологическими мишенями.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ],
+      "company": "tencent"
+    },
+    {
+      "key": "eva",
+      "name": "EVA",
+      "description": "Исследовательская модель проектирования последовательностей РНК.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ],
+      "company": "shanghai-jiao-tong-university"
+    },
+    {
+      "key": "medchembench",
+      "name": "MedChemBench",
+      "description": "Набор тестовых задач для оценки ИИ в медицинской химии.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ],
+      "company": "openai"
     }
   ]
 }
