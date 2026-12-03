@@ -3,7 +3,7 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.site_article_edits import apply_request, git_blob, original_markdown, process, DIR
+from scripts.site_article_edits import apply_request, apply_inbox_request, inbox_edit_plan, git_blob, original_markdown, process, DIR
 from scripts.publish_approved_article import approved_article
 from scripts.site_rich_text import markdown_to_blocks
 from scripts.build_dzen_rss import CONTENT_NS, render_bundle
@@ -103,6 +103,18 @@ class ArticleEditTests(unittest.TestCase):
             bad=dict(request,article_markdown=current)
             with self.assertRaisesRegex(ValueError,"exactly once"):
                 apply_request(root,SID,bad)
+            # Publication won the race: exact transferred inbox source is
+            # still the base of the public edition, so preserve the upload.
+            snapshot=root/"editorial_inbox/stories"/(SID+".json")
+            snapshot.parent.mkdir(parents=True,exist_ok=True)
+            snapshot.write_text(json.dumps({"article_markdown":current}),encoding="utf-8")
+            queued=dict(request,target="inbox",base_sha=git_blob(snapshot))
+            race_outputs, applied=apply_inbox_request(root,SID,queued)
+            self.assertTrue(applied)
+            self.assertEqual(race_outputs[asset],upload.read_bytes())
+            self.assertIn(jpeg,race_outputs)
+            with self.assertRaisesRegex(ValueError,"published or changed"):
+                apply_inbox_request(root,SID,dict(queued,base_sha="0"*40))
             outputs=apply_request(root,SID,request)
             self.assertFalse(asset.exists())
             self.assertEqual(outputs[asset],upload.read_bytes())
@@ -129,3 +141,76 @@ class ArticleEditTests(unittest.TestCase):
             again["article_markdown"]=current
             with self.assertRaisesRegex(ValueError,"images and their order"):
                 apply_request(root,SID,again)
+
+
+class QueuedArticleEditTests(unittest.TestCase):
+    def test_intake_atomic_write_replay_conflict_and_retained_upload(self):
+        import subprocess
+        from PIL import Image
+        slug="queue-fixture"
+        body=("Это утверждённая статья для теста редакционной очереди. "*12).strip()
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)/"checkout";root.mkdir()
+            remote=Path(tmp)/"remote.git"
+            subprocess.run(["git","init","--bare",str(remote)],check=True,capture_output=True)
+            def git(*args):
+                return subprocess.run(["git",*args],cwd=root,check=True,capture_output=True).stdout
+            git("init","-b","main")
+            git("config","user.name","test");git("config","user.email","test@example.org")
+            (root/"news.json").write_text("[]")
+            git("add","news.json");git("commit","-m","initial")
+            git("remote","add","origin",str(remote));git("switch","-c","editorial-intake")
+            path=root/"editorial_inbox/stories"/(slug+".json")
+            path.parent.mkdir(parents=True)
+            doc={"schema_version":1,"id":slug,"status":"editor_approved","approved_by":"human_editor",
+                 "approved_at":"2026-01-01","title":"Контрольная статья очереди",
+                 "dzen_title":"Контрольная статья очереди","summary":"Тестовая статья",
+                 "rubric":"news","section":"НОВОСТИ ИИ","site_queue":"priority",
+                 "source_url":"https://example.org/news","source_title":"Тестовый источник",
+                 "related_dzen_ids":[],"article_markdown":body}
+            path.write_text(json.dumps(doc,ensure_ascii=False),encoding="utf-8")
+            sha=git_blob(path)
+            git("add","editorial_inbox");git("commit","-m","first approved arrival")
+            first=git("log","-1","--format=%H","--",str(path.relative_to(root))).strip()
+            git("push","-u","origin","editorial-intake");git("switch","main")
+            name="owner-"+"1"*32+".webp"
+            upload=root/DIR/"uploads"/slug/name
+            upload.parent.mkdir(parents=True)
+            Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
+            self.assertGreaterEqual(upload.stat().st_size,5000)
+            self.assertLessEqual(upload.stat().st_size,450000)
+            added=body+"\\n\\n![Дополнительная картинка](illustrations/"+slug+"/"+name+")"
+            req={"schema_version":1,"article_id":slug,"request_id":"2"*32,"base_sha":sha,
+                 "target":"inbox","article_markdown":added,"illustration":{"name":name,"sha":git_blob(upload)}}
+            original=git("show","origin/editorial-intake:editorial_inbox/stories/"+slug+".json")
+            with self.assertRaisesRegex(ValueError,"changed since opening"):
+                inbox_edit_plan(root,slug,dict(req,base_sha="0"*40),original)
+            self.assertEqual(apply_inbox_request(root,slug,req),({},True))
+            fresh=git("show","origin/editorial-intake:editorial_inbox/stories/"+slug+".json")
+            self.assertEqual(json.loads(fresh),dict(doc,article_markdown=added))
+            self.assertEqual(git("show","origin/editorial-intake:editorial_inbox/illustrations/"+slug+"/"+name),upload.read_bytes())
+            head=git("rev-parse","origin/editorial-intake")
+            self.assertEqual(git("log","--diff-filter=A","--reverse","--format=%H","origin/editorial-intake","--",str(path.relative_to(root))).strip(),first)
+            self.assertEqual(apply_inbox_request(root,slug,req),({},True))
+            self.assertEqual(git("rev-parse","origin/editorial-intake"),head)
+            # A receipt retry must not rewrite the intake branch or discard a
+            # rejected file. Main's published catalog remains untouched.
+            request=root/DIR/"requests"/(slug+".json")
+            request.parent.mkdir(parents=True)
+            request.write_text(json.dumps(req))
+            process(root)
+            self.assertFalse(upload.exists())
+            self.assertEqual(json.loads((root/DIR/"receipts"/request.name).read_text())["status"],"applied")
+            upload.parent.mkdir(parents=True,exist_ok=True)
+            Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
+            rejected=dict(req,request_id="3"*32,base_sha="0"*40,
+                          article_markdown=added+"\\n\\nИзменённый текст.",
+                          illustration={"name":name,"sha":git_blob(upload)})
+            request.write_text(json.dumps(rejected))
+            process(root)
+            receipt=json.loads((root/DIR/"receipts"/request.name).read_text())
+            self.assertEqual(receipt["status"],"rejected")
+            self.assertEqual(receipt["retained_illustration"],name)
+            self.assertTrue(upload.is_file())
+            self.assertEqual((root/"news.json").read_text(),"[]")
+            self.assertEqual(git("rev-parse","origin/editorial-intake"),head)
