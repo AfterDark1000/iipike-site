@@ -11830,12 +11830,12 @@
       "summary": "Зацепка из агрегатора; найти конкретную публикацию, проверить дату и факт.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "queued",
       "added_at": "2026-12-02T15:13:01+00:00",
-      "review_started_at": "2026-12-03T11:10:33+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": "SHORT_EDITOR claim=short; pool_id=n-407bd4f06b92d419"
+      "note": "Returned to ordinary full article queue by editor"
     },
     {
       "id": "n-5a1b8b997697d697",
