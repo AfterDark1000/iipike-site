@@ -244,7 +244,7 @@ def inbox_edit_plan(root, slug, req, source):
     # The caller must additionally verify the exact uploaded asset in Git.
     if doc["article_markdown"] == body:
         return {}, asset, raw
-    actual = hashlib.sha1(b"blob " + str(len(source)).encode() + b"\\0" + source).hexdigest()
+    actual = hashlib.sha1(b"blob " + str(len(source)).encode() + b"\0" + source).hexdigest()
     if actual != req["base_sha"]:
         raise ValueError("Inbox article changed since opening; reload and reapply edits")
     extra = added_images(images(before), images(after))
