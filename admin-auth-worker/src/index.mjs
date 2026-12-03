@@ -857,8 +857,17 @@ async function articleEditAction(env,body,headers){
     const state=await articleEditRead(env,body.article_id);
     if(state.status!==200)return fail(state.status,state.error,headers);
     if(state.pending)return fail(409,"article_edit_pending",headers);
-    if(state.target==="inbox"&&body.target!=="inbox")return fail(409,"article_changed_reload",headers);
-    if(body.target==="inbox"&&state.target!=="inbox"){
+    // Older cached editors omit target. Infer it only from an exact source
+    // version, never from a client-supplied title or from an unrelated SHA.
+    let target=body.target;
+    if(!target&&state.target==="inbox"&&state.base_sha===body.base_sha)target="inbox";
+    if(!target&&state.target!=="inbox"&&state.base_sha!==body.base_sha){
+      const source=await githubJson("/contents/editorial_inbox/stories/"+body.article_id+".json?ref="+state.head_sha,env);
+      if(source.status===200&&source.data.sha===body.base_sha&&decodeGitHubContent(source.data).article_markdown===state.markdown)target="inbox";
+      else return fail(409,"article_changed_reload",headers);
+    }
+    if(state.target==="inbox"&&target!=="inbox")return fail(409,"article_changed_reload",headers);
+    if(target==="inbox"&&state.target!=="inbox"){
       // The scheduler may have transferred this exact source while the editor
       // was open. Preserve the version-bound request, never overwrite a newer edit.
       const source=await githubJson("/contents/editorial_inbox/stories/"+body.article_id+".json?ref="+state.head_sha,env);
@@ -867,7 +876,7 @@ async function articleEditAction(env,body,headers){
     }else if(state.base_sha!==body.base_sha)return fail(409,"article_changed_reload",headers);
     if(!body.illustration&&state.markdown===body.article_markdown.trim())return send({ok:true,status:"unchanged"},200,headers);
     const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
-    const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim(),...(body.target==="inbox"?{target:"inbox"}:{})};
+    const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim(),...(target==="inbox"?{target:"inbox"}:{})};
     if(body.illustration){
       const file=body.illustration,name=file.name;
       const raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
