@@ -15,6 +15,27 @@
       "note": "Собирать проверяемые пользовательские эксперименты, где агенты самостоятельно ищут клиентов, продают услуги или ведут бизнес. №496: автор описал эксперимент с тремя агентами и сроком до полуночи (https://news.ycombinator.com/item?id=50593162); финансовый результат не подтверждён. Не выдавать попытки за заработок; искать оригинальные отчёты и подтверждённые итоги. Открывать только после отдельного согласия главреда."
     },
     {
+      "group": "ai_biology_genetic_research_20261203",
+      "title": "Наука с нейросетями: от генетического кода до поведения опухолей",
+      "state": "collecting",
+      "primary_sequence": 752,
+      "members": [
+        {
+          "sequence": 752,
+          "pool_id": "n-31edce895a6f5a2c"
+        },
+        {
+          "sequence": 786,
+          "pool_id": "n-184617273ee55002"
+        },
+        {
+          "sequence": 805,
+          "pool_id": "n-a78d2b622948e419"
+        }
+      ],
+      "note": "№752 и №835 относятся к CodonFM 5B: https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA: https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace: https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread ; исходная работа 2 ноября, а не декабрь. Общее направление — биологические механизмы, генетика и рак; не смешивать предсказания, микроскопию и клинические результаты. №867 кандидат после проверки. №813 остаётся самостоятельной. Не открывать без отдельного согласия."
+    },
+    {
       "group": "ai_created_worlds_20261125",
       "title": "Миры и игры, созданные с ИИ",
       "state": "ready_for_editor",
@@ -111,6 +132,19 @@
       ]
     },
     {
+      "group": "ai_education_work_assessment_20261203",
+      "title": "ИИ за партой: самостоятельность студентов и работа преподавателей",
+      "state": "collecting",
+      "primary_sequence": 859,
+      "members": [
+        {
+          "sequence": 859,
+          "pool_id": "n-1f81b8c4266ef954"
+        }
+      ],
+      "note": "№859 https://www.hse.ru/news/edu/1223307936.html — совместное исследование Яндекса и ВШЭ критериев самостоятельности, не готовая система оценки. №892, 861, 878 кандидаты после проверки, включать только при смысловом соответствии. Не смешивать с действующим накопителем образовательных экспериментов 679/681."
+    },
+    {
       "group": "ai_free_indie_tools_20261126",
       "title": "Бесплатные ИИ-инструменты от энтузиастов",
       "state": "ready_for_editor",
@@ -193,6 +227,48 @@
           "pool_id": "n-4fd24093a1461ec1"
         }
       ]
+    },
+    {
+      "group": "ai_models_of_day_20261202_03",
+      "title": "Нейросети дня, 2–3 декабря 2026",
+      "state": "collecting",
+      "primary_sequence": 888,
+      "members": [
+        {
+          "sequence": 828,
+          "pool_id": "n-a514b6fef0541cf3"
+        },
+        {
+          "sequence": 832,
+          "pool_id": "n-7d0a76653e67959a"
+        },
+        {
+          "sequence": 882,
+          "pool_id": "n-286eb0723ee72120"
+        },
+        {
+          "sequence": 888,
+          "pool_id": "n-044b1332586cd0c6"
+        }
+      ],
+      "note": "Оперативная серия релизов. №828 https://allenai.org/blog/molmoweb2, №832 https://fish.audio/blog/fish-audio-s3-pro/, №882 https://www.stepfun.com/step-5/ (сравнение с Preview, уточнить дату), №888 https://subq.ai/introducing-subq-savant (уточнить цену, доступность и контекст). №830 и 852 кандидаты после проверки. Общий период 2–3 декабря; название выпуска с датой, индивидуальный заголовок. Открывать ближайший подходящий выпуск только после проверки и отдельного согласия главреда, не ждать квоты."
+    },
+    {
+      "group": "ai_toolkit_20261203",
+      "title": "ИИ-инструментарий: полезные открытые проекты",
+      "state": "collecting",
+      "primary_sequence": 865,
+      "members": [
+        {
+          "sequence": 865,
+          "pool_id": "n-8bee61d896b5e33a"
+        },
+        {
+          "sequence": 887,
+          "pool_id": "n-fb89575b05f0672d"
+        }
+      ],
+      "note": "№865 https://github.com/debpalash/voicestudio (проверить дату, зависимости, локальность, поддержку языков и лицензии); №887 https://github.com/pierridotite/mobile-agent-testers (проект с ноября, проверить требования и платные зависимости, реальный параллелизм). №897 и 898 кандидаты после проверки. Репозитории найдены, проекты самостоятельно не запускались. Открывать при наличии самостоятельной ценности и явного согласия главреда."
     },
     {
       "group": "ai_unusual_model_launches_20261203",
