@@ -29,6 +29,7 @@ test("owner article edits submit only a version-bound request, never rewrite the
    if(p==="/git/ref/heads/main")return Response.json({object:{sha:head}});
    if(p==="/contents/news.json?ref="+head)return box(rows,"d".repeat(40));
    if(p==="/contents/content/approved/one.json?ref="+head)return box(doc,sha);
+   if(p==="/contents/editorial_inbox/stories/one.json?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/data/article_edits/requests/one.json?ref="+head)return pending?box(pending,next):Response.json({}, {status:404});
    if(p==="/contents/data/article_edits/receipts/one.json?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/data/article_edits/requests/one.json"&&opts.method==="PUT"){
@@ -77,6 +78,7 @@ test("owner image and edit request commit atomically without overwriting publish
    if(p==="/git/ref/heads/main")return Response.json({object:{sha:head}});
    if(p==="/contents/news.json?ref="+head)return box(rows,"d".repeat(40));
    if(p==="/contents/content/approved/one.json?ref="+head)return box(doc,sha);
+   if(p==="/contents/editorial_inbox/stories/one.json?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/data/article_edits/requests/one.json?ref="+head||p==="/contents/data/article_edits/receipts/one.json?ref="+head||p==="/contents/"+upload+"?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/"+asset+"?ref="+head)return Response.json({}, {status:existing?200:404});
    if(p==="/git/commits/"+head)return Response.json({tree:{sha:"e".repeat(40)}});
@@ -144,10 +146,14 @@ test("approved queued article is readable without cover and submits a version-bo
    assert.equal((await send({...d,target:"main"})).status,400);
    assert.equal((await send({...d,base_sha:next})).status,409);
    assert.equal(writes.length,0);
+   const {target,...legacy}=d;
+   const accepted=await send(legacy);assert.equal(accepted.status,202,await accepted.clone().text());
+   assert.equal(pending.target,"inbox");assert.equal(pending.base_sha,sha);
+   pending=null;writes.length=0;
    // Article is released after opening the editor. Exact original survives
    // and can still be submitted to the same request/receipt mechanism.
    published=true;
-   const res=await send(d);assert.equal(res.status,202,await res.clone().text());
+   const res=await send(legacy);assert.equal(res.status,202,await res.clone().text());
    assert.equal(pending.target,"inbox");assert.equal(pending.base_sha,sha);assert.equal(writes[0].branch,"main");
    assert.equal((await send(d)).status,409);assert.equal(writes.length,1);
  }finally{globalThis.fetch=saved}
