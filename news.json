@@ -11172,5 +11172,36 @@
       "elevenlabs"
     ],
     "products": []
+  },
+  {
+    "title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
+    "summary": "Anthropic объявила об экспериментальной 14-дневной паузе перед использованием новых передовых моделей для улучшения следующих поколений ИИ. Google уже привлекает агентов к экспериментам над Gemini, а исследователи проверяют способность Qwen изменять собственные веса.",
+    "published": "2026-12-03",
+    "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "cover": "assets/editorial/anthropic-ai-self-improvement-20261130.webp",
+    "rubric": "news",
+    "vk_title": "🛑 Anthropic вводит ОГРАНИЧИТЕЛЬ скорости развития ИИ",
+    "vk_summary": "Google уже доверяет нейросетям часть экспериментов над следующим Gemini, а исследователи продемонстрировали способность Qwen самостоятельно улучшать свои параметры. Anthropic объявила о двухнедельной паузе перед привлечением новых передовых моделей к разработке их преемников.",
+    "published_at_utc": "2026-12-03T14:30:57Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-30",
+    "id": "anthropic-ai-self-improvement-20261130",
+    "url": "articles/anthropic-ai-self-improvement-20261130/",
+    "topics": [
+      "models",
+      "safety",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "google",
+      "alibaba",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "gemini",
+      "qwen"
+    ]
   }
 ]
