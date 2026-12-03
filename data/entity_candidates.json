@@ -1222,6 +1222,19 @@
           "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
         }
       ]
+    },
+    {
+      "key": "google-search",
+      "name": "Google Search",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "google-search-ai-training-controls-20261130",
+          "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      ]
     }
   ]
 }
