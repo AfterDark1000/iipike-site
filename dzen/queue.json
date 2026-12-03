@@ -2,79 +2,63 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/aw7HFC_92g6vLZNX",
-      "title": "Секрет Авито: вещью можно пользоваться месяц и даже год, а потом вернуть продавцу",
-      "published_at": "2026-12-01T13:21:26.000Z",
-      "source_name": "Блог НЕгуры",
-      "first_seen_at": "2026-12-01T22:19:08.367Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/aw59YKKaLQZWzSHb",
-      "title": "Новогодние коктейли от ChatGPT: три рецепта с алкоголем и без",
-      "published_at": "2026-12-01T09:13:00.000Z",
+      "url": "https://dzen.ru/a/aw10I3yfRhM6FMuO",
+      "title": "Нейросеть для доклада: как собрать выступление из заметок и не выдумать факты",
+      "published_at": "2026-12-03T03:02:04.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-01T22:19:07.767Z",
+      "first_seen_at": "2026-12-03T03:30:08.781Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/aw5JpAJ8-RbBzM-c",
-      "title": "Как сэкономить лимиты GrokBot: 7 пожирателей ресурсов + промпт для самоаудита ботов",
-      "published_at": "2026-12-01T04:19:56.000Z",
-      "source_name": "Наташа Нагорнова",
-      "first_seen_at": "2026-12-01T22:19:08.655Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/awMVgv8-YWVOFKU-",
-      "title": "ChatGPT и AI-агент: в чём разница и почему это не одно и то же?",
-      "published_at": "2026-12-01T04:19:29.000Z",
-      "source_name": "У Марии. Приручаем нейросети",
-      "first_seen_at": "2026-12-01T22:19:08.069Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/aw1aPYUhDhT_2XW0",
-      "title": "Claude в России: как проверить доступ и не путать язык с регионом",
-      "published_at": "2026-12-01T03:02:32.000Z",
+      "url": "https://dzen.ru/a/aw6DI95TJGTNIPPk",
+      "title": "Ужин без духовки: ChatGPT придумал меню, когда вся техника занята",
+      "published_at": "2026-12-02T12:01:54.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-01T22:19:07.767Z",
+      "first_seen_at": "2026-12-03T03:30:08.781Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/aw6u4gJ8-RbBueJG",
+      "title": "Как нейросеть собирает ответ по кусочкам: объясняю так, чтобы поняла моя бабушка",
+      "published_at": "2026-12-02T05:01:36.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-03T03:30:08.781Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-01T22:19:06.628Z",
+      "attempted_at": "2026-12-03T03:30:07.812Z",
       "failures": 0,
-      "next_at": "2026-12-01T23:19:06.628Z"
+      "next_at": "2026-12-03T04:30:07.812Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-01T22:19:07.767Z",
+      "attempted_at": "2026-12-03T03:30:08.781Z",
       "failures": 0,
-      "next_at": "2026-12-01T23:19:07.767Z"
+      "next_at": "2026-12-03T04:30:08.781Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-01T22:19:08.069Z",
+      "attempted_at": "2026-12-03T03:30:09.126Z",
       "failures": 0,
-      "next_at": "2026-12-01T23:19:08.069Z"
+      "next_at": "2026-12-03T04:30:09.126Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-01T22:19:08.367Z",
+      "attempted_at": "2026-12-03T03:30:09.434Z",
       "failures": 0,
-      "next_at": "2026-12-01T23:19:08.367Z"
+      "next_at": "2026-12-03T04:30:09.434Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-01T22:19:08.655Z",
+      "attempted_at": "2026-12-03T03:30:09.756Z",
       "failures": 0,
-      "next_at": "2026-12-01T23:19:08.655Z"
+      "next_at": "2026-12-03T04:30:09.756Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 46758377220,
+    "id": 47028094838,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 5
+    "added": 3
   }
 }
