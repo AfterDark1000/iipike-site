@@ -673,6 +673,18 @@
           "source_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076514/crnc-20260930.htm"
         }
       ]
+    },
+    {
+      "key": "deepshard",
+      "name": "Deepshard",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "deepshard-truffle-home-ai-computer-20261130",
+          "source_url": "https://truffle.net/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1296,6 +1308,19 @@
         {
           "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
           "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
+        }
+      ]
+    },
+    {
+      "key": "truffle-1",
+      "name": "Truffle¹",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "company": "deepshard",
+      "evidence": [
+        {
+          "article_id": "deepshard-truffle-home-ai-computer-20261130",
+          "source_url": "https://truffle.net/"
         }
       ]
     }
