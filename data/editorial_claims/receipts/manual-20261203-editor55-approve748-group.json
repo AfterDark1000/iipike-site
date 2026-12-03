@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261203-editor55-approve748-group.json",
+  "request_sha256": "01548a4d79512985adaedc4841e6ea99888b39831f2317a06c68fead53038d44",
+  "worker": "hpii-manual-editor",
+  "status": "rejected",
+  "error": "Included candidate is not a member of this group"
+}
