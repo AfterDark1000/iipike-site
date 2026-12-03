@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261203",
+    "title": "ИИ-инструментарий: полезные открытые проекты",
+    "state": "collecting",
+    "primary_sequence": 865,
+    "members": [
+      {
+        "sequence": 865,
+        "pool_id": "n-8bee61d896b5e33a"
+      },
+      {
+        "sequence": 887,
+        "pool_id": "n-fb89575b05f0672d"
+      }
+    ],
+    "note": "№865 https://github.com/debpalash/voicestudio (проверить дату, зависимости, локальность, поддержку языков и лицензии); №887 https://github.com/pierridotite/mobile-agent-testers (проект с ноября, проверить требования и платные зависимости, реальный параллелизм). №897 и 898 кандидаты после проверки. Репозитории найдены, проекты самостоятельно не запускались. Открывать при наличии самостоятельной ценности и явного согласия главреда."
+  }
+}
