@@ -685,6 +685,30 @@
           "source_url": "https://truffle.net/"
         }
       ]
+    },
+    {
+      "key": "granola",
+      "name": "Granola",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ]
+    },
+    {
+      "key": "match-group",
+      "name": "Match Group",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1321,6 +1345,45 @@
         {
           "article_id": "deepshard-truffle-home-ai-computer-20261130",
           "source_url": "https://truffle.net/"
+        }
+      ]
+    },
+    {
+      "key": "granola",
+      "name": "Granola",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "company": "granola",
+      "evidence": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ]
+    },
+    {
+      "key": "hinge",
+      "name": "Hinge",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "company": "match-group",
+      "evidence": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ]
+    },
+    {
+      "key": "tinder",
+      "name": "Tinder",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "company": "match-group",
+      "evidence": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
         }
       ]
     }
