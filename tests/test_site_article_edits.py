@@ -179,7 +179,7 @@ class QueuedArticleEditTests(unittest.TestCase):
             Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
             self.assertGreaterEqual(upload.stat().st_size,5000)
             self.assertLessEqual(upload.stat().st_size,450000)
-            added=body+"\\n\\n![Дополнительная картинка](illustrations/"+slug+"/"+name+")"
+            added=body+"\n\n![Дополнительная картинка](illustrations/"+slug+"/"+name+")"
             req={"schema_version":1,"article_id":slug,"request_id":"2"*32,"base_sha":sha,
                  "target":"inbox","article_markdown":added,"illustration":{"name":name,"sha":git_blob(upload)}}
             original=git("show","origin/editorial-intake:editorial_inbox/stories/"+slug+".json")
@@ -204,7 +204,7 @@ class QueuedArticleEditTests(unittest.TestCase):
             upload.parent.mkdir(parents=True,exist_ok=True)
             Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
             rejected=dict(req,request_id="3"*32,base_sha="0"*40,
-                          article_markdown=added+"\\n\\nИзменённый текст.",
+                          article_markdown=added+"\n\nИзменённый текст.",
                           illustration={"name":name,"sha":git_blob(upload)})
             request.write_text(json.dumps(rejected))
             process(root)
