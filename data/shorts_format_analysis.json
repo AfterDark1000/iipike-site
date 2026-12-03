@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-01T19:56:10Z",
+  "generated_at_utc": "2026-12-03T01:07:03Z",
   "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,170 +9,194 @@
   },
   "videos": [
     {
-      "id": "u_4Gg2AJDck",
-      "url": "https://www.youtube.com/shorts/u_4Gg2AJDck",
-      "title": "😱 3 Simple Science Experiments That Look Like Magic✨🧪 #shorts",
-      "channel": "Prabu's Fact Zone",
-      "published_at": "2026-11-30T05:45:25Z",
-      "duration_seconds": 38,
-      "views": 45024,
+      "id": "Ltx5hLy_dkM",
+      "url": "https://www.youtube.com/shorts/Ltx5hLy_dkM",
+      "title": "🍧💐🍦 #piyumaliedirisinghe #shorts #new #short #funny #usa #funnyshorts #ytshorts #ytshortsindia #song",
+      "channel": "P & E Vibez",
+      "published_at": "2026-11-30T12:00:08Z",
+      "duration_seconds": 120,
+      "views": 97908,
       "likes": null,
-      "subscribers": 53900,
+      "subscribers": 32100,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-01T19:56:10Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 1285.0,
-      "rank_score": 11.85,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Video demonstrates a compilation of DIY science experiments and optical illusion tricks, including dropping a paper clip onto a tissue in a glass of water, reversing arrows through a water glass, blowing up a balloon inside a bottle with a hole, paper towel water absorption between colored glasses, and a floating paper ghost held by a magnet.",
-        "observed_audio": "Voiceover commentary in a South Asian language explaining each experiment step-by-step, accompanied by upbeat background music and sound effect transitions.",
-        "hook_0_3s": "A close-up shot of hands placing a tissue with a paper clip onto a spoon over a glass of water, immediately raising curiosity about the trick.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Hands place a tissue paper on a spoon over a glass of water containing colored paper clips.",
-            "editing": "Direct cut, fast-paced educational compilation intro.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04 - 00:11",
-            "visible_action": "A countdown number 3 appears, followed by a demonstration where pouring water behind a paper with directional arrows visually flips their direction.",
-            "editing": "Animated countdown transition cut to demonstration.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:12 - 00:19",
-            "visible_action": "Countdown number 2. A man tries to inflate a balloon inside a plastic bottle with and without a hole punched at the bottom.",
-            "editing": "Fast-paced jump cuts showing failure and success.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:25",
-            "visible_action": "Colored water transferring between glasses using paper towels as wicks.",
-            "editing": "Transition featuring like and heart emojis overlay.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26 - 00:37",
-            "visible_action": "Countdown number 1. Crafting a small paper ghost with a thread attached, then using a magnet to make it float in the air.",
-            "editing": "Quick tutorial cuts culminating in a final reveal.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Compilation of quick DIY science tricks and optical illusions structured around a countdown format to retain viewer attention.",
-        "transfer_to_hpii": "Create a fast-paced countdown compilation format showcasing bizarre AI capabilities or prompt hacks to engage viewers immediately.",
-        "what_not_to_copy": "Do not copy physical science experiment steps or use unrelated voiceover content directly.",
-        "limitations": "Audio language is not fully transcribed, focusing only on visual sequence and structural pacing.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-01T19:56:15Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "OhK3zORvANo",
-      "url": "https://www.youtube.com/shorts/OhK3zORvANo",
-      "title": "All Human Body Organs Explained in 3D 😱 | Amazing Human Anatomy Facts | Full Body GuideEnglish",
-      "channel": "Vlog Se Gyan Tak – Chandan",
-      "published_at": "2026-11-28T05:21:09Z",
-      "duration_seconds": 177,
-      "views": 327639,
-      "likes": 12664,
-      "subscribers": 58800,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-01T19:56:10Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": null,
-      "rank_score": 9.75,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "An animated skeleton with partial muscle overlay and a headband stands in a light blue medical-style room. The video presents various internal organs and anatomical systems with 3D CGI close-ups, while the skeleton points to different parts of the body.",
-        "observed_audio": "Voiceover in Hindi explaining the functions of different human organs accompanied by sound effects and background music.",
-        "hook_0_3s": "Skeleton character standing in a room with a light blue background, gesturing towards the body while voiceover introduces the human body.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Skeleton stands in medical room and points to its body.",
-            "editing": "Direct cut to internal body layout animation.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:08",
-            "visible_action": "Skeleton points to its brain.",
-            "editing": "Zoom into detailed 3D animation of the brain.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:17",
-            "visible_action": "Skeleton points to its chest.",
-            "editing": "Zoom into 3D animation of the heart pumping blood.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Educational anatomical 3D CGI showcase paired with a skeleton guide character explaining organ functions using humor and direct address.",
-        "transfer_to_hpii": "Use an anthropomorphic guide character (like an AI assistant avatar) inside a simulated lab environment to break down complex machine learning architectures or data pipelines organ by organ.",
-        "what_not_to_copy": "Do not copy the medical organ anatomy or the exact framing of the skeleton pointing to organs.",
-        "limitations": "Audio translation and specific technical anatomical terms are inferred from context and voiceover tone.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-01T19:56:22Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "PmxiIHX5mvM",
-      "url": "https://www.youtube.com/shorts/PmxiIHX5mvM",
-      "title": "ek tir se do nisane end tk dekho #explore #comedy #funny",
-      "channel": "Chaudhari Pradip",
-      "published_at": "2026-11-27T06:29:27Z",
-      "duration_seconds": 11,
-      "views": 33158,
-      "likes": null,
-      "subscribers": 666,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-01T19:56:10Z",
+      "statistics_checked_at": "2026-12-03T01:07:03Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 5.6,
-      "rank_score": 9.67,
+      "growth_views_per_hour": 833.4,
+      "rank_score": 12.53,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Dva molodykh cheloveka stoyat v parke. Odin derzhit igrushuchnyy luk s streloy, vtoroy smotrit na nego. Na sleduyushchikh kadrakh pokazan muzhchina na skameike, v kotorogo popala strela s prisoskoi, a devushki na fone smeiutsya.",
-        "observed_audio": "Rech na inostrannom yazyke, smekh, zvuki popadaniya i emotsionalnye vozglasy.",
-        "hook_0_3s": "Demonstratsiya igrushuchnogo luka i uverennyy vyrazhenie litsa personazha, privlekayushchee vnimanie kozhnoi situatsii.",
+        "observed_visuals": "Девушка в светлой рубашке и джинсах находится на массовом мероприятии, открывает брендированную коробку, участвует в активностях, показывает плакаты и пробует мороженое.",
+        "observed_audio": "Фоновая музыка и закадровый голос на иностранном языке.",
+        "hook_0_3s": "Девушка держит гигантский надувной рожок мороженого на фоне открытой площадки и улыбается в камеру.",
         "timeline": [
           {
-            "time": "00:00 - 00:02",
-            "visible_action": "Molodoi chelovek v krasnoi futbolke i ochkakh tselitsya iz igrushuchnogo luka, ryadom stoyit chelovek v zheltoi odezhde.",
-            "editing": "Staticheskiy plan s neznachitelnym priblizheniem.",
+            "time": "00:00",
+            "visible_action": "Девушка рядом с гигантским надувным рожком мороженого",
+            "editing": "динамичная нарезка кадров",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:05",
-            "visible_action": "Dialog personazhey, odin iz nikh pytaetsya strelyat.",
-            "editing": "Skleyka srednego plana.",
+            "time": "00:02",
+            "visible_action": "Девушка держит коробку с логотипом",
+            "editing": "склейка плана",
             "confidence": "seen"
           },
           {
-            "time": "00:06 - 00:10",
-            "visible_action": "Pokaz retsipienta na skameike, v golovu kotorogo popala strela, rezkaya reaktsiya i ubeganie strelkov.",
-            "editing": "Dinamichnaya smena kadrov (skleyka).",
+            "time": "00:10",
+            "visible_action": "Девушка распаковывает приглашение из коробки",
+            "editing": "быстрая смена кадров",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:22",
+            "visible_action": "Посещение праздничной площадки с аркой и толпой людей",
+            "editing": "монтажная склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:38",
+            "visible_action": "Участие в интерактивных зонах, играх и фотокабине",
+            "editing": "динамичный ряд коротких дублей",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:24",
+            "visible_action": "Покупка и дегустация мороженого в упаковках",
+            "editing": "ритмичный монтаж под аудиодорожку",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Komediynyy sketch s neozhidannym i absurdnym finale, postroennyy na kontrastakh ozhidaniya i realnosti.",
-        "transfer_to_hpii": "ispolzovat strukturu 'neozhidannyy rezultat deystviya' dlya demonstratsii togo, kak noveishaya neiroset odnovremenno reshayut neskolko neobychnykh zadach, vyzyvaya udivlenie u polzovateley.",
-        "what_not_to_copy": "Nelzya kopirovat detskuyu igrushku, yavnuyu postanovku i stseny nASILiya/popadaniya predmetov v lyudey.",
-        "limitations": "Perevod rechi ne osuschestvlyalsya, opisanie osnovano tolko na vizualnom ryade i zvuchanii.",
+        "format_mechanic": "Динамичный влог-обзор события с демонстрацией локаций, интерактивных зон и распаковки подарков",
+        "transfer_to_hpii": "Использовать ритмичную нарезку быстрых кадров с демонстрацией инновационных ИИ-гаджетов или интерфейсов для презентации технологической новости",
+        "what_not_to_copy": "Дословный сюжет с обзором праздника мороженого и конкретные элементы брендинга",
+        "limitations": "Перевод закадровой речи не производился из-за отсутствия точного знания языка, оценивался визуальный ряд и общая структура",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-01T19:56:26Z",
+      "analyzed_at_utc": "2026-12-03T01:07:09Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "zaWs6MDH5hQ",
+      "url": "https://www.youtube.com/shorts/zaWs6MDH5hQ",
+      "title": "ചന്ദ്രൻ എന്താ നമ്മുടെ കൂടെ വരുന്നത്? 🌕|നമ്മൾ എവിടെ പോയാലും ചന്ദ്രൻ കൂടെയുണ്ടോ? 😳 |Moon Follows You?!",
+      "channel": "enthyeee ",
+      "published_at": "2026-11-30T11:30:12Z",
+      "duration_seconds": 47,
+      "views": 29110,
+      "likes": null,
+      "subscribers": 262,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-03T01:07:03Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 320.9,
+      "rank_score": 12.35,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Animated video featuring a character on a bus at night, looking out the window at the moon, followed by explanatory diagrams and charts about parallax.",
+        "observed_audio": "Voiceover narration in Malayalam accompanied by sound effects and background music.",
+        "hook_0_3s": "Animated character looking out of a bus window at night while dialogue plays.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Animated character looking surprised inside a bus at night.",
+            "editing": "Direct cut to bus scene",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03",
+            "visible_action": "Bus moving past trees and houses with the moon visible in the sky.",
+            "editing": "Pan/scroll animation",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:24",
+            "visible_action": "Diagram illustrating parallax effect with the moon and earth.",
+            "editing": "Graphic animation cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:46",
+            "visible_action": "Close-up on animated character's face.",
+            "editing": "Zoom-in cut",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Educational storytelling using animation and optical phenomenon explanation (parallax) to answer a common everyday observation.",
+        "transfer_to_hpii": "Explain complex AI phenomena (like hallucinations or deepfakes) using a relatable everyday visual illusion analogy, keeping viewer attention with fast-paced educational graphic breakdowns.",
+        "what_not_to_copy": "Do not copy the specific character design or the exact narrative about the moon and the bus.",
+        "limitations": "Audio translation is inferred from visual context and general phrasing; exact subtitle text differs slightly from spoken words.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-03T01:07:13Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "ME4f7Hb5R9g",
+      "url": "https://www.youtube.com/shorts/ME4f7Hb5R9g",
+      "title": "🎈 CAN A BALLOON SURVIVE THIS CRAZY EXPERIMENT? 😱🔥 #viral #shortvideo #shorts #explore #feed",
+      "channel": "Navneet Mandal Vlogs",
+      "published_at": "2026-11-28T00:59:34Z",
+      "duration_seconds": 33,
+      "views": 36512,
+      "likes": 954,
+      "subscribers": 1840,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-03T01:07:03Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 6.8,
+      "rank_score": 9.38,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "The video features a split-screen style or alternating cuts between a life-hack/experiment video (showing a red balloon over a candle, bursting, then filled with water and held over a candle without bursting) and a young man reacting, repeating the experiment on a small table with a traditional oil lamp (diya), and showing a phone/subscription call-to-action.",
+        "observed_audio": "Voiceover in Hindi explaining the experiment, reacting with surprise, and giving instructions/calls to action, accompanied by sound effects and background music.",
+        "hook_0_3s": "A red balloon is held directly over a burning candle, instantly establishing the core experiment premise.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:01",
+            "visible_action": "A red balloon is placed over a candle flame and pops.",
+            "editing": "Direct cut to experiment footage.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:02 - 00:05",
+            "visible_action": "A young man sitting at a table with a lit diya tries the first step, and the balloon pops, causing him to react.",
+            "editing": "Cut to the creator reacting in his room.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09 - 00:12",
+            "visible_action": "Footage shows filling a balloon with water from a tap, followed by the creator filling his own balloon with water.",
+            "editing": "Fast cuts between the reference life-hack and the creator's replication.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:20 - 00:24",
+            "visible_action": "The creator holds a phone and points to the screen, displaying like and subscribe prompts.",
+            "editing": "On-screen graphics overlay for subscription.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:25 - 00:32",
+            "visible_action": "The creator tests the water balloon over the diya, successfully demonstrating that it doesn't pop, then drops a balloon to show it bursting on the ground.",
+            "editing": "Final outcome reveal and concluding clips.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Reaction and replication of a viral life-hack/experiment video using split/alternating narrative structure to test validity in real-time.",
+        "transfer_to_hpii": "Create a reaction/verification video format where an AI news anchor or expert tests out viral AI tools or claims live on camera to prove whether they actually work or are fake.",
+        "what_not_to_copy": "Do not copy the exact balloon and candle experiment or childish physical props; focus on the validation/debunking structure.",
+        "limitations": "Audio translation relies on general context as exact dialogue translation nuances might vary, but visual actions are clearly captured.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-03T01:07:18Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
