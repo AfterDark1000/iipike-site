@@ -117,6 +117,20 @@ class DzenRssTests(unittest.TestCase):
         self.assertEqual(len(self.items(render(self.root, [self.row]))), 1)
         self.assertEqual(len(self.items(render(self.root, [self.row]))), 1)
 
+    def test_illustration_without_caption(self):
+        from PIL import Image
+        from scripts.build_dzen_rss import draft_html
+        from scripts.site_rich_text import markdown_to_blocks
+        path = self.root / "assets/editorial/inline" / SLUG / "no-caption.webp"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        Image.new("RGB", (800, 450), "blue").save(path, "WEBP")
+        blocks = markdown_to_blocks(SOURCE + "\n\n![](illustrations/" + SLUG + "/no-caption.webp)")
+        images = {}
+        body = draft_html(self.root, SLUG, blocks, images)
+        self.assertIn('inline-no-caption.webp.jpg" alt=""></figure>', body)
+        self.assertNotIn("<figcaption></figcaption>", body)
+        self.assertEqual(len(images), 1)
+
     def test_native_draft_jpeg_cover_inline_and_table_with_stable_guid(self):
         import io
         from PIL import Image
