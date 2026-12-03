@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-54-checkpoint-669-20261203.json",
+  "request_sha256": "aa74940ef83e2dde86eb61103acb6c6412abf69b4c1f5cf56d13f99e37aa13b0",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-0d00942bc20a2bb8",
+  "pool_sequence": 669,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-03T05:01:45.600437+00:00",
+  "note": "№669: 27.11.2026 Лиам Бирн, председатель комитета Палаты общин, письмом к Pip White запросил полный отчёт METR или удалённые материалы и основания редактирования; ответ к 04.12: https://committees.parliament.uk/publications/56062/standard/pdf. Отчёт 05.11: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ — оценка 12.08–29.10, рост результатов в тестах 1.9x относительно прежнего темпа (ДИ 1.5–2.8), вероятно основная часть текущего ускорения связана с ИИ. Anthropic удалила большинство наиболее информативных доказательств, сохранив главные выводы; мотив — конфиденциальные сведения, способные ускорить конкурентов. METR признаёт этот характер исключённых сведений, не оценивая оправданность в целом. Право редактирования оговорено 15.10: https://www.anthropic.com/news/an-update-on-independent-evaluators. Перелинковка на https://dzen.ru/a/atHuS7ttX1YBEIwJ ID 6ad1ee4bbb6d5f5601108c09 подтверждена каталогами news.json и editorial_full_catalog.json; страница Дзена не открылась. На утверждении."
+}
