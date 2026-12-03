@@ -11278,5 +11278,35 @@
       "claude",
       "gemini"
     ]
+  },
+  {
+    "title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
+    "summary": "ShellBench проверил ИИ-агентов на бытовых поручениях, а Humanity’s First Exam от Google DeepMind — на элементарных вопросах. Испытания показали разрыв между точностью отдельных ответов и устойчивостью выполнения задач.",
+    "published": "2026-12-04",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    "cover": "assets/editorial/ai-everyday-task-limits-hfe-shellbench-20261124.webp",
+    "rubric": "news",
+    "vk_title": "📝 Лучшим нейросетям устроили БЫТОВОЙ экзамен",
+    "vk_summary": "ИИ-агентов попросили разобраться с повседневными поручениями, а языковые модели проверили на элементарных вопросах. Даже лидеры рейтингов оказались неспособны стабильно выполнять задания, с которыми справляется обычный человек.",
+    "published_at_utc": "2026-12-03T19:31:05Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-24",
+    "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
+    "url": "articles/ai-everyday-task-limits-hfe-shellbench-20261124/",
+    "topics": [
+      "models",
+      "agents"
+    ],
+    "companies": [
+      "google",
+      "hugging-face",
+      "openai",
+      "anthropic"
+    ],
+    "products": [
+      "gpt-6",
+      "gemini",
+      "claude"
+    ]
   }
 ]
