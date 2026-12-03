@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 7 · **Готовы:** 0 · **Ждут интервал:** 7 · **Срочная очередь:** 7 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 332
+**В очереди:** 8 · **Готовы:** 0 · **Ждут интервал:** 8 · **Срочная очередь:** 8 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 332
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -19,6 +19,7 @@
 | **5** | [⚡ Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-ai-self-improvement-20261130.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 18:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-ai-self-improvement-20261130.webp) |
 | **6** | [⚡ Учёные выяснили, почему высокие баллы нейросетей в медицинских тестах могут вводить в заблуждение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/medical-ai-test-reliability-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 19:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/medical-ai-test-reliability-20261127.webp) |
 | **7** | [⚡ Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-employment-hiring-sap-anthropic-20261130.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 20:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-employment-hiring-sap-anthropic-20261130.webp) |
+| **8** | [⚡ Появилась игра, в которой нейросеть командует человеком и оценивает его работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-unusual-projects-worker755-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 03.12.2026 21:52 (Усть-Катав)**; пауза до 03.12.2026 14:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-four-unusual-projects-worker755-20261127.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -26,7 +27,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Появилась игра, в которой нейросеть командует человеком и оценивает его работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-four-unusual-projects-worker755-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 10:13 · Срочно | Нет |
 | [Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-everyday-task-limits-hfe-shellbench-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 11:39 · Срочно | Нет |
 | [Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-indie-visual-cinema-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 14:53 · Срочно | Нет |
 | [Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/equity-ai-digital-replica-rights-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 16:04 · Срочно | Нет |
@@ -41,6 +41,7 @@
 | [Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/south-korea-tax-exam-ai-cheating-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:35 | Нет |
 | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:59 | Нет |
 | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 11:56 | Нет |
+| [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 13:52 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
