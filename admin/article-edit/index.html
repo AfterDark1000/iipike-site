@@ -34,11 +34,13 @@ main{max-width:1440px}textarea{width:100%;min-height:460px;padding:14px;border:1
 <header class="mast"><div><a href="/admin/">← Пульт публикаций</a><h1>Редактирование статьи</h1><span>Одна редакция для сайта и Дзена</span></div></header>
 <main>
 <p id="status" role="status" aria-live="polite">Проверяю доступ…</p>
-<section id="picker" hidden><label for="search">Найти опубликованную статью</label><input id="search" type="search" placeholder="Заголовок или ID" autocomplete="off"><div id="searchResults"></div></section>
+<section id="picker" hidden><label for="search">Найти опубликованную статью</label> <a href="/admin/">Статьи в очереди ↗</a><input id="search" type="search" placeholder="Заголовок или ID" autocomplete="off"><div id="searchResults"></div></section>
 <section id="editor" hidden>
 <p><a id="publicLink" target="_blank" rel="noopener">Открыть опубликованную статью ↗</a> · <a href="/admin/article-edit/">Выбрать другую</a></p>
+<p id="queueNote" hidden>Статья в редакционной очереди. Изменения не меняют приоритет и время поступления. Если статья выйдет во время обработки, заявка будет проверена как правка опубликованной статьи.</p>
+<p><a id="recoveryImage" target="_blank" rel="noopener" hidden>Открыть сохранённую картинку из отклонённой заявки ↗</a></p>
 <p id="dzenWarning" class="warning" hidden>Эта статья уже подтверждена в Дзене. Сохранение обновит сайт и подготовленный текст, но не исправит публикацию в самом Дзене.</p>
-<p>Исправь текст, раздели абзацы, выдели важные фразы. Можно добавить иллюстрацию в текст. Заголовок, обложка и уже опубликованные изображения остаются прежними.</p>
+<p>Исправь текст, раздели абзацы, выдели важные фразы. Можно добавить иллюстрацию в текст. Заголовок, обложка и уже добавленные изображения остаются прежними.</p>
 <div class="article-context"><img id="cover" alt="Обложка статьи"><h2 id="title"></h2></div>
 <div class="editor-toolbar"><div class="toolbar"><button type="button" data-wrap="**">Жирный</button><button type="button" data-wrap="*">Курсив</button><button id="paragraph" type="button">Новый абзац</button><button id="heading" type="button">Подзаголовок</button><button id="addImage" type="button">＋ Картинка</button><input id="imageFile" type="file" accept="image/png,image/jpeg,image/webp" hidden style="display:none"><button id="restore" type="button">Восстановить оригинал</button></div><label class="sync-option"><input id="syncScroll" type="checkbox" checked> Синхронная прокрутка</label></div>
 <div class="pane-heading"><label for="body">Текст статьи</label><span>Предпросмотр</span></div>
