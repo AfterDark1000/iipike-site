@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 405,
+      "pool_id": "n-5e2ed9175eef8752",
+      "lane": "short",
+      "decision": "short"
+    }
+  ]
+}
