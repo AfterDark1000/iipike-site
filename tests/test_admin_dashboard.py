@@ -180,12 +180,13 @@ class AdminEditorialGatewayTests(unittest.TestCase):
 
 
     def test_cover_queue_positions_require_new_journal_format(self):
-        self.assertIn('coverOrderKnown:section(md[0],"## Требуют внимания").includes',self.html)
-        self.assertIn('coverPosition:ordered&&isWaiting?++coverNo:null',self.html)
-        self.assertIn('Поступление текста:',self.html)
-        self.assertIn('№ 1 — первая',self.html)
-        self.assertIn('порядок обложек пока не подтверждён',self.html)
-        self.assertIn('if(mode==="attention"&&!seg.includes',self.html)
+        html = ADMIN.read_text(encoding="utf-8")
+        self.assertIn('coverOrderKnown:section(md[0],"## Требуют внимания").includes',html)
+        self.assertIn('coverPosition:ordered&&isWaiting?++coverNo:null',html)
+        self.assertIn('Поступление текста:',html)
+        self.assertIn('№ 1 — первая',html)
+        self.assertIn('порядок обложек пока не подтверждён',html)
+        self.assertIn('if(mode==="attention"&&!seg.includes',html)
 
 
 if __name__ == "__main__":
