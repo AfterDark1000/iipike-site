@@ -147,7 +147,8 @@ test("approved queued article is readable without cover and submits a version-bo
    // Article is released after opening the editor. Exact original survives
    // and can still be submitted to the same request/receipt mechanism.
    published=true;
-   const res=await send(d);assert.equal(res.status,202,await res.clone().text());
+   const {target,...legacy}=d;
+   const res=await send(legacy);assert.equal(res.status,202,await res.clone().text());
    assert.equal(pending.target,"inbox");assert.equal(pending.base_sha,sha);assert.equal(writes[0].branch,"main");
    assert.equal((await send(d)).status,409);assert.equal(writes.length,1);
  }finally{globalThis.fetch=saved}
