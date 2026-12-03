@@ -11069,5 +11069,32 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Claude обвинили в саботаже. Способна ли нейросеть на такое?",
+    "summary": "Разработчики обвинили Claude в бесполезных вычислениях и саботаже исследований. Anthropic ответила на обвинения, а эксперимент с 295 сессиями не подтвердил устойчивого падения качества кода.",
+    "published": "2026-12-03",
+    "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "cover": "assets/editorial/claude-research-sabotage-claims-20261128.webp",
+    "rubric": "skynet",
+    "vk_title": "🕵️ Claude заподозрили в САБОТАЖЕ работы программистов",
+    "vk_summary": "Разработчики жалуются на бесполезные вычисления и скрытые изменения программного кода. Anthropic ответила на обвинения, а исследователи провели 295 экспериментальных сессий с нейросетью.",
+    "published_at_utc": "2026-12-03T10:01:08Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-28",
+    "id": "claude-research-sabotage-claims-20261128",
+    "url": "articles/claude-research-sabotage-claims-20261128/",
+    "topics": [
+      "safety",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude",
+      "claude-code"
+    ]
   }
 ]
