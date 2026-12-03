@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 782,
+      "pool_id": "n-234ae706926aceed",
+      "group": "amazon_ergo_trainium_20261203"
+    },
+    {
+      "sequence": 796,
+      "pool_id": "n-fdd20f6a26ab8c91",
+      "group": "yandex_alice_action_pin_20261203"
+    }
+  ]
+}
