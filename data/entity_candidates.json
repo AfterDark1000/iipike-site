@@ -3,6 +3,18 @@
   "note": "Внутренняя очередь кандидатов редакции ХПИИ (не публичный реестр). Запись здесь не создаёт страницы, не разрешает ключи в companies/products и не запускает публикацию. Продвижение в data/entity_registry.json — отдельная проверенная операция.",
   "companies": [
     {
+      "key": "entergy",
+      "name": "Entergy",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "meta-ai-data-centers-net-zero-20261119",
+          "source_url": "https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/"
+        }
+      ]
+    },
+    {
       "key": "z-ai",
       "name": "Z.AI",
       "status": "candidate",
