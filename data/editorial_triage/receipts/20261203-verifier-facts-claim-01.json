@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "request": "20261203-verifier-facts-claim-01.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    824,
+    823,
+    817,
+    813,
+    810,
+    795,
+    794,
+    666
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-f3b1f3da7b1f6f97",
+      "sequence": 824,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Обстоятельства звонков не подтверждены оригинальным сообщением.",
+      "task": "Найти оригинал @beth2049_114, подтвердить использование Meta Muse, число звонков и результаты записи в клиники.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-533e5e83a98fb0b3",
+      "sequence": 823,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Оригинальная демонстрация пока недоступна.",
+      "task": "Найти оригинал @CryptoKooX и фильм The Day After; кандидат в кинонакопитель.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c34184c7979e71f2",
+      "sequence": 817,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Авторское сообщение найдено, демонстрация не подтверждена.",
+      "task": "Найти работающую демонстрацию симулятора метро Бангалора или исходный код.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-55483d897459f334",
+      "sequence": 813,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Не подтверждены стадия и результаты испытаний.",
+      "task": "Найти первичный материал AIRI или Р-Фарм, дату представления на AI Journey и что именно испытали; не утверждать доказанную доставку лекарства в мозг.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b64a5ae8c299ac32",
+      "sequence": 810,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Не найдена оригинальная видеозапись.",
+      "task": "Найти оригинальное сообщение Томаса Домке и двадцатиминутный фильм.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-e3065c4804469525",
+      "sequence": 795,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Нет оригинальных серий и подтверждения авторства.",
+      "task": "Найти автора Heaven's Error и первые две серии; установить реальный вклад ИИ. Кандидат в кинонакопитель.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-af0ed71a1b0783dc",
+      "sequence": 794,
+      "sent_at": "2026-12-03T05:16:05+00:00",
+      "enrolled_at": "2026-12-03T05:16:05+00:00",
+      "reason": "Не установлен оригинальный проект и методика.",
+      "task": "Найти оригинальный проект CrowdGPT, код, дату и методику коллективного обучения.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-d5507a85f5327575",
+      "sequence": 666,
+      "sent_at": "2026-12-02T11:40:10+00:00",
+      "enrolled_at": "2026-12-02T11:40:10+00:00",
+      "reason": "Возможный повтор более старого проекта Sol, завершившегося в марте 2026 года.",
+      "task": "Найти оригинальный дневник эксперимента и установить, совпадает ли он с проектом Sol, завершившимся 4 марта. Сверить дату события, модель, длительность, урожай и наличие нового развития.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}

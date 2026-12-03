@@ -2364,8 +2364,11 @@
       "enrolled_at": "2026-12-02T11:40:10+00:00",
       "reason": "Возможный повтор более старого проекта Sol, завершившегося в марте 2026 года.",
       "task": "Найти оригинальный дневник эксперимента и установить, совпадает ли он с проектом Sol, завершившимся 4 марта. Сверить дату события, модель, длительность, урожай и наличие нового развития.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2376,8 +2379,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не установлен оригинальный проект и методика.",
       "task": "Найти оригинальный проект CrowdGPT, код, дату и методику коллективного обучения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2388,8 +2394,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Нет оригинальных серий и подтверждения авторства.",
       "task": "Найти автора Heaven's Error и первые две серии; установить реальный вклад ИИ. Кандидат в кинонакопитель.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2400,8 +2409,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не найдена оригинальная видеозапись.",
       "task": "Найти оригинальное сообщение Томаса Домке и двадцатиминутный фильм.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2412,8 +2424,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не подтверждены стадия и результаты испытаний.",
       "task": "Найти первичный материал AIRI или Р-Фарм, дату представления на AI Journey и что именно испытали; не утверждать доказанную доставку лекарства в мозг.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2424,8 +2439,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Авторское сообщение найдено, демонстрация не подтверждена.",
       "task": "Найти работающую демонстрацию симулятора метро Бангалора или исходный код.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2436,8 +2454,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Оригинальная демонстрация пока недоступна.",
       "task": "Найти оригинал @CryptoKooX и фильм The Day After; кандидат в кинонакопитель.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -2448,8 +2469,11 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Обстоятельства звонков не подтверждены оригинальным сообщением.",
       "task": "Найти оригинал @beth2049_114, подтвердить использование Meta Muse, число звонков и результаты записи в клиники.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261203-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-03T05:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     }
