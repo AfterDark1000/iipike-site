@@ -179,5 +179,14 @@ class AdminEditorialGatewayTests(unittest.TestCase):
         self.assertIn('EDITORIAL_RECORD_FOLDERS.has(match[1])', worker)
 
 
+    def test_cover_queue_positions_require_new_journal_format(self):
+        self.assertIn('coverOrderKnown:section(md[0],"## Требуют внимания").includes',self.html)
+        self.assertIn('coverPosition:ordered&&isWaiting?++coverNo:null',self.html)
+        self.assertIn('Поступление текста:',self.html)
+        self.assertIn('№ 1 — первая',self.html)
+        self.assertIn('порядок обложек пока не подтверждён',self.html)
+        self.assertIn('if(mode==="attention"&&!seg.includes',self.html)
+
+
 if __name__ == "__main__":
     unittest.main()
