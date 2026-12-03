@@ -115,6 +115,24 @@ class ArticleEditTests(unittest.TestCase):
             self.assertIn(jpeg,race_outputs)
             with self.assertRaisesRegex(ValueError,"published or changed"):
                 apply_inbox_request(root,SID,dict(queued,base_sha="0"*40))
+            second="owner-"+"c"*32+".webp"
+            second_upload=upload.parent/second
+            second_upload.write_bytes(upload.read_bytes())
+            batch=dict(request,article_markdown=added+"\n\n![Вторая картинка](illustrations/"+SID+"/"+second+")",
+                       illustrations=[request["illustration"],{"name":second,"sha":git_blob(second_upload)}])
+            batch.pop("illustration")
+            batch_outputs=apply_request(root,SID,batch)
+            self.assertIn(asset,batch_outputs)
+            self.assertIn(asset.parent/second,batch_outputs)
+            self.assertIn("editorial-carousel",batch_outputs[root/"articles"/SID/"index.html"])
+            self.assertIn("inline-"+second+".jpg",batch_outputs[root/"dzen-rss.xml"])
+            self.assertIn("inline-"+name+".jpg",batch_outputs[root/"dzen-rss.xml"])
+            self.assertFalse((asset.parent/second).exists())
+            bad=dict(batch,illustrations=[batch["illustrations"][0],{"name":second,"sha":"0"*40}])
+            with self.assertRaisesRegex(ValueError,"hash"):
+                apply_request(root,SID,bad)
+            self.assertFalse(asset.exists())
+            second_upload.unlink()
             outputs=apply_request(root,SID,request)
             self.assertFalse(asset.exists())
             self.assertEqual(outputs[asset],upload.read_bytes())
@@ -218,6 +236,7 @@ class QueuedArticleEditTests(unittest.TestCase):
             request.write_text(json.dumps(req))
             process(root)
             self.assertFalse(upload.exists())
+            self.assertFalse(second_file.exists())
             self.assertEqual(json.loads((root/DIR/"receipts"/request.name).read_text())["status"],"applied")
             upload.parent.mkdir(parents=True,exist_ok=True)
             Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
