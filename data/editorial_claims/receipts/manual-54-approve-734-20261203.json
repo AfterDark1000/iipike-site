@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-54-approve-734-20261203.json",
+  "request_sha256": "048f6afb2bfab4958ac444ca4e4d392922c50de0a7f277f5a60ce63a59827abd",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-0ce1702b545b0efe",
+  "pool_sequence": 734,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-02T11:50:40.192194+00:00",
+  "note": "Утверждено главредом 03.12.2026; статья, Threads и X записаны и проверены. №478 включён в статью. article_id=amazon-quick-office-ai-agents-20261130",
+  "merged_members": [
+    {
+      "pool_id": "n-490b2fd8a6f0f837",
+      "pool_sequence": 478,
+      "article_id": "amazon-quick-office-ai-agents-20261130"
+    }
+  ]
+}

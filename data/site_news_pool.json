@@ -7150,12 +7150,12 @@
       "summary": "21 ноября. AWS объявила веб-версию Quick, обновления расширения и интеграций Microsoft 365, продолжение работы агентов.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-22T18:28:16+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-03T05:00:45+00:00",
+      "article_id": "amazon-quick-office-ai-agents-20261130",
+      "note": "Объединено с №734, article_id=amazon-quick-office-ai-agents-20261130"
     },
     {
       "id": "n-9501c77fabd313d3",
@@ -10990,12 +10990,12 @@
       "summary": "AWS представила приложения для документов и таблиц с ИИ-агентами; требуется оригинал AWS.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-01T03:13:17+00:00",
       "review_started_at": "2026-12-02T11:50:40.192194+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "№734 + №478 (группа amazon_quick_office_20261130): 30.11 AWS анонсировала Quick Docs, Sheets, Slides: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work — совместное редактирование людьми и агентами, отдельный курсор, отслеживаемые правки, комментарии, источники, подключение бизнес-данных, >500 функций и сводные таблицы. Docs preview с декабря для одобренных администраторов в 5 регионах, Sheets/Slides preview январь 2027: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/. 21.11 веб-версия, фоновые агенты после закрытия вкладки, обновление интеграций Office: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/. GeekWire 30.11: импорт/экспорт Office, правки видны, Amazon сама использует Microsoft 365: https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/. Связь Claude Sheets: https://dzen.ru/a/avgp1eQVKmhwRwki ID 6af829d5e4152a6870470922 подтверждена обоими каталогами. №478 включён в статью; при approve included_pool_ids=['n-490b2fd8a6f0f837']. На утверждении."
+      "closed_at": "2026-12-03T05:00:45+00:00",
+      "article_id": "amazon-quick-office-ai-agents-20261130",
+      "note": "Утверждено главредом 03.12.2026; статья, Threads и X записаны и проверены. №478 включён в статью. article_id=amazon-quick-office-ai-agents-20261130"
     },
     {
       "id": "n-17797784794141c7",
