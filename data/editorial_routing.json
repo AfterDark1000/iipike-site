@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-03",
-  "source": "data/editorial_triage/requests/20261203-owner-move-338-accounting-short.json",
+  "source": "data/editorial_triage/requests/20261203-owner-move-405-reverb-short.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -1696,8 +1696,8 @@
     {
       "sequence": 405,
       "pool_id": "n-5e2ed9175eef8752",
-      "lane": "long",
-      "decision": "full"
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 406,
