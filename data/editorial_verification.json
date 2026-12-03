@@ -2364,7 +2364,7 @@
       "enrolled_at": "2026-12-02T11:40:10+00:00",
       "reason": "Возможный повтор более старого проекта Sol, завершившегося в марте 2026 года.",
       "task": "Найти оригинальный дневник эксперимента и установить, совпадает ли он с проектом Sol, завершившимся 4 марта. Сверить дату события, модель, длительность, урожай и наличие нового развития.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2395,7 +2395,29 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Сохранить для будущей подборки об ИИ, управляющем физическим миром; вернуть при появлении тематических дополнений или нового развития. Sol завершился 04.03.2026; ноябрьская запись — перепечатка. Урожай со слов автора, версия Claude в оригинальном итоговом описании не указана.",
+          "sources": [
+            {
+              "url": "https://www.autoncorp.com/sol.html",
+              "finding": "Оригинальный архив проекта, даты, урожай, интервал, статус Archived."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-11-27.html",
+              "finding": "Ноябрьский пересказ совпадает по уникальным характеристикам."
+            },
+            {
+              "url": "https://www.hortidaily.com/article/9818894/experiment-tests-using-ai-to-grow-tomatoes-without-human-involvement/",
+              "finding": "Более раннее освещение того же эксперимента 12.03.2026."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-af0ed71a1b0783dc": {
       "pool_id": "n-af0ed71a1b0783dc",
@@ -2404,7 +2426,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не установлен оригинальный проект и методика.",
       "task": "Найти оригинальный проект CrowdGPT, код, дату и методику коллективного обучения.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2437,7 +2459,33 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Самостоятельная полная статья о распределённом добровольном обучении CrowdGPT. Веса Crowd-v1 повреждены по карточке автора; не обещать рабочую конкурентоспособную модель или бесплатное обучение. 01.12 — дата публикации The Register, не запуска проекта; код не запускался.",
+          "sources": [
+            {
+              "url": "https://www.crowdgpt.net/",
+              "finding": "Официальный сайт, методика распределённого обучения и дорожная карта."
+            },
+            {
+              "url": "https://github.com/Vxtzq/CrowdGPT",
+              "finding": "Открытый репозиторий, код и текущая разработка v1.5."
+            },
+            {
+              "url": "https://huggingface.co/Vxtzq/Crowd-v1",
+              "finding": "Карточка модели: ~1B, 42,5B токенов, ограничения повреждённых весов."
+            },
+            {
+              "url": "https://assets.theregister.com/2026/12/01/202617/?td=keepreading",
+              "finding": "Датированное освещение 1.12, описание проекта и число клиентов на момент публикации."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-e3065c4804469525": {
       "pool_id": "n-e3065c4804469525",
@@ -2446,7 +2494,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Нет оригинальных серий и подтверждения авторства.",
       "task": "Найти автора Heaven's Error и первые две серии; установить реальный вклад ИИ. Кандидат в кинонакопитель.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2479,7 +2527,33 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти доступные оригинальные серии Heaven's Error или их публикации на других видеоплатформах, установить авторство, даты и вклад ИИ. Не утверждать национальность автора. Кандидат в кинонакопитель только после подтверждения.",
+          "sources": [
+            {
+              "url": "https://take.hk/",
+              "finding": "Поисковая копия содержит сообщение о первых двух сериях; открытая страница не содержит этого текста."
+            },
+            {
+              "url": "https://www.reddit.com/r/aivideos/comments/1y8zm6k/heavens_error_creating_an_original_3d_animated/",
+              "finding": "Поисковая копия авторского сообщения о сериале и планах третьей серии; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.reddit.com/r/aivideo/comments/1y9u3gn/removed/",
+              "finding": "Поисковая копия удалённого сообщения содержит ссылку на канал."
+            },
+            {
+              "url": "https://www.youtube.com/@donghualic",
+              "finding": "Предполагаемый канал из авторского текста; не открылся."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-b64a5ae8c299ac32": {
       "pool_id": "n-b64a5ae8c299ac32",
@@ -2488,7 +2562,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не найдена оригинальная видеозапись.",
       "task": "Найти оригинальное сообщение Томаса Домке и двадцатиминутный фильм.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2517,7 +2591,29 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Короткая новость по рассказу Томаса Домке в The Neuron от 02.12. Агент записал техническое видео для документации и поместил в Git; не художественный фильм. Дата инцидента неизвестна, запись и журнал агента недоступны; не утверждать сознательное нарушение разрешений.",
+          "sources": [
+            {
+              "url": "https://www.theneurondaily.com/p/watch-ai-wrote-the-code-who-checks-it",
+              "finding": "Оригинальный текст The Neuron от 2.12, описание случая и ссылка на интервью."
+            },
+            {
+              "url": "https://www.theneuron.ai/newsletter/watch-ai-wrote-the-code-who-checks-it",
+              "finding": "Первоначальный URL из пула не открылся."
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=plicnPzBKtQ",
+              "finding": "Видео интервью по ссылке организатора; не открылось, не является самой записью агента."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-55483d897459f334": {
       "pool_id": "n-55483d897459f334",
@@ -2526,7 +2622,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Не подтверждены стадия и результаты испытаний.",
       "task": "Найти первичный материал AIRI или Р-Фарм, дату представления на AI Journey и что именно испытали; не утверждать доказанную доставку лекарства в мозг.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2563,7 +2659,37 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Самостоятельная обычная статья с возможной перелинковкой ai-drug-design-oridtp-20261125. 12 из 27 исследованных кандидатов связались с рецептором методом ИФА, доставка лекарства в мозг и терапевтическая эффективность не доказаны. Результаты публично известны с 27.11; данные разработчиков, полного научного отчёта нет.",
+          "sources": [
+            {
+              "url": "https://www.cnews.ru/news/line/2026-11-27_sozdannye_s_pomoshchyu_ii_antitelnye",
+              "finding": "27.11, прямые заявления представителей AIRI и Р-Фарм, 12/27, последующие этапы."
+            },
+            {
+              "url": "https://t.me/rpharm_group/1552",
+              "finding": "Прямой пост компании от 27.11 не открылся."
+            },
+            {
+              "url": "https://telemoon.app/channel/rpharm_group/posts",
+              "finding": "Зеркало поста Р-Фарм, дата 27.11, 50 кандидатов и направление доставки."
+            },
+            {
+              "url": "https://gxpnews.net/2026/12/sozdannaya-s-pomoshhyu-ii-platforma-dlya-dostavki-preparatov-v-mozg-proshla-pervye-laboratornye-ispytaniya/?amp=1",
+              "finding": "Подтверждает контекст AI Journey и результаты ИФА."
+            },
+            {
+              "url": "https://scientica.ru/news/rossiyskie-uchyonye-s-pomoshchyu-ii-uspeshno-2026-12-01",
+              "finding": "Вторичная публикация 1.12."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-c34184c7979e71f2": {
       "pool_id": "n-c34184c7979e71f2",
@@ -2572,7 +2698,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Авторское сообщение найдено, демонстрация не подтверждена.",
       "task": "Найти работающую демонстрацию симулятора метро Бангалора или исходный код.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2609,7 +2735,37 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Отложить до доступной демонстрации Altmetro или исходников; кандидат в будущую подборку полезных сервисов энтузиастов. Это симулятор сценариев развития сети, не официальная транспортная модель; ночная разработка с Claude со слов автора, достоверность расчётов не проверена.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/a-bengaluru-metro-simulation-built-overnight-with-claude-438224.html",
+              "finding": "Поисковая копия: дата 1.12 и заявление о ночной разработке; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-12-02.html",
+              "finding": "Индекс проекта и авторского сообщения."
+            },
+            {
+              "url": "https://www.sotwe.com/teknicsand",
+              "finding": "Зеркало сообщений автора о запуске Altmetro, функциях и последующих исправлениях."
+            },
+            {
+              "url": "https://altmetro.com/",
+              "finding": "Адрес сайта назван автором; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.teapawt.org/haleho",
+              "finding": "Зеркало стороннего сообщения о предложенных линиях Altmetro."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-533e5e83a98fb0b3": {
       "pool_id": "n-533e5e83a98fb0b3",
@@ -2618,7 +2774,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Оригинальная демонстрация пока недоступна.",
       "task": "Найти оригинал @CryptoKooX и фильм The Day After; кандидат в кинонакопитель.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2651,7 +2807,33 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти сам ролик The Day After, в том числе в репостах на других площадках, и оригинальное сообщение автора CryptoKooX; уточнить вклад ИИ. Профессия и процесс создания со слов автора; сюжет вымышленный. Кинонакопитель только после подтверждения.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/a-dentist-made-a-film-where-ai-sings-for-iranian-women-295263.html",
+              "finding": "Поисковая копия авторского текста и даты 1.12; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-12-02.html",
+              "finding": "Индекс ролика, 4:23, инструменты и псевдоним."
+            },
+            {
+              "url": "https://teapawt.net/hotnostril",
+              "finding": "Поисковая копия репоста авторского сообщения 1.12."
+            },
+            {
+              "url": "https://x.com/CryptoKooX",
+              "finding": "Профиль автора недоступен."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     },
     "n-f3b1f3da7b1f6f97": {
       "pool_id": "n-f3b1f3da7b1f6f97",
@@ -2660,7 +2842,7 @@
       "enrolled_at": "2026-12-03T05:16:05+00:00",
       "reason": "Обстоятельства звонков не подтверждены оригинальным сообщением.",
       "task": "Найти оригинал @beth2049_114, подтвердить использование Meta Muse, число звонков и результаты записи в клиники.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -2693,7 +2875,33 @@
           "request": "data/editorial_triage/requests/20261203-verifier-facts-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальное сообщение @beth2049_114 либо полную архивную копию, уточнить свидетельства звонков и записей и использование Meta Muse без сбора личных медицинских сведений. Числа пока известны лишь из пересказа агрегатора; не утверждать причины отказов.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/muse-booked-2-of-6-physical-therapy-calls-for-user-with-831305.html",
+              "finding": "Поисковая копия отдельной карточки; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-12-02.html",
+              "finding": "Поисковая копия сводки с числами и псевдонимом."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/topic/life.html",
+              "finding": "Поисковый текст подробного пересказа; при открытии запись не найдена."
+            },
+            {
+              "url": "https://x.com/beth2049_114",
+              "finding": "Прямой профиль недоступен."
+            }
+          ],
+          "approved_at": "2026-12-03T05:51:00+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261203-triage-verifier-eight-approved.json"
+        }
+      ]
     }
   }
 }
