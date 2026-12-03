@@ -2,11 +2,11 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 328
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 329
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **02.12.2026 17:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **03.12.2026 10:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
@@ -20,7 +20,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-scientist-society-agent-swarms-20261121.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:04 · Срочно | Нет |
 | [В России хотят установить пределы самостоятельности ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-ai-agent-regulation-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:30 · Срочно | Нет |
 | [Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-ai-self-improvement-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 10:49 · Срочно | Нет |
 | [Нейросети уже распоряжаются деньгами. Что может пойти не так?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uk-financial-ai-agents-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 01.12.2026 11:26 · Срочно | Нет |
@@ -34,12 +33,14 @@
 | [Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-indie-visual-cinema-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 14:53 · Срочно | Нет |
 | [Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/equity-ai-digital-replica-rights-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 16:04 · Срочно | Нет |
 | [Китай предложил учёным обучать нейросети прямо в космосе](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-chenguang-orbital-ai-platform-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.12.2026 16:45 · Срочно | Нет |
+| [Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-quick-office-ai-agents-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 10:00 · Срочно | Нет |
 | [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatarunga-ai-chess-engine-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 08:49 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы](https://iipike.ru/articles/ai-scientist-society-agent-swarms-20261121/) | 03.12.2026 10:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-scientist-society-agent-swarms-20261121.webp) |
 | [ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?](https://iipike.ru/articles/ai-drug-design-oridtp-20261125/) | 02.12.2026 17:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-drug-design-oridtp-20261125.webp) |
 | [Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа](https://iipike.ru/articles/richmond-datareel-ai-film-analysis-20261120/) | 02.12.2026 09:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/richmond-datareel-ai-film-analysis-20261120.webp) |
 | [От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?](https://iipike.ru/articles/meshy-agent-desktop-3d-printing-20261130/) | 02.12.2026 08:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meshy-agent-desktop-3d-printing-20261130.webp) |
