@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_of_day_20261202_03",
+    "title": "Нейросети дня, 2–3 декабря 2026",
+    "state": "collecting",
+    "primary_sequence": 888,
+    "members": [
+      {
+        "sequence": 828,
+        "pool_id": "n-a514b6fef0541cf3"
+      },
+      {
+        "sequence": 832,
+        "pool_id": "n-7d0a76653e67959a"
+      },
+      {
+        "sequence": 882,
+        "pool_id": "n-286eb0723ee72120"
+      },
+      {
+        "sequence": 888,
+        "pool_id": "n-044b1332586cd0c6"
+      }
+    ],
+    "note": "Оперативная серия релизов. №828 https://allenai.org/blog/molmoweb2, №832 https://fish.audio/blog/fish-audio-s3-pro/, №882 https://www.stepfun.com/step-5/ (сравнение с Preview, уточнить дату), №888 https://subq.ai/introducing-subq-savant (уточнить цену, доступность и контекст). №830 и 852 кандидаты после проверки. Общий период 2–3 декабря; название выпуска с датой, индивидуальный заголовок. Открывать ближайший подходящий выпуск только после проверки и отдельного согласия главреда, не ждать квоты."
+  }
+}
