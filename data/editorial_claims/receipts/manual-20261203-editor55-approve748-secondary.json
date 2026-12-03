@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261203-editor55-approve748-secondary.json",
+  "request_sha256": "981d88ca751e90923ba9d6924cce226b2ab1eeb8be74af6c6e55184ec7000836",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-3d1a1ef5df524250",
+  "pool_sequence": 748,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-03T06:55:34.016477+00:00",
+  "note": "03.12.2026: главред утвердил статью №748 + №809 и Threads/X/ВК. История editorial-intake и соцочереди сохранены и перечитаны. Приоритетная очередь, обложка ожидается. №809 — связанный участник группы bytedance_seed_audio_capcut_20261203.",
+  "merged_members": [
+    {
+      "pool_id": "n-a8dad5e3ba170e07",
+      "pool_sequence": 809,
+      "article_id": "bytedance-seed-audio-1-5-capcut-20261130"
+    }
+  ]
+}
