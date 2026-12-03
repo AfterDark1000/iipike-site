@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_biology_genetic_research_20261203",
+    "title": "Наука с нейросетями: от генетического кода до поведения опухолей",
+    "state": "collecting",
+    "primary_sequence": 752,
+    "members": [
+      {
+        "sequence": 752,
+        "pool_id": "n-31edce895a6f5a2c"
+      },
+      {
+        "sequence": 786,
+        "pool_id": "n-184617273ee55002"
+      },
+      {
+        "sequence": 805,
+        "pool_id": "n-a78d2b622948e419"
+      }
+    ],
+    "note": "№752 и №835 относятся к CodonFM 5B: https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA: https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace: https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread ; исходная работа 2 ноября, а не декабрь. Общее направление — биологические механизмы, генетика и рак; не смешивать предсказания, микроскопию и клинические результаты. №867 кандидат после проверки. №813 остаётся самостоятельной. Не открывать без отдельного согласия."
+  }
+}
