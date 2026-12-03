@@ -251,7 +251,7 @@ $("save").addEventListener("click",async()=>{
   const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:$("body").value,...(state.target==="inbox"?{target:"inbox"}:{}),...(upload?{illustration:{name:upload.name,base64:upload.base64}}:{})})});
   if(r.status==="queued"){state.pending=true;dirty=false;status(state.target==="inbox"?"Правка принята. Картинка сохранена в заявке. Нажми «Проверить статус» после обработки.":"Правка принята. Сайт ещё не изменён. Нажми «Проверить статус» после обработки.")}
   else if(r.status==="unchanged"){dirty=false;status("Текст уже совпадает с сохранённым.")}
- }catch(e){status("Сохранение не подтверждено: "+e.message+". Твой текст остался в редакторе.",true)}
+ }catch(e){status("Сохранение не подтверждено: "+e.message+". Текст и выбранная картинка остались в редакторе. При конфликте попробуй сохранить ещё раз; перед обновлением вкладки сохрани картинку из предпросмотра.",true)}
  finally{busy=false;controls()}
 });
 window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
