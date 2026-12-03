@@ -192,6 +192,8 @@ def validate_blocks(blocks, *, max_blocks=None, min_chars=0):
             alt = block["alt"]
             if not isinstance(alt, str) or len(alt) > 240 or "\r" in alt or "\n" in alt or "\\n" in alt:
                 raise ValueError("Image alt text must fit one line")
+            if alt.strip():
+                _text(alt, "image alt text", 240)
         else:
             if "text" in block or "attribution" in block:
                 raise ValueError("List blocks require items, not text")
