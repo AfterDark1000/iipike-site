@@ -625,6 +625,30 @@
           "source_url": "https://belfortlabs.com/blog/bel-0"
         }
       ]
+    },
+    {
+      "key": "shortical",
+      "name": "Shortical",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "source_url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
+        }
+      ]
+    },
+    {
+      "key": "stan-lee-universe",
+      "name": "Stan Lee Universe",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "source_url": "https://elevenlabs.io/blog/introducing-stan-lee-on-elevenlabs"
+        }
+      ]
     }
   ],
   "products": [
@@ -1157,6 +1181,32 @@
         {
           "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
           "source_url": "https://openai.com/business/private-intelligence/"
+        }
+      ]
+    },
+    {
+      "key": "elevenreader",
+      "name": "ElevenReader",
+      "company": "elevenlabs",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "source_url": "https://elevenlabs.io/blog/the-odyssey-michael-caine"
+        }
+      ]
+    },
+    {
+      "key": "elevenlabs-iconic-marketplace",
+      "name": "ElevenLabs Iconic Marketplace",
+      "company": "elevenlabs",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "source_url": "https://elevenlabs.io/blog/announcing-partnership-with-sir-michael-caine-to-newly-launched-iconic-marketplace"
         }
       ]
     }
