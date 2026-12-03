@@ -108,6 +108,7 @@ def scan_queue(main=MAIN, inbox=INBOX, *, now=None):
                     if len(arts) == 1 and (not page or reissue) else None)
         block_reason = None
         eligible = False
+        text_arrived_at = None
 
         if bool(page) != bool(published) and not reissue:
             status = "⚠️ Несогласованный выпуск"
@@ -122,6 +123,11 @@ def scan_queue(main=MAIN, inbox=INBOX, *, now=None):
             block_reason = "Неоднозначный выбор обложки"
         elif not arts:
             status = "🖼️ Ждёт обложку"
+            try:
+                text_arrived_at = _last_change(inbox, path)
+            except (ValueError, TypeError):
+                # Missing history must never invent an arrival or block the dashboard.
+                pass
         else:
             blocked = existing_error(inbox, {"id": sid, "cover": arts[0]},
                                      main_ref=main)
@@ -177,6 +183,7 @@ def scan_queue(main=MAIN, inbox=INBOX, *, now=None):
             "published": bool(published), "published_at": published.get("published_at_utc") if published else None,
             "eligible": eligible, "block_reason": block_reason,
             "ready_at": ready_at, "publish_at": scheduled, "lane": lane,
+            "text_arrived_at": text_arrived_at,
             "spacing_until": spacing_until if status.startswith("⏳ Ждёт ") else None,
             "source_path": path, "cover_path": arts[0] if len(arts) == 1 else None,
         })
@@ -280,6 +287,14 @@ def as_markdown(rows, last, *, now=None):
     )
     attention = [r for r in rows if not is_selectable(r)
                  and r["status"] != "✅ Опубликована"]
+    # Cover work is an advisory order, not the publication scheduler.
+    # Oldest first within the urgent and ordinary lanes; unknown arrivals last.
+    attention.sort(key=lambda r: (
+        0 if r["status"] == "🖼️ Ждёт обложку" else 1,
+        0 if r.get("lane") == "priority" else 1,
+        r.get("text_arrived_at") or dt.datetime.max.replace(tzinfo=dt.timezone.utc),
+        r["id"],
+    ))
     active = sum(r["status"] in ("🟢 Готова к выпуску", "⚡ Срочная очередь — готова",
                                  "🕒 Назначенное время наступило") for r in rows)
     held = sum(r["status"].startswith("⏳ Ждёт ") for r in rows)
@@ -340,17 +355,25 @@ def as_markdown(rows, last, *, now=None):
         out.append("| — | Готовых к выбору материалов нет | — | — | — |")
 
     out += ["", "## Требуют внимания — не участвуют в выборе", "",
-            "| Материал | Состояние | Причина | Обложка |",
-            "|---|---|---|---|"]
+            "Обложки: сверху вниз, сначала срочные, затем по первому поступлению текста. Это порядок подготовки, не прогноз публикации.",
+            "",
+            "| Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |",
+            "|---|---|---|---|---|"]
     for r in attention:
         link = REPO + "/blob/editorial-intake/" + r["source_path"]
         reason = safe_text(r.get("block_reason") or "Текст или обложка ещё не готовы")
         cover = ("[Есть](" + REPO + "/blob/editorial-intake/" + r["cover_path"] + ")"
                  if r["cover_path"] else "Нет")
+        waiting = r["status"] == "🖼️ Ждёт обложку"
+        arrival = site_local(r.get("text_arrived_at")) if waiting else "—"
+        if waiting and r.get("lane") == "priority":
+            arrival += " · Срочно"
+        elif waiting and r.get("publish_at"):
+            arrival += " · Назначено " + site_local(r["publish_at"])
         out.append("| [" + safe_text(r["title"]) + "](" + link + ") | "
-                   + r["status"] + " | " + reason + " | " + cover + " |")
+                   + r["status"] + " | " + reason + " | " + arrival + " | " + cover + " |")
     if not attention:
-        out.append("| — | Нет проблемных материалов | — | — |")
+        out.append("| — | Нет проблемных материалов | — | — | — |")
 
     out += ["", "## Опубликованы через site-first — новые сверху", "",
             "| Материал | Время выхода (Усть-Катав) | Обложка |",
