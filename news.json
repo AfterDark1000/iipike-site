@@ -10930,5 +10930,33 @@
     "products": [
       "gpt-6"
     ]
+  },
+  {
+    "title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
+    "summary": "936 ИИ-агентов в 35 лабораториях подготовили научные работы и основали журнал. В отдельном эксперименте Replit выяснила, почему одни модели эффективнее работают в командах, а другие теряют производительность.",
+    "published": "2026-12-03",
+    "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists",
+    "cover": "assets/editorial/ai-scientist-society-agent-swarms-20261121.webp",
+    "rubric": "news",
+    "vk_title": "🔬 936 ИИ-УЧЁНЫХ основали собственный научный журнал",
+    "vk_summary": "Исследователи проверили, как нейросети работают в больших коллективах. ИИ самостоятельно проводил эксперименты, писал научные статьи и проверял работы коллег. А в другом эксперименте выяснилось, что даже самые умные нейросети не всегда умеют работать в команде.",
+    "published_at_utc": "2026-12-03T05:01:05Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-21",
+    "id": "ai-scientist-society-agent-swarms-20261121",
+    "url": "articles/ai-scientist-society-agent-swarms-20261121/",
+    "topics": [
+      "agents",
+      "models",
+      "development"
+    ],
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "gpt-6"
+    ]
   }
 ]
