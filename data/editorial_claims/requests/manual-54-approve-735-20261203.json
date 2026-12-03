@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-54-next-20261203-2c9a7e.json",
+  "pool_id": "n-17797784794141c7",
+  "pool_sequence": 735,
+  "claimed_at": "2026-12-03T05:47:16.763057+00:00",
+  "expected_note": "№735 + №609, группа encrypted_ai_inference_20261130. 30.11 Belfort Labs открыла исследовательское демо Bel-0: https://belfortlabs.com/blog/bel-0 — Llama 3.1 8B, FHE без расшифровки на сервере, 8 NVIDIA B200, цитата CEO Laurens De Poorter. https://bel.belfortlabs.com/about/limitations — 1.7 токена/с, один запрос одновременно, нет памяти между запросами, 128 токенов входа/513 суммарно, общий ключ публичного демо (только тестовые данные); индивидуальные ключи уже испытаны, Bel-1 запланирована на 2027. Демо https://bel.belfortlabs.com/. №609: 25.11 Альтман сообщил об альфа-тестировании Private Inference с небольшой группой клиентов: https://twiscan.com/en/x/sama/2125638790593274259 (оригинал X недоступен), описание OpenAI https://openai.com/business/private-intelligence/ — confidential computing, не FHE. Перелинковка MiniMax: https://dzen.ru/a/awnl0BOIVQCAgBdx ID 6b09e5d01388550080801771 подтверждена обоими каталогами. №609 включён: approve included_pool_ids=['n-fbde4a33d01a6302']. №820 дубль того же анонса, маршрут hold/reject_after_verification; не закрывать вне группы. На утверждении.",
+  "note": "Утверждено главредом 03.12.2026; статья, Threads и X записаны и проверены. №609 включён в статью. article_id=belfort-bel-0-encrypted-ai-inference-20261130",
+  "human_authorized": true,
+  "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+  "story_sha": "f3b7e2dfd278d5d5ff33ea9202398f299cadc697",
+  "included_pool_ids": [
+    "n-fbde4a33d01a6302"
+  ]
+}
