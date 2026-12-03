@@ -15,7 +15,7 @@ SAMPLE = [
 
 class SiteRichTextTests(unittest.TestCase):
     def test_optional_image_alt_in_single_figure_and_carousel(self):
-        blocks = markdown_to_blocks("Вступление.\n\n![](illustrations/test/one.webp)\n\n![Подпись](illustrations/test/two.webp)\n\nКонец.")
+        blocks = markdown_to_blocks("Вступительный абзац проверенной статьи. " * 12 + "\n\n![](illustrations/test/one.webp)\n\n![Подпись](illustrations/test/two.webp)\n\nЗаключительный абзац проверенной статьи. " * 12)
         self.assertEqual(blocks[1]["alt"], "")
         self.assertIn('alt=""', render_blocks(blocks))
         gallery = render_blocks(blocks, carousels=True)
