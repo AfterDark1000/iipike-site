@@ -148,7 +148,7 @@ class QueuedArticleEditTests(unittest.TestCase):
         import subprocess
         from PIL import Image
         slug="queue-fixture"
-        body=("Это утверждённая статья для теста редакционной очереди. "*12).strip()
+        body="\n\n".join(("Это утверждённая статья для теста редакционной очереди. "*4).strip() for _ in range(3))
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)/"checkout";root.mkdir()
             remote=Path(tmp)/"remote.git"
