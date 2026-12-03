@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-54-approve-735-20261203.json",
+  "request_sha256": "e8879ca7de741a1c7867c01b44c99cca5fa2868d90dd0e4288b775806efc326a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-17797784794141c7",
+  "pool_sequence": 735,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-03T05:47:16.763057+00:00",
+  "note": "Утверждено главредом 03.12.2026; статья, Threads и X записаны и проверены. №609 включён в статью. article_id=belfort-bel-0-encrypted-ai-inference-20261130",
+  "merged_members": [
+    {
+      "pool_id": "n-fbde4a33d01a6302",
+      "pool_sequence": 609,
+      "article_id": "belfort-bel-0-encrypted-ai-inference-20261130"
+    }
+  ]
+}
