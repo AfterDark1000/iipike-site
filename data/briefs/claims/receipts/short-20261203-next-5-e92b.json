@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261203-next-5-e92b.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-be9d2a00d3a7425a",
+      "pool_sequence": 763,
+      "title": "Amazon предложила непрерывно проверять безопасность работающих ИИ-агентов",
+      "source_url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+      "claimed_at": "2026-12-03T10:58:30+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-efaaae11813b9129",
+      "pool_sequence": 771,
+      "title": "На российском авиапроизводстве внедрили искусственный интеллект для повышения безопасности",
+      "source_url": "https://prokhab.ru/yakovlev-vnedril-iskusstvennyj-intellekt-dlya-povysheniya-bezopasnosti-proizvodstva",
+      "claimed_at": "2026-12-03T10:58:30+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-654a94b58532b256",
+      "pool_sequence": 773,
+      "title": "МЧС и Сбер хотят предсказывать тайфуны с помощью нейросетей",
+      "source_url": "https://nia.eco/2026/12/02/154046",
+      "claimed_at": "2026-12-03T10:58:30+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4a1f33fddebc6501",
+      "pool_sequence": 774,
+      "title": "Из-за нейросетей в России предлагают пересмотреть систему государственной аттестации",
+      "source_url": "https://www.zaks.ru/new/archive/view/270752",
+      "claimed_at": "2026-12-03T10:58:30+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d20bedf1b038d67c",
+      "pool_sequence": 775,
+      "title": "Академический ИИ-ассистент ЛаньGPT открыли широкой аудитории",
+      "source_url": "https://xn----btb1bbcge2a.xn--p1ai/news/2026-12-02-4132",
+      "claimed_at": "2026-12-03T10:58:30+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
