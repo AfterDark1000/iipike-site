@@ -21,7 +21,7 @@ IMAGE_SOURCE = re.compile(
     r"illustrations/(?P<story>[a-z0-9]+(?:-[a-z0-9]+)*)/"
     r"(?P<name>[a-z0-9][a-z0-9_-]{0,79}\.(?:webp|png|jpg|jpeg))\Z"
 )
-IMAGE_LINE = re.compile(r"!\[(?P<alt>[^\]\n]{1,240})\]\((?P<src>[^()\n]{1,240})\)\Z")
+IMAGE_LINE = re.compile(r"!\[(?P<alt>[^\]\n]{0,240})\]\((?P<src>[^()\n]{1,240})\)\Z")
 
 
 def image_asset(src):
@@ -189,8 +189,8 @@ def validate_blocks(blocks, *, max_blocks=None, min_chars=0):
             if set(block) != {"type", "src", "alt"}:
                 raise ValueError("Image block requires only src and alt")
             image_asset(block["src"])
-            alt = _text(block["alt"], "image alt text", 240)
-            if "\\n" in alt:
+            alt = block["alt"]
+            if not isinstance(alt, str) or len(alt) > 240 or "\r" in alt or "\n" in alt or "\\n" in alt:
                 raise ValueError("Image alt text must fit one line")
         else:
             if "text" in block or "attribution" in block:
@@ -221,9 +221,9 @@ def _carousel_html(images):
             str(i) + ' из ' + str(len(images)) + '">' +
             '<a href="' + html.escape(src, quote=True) +
             '" target="_blank" rel="noopener noreferrer" aria-label="Открыть оригинал: ' +
-            html.escape(block["alt"], quote=True) + '">' + _image_html(block) +
-            '</a><figcaption>' + html.escape(block["alt"], quote=True) +
-            '</figcaption></figure>'
+            html.escape(block["alt"] or ("Иллюстрация " + str(i)), quote=True) + '">' + _image_html(block) +
+            '</a>' + ('<figcaption>' + html.escape(block["alt"], quote=True) +
+                      '</figcaption>' if block["alt"].strip() else '') + '</figure>'
         )
     return (
         '<section class="editorial-carousel" aria-label="Галерея иллюстраций">' +
