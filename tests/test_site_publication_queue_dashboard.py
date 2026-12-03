@@ -458,5 +458,23 @@ class EditorialQueuePageTests(unittest.TestCase):
                 schedule_main()
 
 
+    def test_waiting_cover_work_order_is_priority_then_first_text_arrival(self):
+        def row(sid, lane, hours, status="🖼️ Ждёт обложку"):
+            return {"id":sid,"title":sid,"lane":lane,"status":status,
+                    "eligible":False,"published":False,"published_at":None,
+                    "text_arrived_at":NOW-dt.timedelta(hours=hours) if hours is not None else None,
+                    "source_path":"editorial_inbox/stories/"+sid+".json","cover_path":None}
+        rows=[row("aaa-new","standard",1),row("zzz-old","standard",3),
+              row("priority-new","priority",0),row("priority-old","priority",2),
+              row("unknown-arrival","standard",None),row("blocked","priority",4,"⛔ Заблокирована")]
+        md=as_markdown(rows,None,now=NOW)
+        attention=md.split("## Требуют внимания",1)[1].split("## Опубликованы",1)[0]
+        names=["priority-old","priority-new","zzz-old","aaa-new","unknown-arrival","blocked"]
+        self.assertEqual(sorted(names,key=lambda x:attention.index("["+x+"]")),names)
+        self.assertIn("05.11.2026 11:00 · Срочно",attention)
+        self.assertIn("Поступление текста (Усть-Катав)",attention)
+        self.assertEqual(forecast_order(rows,None,now=NOW),[])
+
+
 if __name__ == "__main__":
     unittest.main()
