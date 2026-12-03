@@ -49,10 +49,10 @@ test("owner route transfer supports only standalone categories and independent r
  });
  const move=decision=>call("/api/pool-move",{method:"POST",body:JSON.stringify({request_id:id,items,decision})});
  assert.equal((await move("linked_primary")).status,400);
- assert.equal((await move("hot")).status,202);
- assert.equal(saved.action,"owner_move_route");assert.equal(saved.decision,"hot");
+ assert.equal((await move("bomb")).status,202);
+ assert.equal(saved.action,"owner_move_route");assert.equal(saved.decision,"bomb");
  assert.deepEqual(saved.items,items);
- assert.equal((await move("hot")).status,202);
+ assert.equal((await move("bomb")).status,202);
  assert.equal((await move("short")).status,409);
  assert.equal((await (await call("/api/pool-move?request_id="+id)).json()).status,"complete");
 });

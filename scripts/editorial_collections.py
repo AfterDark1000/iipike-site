@@ -70,7 +70,7 @@ def validate_request(req):
         if set(req) != COMMON | {"group", "member", "decision"}:
             raise ValueError("Unexpected member-release fields")
         if (type(req["group"]) is not str or not GROUP.fullmatch(req["group"]) or
-                req["decision"] not in {"full", "hot"}):
+                req["decision"] not in {"full", "hot", "bomb"}):
             raise ValueError("Invalid member release")
         _member(req["member"])
     else:
@@ -169,8 +169,8 @@ def apply_request(pool, routes_doc, collections_doc, request, *, source):
                                and current is not None and current.get("group") == group
                                and current["decision"] == "linked_primary"
                                and current["lane"] == "long")
-            if ((current and current["decision"] == "hot")
-                    or (item["priority"] == "high" and not promoted_leader)):
+            if ((current and current["decision"] in ("hot", "bomb"))
+                    or (item["priority"] in ("bomb", "high") and not promoted_leader)):
                 raise ValueError("Hot stories must remain standalone or an existing ready primary")
         # An already registered collection must not be silently reattached elsewhere.
         if old is None and any(x.get("group") == group for x in newroutes["items"]
@@ -212,8 +212,8 @@ def apply_request(pool, routes_doc, collections_doc, request, *, source):
     decision = request["decision"]
     routes[seq] = {
         "sequence": seq, "pool_id": rid, "lane": "long", "decision": decision}
-    if decision == "hot":
-        by_seq[seq]["priority"] = "high"
+    if decision in ("hot", "bomb"):
+        by_seq[seq]["priority"] = "bomb" if decision == "bomb" else "high"
     newroutes["items"] = list(routes.values())
     newcols["items"] = sorted(groups.values(), key=lambda x: x["group"])
     _apply(newpool, newroutes, newcols, source=source)

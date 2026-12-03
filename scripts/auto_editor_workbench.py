@@ -110,12 +110,12 @@ def claim_ordinary(pool, request_filename, *, now=None, used_ids=(), routing=Non
 
     pending = [i for i in pool["items"]
                if i["status"] == "queued" and i["priority"] in ("normal", "low")
-               and effective_priority(i, routing) != "high"
+               and effective_priority(i, routing) not in ("bomb", "high")
                and long_allowed(i, routing) and standalone(i)]
     if not pending:
         return copy.deepcopy(pool), None
     item = min(pending, key=lambda x: x["sequence"])
-    assert item["priority"] != "high"
+    assert item["priority"] not in ("bomb", "high")
     article_id = article_slug(item)
     if article_id in used_ids or any(
             i["article_id"] == article_id for i in pool["items"] if i["article_id"]):
