@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 580,
+      "pool_id": "n-fb8bde07edc4fdf0",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 647,
+      "pool_id": "n-46ff622f995c98a0",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 661,
+      "pool_id": "n-c518ba1aa8eff41e",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 745,
+      "pool_id": "n-d5a55367a744cfc8",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "cursor_openai_agreement_20261202",
+      "group_primary": 833,
+      "priority": "normal"
+    },
+    {
+      "sequence": 780,
+      "pool_id": "n-515d42546615c3d4",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 798,
+      "pool_id": "n-dcbc8d376d9aee1c",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_self_improvement_investment_benchmark_20261203",
+      "group_primary": 877,
+      "priority": "normal"
+    },
+    {
+      "sequence": 827,
+      "pool_id": "n-f5c657b6137b6a6c",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 829,
+      "pool_id": "n-bd3009b83e5638c9",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти официальный анонс Telegram Dictator для Mac, дату, платформу и реальную доступность."
+    },
+    {
+      "sequence": 830,
+      "pool_id": "n-2410b40176c9febd",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти первичный анонс 0GM-2.0 и дату; различить 120 млн токенов памяти, контекст и способ извлечения; проверить доступность."
+    },
+    {
+      "sequence": 831,
+      "pool_id": "n-4ccfaae356131cef",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "gemini4_live_translate_20261202",
+      "group_primary": 853,
+      "priority": "normal"
+    },
+    {
+      "sequence": 833,
+      "pool_id": "n-b42ac281ecaf56c0",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "cursor_openai_agreement_20261202",
+      "group_primary": 833
+    },
+    {
+      "sequence": 834,
+      "pool_id": "n-55a6fbecc033ef11",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 837,
+      "pool_id": "n-5355df3dcc3e897f",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 839,
+      "pool_id": "n-dcdd978c51b8fc4f",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальный отчёт Томаса Чинкеля, период и определение 700 тыс. запусков, подтвердить доход и отсутствие расходов на рекламу; отделить слова автора."
+    },
+    {
+      "sequence": 840,
+      "pool_id": "n-2ad71a8d5aad5c5f",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти авторский проект и веса; проверить выборку 397 роликов, затраты, методику 53/59 сравнений и не выдавать предпочтения за независимую оценку."
+    },
+    {
+      "sequence": 841,
+      "pool_id": "n-6908b8be618e72c8",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти тест Caveman Tech; сверить модель, квантизацию, контекст, сборку CUDA и одинаковость условий GTX 1660 Super и DGX Spark."
+    },
+    {
+      "sequence": 844,
+      "pool_id": "n-41ef886611bcf3d0",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти первичный отчёт Perplexity, дату раскрытия, характер инцидента и что действительно было предотвращено; не смешивать попытку с успешной кражей."
+    },
+    {
+      "sequence": 845,
+      "pool_id": "n-20802d8324157c08",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальный Millie 2, дату, архитектуру, активные параметры, квантование, память, локальный или удалённый запуск и измеренные скорости."
+    },
+    {
+      "sequence": 851,
+      "pool_id": "n-f81f342be9331f42",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти сообщение разработчиков фотонного сопроцессора, дату, методику измерения 100 квадриллионов операций и применимость к ИИ."
+    },
+    {
+      "sequence": 852,
+      "pool_id": "n-b65d355e0f5f7ba1",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти официальный релиз Molmo 3, дату, свойства пространственного зрения, веса и демонстрации; отличить от MolmoWeb 2."
+    },
+    {
+      "sequence": 853,
+      "pool_id": "n-3e5b60dbed2d30fc",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "gemini4_live_translate_20261202",
+      "group_primary": 853
+    },
+    {
+      "sequence": 857,
+      "pool_id": "n-f987f5fb7b3d9e73",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 860,
+      "pool_id": "n-07ec674d12549d45",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 861,
+      "pool_id": "n-7d103541747d04e0",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти первичный анонс Сбера о подготовке ИИ-редакторов, дату и реальные обязанности."
+    },
+    {
+      "sequence": 864,
+      "pool_id": "n-27d295907596dd9b",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 866,
+      "pool_id": "n-aa425693ea931e58",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальную научную работу об искусственной амнезии, дату, методику и реальные результаты творческих тестов."
+    },
+    {
+      "sequence": 867,
+      "pool_id": "n-8e258907410711b0",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти первичную научную работу о скрытых дефектах ДНК опухолей, дату, выборку и реально проверенные классы изменений."
+    },
+    {
+      "sequence": 871,
+      "pool_id": "n-f75cb2136fe6418a",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 872,
+      "pool_id": "n-93a181e12df0611e",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 873,
+      "pool_id": "n-ed4b49109d16c92f",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 874,
+      "pool_id": "n-228a762313761c81",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 876,
+      "pool_id": "n-6ceb81f63199a4b7",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 877,
+      "pool_id": "n-43ea29e1b28fcffc",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_self_improvement_investment_benchmark_20261203",
+      "group_primary": 877
+    },
+    {
+      "sequence": 878,
+      "pool_id": "n-a37a3f380fd25105",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти иск родителей к Google, дату, стороны, требования и процессуальный статус; не выдавать иск за решение суда."
+    },
+    {
+      "sequence": 883,
+      "pool_id": "n-693ca6ac3e660293",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Установить дату релиза Echo-3 Mesh, условия съёмки, требования, цену/доступность и реальные пределы реконструкции; документация подтверждает экспорт, но не вся исходная формулировка установлена."
+    },
+    {
+      "sequence": 885,
+      "pool_id": "n-6634508a126bf21c",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 890,
+      "pool_id": "n-edae4601b7c12909",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти научную публикацию STED-FM и код, проверить дату, степень автономности микроскопа и экспериментальные ограничения."
+    },
+    {
+      "sequence": 892,
+      "pool_id": "n-09b77a6db934e251",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти исследование AAUP, проверить выборку, выводы о нагрузке преподавателей и использовании ИИ; не приписывать причинность."
+    },
+    {
+      "sequence": 897,
+      "pool_id": "n-2d98f76c0cdd8aa7",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальный DraftMux, репозиторий/демо и дату запуска; проверить функции и доступность."
+    },
+    {
+      "sequence": 898,
+      "pool_id": "n-927402cf20a7474f",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальный Guitarist Tools, дату, требования, локальность ИИ и условия бесплатного использования."
+    },
+    {
+      "sequence": 900,
+      "pool_id": "n-25a19f8e2a294d55",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "verification_task": "Найти оригинальный результат корейского телешоу и заявление организаторов; дата победы и что нового в декабре."
+    }
+  ]
+}
