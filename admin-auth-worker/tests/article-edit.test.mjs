@@ -108,3 +108,47 @@ test("owner image and edit request commit atomically without overwriting publish
    assert.deepEqual(writes,["/git/blobs","/git/trees","/git/commits","/git/refs/heads/main"]);
  }finally{globalThis.fetch=saved}
 });
+
+
+test("approved queued article is readable without cover and submits a version-bound inbox request",async()=>{
+ const saved=globalThis.fetch,writes=[];let pending=null,published=false;
+ const intake="d".repeat(40);
+ const story={id:"queued",status:"editor_approved",approved_by:"human_editor",title:"В очереди",article_markdown:"Текст"};
+ const live={slug:"queued",status:"approved",title:"В очереди",cover:"assets/editorial/queued.webp",article_markdown:"Текст"};
+ globalThis.fetch=async(url,opts={})=>{
+   const u=String(url);
+   if(u==="https://github.com/login/oauth/access_token")return Response.json({access_token:"user-token"});
+   if(u==="https://api.github.com/user")return Response.json({id:284211090,login:"AfterDark1000"});
+   assert.ok(u.startsWith(root));const p=u.slice(root.length);
+   if(p==="/git/ref/heads/main")return Response.json({object:{sha:head}});
+   if(p==="/git/ref/heads/editorial-intake")return Response.json({object:{sha:intake}});
+   if(p==="/contents/news.json?ref="+head)return box(published?[...rows,{id:"queued",url:"articles/queued/"}]:rows,next);
+   if(p==="/contents/content/approved/queued.json?ref="+head)return published?box(live,next):Response.json({}, {status:404});
+   if(p==="/contents/editorial_inbox/stories/queued.json?ref="+intake||p==="/contents/editorial_inbox/stories/queued.json?ref="+head)return box(story,sha);
+   if(p==="/contents/editorial_inbox/covers?ref="+intake)return Response.json([]);
+   if(p==="/contents/data/article_edits/requests/queued.json?ref="+head)return pending?box(pending,next):Response.json({}, {status:404});
+   if(p==="/contents/data/article_edits/receipts/queued.json?ref="+head)return Response.json({}, {status:404});
+   if(p==="/contents/data/article_edits/requests/queued.json"&&opts.method==="PUT"){
+     const b=JSON.parse(opts.body);writes.push(b);pending=JSON.parse(Buffer.from(b.content,"base64"));
+     return Response.json({commit:{sha:next},content:{sha:next}},{status:201});
+   }
+   throw Error(p);
+ };
+ try{
+   const headers=await login();
+   const get=await call("/api/article-edit?article_id=queued",{headers});
+   assert.equal(get.status,200);const state=await get.json();
+   assert.equal(state.target,"inbox");assert.equal(state.cover,null);assert.equal(state.base_sha,sha);assert.equal(state.inbox_ref,intake);
+   const send=d=>call("/api/article-edit",{method:"POST",headers,body:JSON.stringify(d)});
+   const d={article_id:"queued",target:"inbox",base_sha:sha,article_markdown:"Исправленный текст"};
+   assert.equal((await send({...d,target:"main"})).status,400);
+   assert.equal((await send({...d,base_sha:next})).status,409);
+   assert.equal(writes.length,0);
+   // Article is released after opening the editor. Exact original survives
+   // and can still be submitted to the same request/receipt mechanism.
+   published=true;
+   const res=await send(d);assert.equal(res.status,202,await res.clone().text());
+   assert.equal(pending.target,"inbox");assert.equal(pending.base_sha,sha);assert.equal(writes[0].branch,"main");
+   assert.equal((await send(d)).status,409);assert.equal(writes.length,1);
+ }finally{globalThis.fetch=saved}
+});
