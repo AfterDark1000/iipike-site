@@ -791,8 +791,8 @@ async function dossierAction(env,body,headers){
 
 const ARTICLE_EDIT_DIR="/contents/data/article_edits/";
 function validArticleEdit(body){
-  const keys=body&&Object.keys(body).sort().join(",");
-  return body&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration"].includes(keys)&&
+  const keys=body&&Object.keys(body).filter(k=>k!=="target").sort().join(",");
+  return body&&(!("target" in body)||body.target==="inbox")&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration"].includes(keys)&&
     (!("illustration" in body)||validArticleIllustration(body.illustration))&&
     validDossierId(body.article_id)&&typeof body.base_sha==="string"&&SHA40.test(body.base_sha)&&
     typeof body.article_markdown==="string"&&body.article_markdown.trim().length>0&&
@@ -814,8 +814,30 @@ async function articleEditRead(env,id){
     get(ARTICLE_EDIT_DIR+"requests/"+id+".json"),get(ARTICLE_EDIT_DIR+"receipts/"+id+".json")]);
   if(news.status!==200)throw Error("catalog_unavailable");
   const records=decodeGitHubContent(news.data),row=records.find(r=>r.id===id&&r.url==="articles/"+id+"/");
-  if(!row||source.status===404)return {status:404,error:"article_not_editable"};
-  if(source.status!==200||!SHA40.test(source.data.sha)||![200,404].includes(request.status)||![200,404].includes(receipt.status))throw Error("article_unavailable");
+  if(![200,404].includes(request.status)||![200,404].includes(receipt.status))throw Error("article_unavailable");
+  if(!row){
+    if(source.status!==404)throw Error("inconsistent_article");
+    const intake=await githubJson("/git/ref/heads/editorial-intake",env),intakeRef=intake.data?.object?.sha;
+    if(intake.status!==200||!SHA40.test(intakeRef))throw Error("inbox_unavailable");
+    const [story,covers]=await Promise.all([
+      githubJson("/contents/editorial_inbox/stories/"+id+".json?ref="+intakeRef,env),
+      githubJson("/contents/editorial_inbox/covers?ref="+intakeRef,env)]);
+    if(story.status===404)return {status:404,error:"article_not_editable"};
+    if(story.status!==200||!SHA40.test(story.data.sha)||covers.status!==200||!Array.isArray(covers.data))throw Error("inbox_unavailable");
+    const doc=decodeGitHubContent(story.data);
+    if(doc.id!==id||doc.status!=="editor_approved"||doc.approved_by!=="human_editor"||typeof doc.article_markdown!=="string")return {status:422,error:"article_not_editable"};
+    const matched=covers.data.filter(c=>c.type==="file"&&["webp","png","jpg","jpeg"].some(ext=>c.name===id+"."+ext));
+    const pending=request.status===200?decodeGitHubContent(request.data):null;
+    const result=receipt.status===200?decodeGitHubContent(receipt.data):null;
+    const active=!!pending&&pending.request_id!==result?.request_id;
+    return {status:200,id,title:doc.title,target:"inbox",inbox_ref:intakeRef,cover:matched.length===1?matched[0].name:null,
+      markdown:doc.article_markdown,original:doc.article_markdown,base_sha:story.data.sha,head_sha:ref,pending:active,
+      pending_illustration:active?pending.illustration?.name??null:null,
+      request_id:pending?.request_id??null,request_sha:request.status===200?request.data.sha:null,
+      pending_markdown:active?pending.article_markdown:null,result:active?null:result,dzen_published:false};
+  }
+  if(source.status===404)return {status:404,error:"article_not_editable"};
+  if(source.status!==200||!SHA40.test(source.data.sha))throw Error("article_unavailable");
   const doc=decodeGitHubContent(source.data);
   if(doc.slug!==id||doc.status!=="approved"||doc.dzen_id||typeof doc.article_markdown!=="string")return {status:422,error:"article_not_editable"};
   const pending=request.status===200?decodeGitHubContent(request.data):null;
@@ -835,16 +857,23 @@ async function articleEditAction(env,body,headers){
     const state=await articleEditRead(env,body.article_id);
     if(state.status!==200)return fail(state.status,state.error,headers);
     if(state.pending)return fail(409,"article_edit_pending",headers);
-    if(state.base_sha!==body.base_sha)return fail(409,"article_changed_reload",headers);
+    if(state.target==="inbox"&&body.target!=="inbox")return fail(409,"article_changed_reload",headers);
+    if(body.target==="inbox"&&state.target!=="inbox"){
+      // The scheduler may have transferred this exact source while the editor
+      // was open. Preserve the version-bound request, never overwrite a newer edit.
+      const source=await githubJson("/contents/editorial_inbox/stories/"+body.article_id+".json?ref="+state.head_sha,env);
+      if(source.status!==200||source.data.sha!==body.base_sha||decodeGitHubContent(source.data).article_markdown!==state.markdown)
+        return fail(409,"article_changed_reload",headers);
+    }else if(state.base_sha!==body.base_sha)return fail(409,"article_changed_reload",headers);
     if(!body.illustration&&state.markdown===body.article_markdown.trim())return send({ok:true,status:"unchanged"},200,headers);
     const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
-    const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim()};
+    const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim(),...(body.target==="inbox"?{target:"inbox"}:{})};
     if(body.illustration){
       const file=body.illustration,name=file.name;
       const raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
       if(raw.length>450000||raw.length<1)return fail(400,"invalid_article_illustration",headers);
       let dim;try{dim=webpDimensions(raw)}catch{return fail(400,"invalid_article_illustration",headers)}
-      if(dim.width<700||dim.height<100||Math.max(dim.width,dim.height)>2000||
+      if(dim.width<700||dim.height<(state.target==="inbox"?320:100)||(state.target==="inbox"&&raw.length<5000)||Math.max(dim.width,dim.height)>2000||
          dim.width*dim.height>4000000)return fail(400,"invalid_article_illustration",headers);
       const source="illustrations/"+body.article_id+"/"+name;
       if(!payload.article_markdown.includes("]("+source+")"))return fail(400,"illustration_not_in_text",headers);

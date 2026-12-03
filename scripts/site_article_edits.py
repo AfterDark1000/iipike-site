@@ -3,6 +3,9 @@ import hashlib
 import json
 import re
 import sys
+import os
+import subprocess
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +96,8 @@ def original_markdown(root, data):
 
 def request_valid(req, slug):
     return (isinstance(req, dict)
-            and set(req) in ({"schema_version","article_id","request_id","base_sha","article_markdown"},
+            and ("target" not in req or req["target"] == "inbox")
+            and set(req)-{"target"} in ({"schema_version","article_id","request_id","base_sha","article_markdown"},
                              {"schema_version","article_id","request_id","base_sha","article_markdown","illustration"})
             and ("illustration" not in req or upload_valid(req["illustration"]))
             and req["schema_version"] == 1 and req["article_id"] == slug
@@ -196,6 +200,154 @@ def apply_request(root, slug, req):
     return outputs
 
 
+def inbox_edit_plan(root, slug, req, source):
+    """Pure validation of one existing approved inbox article; no route/approval changes."""
+    if not request_valid(req, slug) or req.get("target") != "inbox":
+        raise ValueError("Invalid inbox edit request")
+    doc = json.loads(source)
+    if (doc.get("id") != slug or doc.get("status") != "editor_approved"
+            or doc.get("approved_by") != "human_editor"
+            or not isinstance(doc.get("article_markdown"), str)):
+        raise ValueError("Only approved inbox Markdown articles are supported")
+    path = Path("editorial_inbox/stories") / (slug + ".json")
+    before = markdown_to_blocks(doc["article_markdown"])
+    body = req["article_markdown"].strip()
+    after = markdown_to_blocks(body)
+    validate_blocks(after)
+    upload = req.get("illustration")
+    asset = None
+    raw = None
+    if upload:
+        asset = Path("editorial_inbox/illustrations") / slug / upload["name"]
+        staged = root / DIR / "uploads" / slug / upload["name"]
+        if not staged.is_file() or staged.is_symlink() or git_blob(staged) != upload["sha"]:
+            raise ValueError("Illustration upload hash or size mismatch")
+        raw = staged.read_bytes()
+        from PIL import Image
+        if not 5000 <= len(raw) <= MAX_UPLOAD:
+            raise ValueError("Inbox illustration must be 5 KB to 450 KB")
+        try:
+            with Image.open(io.BytesIO(raw)) as pic:
+                if (pic.format != "WEBP" or pic.width < 700 or pic.height < 320
+                        or max(pic.size) > 2000 or pic.width * pic.height > 4000000
+                        or getattr(pic, "is_animated", False)):
+                    raise ValueError("Invalid inbox illustration format or dimensions")
+                pic.verify()
+            with Image.open(io.BytesIO(raw)) as pic:
+                pic.load()
+        except (OSError, Image.DecompressionBombError) as exc:
+            raise ValueError("Invalid inbox illustration") from exc
+        if sum(b["src"] == "illustrations/" + slug + "/" + upload["name"]
+               for b in images(after)) != 1:
+            raise ValueError("New illustration must appear exactly once")
+    # An already applied request can be replayed after a receipt push conflict.
+    # The caller must additionally verify the exact uploaded asset in Git.
+    if doc["article_markdown"] == body:
+        return {}, asset, raw
+    actual = hashlib.sha1(b"blob " + str(len(source)).encode() + b"\0" + source).hexdigest()
+    if actual != req["base_sha"]:
+        raise ValueError("Inbox article changed since opening; reload and reapply edits")
+    extra = added_images(images(before), images(after))
+    if upload:
+        if len(extra) != 1 or extra[0]["src"] != "illustrations/" + slug + "/" + upload["name"]:
+            raise ValueError("Only the new uploaded illustration can be added")
+    elif extra:
+        raise ValueError("Upload each new illustration with its text reference")
+    if len({b["src"] for b in images(after)}) != len(images(after)):
+        raise ValueError("Duplicate illustration reference")
+    updated = dict(doc, article_markdown=body)
+    return {path:json_text(updated).encode("utf-8"), **({asset:raw} if asset else {})}, asset, raw
+
+
+def apply_inbox_request(root, slug, req):
+    """Same serialized workflow as publication; atomic non-force intake commit.
+    If the article was published while the request waited, apply to the public
+    source only when the exact inbox snapshot transferred at release matches.
+    """
+    from scripts.site_first_inbox import validate_story, illustrations_info
+    records = read(root / "news.json")
+    published = any(r.get("id") == slug for r in records)
+    page = root / "articles" / slug / "index.html"
+    approved = root / "content/approved" / (slug + ".json")
+    story = Path("editorial_inbox/stories") / (slug + ".json")
+    if published or page.exists() or approved.exists():
+        if not (published and page.is_file() and approved.is_file()):
+            raise ValueError("Inconsistent published article; no inbox write")
+        live = read(approved)
+        body = req["article_markdown"].strip()
+        # Recovery after the intake commit succeeded but its receipt was delayed
+        # until after the article was published.
+        if live.get("article_markdown") == body:
+            if req.get("illustration"):
+                asset = root / "assets/editorial/inline" / slug / req["illustration"]["name"]
+                if not asset.is_file() or asset.is_symlink() or git_blob(asset) != req["illustration"]["sha"]:
+                    raise ValueError("Published illustration differs from request")
+            return {}, True
+        snapshot = root / story
+        if (not snapshot.is_file() or git_blob(snapshot) != req["base_sha"]
+                or read(snapshot).get("article_markdown") != live.get("article_markdown")):
+            raise ValueError("Article published or changed since opening; reload and reapply")
+        converted = dict(req, base_sha=git_blob(approved))
+        return apply_request(root, slug, converted), True
+
+    def git(*args, data=None, env=None, check=True):
+        return subprocess.run(["git", *args], cwd=root, input=data,
+                              stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                              env=env, check=check)
+    git("fetch","origin","editorial-intake")
+    ref = git("rev-parse","origin/editorial-intake").stdout.decode().strip()
+    def get(path, optional=False):
+        r = git("show",ref + ":" + path.as_posix(),check=False)
+        if r.returncode:
+            if optional:
+                return None
+            raise ValueError("Missing inbox source or illustration: "+path.as_posix())
+        return r.stdout
+    source = get(story)
+    changes, asset, raw = inbox_edit_plan(root, slug, req, source)
+    if asset:
+        existing = get(asset, optional=True)
+        if not changes:
+            if existing != raw:
+                raise ValueError("Previously applied illustration does not match request")
+        elif existing is not None:
+            raise ValueError("Illustration path already exists")
+    if not changes:
+        return {}, True
+    # Validate against live publication catalog, including all referenced
+    # existing images. Never stage incomplete artwork or change other fields.
+    with tempfile.TemporaryDirectory() as tmp:
+        stage = Path(tmp)
+        (stage/"news.json").write_bytes((root/"news.json").read_bytes())
+        for path, value in changes.items():
+            p=stage/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(value)
+        blocks = markdown_to_blocks(req["article_markdown"].strip())
+        for block in images(blocks):
+            p = Path("editorial_inbox") / block["src"]
+            image_asset(block["src"])
+            if not block["src"].startswith("illustrations/"+slug+"/"):
+                raise ValueError("Illustration belongs to another article")
+            if p not in changes:
+                target=stage/p;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(get(p))
+        validate_story(stage,slug)
+        _, missing = illustrations_info(stage,slug,blocks)
+        if missing:
+            raise ValueError("Missing inbox illustrations")
+        # A temporary Git index avoids touching the main checkout. One commit
+        # contains both the approved text and its artwork. No forced updates.
+        index = stage/"git-index"
+        env = dict(os.environ,GIT_INDEX_FILE=str(index))
+        git("read-tree",ref,env=env)
+        for path,value in changes.items():
+            blob=git("hash-object","-w","--stdin",data=value,env=env).stdout.decode().strip()
+            git("update-index","--add","--cacheinfo","100644,"+blob+","+path.as_posix(),env=env)
+        tree=git("write-tree",env=env).stdout.decode().strip()
+        commit=git("-c","user.name=github-actions[bot]","-c","user.email=41898282+github-actions[bot]@users.noreply.github.com",
+                   "commit-tree",tree,"-p",ref,"-m","editorial: apply owner queued article edit "+slug,env=env).stdout.decode().strip()
+        git("push","origin",commit+":refs/heads/editorial-intake")
+    return {}, True
+
+
 def process(root=ROOT):
     for path in sorted((root / DIR / "requests").glob("*.json")):
         slug = path.stem
@@ -208,8 +360,12 @@ def process(root=ROOT):
         if not request_valid(req, slug):
             raise ValueError("Malformed request: "+slug)
         try:
-            outputs = apply_request(root, slug, req)
-            result = {"request_id":req["request_id"],"status":"applied" if outputs else "unchanged"}
+            if req.get("target") == "inbox":
+                outputs, applied = apply_inbox_request(root, slug, req)
+            else:
+                outputs = apply_request(root, slug, req)
+                applied = bool(outputs)
+            result = {"request_id":req["request_id"],"status":"applied" if applied else "unchanged"}
         except ValueError as error:
             outputs = {}
             result = {"request_id":req["request_id"],"status":"rejected","error":str(error)[:700]}
@@ -222,7 +378,10 @@ def process(root=ROOT):
         if req.get("illustration"):
             staged = root / DIR / "uploads" / slug / req["illustration"]["name"]
             if staged.is_file() and not staged.is_symlink():
-                staged.unlink()
+                if req.get("target") == "inbox" and result["status"] == "rejected":
+                    result["retained_illustration"] = req["illustration"]["name"]
+                else:
+                    staged.unlink()
         receipt.parent.mkdir(parents=True, exist_ok=True)
         receipt.write_text(json_text(result), encoding="utf-8")
         print("ARTICLE_EDIT", slug, result["status"], flush=True)

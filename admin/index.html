@@ -238,6 +238,7 @@ if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
 var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
 if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
 }}
+if(type==="queue"||type==="problem"){var inboxId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(inboxId){var editQueue=append(ops,el("a",null,"✎ Править статью"));editQueue.href="/admin/article-edit/?id="+encodeURIComponent(inboxId)}}
 if(type==="done"||type==="dzen"&&o.sitePublished){var editId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(editId&&/^[a-z0-9-]+$/.test(editId)){var edit=append(ops,el("a",null,"✎ Править статью"));edit.href="/admin/article-edit/?id="+encodeURIComponent(editId)}}
 return row}
 function render(){panel.replaceChildren();if(!data){empty(panel,"Нет данных. Попробуй обновить.");return}
