@@ -1044,6 +1044,58 @@
           "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
         }
       ]
+    },
+    {
+      "key": "aws-quick",
+      "name": "AWS Quick",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "amazon-quick-office-ai-agents-20261130",
+          "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "key": "quick-docs",
+      "name": "Quick Docs",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "amazon-quick-office-ai-agents-20261130",
+          "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "key": "quick-sheets",
+      "name": "Quick Sheets",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "amazon-quick-office-ai-agents-20261130",
+          "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
+    },
+    {
+      "key": "quick-slides",
+      "name": "Quick Slides",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-03",
+      "evidence": [
+        {
+          "article_id": "amazon-quick-office-ai-agents-20261130",
+          "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        }
+      ]
     }
   ]
 }
