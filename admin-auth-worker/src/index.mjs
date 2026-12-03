@@ -792,8 +792,9 @@ async function dossierAction(env,body,headers){
 const ARTICLE_EDIT_DIR="/contents/data/article_edits/";
 function validArticleEdit(body){
   const keys=body&&Object.keys(body).filter(k=>k!=="target").sort().join(",");
-  return body&&(!("target" in body)||body.target==="inbox")&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration"].includes(keys)&&
+  return body&&(!("target" in body)||body.target==="inbox")&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration","article_id,article_markdown,base_sha,illustrations"].includes(keys)&&
     (!("illustration" in body)||validArticleIllustration(body.illustration))&&
+    (!("illustrations" in body)||(Array.isArray(body.illustrations)&&body.illustrations.length>=1&&body.illustrations.length<=8&&body.illustrations.every(validArticleIllustration)&&new Set(body.illustrations.map(x=>x.name)).size===body.illustrations.length))&&
     validDossierId(body.article_id)&&typeof body.base_sha==="string"&&SHA40.test(body.base_sha)&&
     typeof body.article_markdown==="string"&&body.article_markdown.trim().length>0&&
     enc.encode(body.article_markdown).length<=120000;
@@ -833,6 +834,7 @@ async function articleEditRead(env,id){
     return {status:200,id,title:doc.title,target:"inbox",inbox_ref:intakeRef,cover:matched.length===1?matched[0].name:null,
       markdown:doc.article_markdown,original:doc.article_markdown,base_sha:story.data.sha,head_sha:ref,pending:active,
       pending_illustration:active?pending.illustration?.name??null:null,
+      pending_illustrations:active?(pending.illustrations??(pending.illustration?[pending.illustration]:[])).map(x=>x.name):[],
       request_id:pending?.request_id??null,request_sha:request.status===200?request.data.sha:null,
       pending_markdown:active?pending.article_markdown:null,result:active?null:result,dzen_published:false};
   }
@@ -847,6 +849,7 @@ async function articleEditRead(env,id){
     original:doc.original_article_markdown??doc.article_markdown,base_sha:source.data.sha,
     revision_id:doc.article_edit_id??null,pending:active,head_sha:ref,
     pending_illustration:active?pending.illustration?.name??null:null,
+      pending_illustrations:active?(pending.illustrations??(pending.illustration?[pending.illustration]:[])).map(x=>x.name):[],
     request_id:pending?.request_id??null,request_sha:request.status===200?request.data.sha:null,
     pending_markdown:active?pending.article_markdown:null,
     result:active?null:result,dzen_published:!!(row.dzen_id||row.site_first_dzen_id)};
@@ -874,33 +877,42 @@ async function articleEditAction(env,body,headers){
       if(source.status!==200||source.data.sha!==body.base_sha||decodeGitHubContent(source.data).article_markdown!==state.markdown)
         return fail(409,"article_changed_reload",headers);
     }else if(state.base_sha!==body.base_sha)return fail(409,"article_changed_reload",headers);
-    if(!body.illustration&&state.markdown===body.article_markdown.trim())return send({ok:true,status:"unchanged"},200,headers);
+    const files=body.illustrations??(body.illustration?[body.illustration]:[]);
+    if(!files.length&&state.markdown===body.article_markdown.trim())return send({ok:true,status:"unchanged"},200,headers);
     const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
     const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim(),...(target==="inbox"?{target:"inbox"}:{})};
-    if(body.illustration){
-      const file=body.illustration,name=file.name;
-      const raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
-      if(raw.length>450000||raw.length<1)return fail(400,"invalid_article_illustration",headers);
-      let dim;try{dim=webpDimensions(raw)}catch{return fail(400,"invalid_article_illustration",headers)}
-      if(dim.width<700||dim.height<(state.target==="inbox"?320:100)||(state.target==="inbox"&&raw.length<5000)||Math.max(dim.width,dim.height)>2000||
-         dim.width*dim.height>4000000)return fail(400,"invalid_article_illustration",headers);
-      const source="illustrations/"+body.article_id+"/"+name;
-      if(!payload.article_markdown.includes("]("+source+")"))return fail(400,"illustration_not_in_text",headers);
+    if(files.length){
+      const entries=[],validated=[];
+      const post=(p,b)=>githubJson(p,env,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)});
       const parent=await githubJson("/git/commits/"+state.head_sha,env);
       if(parent.status!==200||!SHA40.test(parent.data?.tree?.sha))return fail(502,"article_edit_tree_unavailable",headers);
-      const imagePath="data/article_edits/uploads/"+body.article_id+"/"+name;
-      const publishedPath="assets/editorial/inline/"+body.article_id+"/"+name;
-      for(const p of [imagePath,publishedPath]){
-        const found=await githubJson("/contents/"+p+"?ref="+state.head_sha,env);
-        if(found.status!==404)return fail(found.status===200?409:502,"illustration_path_unavailable",headers);
+      for(const file of files){
+        const name=file.name,raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
+        if(raw.length>450000||raw.length<1)return fail(400,"invalid_article_illustration",headers);
+        let dim;try{dim=webpDimensions(raw)}catch{return fail(400,"invalid_article_illustration",headers)}
+        if(dim.width<700||dim.height<(target==="inbox"?320:100)||(target==="inbox"&&raw.length<5000)||Math.max(dim.width,dim.height)>2000||dim.width*dim.height>4000000)
+          return fail(400,"invalid_article_illustration",headers);
+        const source="illustrations/"+body.article_id+"/"+name;
+        if(payload.article_markdown.split("]("+source+")").length!==2)return fail(400,"illustration_not_in_text",headers);
+        const imagePath="data/article_edits/uploads/"+body.article_id+"/"+name;
+        const publishedPath="assets/editorial/inline/"+body.article_id+"/"+name;
+        for(const p of [imagePath,publishedPath]){
+          const found=await githubJson("/contents/"+p+"?ref="+state.head_sha,env);
+          if(found.status!==404)return fail(found.status===200?409:502,"illustration_path_unavailable",headers);
+        }
+        validated.push({file,raw,imagePath});
       }
-      const post=(p,b)=>githubJson(p,env,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(b)});
-      const hash=await blobSha(raw),blob=await post("/git/blobs",{content:file.base64,encoding:"base64"});
-      if(blob.status!==201||blob.data.sha!==hash)return fail(502,"image_sha_unverified",headers);
-      payload.illustration={name,sha:hash};
-      const tree=await post("/git/trees",{base_tree:parent.data.tree.sha,tree:[
-        {path:imagePath,mode:"100644",type:"blob",sha:hash},
-        {path:"data/article_edits/requests/"+body.article_id+".json",mode:"100644",type:"blob",content:JSON.stringify(payload,null,2)+"\n"}]});
+      const metadata=[];
+      for(const {file,raw,imagePath} of validated){
+        const hash=await blobSha(raw),blob=await post("/git/blobs",{content:file.base64,encoding:"base64"});
+        if(blob.status!==201||blob.data.sha!==hash)return fail(502,"image_sha_unverified",headers);
+        metadata.push({name:file.name,sha:hash});
+        entries.push({path:imagePath,mode:"100644",type:"blob",sha:hash});
+      }
+      if(body.illustration)payload.illustration=metadata[0];
+      else payload.illustrations=metadata;
+      entries.push({path:"data/article_edits/requests/"+body.article_id+".json",mode:"100644",type:"blob",content:JSON.stringify(payload,null,2)+"\n"});
+      const tree=await post("/git/trees",{base_tree:parent.data.tree.sha,tree:entries});
       if(tree.status!==201||!SHA40.test(tree.data?.sha))return fail(502,"article_edit_tree_failed",headers);
       const commit=await post("/git/commits",{message:"editorial: request owner article illustration "+body.article_id,tree:tree.data.sha,parents:[state.head_sha]});
       if(commit.status!==201||!SHA40.test(commit.data?.sha))return fail(502,"article_edit_commit_failed",headers);
@@ -1118,7 +1130,7 @@ export default {
         if(url.search)return fail(400,"unexpected_input",headers);
         if((request.headers.get("content-type")||"").split(";")[0].trim()!=="application/json")return fail(415,"json_required",headers);
         const raw=await request.text();
-        if(enc.encode(raw).length>850000)return fail(413,"request_too_large",headers);
+        if(enc.encode(raw).length>5100000)return fail(413,"request_too_large",headers);
         let data;try{data=JSON.parse(raw)}catch{return fail(400,"bad_json",headers)}
         return articleEditAction(env,data,headers);
       }
