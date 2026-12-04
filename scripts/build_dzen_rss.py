@@ -244,8 +244,11 @@ def legal_dzen_body(body, title, summary, blocks):
     Tables exported as images still contribute their textual mentions to notes.
     """
     try:
-        table_text = "\n".join(text for block in blocks if block["type"] == "table"
-                               for _, text, _ in TextRuns(render_blocks([block])).runs)
+        table_text = "\n".join(
+            text for block in blocks if block["type"] == "table"
+            for row in [block["headers"], *block["rows"]] for cell in row
+            for _, text, _ in TextRuns(inline_html(cell)).runs
+        )
         marked, notes = annotate(body, title, summary + "\n" + table_text, plain=True)
         return marked + ("\n" + notes if notes else "")
     except Exception as error:
