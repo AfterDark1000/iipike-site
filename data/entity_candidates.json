@@ -757,6 +757,18 @@
           "source_url": "https://news.feinberg.northwestern.edu/2026/12/02/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy/"
         }
       ]
+    },
+    {
+      "key": "stellantis",
+      "name": "Stellantis",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "mistral-crashtral-car-crash-prediction-20261203",
+          "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1432,6 +1444,19 @@
         {
           "article_id": "claude-secret-dating-recordings-hinge-20261129",
           "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        }
+      ]
+    },
+    {
+      "key": "crashtral",
+      "name": "Crashtral",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "mistral",
+      "evidence": [
+        {
+          "article_id": "mistral-crashtral-car-crash-prediction-20261203",
+          "source_url": "https://arxiv.org/html/2612.04257v1#S5.SS3"
         }
       ]
     }
