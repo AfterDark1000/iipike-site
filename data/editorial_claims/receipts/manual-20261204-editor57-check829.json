@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261204-editor57-check829.json",
+  "request_sha256": "b5a0145509e00fef5c1a405617bc3ffc27583b45e297557a79382739320f07b9",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-bd3009b83e5638c9",
+  "pool_sequence": 829,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-04T08:38:34.870165+00:00",
+  "note": "Подтверждены анонс 2 декабря Blockchain Life, официальный сайт macos.telegram.org/dictator (индексированный текст), открытый репозиторий TelegramMessenger/Dictator и датированный обзор TestingCatalog. Бета macOS 14+ Apple Silicon, Hermes Agent в отдельной Linux VM, разрешения пользователя, облачные и локальные модели, локальное соединение с Telegram, удалённое управление через собственного бота. Перелинковка на октябрьскую статью о подключении моделей сверена по editorial_full_catalog.json. Текст на утверждении."
+}
