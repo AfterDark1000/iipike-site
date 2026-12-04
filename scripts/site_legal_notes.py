@@ -3,6 +3,7 @@ from functools import lru_cache
 from html import escape, unescape
 from html.parser import HTMLParser
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -161,13 +162,32 @@ def patch_page(page, *, brief=False):
     return page[:found.start()] + replacement + page[found.end():]
 
 
-def audit(root, apply=False):
+OWN_INSERTION = re.compile(r'<sup data-hpii-legal="1">\*</sup>|\n<p class="article-legal-note"[^>]*>[^<]*</p>')
+
+
+def insertion_manifest(old, new):
+    """Compact exact insertions, indexed by Unicode code points, for review."""
+    edits, parts, last, shift = [], [], 0, 0
+    for match in OWN_INSERTION.finditer(new):
+        parts.append(new[last:match.start()])
+        edits.append([match.start() - shift, match.group()])
+        shift += len(match.group())
+        last = match.end()
+    parts.append(new[last:])
+    if "".join(parts) != old:
+        raise ValueError("Archive patch is not insertion-only")
+    raw = old.encode("utf-8")
+    blob = hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+    return {"blob": blob, "edits": edits}
+
+
+def audit(root, apply=False, emit_patches=False):
     counts = {"articles": 0, "briefs": 0, "already_marked": 0, "unsupported": []}
     changes = []
     for area in ("articles", "briefs"):
         for path in sorted((root / area).glob("*/index.html")):
             counts[area] += 1
-            old = path.read_text(encoding="utf-8")
+            old = path.read_bytes().decode("utf-8")
             pattern = BRIEF if area == "briefs" else ARTICLE
             rel = path.relative_to(root).as_posix()
             if not pattern.search(old):
@@ -179,6 +199,9 @@ def audit(root, apply=False):
             new = patch_page(old, brief=area == "briefs")
             if new != old:
                 changes.append(rel)
+                patch = insertion_manifest(old, new)
+                if emit_patches:
+                    print("HPII_LEGAL_PATCH " + json.dumps({"path": rel, **patch}, ensure_ascii=False))
                 if apply:
                     path.write_text(new, encoding="utf-8")
     return {**counts, "changes": changes, "changed_count": len(changes), "applied": apply}
@@ -191,7 +214,7 @@ def main():
     mode.add_argument("--apply", action="store_true")
     args = parser.parse_args()
     registry()  # Invalid data must fail the audit, not silently certify it.
-    print("HPII_LEGAL_AUDIT " + json.dumps(audit(ROOT, args.apply), ensure_ascii=False))
+    print("HPII_LEGAL_AUDIT " + json.dumps(audit(ROOT, args.apply, emit_patches=args.audit), ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -193,6 +193,7 @@ def home_strip(rows):
 def render_page(r):
     head=escape(r["headline"]);body=escape(r["body"]);canonical=BASE+"/briefs/"+r["slug"]+"/"
     body, legal_notes = annotate(body, r["headline"], r["source"])
+    legal_notes = "\n" + legal_notes if legal_notes else ""
     return f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{escape(r["body"][:155],quote=True)}">
@@ -204,8 +205,7 @@ def render_page(r):
 <body class="brief-page"><header class="header"><div class="wrap bar"><a class="logo" href="../../"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a><nav class="menu"><a href="../../">Главная</a><a href="../">Новости коротко</a><a href="../../articles/">Статьи</a></nav></div></header>
 <main class="wrap brief-article"><p class="brief-kicker"><a href="../">← Новости коротко</a> / {escape(r["topic"])}</p>
 <h1>{head}</h1><p class="brief-date"><time datetime="{escape(r["published_at_utc"])}">{date_label(r["published_at_utc"])}</time></p>
-<p class="brief-full-text">{body}</p>
-{legal_notes}
+<p class="brief-full-text">{body}</p>{legal_notes}
 <p class="brief-source">Первоисточник: <a href="{escape(strip_chatgpt_utm(r["source_url"]),quote=True)}" rel="noopener noreferrer" target="_blank">{escape(r["source"])} ↗</a></p>
 <p class="brief-return"><a href="../">Ещё короткие новости →</a></p>
 </main><footer class="footer"><div class="wrap">Хроники Пикирующего ИИ · <a href="../">Новости коротко</a></div></footer>
