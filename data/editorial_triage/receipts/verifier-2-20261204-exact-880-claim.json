@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "request": "verifier-2-20261204-exact-880-claim.json",
+  "request_sha256": "cc4ec4e3fd64f10eae48f2b437e4bddf68aa43d0f35cd5c4e56865549f103e40",
+  "status": "applied",
+  "applied": [
+    880
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-3d05784c62489976",
+      "sequence": 880,
+      "sent_at": "2026-12-04T05:15:00+00:00",
+      "enrolled_at": "2026-12-04T05:15:00+00:00",
+      "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
+      "task": "Найти первоисточник СПбПУ/научную работу, дату, данные, условия тестов и степень готовности для спутников.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-exact-880-claim.json",
+        "claimed_at": "2026-12-04T16:25:26+00:00"
+      },
+      "history": [
+        {
+          "questions": "Найти точную научную работу и аппаратные тесты, набор данных, выигрыш объёма передачи.",
+          "facts": "Публикации 3 декабря воспроизводят рассказ соавтора Евгения Попова РИА Новости: аспирантка Гу Линюнь упростила архитектуру нейросети для выделения деталей, комбинируя оптические и радиолокационные снимки; возможность размещения на спутнике заявлена автором. СПбПУ 11 ноября отдельно сообщил о FGHN тех же научных связей для кросс-модального поиска изображений с результатом 89,8%.",
+          "duplicate": null,
+          "corrections": "Не выдавать заявленную возможность развёртывания за фактическую эксплуатацию на орбите. Не переносить 89,8% FGHN на декабрьскую новость без доказательства идентичности методов. 3 декабря — дата рассказа, не обязательно разработки.",
+          "limitations": "Прямой исходный материал РИА не найден; работа о компактной архитектуре, тесты на бортовом железе и конкретные показатели передачи не установлены. Связь с FGHN не доказана. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://m.vz.ru/news/2026/12/3/1483869.html",
+              "finding": "Датированный пересказ РИА."
+            },
+            {
+              "url": "https://squarenews.ru/news/nauka/uchenye-rossii-i-knr-sozdali-ii-dlya-bystroy-peredachi-dannyh-na-zemlyu-iz-kosmosa/",
+              "finding": "Цитата соавтора о потенциальном развёртывании."
+            },
+            {
+              "url": "https://science.spbstu.ru/news/novyy_metod_kross_modalnogo_poiska_v_distancionnom_zondirovanii/",
+              "finding": "Первичное сообщение 11 ноября о близкой работе FGHN, не установлена идентичность."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Утверждено главредом 04.12.2026. Найти научную работу о российско-китайской модели для спутников и подтвердить возможность бортового применения. ",
+          "sources": [
+            {
+              "url": "https://m.vz.ru/news/2026/12/3/1483869.html",
+              "finding": "Датированный пересказ РИА."
+            },
+            {
+              "url": "https://squarenews.ru/news/nauka/uchenye-rossii-i-knr-sozdali-ii-dlya-bystroy-peredachi-dannyh-na-zemlyu-iz-kosmosa/",
+              "finding": "Цитата соавтора о потенциальном развёртывании."
+            },
+            {
+              "url": "https://science.spbstu.ru/news/novyy_metod_kross_modalnogo_poiska_v_distancionnom_zondirovanii/",
+              "finding": "Первичное сообщение 11 ноября о близкой работе FGHN, не установлена идентичность."
+            }
+          ],
+          "approved_at": "2026-12-04T06:39:14+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-verification-sort-46-approved.json"
+        }
+      ]
+    }
+  ]
+}
