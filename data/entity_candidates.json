@@ -805,6 +805,18 @@
           "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ]
+    },
+    {
+      "key": "telegram",
+      "name": "Telegram",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "source_url": "https://macos.telegram.org/dictator/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1584,6 +1596,32 @@
         {
           "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
           "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+        }
+      ]
+    },
+    {
+      "key": "telegram-dictator",
+      "name": "Dictator",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "telegram",
+      "evidence": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "source_url": "https://macos.telegram.org/dictator/"
+        }
+      ]
+    },
+    {
+      "key": "hermes-agent",
+      "name": "Hermes Agent",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "nous-research",
+      "evidence": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "source_url": "https://macos.telegram.org/dictator/"
         }
       ]
     }
