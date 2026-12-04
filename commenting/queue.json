@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T16:57:21.985164Z",
+  "updated_at": "2026-12-04T21:59:19.637049Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,32 +9,32 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
-      "last_success_at": "2026-12-04T16:57:21.985164Z",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "last_success_at": "2026-12-04T21:59:19.637049Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
-      "last_success_at": "2026-12-04T14:05:58.419906Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "mk",
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
+      "status": "error",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
       "last_success_at": "2026-12-04T16:57:21.985164Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
-      "last_success_at": "2026-12-04T16:57:21.985164Z",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "last_success_at": "2026-12-04T21:59:19.637049Z",
       "error": null,
       "fresh_matches": 4
     },
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
-      "last_success_at": "2026-12-04T16:57:21.985164Z",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "last_success_at": "2026-12-04T21:59:19.637049Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 1
     },
     {
       "id": "iguides",
@@ -64,23 +64,91 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T16:57:21.985164Z",
-      "last_success_at": "2026-12-04T16:57:21.985164Z",
+      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "last_success_at": "2026-12-04T21:59:19.637049Z",
       "error": null,
       "fresh_matches": 1
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-04",
-    "attempted": 12
+    "date": "2026-12-05",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "fec6f09f2580fb30bb16f0cb",
+      "title": "Полиция Редмонда подключила к ИИ-системе наблюдения более 115 дорожных камер. По данным местного издания Eastside Watch, полиция не раскрыла жителям полный набор возможностей системы",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/04/policiia-redmonda-podkliucila-k-ii-sisteme-nabliudeniia-bolee-115-doroznyx-kamer-po-dannym-mestnogo-izdaniia-eastside-watch-policiia-ne-raskryla-ziteliam-polnyi-nabor-vozmoznostei-sistemy.html",
+      "published_at": "2026-12-04T18:28:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-04T21:59:19.637049Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "9b8c53aac3a6a7359f088f32",
+      "title": "Крупнейшие ИИ-компании совместно поддержали призыв американских властей ускорить переход на постквантовую криптографию и стандарты NIST",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/04/krupneisie-ii-kompanii-sovmestno-podderzali-prizyv-amerikanskix-vlastei-uskorit-perexod-na-postkvantovuiu-kriptografiiu-i-standarty-nist.html",
+      "published_at": "2026-12-04T18:10:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-04T21:59:19.637049Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "86196b24c39c20e126b79a75",
+      "title": "Lockheed Martin вложилась в ИИ, который проектирует спутники за минуты",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/04/lockheed-martin-vlozilas-v-ii-kotoryi-proektiruet-sputniki-za-minuty.html",
+      "published_at": "2026-12-04T17:45:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-04T21:59:19.637049Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "167d0f85d0fbd65a3f8ce873",
+      "title": "Qualcomm представит ИИ-чип для смартфонов",
+      "source_id": "techinsider",
+      "source_name": "TechInsider",
+      "source_url": "https://www.techinsider.ru/news/news-1751073-qualcomm-predstavit-ii-chip-dlya-smartfonov/",
+      "published_at": "2026-12-04T16:44:00Z",
+      "channel_url": "https://dzen.ru/techinsider",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-04T21:59:19.637049Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "57a2edb21325725f916008b9",
       "title": "Австралия приостановила согласование дата-центра Anthropic стоимостью A$32 млрд",
@@ -148,12 +216,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T14:05:58.419906Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Зарядный кейс должен стоять в двух метрах от кровати и смотреть микрофонами прямо на спящего. Интересно, как эта конструкция поведёт себя в реальной жизни, когда под боком ворочается кто-то ещё.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T21:59:19.637049Z",
+      "reason": "Зацепились за забавное условие размещения кейса для работы ночного шумоподавления.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T21:59:19.637049Z"
     },
     {
       "id": "94a9b8c5a19fa0bd75f5750d",
@@ -167,12 +237,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T14:05:58.419906Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Образовательные задачи уже занимают заметную долю запросов, так что открытие местного офиса выглядит логичным шагом. Посмотрим, помогут ли их модели разгрузить госуслуги.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T21:59:19.637049Z",
+      "reason": "Комментируем открытие лаборатории Anthropic в Индии и цифры популярности сервиса.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T21:59:19.637049Z"
     },
     {
       "id": "1082d653cf259150c6d9b75c",
@@ -186,12 +258,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T14:05:58.419906Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Если звонки по умолчанию пустят через людей, компании просто наймут втрое больше операторов или оставят робота единственной опцией. На одной инициативе депутата этот бастион автоответчиков точно не рухнет.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T21:59:19.637049Z",
+      "reason": "Обсуждаем предложение сделать операторов стандартом вместо роботов на горячих линиях.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T21:59:19.637049Z"
     },
     {
       "id": "e7b63291095f971919af815f",
@@ -2500,61 +2574,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "65c8c5bf75134bab8101065f",
-      "title": "«Госуслуги» могут выйти за пределы портала и стать национальным российским ИИ-помощником",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/27/gosuslugi-mogut-vyiti-za-predely-portala-i-stat-nacionalnym-rossiiskim-ii-pomoshhnikom.html",
-      "published_at": "2026-11-27T19:38:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T01:55:15.242488Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "573c7e804468011d2fb7e812",
-      "title": "Anthropic заблокировала работу главы Epic Games в Claude",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/27/anthropic-zablokirovala-rabotu-glavy-epic-games-v-claude.html",
-      "published_at": "2026-11-27T19:09:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T01:55:15.242488Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "2ed9be45fe9a64050a47ce17",
-      "title": "Может ли ИИ взломать шифры интернета",
-      "source_id": "techinsider",
-      "source_name": "TechInsider",
-      "source_url": "https://www.techinsider.ru/news/news-1750437-mojet-li-ii-vzlomat-shifry-interneta/",
-      "published_at": "2026-11-27T18:03:00Z",
-      "channel_url": "https://dzen.ru/techinsider",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-27T18:53:46.451143Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что создатели квантовых компьютеров теперь переживают больше всех. Если ИИ научится взламывать шифры на обычной машине, их главная фишка испарится.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-27T18:53:46.451143Z",
-      "reason": "Забавная мысль про потерю смысла квантовых компьютеров, если ИИ справится сам.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-27T18:53:46.451143Z",
       "link_status": "dzen_link_missing"
     }
   ]
