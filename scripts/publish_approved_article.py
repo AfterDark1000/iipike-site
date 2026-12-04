@@ -24,6 +24,7 @@ from scripts.site_rubrics import RUBRICS, render_all, populated, navigation, pub
 from scripts.site_related import catalog_entries, validate_reference, validate_links, render_links, explicit_site_crosslinks, canonical_dzen_url
 from scripts.site_home import update_home, sorted_published
 from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm
+from scripts.site_legal_notes import article_body
 from scripts.site_dossier import article_marker, load_ids
 from scripts.site_related_cards import select_site_cards, remove_duplicate_related_ids
 from scripts.site_entities import (render_article_entity_nav, load_registry,
@@ -349,6 +350,7 @@ def render_article(data, records=None, catalog=None, registry=None, dossier_ids=
         data, display_blocks, records or [], site_links)
     body = render_blocks(site_blocks, site_links=site_links, after_blocks=after_blocks,
                          carousels=True)
+    body = article_body(body, data["title"], data.get("summary", "") + "\n" + data.get("source_title", ""))
     carousel_script = ('<script defer src="../../assets/article-carousel.js"></script>'
                        if '<section class="editorial-carousel"' in body else "")
     linked_ids = remove_duplicate_related_ids(
