@@ -9,12 +9,14 @@ on:
     branches: [main]
     paths:
       - 'data/social_release_delays.json'
+      - 'data/dzen_rss_urgent_requests.json'
       - '.github/workflows/delayed-rss-refresh.yml'
   pull_request:
     branches: [main]
     paths:
       - 'data/social_release_delays.json'
       - 'data/rss_release_watermarks.json'
+      - 'data/dzen_rss_urgent_requests.json'
       - 'scripts/social_release_delay.py'
       - 'scripts/refresh_delayed_rss.py'
       - 'tests/test_social_release_delay.py'

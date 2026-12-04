@@ -9,7 +9,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from scripts.social_release_delay import STATE, load_policy, load_state, advance
+from scripts.social_release_delay import STATE, load_policy, load_state, advance, load_dzen_requests
 from scripts import build_dzen_rss, build_vk_rss
 
 def refresh(root=ROOT, *, now=None):
@@ -19,7 +19,8 @@ def refresh(root=ROOT, *, now=None):
         return False
     old = load_state(root, policy)
     rows = json.loads((root/"news.json").read_text(encoding="utf-8"))
-    new = advance(policy, old, rows, now or dt.datetime.now(dt.timezone.utc))
+    new = advance(policy, old, rows, now or dt.datetime.now(dt.timezone.utc),
+                  dzen_requests=load_dzen_requests(root))
     if new == old:
         print("RSS_DELAY no newly due articles; keep both feeds unchanged")
         return False
