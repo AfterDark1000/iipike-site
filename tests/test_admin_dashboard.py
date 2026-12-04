@@ -105,6 +105,20 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertNotIn("http://", renderer)
         self.assertNotIn("https://", renderer)
 
+    def test_manual_dzen_legal_rules_match_registry(self):
+        import json
+        import re
+        renderer = (ROOT / "admin/dzen-legal-notes.js").read_text(encoding="utf-8")
+        rules = json.loads(re.search(r"const rules = (\[.*?\]);", renderer).group(1))
+        registry = json.loads((ROOT / "data/legal_notices.json").read_text(encoding="utf-8"))
+        expected = [{"group": g["id"], "note": g["note"], "id": e["id"],
+                     "pattern": e["pattern"], "context": e.get("context_pattern")}
+                    for g in registry["groups"] for e in g["entities"]]
+        self.assertEqual(rules, expected)
+        self.assertIn('src="/admin/dzen-legal-notes.js"', self.html)
+        self.assertIn("HpiiDzenLegalNotes.annotate(rendered,title)", self.html)
+        self.assertIn("markdown:body,html:rendered", self.html)
+
     def test_dzen_inline_illustrations_are_separate_from_cover(self):
         for phrase in ("Иллюстрации ↓", "ДОПОЛНИТЕЛЬНЫЕ ИЛЛЮСТРАЦИИ · БЕЗ ОБЛОЖКИ",
                        "Скачать все иллюстрации ZIP", ".article-text img[src]",

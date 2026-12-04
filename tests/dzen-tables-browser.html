@@ -1,7 +1,16 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Local PNG fixture</title></head><body data-result="pending"><script src="../admin/dzen-tables.js"></script><script>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Local PNG fixture</title></head><body data-result="pending"><script src="../admin/dzen-tables.js"></script><script src="../admin/dzen-legal-notes.js"></script><script>
 (async()=>{
  const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
  try{
+ const legalSource='<p><strong>Meta</strong> объявила новость. Meta и Instagram. Moore Threads и WhatsApp.</p><p>Соцсеть Threads.</p><p>Павел Дуров.</p>';
+ const legal=HpiiDzenLegalNotes.annotate(legalSource,"Заголовок Meta");
+ assert(legal.includes("Meta*</strong>")&&legal.includes("Instagram*")&&!legal.includes("Moore Threads*")&&!legal.includes("WhatsApp*"),"legal markers");
+ assert(legal.includes("Соцсеть Threads*")&&legal.includes("Павел Дуров*"),"unicode and contextual markers");
+ assert(legal.includes("<p>* Meta Platforms Inc.")&&legal.includes("<p>* Threads —")&&legal.includes("<p>* 30 июля"),"legal notes");
+ assert(HpiiDzenLegalNotes.annotate(legal,"Заголовок Meta")===legal,"legal idempotence");
+ assert(HpiiDzenLegalNotes.annotate("<p>Moore Threads и MetaX.</p>","") === "<p>Moore Threads и MetaX.</p>","false matches");
+ assert(HpiiDzenLegalNotes.annotate("<table><tr><td>Meta</td></tr></table>","").includes("<p>* Meta Platforms Inc."),"table-only mention");
+
  const parsed=HpiiDzenTables.splitMarkdown("Лид.\n\n| Модель | Результат |\n| --- | ---: |\n| **Альфа** | 42 |\n| Бета | 37 |\n\nКонец.");
  const table=parsed.tables[0],c=document.createElement("canvas"),p=HpiiDzenTables.layout(table,c.getContext("2d"));
  HpiiDzenTables.draw(table,p,0,c);

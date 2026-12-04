@@ -88,6 +88,8 @@ def _annotate(fragment, title="", extra="", *, plain=False):
     runs = TextRuns(fragment).runs
     context = "\n".join((title, extra, *(text for _, text, _ in runs)))
     rules = registry()
+    if plain and any("<p>* " + escape(note) + "</p>" in fragment for _, note, _, _, _ in rules):
+        return fragment, ""
     marked, notes, insertions = set(), {}, []
     for group, note, entity, pattern, required in rules:
         if required is not None and not required.search(context):

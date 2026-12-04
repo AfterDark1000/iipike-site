@@ -112,6 +112,43 @@ class DzenRssTests(unittest.TestCase):
         self.assertEqual(self.approved_path.read_bytes(), original)
         self.assertEqual(render(self.root, [self.row]), output)
 
+    def test_legal_notes_are_render_only_in_both_modes(self):
+        from scripts.build_dzen_rss import legal_dzen_body
+        from scripts.site_rich_text import markdown_to_blocks
+        from PIL import Image
+        self.source["article_markdown"] = ("**Meta** объявила новость. Meta, Instagram и WhatsApp. "
+                                          "Moore Threads выпустила чип.\n\n" + SOURCE)
+        self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
+        self.approved_path.write_text(json.dumps(self.source, ensure_ascii=False), encoding="utf-8")
+        original = self.approved_path.read_bytes()
+        for mode in ("active", "draft"):
+            self.settings.update(mode=mode, cutover_at_utc=PUB)
+            self.save_config()
+            if mode == "draft":
+                Image.new("RGB", (800, 450), "white").save(self.cover, "WEBP")
+            xml, _ = render_bundle(self.root, [self.row])
+            item = self.items(xml)[0]
+            body = item.findtext("{" + CONTENT_NS + "}encoded")
+            self.assertEqual(item.findtext("title"), self.row["title"])
+            self.assertIn("Instagram*", body)
+            self.assertNotIn("WhatsApp*", body)
+            self.assertNotIn("Moore Threads*", body)
+            self.assertEqual(body.count("<p>* Meta Platforms Inc."), 1)
+            self.assertRegex(body, r"Meta(?:</(?:b|strong)>)?\*")
+            self.assertNotIn("Meta*, Instagram", body)
+            self.assertNotIn("data-hpii-legal", body)
+            self.assertEqual(legal_dzen_body(body, self.row["title"], self.row["summary"], []), body)
+            self.assertEqual(self.approved_path.read_bytes(), original)
+
+    def test_legal_note_for_table_only_and_title_only(self):
+        from scripts.build_dzen_rss import legal_dzen_body
+        table = {"type": "table", "headers": ["Модель"], "rows": [["Meta"]], "align": ["left"]}
+        body = "<figure><img src=\"https://example.org/table.jpg\"></figure>"
+        result = legal_dzen_body(body, "Сравнение моделей", "", [table])
+        self.assertTrue(result.startswith(body))
+        self.assertIn("<p>* Meta Platforms Inc.", result)
+        self.assertIn("<p>* Meta Platforms Inc.", legal_dzen_body("<p>Компания.</p>", "Meta", "", []))
+
     def test_only_published_and_approved_site_first_stories(self):
         self.page.unlink()
         self.assertEqual(len(self.items(render(self.root, [self.row]))), 0)

@@ -22,6 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset
 from scripts.dzen_table_images import table_images, table_links
+from scripts.site_legal_notes import annotate, TextRuns
 from scripts.social_release_delay import rss_watermark, dzen_admitted_ids
 
 BASE = "https://iipike.ru"
@@ -237,6 +238,21 @@ def draft_html(root, sid, blocks, images):
     return "\n".join(parts)
 
 
+def legal_dzen_body(body, title, summary, blocks):
+    """Plain stars/paragraphs survive Dzen's HTML sanitization.
+    
+    Tables exported as images still contribute their textual mentions to notes.
+    """
+    try:
+        table_text = "\n".join(text for block in blocks if block["type"] == "table"
+                               for _, text, _ in TextRuns(render_blocks([block])).runs)
+        marked, notes = annotate(body, title, summary + "\n" + table_text, plain=True)
+        return marked + ("\n" + notes if notes else "")
+    except Exception as error:
+        print("::warning::DZEN_LEGAL_NOTES_FAILED " + str(error), file=sys.stderr)
+        return body
+
+
 def render_bundle(root, records, *, staged=None, settings=None):
     """Build deterministic RSS 2.0 for published site-first approved stories."""
     settings = settings or read_settings(root)
@@ -304,6 +320,7 @@ def render_bundle(root, records, *, staged=None, settings=None):
             categories = "<category>native-draft</category><category>format-article</category>"
         else:
             body = plain_html(blocks)
+        body = legal_dzen_body(body, row["title"], row["summary"], blocks)
         full = ('<p><img src="' + escape(cover, quote=True)
                 + '" alt="' + escape(row["title"], quote=True)
                 + '"></p>\n' + body)

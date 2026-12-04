@@ -7,6 +7,7 @@ on:
       - 'admin/index.html'
       - 'admin/manual-cover.js'
       - 'admin/dzen-tables.js'
+      - 'admin/dzen-legal-notes.js'
       - 'tests/dzen-tables.test.cjs'
       - 'tests/dzen-tables-browser.html'
       - 'admin/auto-editor/**'
@@ -50,6 +51,7 @@ jobs:
           node --test admin-auth-worker/tests/article-edit.test.mjs
           node --check admin/pool/pool-data.mjs
           node --check admin/dzen-tables.js
+          node --check admin/dzen-legal-notes.js
           node --check admin/manual-cover.js
           node --test tests/dzen-tables.test.cjs
           node --test tests/pool-view.test.mjs
