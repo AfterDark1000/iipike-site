@@ -218,7 +218,7 @@ async function prepareImage(file,alt,queued,story){
   const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));
   const w=Math.max(700,Math.round(bitmap.width*scale));
   const h=Math.round(w*bitmap.height/bitmap.width);
-  if(h<(queued?320:100)||h>2000||w*h>4000000)throw Error("Слишком вытянутые пропорции. Раздели изображение на части.");
+  if(h<100||h>2000||w*h>4000000)throw Error("После масштабирования изображение должно иметь высоту от 100 до 2000 пикселей и не более 4 млн пикселей. Выбери более крупный исходник.");
   const canvas=document.createElement("canvas");canvas.width=w;canvas.height=h;
   const ctx=canvas.getContext("2d",{alpha:false});if(!ctx)throw Error("Не удалось подготовить изображение.");
   ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h);ctx.drawImage(bitmap,0,0,w,h);

@@ -78,6 +78,18 @@ test("inline WebP decoding accepts non-cover aspect and small valid lossless ima
  extended[20]=2;assert.throws(()=>__test.webpDimensions(extended,{cover:false}),/animated_webp_invalid/);
 });
 
+test("wide 1133×310 chart passes queued and published illustration dimensions, not cover dimensions",()=>{
+ const wide=Buffer.from("UklGRjIAAABXRUJQVlA4TCYAAAAvbERNAAfQygrWtP8BAUnS//9kRP8z/vOf//znP//5z3/+83/+AQ==","base64");
+ // Add a legal ancillary RIFF chunk to exercise the existing inbox size floor.
+ const junk=Buffer.alloc(5008);junk.write("JUNK");junk.writeUInt32LE(5000,4);
+ const padded=Buffer.concat([wide,junk]);padded.writeUInt32LE(padded.length-8,4);
+ assert.deepEqual(__test.inlineIllustrationDimensions(padded,"inbox"),{width:1133,height:310});
+ assert.deepEqual(__test.inlineIllustrationDimensions(wide,"main"),{width:1133,height:310});
+ assert.throws(()=>__test.inlineIllustrationDimensions(wide,"inbox"),/illustration_size_invalid/);
+ assert.throws(()=>__test.webpDimensions(padded),/webp_dimensions_invalid/);
+ const narrow=Buffer.from(padded);const h=99-1;narrow[22]=(narrow[22]&63)|((h&3)<<6);narrow[23]=(h>>2)&255;narrow[24]=(narrow[24]&240)|((h>>10)&15);
+ assert.throws(()=>__test.inlineIllustrationDimensions(narrow,"inbox"),/illustration_dimensions_invalid/);
+});
 test("owner image and edit request commit atomically without overwriting published assets",async()=>{
  const saved=globalThis.fetch,writes=[];
  const name="owner-"+"d".repeat(32)+".webp";

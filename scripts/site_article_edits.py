@@ -138,7 +138,7 @@ def staged_images(root, slug, req, before, after, *, inbox=False, replay=False):
         raw = staged.read_bytes()
         try:
             with Image.open(io.BytesIO(raw)) as pic:
-                if (pic.format != "WEBP" or pic.width < 700 or pic.height < (320 if inbox else 100)
+                if (pic.format != "WEBP" or pic.width < 700 or pic.height < 100
                         or max(pic.size) > 2000 or pic.width * pic.height > 4000000
                         or getattr(pic, "is_animated", False)):
                     raise ValueError("Invalid illustration format or dimensions")

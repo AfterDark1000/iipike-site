@@ -497,6 +497,13 @@ function webpDimensions(data, {cover=true}={}) {
     throw Error("webp_dimensions_invalid");
   return {width,height};
 }
+function inlineIllustrationDimensions(raw,target) {
+  if(raw.length>450000||raw.length<(target==="inbox"?5000:1))throw Error("illustration_size_invalid");
+  const dim=webpDimensions(raw,{cover:false});
+  if(dim.width<700||dim.height<100||Math.max(dim.width,dim.height)>2000||dim.width*dim.height>4000000)
+    throw Error("illustration_dimensions_invalid");
+  return dim;
+}
 function encodeBinaryToBase64(bytes) {
   let all="";
   for(let i=0;i<bytes.length;i+=16000)all+=String.fromCharCode(...bytes.subarray(i,i+16000));
@@ -889,11 +896,7 @@ async function articleEditAction(env,body,headers){
       if(parent.status!==200||!SHA40.test(parent.data?.tree?.sha))return fail(502,"article_edit_tree_unavailable",headers);
       for(const file of files){
         const name=file.name,raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
-        if(raw.length>450000||raw.length<1)return fail(400,"invalid_article_illustration",headers);
-        // Inline illustrations use their own dimensions and size limits below, not the cover aspect ratio.
-        let dim;try{dim=webpDimensions(raw,{cover:false})}catch{return fail(400,"invalid_article_illustration",headers)}
-        if(dim.width<700||dim.height<(target==="inbox"?320:100)||(target==="inbox"&&raw.length<5000)||Math.max(dim.width,dim.height)>2000||dim.width*dim.height>4000000)
-          return fail(400,"invalid_article_illustration",headers);
+        try{inlineIllustrationDimensions(raw,target)}catch{return fail(400,"invalid_article_illustration",headers)}
         const source="illustrations/"+body.article_id+"/"+name;
         if(payload.article_markdown.split("]("+source+")").length!==2)return fail(400,"illustration_not_in_text",headers);
         const imagePath="data/article_edits/uploads/"+body.article_id+"/"+name;
@@ -1264,4 +1267,4 @@ export default {
   }
 };
 // Test-friendly pure validation exports; no secrets.
-export const __test = {validReview,validCoverReview,validCopyReview,validCopyPackage,webpDimensions,validDossierConfig,validDossierAction,validArticleEdit};
+export const __test = {validReview,validCoverReview,validCopyReview,validCopyPackage,webpDimensions,inlineIllustrationDimensions,validDossierConfig,validDossierAction,validArticleEdit};

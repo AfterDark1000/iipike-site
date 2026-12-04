@@ -194,7 +194,7 @@ class QueuedArticleEditTests(unittest.TestCase):
             name="owner-"+"1"*32+".webp"
             upload=root/DIR/"uploads"/slug/name
             upload.parent.mkdir(parents=True)
-            Image.effect_noise((800,480),50).convert("RGB").save(upload,"WEBP",quality=80)
+            Image.effect_noise((1133,310),50).convert("RGB").save(upload,"WEBP",quality=80)
             self.assertGreaterEqual(upload.stat().st_size,5000)
             self.assertLessEqual(upload.stat().st_size,450000)
             added=body+"\n\n![Дополнительная картинка](illustrations/"+slug+"/"+name+")"
