@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 6 · **Готовы:** 0 · **Ждут интервал:** 6 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 346
+**В очереди:** 7 · **Готовы:** 0 · **Ждут интервал:** 7 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 346
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -18,6 +18,7 @@
 | **4** | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 15:37 (Усть-Катав)**; пауза до 04.12.2026 12:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-employee-ai-token-spend-20261119.webp) |
 | **5** | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 16:37 (Усть-Катав)**; пауза до 04.12.2026 12:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cerence-elevenlabs-voice-patent-lawsuit-20261119.webp) |
 | **6** | [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 17:37 (Усть-Катав)**; пауза до 04.12.2026 12:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-data-centers-net-zero-20261119.webp) |
+| **7** | [Нейросети дня, 1–3 декабря 2026 г.: четыре миллиона токенов за 40 центов, карманный медицинский ИИ и ещё четыре новинки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-of-day-20261201-03.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 18:37 (Усть-Катав)**; пауза до 04.12.2026 12:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-of-day-20261201-03.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,8 +35,8 @@
 | [От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gigachat-skif-accelerator-ai-scientist-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 03.12.2026 16:53 · Срочно | Нет |
 | [Можно ли обнаружить рак кожи с помощью смартфона? Врачи проверили десять ИИ-приложений](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-skin-cancer-apps-accuracy-study-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 09:20 · Срочно | Нет |
 | [Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mistral-crashtral-car-crash-prediction-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 10:46 | Нет |
-| [Нейросети дня, 1–3 декабря 2026 г.: четыре миллиона токенов за 40 центов, карманный медицинский ИИ и ещё четыре новинки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-of-day-20261201-03.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 11:25 | Нет |
 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-62-astra-historical-drawings-1808-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 11:42 | Нет |
+| [Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-olivia-rent-eviction-raleigh-20261119.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 11:53 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
