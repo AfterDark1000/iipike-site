@@ -137,6 +137,7 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 </div></dialog>
 <script src="/admin/manual-cover.js"></script>
 <script src="/admin/dzen-tables.js"></script>
+<script src="/admin/dzen-legal.js"></script>
 <script>
 (function(){
 "use strict";
@@ -353,10 +354,18 @@ if(o.sitePublished&&/^[a-z0-9-]+$/.test(o.id||"")){
   if(request.ok){var pending=await request.json();var receipt=await fetch(base+"receipts/"+o.id+".json?v="+Date.now(),{cache:"no-store"});if(!receipt.ok||(await receipt.json()).request_id!==pending.request_id)throw Error("Правка статьи ещё обрабатывается. Не копируй старую версию.")}
   else if(request.status!==404)throw Error("Не удалось проверить наличие ожидающей правки");
 }
-activeStory={id:o.id,title:title,markdown:body,html:blocks(body)};
+var rendered=blocks(body),legalWarning="";
+try{
+  var legalRegistry=await HpiiDzenLegal.load();
+  rendered=HpiiDzenLegal.annotate(rendered,title,"",legalRegistry);
+}catch(err){legalWarning="⚠️ Не удалось применить юридические сноски: "+err.message+". Проверь текст вручную.";}
+activeStory={id:o.id,title:title,markdown:body,html:rendered};
 showTableDownloads(activeStory);
 document.getElementById("articleHeading").textContent=title;document.getElementById("articlePreview").innerHTML=activeStory.html;showCopyFeedback("");
-if(/\]\(https:\/\/iipike\.ru\/articles\//.test(body))showCopyFeedback("⚠️ В тексте для Дзена осталась ссылка на сайт ХПИИ. Проверь, есть ли соответствующая публикация в Дзене, перед копированием.",true);
+var warnings=[];
+if(legalWarning)warnings.push(legalWarning);
+if(/\]\(https:\/\/iipike\.ru\/articles\//.test(body))warnings.push("⚠️ В тексте для Дзена осталась ссылка на сайт ХПИИ. Проверь, есть ли соответствующая публикация в Дзене, перед копированием.");
+if(warnings.length)showCopyFeedback(warnings.join(" "),true);
 dialog.showModal()}
 catch(e){alert("Не удалось получить исходный текст: "+e.message)}}
 function showCopyFeedback(message,warning){var feedback=document.getElementById("copyFeedback");feedback.textContent=message;feedback.classList.toggle("warning",!!warning)}
