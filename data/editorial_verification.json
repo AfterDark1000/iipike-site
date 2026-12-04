@@ -3830,8 +3830,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти сообщение разработчиков фотонного сопроцессора, дату, методику измерения 100 квадриллионов операций и применимость к ИИ.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-exact-851-claim.json",
+        "claimed_at": "2026-12-04T16:20:46+00:00"
+      },
       "history": [
         {
           "duplicate": null,
