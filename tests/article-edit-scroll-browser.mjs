@@ -110,11 +110,11 @@ try{
   // Cut and paste the empty-caption image elsewhere, with a distinct input
   // event for each operation. A removed third image must not be submitted.
   const moved=await evaluate('(()=>{const t=document.getElementById("body");const line=t.value.split("\\n").find(l=>l.startsWith("![]("));const img=Array.from(document.querySelectorAll("#preview img")).find(i=>i.src.startsWith("blob:")&&!i.alt);window.movedLine=line;window.movedURL=img.src;const at=t.value.indexOf(line);t.setRangeText("",at,at+line.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}));return {line,button:document.getElementById("addImage").textContent}})()');
-  assert.match(moved.button,/2\\/8/);
+  assert.ok(moved.button.includes("(2/8)"));
   await evaluate('(()=>{const t=document.getElementById("body");const at=t.value.indexOf("Контрольный абзац 5.");t.setRangeText(window.movedLine+"\\n\\n",at,at,"end");t.dispatchEvent(new Event("input",{bubbles:true}));const gone=t.value.split("\\n").find(l=>l.startsWith("![Удаляемая иллюстрация]"));window.removedName=gone;const z=t.value.indexOf(gone);t.setRangeText("",z,z+gone.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}))})()');
   await until("moved illustration keeps its original decoded blob",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).some(i=>i.src===window.movedURL&&i.complete&&i.naturalWidth===900)'));
   assert.equal(await evaluate('document.getElementById("body").value.indexOf(window.movedLine)<document.getElementById("body").value.indexOf("Контрольный абзац 5.")'),true);
-  assert.match(await evaluate('document.getElementById("addImage").textContent'),/2\\/8/);
+  assert.ok((await evaluate('document.getElementById("addImage").textContent')).includes("(2/8)"));
   await evaluate('document.getElementById("save").click()');
   await until("image edit sent",async()=>evaluate('window.sentEdit?.illustrations?.length===2'));
   const submitted=await evaluate('({files:window.sentEdit.illustrations,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha})');
