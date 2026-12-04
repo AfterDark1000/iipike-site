@@ -155,10 +155,10 @@ def dzen_body(fragment, title="", extra=""):
             if hit is None:
                 break
             previous.insert(0, hit)
-            fragment = end[:-len(hit)].rstrip("\\n")
+            fragment = end[:-len(hit)].rstrip("\n")
         body, notes = _annotate(fragment, title, extra, plain=True)
-        paragraphs = list(dict.fromkeys(([p for p in notes.split("\\n") if p] + previous)))
-        return body + ("\\n" + "\\n".join(paragraphs) if paragraphs else "")
+        paragraphs = list(dict.fromkeys(([p for p in notes.split("\n") if p] + previous)))
+        return body + ("\n" + "\n".join(paragraphs) if paragraphs else "")
     except Exception as error:
         print("::warning::HPII_DZEN_LEGAL_NOTES_FAILED " + str(error), file=sys.stderr)
         return original if "original" in locals() else fragment

@@ -307,10 +307,10 @@ def render_bundle(root, records, *, staged=None, settings=None):
             body = plain_html(blocks)
         # Native-draft tables are JPEGs: include their visible cell text for
         # note detection, but never rewrite or regenerate the image itself.
-        table_text = "\\n".join(text for block in blocks if block["type"] == "table"
+        table_text = "\n".join(text for block in blocks if block["type"] == "table"
                                for cell in [*block["headers"], *(v for r in block["rows"] for v in r)]
                                for _, text, _ in TextRuns(inline_html(cell)).runs)
-        body = dzen_body(body, row["title"], row["summary"] + "\\n" + table_text)
+        body = dzen_body(body, row["title"], row["summary"] + "\n" + table_text)
         full = ('<p><img src="' + escape(cover, quote=True)
                 + '" alt="' + escape(row["title"], quote=True)
                 + '"></p>\n' + body)

@@ -94,7 +94,7 @@ class DzenRssTests(unittest.TestCase):
         from scripts.site_legal_notes import registry
         self.source["article_markdown"] = ("**Meta** и **Instagram** проверяют функции. "
             "Meta повторно. Moore Threads и MetaX. " * 8
-            + "\\n\\n## Facebook\\n\\nFacebook и Telegram. "
+            + "\n\n## Facebook\n\nFacebook и Telegram. "
             + "[ссылка](https://example.org/Instagram)")
         self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
         self.approved_path.write_text(json.dumps(self.source), encoding="utf-8")
@@ -124,7 +124,7 @@ class DzenRssTests(unittest.TestCase):
         self.assertEqual(dzen_body("<p>Moore Threads и MetaX.</p>"), "<p>Moore Threads и MetaX.</p>")
         table = "<table><tr><td>Instagram</td></tr></table>"
         marked = dzen_body(table)
-        self.assertTrue(marked.startswith(table + "\\n<p>* "))
+        self.assertTrue(marked.startswith(table + "\n<p>* "))
         self.assertNotIn("Instagram*</td>", marked)
         self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", "Meta"))
         self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", extra="Instagram"))
