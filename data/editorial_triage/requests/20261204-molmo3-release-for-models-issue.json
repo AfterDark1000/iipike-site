@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "action": "verification_approve",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 852,
+      "pool_id": "n-b65d355e0f5f7ba1",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Главред утвердил включение Molmo 3 в выпуск «Нейросети дня, 1–3 декабря 2026» и открытие выпуска. Промежуточный defer/hold до штатного collection_upsert. Ai2 выпустил 03.12 модели 4B/8B с открытыми весами, данными и кодом; пространственные навыки (глубина, ориентация поверхностей, отношения объектов, 3D grounding и сегментация). Не утверждать впервые появившееся понимание 3D; оценки разработчика, независимого воспроизведения нет. MolmoWeb 2 — отдельный релиз 02.12. Демо и карточка весов в источниках; права на иллюстрации проверить.",
+      "sources": [
+        {
+          "url": "https://allenai.org/blog/molmo3",
+          "finding": "Датированный первичный релиз 3 декабря, функции, размеры, открытые артефакты и ссылка на демонстрацию."
+        },
+        {
+          "url": "https://huggingface.co/allenai/Molmo3-4B",
+          "finding": "Карточка весов 4B."
+        },
+        {
+          "url": "https://narrative.allen.ai/molmo3",
+          "finding": "Интерактивная демонстрация пространственных навыков."
+        },
+        {
+          "url": "https://allenai.org/blog/molmoweb2",
+          "finding": "Отдельный релиз 2 декабря."
+        }
+      ]
+    }
+  ]
+}
