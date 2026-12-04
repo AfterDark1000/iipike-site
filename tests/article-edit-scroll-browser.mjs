@@ -102,27 +102,33 @@ try{
   await until("sync restored",async()=>{const v=await snapshot();return v.r<3?v:null});
   await call("Emulation.setDeviceMetricsOverride",{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await until("mobile stacked",async()=>{const v=await snapshot();return v.rt>v.lt+v.lh-3?v:null});
-  // Real image conversion and insertion, with the owner's API replaced by a fixture.
-  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};let captions=["","Тестовая иллюстрация","Удаляемая иллюстрация"];window.prompt=()=>captions.shift();window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=900;c.height=500;const ctx=c.getContext("2d");ctx.fillStyle="#847daf";ctx.fillRect(0,0,900,500);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"fixture-empty.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture-removed.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
-  await until("new illustration visible in preview",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).filter(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900).length===3'));
-  const placement=await evaluate('(()=>{const t=document.getElementById("body").value;return t.indexOf("Контрольный абзац 1.")<t.indexOf("![Тестовая иллюстрация]")&&t.indexOf("![Тестовая иллюстрация]")<t.indexOf("Контрольный абзац 2.")})()');
-  assert.equal(placement,true);
-  // Cut and paste the empty-caption image elsewhere, with a distinct input
-  // event for each operation. A removed third image must not be submitted.
-  const moved=await evaluate('(()=>{const t=document.getElementById("body");const line=t.value.split("\\n").find(l=>l.startsWith("![]("));const img=Array.from(document.querySelectorAll("#preview img")).find(i=>i.src.startsWith("blob:")&&!i.alt);window.movedLine=line;window.movedURL=img.src;const at=t.value.indexOf(line);t.setRangeText("",at,at+line.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}));return {line,button:document.getElementById("addImage").textContent}})()');
-  assert.ok(moved.button.includes("(2/8)"));
-  await evaluate('(()=>{const t=document.getElementById("body");const at=t.value.indexOf("Контрольный абзац 5.");t.setRangeText(window.movedLine+"\\n\\n",at,at,"end");t.dispatchEvent(new Event("input",{bubbles:true}));const gone=t.value.split("\\n").find(l=>l.startsWith("![Удаляемая иллюстрация]"));window.removedName=gone;const z=t.value.indexOf(gone);t.setRangeText("",z,z+gone.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}))})()');
+  // Real browser: two batches (four + four), including a bad file,
+  // no caption dialogs, moving an empty-caption image, removing another.
+  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};window.prompt=()=>{throw Error("Unexpected caption dialog")};window.confirm=()=>true;const c=document.createElement("canvas");c.width=900;c.height=500;c.getContext("2d").fillRect(0,0,900,500);window.fixtureBlob=await new Promise(ok=>c.toBlob(ok,"image/png"));window.chooseBatch=(names)=>{document.getElementById("addImage").click();const dt=new DataTransfer();for(const name of names)dt.items.add(name==="broken.png"?new File(["invalid"],name,{type:"image/png"}):new File([window.fixtureBlob],name,{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))};window.chooseBatch(["one.png","two.png","three.png","four.png"])})()');
+  const count=()=>evaluate('Array.from(document.querySelectorAll("#preview img")).filter(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900).length');
+  await until("first four images",async()=>(await count())===4);
+  await evaluate('window.chooseBatch(["five.png","broken.png","six.png","seven.png"])');
+  await until("valid files survive a bad file",async()=>(await count())===7);
+  assert.ok((await evaluate('document.getElementById("imageStatus").textContent')).includes("broken.png"));
+  assert.equal(await evaluate('document.getElementById("imageStatus").classList.contains("error")'),true);
+  await evaluate('window.chooseBatch(["eight.png"])');
+  await until("eighth image visible",async()=>(await count())===8);
+  assert.equal(await evaluate('document.getElementById("addImage").disabled'),true);
+  const moved=await evaluate('(()=>{const t=document.getElementById("body");const line=t.value.split("\\n").find(l=>l.startsWith("![]("));const name=line.split("/").at(-1).slice(0,-1);window.movedLine=line;window.movedURL=Array.from(document.querySelectorAll("#preview img")).find(i=>i.src.startsWith("blob:")).src;const at=t.value.indexOf(line);t.setRangeText("",at,at+line.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}));return {line,button:document.getElementById("addImage").textContent}})()');
+  assert.ok(moved.button.includes("(7/8)"));
+  await evaluate('(()=>{const t=document.getElementById("body");const at=t.value.indexOf("Контрольный абзац 5.");t.setRangeText(window.movedLine+"\\n\\n",at,at,"end");t.dispatchEvent(new Event("input",{bubbles:true}));const gone=t.value.split("\\n").find(l=>l.startsWith("![](")&&l!==window.movedLine);window.removedLine=gone;const z=t.value.indexOf(gone);t.setRangeText("",z,z+gone.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}));const caption=t.value.split("\\n").find(l=>l.startsWith("![](")&&l!==window.movedLine);const p=t.value.indexOf(caption);t.setRangeText(caption.replace("![]","![Тестовая иллюстрация]"),p,p+caption.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}))})()');
   await until("moved illustration keeps its original decoded blob",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).some(i=>i.src===window.movedURL&&i.complete&&i.naturalWidth===900)'));
   assert.equal(await evaluate('document.getElementById("body").value.indexOf(window.movedLine)<document.getElementById("body").value.indexOf("Контрольный абзац 5.")'),true);
-  assert.ok((await evaluate('document.getElementById("addImage").textContent')).includes("(2/8)"));
+  assert.ok((await evaluate('document.getElementById("addImage").textContent')).includes("(7/8)"));
   await evaluate('document.getElementById("save").click()');
-  await until("image edit sent",async()=>evaluate('window.sentEdit?.illustrations?.length===2'));
-  const submitted=await evaluate('({files:window.sentEdit.illustrations,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha})');
+  await until("image edit sent",async()=>evaluate('window.sentEdit?.illustrations?.length===7'));
+  const submitted=await evaluate('({files:window.sentEdit.illustrations,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha,removed:window.removedLine})');
   for(const file of submitted.files){assert.match(file.name,/^owner-[a-f0-9]{32}\.webp$/);assert.ok(file.base64.length);assert.ok(submitted.body.includes(file.name))}
   assert.ok(submitted.body.includes("![](illustrations/fixture/"+submitted.files[0].name+")"));
+  assert.ok(submitted.body.includes("![Тестовая иллюстрация]"));
+  assert.ok(!submitted.body.includes(submitted.removed));
   assert.equal(submitted.base,fixture.base_sha);
-  assert.ok(!submitted.body.includes("Удаляемая иллюстрация"));
-  console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, image conversion/preview/save");
+  console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, 8 images in two batches, bad-file isolation, move/remove, captions, preview/save");
 }finally{
   ws?.close();chrome.kill();server.close();
   await sleep(250);
