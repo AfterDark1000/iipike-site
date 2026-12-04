@@ -944,8 +944,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
       "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "corrections": "Не утверждать конкретную частоту уничтожения серверов или результаты тестов: доступного первичного отчёта нет.",
@@ -1072,8 +1075,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Утверждение автора о подозрении в дистилляции; обстоятельства не подтверждены.",
       "task": "Найти оригинальное сообщение, документы и возможную позицию Anthropic; отличить подозрение от обвинения.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "corrections": "Формулировать как заявление пользователя о подозрении, не доказанное обвинение или установленная ошибочная блокировка.",
@@ -1475,8 +1481,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Описана отклонённая патентная заявка, действующего продукта нет.",
       "task": "Найти патент и решение ведомства; проверить даты, статус и не выдавать патент за запуск продукта.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "decision": "manual",
@@ -1540,8 +1549,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Сведения со слов автора, требуется независимое подтверждение.",
       "task": "Найти исходное сообщение и доступные подтверждения платежей, сумму и роль агента.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "decision": "manual",
@@ -1638,8 +1650,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Со слов автора; дата погранична.",
       "task": "Найти оригинальную демонстрацию, дату, испытания DRS и вклад Claude.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "decision": "manual",
@@ -1891,8 +1906,11 @@
       "enrolled_at": "2026-12-02T07:06:31+00:00",
       "reason": "Со слов автора; статус игр неизвестен.",
       "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
-      "revision": 4,
-      "reservation": null,
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
       "history": [
         {
           "decision": "manual",
