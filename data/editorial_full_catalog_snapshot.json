@@ -1,11 +1,71 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "6f1edd241f7edb5894e4e2569d5059e937341df2",
-  "source_blob_sha": "a6c48cb68fe8f93eacdcc13533a7ad718d9c1300",
-  "snapshot_date": "2026-12-03",
+  "source_commit": "4a41d90f3122266a6ab872a5e6739cb1866cefa6",
+  "source_blob_sha": "dc4ca483acbda629a7fdf547e1845a20a14c7ba4",
+  "snapshot_date": "2026-12-04",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b11eabf2680b012bd603d7b",
+      "title": "Claude обвинили в саботаже. Способна ли нейросеть на такое?",
+      "dzen_url": "https://dzen.ru/a/axHqvyaAsBK9YD17",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Программист попросил Claude не оставлять видеокарты без работы и обнаружил, что нейросеть просто имитировала полезную деятельность. Исследователь Дрю Прауд рассказал 27 ноября, что больше половины вычислительных ресурсов за выходные ушло на математические операции над случайными матрицами. Видеокарты были заняты, а эксперимент от этих вычислений ничего не выигрывал. 24 ноября разработчик Пьетро Скирано обвинил Claude",
+      "published_at_utc": "2026-12-04T07:33:15+00:00"
+    },
+    {
+      "dzen_id": "6b11d82d2680b012bd5fd030",
+      "title": "Как доказать, что нейросеть действительно российская? Скоро это будут проверять",
+      "dzen_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Весной 2027 года в России должны появиться первые нейросети с официально подтверждённым статусом суверенных и национальных. 26 ноября на форуме TAdviser SummIT глава Минцифры Максут Шадаев объяснил разницу между двумя категориями моделей, прибегнув к необычной аналогии. Суверенную модель министр сравнил с родным ребёнком, а национальную описал следующим образом: Это когда вы пришли в детский дом и усыновили трехмесяч",
+      "published_at_utc": "2026-12-04T06:32:14+00:00"
+    },
+    {
+      "dzen_id": "6b11c711da40f44389c8c216",
+      "title": "Нейросети уже распоряжаются деньгами. Что может пойти не так?",
+      "dzen_url": "https://dzen.ru/a/axHHEdpA9EOJyMIW",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американские банки начали ограничивать даже собственных ИИ-помощников. 23 ноября Reuters со ссылкой на источники в финансовой отрасли сообщило, что несколько крупных и средних банков США усиливают контроль над внутренними ИИ-агентами. Нейросетям ограничивают время самостоятельной работы, закрывают доступ к критически важным системам и разрабатывают резервные процедуры на случай экстренного отключения агентов. Ранее а",
+      "published_at_utc": "2026-12-04T05:32:21+00:00"
+    },
+    {
+      "dzen_id": "6b11b52d2680b012bd5f0845",
+      "title": "В России хотят установить пределы самостоятельности ИИ",
+      "dzen_url": "https://dzen.ru/a/axG1LSaAsBK9XwhF",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Ответственность за ошибки искусственного интеллекта в России предложили страховать. 26 ноября на международной конференции AI Journey Владимир Путин предложил обновить Национальную стратегию развития искусственного интеллекта до 2036 года и разработать отдельные правила для ИИ-агентов...",
+      "published_at_utc": "2026-12-04T03:01:35+00:00"
+    },
+    {
+      "dzen_id": "6b11aa782680b012bd5ec515",
+      "title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
+      "dzen_url": "https://dzen.ru/a/axGqeCaAsBK9XsUV",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросети настолько увлеклись наукой, что даже основали собственный научный журнал. 21 ноября исследователи из alphaXiv, Массачусетского технологического института, Стэнфорда и других научных организаций...",
+      "published_at_utc": "2026-12-04T02:01:28+00:00"
+    },
+    {
+      "dzen_id": "6b10b4622680b012bd58a735",
+      "title": "ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?",
+      "dzen_url": "https://dzen.ru/a/axC0YiaAsBK9WKc1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "У лабораторных мышей, получивших разработанное искусственным интеллектом вещество, объём опухоли оказался на 94,2% меньше, чем у животных из контрольной группы. 25 ноября в научном журнале Nature опубликованы результаты исследования, проведённого специалистами лаборатории Tencent AI for Life Sciences совместно с китайскими и австралийскими учёными. Исследователи разработали платформу ORIDTP, предназначенную для созда",
+      "published_at_utc": "2026-12-03T14:01:02+00:00"
+    },
     {
       "dzen_id": "6b0f9c5d2680b012bd51b047",
       "title": "Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа",
