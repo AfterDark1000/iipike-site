@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261204-editor57-approve888.json",
+  "request_sha256": "61163262e730cf61f184ddecdf7d030164afc8b4cb396ce8b8a6169b86f71f60",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-044b1332586cd0c6",
+  "pool_sequence": 888,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-04T05:53:51.685589+00:00",
+  "note": "Главред утвердил первый выпуск «Нейросети дня» за 1–3 декабря 2026 г. Включены все шесть событий группы.",
+  "merged_members": [
+    {
+      "pool_id": "n-a514b6fef0541cf3",
+      "pool_sequence": 828,
+      "article_id": "ai-models-of-day-20261201-03"
+    },
+    {
+      "pool_id": "n-7d0a76653e67959a",
+      "pool_sequence": 832,
+      "article_id": "ai-models-of-day-20261201-03"
+    },
+    {
+      "pool_id": "n-b65d355e0f5f7ba1",
+      "pool_sequence": 852,
+      "article_id": "ai-models-of-day-20261201-03"
+    },
+    {
+      "pool_id": "n-286eb0723ee72120",
+      "pool_sequence": 882,
+      "article_id": "ai-models-of-day-20261201-03"
+    },
+    {
+      "pool_id": "n-16ba656a926ebc6f",
+      "pool_sequence": 903,
+      "article_id": "ai-models-of-day-20261201-03"
+    }
+  ]
+}

@@ -12400,12 +12400,12 @@
       "summary": "2 декабря. MolmoWeb 2, три размера от 4 до 27 млрд параметров; веса, данные и код обучения.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T17:14:22+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-04T06:25:41+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Объединено с №888, article_id=ai-models-of-day-20261201-03"
     },
     {
       "id": "n-bd3009b83e5638c9",
@@ -12460,12 +12460,12 @@
       "summary": "2 декабря. S3 Pro в приложении и API; заявлено улучшение произношения при прежней цене.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T17:14:22+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-04T06:25:41+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Объединено с №888, article_id=ai-models-of-day-20261201-03"
     },
     {
       "id": "n-b42ac281ecaf56c0",
@@ -12760,12 +12760,12 @@
       "summary": "3 декабря. Ai2, открытая модель Molmo 3 для пространственной геометрии; отдельная разработка от MolmoWeb 2. Вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T17:23:02+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-04T06:25:41+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Объединено с №888, article_id=ai-models-of-day-20261201-03"
     },
     {
       "id": "n-3e5b60dbed2d30fc",
@@ -13210,12 +13210,12 @@
       "summary": "Зацепка. Заявлено сокращение числа токенов на 53% и стоимости выполнения задач на 36% относительно предварительной версии. Проверить дату и условия сравнения.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T17:29:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-04T06:25:41+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Объединено с №888, article_id=ai-models-of-day-20261201-03"
     },
     {
       "id": "n-693ca6ac3e660293",
@@ -13300,12 +13300,12 @@
       "summary": "2 декабря. Subquadratic открыла платный API SubQ Savant с большим контекстным окном. Новость о доступности API, не о первоначальном анонсе; проверить тарификацию.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-03T17:36:07+00:00",
       "review_started_at": "2026-12-04T05:53:51.685589+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Группа ai_models_of_day_20261202_03: №828 MolmoWeb 2, №832 Fish S3 Pro, №852 Molmo 3, №882 Step 5, №888 SubQ Savant, №903 MedGemma 2. Все шесть прочитаны; официальные страницы Ai2, Fish, SubQ, Google, индексируемый анонс StepFun подтверждают содержание. Step 5 вышла раньше периода (30.11–01.12 по источникам), поэтому предлагается заголовок выпуска 1–3 декабря с явной датой Step 5, не выдавать за релиз 2–3. Savant $0,10/млн вход, $0,50/млн выход; 4 млн входных $0,40. Fish $15/млн UTF-8 байтов и бесплатный API без гарантий. MedGemma требует валидации разработчиком. Перелинковка Fish Live 3 сверена по каталогу. Все вторичные ID учесть при утверждении; маршруты не изменены."
+      "closed_at": "2026-12-04T06:25:40+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Главред утвердил первый выпуск «Нейросети дня» за 1–3 декабря 2026 г. Включены все шесть событий группы."
     },
     {
       "id": "n-6eb6dc74c6bd84f0",
@@ -13525,12 +13525,12 @@
       "summary": "Сообщение 3 декабря о клинических задачах, инструментах и локальном запуске; требуется первоисточник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T03:05:31+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-04T06:25:41+00:00",
+      "article_id": "ai-models-of-day-20261201-03",
+      "note": "Объединено с №888, article_id=ai-models-of-day-20261201-03"
     },
     {
       "id": "n-b044896ed047bcf8",
