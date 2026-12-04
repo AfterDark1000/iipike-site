@@ -109,6 +109,7 @@ jobs:
                    '.github/workflows/hpii-admin-ui-safety.yml', 'docs/DOSSIER.md',
                    'tests/test_editorial_routing.py', 'tests/test_publication_times.py',
                    'scripts/site_rich_text.py', 'tests/test_site_rich_text.py',
+                   'tests/test_dzen_rss.py',
                    'editorial_inbox/RICH_TEXT_FORMAT.md', 'admin/dzen-tables.js',
                    'tests/test_admin_dashboard.py', 'tests/dzen-tables.test.cjs',
                    'tests/dzen-tables-browser.html', 'assets/article-carousel.js',
