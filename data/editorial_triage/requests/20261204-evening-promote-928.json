@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "decision": "hot",
+  "items": [
+    {
+      "sequence": 928,
+      "pool_id": "n-fb20f8cc39a97d60",
+      "group": "ai_intimate_image_law_20261204"
+    }
+  ]
+}
