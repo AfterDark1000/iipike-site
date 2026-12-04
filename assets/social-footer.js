@@ -15,6 +15,8 @@
     { name: "RuTube", kind: "rutube", label: "Видеоархив ХПИИ", url: "https://rutube.ru/channel/82377426" },
     { name: "Instagram", kind: "instagram", label: "Публикации на паузе", url: "https://www.instagram.com/iipike.ai/", paused: true }
   ];
+  // Copy checked against the single legal registry by test_social_footer.py.
+  var legalNote = "Instagram и Threads принадлежат Meta Platforms Inc., признанной экстремистской организацией; её деятельность по реализации Facebook и Instagram запрещена в РФ.";
   var NS = "http://www.w3.org/2000/svg";
 
   function el(tag, cls, content) {
@@ -88,7 +90,13 @@
       var mark = el("span", "hpi-social-mark");
       mark.appendChild(icon(platform.kind));
       var copy = el("span", "hpi-social-copy");
-      copy.append(el("strong", "", platform.name), el("small", "", platform.label));
+      var name = el("strong", "", platform.name);
+      if (platform.kind === "threads" || platform.kind === "instagram") {
+        var marker = el("sup", "", "*");
+        marker.setAttribute("aria-hidden", "true");
+        name.appendChild(marker);
+      }
+      copy.append(name, el("small", "", platform.label));
       var arrow = el("span", "hpi-social-arrow", platform.paused ? "◦" : "↗");
       arrow.setAttribute("aria-hidden", "true");
       a.append(mark, copy, arrow);
@@ -98,7 +106,9 @@
     bottom.append(
       el("span", "", "Никаких фанфар. Только хроники.")
     );
-    wrap.append(heading, grid, bottom);
+    var notes = el("p", "hpi-social-legal-note", "* " + legalNote);
+    notes.style.cssText = "font:14px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#c9c9cc;margin:12px 0 0;max-width:none";
+    wrap.append(heading, grid, bottom, notes);
     footer.appendChild(wrap);
 
     var legal = el("div", "wrap hpi-privacy-links");

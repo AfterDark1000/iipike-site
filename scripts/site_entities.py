@@ -12,6 +12,8 @@ from itertools import groupby
 import re
 import unicodedata
 
+from scripts.site_legal_notes import registry as legal_registry, annotate, NOTE_STYLE
+
 ENTITY_KEY = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 ARTICLE_PATH = re.compile(r"articles/[a-z0-9]+(?:-[a-z0-9]+)*/\Z")
 SAFE_COVER = re.compile(r"assets/[a-z0-9][a-z0-9/_-]*\.(?:webp|png|jpg|jpeg|svg)\Z")
@@ -277,6 +279,25 @@ def inject_article_entity_nav(page, slug, registry):
     start = start.replace(base_css, base_css + '\n' + css, 1)
     return start + cover + end
 
+def catalog_legal_groups(keys):
+    """Catalog keys are curated identities, never a substring match."""
+    return dict((group, note) for group, note, entity, _, _ in legal_registry()
+                if entity in keys)
+
+
+def catalog_legal_notes(keys):
+    try:
+        return "".join('<p class="article-legal-note" style="' + NOTE_STYLE + '">* ' +
+                       e(note) + '</p>' for note in catalog_legal_groups(keys).values())
+    except Exception:
+        # Do not interrupt a release over optional catalog decoration.
+        return ""
+
+
+def catalog_marker(key):
+    return '<sup aria-hidden="true">*</sup>' if catalog_legal_notes({key}) else ""
+
+
 def render_index(registry):
     sections = []
     for kind, title, limit in (("companies", "Компании", 12), ("products", "Продукты", 9)):
@@ -292,7 +313,7 @@ def render_index(registry):
                 kind + '/' + e(entry["key"]) + '/">' +
                 icon_markup(entry["key"], "../") +
                 '<span class="entity-tile__copy"><strong>' + e(entry["name"]) +
-                '</strong><span>Материалов: ' + str(len(entry["article_ids"])) +
+                catalog_marker(entry["key"]) + '</strong><span>Материалов: ' + str(len(entry["article_ids"])) +
                 '</span></span></a>'
                 for entry in entries
             )
@@ -325,6 +346,7 @@ def render_index(registry):
         'placeholder="Например, NVIDIA, Claude, Grok">'
         '<p id="entity-filter-status" aria-live="polite">В справочнике ' +
         str(total) + ' названий · поиск по всему каталогу</p></div>' + "".join(sections)
+        + catalog_legal_notes({entry["key"] for kind in ("companies", "products") for entry in registry[kind]})
         + '<script defer src="../assets/entity-search.js"></script>'
     )
     return shell("Компании и продукты",
@@ -381,13 +403,21 @@ def render_entity(kind, entry, records, companies, products=()):
     )
     owned_products = render_company_products(entry, products, prefix) if kind == "companies" else ""
     category = "Компания" if kind == "companies" else "Продукт"
+    legal_keys = {entry["key"], entry.get("company", "")}
+    legal_notes = catalog_legal_notes(legal_keys)
+    deck = e(entry["description"])
+    if legal_notes:
+        deck_and_owner, _ = annotate('<p class="rubric-deck">' + deck + '</p>' + owner,
+                                      entry["name"], companies.get(entry.get("company"), ""))
+    else:
+        deck_and_owner = '<p class="rubric-deck">' + deck + '</p>' + owner
     content = (
         '<div class="rubric-head entity-detail-head"><div><a class="entity-back" href="../../">← Компании и продукты</a>'
         '<span class="rubric-kicker">ХПИИ / ' + category + '</span>'
         '<div class="entity-hero">' + icon_markup(entry["key"], prefix, large=True) +
-        '<div><h1>' + e(entry["name"]) + '</h1><p class="rubric-deck">' + e(entry["description"]) +
-        '</p>' + owner + '</div></div></div><span class="rubric-count">Материалов: ' +
-        str(len(rows)) + '</span></div>' + owned_products + cards
+        '<div><h1>' + e(entry["name"]) + '</h1>' + deck_and_owner +
+        '</div></div></div><span class="rubric-count">Материалов: ' +
+        str(len(rows)) + '</span></div>' + owned_products + cards + legal_notes
     )
     url = BASE + "/entities/" + kind + "/" + entry["key"] + "/"
     return shell(entry["name"], entry["description"], prefix, url, content)

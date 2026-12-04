@@ -111,7 +111,7 @@ jobs:
                    'scripts/site_rich_text.py', 'tests/test_site_rich_text.py',
                    'tests/test_dzen_rss.py',
                    'data/legal_notices.json', 'scripts/site_legal_notes.py',
-                   'tests/test_site_legal_notes.py', 'docs/LEGAL_NOTICES.md',
+                   'tests/test_site_legal_notes.py', 'docs/LEGAL_NOTICES.md', 'tests/test_social_footer.py',
                    'editorial_inbox/RICH_TEXT_FORMAT.md', 'admin/dzen-tables.js',
                    'tests/test_admin_dashboard.py', 'tests/dzen-tables.test.cjs',
                    'tests/dzen-tables-browser.html', 'assets/article-carousel.js',
