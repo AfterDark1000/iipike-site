@@ -41,6 +41,14 @@ class LegalNotesTests(unittest.TestCase):
         self.assertNotIn("запрещённый Telegram", notes)
         self.assertEqual(annotate("<p>Николай Дуров.</p>"), ("<p>Николай Дуров.</p>", ""))
 
+    def test_moore_threads_is_not_the_social_network(self):
+        text = "<p>Производители чипов Moore Threads и MetaX подешевели.</p>"
+        self.assertEqual(annotate(text), (text, ""))
+        body, notes = annotate("<p>Moore Threads выпускает чипы для Meta. Соцсеть Threads растёт.</p>")
+        self.assertIn("Moore Threads выпускает", body)
+        self.assertIn('Соцсеть Threads<sup data-hpii-legal="1">*</sup>', body)
+        self.assertIn("Threads — социальная сеть компании", notes)
+
     def test_pilot_and_archive_patch_are_idempotent(self):
         page = '<h1>Meta</h1><article class="article-text"><p>Meta и Meta.</p></article>'
         result = patch_page(page)

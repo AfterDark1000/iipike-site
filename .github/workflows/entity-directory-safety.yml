@@ -308,8 +308,24 @@ jobs:
                   **render_catalog_pages(list(registry_rows.values()), Path('.')),
                   **render_all_topics(list(registry_rows.values()), Path('.')),
               })
+          # Archive legal notices: permit only exact, insertion-only render output.
+          # No new/deleted pages, source changes, or unrelated HTML edits.
+          allowed_legal_articles = set()
+          legal_scope = {'data/legal_notices.json', 'tests/test_site_legal_notes.py',
+                         '.github/workflows/entity-directory-safety.yml'}
+          if 'data/legal_notices.json' in changed:
+              import re
+              from scripts.site_legal_notes import patch_page, insertion_manifest
+              legal_paths = {p for p in changed if re.fullmatch(r'articles/[a-z0-9-]+/index[.]html', p)}
+              if legal_paths and set(changed) <= legal_paths | legal_scope:
+                  for path in sorted(legal_paths):
+                      before = subprocess.check_output(['git', 'show', 'origin/main:' + path]).decode('utf-8')
+                      after = subprocess.check_output(['git', 'show', 'HEAD:' + path]).decode('utf-8')
+                      assert before != after and patch_page(before) == after, path
+                      insertion_manifest(before, after)
+                  allowed_legal_articles = legal_paths
           unexpected = [x for x in changed
-                        if x not in exact and x not in allowed_articles
+                        if x not in exact and x not in allowed_articles and x not in allowed_legal_articles
                         and x not in allowed_time_articles and x not in allowed_topic_paths
                         and not x.startswith(prefixes + ('rubrics/',))]
           if unexpected:
