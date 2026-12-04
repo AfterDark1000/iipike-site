@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_specialized_20261203",
+    "title": "Нейросети дня, 3 декабря 2026 г.: специализированные модели",
+    "state": "ready_for_editor",
+    "primary_sequence": 918,
+    "members": [
+      {
+        "sequence": 918,
+        "pool_id": "n-9f27ec5da40b6e33"
+      },
+      {
+        "sequence": 947,
+        "pool_id": "n-5b4d4ce6066b77ba"
+      },
+      {
+        "sequence": 976,
+        "pool_id": "n-e8feed5cdff82f8a"
+      },
+      {
+        "sequence": 978,
+        "pool_id": "n-8527a94b2d59e263"
+      },
+      {
+        "sequence": 979,
+        "pool_id": "n-8dc9697714491a75"
+      },
+      {
+        "sequence": 980,
+        "pool_id": "n-244ec5673361314a"
+      }
+    ],
+    "note": "№918 https://bfl.ai/blog/flux-3-1 ; №947 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini ; №976 https://microsoft.ai/news/mai-transcribe-2-5/ ; №978 https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347 ; №979 https://huggingface.co/LightOriginsHQ/LightNav-0.5 ; №980 https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 . Сверить даты событий (ориентир 3 декабря), доступность, задачи, цены, лицензии и заявленные тесты. Для Microsoft проверить цену за час и языки. Оригинальные примеры и графики с проверкой прав. Открыто по утверждению главреда."
+  }
+}

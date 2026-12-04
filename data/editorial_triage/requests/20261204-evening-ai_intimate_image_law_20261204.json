@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_intimate_image_law_20261204",
+    "title": "ИИ и закон: запрет сервисов виртуального раздевания и иск против xAI",
+    "state": "ready_for_editor",
+    "primary_sequence": 928,
+    "members": [
+      {
+        "sequence": 928,
+        "pool_id": "n-fb20f8cc39a97d60"
+      },
+      {
+        "sequence": 941,
+        "pool_id": "n-905953afa4aeda2f"
+      }
+    ],
+    "note": "№928 https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply — уточнить норму, дату и область действия. №941 https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/ — иск, не судебное решение. Два события с общей темой создания интимных изображений без согласия. Проверить точные юридические формулировки. Не публиковать такие изображения. Открыто с утверждённым горячим приоритетом (отдельная заявка)."
+  }
+}

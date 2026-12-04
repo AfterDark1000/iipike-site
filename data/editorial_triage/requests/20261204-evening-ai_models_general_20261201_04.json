@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_general_20261201_04",
+    "title": "Нейросети дня, 1–4 декабря 2026 г.: от индийской нейросети до модели с 2,74 триллиона параметров",
+    "state": "ready_for_editor",
+    "primary_sequence": 917,
+    "members": [
+      {
+        "sequence": 917,
+        "pool_id": "n-fea85aa16f5cd4ab"
+      },
+      {
+        "sequence": 946,
+        "pool_id": "n-30073375ab84d148"
+      },
+      {
+        "sequence": 948,
+        "pool_id": "n-1cd10d8a1480ca78"
+      },
+      {
+        "sequence": 951,
+        "pool_id": "n-c9cb8750827a0b7e"
+      },
+      {
+        "sequence": 977,
+        "pool_id": "n-55124cc56ef2156d"
+      }
+    ],
+    "note": "№917 MiniMax M4: https://github.com/MiniMax-AI/MiniMax-M4 — проверить 2,74T/66B и фактическую доступность весов. №946 https://huggingface.co/Qwen/Qwen4-35B-A3B ; №948 https://huggingface.co/RecursiveSI/flint-v1.1 ; №951 https://openeurollm.eu/blog/prelude-announcement ; №977 https://soket.ai/news/eka-1-launch-and-seed-round . События 1–4 декабря; сверить даты, веса, лицензии, контекст, цены и метрики по первоисточникам. Не смешивать обещание выпуска с релизом. Оригинальные графики с проверкой прав. Открыто по утверждению главреда."
+  }
+}

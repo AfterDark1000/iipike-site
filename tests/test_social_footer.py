@@ -72,9 +72,9 @@ class SocialFooterTests(unittest.TestCase):
 
     def test_footer_legal_copy_matches_registry(self):
         registry = json.loads((ROOT / "data/legal_notices.json").read_text(encoding="utf-8"))
-        notes = {g["id"]: g["note"] for g in registry["groups"]}
-        for key in ("meta", "threads"):
-            self.assertIn(key + ": " + json.dumps(notes[key], ensure_ascii=False), self.source)
+        note = next(g["footer_note"] for g in registry["groups"] if g["id"] == "meta")
+        self.assertIn("var legalNote = " + json.dumps(note, ensure_ascii=False), self.source)
+        self.assertIn('"* " + legalNote', self.source)
         self.assertIn('platform.kind === "threads" || platform.kind === "instagram"', self.source)
         self.assertIn('wrap.append(heading, grid, bottom, notes)', self.source)
 

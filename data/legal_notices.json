@@ -21,7 +21,8 @@
           "id": "facebook",
           "pattern": "(?<![\\w-])(?:Facebook|Фейсбук(?:а|е|у|ом)?)(?![\\w-])"
         }
-      ]
+      ],
+      "footer_note": "Instagram и Threads принадлежат Meta Platforms Inc., признанной экстремистской организацией; её деятельность по реализации Facebook и Instagram запрещена в РФ."
     },
     {
       "id": "threads",

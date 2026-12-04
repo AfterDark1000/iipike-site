@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "amazon_formal_ai_verification_20261204",
+    "title": "Amazon пытается контролировать нейросети с помощью математики",
+    "state": "ready_for_editor",
+    "primary_sequence": 967,
+    "members": [
+      {
+        "sequence": 967,
+        "pool_id": "n-ef51164c5e16cce1"
+      },
+      {
+        "sequence": 968,
+        "pool_id": "n-7d4b272d12bedb4b"
+      }
+    ],
+    "note": "№967 Project C2: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss — заявлены >800 ошибок в 22 открытых проектах; проверить критерии и подтверждение. №968 AWS Greenlight: https://aws.amazon.com/greenlight/ — формальные правила для агентов, предварительная версия; не обещать непреодолимость или абсолютную безопасность. Общий сюжет — формальная математическая проверка результатов/действий ИИ. Сверить даты re:Invent, границы результатов и статус доступа. Оригинальные иллюстрации только с проверкой прав. Открыто по утверждению главреда."
+  }
+}

@@ -16,7 +16,7 @@
     { name: "Instagram", kind: "instagram", label: "Публикации на паузе", url: "https://www.instagram.com/iipike.ai/", paused: true }
   ];
   // Copy checked against the single legal registry by test_social_footer.py.
-  var legalNotes = {meta: "Meta Platforms Inc. признана экстремистской организацией; её деятельность по реализации социальных сетей Facebook и Instagram запрещена в РФ.", threads: "Threads — социальная сеть компании Meta Platforms Inc., деятельность которой по реализации Facebook и Instagram запрещена в РФ."};
+  var legalNote = "Instagram и Threads принадлежат Meta Platforms Inc., признанной экстремистской организацией; её деятельность по реализации Facebook и Instagram запрещена в РФ.";
   var NS = "http://www.w3.org/2000/svg";
 
   function el(tag, cls, content) {
@@ -106,7 +106,7 @@
     bottom.append(
       el("span", "", "Никаких фанфар. Только хроники.")
     );
-    var notes = el("p", "hpi-social-legal-note", "* " + legalNotes.meta + " " + legalNotes.threads);
+    var notes = el("p", "hpi-social-legal-note", "* " + legalNote);
     notes.style.cssText = "font:14px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#c9c9cc;margin:12px 0 0;max-width:none";
     wrap.append(heading, grid, bottom, notes);
     footer.appendChild(wrap);
