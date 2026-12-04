@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "request": "verifier-2-20261204-0506-claim.json",
+  "request_sha256": "80ab473c14e398d4f99bd9925752c25a4d811b13b32cd219d40a63afee5f8bf9",
+  "status": "applied",
+  "applied": [
+    852,
+    851,
+    845,
+    844,
+    841,
+    840,
+    839,
+    830,
+    829,
+    764
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-b65d355e0f5f7ba1",
+      "sequence": 852,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти официальный релиз Molmo 3, дату, свойства пространственного зрения, веса и демонстрации; отличить от MolmoWeb 2.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-f81f342be9331f42",
+      "sequence": 851,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти сообщение разработчиков фотонного сопроцессора, дату, методику измерения 100 квадриллионов операций и применимость к ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-20802d8324157c08",
+      "sequence": 845,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальный Millie 2, дату, архитектуру, активные параметры, квантование, память, локальный или удалённый запуск и измеренные скорости.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-41ef886611bcf3d0",
+      "sequence": 844,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти первичный отчёт Perplexity, дату раскрытия, характер инцидента и что действительно было предотвращено; не смешивать попытку с успешной кражей.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6908b8be618e72c8",
+      "sequence": 841,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти тест Caveman Tech; сверить модель, квантизацию, контекст, сборку CUDA и одинаковость условий GTX 1660 Super и DGX Spark.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2ad71a8d5aad5c5f",
+      "sequence": 840,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти авторский проект и веса; проверить выборку 397 роликов, затраты, методику 53/59 сравнений и не выдавать предпочтения за независимую оценку.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-dcdd978c51b8fc4f",
+      "sequence": 839,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальный отчёт Томаса Чинкеля, период и определение 700 тыс. запусков, подтвердить доход и отсутствие расходов на рекламу; отделить слова автора.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2410b40176c9febd",
+      "sequence": 830,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти первичный анонс 0GM-2.0 и дату; различить 120 млн токенов памяти, контекст и способ извлечения; проверить доступность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-bd3009b83e5638c9",
+      "sequence": 829,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти официальный анонс Telegram Dictator для Mac, дату, платформу и реальную доступность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b9b7bee890a15259",
+      "sequence": 764,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Оригинальное сообщение Hacker News недоступно; намеренный саботаж не доказан.",
+      "task": "Найти оригинальное сообщение Hacker News, комментарии автора, историю проекта, технические доказательства и возможную реакцию OpenAI. Установить, что произошло, не выдавать обвинение за факт.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-0506-claim.json",
+        "claimed_at": "2026-12-04T05:07:38+00:00"
+      },
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Исходный пост недоступен, доказательств намеренного саботажа нет.",
+          "result": "HN и альтернативный API не открылись; поиск по ID и обстоятельствам не нашёл совпадающей публикации, истории проекта, логов или реакции OpenAI. Утверждение остаётся неподтверждённым. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50722618",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://hn.algolia.com/api/v1/items/50722618",
+              "finding": "Недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальное сообщение HN, технические логи, историю проекта и возможный комментарий OpenAI. Намеренный саботаж не доказан.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50722618",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://hn.algolia.com/api/v1/items/50722618",
+              "finding": "Недоступно"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    }
+  ]
+}
