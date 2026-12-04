@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "action": "verification_claim",
+  "worker": "hpii-news-verifier",
+  "count": 1,
+  "mode": "exact",
+  "items": [
+    {
+      "pool_id": "n-3d05784c62489976",
+      "sequence": 880
+    }
+  ]
+}
