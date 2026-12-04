@@ -60,7 +60,7 @@ class PublisherTests(unittest.TestCase):
     def test_chatgpt_utm_is_removed_from_rendered_source_aside(self):
         self.article["source_url"] = "https://example.org/source?utm_source=chatgpt.com&id=1"
         self.article["paragraphs"].extend([
-            {"type": "p", "text": "Источники:"},
+            {"type": "p", "text": "**Источники:**"},
             {"type": "ul", "items": [
                 "[Оригинал](https://example.org/source?id=1)",
                 "[Другой](https://example.org/extra?utm_source=chatgpt.com#top)",
