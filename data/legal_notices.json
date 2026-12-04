@@ -31,8 +31,8 @@
       "entities": [
         {
           "id": "threads",
-          "pattern": "(?<![\\w-])Threads(?![\\w-])",
-          "context_pattern": "(?i:соцсет|социальн\\w+\\s+сет|Meta|Instagram|Facebook|микроблог)"
+          "pattern": "(?<![\\w-])(?<!(?i:Moore)\\s)Threads(?![\\w-])",
+          "context_pattern": "(?i:соцсет|социальн\\w+\\s+сет|\\b(?:Meta|Instagram|Facebook)\\b|микроблог)"
         }
       ]
     },
