@@ -12,7 +12,13 @@ function imageURL(name){
  return state.target==="inbox"?inboxAsset("illustrations/"+state.id+"/"+name):"/assets/editorial/inline/"+state.id+"/"+name;
 }
 function clearUpload(){for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value=""}
-function pruneUploads(){uploads=uploads.filter(u=>{if(imageLines(left.value).some(l=>l.endsWith("](illustrations/"+state.id+"/"+u.name+")")))return true;URL.revokeObjectURL(u.url);return false})}
+// A cut or undo can temporarily remove a Markdown line. Keep the bytes and
+// object URL until the editing session ends; only referenced files count or save.
+function activeUploads(){
+ if(!state)return [];
+ const lines=imageLines(left.value);
+ return uploads.filter(u=>lines.some(l=>l.endsWith("](illustrations/"+state.id+"/"+u.name+")")));
+}
 function imageLines(text){return text.split("\n").map(x=>x.trim()).filter(x=>/^!\[[^\]]*\]\(illustrations\//.test(x))}
 function node(tag,value){const e=document.createElement(tag);if(value!==undefined)e.textContent=value;return e}
 function status(value,error=false){$("status").textContent=value;$("status").classList.toggle("error",error)}
@@ -23,8 +29,9 @@ function controls(){
  $("reload").disabled=busy;
  $("restore").disabled=!state||busy||state.pending||(state&&JSON.stringify(imageLines(state.markdown))!==JSON.stringify(imageLines(state.original)));
  $("restore").title=$("restore").disabled&&state&&!busy&&!state.pending?"Первоначальный текст не содержит добавленных иллюстраций. Их нельзя удалить при восстановлении.":"";
- $("addImage").disabled=!state||busy||state.pending||uploads.length>=8||imageLines(left.value).length>=24;
- $("addImage").textContent="＋ Картинки"+(uploads.length?" ("+uploads.length+"/8)":"");
+ const count=activeUploads().length;
+ $("addImage").disabled=!state||busy||state.pending||count>=8||imageLines(left.value).length>=24;
+ $("addImage").textContent="＋ Картинки"+(count?" ("+count+"/8)":"");
  for(const b of document.querySelectorAll("[data-wrap],#paragraph,#heading"))b.disabled=$("body").disabled;
  $("saveHint").textContent=state?.pending?"Правка в обработке. Старая статья пока сохранена.":dirty?"Есть несохранённые изменения":"";
 }
@@ -190,11 +197,10 @@ function insert(value,start,end){
  const t=$("body");t.setRangeText(value,start,end,"end");t.focus();setDirty();render();
 }
 $("body").addEventListener("input",()=>{
- if(state)pruneUploads();
  setDirty();render()
 });
 $("addImage").addEventListener("click",()=>{
- if(!state||busy||state.pending||uploads.length>=8)return;
+ if(!state||busy||state.pending||activeUploads().length>=8)return;
  const t=$("body");
  const end=t.value.indexOf("\n\n",t.selectionEnd);
  imagePosition=end<0?t.value.length:end;
@@ -233,7 +239,7 @@ async function prepareImage(file,alt,queued,story){
 $("imageFile").addEventListener("change",async()=>{
  const files=Array.from($("imageFile").files||[]);$("imageFile").value="";
  if(!files.length||!state||busy||state.pending)return;
- if(files.length>Math.min(8-uploads.length,24-imageLines(left.value).length)){status("До 8 новых изображений за сохранение, до 24 в статье. Выбери меньше файлов.",true);return}
+ if(files.length>Math.min(8-activeUploads().length,24-imageLines(left.value).length)){status("До 8 новых изображений за сохранение, до 24 в статье. Выбери меньше файлов.",true);return}
  busy=true;controls();const rev=version,story=state.id,queued=state.target==="inbox",batch=[];
  try{
   for(const file of files){
@@ -249,7 +255,7 @@ $("imageFile").addEventListener("change",async()=>{
    const pos=Math.min(imagePosition,left.value.length);
    insert("\n\n"+batch.map(x=>x.line).join("\n\n")+"\n\n",pos,pos);
    batch.length=0;
-   status("Новые картинки в предпросмотре: "+uploads.length+". Можно добавлять дальше или сохранить все сразу. Соседние картинки на сайте образуют карусель.");
+   status("Новые картинки в предпросмотре: "+activeUploads().length+". Можно добавлять дальше или сохранить все сразу. Соседние картинки на сайте образуют карусель.");
   }
  }catch(e){for(const u of batch)URL.revokeObjectURL(u.url);status(e.message,true)}
  finally{busy=false;controls()}
@@ -262,10 +268,12 @@ $("reload").addEventListener("click",()=>{if(!dirty||confirm("Отменить �
 $("search").addEventListener("input",findRows);
 $("save").addEventListener("click",async()=>{
  if(!state||busy||state.pending||!dirty)return;
+ const referenced=activeUploads();
+ if(referenced.length>8||imageLines(left.value).length>24){status("До 8 новых изображений за сохранение, до 24 в статье. Удали лишние строки.",true);return}
  if(!confirm(state.target==="inbox"?"Сохранить изменения в редакционной очереди?":"Сохранить изменения на сайте и в источнике для Дзена?"))return;
  busy=true;controls();status("Отправляю исправление на проверку…");
  try{
-  const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:$("body").value,...(state.target==="inbox"?{target:"inbox"}:{}),...(uploads.length?{illustrations:uploads.map(({name,base64})=>({name,base64}))}:{})})});
+  const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:$("body").value,...(state.target==="inbox"?{target:"inbox"}:{}),...(referenced.length?{illustrations:referenced.map(({name,base64})=>({name,base64}))}:{})})});
   if(r.status==="queued"){state.pending=true;dirty=false;status(state.target==="inbox"?"Правка принята. Изменения сохранены в заявке. Нажми «Проверить статус» после обработки.":"Правка принята. Сайт ещё не изменён. Нажми «Проверить статус» после обработки.")}
   else if(r.status==="unchanged"){dirty=false;status("Текст уже совпадает с сохранённым.")}
  }catch(e){status("Сохранение не подтверждено: "+e.message+". Текст и выбранная картинка остались в редакторе. При конфликте попробуй сохранить ещё раз; перед обновлением вкладки сохрани картинку из предпросмотра.",true)}
