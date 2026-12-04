@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-04T01:48:15.904913+00:00",
-  "valid_until": "2026-12-04T03:18:15.904913+00:00",
+  "prepared_at": "2026-12-04T01:50:05.791785+00:00",
+  "valid_until": "2026-12-04T03:20:05.791785+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -140,7 +140,7 @@
     "kind": "resume"
   },
   "main_guard": {
-    "data/site_news_pool.json": "5049fd3f5cb8d6d00e435ef222a50d158b767f99",
+    "data/site_news_pool.json": "8938ad90029bc67b01fbe3211f40e86aeac9a426",
     "data/editorial_routing.json": "df16b1ebfa63cf9eb17ae26299b40200c54252c2",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
@@ -156,6 +156,6 @@
     "docs/AUTO_EDITOR_INSTRUCTIONS.md": "553af9de7468091a0a988f387db592727351b359",
     "docs/AUTO_EDITOR_STAGE2.md": "974245625b6671c909dac07d3d259de7161628ab",
     "docs/AUTO_COPYEDITOR_FEEDBACK.md": "8f4f0c49a0997f0309cd29becf22bda6fc0889b0",
-    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "72774058b56707cb0b6dc377e668c7db9af47d16"
+    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "c30e2db2647fde4583fdc99168aa7865b8e52eec"
   }
 }
