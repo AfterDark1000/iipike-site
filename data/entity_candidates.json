@@ -1624,6 +1624,32 @@
           "source_url": "https://macos.telegram.org/dictator/"
         }
       ]
+    },
+    {
+      "key": "nvidia-gtx-1660-super",
+      "name": "GeForce GTX 1660 Super",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+          "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
+        }
+      ]
+    },
+    {
+      "key": "nvidia-dgx-spark",
+      "name": "NVIDIA DGX Spark",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+          "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
+        }
+      ]
     }
   ]
 }
