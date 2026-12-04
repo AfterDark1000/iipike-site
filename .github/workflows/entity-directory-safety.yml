@@ -188,6 +188,7 @@ jobs:
                   'scripts/build_vk_rss.py', 'data/social_release_delays.json',
                   'data/rss_release_watermarks.json', 'tests/test_social_release_delay.py',
                   'docs/SOCIAL_RELEASE_DELAY.md', '.github/workflows/delayed-rss-refresh.yml',
+                  'data/dzen_rss_urgent_requests.json',
               })
               exact.update(str(p) for p in images)
               # Single isolated acceptance fixture, with no public news entry.
