@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request": "20261204-molmo3-release-for-models-issue.json",
+  "request_sha256": "e77688a9c2671c6fc3bd6659327220d73e4ccf5b69ebe9bbde9c58efe807e331",
+  "status": "applied",
+  "applied": [
+    852
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-b65d355e0f5f7ba1",
+      "sequence": 852,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти официальный релиз Molmo 3, дату, свойства пространственного зрения, веса и демонстрации; отличить от MolmoWeb 2.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://allenai.org/blog/molmo3",
+              "finding": "Датированный первичный релиз 3 декабря, функции, размеры, открытые артефакты и ссылка на демонстрацию."
+            },
+            {
+              "url": "https://huggingface.co/allenai/Molmo3-4B",
+              "finding": "Карточка весов 4B."
+            },
+            {
+              "url": "https://narrative.allen.ai/molmo3",
+              "finding": "Интерактивная демонстрация пространственных навыков."
+            },
+            {
+              "url": "https://allenai.org/blog/molmoweb2",
+              "finding": "Отдельный релиз 2 декабря."
+            }
+          ],
+          "conclusion": "confirmed",
+          "limitations": "Результаты сравнений принадлежат разработчику; независимое воспроизведение не установлено. Поиск дублей: весь пул (906 записей, все статусы), news.json, каталог main/editorial-intake, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена файлов stories обеих веток проверены по названиям, ключевым словам и идентификаторам; конкретный оригинал-дубль не установлен. Полные тексты всех stories не прочитаны; смысловая проверка не исчерпывающая.",
+          "questions": "Нет",
+          "facts": "Ai2 3 декабря 2026 выпустил семейство Molmo 3 (4B и 8B) с открытыми весами, данными и кодом обучения; добавлены оценка глубины, ориентации поверхностей, пространственных отношений, 3D grounding и сегментация при сохранении обработки изображений/видео. Есть интерактивная демонстрация и карточка весов. MolmoWeb 2 — отдельный релиз визуальных веб-агентов от 2 декабря.",
+          "corrections": "Уточнить, что это семейство моделей с конкретными пространственными навыками, а не впервые появившееся у ИИ понимание 3D. Не смешивать MolmoWeb 2 и Molmo 3.",
+          "checked_at": "2026-12-04T05:11:19+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-0506-results.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Главред утвердил включение Molmo 3 в выпуск «Нейросети дня, 1–3 декабря 2026» и открытие выпуска. Промежуточный defer/hold до штатного collection_upsert. Ai2 выпустил 03.12 модели 4B/8B с открытыми весами, данными и кодом; пространственные навыки (глубина, ориентация поверхностей, отношения объектов, 3D grounding и сегментация). Не утверждать впервые появившееся понимание 3D; оценки разработчика, независимого воспроизведения нет. MolmoWeb 2 — отдельный релиз 02.12. Демо и карточка весов в источниках; права на иллюстрации проверить.",
+          "sources": [
+            {
+              "url": "https://allenai.org/blog/molmo3",
+              "finding": "Датированный первичный релиз 3 декабря, функции, размеры, открытые артефакты и ссылка на демонстрацию."
+            },
+            {
+              "url": "https://huggingface.co/allenai/Molmo3-4B",
+              "finding": "Карточка весов 4B."
+            },
+            {
+              "url": "https://narrative.allen.ai/molmo3",
+              "finding": "Интерактивная демонстрация пространственных навыков."
+            },
+            {
+              "url": "https://allenai.org/blog/molmoweb2",
+              "finding": "Отдельный релиз 2 декабря."
+            }
+          ],
+          "approved_at": "2026-12-04T05:24:51+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-molmo3-release-for-models-issue.json"
+        }
+      ]
+    }
+  ]
+}
