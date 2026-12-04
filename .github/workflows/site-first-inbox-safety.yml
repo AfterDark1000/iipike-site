@@ -84,6 +84,8 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_site_topic_registry.py' -v
           python3 -m unittest discover -s tests -p 'test_site_first_inbox.py' -v
           python3 -m unittest discover -s tests -p 'test_site_rich_text.py' -v
+          python3 -m unittest discover -s tests -p 'test_site_legal_notes.py' -v
+          python3 -m scripts.site_legal_notes --audit
           python3 -m unittest discover -s tests -p 'test_site_inline_illustrations.py' -v
           node --check assets/article-carousel.js
           python3 -m unittest discover -s tests -p 'test_site_topics.py' -v
