@@ -2,6 +2,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+import json
 import shutil
 import subprocess
 import unittest
@@ -68,6 +69,14 @@ class SocialFooterTests(unittest.TestCase):
             result = subprocess.run([node, "--check", str(SCRIPT)],
                                     capture_output=True, text=True, timeout=10)
             self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_footer_legal_copy_matches_registry(self):
+        registry = json.loads((ROOT / "data/legal_notices.json").read_text(encoding="utf-8"))
+        notes = {g["id"]: g["note"] for g in registry["groups"]}
+        for key in ("meta", "threads"):
+            self.assertIn(key + ": " + json.dumps(notes[key], ensure_ascii=False), self.source)
+        self.assertIn('platform.kind === "threads" || platform.kind === "instagram"', self.source)
+        self.assertIn('wrap.append(heading, grid, bottom, notes)', self.source)
 
     def test_every_existing_page_has_working_relative_script(self):
         htmls = [

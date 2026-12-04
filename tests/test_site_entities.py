@@ -112,6 +112,23 @@ class PublicEntityCatalogTests(unittest.TestCase):
         self.assertIn('href="../../products/chatgpt/"', openai)
         self.assertNotIn('href="../../products/claude/"', openai)
 
+    def test_catalog_legal_notices_preserve_titles_and_identity(self):
+        from scripts.site_entities import catalog_legal_notes, catalog_marker
+        self.assertIn("Meta Platforms Inc.", catalog_legal_notes({"meta"}))
+        self.assertEqual(catalog_marker("muse"), "")
+        self.assertEqual(catalog_marker("moore-threads"), "")
+        index = (ROOT / "entities/index.html").read_text(encoding="utf-8")
+        self.assertIn('<strong>Meta</strong><sup aria-hidden="true">*</sup>', index)
+        self.assertIn('<strong>Instagram</strong><sup aria-hidden="true">*</sup>', index)
+        self.assertNotIn('<strong>Muse</strong><sup', index)
+        self.assertEqual(index.count('class="article-legal-note"'), 1)
+        for kind, key, name in (("companies", "meta", "Meta"), ("products", "instagram", "Instagram"), ("products", "muse", "Muse")):
+            page = (ROOT / "entities" / kind / key / "index.html").read_text(encoding="utf-8")
+            self.assertIn("<h1>" + name + "</h1>", page)
+            self.assertEqual(page.count('class="article-legal-note"'), 1)
+        ordinary = (ROOT / "entities/companies/openai/index.html").read_text(encoding="utf-8")
+        self.assertNotIn('class="article-legal-note"', ordinary)
+
     def test_navigation_and_sitemap(self):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         archive = (ROOT / "articles/index.html").read_text(encoding="utf-8")
