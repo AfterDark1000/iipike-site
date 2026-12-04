@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "decision": "bomb",
+  "items": [
+    {
+      "sequence": 919,
+      "pool_id": "n-059782901df1cf3f",
+      "group": "ai_brain_signal_decoding_20261204"
+    }
+  ]
+}
