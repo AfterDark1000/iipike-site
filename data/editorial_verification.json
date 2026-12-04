@@ -3018,8 +3018,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти первичный анонс Сбера о подготовке ИИ-редакторов, дату и реальные обязанности.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3030,8 +3033,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти оригинальную научную работу об искусственной амнезии, дату, методику и реальные результаты творческих тестов.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3042,8 +3048,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти первичную научную работу о скрытых дефектах ДНК опухолей, дату, выборку и реально проверенные классы изменений.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3054,8 +3063,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти иск родителей к Google, дату, стороны, требования и процессуальный статус; не выдавать иск за решение суда.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3066,8 +3078,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Установить дату релиза Echo-3 Mesh, условия съёмки, требования, цену/доступность и реальные пределы реконструкции; документация подтверждает экспорт, но не вся исходная формулировка установлена.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3078,8 +3093,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти научную публикацию STED-FM и код, проверить дату, степень автономности микроскопа и экспериментальные ограничения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3090,8 +3108,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти исследование AAUP, проверить выборку, выводы о нагрузке преподавателей и использовании ИИ; не приписывать причинность.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3102,8 +3123,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти оригинальный DraftMux, репозиторий/демо и дату запуска; проверить функции и доступность.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3114,8 +3138,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти оригинальный Guitarist Tools, дату, требования, локальность ИИ и условия бесплатного использования.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -3126,8 +3153,11 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти оригинальный результат корейского телешоу и заявление организаторов; дата победы и что нового в декабре.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
       "history": [],
       "resolutions": []
     }

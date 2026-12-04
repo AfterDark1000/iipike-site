@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261204-verifier-facts-claim-01.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    900,
+    898,
+    897,
+    892,
+    890,
+    883,
+    878,
+    867,
+    866,
+    861
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-25a19f8e2a294d55",
+      "sequence": 900,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальный результат корейского телешоу и заявление организаторов; дата победы и что нового в декабре.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-927402cf20a7474f",
+      "sequence": 898,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальный Guitarist Tools, дату, требования, локальность ИИ и условия бесплатного использования.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2d98f76c0cdd8aa7",
+      "sequence": 897,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальный DraftMux, репозиторий/демо и дату запуска; проверить функции и доступность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-09b77a6db934e251",
+      "sequence": 892,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти исследование AAUP, проверить выборку, выводы о нагрузке преподавателей и использовании ИИ; не приписывать причинность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-edae4601b7c12909",
+      "sequence": 890,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти научную публикацию STED-FM и код, проверить дату, степень автономности микроскопа и экспериментальные ограничения.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-693ca6ac3e660293",
+      "sequence": 883,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Установить дату релиза Echo-3 Mesh, условия съёмки, требования, цену/доступность и реальные пределы реконструкции; документация подтверждает экспорт, но не вся исходная формулировка установлена.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-a37a3f380fd25105",
+      "sequence": 878,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти иск родителей к Google, дату, стороны, требования и процессуальный статус; не выдавать иск за решение суда.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-8e258907410711b0",
+      "sequence": 867,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти первичную научную работу о скрытых дефектах ДНК опухолей, дату, выборку и реально проверенные классы изменений.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-aa425693ea931e58",
+      "sequence": 866,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти оригинальную научную работу об искусственной амнезии, дату, методику и реальные результаты творческих тестов.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7d103541747d04e0",
+      "sequence": 861,
+      "sent_at": "2026-12-03T19:11:27+00:00",
+      "enrolled_at": "2026-12-03T19:11:27+00:00",
+      "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
+      "task": "Найти первичный анонс Сбера о подготовке ИИ-редакторов, дату и реальные обязанности.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261204-verifier-facts-claim-01.json",
+        "claimed_at": "2026-12-04T04:56:44+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
