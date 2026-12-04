@@ -769,6 +769,30 @@
           "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
         }
       ]
+    },
+    {
+      "key": "subquadratic",
+      "name": "Subquadratic",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://subq.ai/introducing-subq-savant"
+        }
+      ]
+    },
+    {
+      "key": "stepfun",
+      "name": "StepFun",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://www.stepfun.com/step-5/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1457,6 +1481,84 @@
         {
           "article_id": "mistral-crashtral-car-crash-prediction-20261203",
           "source_url": "https://arxiv.org/html/2612.04257v1#S5.SS3"
+        }
+      ]
+    },
+    {
+      "key": "subq-savant",
+      "name": "SubQ Savant",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "subquadratic",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://subq.ai/introducing-subq-savant"
+        }
+      ]
+    },
+    {
+      "key": "molmoweb",
+      "name": "MolmoWeb 2",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "ai2",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://allenai.org/blog/molmoweb2"
+        }
+      ]
+    },
+    {
+      "key": "fish-audio-s3-pro",
+      "name": "Fish Audio S3 Pro",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "fish-audio",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://fish.audio/blog/fish-audio-s3-pro/"
+        }
+      ]
+    },
+    {
+      "key": "molmo",
+      "name": "Molmo 3",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "ai2",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://allenai.org/blog/molmo3"
+        }
+      ]
+    },
+    {
+      "key": "step-5",
+      "name": "Step 5",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "stepfun",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://www.stepfun.com/step-5/"
+        }
+      ]
+    },
+    {
+      "key": "medgemma",
+      "name": "MedGemma 2",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "google",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
         }
       ]
     }
