@@ -103,16 +103,25 @@ try{
   await call("Emulation.setDeviceMetricsOverride",{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await until("mobile stacked",async()=>{const v=await snapshot();return v.rt>v.lt+v.lh-3?v:null});
   // Real image conversion and insertion, with the owner's API replaced by a fixture.
-  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};let captions=["","Тестовая иллюстрация"];window.prompt=()=>captions.shift();window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=900;c.height=500;const ctx=c.getContext("2d");ctx.fillStyle="#847daf";ctx.fillRect(0,0,900,500);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"fixture-empty.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
-  await until("new illustration visible in preview",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).filter(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900).length===2'));
+  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};let captions=["","Тестовая иллюстрация","Удаляемая иллюстрация"];window.prompt=()=>captions.shift();window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=900;c.height=500;const ctx=c.getContext("2d");ctx.fillStyle="#847daf";ctx.fillRect(0,0,900,500);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"fixture-empty.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture-removed.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
+  await until("new illustration visible in preview",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).filter(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900).length===3'));
   const placement=await evaluate('(()=>{const t=document.getElementById("body").value;return t.indexOf("Контрольный абзац 1.")<t.indexOf("![Тестовая иллюстрация]")&&t.indexOf("![Тестовая иллюстрация]")<t.indexOf("Контрольный абзац 2.")})()');
   assert.equal(placement,true);
+  // Cut and paste the empty-caption image elsewhere, with a distinct input
+  // event for each operation. A removed third image must not be submitted.
+  const moved=await evaluate('(()=>{const t=document.getElementById("body");const line=t.value.split("\\n").find(l=>l.startsWith("![]("));const img=Array.from(document.querySelectorAll("#preview img")).find(i=>i.src.startsWith("blob:")&&!i.alt);window.movedLine=line;window.movedURL=img.src;const at=t.value.indexOf(line);t.setRangeText("",at,at+line.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}));return {line,button:document.getElementById("addImage").textContent}})()');
+  assert.ok(moved.button.includes("(2/8)"));
+  await evaluate('(()=>{const t=document.getElementById("body");const at=t.value.indexOf("Контрольный абзац 5.");t.setRangeText(window.movedLine+"\\n\\n",at,at,"end");t.dispatchEvent(new Event("input",{bubbles:true}));const gone=t.value.split("\\n").find(l=>l.startsWith("![Удаляемая иллюстрация]"));window.removedName=gone;const z=t.value.indexOf(gone);t.setRangeText("",z,z+gone.length,"end");t.dispatchEvent(new Event("input",{bubbles:true}))})()');
+  await until("moved illustration keeps its original decoded blob",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).some(i=>i.src===window.movedURL&&i.complete&&i.naturalWidth===900)'));
+  assert.equal(await evaluate('document.getElementById("body").value.indexOf(window.movedLine)<document.getElementById("body").value.indexOf("Контрольный абзац 5.")'),true);
+  assert.ok((await evaluate('document.getElementById("addImage").textContent')).includes("(2/8)"));
   await evaluate('document.getElementById("save").click()');
   await until("image edit sent",async()=>evaluate('window.sentEdit?.illustrations?.length===2'));
   const submitted=await evaluate('({files:window.sentEdit.illustrations,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha})');
   for(const file of submitted.files){assert.match(file.name,/^owner-[a-f0-9]{32}\.webp$/);assert.ok(file.base64.length);assert.ok(submitted.body.includes(file.name))}
   assert.ok(submitted.body.includes("![](illustrations/fixture/"+submitted.files[0].name+")"));
   assert.equal(submitted.base,fixture.base_sha);
+  assert.ok(!submitted.body.includes("Удаляемая иллюстрация"));
   console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, image conversion/preview/save");
 }finally{
   ws?.close();chrome.kill();server.close();
