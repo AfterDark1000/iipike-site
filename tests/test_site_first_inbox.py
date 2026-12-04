@@ -56,6 +56,19 @@ class SiteFirstInboxTests(unittest.TestCase):
         im.save(dest, format="WEBP", quality=88)
         self.assertGreater(dest.stat().st_size, 15_000)
 
+    def test_wide_chart_passes_release_preflight(self):
+        from scripts.site_first_inbox import illustrations_info
+        src = "illustrations/" + ID + "/wide.webp"
+        path = self.root / "editorial_inbox" / src
+        path.parent.mkdir(parents=True)
+        Image.effect_noise((1133,310),50).convert("RGB").save(path, "WEBP", quality=80)
+        found, missing = illustrations_info(self.root, ID, [{"type":"image","src":src,"alt":""}])
+        self.assertEqual(len(found),1)
+        self.assertEqual(missing,[])
+        Image.effect_noise((1133,99),50).convert("RGB").save(path, "WEBP", quality=80)
+        with self.assertRaisesRegex(ValueError,"dimensions"):
+            illustrations_info(self.root, ID, [{"type":"image","src":src,"alt":""}])
+
     def test_optional_vk_copy_reaches_approved_source_without_changing_article(self):
         self.story["vk_title"] = "🧬 Google ищет ПРИЧИНЫ БОЛЕЗНЕЙ"
         self.story["vk_summary"] = "ИИ исследует влияние вариантов ДНК на гены."

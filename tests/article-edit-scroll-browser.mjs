@@ -128,7 +128,15 @@ try{
   assert.ok(submitted.body.includes("![Тестовая иллюстрация]"));
   assert.ok(!submitted.body.includes(submitted.removed));
   assert.equal(submitted.base,fixture.base_sha);
-  console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, 8 images in two batches, bad-file isolation, move/remove, captions, preview/save");
+  // Also exercise the actual upload UI with an unpublished story and a 1133×310 chart.
+  fixture.target="inbox";fixture.inbox_ref="b".repeat(40);fixture.markdown=source;fixture.original=source;fixture.cover=null;
+  await call("Page.navigate",{url:base+"/admin/article-edit/?id=fixture&wide=1"});
+  await until("queued editor loaded",async()=>evaluate('document.getElementById("queueNote")?.hidden===false&&document.getElementById("body")?.disabled===false'));
+  await evaluate('(async()=>{const f=document.getElementById("imageFile"),t=document.getElementById("body");t.setSelectionRange(20,20);f.click=()=>{};window.prompt=()=>{throw Error("Unexpected caption dialog")};window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=1133;c.height=310;const ctx=c.getContext("2d"),pixels=ctx.createImageData(c.width,c.height);let seed=31;for(let i=0;i<pixels.data.length;i+=4){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const v=seed>>>24;pixels.data[i]=v;pixels.data[i+1]=v;pixels.data[i+2]=v;pixels.data[i+3]=255}ctx.putImageData(pixels,0,0);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"wide-chart.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
+  await until("wide queued chart visible without cropping",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).some(i=>i.src.startsWith("blob:")&&i.complete&&i.naturalWidth===1133&&i.naturalHeight===310)'));
+  await evaluate('document.getElementById("save").click()');
+  await until("wide queued chart sent",async()=>evaluate('window.sentEdit?.target==="inbox"&&window.sentEdit?.illustrations?.length===1'));
+  console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, 8 images in two batches, bad-file isolation, move/remove, captions, preview/save, 1133x310 queued chart");
 }finally{
   ws?.close();chrome.kill();server.close();
   await sleep(250);

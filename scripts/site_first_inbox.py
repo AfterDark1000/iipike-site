@@ -232,7 +232,7 @@ def illustrations_info(root, story_id, blocks):
             raise ValueError("Illustration cannot be decoded") from exc
         if actual_format != COVER_EXTENSIONS[source.suffix.lstrip(".")]:
             raise ValueError("Illustration extension does not match image bytes")
-        if min(width, height) < 320 or width * height > 40_000_000:
+        if min(width, height) < 100 or width * height > 40_000_000:
             raise ValueError("Illustration dimensions are unsafe or too small")
         dest = root / image_asset(src)
         if (source, dest) not in found:
