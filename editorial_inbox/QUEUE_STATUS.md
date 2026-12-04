@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 12 · **Заблокированы:** 0 · **Опубликованы через site-first:** 353
+**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 353
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -15,6 +15,7 @@
 | **1** | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 20:52 (Усть-Катав)**; пауза до 04.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cerence-elevenlabs-voice-patent-lawsuit-20261119.webp) |
 | **2** | [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 21:52 (Усть-Катав)**; пауза до 04.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-data-centers-net-zero-20261119.webp) |
 | **3** | [Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mistral-crashtral-car-crash-prediction-20261203.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 22:52 (Усть-Катав)**; пауза до 04.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mistral-crashtral-car-crash-prediction-20261203.webp) |
+| **4** | [Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gtx-1660-super-dgx-spark-llama-cpp-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 23:52 (Усть-Катав)**; пауза до 04.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gtx-1660-super-dgx-spark-llama-cpp-20261201.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -33,7 +34,6 @@
 | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 12:18 | Нет |
 | [Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-aerial-sense-cellular-drone-tracking-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 13:35 | Нет |
 | [Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/telegram-dictator-mac-ai-agent-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 14:57 | Нет |
-| [Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gtx-1660-super-dgx-spark-llama-cpp-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 15:39 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
