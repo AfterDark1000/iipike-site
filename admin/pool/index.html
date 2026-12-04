@@ -45,7 +45,7 @@ main{padding:22px 0 55px}
 .item-top{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
 .number{font-size:12px;font-variant-numeric:tabular-nums;font-weight:850;color:#3d535d}
 .tag{font-size:11px;border-radius:5px;padding:2px 7px;background:#edf1f2;color:#53646d;font-weight:700}
-.tag.hot{background:#fff0dc;color:#9a4e09}.tag.full{background:#e4f3ec;color:#1b6554}
+.tag.bomb{background:#f1e4f8;color:#6e2689}.tag.review{background:#e4ecfb;color:#315a98}.tag.hot{background:#fff0dc;color:#9a4e09}.tag.full{background:#e4f3ec;color:#1b6554}
 .tag.short{background:#e9edff;color:#4f599e}.tag.hold{background:#f3eeee;color:#756369}
 .tag.work{background:#fff4cc;color:#785618}.tag.ok{background:#e8f3ed;color:#266445}
 .tag.closed{background:#f1eeee;color:#706467}
@@ -108,7 +108,9 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <p class="explainer">Пул — ещё не очередь публикаций. «Согласована» означает завершение работы с исходной новостью, а не выход статьи на сайте. Решения сортировщика показываются отдельно от статуса обработки.</p>
 <div class="filters" id="views" role="group" aria-label="Раздел пула">
 <button class="filter" data-view="active" aria-pressed="true">Все активные <small id="view-active">—</small></button>
+<button class="filter" data-view="bomb" aria-pressed="false">💣 Бомбические <small id="view-bomb">—</small></button>
 <button class="filter" data-view="hot" aria-pressed="false">🔥 Горячие <small id="view-hot">—</small></button>
+<button class="filter" data-view="review" aria-pressed="false">📚 Готовые обзоры <small id="view-review">—</small></button>
 <button class="filter" data-view="full" aria-pressed="false">Полные <small id="view-full">—</small></button>
 <button class="filter" data-view="short" aria-pressed="false">Короткие <small id="view-short">—</small></button>
 <button class="filter" data-view="verify" aria-pressed="false">На проверке <small id="view-verify">—</small></button>
@@ -149,6 +151,7 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <p id="move-description"></p>
 <label for="move-decision">Категория</label>
 <select id="move-decision" style="display:block;width:100%;padding:10px;margin:8px 0 14px">
+<option value="bomb">💣 Бомбические</option>
 <option value="hot">🔥 Горячие</option>
 <option value="full">Полные статьи</option>
 <option value="short">Короткие новости</option>

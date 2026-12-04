@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "request": "verifier-2-20261204-b02-claim.json",
+  "request_sha256": "80ab473c14e398d4f99bd9925752c25a4d811b13b32cd219d40a63afee5f8bf9",
+  "status": "applied",
+  "applied": [
+    675,
+    662,
+    646,
+    626,
+    538,
+    485
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-bd5069223ab03377",
+      "sequence": 675,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; статус игр неизвестен.",
+      "task": "Найти оригинальный проект, проверить происхождение игр и что именно восстановил Claude.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Найден пересказ оригинального сообщения, независимых доказательств происхождения игр нет.",
+          "result": "Подборка воспроизводит японский пост Tiramisu от 26.11: 10 фрагментированных программ с devkit DSi восстановлены с Claude, пять предположительно неизданные японские версии выпущенных в Северной Америке DSiWare; принадлежность Suzaku предположение автора. Оригинальный профиль X недоступен, архив, список игр и независимое подтверждение не найдены. Сверены названия/описания и ключевые слова по всем статусам пула, news.json, каталог, очереди Дзена и сайта, краткие candidates/approved/released, имена stories в main и editorial-intake. Точных дублей не выявлено; полные тексты всех story-файлов не прочитаны, поэтому смысловая проверка не исчерпывающая.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-restored-10-fragmented-dsi-games-5-unreleased-jap-396009.html",
+              "finding": "Републикация оригинального японского сообщения"
+            },
+            {
+              "url": "https://x.com/Tiramisu090401",
+              "finding": "Профиль недоступен"
+            }
+          ],
+          "checked_at": "2026-12-02T08:29:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-1323-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Установить происхождение DSi-игр, найти оригинал сообщения, список и доказательства восстановления. Не выдавать предположения автора за подтверждённые результаты.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-restored-10-fragmented-dsi-games-5-unreleased-jap-396009.html",
+              "finding": "Републикация оригинального японского сообщения"
+            },
+            {
+              "url": "https://x.com/Tiramisu090401",
+              "finding": "Профиль недоступен"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-74e299a515043204",
+      "sequence": 662,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Со слов автора; дата погранична.",
+      "task": "Найти оригинальную демонстрацию, дату, испытания DRS и вклад Claude.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Есть републикация авторской подписи, но оригинальная демонстрация и результаты замеров не проверены.",
+          "result": "26.11 пользователь DemiOxlade описал проверку созданной с Claude системы DRS на картинге SODI. Индекс WhatPeopleMade приводит японскую подпись; при открытии страницы ошибка. Оригинальный пост, фактическая конструкция и количественные замеры не получены. Не утверждать выигрыш скорости или безопасность. Потенциальный кандидат в подборку практических физических экспериментов. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/kart-racer-tests-a-claude-designed-drs-system-839616.html",
+              "finding": "Поисковая копия содержит авторскую подпись; прямое открытие недоступно"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальную демонстрацию DRS для картинга, устройство и измеренные результаты; не утверждать выигрыш скорости или безопасность.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/kart-racer-tests-a-claude-designed-drs-system-839616.html",
+              "finding": "Поисковая копия содержит авторскую подпись; прямое открытие недоступно"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3bf35be479130de8",
+      "sequence": 646,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Сведения со слов автора, требуется независимое подтверждение.",
+      "task": "Найти исходное сообщение и доступные подтверждения платежей, сумму и роль агента.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Первичный рассказ найден, но платёж и автономность заказчика не доказаны.",
+          "result": "На HN dev_chad написал о 2000 переводах по $5; в ответах утверждает, что сделал сайт отеля, называет агента Patch 0.1.7 и говорит, что обработка платежей завершилась. Нет выписки, платёжного провайдера, личности владельца агента или независимой проверки. Объяснение дробления лимитом $5 — гипотеза комментаторов. Сумма $10 тыс. арифметическая, не подтверждённый доход. Кандидат в накопитель о денежных операциях агентов только с явной оговоркой. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50672702",
+              "finding": "Оригинальный пост и ответы автора"
+            },
+            {
+              "url": "https://explainx.ai/blog/dev-chad-skilldb-ai-agent-client-2000-five-dollar-payments-claimed-vs-verified-2026",
+              "finding": "Вторичный разбор заявления"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти подтверждение платежей, платёжного провайдера или заказчика. 2000 переводов по $5 — заявление автора; причина дробления неизвестна. Для возможного накопителя №496.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50672702",
+              "finding": "Оригинальный пост и ответы автора"
+            },
+            {
+              "url": "https://explainx.ai/blog/dev-chad-skilldb-ai-agent-client-2000-five-dollar-payments-claimed-vs-verified-2026",
+              "finding": "Вторичный разбор заявления"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-a70c5626e14b4e37",
+      "sequence": 626,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Описана отклонённая патентная заявка, действующего продукта нет.",
+      "task": "Найти патент и решение ведомства; проверить даты, статус и не выдавать патент за запуск продукта.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "decision": "manual",
+          "reason": "Идентифицирован номер заявки, официальная публикация и решение ведомства не открылись.",
+          "result": "US20260370899A1 Creating a Channel of Video Experiences Tailored to a User, по Patentlyze подана 13.05.2025, опубликована 19.11.2026. Пересказ описывает индивидуальные видео, использование данных зрителя, возможный аватар и вставку рекламы; сообщается о final rejection, но дата решения и официальный документ не получены. Не считать действующим продуктом, выданным патентом или окончательным отказом без возможности обжалования. Вернуться при доступе к USPTO. Поиск дублей: все статусы пула, названия всех queued, действующие маршруты и накопители, news.json, каталог, обе очереди Дзена, сайт и очередь выпуска, briefs candidates/approved/released и имена stories main/editorial-intake. Точного дубля не найдено по доступным названиям/описаниям; все полные тексты story-файлов не прочитаны.",
+          "sources": [
+            {
+              "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260370899",
+              "finding": "Официальный PDF недоступен"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20260370899A1/en",
+              "finding": "Страница патента недоступна"
+            },
+            {
+              "url": "https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/",
+              "finding": "Номер, даты, пересказ и сообщение об отказе"
+            },
+            {
+              "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+              "finding": "Вторичный материал 25.11"
+            }
+          ],
+          "checked_at": "2026-12-02T09:47:55+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-chat-second-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Проверить официальный документ и актуальный статус заявки US20260370899A1 в USPTO, дату решения и возможность обжалования. Не действующий продукт.",
+          "sources": [
+            {
+              "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/20260370899",
+              "finding": "Официальный PDF недоступен"
+            },
+            {
+              "url": "https://patents.google.com/patent/US20260370899A1/en",
+              "finding": "Страница патента недоступна"
+            },
+            {
+              "url": "https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/",
+              "finding": "Номер, даты, пересказ и сообщение об отказе"
+            },
+            {
+              "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+              "finding": "Вторичный материал 25.11"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-9d8ef44660a0fb71",
+      "sequence": 538,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Утверждение автора о подозрении в дистилляции; обстоятельства не подтверждены.",
+      "task": "Найти оригинальное сообщение, документы и возможную позицию Anthropic; отличить подозрение от обвинения.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "corrections": "Формулировать как заявление пользователя о подозрении, не доказанное обвинение или установленная ошибочная блокировка.",
+          "limitations": "Письмо Anthropic, данные использования API, независимая проверка и официальный комментарий по этому случаю не получены. Точная календарная дата поста не сверена по абсолютной метке. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "partly_confirmed",
+          "facts": "Оригинальная ветка Hacker News найдена. Пользователь weli сообщает, что Anthropic заподозрила его компанию в дистилляции через API и дала 24 часа на объяснения; автор отрицает обучение собственных моделей и предполагает, что причиной стали регрессионные тесты.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50630809",
+              "finding": "Оригинальное сообщение и обсуждение; заявление автора, не документы компании"
+            }
+          ],
+          "questions": "Что именно написала Anthropic, чем закончилась проверка, подтверждается ли характер запросов?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти оригинальное письмо Anthropic, данные о характере запросов и исход разбирательства. Пока только заявление пользователя о подозрении в дистилляции.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50630809",
+              "finding": "Оригинальное сообщение и обсуждение; заявление автора, не документы компании"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-6ac51d8d94a6c98d",
+      "sequence": 485,
+      "sent_at": null,
+      "enrolled_at": "2026-12-02T07:06:31+00:00",
+      "reason": "Причина предыдущего направления на проверку не сохранена. Требуется первичная оценка",
+      "task": "Первичная оценка: найти первоисточник, проверить событие, дату, ключевые утверждения и дубли.",
+      "revision": 5,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/verifier-2-20261204-b02-claim.json",
+        "claimed_at": "2026-12-04T05:13:55+00:00"
+      },
+      "history": [
+        {
+          "corrections": "Не утверждать конкретную частоту уничтожения серверов или результаты тестов: доступного первичного отчёта нет.",
+          "limitations": "Оригинал HN и сайт проекта недоступны, код, условия среды, перечень моделей и статистика не изучены. Поиск конкретного дубля: проверены ключевые слова по пулу всех статусов, news.json, полному каталогу, очередям Дзена обеих веток, сайта и выпуска, briefs candidates/approved/released, имена stories обеих веток и два потенциально близких story-файла. Конкретный дубль не установлен; не перечитаны все полные тексты архива.",
+          "conclusion": "partly_confirmed",
+          "facts": "Индекс Show HN и зеркало YAVCHN подтверждают публикацию с названием RMRFBench и ссылкой на rmrfbench.com; Build or Skip указывает дату 21.11. Вторичный обзор описывает бенчмарк безопасного удаления файлов в Linux.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50587178",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://rmrfbench.com",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://yavchn.com/story/hn/50587178",
+              "finding": "Зеркало заголовка и ссылки, обсуждение не загрузилось"
+            },
+            {
+              "url": "https://www.buildorskip.com/launch/50587178",
+              "finding": "Поисковая копия индекса указывает 21.11; страница при открытии недоступна"
+            },
+            {
+              "url": "https://rubric.hrih.si/editions/2026-11-22/",
+              "finding": "Вторичное описание цели бенчмарка"
+            }
+          ],
+          "questions": "Где исходный код, методика, набор тестов и результаты?",
+          "checked_at": "2026-12-02T10:51:40+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261202-verifier-facts-results-01.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "manual",
+          "reason": "Найти исходный код RMRFBench, методику, список моделей и реальные результаты испытаний. Не утверждать частоту удаления серверов без первичного отчёта.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50587178",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://rmrfbench.com",
+              "finding": "Недоступно"
+            },
+            {
+              "url": "https://yavchn.com/story/hn/50587178",
+              "finding": "Зеркало заголовка и ссылки, обсуждение не загрузилось"
+            },
+            {
+              "url": "https://www.buildorskip.com/launch/50587178",
+              "finding": "Поисковая копия индекса указывает 21.11; страница при открытии недоступна"
+            },
+            {
+              "url": "https://rubric.hrih.si/editions/2026-11-22/",
+              "finding": "Вторичное описание цели бенчмарка"
+            }
+          ],
+          "approved_at": "2026-12-02T11:52:44+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261202-second-triage-verification.json"
+        }
+      ]
+    }
+  ]
+}

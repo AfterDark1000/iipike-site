@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 833,
+      "pool_id": "n-b42ac281ecaf56c0",
+      "group": "cursor_openai_agreement_20261202"
+    },
+    {
+      "sequence": 877,
+      "pool_id": "n-43ea29e1b28fcffc",
+      "group": "ai_self_improvement_investment_benchmark_20261203"
+    }
+  ]
+}

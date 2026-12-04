@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "reconcile_approved",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "pool_id": "n-155f36b4520bdc21",
+  "pool_sequence": 767,
+  "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+  "story_sha": "1ad9ef67fb1c49603b887dc5add70cfcc614303d",
+  "expected_note": "",
+  "note": "Сверка техштаба 04.12.2026, с разрешения главреда. Утверждённая статья о голосе Кейна содержит отдельный раздел о лицензии Аки Авни и Shortical (№495).",
+  "included_pool_ids": [
+    "n-80d81a9d6dbf6dc1"
+  ]
+}

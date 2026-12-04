@@ -979,7 +979,7 @@ function validPoolClose(body){
 }
 async function poolCloseRequest(env,body,headers,move=false){
   if(move&&(!body||Object.keys(body).sort().join(",")!=="decision,items,request_id"||
-    !["hot","full","short","defer","manual"].includes(body.decision)))return fail(400,"invalid_pool_route",headers);
+    !["bomb","hot","full","short","defer","manual"].includes(body.decision)))return fail(400,"invalid_pool_route",headers);
   const target=move?{request_id:body.request_id,items:body.items}:body;
   if(!validPoolClose(target))return fail(400,"invalid_pool_cleanup",headers);
   const name=(move?"owner-move-":"owner-close-")+body.request_id+".json";

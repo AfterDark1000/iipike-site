@@ -22,7 +22,7 @@ CANDIDATES = Path("data/briefs/candidates.json")
 APPROVED = Path("data/briefs/approved.json")
 LANES = {"long", "short", "hold"}
 DECISIONS = {
-    "hot", "full", "short", "linked_primary", "linked_secondary",
+    "bomb", "hot", "full", "short", "linked_primary", "linked_secondary",
     "defer", "reject_after_verification", "manual"
 }
 
@@ -90,9 +90,23 @@ def long_allowed(item, routes):
 
 def effective_priority(item, routes):
     """Promote approved hot stories even before the large raw pool is rewritten."""
-    if routes.get(item["id"], {}).get("decision") == "hot":
+    decision = routes.get(item["id"], {}).get("decision")
+    if decision == "bomb":
+        return "bomb"
+    if decision == "hot":
         return "high"
     return item["priority"]
+
+
+def manual_priority_rank(item, routes):
+    priority = effective_priority(item, routes)
+    if priority == "bomb":
+        return 0
+    if priority == "high":
+        return 1
+    if routes.get(item["id"], {}).get("decision") == "linked_primary":
+        return 2
+    return 3
 
 
 def short_allowed(item, routes):

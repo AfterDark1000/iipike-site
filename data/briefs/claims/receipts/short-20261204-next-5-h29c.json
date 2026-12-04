@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261204-next-5-h29c.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-5355df3dcc3e897f",
+      "pool_sequence": 837,
+      "title": "Российские продавцы маркетплейсов потребовали правил для торговли через ИИ-агентов",
+      "source_url": "https://www.vedomosti.ru/business/articles/2026/12/03/1417528-prodavtsi-marketpleisov-predlozhili",
+      "claimed_at": "2026-12-04T05:00:34+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-07ec674d12549d45",
+      "pool_sequence": 860,
+      "title": "Российские разработчики создали ИИ для поиска технологий двойного назначения в научных публикациях",
+      "source_url": "https://www.cnews.ru/news/top/2026-12-02_rossiyane_sozdali_po_dlya_poiska",
+      "claimed_at": "2026-12-04T05:00:34+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-ed4b49109d16c92f",
+      "pool_sequence": 873,
+      "title": "Четыре художника получили доступ к нейросети, обученной на научных данных о природе",
+      "source_url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra",
+      "claimed_at": "2026-12-04T05:00:34+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-6ceb81f63199a4b7",
+      "pool_sequence": 876,
+      "title": "Mistral начала маркировать результаты работы своих нейросетей",
+      "source_url": "https://mistral.ai/news/content-authenticity",
+      "claimed_at": "2026-12-04T05:00:34+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-6634508a126bf21c",
+      "pool_sequence": 885,
+      "title": "Немецкий хостинг Hetzner запустил собственный API нейросетей",
+      "source_url": "https://www.hetzner.com/pressroom/taking-control-of-ai-hetzner-introduces-its-own-inference-api",
+      "claimed_at": "2026-12-04T05:00:34+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}

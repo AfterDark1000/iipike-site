@@ -76,7 +76,7 @@ try{
   ws.addEventListener("message",e=>{const m=JSON.parse(e.data);if(m.method==="Runtime.exceptionThrown")console.log("Browser exception",JSON.stringify(m.params.exceptionDetails));});
   await call("Emulation.setDeviceMetricsOverride",{width:1440,height:900,deviceScaleFactor:1,mobile:false});
   await call("Page.navigate",{url:base+"/admin/pool/"});
-  await until("pool loaded",async()=>evaluate('document.getElementById("view-verify").textContent==="4"'));
+  await until("pool loaded",async()=>evaluate('document.getElementById("view-verify")?.textContent==="4"'));
   await evaluate('document.querySelector("[data-view=verify]").click()');
   assert.match(await evaluate('document.getElementById("verify-summary").textContent'),/Всего: 4.*Не проверялись: 1.*Возвращены на проверку: 0.*Ожидают сортировки: 3/);
   assert.equal(await evaluate('document.querySelectorAll("#items .item").length'),4);

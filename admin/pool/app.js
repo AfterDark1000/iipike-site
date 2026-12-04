@@ -29,6 +29,7 @@ function dateLabel(raw) {
   }).format(stamp);
 }
 function routeLabel(row) {
+  if (row.category === "bomb") return row.group ? "💣 Бомбическая · серия" : "💣 Бомбическая";
   if (row.decision) return DECISION_LABELS[row.decision] || row.decision;
   return "Не распределена";
 }
@@ -37,7 +38,7 @@ function tag(parent, text, className = "") {
 }
 const PENDING_KEY="hpii-pool-cleanup-pending-v1";
 function deletable(row){return row.status==="queued"&&row.decision!=="manual"&&!row.group&&!["linked_primary","linked_secondary"].includes(row.decision)}
-function promotable(row){return row.status==="queued"&&row.decision==="linked_primary"&&row.lane==="long"&&!!row.group&&row.group_primary===row.sequence&&!row.effective_high}
+function promotable(row){return row.status==="queued"&&row.decision==="linked_primary"&&row.lane==="long"&&!!row.group&&row.group_primary===row.sequence&&row.category!=="bomb"}
 function visibleRows(){return state.rows?selectRows(state.rows,state).slice(0,state.shown):[]}
 function selectedRows(){return visibleRows().filter(row=>deletable(row)&&state.selected.has(row.id))}
 function selectionControls(){
@@ -86,10 +87,10 @@ async function waitCleanup(){
       if(state.rows)state.rows=state.rows.map(r=>{
         if(!closed.has(r.sequence))return r;
         if(!decision)return {...r,status:"rejected",active:false};
-        if(decision==="hot"&&r.decision==="linked_primary")return {...r,priority:"high",category:"hot",effective_high:true};
-        const lane=decision==="hot"||decision==="full"?"long":decision==="short"?"short":"hold";
-        const priority=decision==="hot"?"high":decision==="defer"?"low":"normal";
-        return {...r,decision,lane,priority,category:decision==="hot"?"hot":lane==="long"?"full":lane,effective_high:priority==="high"};
+        if(["hot","bomb"].includes(decision)&&r.decision==="linked_primary")return {...r,priority:decision==="bomb"?"bomb":"high",category:decision,effective_high:decision==="hot"};
+        const lane=["bomb","hot","full"].includes(decision)?"long":decision==="short"?"short":"hold";
+        const priority=decision==="bomb"?"bomb":decision==="hot"?"high":decision==="defer"?"low":"normal";
+        return {...r,decision,lane,priority,category:["bomb","hot"].includes(decision)?decision:lane==="long"?"full":lane,effective_high:priority==="high"};
       });
       cleanupMessage(msg);render();await refresh();return;
     }
@@ -122,10 +123,10 @@ function openMove(rows){
   if(state.busy||state.cleanupBusy||state.pending||!rows.length||rows.length>100)return;
   moveRows=rows.slice();
   byId("move-description").textContent=rows.length===1?"#"+rows[0].sequence+" — "+rows[0].title:"Выбрано новостей: "+rows.length;
-  byId("move-decision").value=rows.length===1&&["hot","full","short","defer","manual"].includes(rows[0].decision)?rows[0].decision:"hot";
+  byId("move-decision").value=rows.length===1&&["bomb","hot","full","short","defer","manual"].includes(rows[0].decision)?rows[0].decision:"hot";
   const linked=rows.some(r=>r.decision==="linked_primary");
-  for(const opt of byId("move-decision").options)opt.disabled=linked&&opt.value!=="hot";
-  if(linked)byId("move-decision").value="hot";
+  for(const opt of byId("move-decision").options)opt.disabled=linked&&!["bomb","hot"].includes(opt.value);
+  if(linked)byId("move-decision").value=rows[0].category==="hot"?"bomb":"hot";
   byId("move-dialog").showModal();
 }
 byId("move-cancel").addEventListener("click",()=>byId("move-dialog").close());
@@ -133,7 +134,7 @@ byId("move-dialog").addEventListener("close",()=>{moveRows=[]});
 byId("move-confirm").addEventListener("click",()=>{
   if(state.busy||state.cleanupBusy||state.pending||!moveRows.length||!window.HpiiAdminAuth)return;
   const decision=byId("move-decision").value;
-  if(!["hot","full","short","defer","manual"].includes(decision)||moveRows.some(r=>r.decision==="linked_primary"&&decision!=="hot"))return;
+  if(!["bomb","hot","full","short","defer","manual"].includes(decision)||moveRows.some(r=>r.decision==="linked_primary"&&!["bomb","hot"].includes(decision)))return;
   const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
   if(decision==="manual"){
     if(moveRows.length!==1){cleanupMessage("Для каждой новости требуется отдельная причина и задание.");return}
@@ -192,7 +193,7 @@ function oneCard(row) {
     remove.type="button";remove.disabled=check.disabled;
     remove.addEventListener("click",()=>requestClose([row]));
   }else if(promotable(row)){
-    const move=append(actions,el("button","secondary-btn","В горячие"));
+    const move=append(actions,el("button","secondary-btn","Повысить приоритет"));
     move.type="button";move.disabled=state.cleanupBusy||!!state.pending||state.busy;
     move.addEventListener("click",()=>openMove([row]));
     append(actions,el("span","note","Связи подборки сохраняются"));
@@ -208,7 +209,7 @@ function oneCard(row) {
 }
 
 const verificationSelected=new Set();
-const verificationLabels={hot:"В горячие",full:"В полные",short:"В короткие",merge:"Объединить",manual:"Оставить на проверке",reject:"Отклонить",defer:"Отложить"};
+const verificationLabels={bomb:"В бомбические",hot:"В горячие",full:"В полные",short:"В короткие",merge:"Объединить",manual:"Оставить на проверке",reject:"Отклонить",defer:"Отложить"};
 const factLabels={confirmed:"Подтверждено",partly_confirmed:"Подтверждено частично",correction_required:"Требуется исправление исходного описания",unconfirmed:"Не подтверждено",refuted:"Опровергнуто"};
 function factLabel(h){return factLabels[h.conclusion]||("Прежняя рекомендация: "+(verificationLabels[h.decision]||"не указана"))}
 let verificationLedger=null,verificationError="",verificationFilter="all";
@@ -285,7 +286,7 @@ function render() {
     byId("count-" + key).textContent = String(n[key]);
   }
   for (const [view, value] of Object.entries({
-    active: n.active, hot: n.hot, full: n.full,
+    active: n.active, bomb: n.bomb, hot: n.hot, review: n.review, full: n.full,
     short: n.short, hold: n.hold, work: n.in_review,
     history: n.approved + n.rejected
   })) {

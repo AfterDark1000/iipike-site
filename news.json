@@ -11096,5 +11096,317 @@
       "claude",
       "claude-code"
     ]
+  },
+  {
+    "title": "Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование",
+    "summary": "Anthropic опубликовала четыре работы по постквантовой криптографии, результаты которых получены с помощью Claude. Новый алгоритм пока непрактичен для атаки на действующие стандарты, а криптографы рекомендуют продолжать переход на постквантовую защиту.",
+    "published": "2026-12-03",
+    "source_url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "cover": "assets/editorial/claude-post-quantum-cryptography-20261130.webp",
+    "rubric": "news",
+    "vk_title": "🔐 Claude нашёл новый способ АТАКОВАТЬ шифрование",
+    "vk_summary": "После нескольких дней слухов Anthropic опубликовала четыре научные работы по криптографии. Разбираемся, насколько опасен найденный нейросетью алгоритм и почему специалисты рекомендуют продолжать переход на постквантовую защиту.",
+    "published_at_utc": "2026-12-03T11:15:45Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-30",
+    "id": "claude-post-quantum-cryptography-20261130",
+    "url": "articles/claude-post-quantum-cryptography-20261130/",
+    "topics": [
+      "science",
+      "cybersecurity"
+    ],
+    "companies": [
+      "anthropic",
+      "cloudflare"
+    ],
+    "products": [
+      "claude"
+    ]
+  },
+  {
+    "title": "ChatGPT обзавёлся личным помощником за $20 в месяц, но сколько работы ему можно поручить?",
+    "summary": "OpenAI расширила доступ к Dots на подписчиков ChatGPT Plus в поддерживаемых регионах. Персональные ИИ-агенты работают между разговорами, получили панель активности и имеют суточный лимит работы.",
+    "published": "2026-12-03",
+    "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "cover": "assets/editorial/openai-dots-plus-global-rollout-20261202.webp",
+    "rubric": "news",
+    "vk_title": "🧑‍💻 ЛИЧНЫЙ ИИ-ПОМОЩНИК теперь доступен подписчикам ChatGPT Plus",
+    "vk_summary": "OpenAI расширяет доступ к Dots. Помощник способен самостоятельно выполнять поручения, отслеживать события и работать даже после закрытия приложения. Доплачивать за него не нужно, но есть суточный лимит работы.",
+    "published_at_utc": "2026-12-03T12:15:49Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-02",
+    "id": "openai-dots-plus-global-rollout-20261202",
+    "url": "articles/openai-dots-plus-global-rollout-20261202/",
+    "topics": [
+      "agents",
+      "apps"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "chatgpt",
+      "dots"
+    ]
+  },
+  {
+    "title": "Майкл Кейн умер, но его голос ещё может звучать в новых фильмах. Кто теперь будет решать его судьбу?",
+    "summary": "После смерти Майкла Кейна его лицензированная ИИ-копия голоса остаётся в каталоге ElevenLabs. Создатели фильма с цифровым Вэлом Килмером намерены выпустить картину в 2027 году.",
+    "published": "2026-12-03",
+    "source_url": "https://www.afp.com/en/film-legend-michael-caine-dies-93",
+    "cover": "assets/editorial/michael-caine-ai-voice-digital-legacy-20261201.webp",
+    "rubric": "news",
+    "vk_title": "🎬 Актёр уходит, его ЦИФРОВОЙ ДВОЙНИК остаётся",
+    "vk_summary": "Майкл Кейн при жизни разрешил ElevenLabs создать копию своего голоса. Теперь возникает вопрос о правах на его дальнейшее использование. Тем временем создатели фильма с цифровым Вэлом Килмером готовятся выпустить картину в 2027 году.",
+    "published_at_utc": "2026-12-03T13:16:09Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-01",
+    "id": "michael-caine-ai-voice-digital-legacy-20261201",
+    "url": "articles/michael-caine-ai-voice-digital-legacy-20261201/",
+    "topics": [
+      "audio",
+      "entertainment",
+      "society"
+    ],
+    "companies": [
+      "elevenlabs"
+    ],
+    "products": []
+  },
+  {
+    "title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
+    "summary": "Anthropic объявила об экспериментальной 14-дневной паузе перед использованием новых передовых моделей для улучшения следующих поколений ИИ. Google уже привлекает агентов к экспериментам над Gemini, а исследователи проверяют способность Qwen изменять собственные веса.",
+    "published": "2026-12-03",
+    "source_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "cover": "assets/editorial/anthropic-ai-self-improvement-20261130.webp",
+    "rubric": "news",
+    "vk_title": "🛑 Anthropic вводит ОГРАНИЧИТЕЛЬ скорости развития ИИ",
+    "vk_summary": "Google уже доверяет нейросетям часть экспериментов над следующим Gemini, а исследователи продемонстрировали способность Qwen самостоятельно улучшать свои параметры. Anthropic объявила о двухнедельной паузе перед привлечением новых передовых моделей к разработке их преемников.",
+    "published_at_utc": "2026-12-03T14:30:57Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-30",
+    "id": "anthropic-ai-self-improvement-20261130",
+    "url": "articles/anthropic-ai-self-improvement-20261130/",
+    "topics": [
+      "models",
+      "safety",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "google",
+      "alibaba",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "gemini",
+      "qwen"
+    ]
+  },
+  {
+    "title": "Учёные выяснили, почему высокие баллы нейросетей в медицинских тестах могут вводить в заблуждение",
+    "summary": "Испытания 34 языковых моделей на 200 вопросах по радиологии выявили расхождение между точностью и безопасностью ответов. Исследователи MIT также обнаружили, что только 12,2% медицинских работ по моделям прогнозирования сообщали об открытии кода.",
+    "published": "2026-12-03",
+    "source_url": "https://www.nature.com/articles/s41746-026-03455-y",
+    "cover": "assets/editorial/medical-ai-test-reliability-20261127.webp",
+    "rubric": "news",
+    "vk_title": "🩺 Высокие баллы медицинского ИИ скрывают ОПАСНЫЕ ОШИБКИ",
+    "vk_summary": "Учёные провели 40 800 испытаний языковых моделей. Оказалось, что улучшение результатов медицинских тестов может сопровождаться ростом числа потенциально опасных ответов.",
+    "published_at_utc": "2026-12-03T15:45:51Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-27",
+    "id": "medical-ai-test-reliability-20261127",
+    "url": "articles/medical-ai-test-reliability-20261127/",
+    "topics": [
+      "health",
+      "models",
+      "safety"
+    ],
+    "companies": [],
+    "products": []
+  },
+  {
+    "title": "Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше",
+    "summary": "Опрос Anthropic показывает сокращение найма на фоне внедрения ИИ. SAP рассматривает сокращение 10 тысяч рабочих мест, а российские профсоюзы оценивают масштаб полной и частичной автоматизации труда.",
+    "published": "2026-12-03",
+    "source_url": "https://www.anthropic.com/research/working-with-ai",
+    "cover": "assets/editorial/ai-employment-hiring-sap-anthropic-20261130.webp",
+    "rubric": "news",
+    "vk_title": "💼 Нейросети меняют рынок ТРУДА ещё до массовых увольнений",
+    "vk_summary": "Две трети опрошенных Anthropic компаний замедлили найм, SAP рассматривает масштабные сокращения, а российские профсоюзы оценивают долю полностью заменимых нейросетями рабочих мест менее чем в 1%.",
+    "published_at_utc": "2026-12-03T17:01:09Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-30",
+    "id": "ai-employment-hiring-sap-anthropic-20261130",
+    "url": "articles/ai-employment-hiring-sap-anthropic-20261130/",
+    "topics": [
+      "business",
+      "society",
+      "ai-in-russia"
+    ],
+    "companies": [
+      "anthropic",
+      "apollo-global-management"
+    ],
+    "products": []
+  },
+  {
+    "title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
+    "summary": "В Worker 755 языковая модель выдаёт задания человеку и оценивает его работу. В подборке также гонки PokeRacer для карманного Sharp, японский сад из кода и карта США, ставшая основой экономической стратегии America Inc.",
+    "published": "2026-12-03",
+    "source_url": "https://github.com/gulivan/worker755",
+    "cover": "assets/editorial/ai-four-unusual-projects-worker755-20261127.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎮 ИИ написал ГОНКИ для компьютера из 80-х",
+    "vk_summary": "Энтузиасты создали гонки для карманного Sharp, японский сад из программного кода и экономическую стратегию на реальных данных США. В Worker 755 нейросеть даже стала начальником игрока.",
+    "published_at_utc": "2026-12-03T18:15:48Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-27",
+    "id": "ai-four-unusual-projects-worker755-20261127",
+    "url": "articles/ai-four-unusual-projects-worker755-20261127/",
+    "topics": [
+      "entertainment",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "google"
+    ],
+    "products": [
+      "claude",
+      "gemini"
+    ]
+  },
+  {
+    "title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
+    "summary": "ShellBench проверил ИИ-агентов на бытовых поручениях, а Humanity’s First Exam от Google DeepMind — на элементарных вопросах. Испытания показали разрыв между точностью отдельных ответов и устойчивостью выполнения задач.",
+    "published": "2026-12-04",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    "cover": "assets/editorial/ai-everyday-task-limits-hfe-shellbench-20261124.webp",
+    "rubric": "news",
+    "vk_title": "📝 Лучшим нейросетям устроили БЫТОВОЙ экзамен",
+    "vk_summary": "ИИ-агентов попросили разобраться с повседневными поручениями, а языковые модели проверили на элементарных вопросах. Даже лидеры рейтингов оказались неспособны стабильно выполнять задания, с которыми справляется обычный человек.",
+    "published_at_utc": "2026-12-03T19:31:05Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-24",
+    "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
+    "url": "articles/ai-everyday-task-limits-hfe-shellbench-20261124/",
+    "topics": [
+      "models",
+      "agents"
+    ],
+    "companies": [
+      "google",
+      "hugging-face",
+      "openai",
+      "anthropic"
+    ],
+    "products": [
+      "gpt-6",
+      "gemini",
+      "claude"
+    ]
+  },
+  {
+    "title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
+    "summary": "Три авторских эксперимента: хоррор на программном коде Three.js, короткометражка за 15 минут работы с Claude Code и моделирование таксофона в Blender с GPT-6.2 Astra.",
+    "published": "2026-12-04",
+    "source_url": "https://nitter.cf/teddyaisi/status/2126184852148138338",
+    "cover": "assets/editorial/ai-indie-visual-cinema-20261127.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎬 Нейросетям поручили снять КИНО и поработать в Blender",
+    "vk_summary": "Три авторских эксперимента: японский хоррор, полностью созданный программным кодом, короткометражка за 15 минут работы в Claude Code и трёхмерная модель таксофона, которую ИИ создал непосредственно в Blender.",
+    "published_at_utc": "2026-12-04T02:01:09Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-27",
+    "id": "ai-indie-visual-cinema-20261127",
+    "url": "articles/ai-indie-visual-cinema-20261127/",
+    "topics": [
+      "entertainment",
+      "video",
+      "development"
+    ],
+    "companies": [
+      "openai",
+      "anthropic",
+      "google",
+      "bytedance"
+    ],
+    "products": [
+      "gpt-6",
+      "claude",
+      "gemini",
+      "seedance"
+    ]
+  },
+  {
+    "title": "Claude перебрался на наручные часы и готов разговаривать даже без смартфона",
+    "summary": "Anthropic выпустила Claude для Apple Watch. Голосовые разговоры доступны и на бесплатном тарифе, а после настройки часы работают без смартфона поблизости.",
+    "published": "2026-12-04",
+    "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+    "cover": "assets/editorial/claude-apple-watch-20261201.webp",
+    "rubric": "news",
+    "vk_title": "⌚ Claude поселился на НАРУЧНЫХ ЧАСАХ",
+    "vk_summary": "Anthropic выпустила приложение для Apple Watch. Нейросеть поддерживает голосовые разговоры, читает календарь и напоминания. После настройки работает даже без смартфона поблизости. Доступна и на бесплатном тарифе.",
+    "published_at_utc": "2026-12-04T03:15:43Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-01",
+    "id": "claude-apple-watch-20261201",
+    "url": "articles/claude-apple-watch-20261201/",
+    "topics": [
+      "apps",
+      "engineering"
+    ],
+    "companies": [
+      "anthropic",
+      "apple"
+    ],
+    "products": [
+      "claude"
+    ]
+  },
+  {
+    "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
+    "summary": "Более пяти тысяч членов британского профсоюза Equity подписали обращение к министру культуры с требованием защитить людей от несанкционированных цифровых копий. Предлагаемые права на внешность и голос должны сохраняться после смерти.",
+    "published": "2026-12-04",
+    "source_url": "https://www.equity.org.uk/news/2026/celebrities-back-protections-against-ai-abuses",
+    "cover": "assets/editorial/equity-ai-digital-replica-rights-20261130.webp",
+    "rubric": "news",
+    "vk_title": "🎭 Звёзды кино требуют защитить каждого человека от ДИПФЕЙКОВ",
+    "vk_summary": "Британские артисты предлагают законодательно закрепить право человека распоряжаться собственной внешностью и голосом. Защита должна действовать даже после смерти.",
+    "published_at_utc": "2026-12-04T04:15:47Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-30",
+    "id": "equity-ai-digital-replica-rights-20261130",
+    "url": "articles/equity-ai-digital-replica-rights-20261130/",
+    "topics": [
+      "society",
+      "entertainment"
+    ],
+    "companies": [],
+    "products": []
+  },
+  {
+    "title": "Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160",
+    "summary": "Участник государственного экзамена на налогового консультанта в Южной Корее сдал его лучше всех, а затем признался, что списывал у ИИ. Налоговая начала процедуру аннулирования; 3 декабря суд рассматривал ходатайство об аресте.",
+    "published": "2026-12-04",
+    "source_url": "https://s.nts.go.kr/seocho/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356171",
+    "cover": "assets/editorial/south-korea-tax-exam-ai-cheating-20261203.webp",
+    "rubric": "what-are-you-doing",
+    "vk_title": "📝 Кандидат в налоговые консультанты списал у ИИ и набрал 159 ИЗ 160",
+    "vk_summary": "Участник государственного экзамена в Южной Корее занял первое место. Позже он признался, что пользовался подсказками ИИ на обоих этапах. Налоговая начала аннулирование результата и готовит перепроверку баллов за последние три–пять лет.",
+    "published_at_utc": "2026-12-04T05:16:56Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-03",
+    "id": "south-korea-tax-exam-ai-cheating-20261203",
+    "url": "articles/south-korea-tax-exam-ai-cheating-20261203/",
+    "topics": [
+      "education",
+      "society"
+    ],
+    "companies": [],
+    "products": []
   }
 ]

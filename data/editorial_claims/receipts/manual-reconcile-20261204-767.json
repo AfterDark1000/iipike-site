@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "request": "manual-reconcile-20261204-767.json",
+  "request_sha256": "b06da12f981286da514effb359b8326752223a3057f5e0113875707ba81cfddd",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-155f36b4520bdc21",
+  "pool_sequence": 767,
+  "pool_status": "approved",
+  "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+  "story_sha": "1ad9ef67fb1c49603b887dc5add70cfcc614303d",
+  "merged_members": [
+    {
+      "pool_id": "n-80d81a9d6dbf6dc1",
+      "pool_sequence": 495,
+      "article_id": "michael-caine-ai-voice-digital-legacy-20261201"
+    }
+  ],
+  "reconciled": true
+}

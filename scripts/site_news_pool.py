@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 POOL_PATH = ROOT / "data" / "site_news_pool.json"
 EXCLUDED_NEWS_PATH = ROOT / "data" / "excluded_news_candidates.json"
 STATES = {"queued", "in_review", "approved", "rejected"}
-PRIORITIES = {"high", "normal", "low"}  # high forms the hot editorial lane; other items keep FIFO
+PRIORITIES = {"bomb", "high", "normal", "low"}  # high forms the hot editorial lane; other items keep FIFO
 EDITORIAL_TZ = ZoneInfo("Asia/Yekaterinburg")
 KEYS = {"id", "sequence", "title", "source_url", "summary", "origin", "priority", "status",
         "added_at", "review_started_at", "closed_at", "article_id", "note"}
@@ -227,7 +227,7 @@ def add(pool, records, *, now=None):
 
 def next_item(pool, *, now=None, routing=None):
     validate(pool)
-    from scripts.editorial_routing import load_routes, long_allowed, effective_priority
+    from scripts.editorial_routing import load_routes, long_allowed, manual_priority_rank
     if routing is None:
         routing = load_routes(pool)
     result = copy.deepcopy(pool)
@@ -235,11 +235,8 @@ def next_item(pool, *, now=None, routing=None):
                if x["status"] == "queued" and long_allowed(x, routing)]
     if not pending:
         return result, None
-    # Hot editorial items are selected first, FIFO by immutable sequence.
-    # Once hot items are exhausted, ordinary items retain their FIFO order.
-    # Normal/low are informational within the ordinary lane.
-    item = min(pending, key=lambda x: (0 if effective_priority(x, routing) == "high" else 1,
-                                       x["sequence"]))
+    # Bombs, hot stories, ready groups, ordinary: FIFO within each tier.
+    item = min(pending, key=lambda x: (manual_priority_rank(x, routing), x["sequence"]))
     item["status"] = "in_review"
     item["review_started_at"] = now or stamp()
     validate(result)

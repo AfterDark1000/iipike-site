@@ -33,6 +33,23 @@ def fixture():
 
 
 class RoutingTests(unittest.TestCase):
+    def test_bomb_hot_review_ordinary_and_fifo(self):
+        pool, routes = fixture()
+        extra = [{"title": f"Additional candidate {i}", "source_url": f"https://example.org/extra{i}"} for i in range(5)]
+        pool, _ = add(pool, extra, now=NOW)
+        for seq, decision in ((5, "linked_primary"), (6, "bomb"), (7, "bomb"), (8, "hot"), (9, "full")):
+            item = pool["items"][seq-1]
+            routes[item["id"]] = {"pool_id": item["id"], "sequence": seq, "lane": "long", "decision": decision}
+        _, ticket = claim_ordinary(pool, "test-bomb-auto.json", now=NOW, routing=routes)
+        self.assertEqual(ticket["pool_sequence"], 4)
+        selected = []
+        for _ in range(7):
+            pool, item = next_item(pool, now=NOW, routing=routes)
+            selected.append(item["sequence"])
+        self.assertEqual(selected, [6, 7, 3, 8, 5, 4, 9])
+        self.assertEqual(pool["items"][0]["status"], "queued")
+        self.assertEqual(pool["items"][1]["status"], "queued")
+
     def test_full_editor_skips_short_and_hold(self):
         pool, routes = fixture()
         original = copy.deepcopy(pool)

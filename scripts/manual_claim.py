@@ -27,6 +27,8 @@ BODY = {"schema_version": 1, "action": "claim_next", "worker": "hpii-manual-edit
 
 STATES = {"reserved", "no_long_news", "rejected", "probe_ok", "checkpointed", "returned", "closed_rejected", "closed_approved"}
 COMMON = {"schema_version", "action", "worker"}
+PAIR = {"pool_id", "pool_sequence"}
+EXACT = COMMON | PAIR | {"human_authorized"}
 BOUND = COMMON | {"claim_request", "pool_id", "pool_sequence", "claimed_at", "expected_note", "note"}
 
 
@@ -99,7 +101,7 @@ def close_collection_members(root, current, primary, req, now):
             continue
         if item["status"] != "queued":
             raise ValueError("Collection secondary is reserved or already closed: " + str(item["sequence"]))
-        if item["priority"] == "high":
+        if item["priority"] in ("bomb", "high"):
             raise ValueError("Refusing to absorb standalone high-priority candidate")
         marker = f'Объединено с №{primary["sequence"]}, article_id={req["article_id"]}'
         note = item["note"]
@@ -113,6 +115,96 @@ def close_collection_members(root, current, primary, req, now):
     site_news_pool.validate(result)
     editorial_collections.validate_document(doc, result, routes_doc)
     return result, closed
+
+
+def exact_claim_shape(req):
+    return (type(req) is dict and set(req) == EXACT
+            and type(req.get("schema_version")) is int and req["schema_version"] == 1
+            and req.get("action") == "claim_exact" and req.get("worker") == BODY["worker"]
+            and req.get("human_authorized") is True
+            and type(req.get("pool_sequence")) is int and req["pool_sequence"] > 0
+            and isinstance(req.get("pool_id"), str)
+            and re.fullmatch(r"n-[0-9a-f]{16}", req["pool_id"]) is not None)
+
+
+def claim_exact(root, current, routes, req, stamp):
+    if not exact_claim_shape(req):
+        raise ValueError("Exact claim requires explicit human selection and exact identity")
+    item = next((x for x in current["items"] if x["id"] == req["pool_id"]), None)
+    if (item is None or item["sequence"] != req["pool_sequence"] or item["status"] != "queued"
+            or not editorial_routing.long_allowed(item, routes)
+            or item["id"] in editorial_routing.reserved_brief_ids(root)
+            or (routes.get(item["id"], {}).get("group")
+                and routes[item["id"]].get("decision") not in {"linked_primary", "hot"})):
+        raise ValueError("Exact candidate is not a free long-lane news item")
+    updated = copy.deepcopy(current)
+    target = next(x for x in updated["items"] if x["id"] == item["id"])
+    target.update(status="in_review", review_started_at=stamp)
+    site_news_pool.validate(updated)
+    return updated, copy.deepcopy(target)
+
+
+def reconcile_approved(root, current, routes, req, base, now):
+    """Explicit owner-confirmed repair of a missed closure, never a new approval.
+    Verify the exact saved human-approved story and retain all route/claim history.
+    No source-URL or similarity-only inference and no stealing active reservations.
+    """
+    fields = COMMON | PAIR | {"human_authorized", "article_id", "story_sha", "expected_note", "note"}
+    if (set(req) not in (fields, fields | {"included_pool_ids"})
+            or req.get("human_authorized") is not True
+            or type(req.get("pool_sequence")) is not int
+            or not isinstance(req.get("pool_id"), str)
+            or not isinstance(req.get("expected_note"), str)
+            or not isinstance(req.get("note"), str) or not req["note"].strip()
+            or len(req["note"]) > 1500):
+        raise ValueError("Invalid explicit approved-story reconciliation")
+    approved_story(root, req)
+    item = next((x for x in current["items"] if x["id"] == req["pool_id"]), None)
+    if item is None or item["sequence"] != req["pool_sequence"]:
+        raise ValueError("Reconciliation identity mismatch")
+    # A queued item can still have an independently reserved verification card.
+    ledger_path = root / "data/editorial_verification.json"
+    if ledger_path.is_file():
+        cards = json.loads(ledger_path.read_text(encoding="utf-8"))["cards"]
+        for rid in [item["id"], *(req.get("included_pool_ids") or [])]:
+            if cards.get(rid, {}).get("reservation"):
+                raise ValueError("Reconciliation cannot steal a verification reservation")
+    if any(rid in editorial_routing.reserved_brief_ids(root)
+           for rid in (req.get("included_pool_ids") or [])):
+        raise ValueError("Reconciliation cannot steal a brief reservation")
+    if item["status"] == "approved" and item["article_id"] == req["article_id"]:
+        # Replay is safe; a prior partial group closure must still be repaired
+        # explicitly, never inferred from matching article title or URL.
+        if req.get("included_pool_ids"):
+            changed, merged = close_collection_members(root, current, item, req, now)
+        else:
+            changed, merged = current, []
+        return changed, {**base, "status": "closed_approved", "pool_id": item["id"],
+                         "pool_sequence": item["sequence"], "pool_status": "approved",
+                         "article_id": req["article_id"], "story_sha": req["story_sha"],
+                         "merged_members": merged, "already_closed": True}
+    route = routes.get(item["id"], {})
+    if (item["status"] != "queued" or item["note"] != req["expected_note"]
+            or item["note"].startswith(("AUTO_EDITOR claim=", "SHORT_EDITOR claim="))
+            or (route.get("lane", "long") != "long"
+                and route.get("decision") != "reject_after_verification")
+            or item["id"] in editorial_routing.reserved_brief_ids(root)):
+        raise ValueError("Reconciliation candidate is protected, changed or not queued")
+    if route.get("group") and route.get("decision") not in {"linked_primary", "hot"}:
+        raise ValueError("Only the existing primary may reconcile group members")
+    changed = copy.deepcopy(current)
+    target = next(x for x in changed["items"] if x["id"] == item["id"])
+    note = (target["note"] + "\n" if target["note"] else "") + req["note"]
+    if len(note) > 1500:
+        raise ValueError("Reconciliation would truncate existing note")
+    target.update(status="approved", closed_at=now or site_news_pool.stamp(),
+                  article_id=req["article_id"], note=note)
+    changed, merged = close_collection_members(root, changed, target, req, now)
+    site_news_pool.validate(changed)
+    return changed, {**base, "status": "closed_approved", "pool_id": item["id"],
+                     "pool_sequence": item["sequence"], "pool_status": "approved",
+                     "article_id": req["article_id"], "story_sha": req["story_sha"],
+                     "merged_members": merged, "reconciled": True}
 
 
 def bound_action(root, current, req, base, now):
@@ -134,7 +226,9 @@ def bound_action(root, current, req, base, now):
     if (receipt.get("status") != "reserved" or receipt.get("worker") != BODY["worker"]
             or receipt.get("request") != name
             or receipt.get("request_sha256") != hashlib.sha256(request_path.read_bytes()).hexdigest()
-            or json.loads(request_path.read_bytes()) != BODY
+            or not (json.loads(request_path.read_bytes()) == BODY
+                    or (exact_claim_shape(json.loads(request_path.read_bytes()))
+                        and all(json.loads(request_path.read_bytes())[k] == req[k] for k in PAIR)))
             or any(receipt.get(k) != req[k] for k in ("pool_id", "pool_sequence", "claimed_at"))):
         raise ValueError("Claim identity mismatch")
     item = next((i for i in current["items"] if i["id"] == req["pool_id"]), None)
@@ -206,12 +300,22 @@ def consume(root=ROOT, *, now=None):
                 raise ValueError("Request too large")
             req = json.loads(raw)
             if (type(req) is not dict or type(req.get("schema_version")) is not int
-                    or req.get("worker") != BODY["worker"]
-                    or req.get("action") not in {"claim_next", "probe", "checkpoint", "return", "reject", "approve"}):
+                    or req["schema_version"] != 1 or req.get("worker") != BODY["worker"]
+                    or req.get("action") not in {"claim_next", "claim_exact", "reconcile_approved", "probe", "checkpoint", "return", "reject", "approve"}):
                 raise ValueError("Invalid manual claim request")
             action = req["action"]
             if action in {"claim_next", "probe"} and set(req) != COMMON:
                 raise ValueError("Invalid claim/probe fields")
+            if action == "reconcile_approved":
+                current, out[path.name] = reconcile_approved(root, current, routes, req, base, now)
+                continue
+            if action == "claim_exact":
+                stamp = now or datetime.now(timezone.utc).isoformat(timespec="microseconds")
+                current, item = claim_exact(root, current, routes, req, stamp)
+                out[path.name] = {**base, "status": "reserved", "pool_id": item["id"],
+                                  "pool_sequence": item["sequence"], "claimed_at": item["review_started_at"],
+                                  "effective_priority": editorial_routing.effective_priority(item, routes)}
+                continue
             if action in {"checkpoint", "return", "reject", "approve"}:
                 current, out[path.name] = bound_action(root, current, req, base, now)
                 continue

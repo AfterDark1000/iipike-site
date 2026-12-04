@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "request": "short-20261203-next-5-g83d.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 3,
+  "items": [
+    {
+      "pool_id": "n-25c4f5abd7402f36",
+      "pool_sequence": 811,
+      "title": "Почти треть жителей Чехии ожидает восстания искусственного интеллекта",
+      "source_url": "https://www.expats.cz/czech-news/article/almost-a-third-of-czechs-expect-ai-to-turn-against-humans-survey-finds",
+      "claimed_at": "2026-12-03T11:47:55+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-9b7a5f13ff3d41b5",
+      "pool_sequence": 814,
+      "title": "VK запустила нейропоиск по новостям в проектах Mail",
+      "source_url": "https://www.ixbt.com/news/2026/12/02/novosti-s-obieiasneniiami-vk-zapustila-neiropoisk-v-proektax-mail.html",
+      "claimed_at": "2026-12-03T11:47:55+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-2863a47fcf32fa8f",
+      "pool_sequence": 822,
+      "title": "ElevenLabs взялась за критский диалект",
+      "source_url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026",
+      "claimed_at": "2026-12-03T11:47:55+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
