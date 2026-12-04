@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_cinema_industry_20261204",
+    "title": "Кино и нейросети: фестивали, премьеры и киноиндустрия",
+    "state": "collecting",
+    "primary_sequence": 875,
+    "members": [
+      {
+        "sequence": 875,
+        "pool_id": "n-5e5fa42252ebf600"
+      }
+    ],
+    "note": "№875 — фестиваль в Пусане, 3–5 декабря, заявлены 22 фильма из семи стран. Официальный анонс https://www.busan.go.kr/nbtnewsBU/1765789 ; оригинальную афишу искать там, права проверять. Ждать итогов фестиваля и других самостоятельных кинопремьер/событий киноиндустрии. Не смешивать с накопителем любительских фильмов 818 и рядовыми релизами видеомоделей. Открытие только по отдельному согласию."
+  }
+}
