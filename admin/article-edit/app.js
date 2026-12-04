@@ -11,7 +11,7 @@ function imageURL(name){
  if(state.pending_illustration===name||state.pending_illustrations?.includes(name))return RAW+"main/data/article_edits/uploads/"+state.id+"/"+name;
  return state.target==="inbox"?inboxAsset("illustrations/"+state.id+"/"+name):"/assets/editorial/inline/"+state.id+"/"+name;
 }
-function clearUpload(){for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value=""}
+function clearUpload(){for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value="";$("imageStatus").hidden=true;$("imageStatus").textContent=""}
 // A cut or undo can temporarily remove a Markdown line. Keep the bytes and
 // object URL until the editing session ends; only referenced files count or save.
 function activeUploads(){
@@ -22,6 +22,7 @@ function activeUploads(){
 function imageLines(text){return text.split("\n").map(x=>x.trim()).filter(x=>/^!\[[^\]]*\]\(illustrations\//.test(x))}
 function node(tag,value){const e=document.createElement(tag);if(value!==undefined)e.textContent=value;return e}
 function status(value,error=false){$("status").textContent=value;$("status").classList.toggle("error",error)}
+function imageStatus(value,error=false){const e=$("imageStatus");e.textContent=value;e.classList.toggle("error",error);e.hidden=false;status(value,error)}
 function setDirty(){dirty=!!state&&$("body").value!==state.markdown;controls()}
 function controls(){
  $("body").disabled=!state||busy||state.pending;
@@ -238,26 +239,34 @@ async function prepareImage(file,alt,queued,story){
 }
 $("imageFile").addEventListener("change",async()=>{
  const files=Array.from($("imageFile").files||[]);$("imageFile").value="";
- if(!files.length||!state||busy||state.pending)return;
- if(files.length>Math.min(8-activeUploads().length,24-imageLines(left.value).length)){status("До 8 новых изображений за сохранение, до 24 в статье. Выбери меньше файлов.",true);return}
- busy=true;controls();const rev=version,story=state.id,queued=state.target==="inbox",batch=[];
+ if(!files.length)return;
+ if(!state||busy||state.pending){imageStatus("Редактор занят. Дождись завершения операции и выбери файлы снова.",true);return}
+ const room=Math.min(8-activeUploads().length,24-imageLines(left.value).length);
+ if(files.length>room){imageStatus("Можно добавить ещё "+Math.max(0,room)+" изображений. До 8 новых за сохранение, до 24 в статье. Выбери меньше файлов.",true);return}
+ busy=true;controls();const rev=version,story=state.id,queued=state.target==="inbox",batch=[],errors=[];
  try{
-  for(const file of files){
-   const caption=prompt("Подпись (необязательно): "+file.name,"");
-   if(caption===null)continue;
-   const alt=caption.trim();
-   if(alt.length>240||/[\[\]\r\n]/.test(alt))throw Error("Подпись — не более 240 символов без квадратных скобок.");
-   batch.push(await prepareImage(file,alt,queued,story));
-   if(rev!==version||!state)throw Error("Редактор был закрыт.");
+  for(const [i,file] of files.entries()){
+   imageStatus("Подготовка "+(i+1)+"/"+files.length+": "+file.name);
+   try{
+    // Optional captions are edited in the Markdown, never requested by a
+    // modal prompt (the browser can suppress repeated prompts).
+    const prepared=await prepareImage(file,"",queued,story);
+    if(rev!==version||!state){URL.revokeObjectURL(prepared.url);throw Error("Редактор был закрыт.")}
+    batch.push(prepared);
+   }catch(e){
+    if(rev!==version||!state)throw e;
+    errors.push(file.name+": "+e.message);
+   }
   }
   if(batch.length){
-   uploads.push(...batch);
    const pos=Math.min(imagePosition,left.value.length);
-   insert("\n\n"+batch.map(x=>x.line).join("\n\n")+"\n\n",pos,pos);
-   batch.length=0;
-   status("Новые картинки в предпросмотре: "+activeUploads().length+". Можно добавлять дальше или сохранить все сразу. Соседние картинки на сайте образуют карусель.");
-  }
- }catch(e){for(const u of batch)URL.revokeObjectURL(u.url);status(e.message,true)}
+   uploads.push(...batch);
+   const lines=batch.map(x=>x.line);batch.length=0;
+   insert("\n\n"+lines.join("\n\n")+"\n\n",pos,pos);
+   const added=lines.length;
+   imageStatus("Добавлено "+added+" из "+files.length+". Новых картинок: "+activeUploads().length+"/8. "+(errors.length?"Не добавлены: "+errors.join("; "):"Подпись можно вписать между ![ и ]."),errors.length>0);
+  }else imageStatus("Ни одна картинка не добавлена. "+errors.join("; "),true);
+ }catch(e){for(const u of batch)URL.revokeObjectURL(u.url);imageStatus(e.message,true)}
  finally{busy=false;controls()}
 });
 for(const b of document.querySelectorAll("[data-wrap]"))b.addEventListener("click",()=>{const t=$("body"),a=t.selectionStart,z=t.selectionEnd,m=b.dataset.wrap;if(a===z)return;const s=t.value.slice(a,z);insert(s.startsWith(m)&&s.endsWith(m)?s.slice(m.length,-m.length):m+s+m,a,z)});
@@ -269,7 +278,7 @@ $("search").addEventListener("input",findRows);
 $("save").addEventListener("click",async()=>{
  if(!state||busy||state.pending||!dirty)return;
  const referenced=activeUploads();
- if(referenced.length>8||imageLines(left.value).length>24){status("До 8 новых изображений за сохранение, до 24 в статье. Удали лишние строки.",true);return}
+ if(referenced.length>8||imageLines(left.value).length>24){imageStatus("До 8 новых изображений за сохранение, до 24 в статье. Удали лишние строки.",true);return}
  if(!confirm(state.target==="inbox"?"Сохранить изменения в редакционной очереди?":"Сохранить изменения на сайте и в источнике для Дзена?"))return;
  busy=true;controls();status("Отправляю исправление на проверку…");
  try{
