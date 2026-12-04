@@ -11387,5 +11387,34 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish",
+    "summary": "Диди Дас собрал с помощью трёх нейросетей шахматный движок Chatarunga. В тесте против Stockfish 18 релизная версия выиграла семь партий из 60.",
+    "published": "2026-12-04",
+    "source_url": "https://github.com/deedy/chess-chatarunga/releases/tag/v2.0.0",
+    "cover": "assets/editorial/chatarunga-ai-chess-engine-20261127.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "♟️ Самодельный шахматный движок семь раз поставил МАТ Stockfish",
+    "vk_summary": "Диди Дас собрал Chatarunga с помощью ИИ и выставил её против Stockfish 18. В одной из партий пешка новичка стала ферзём на 50-м ходу и тут же поставила мат. На ход обоим давали по 150 мс, но Chatarunga считала в четыре потока, а Stockfish в один.",
+    "published_at_utc": "2026-12-04T05:15:50Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-27",
+    "id": "chatarunga-ai-chess-engine-20261127",
+    "url": "articles/chatarunga-ai-chess-engine-20261127/",
+    "topics": [
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "google",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "gemini",
+      "gpt-6"
+    ]
   }
 ]
