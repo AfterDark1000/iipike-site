@@ -2,21 +2,20 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 5 · **Готовы:** 5 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 12 · **Заблокированы:** 0 · **Опубликованы через site-first:** 351
+**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 12 · **Заблокированы:** 0 · **Опубликованы через site-first:** 352
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **04.12.2026 17:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **04.12.2026 18:31 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatarunga-ai-chess-engine-20261127.json) | 🟢 Готова к выпуску | **Не ранее 04.12.2026 18:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/chatarunga-ai-chess-engine-20261127.webp) |
-| **2** | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | 🟢 Готова к выпуску | **Не ранее 04.12.2026 19:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-employee-ai-token-spend-20261119.webp) |
-| **3** | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | 🟢 Готова к выпуску | **Не ранее 04.12.2026 20:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cerence-elevenlabs-voice-patent-lawsuit-20261119.webp) |
-| **4** | [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | 🟢 Готова к выпуску | **Не ранее 04.12.2026 21:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-data-centers-net-zero-20261119.webp) |
-| **5** | [Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mistral-crashtral-car-crash-prediction-20261203.json) | 🟢 Готова к выпуску | **Не ранее 04.12.2026 22:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mistral-crashtral-car-crash-prediction-20261203.webp) |
+| **1** | [Microsoft начала показывать сотрудникам, сколько они тратят на ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-employee-ai-token-spend-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 19:37 (Усть-Катав)**; пауза до 04.12.2026 19:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-employee-ai-token-spend-20261119.webp) |
+| **2** | [Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cerence-elevenlabs-voice-patent-lawsuit-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 20:37 (Усть-Катав)**; пауза до 04.12.2026 19:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cerence-elevenlabs-voice-patent-lawsuit-20261119.webp) |
+| **3** | [У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-data-centers-net-zero-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 21:37 (Усть-Катав)**; пауза до 04.12.2026 19:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-data-centers-net-zero-20261119.webp) |
+| **4** | [Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mistral-crashtral-car-crash-prediction-20261203.json) | ⏳ Ждёт часовой интервал | **Не ранее 04.12.2026 22:37 (Усть-Катав)**; пауза до 04.12.2026 19:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mistral-crashtral-car-crash-prediction-20261203.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -41,6 +40,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish](https://iipike.ru/articles/chatarunga-ai-chess-engine-20261127/) | 04.12.2026 18:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/chatarunga-ai-chess-engine-20261127.webp) |
 | [Мужчина поручил нейросети анализировать свои свидания и остался без Tinder](https://iipike.ru/articles/claude-secret-dating-recordings-hinge-20261129/) | 04.12.2026 17:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-secret-dating-recordings-hinge-20261129.webp) |
 | [Канада готовится отключать государственные сайты после хакерских атак с применением ИИ](https://iipike.ru/articles/canada-government-ai-cyberattack-20261130/) | 04.12.2026 16:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/canada-government-ai-cyberattack-20261130.webp) |
 | [Немое кино зазвучит. В CapCut пришла нейросеть для озвучки целых сцен](https://iipike.ru/articles/bytedance-seed-audio-1-5-capcut-20261130/) | 04.12.2026 14:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/bytedance-seed-audio-1-5-capcut-20261130.webp) |
