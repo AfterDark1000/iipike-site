@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_editable_graphics_20261204",
+    "title": "ИИ для редактируемой графики",
+    "state": "collecting",
+    "primary_sequence": 808,
+    "members": [
+      {
+        "sequence": 808,
+        "pool_id": "n-7092f5ca514269dc"
+      },
+      {
+        "sequence": 850,
+        "pool_id": "n-5380ede6c85e4e35"
+      }
+    ],
+    "note": "№808 — Baidu: превращение изображения в редактируемую векторную графику; №850 — Ming-Image-0.2-Design-Layer, разложение изображения на прозрачные слои; карточка модели с оригинальными примерами https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer . Проверить дату, лицензию, демонстрации, условия доступа; не смешивать с прежним Ming-Image-0.2-Design (№638). Общий вопрос — как редактировать результат генерации, а не просто получить картинку. Открытие только после отдельного одобрения."
+  }
+}
