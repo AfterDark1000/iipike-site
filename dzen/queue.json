@@ -2,60 +2,60 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/aw10I3yfRhM6FMuO",
-      "title": "Нейросеть для доклада: как собрать выступление из заметок и не выдумать факты",
-      "published_at": "2026-12-03T03:02:04.000Z",
+      "url": "https://dzen.ru/a/aw1pdqAU6k4EXT7D",
+      "title": "ChatGPT в России: как проверить официальный доступ и не попасть на посредника",
+      "published_at": "2026-12-04T03:01:38.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-03T03:30:08.781Z",
+      "first_seen_at": "2026-12-04T05:00:17.542Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/aw6DI95TJGTNIPPk",
-      "title": "Ужин без духовки: ChatGPT придумал меню, когда вся техника занята",
-      "published_at": "2026-12-02T12:01:54.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-12-03T03:30:08.781Z",
+      "url": "https://dzen.ru/a/axF_6kdr1WIvgkaw",
+      "title": "Как попасть в рекомендации Телеграм: 15 способов бесплатного продвижения и TEO-контент",
+      "published_at": "2026-12-03T15:01:14.000Z",
+      "source_name": "Наташа Нагорнова",
+      "first_seen_at": "2026-12-04T05:00:18.586Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/aw6u4gJ8-RbBueJG",
-      "title": "Как нейросеть собирает ответ по кусочкам: объясняю так, чтобы поняла моя бабушка",
-      "published_at": "2026-12-02T05:01:36.000Z",
+      "url": "https://dzen.ru/a/aw_6yk7jxTQyWrd4",
+      "title": "Откуда ChatGPT берёт сведения, когда ищет в интернете",
+      "published_at": "2026-12-03T12:02:48.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-03T03:30:08.781Z",
+      "first_seen_at": "2026-12-04T05:00:17.542Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-03T03:30:07.812Z",
+      "attempted_at": "2026-12-04T05:00:16.256Z",
       "failures": 0,
-      "next_at": "2026-12-03T04:30:07.812Z"
+      "next_at": "2026-12-04T06:00:16.256Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-03T03:30:08.781Z",
+      "attempted_at": "2026-12-04T05:00:17.543Z",
       "failures": 0,
-      "next_at": "2026-12-03T04:30:08.781Z"
+      "next_at": "2026-12-04T06:00:17.543Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-03T03:30:09.126Z",
+      "attempted_at": "2026-12-04T05:00:17.886Z",
       "failures": 0,
-      "next_at": "2026-12-03T04:30:09.126Z"
+      "next_at": "2026-12-04T06:00:17.886Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-03T03:30:09.434Z",
+      "attempted_at": "2026-12-04T05:00:18.223Z",
       "failures": 0,
-      "next_at": "2026-12-03T04:30:09.434Z"
+      "next_at": "2026-12-04T06:00:18.223Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-03T03:30:09.756Z",
+      "attempted_at": "2026-12-04T05:00:18.586Z",
       "failures": 0,
-      "next_at": "2026-12-03T04:30:09.756Z"
+      "next_at": "2026-12-04T06:00:18.586Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 47028094838,
+    "id": 47270592053,
     "requests": 5,
     "processed": 5,
     "errors": 0,
