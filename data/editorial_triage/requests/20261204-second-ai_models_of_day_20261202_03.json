@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_of_day_20261202_03",
+    "title": "Нейросети дня, 1–3 декабря 2026",
+    "state": "collecting",
+    "primary_sequence": 888,
+    "members": [
+      {
+        "sequence": 828,
+        "pool_id": "n-a514b6fef0541cf3"
+      },
+      {
+        "sequence": 832,
+        "pool_id": "n-7d0a76653e67959a"
+      },
+      {
+        "sequence": 882,
+        "pool_id": "n-286eb0723ee72120"
+      },
+      {
+        "sequence": 888,
+        "pool_id": "n-044b1332586cd0c6"
+      },
+      {
+        "sequence": 903,
+        "pool_id": "n-16ba656a926ebc6f"
+      }
+    ],
+    "note": "Оперативная серия релизов. №828 https://allenai.org/blog/molmoweb2, №832 https://fish.audio/blog/fish-audio-s3-pro/, №882 https://www.stepfun.com/step-5/ (сравнение с Preview, уточнить дату), №888 https://subq.ai/introducing-subq-savant (уточнить цену, доступность и контекст). №830 и 852 кандидаты после проверки. Общий период 2–3 декабря; название выпуска с датой, индивидуальный заголовок. Открывать ближайший подходящий выпуск только после проверки и отдельного согласия главреда, не ждать квоты. №903 — MedGemma 2, официальный анонс от 03.12: https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ (оригинальные схемы, права отдельно); модели для разработки медицинских приложений, не подтверждение клинической готовности. Уточнение дат: Step 5 вышла 01.12, поэтому период 1–3 декабря; официальный сайт индексируется, прямое текстовое открытие не удалось, датировка по нескольким публикациям 01.12; веса обещаны, не опубликованы. SubQ Savant: $0,10/млн входных, $0,50/млн выходных; 4 млн входных = $0,40 без ответа; графики в анонсе. №828 демо https://molmoweb.allen.ai/ ; №832 API и аудиопримеры в анонсе. №852 подтверждён Проверятором, добавление и открытие выпуска ждут отдельного одобрения; №830 пока не включать без подтверждения доступности."
+  }
+}
