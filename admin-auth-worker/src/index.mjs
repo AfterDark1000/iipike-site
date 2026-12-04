@@ -471,16 +471,17 @@ async function recordCoverReview(env, data, login) {
 
 // The image intake only accepts manually selected, version-locked WebP candidates.
 // It cannot approve a cover or publish a story.
-function webpDimensions(data) {
-  if (data.length<1024 || data.length>800_000) throw Error("image_size_invalid");
+function webpDimensions(data, {cover=true}={}) {
+  if (data.length<(cover?1024:26) || data.length>800_000) throw Error("image_size_invalid");
   const four=(offset)=>String.fromCharCode(...data.slice(offset,offset+4));
   if (four(0)!=="RIFF" || four(8)!=="WEBP") throw Error("not_webp");
   const v=new DataView(data.buffer,data.byteOffset,data.byteLength);
   if (v.getUint32(4,true)+8!==data.length) throw Error("webp_riff_size_invalid");
   const tag=four(12),chunkSize=v.getUint32(16,true);
-  if (20+chunkSize>data.length || chunkSize<10) throw Error("webp_chunk_invalid");
+  if (20+chunkSize>data.length || chunkSize<(!cover&&tag==="VP8L"?5:10)) throw Error("webp_chunk_invalid");
   let width,height;
   if(tag==="VP8X") {
+    if(!cover&&(data[20]&2))throw Error("animated_webp_invalid");
     width=1+data[24]+(data[25]<<8)+(data[26]<<16);
     height=1+data[27]+(data[28]<<8)+(data[29]<<16);
   } else if(tag==="VP8L") {
@@ -492,7 +493,7 @@ function webpDimensions(data) {
     width=v.getUint16(26,true)&0x3fff;
     height=v.getUint16(28,true)&0x3fff;
   } else throw Error("webp_chunk_type_invalid");
-  if(width<640 || height<360 || width>4096 || height>2304 || Math.abs(width/height-16/9)>0.02)
+  if(cover&&(width<640 || height<360 || width>4096 || height>2304 || Math.abs(width/height-16/9)>0.02))
     throw Error("webp_dimensions_invalid");
   return {width,height};
 }
@@ -889,7 +890,8 @@ async function articleEditAction(env,body,headers){
       for(const file of files){
         const name=file.name,raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
         if(raw.length>450000||raw.length<1)return fail(400,"invalid_article_illustration",headers);
-        let dim;try{dim=webpDimensions(raw)}catch{return fail(400,"invalid_article_illustration",headers)}
+        // Inline illustrations use their own dimensions and size limits below, not the cover aspect ratio.
+        let dim;try{dim=webpDimensions(raw,{cover:false})}catch{return fail(400,"invalid_article_illustration",headers)}
         if(dim.width<700||dim.height<(target==="inbox"?320:100)||(target==="inbox"&&raw.length<5000)||Math.max(dim.width,dim.height)>2000||dim.width*dim.height>4000000)
           return fail(400,"invalid_article_illustration",headers);
         const source="illustrations/"+body.article_id+"/"+name;

@@ -65,6 +65,19 @@ test("article illustration payload accepts only the bounded owner WebP shape",()
  }
 });
 
+// Genuine Pillow-encoded 800×600 lossless WebP, deliberately below 1 KB.
+const squareish=Buffer.from("UklGRjgAAABXRUJQVlA4TCsAAAAvH8OVAAdQ+JoXv/8BAUnS//9kRP8z/vOf//znP//5z3/+85///Oc//2cTAA==","base64");
+test("inline WebP decoding accepts non-cover aspect and small valid lossless images",()=>{
+ assert.deepEqual(__test.webpDimensions(squareish,{cover:false}),{width:800,height:600});
+ assert.throws(()=>__test.webpDimensions(squareish),/image_size_invalid/);
+ const invalid=Buffer.from(squareish);invalid[4]=0;
+ assert.throws(()=>__test.webpDimensions(invalid,{cover:false}),/webp_riff_size_invalid/);
+ const extended=Buffer.alloc(1024);extended.write("RIFF");extended.writeUInt32LE(1016,4);extended.write("WEBPVP8X",8);extended.writeUInt32LE(10,16);extended.writeUIntLE(799,24,3);extended.writeUIntLE(599,27,3);
+ assert.deepEqual(__test.webpDimensions(extended,{cover:false}),{width:800,height:600});
+ assert.throws(()=>__test.webpDimensions(extended),/webp_dimensions_invalid/);
+ extended[20]=2;assert.throws(()=>__test.webpDimensions(extended,{cover:false}),/animated_webp_invalid/);
+});
+
 test("owner image and edit request commit atomically without overwriting published assets",async()=>{
  const saved=globalThis.fetch,writes=[];
  const name="owner-"+"d".repeat(32)+".webp";
@@ -74,6 +87,7 @@ test("owner image and edit request commit atomically without overwriting publish
  const upload="data/article_edits/uploads/one/"+name,asset="assets/editorial/inline/one/"+name;
  const doc={slug:"one",status:"approved",title:"Статья",cover:"assets/editorial/one.webp",article_markdown:"Текст"};
  const second="owner-"+"e".repeat(32)+".webp";
+ const secondHash=createHash("sha1").update("blob "+squareish.length+"\0").update(squareish).digest("hex");
  let existing=false,conflict=false,batchMode=false;
  globalThis.fetch=async(url,opts={})=>{
    const u=String(url);
@@ -89,14 +103,14 @@ test("owner image and edit request commit atomically without overwriting publish
    if(p==="/contents/"+asset+"?ref="+head)return Response.json({}, {status:existing?200:404});
    if(p==="/git/commits/"+head)return Response.json({tree:{sha:"e".repeat(40)}});
    const payload=JSON.parse(opts.body);writes.push(p);
-   if(p==="/git/blobs"){assert.deepEqual(Buffer.from(payload.content,"base64"),image);return Response.json({sha:hash},{status:201})}
+   if(p==="/git/blobs"){const bytes=Buffer.from(payload.content,"base64");if(batchMode&&bytes.equals(squareish))return Response.json({sha:secondHash},{status:201});assert.deepEqual(bytes,image);return Response.json({sha:hash},{status:201})}
    if(p==="/git/trees"){
      assert.equal(payload.base_tree,"e".repeat(40));
      assert.deepEqual(payload.tree[0],{path:upload,mode:"100644",type:"blob",sha:hash});
-     if(batchMode)assert.deepEqual(payload.tree[1],{path:"data/article_edits/uploads/one/"+second,mode:"100644",type:"blob",sha:hash});
+     if(batchMode)assert.deepEqual(payload.tree[1],{path:"data/article_edits/uploads/one/"+second,mode:"100644",type:"blob",sha:secondHash});
      const record=payload.tree[batchMode?2:1];assert.equal(record.path,"data/article_edits/requests/one.json");
      const req=JSON.parse(record.content);
-     assert.equal(req.base_sha,sha);if(batchMode)assert.deepEqual(req.illustrations,[{name,sha:hash},{name:second,sha:hash}]);else assert.deepEqual(req.illustration,{name,sha:hash});assert.ok(req.article_markdown.includes(name));
+     assert.equal(req.base_sha,sha);if(batchMode)assert.deepEqual(req.illustrations,[{name,sha:hash},{name:second,sha:secondHash}]);else assert.deepEqual(req.illustration,{name,sha:hash});assert.ok(req.article_markdown.includes(name));
      return Response.json({sha:"f".repeat(40)},{status:201});
    }
    if(p==="/git/commits"){assert.deepEqual(payload.parents,[head]);return Response.json({sha:next},{status:201})}
@@ -117,7 +131,7 @@ test("owner image and edit request commit atomically without overwriting publish
    assert.deepEqual(writes,["/git/blobs","/git/trees","/git/commits","/git/refs/heads/main"]);
    batchMode=true;writes.length=0;
    const {illustration,...plain}=d;
-   const batch={...plain,article_markdown:d.article_markdown+"\n\n![Вторая](illustrations/one/"+second+")",illustrations:[illustration,{...illustration,name:second}]};
+   const batch={...plain,article_markdown:d.article_markdown+"\n\n![Вторая](illustrations/one/"+second+")",illustrations:[illustration,{name:second,base64:squareish.toString("base64")}]};
    assert.equal((await send({...batch,article_markdown:d.article_markdown})).status,400);
    assert.equal(writes.length,0);
    const savedBatch=await send(batch);assert.equal(savedBatch.status,202,await savedBatch.clone().text());
