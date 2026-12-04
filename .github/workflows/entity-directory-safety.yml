@@ -138,6 +138,24 @@ jobs:
           if {'scripts/site_news_pool.py', 'scripts/editorial_routing.py',
               'scripts/triage_apply_requests.py'} <= set(changed) <= editorial_priority_scope:
               exact.update(editorial_priority_scope)
+          # Reviewed exact manual-claim reconciliation: only this bounded set,
+          # no production pool, article, release, or RSS modifications.
+          manual_repair_scope = {
+              '.github/workflows/entity-directory-safety.yml',
+              'scripts/manual_claim.py',
+              'tests/test_manual_claim.py',
+              'docs/SITE_NEWS_POOL.md',
+              'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md',
+              'data/editorial_claims/requests/manual-reconcile-20261204-425.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-427.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-439.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-676.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-765.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-767.json',
+              'data/editorial_claims/requests/manual-reconcile-20261204-819.json',
+          }
+          if {'scripts/manual_claim.py', 'tests/test_manual_claim.py'} <= set(changed) <= manual_repair_scope:
+              exact.update(manual_repair_scope)
           # New approved rubric keys need matching editor validation, regression
           # tests and an editorial evidence policy; still run every read-only
           # site/publisher test above before allowing this *exact* file set.
