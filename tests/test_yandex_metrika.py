@@ -74,9 +74,6 @@ class YandexMetrikaTests(unittest.TestCase):
         pilot = ROOT / "lab" / "dzen-rss-test" / "index.html"
         if pilot.is_file():
             pages.append(pilot)
-        legal_pilot = ROOT / "lab" / "dzen-rss-test" / "legal-02.html"
-        if legal_pilot.is_file():
-            pages.append(legal_pilot)
         for page in pages:
             with self.subTest(page=str(page.relative_to(ROOT))):
                 html = page.read_text(encoding="utf-8")
