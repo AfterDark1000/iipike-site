@@ -65,6 +65,29 @@ class DzenRssTests(unittest.TestCase):
         root = ET.fromstring(xml)
         return root.findall("./channel/item")
 
+    def test_chatgpt_utm_guard_applies_to_dzen_body_and_table_links(self):
+        from scripts.site_rich_text import markdown_to_blocks
+        from scripts.dzen_table_images import table_links
+        self.source["article_markdown"] = SOURCE.replace(
+            "https://openai.com/index/introducing-gpt-6-cyber/",
+            "https://openai.com/index/introducing-gpt-6-cyber/?utm_source=chatgpt.com&id=1#top")
+        self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
+        self.approved_path.write_text(json.dumps(self.source, ensure_ascii=False), encoding="utf-8")
+        original = self.approved_path.read_bytes()
+        item = self.items(render(self.root, [self.row]))[0]
+        body = item.findtext("{" + CONTENT_NS + "}encoded")
+        self.assertIn('href="https://openai.com/index/introducing-gpt-6-cyber/?id=1#top"', body)
+        self.assertNotIn("utm_source=chatgpt.com", body)
+        self.assertEqual(self.approved_path.read_bytes(), original)
+        block = {"headers": ["Модель"], "rows": [
+            ["[Демо](https://example.org/demo?utm_source=chatgpt.com&id=3)"],
+            ["[ХПИИ](https://iipike.ru/?utm_source=dzen&utm_medium=social)"],
+        ]}
+        self.assertEqual(table_links(block), [
+            "https://example.org/demo?id=3",
+            "https://iipike.ru/?utm_source=dzen&utm_medium=social",
+        ])
+
     def test_full_original_dzen_body_cover_guid_and_date(self):
         original = self.approved_path.read_bytes()
         output = render(self.root, [self.row])

@@ -57,6 +57,21 @@ class PublisherTests(unittest.TestCase):
         p = self.root / "content" / "approved" / "sample-verified-news.json"
         p.write_text(json.dumps(self.article, ensure_ascii=False), encoding="utf-8")
 
+    def test_chatgpt_utm_is_removed_from_rendered_source_aside(self):
+        self.article["source_url"] = "https://example.org/source?utm_source=chatgpt.com&id=1"
+        self.article["paragraphs"].extend([
+            {"type": "p", "text": "Источники:"},
+            {"type": "ul", "items": [
+                "[Оригинал](https://example.org/source?id=1)",
+                "[Другой](https://example.org/extra?utm_source=chatgpt.com#top)",
+            ]},
+        ])
+        page = PUBLISHER.render_article(self.article)
+        self.assertIn('href="https://example.org/source?id=1"', page)
+        self.assertIn('href="https://example.org/extra#top"', page)
+        self.assertEqual(page.count('href="https://example.org/source?id=1"'), 1)
+        self.assertIn("utm_source=chatgpt.com", self.article["source_url"])
+
     def test_vk_copy_is_separate_from_site_and_dzen(self):
         self.article["vk_title"] = "🧬 ИИ нашёл СЛЕД В ДНК"
         self.article["vk_summary"] = "Краткая версия именно для сообщества ВК."

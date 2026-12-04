@@ -16,6 +16,14 @@ class BriefFeedTests(unittest.TestCase):
     def candidates(self):
         return json.loads((ROOT/"data/briefs/candidates.json").read_text(encoding="utf-8"))["items"]
 
+    def test_chatgpt_utm_guard_for_brief_source_links(self):
+        row = self.publish_row(self.candidates()[0])
+        row["source_url"] = "https://example.org/demo?utm_source=chatgpt.com&id=3"
+        for page in (b.card(row), b.render_page(row)):
+            self.assertIn('href="https://example.org/demo?id=3"', page)
+            self.assertNotIn("utm_source=chatgpt.com", page)
+        self.assertIn("utm_source=chatgpt.com", row["source_url"])
+
     def test_first_pilot_is_unpublished_until_exact_human_approval(self):
         candidates=self.candidates()
         # The original pilot has grown; regression tests must accept future briefs.

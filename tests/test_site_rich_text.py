@@ -1,7 +1,7 @@
 """Rich editor text is preserved but arbitrary HTML/unsafe links are never rendered."""
 import unittest
 
-from scripts.site_rich_text import inline_html, validate_blocks, render_blocks, markdown_to_blocks
+from scripts.site_rich_text import inline_html, validate_blocks, render_blocks, markdown_to_blocks, strip_chatgpt_utm
 
 SAMPLE = [
     {"type": "lead", "text": "ИИ проверил **факты**, но *выводы* редакции остаются."},
@@ -42,6 +42,37 @@ class SiteRichTextTests(unittest.TestCase):
         self.assertIn("<cite>Представитель компании</cite>", result)
         self.assertLess(result.index("<ul "), result.index("<ol "))
         self.assertLess(result.index("<ol "), result.index("<blockquote "))
+
+    def test_chatgpt_utm_guard_preserves_functional_and_first_party_urls(self):
+        cases = [
+            ("https://example.org/a?utm_source=chatgpt.com", "https://example.org/a"),
+            ("https://example.org/a?x=a%20b&utm_source=chatgpt.com&x=%2F&flag#top",
+             "https://example.org/a?x=a%20b&x=%2F&flag#top"),
+            ("https://example.org/a?utm_source=chatgpt.com&utm_source=chatgpt.com#top",
+             "https://example.org/a#top"),
+            ("https://example.org/a?%75tm_source=CHATGPT.COM&sig=%2b+%2F",
+             "https://example.org/a?sig=%2b+%2F"),
+        ]
+        for source in (
+            "https://iipike.ru/?utm_source=chatgpt.com",
+            "https://www.iipike.ru/?utm_source=chatgpt.com",
+            "https://iipike.ru/?utm_source=dzen&utm_medium=social&utm_campaign=hpii_profile",
+            "https://iipike.ru/?utm_source=threads&utm_medium=social&utm_campaign=hpii_profile",
+            "https://iipike.ru/?utm_source=x&utm_medium=social&utm_campaign=hpii_profile",
+            "https://example.org/?utm_source=other&utm_medium=social",
+            "https://example.org/?next=utm_source%3Dchatgpt.com#utm_source=chatgpt.com",
+            "https://example.org/?utm_source=chatgpt.com.evil",
+            "https://[invalid",
+        ):
+            cases.append((source, source))
+        for source, expected in cases:
+            with self.subTest(source=source):
+                self.assertEqual(strip_chatgpt_utm(source), expected)
+                self.assertEqual(strip_chatgpt_utm(expected), expected)
+        self.assertIn('href="https://example.org/?id=1#part"',
+                      inline_html("**[Источник](https://example.org/?utm_source=chatgpt.com&id=1#part)**"))
+        self.assertIn('href="https://iipike.ru/?utm_source=dzen&amp;utm_medium=social"',
+                      inline_html("[ХПИИ](https://iipike.ru/?utm_source=dzen&utm_medium=social)"))
 
     def test_links_inside_emphasis_and_emphasis_inside_links(self):
         cases = [
