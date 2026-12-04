@@ -3830,7 +3830,7 @@
       "enrolled_at": "2026-12-03T19:11:27+00:00",
       "reason": "По утверждённому разбору требуются уточнения ключевых фактов или доступности.",
       "task": "Найти сообщение разработчиков фотонного сопроцессора, дату, методику измерения 100 квадриллионов операций и применимость к ИИ.",
-      "revision": 6,
+      "revision": 7,
       "reservation": null,
       "history": [
         {
@@ -3929,6 +3929,31 @@
           "approved_at": "2026-12-04T06:39:14+00:00",
           "revision": 4,
           "request": "data/editorial_triage/requests/20261204-verification-sort-46-approved.json"
+        },
+        {
+          "decision": "reject",
+          "reason": "Утверждено главредом 04.12.2026. Показатель 10^17 операций/с известен с ноября 2025; дата интеграции и методика не установлены. Самостоятельный свежий инфоповод не подтверждён; отклонить новость, не отрицая существования разработки.",
+          "sources": [
+            {
+              "url": "https://tass.ru/interviews/28374137",
+              "finding": "Полное интервью 2 декабря 2026: степени сохранены, интеграция и аналоговое перемножение матриц, планы."
+            },
+            {
+              "url": "https://xn--80akfo2a.xn--p1ai/2025/11/06/32118/",
+              "finding": "Датированное сообщение от 6 ноября 2025 с заявлением Бисикало о создании 10^17 оп/с в 2025."
+            },
+            {
+              "url": "https://www.ras.ru/news/shownews.aspx?id=aed500b3-9012-4e54-a5c0-daafb7a67d15",
+              "finding": "Официальный отчет РАН о январской стратсессии: демонстрационный образец 10^17 оп/с."
+            },
+            {
+              "url": "https://new.ras.ru/press-center/v-rosatome-podveli-itogi-pyatiletiya-raboty-natsionalnogo-tsentra-fiziki-i-matematiki/",
+              "finding": "Дата 23 января 2026 и показатель в индексированной копии."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 7,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
         }
       ]
     },
@@ -5323,7 +5348,7 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти первоисточник СПбПУ/научную работу, дату, данные, условия тестов и степень готовности для спутников.",
-      "revision": 6,
+      "revision": 7,
       "reservation": null,
       "history": [
         {
@@ -5422,6 +5447,31 @@
           "approved_at": "2026-12-04T06:39:14+00:00",
           "revision": 4,
           "request": "data/editorial_triage/requests/20261204-verification-sort-46-approved.json"
+        },
+        {
+          "decision": "reject",
+          "reason": "Утверждено главредом 04.12.2026. Диссертация защищена 18 мая 2026, работы 2022–2026; новый декабрьский результат и бортовые испытания не подтверждены. Отклонить как самостоятельную свежую новость.",
+          "sources": [
+            {
+              "url": "https://www.spbstu.ru/science/the-department-of-doctoral-studies/defences-calendar/the-degree-of-candidate-of-sciences/gu_linyun_/",
+              "finding": "Официальная карточка диссертации, дата размещения и состоявшаяся защита, руководитель."
+            },
+            {
+              "url": "https://www.spbstu.ru/dsb/0a2b-abstract.pdf",
+              "finding": "Первичный автореферат, с.20–23: предложенная платформа, сравнения архитектур и публикации. Текст доступен, скриншоты не загрузились."
+            },
+            {
+              "url": "https://www.mdpi.com/2072-4292/15/2/370",
+              "finding": "Совместная статья CDFD 2023, наборы DIOR/DOTA, аппаратная среда RTX TITAN, метод."
+            },
+            {
+              "url": "https://www.mdpi.com/3042-7576/1/1/5",
+              "finding": "Совместная статья FFPF 2026, 73,8% mAP на DIOR."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 7,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
         }
       ]
     },
@@ -5800,7 +5850,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Не установлены научное основание BrainLLM и возможности декодирования ЭЭГ.",
       "task": "Найти первичную работу/документацию, проверить участников, методику, метрики, условия и границы декодирования ЭЭГ.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -5829,7 +5879,29 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом 04.12.2026. Утверждено объединение с №962 в готовую подборку о декодировании мозговой активности, ведущая №919, бомбический приоритет. Промежуточный hold до атомарной записи группы. 36% на одной записи, 81% на объединении 31 зрителя; не чтение произвольных мыслей.",
+          "sources": [
+            {
+              "url": "https://mind.sabi.com/about",
+              "finding": "Первичный исследовательский отчёт, подробная индексированная копия с методикой и метриками."
+            },
+            {
+              "url": "https://mind.sabi.com",
+              "finding": "Демо указано разработчиком, не тестировалось."
+            },
+            {
+              "url": "https://www.digitaltrends.com/cool-tech/neurotechnology-startup-sabi-launches-brainllm-an-ai-model-that-turns-brain-signals-into-information-for-ai-systems/",
+              "finding": "Датированное сообщение 3 декабря."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-e72db23bafd105bf": {
       "pool_id": "n-e72db23bafd105bf",
@@ -5838,7 +5910,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Не установлен оригинальный документ требования Icecat к OpenAI на 155 млн евро.",
       "task": "Найти заявление компании либо судебные документы; проверить дату, сумму, основание и стадию претензии.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -5863,7 +5935,25 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "hot",
+          "reason": "Утверждено главредом 04.12.2026. Претензия Icecat на 155 млн евро подтверждается прямыми словами CEO в NOS. Сумма — требование истца, не присуждение; дата подачи и оригинальный иск не установлены. Атрибутировать утверждения компании.",
+          "sources": [
+            {
+              "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen",
+              "finding": "Репортаж с прямыми словами руководителя Icecat и суммой."
+            },
+            {
+              "url": "https://nltimes.nl/2026/12/02/amsterdam-based-icecat-sues-openai-155-million-euros-chatgpt-training-data",
+              "finding": "Датированный материал ANP, требования и данные по логам со слов компании."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-75c552d02e5c4915": {
       "pool_id": "n-75c552d02e5c4915",
@@ -5872,7 +5962,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Не подтверждена состоявшаяся демонстрация биологических вычислений.",
       "task": "Найти запись состоявшейся демонстрации блэкджека AWS re:Invent и установить роль живых клеток, дату и методику.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -5901,7 +5991,29 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "bomb",
+          "reason": "Утверждено главредом 04.12.2026. Демонстрация состоялась 2 декабря; около 150 тыс. кортикальных нейронов крысы участвовали в обработке сигналов. Окончательное решение принимала кремниевая система. Не утверждать самостоятельную игру клеток или доказанную экономию энергии.",
+          "sources": [
+            {
+              "url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai",
+              "finding": "Первичный анонс демонстрации и разделение коммерческой и биологической технологий."
+            },
+            {
+              "url": "https://biz.chosun.com/en/en-it/2026/12/03/FJBYUENQJNHYDLABKBLHW6TIGE/?outputType=amp",
+              "finding": "Репортаж с фотографиями, датой, количеством клеток и ролью кремниевого чипа."
+            },
+            {
+              "url": "https://www.theneuron.ai/news/amazon-says-its-new-ergo-coding-model-can-hit-2200-tokens-a-second/",
+              "finding": "Доступный текст репортажа The Neuron о демонстрации (URL имеет другое название)."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-9748d9aff846b5c2": {
       "pool_id": "n-9748d9aff846b5c2",
@@ -5910,7 +6022,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Не установлены эффективность и клиническая готовность системы ИмпланТайм.",
       "task": "Найти исследование и заявление разработчиков, проверить выборку, результаты, валидацию, реальное клиническое применение.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -5939,7 +6051,29 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом 04.12.2026. ИмпланТайм — прототип для выбора дня переноса эмбриона. Рост эффективности на 30% — цель, не доказанный клинический результат. Не обещать доступность пациентам.",
+          "sources": [
+            {
+              "url": "https://www.sechenov.ru/news/news/ii-sistema-dlya-kosmonavtov-otsenka-endometriya-pered-eko-i-prilozhenie-dlya-budushchikh-mam-chto-pr/",
+              "finding": "Первичный анонс 2 декабря и слова основателя."
+            },
+            {
+              "url": "https://sechenov.ru/news/news/v-sechenovskom-universitete-opredelili-finalistov-yubileynogo-sezona-akseleratora-sechenovtech/",
+              "finding": "Первичный более ранний список финалистов."
+            },
+            {
+              "url": "https://ntagil.poyasnim.ru/news/obschestvo/uchenye-predstavili-prototip-implantajm-dlja-otsenki-shansov-implantatsii-pri-eko/",
+              "finding": "Вторичный материал: план обучения и пилота."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-b7ba936e230ae799": {
       "pool_id": "n-b7ba936e230ae799",
@@ -5948,7 +6082,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Заявление автора эксперимента о повторных платежах, коммерческий интерес.",
       "task": "Найти полный оригинальный эксперимент Call4Agents, установить фреймворки, условия сбоя, отличить тестовые и реальные платежи, проверить воспроизводимость.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -5977,7 +6111,29 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом 04.12.2026. Шесть фреймворков, 140/140 тестов после принудительного сбоя повторили операцию; подставные модели, локальный файл вместо банка, без реальных денег. Автор продвигает собственную библиотеку; не универсальная уязвимость. Перелинковка с №71, №366 об агентных платежах.",
+          "sources": [
+            {
+              "url": "https://salahmakboul.github.io/call4agents/leaderboard/",
+              "finding": "Первичный отчёт, таблица версий, методика, оговорки и архив воспроизведения."
+            },
+            {
+              "url": "https://hnshowcase.com/post/50754521/we-crashed-agents-on-6-frameworks-after-an-approval-all-paid",
+              "finding": "Карточка Show HN от 4 декабря."
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=50754521",
+              "finding": "Прямое открытие недоступно."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-1cd6ae5215751532": {
       "pool_id": "n-1cd6ae5215751532",
@@ -5986,7 +6142,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Зацепка GLANCE; не установлены метрики и условия декодирования.",
       "task": "Проверить первичную работу https://arxiv.org/abs/2612.06225, тип электродов, выборку, метрики и сравнение со случайным угадыванием.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -6011,7 +6167,25 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом 04.12.2026. Утверждено объединение с №919, ведущая №919, бомбический приоритет. Промежуточный hold. GLANCE: 13 записей четырёх пациентов, инвазивные электроды, ранжирование 100 заранее известных предложений, Recall@10 15,13% против 10%; не свободный перевод мыслей.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.06225",
+              "finding": "Первичный текст, аннотация, таблицы и Appendix A."
+            },
+            {
+              "url": "https://arcxiv.org/abs/2612.06225",
+              "finding": "Индекс даты 3 декабря."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     },
     "n-06e561890a194c0d": {
       "pool_id": "n-06e561890a194c0d",
@@ -6020,7 +6194,7 @@
       "enrolled_at": "2026-12-04T15:59:16+00:00",
       "reason": "Не установлены первичная работа и сопоставимость результатов MCP.",
       "task": "Найти эксперимент обслуживания электросетей с MCP, проверить число и виды инструментов, условия сравнения, качество и скорость.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -6049,7 +6223,29 @@
           "request": "data/editorial_triage/requests/verifier-2-20261204-b06-results.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом 04.12.2026. SmartGridBench: одинаковые инструменты, разные способы вызова; direct 43,2%, MCP 36,8%, медиана задержки 8,51/12,22 с в отдельной когорте. Синтетический тест, не общий вывод о MCP.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.00963",
+              "finding": "Первичный препринт, дата и дизайн."
+            },
+            {
+              "url": "https://github.com/HPML6998-S26-Team13/hpml-assetopsbench-smart-grid-mcp",
+              "finding": "Первичный репозиторий, раздел Final Results Summary с точными числами и ограничениями."
+            },
+            {
+              "url": "https://ai.info/news/smartgridbench-mcp-latency-quality",
+              "finding": "Вторичный разбор разделения выборок."
+            }
+          ],
+          "approved_at": "2026-12-04T16:59:12+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json"
+        }
+      ]
     }
   }
 }

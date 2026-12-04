@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-04",
-  "source": "data/editorial_triage/requests/20261204-evening-amazon_formal_ai_verification_20261204.json",
+  "source": "data/editorial_triage/requests/20261204-evening-verification-9-approved.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -4536,10 +4536,10 @@
       "group_primary": 808
     },
     {
-      "sequence": 851,
       "pool_id": "n-f81f342be9331f42",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 851,
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 852,
@@ -4726,9 +4726,9 @@
       "group_primary": 757
     },
     {
-      "sequence": 880,
       "pool_id": "n-3d05784c62489976",
-      "decision": "manual",
+      "sequence": 880,
+      "decision": "reject_after_verification",
       "lane": "hold"
     },
     {
@@ -4978,10 +4978,10 @@
       "group_primary": 918
     },
     {
-      "sequence": 919,
       "pool_id": "n-059782901df1cf3f",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 919,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 920,
@@ -4990,10 +4990,10 @@
       "decision": "reject_after_verification"
     },
     {
-      "sequence": 921,
       "pool_id": "n-e72db23bafd105bf",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 921,
+      "decision": "hot",
+      "lane": "long"
     },
     {
       "sequence": 922,
@@ -5058,10 +5058,10 @@
       "decision": "bomb"
     },
     {
-      "sequence": 932,
       "pool_id": "n-75c552d02e5c4915",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 932,
+      "decision": "bomb",
+      "lane": "long"
     },
     {
       "sequence": 933,
@@ -5138,10 +5138,10 @@
       "decision": "hot"
     },
     {
-      "sequence": 945,
       "pool_id": "n-9748d9aff846b5c2",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 945,
+      "decision": "short",
+      "lane": "short"
     },
     {
       "sequence": 946,
@@ -5196,10 +5196,10 @@
       "group_primary": 808
     },
     {
-      "sequence": 953,
       "pool_id": "n-b7ba936e230ae799",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 953,
+      "decision": "full",
+      "lane": "long"
     },
     {
       "sequence": 954,
@@ -5250,10 +5250,10 @@
       "decision": "defer"
     },
     {
-      "sequence": 962,
       "pool_id": "n-1cd6ae5215751532",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 962,
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 963,
@@ -5314,10 +5314,10 @@
       "decision": "defer"
     },
     {
-      "sequence": 972,
       "pool_id": "n-06e561890a194c0d",
-      "lane": "hold",
-      "decision": "manual"
+      "sequence": 972,
+      "decision": "short",
+      "lane": "short"
     },
     {
       "sequence": 973,
