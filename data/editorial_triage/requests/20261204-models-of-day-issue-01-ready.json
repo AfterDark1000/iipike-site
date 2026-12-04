@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_of_day_20261202_03",
+    "title": "Нейросети дня, 1–3 декабря 2026",
+    "state": "ready_for_editor",
+    "primary_sequence": 888,
+    "members": [
+      {
+        "sequence": 828,
+        "pool_id": "n-a514b6fef0541cf3"
+      },
+      {
+        "sequence": 832,
+        "pool_id": "n-7d0a76653e67959a"
+      },
+      {
+        "sequence": 852,
+        "pool_id": "n-b65d355e0f5f7ba1"
+      },
+      {
+        "sequence": 882,
+        "pool_id": "n-286eb0723ee72120"
+      },
+      {
+        "sequence": 888,
+        "pool_id": "n-044b1332586cd0c6"
+      },
+      {
+        "sequence": 903,
+        "pool_id": "n-16ba656a926ebc6f"
+      }
+    ],
+    "note": "Релизы 1–3 декабря. №828 https://allenai.org/blog/molmoweb2 ; демо https://molmoweb.allen.ai/ . №832 https://fish.audio/blog/fish-audio-s3-pro/ — 68 языков, бесплатный вариант API, аудиопримеры. №852 https://allenai.org/blog/molmo3 ; демо https://narrative.allen.ai/molmo3 — 03.12, 4B/8B, пространственные навыки, открытые артефакты, оценки авторов; отдельный релиз от №828. №882 https://www.stepfun.com/step-5/ — 01.12 по датированным публикациям, официальный сайт индексируется, веса ещё не открыты; сравнение с Preview. №888 https://subq.ai/introducing-subq-savant — 4 млн контекста, $0,10/млн входных ($0,40 за 4 млн), $0,50/млн выходных отдельно; графики. №903 https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ — 03.12, разработка приложений, не клиническое одобрение; схемы. Права на иллюстрации проверить. №830 не включать."
+  }
+}
