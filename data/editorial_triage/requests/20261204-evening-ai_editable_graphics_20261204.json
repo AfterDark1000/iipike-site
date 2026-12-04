@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_editable_graphics_20261204",
+    "title": "ИИ для редактируемой графики",
+    "state": "ready_for_editor",
+    "primary_sequence": 808,
+    "members": [
+      {
+        "sequence": 808,
+        "pool_id": "n-7092f5ca514269dc"
+      },
+      {
+        "sequence": 850,
+        "pool_id": "n-5380ede6c85e4e35"
+      },
+      {
+        "sequence": 952,
+        "pool_id": "n-53b6a60178116eac"
+      }
+    ],
+    "note": "№808 Baidu: https://github.com/baidu/Unlimited-SVG — редактируемая векторная графика. №850 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer — прозрачные слои; отличать от №638. №952 SpeLL https://doi.org/10.1145/3830398.3830697 — редактируемые 3D-эффекты из библиотеки ресурсов, работа 01.11, сообщение университета 03.12; сверить. Общий сюжет: возможность дорабатывать сгенерированное по элементам. Проверить лицензии, доступность, демонстрации и даты. Брать оригинальные иллюстрации, проверить права. Открыто по утверждению главреда."
+  }
+}
