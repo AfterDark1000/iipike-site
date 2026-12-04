@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 366 · **В каталоге Дзена подтверждены:** 334 · **Не подтверждены, уже на сайте:** 15 · **Не подтверждены, ждут сайт:** 17
+**Всего одобренных:** 367 · **В каталоге Дзена подтверждены:** 334 · **Не подтверждены, уже на сайте:** 15 · **Не подтверждены, ждут сайт:** 18
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -47,12 +47,13 @@
 | 9 | [Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/anthropic-metr-report-uk-parliament-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 10 | [Бельгийцы создали чат-бота, который отвечает на вопросы, не расшифровывая их](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/belfort-bel-0-encrypted-ai-inference-20261130.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 11 | [Китай предложил учёным обучать нейросети прямо в космосе](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-chenguang-orbital-ai-platform-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 12 | [Мужчина поручил нейросети анализировать свои свидания и остался без Tinder](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-secret-dating-recordings-hinge-20261129.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 12 | [Мужчина поручил нейросети анализировать свои свидания и остался без Tinder](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-secret-dating-recordings-hinge-20261129.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-secret-dating-recordings-hinge-20261129.webp) |
 | 13 | [Пока вы спите, он учится. Американцы придумали компьютер с персональной нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/deepshard-truffle-home-ai-computer-20261130.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 14 | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 15 | [От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/gigachat-skif-accelerator-ai-scientist-20261201.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 16 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/gpt-62-astra-historical-drawings-1808-20261124.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 | 17 | [Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/nvidia-aerial-sense-cellular-drone-tracking-20261201.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 18 | [Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/telegram-dictator-mac-ai-agent-20261202.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
