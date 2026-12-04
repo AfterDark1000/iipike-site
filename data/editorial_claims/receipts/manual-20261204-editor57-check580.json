@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261204-editor57-check580.json",
+  "request_sha256": "e706347f2860de33d87880b5aa1ad36cd3b711f0d277db0d4f5e6188b401c3e4",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-fb8bde07edc4fdf0",
+  "pool_sequence": 580,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-04T06:32:06.392009+00:00",
+  "note": "Проверен первоисточник Марка Хамфриса от 24.11.2026 (Generative History), подтверждены 22 минуты для гипотезы и поиска дневника, последующая проверка человеком, 162 страницы, Fable 5.2 около 35 минут без дневника. Архив Cleveland State доступен; карточка Yale не открылась через веб-инструмент, официальная переатрибуция не установлена. Перелинковка GPT-6 Astra и физика сверена с editorial_full_catalog.json. Текст на утверждении."
+}
