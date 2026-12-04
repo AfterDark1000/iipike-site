@@ -97,17 +97,7 @@ def close_collection_members(root, current, primary, req, now):
     for item in result["items"]:
         if item["id"] not in selected:
             continue
-        # A queued item can still have an independently reserved verification card.
-    ledger_path = root / "data/editorial_verification.json"
-    if ledger_path.is_file():
-        cards = json.loads(ledger_path.read_text(encoding="utf-8"))["cards"]
-        for rid in [item["id"], *(req.get("included_pool_ids") or [])]:
-            if cards.get(rid, {}).get("reservation"):
-                raise ValueError("Reconciliation cannot steal a verification reservation")
-    if any(rid in editorial_routing.reserved_brief_ids(root)
-           for rid in (req.get("included_pool_ids") or [])):
-        raise ValueError("Reconciliation cannot steal a brief reservation")
-    if item["status"] == "approved" and item["article_id"] == req["article_id"]:
+        if item["status"] == "approved" and item["article_id"] == req["article_id"]:
             continue
         if item["status"] != "queued":
             raise ValueError("Collection secondary is reserved or already closed: " + str(item["sequence"]))
@@ -172,6 +162,16 @@ def reconcile_approved(root, current, routes, req, base, now):
     item = next((x for x in current["items"] if x["id"] == req["pool_id"]), None)
     if item is None or item["sequence"] != req["pool_sequence"]:
         raise ValueError("Reconciliation identity mismatch")
+    # A queued item can still have an independently reserved verification card.
+    ledger_path = root / "data/editorial_verification.json"
+    if ledger_path.is_file():
+        cards = json.loads(ledger_path.read_text(encoding="utf-8"))["cards"]
+        for rid in [item["id"], *(req.get("included_pool_ids") or [])]:
+            if cards.get(rid, {}).get("reservation"):
+                raise ValueError("Reconciliation cannot steal a verification reservation")
+    if any(rid in editorial_routing.reserved_brief_ids(root)
+           for rid in (req.get("included_pool_ids") or [])):
+        raise ValueError("Reconciliation cannot steal a brief reservation")
     if item["status"] == "approved" and item["article_id"] == req["article_id"]:
         # Replay is safe; a prior partial group closure must still be repaired
         # explicitly, never inferred from matching article title or URL.
