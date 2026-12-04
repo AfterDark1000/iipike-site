@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset
 from scripts.dzen_table_images import table_images, table_links
 from scripts.social_release_delay import rss_watermark, dzen_admitted_ids
+from scripts.site_legal_notes import dzen_body, TextRuns
 
 BASE = "https://iipike.ru"
 FILE = "dzen-rss.xml"
@@ -304,6 +305,12 @@ def render_bundle(root, records, *, staged=None, settings=None):
             categories = "<category>native-draft</category><category>format-article</category>"
         else:
             body = plain_html(blocks)
+        # Native-draft tables are JPEGs: include their visible cell text for
+        # note detection, but never rewrite or regenerate the image itself.
+        table_text = "\\n".join(text for block in blocks if block["type"] == "table"
+                               for cell in [*block["headers"], *(v for r in block["rows"] for v in r)]
+                               for _, text, _ in TextRuns(inline_html(cell)).runs)
+        body = dzen_body(body, row["title"], row["summary"] + "\\n" + table_text)
         full = ('<p><img src="' + escape(cover, quote=True)
                 + '" alt="' + escape(row["title"], quote=True)
                 + '"></p>\n' + body)

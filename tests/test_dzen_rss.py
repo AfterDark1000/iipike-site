@@ -88,6 +88,47 @@ class DzenRssTests(unittest.TestCase):
             "https://iipike.ru/?utm_source=dzen&utm_medium=social",
         ])
 
+    def test_legal_notes_in_rss_and_native_draft_preserve_approved_source(self):
+        from PIL import Image
+        from scripts.site_rich_text import markdown_to_blocks
+        from scripts.site_legal_notes import registry
+        self.source["article_markdown"] = ("**Meta** и **Instagram** проверяют функции. "
+            "Meta повторно. Moore Threads и MetaX. " * 8
+            + "\\n\\n## Facebook\\n\\nFacebook и Telegram. "
+            + "[ссылка](https://example.org/Instagram)")
+        self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
+        self.approved_path.write_text(json.dumps(self.source), encoding="utf-8")
+        original = self.approved_path.read_bytes()
+        note = next(note for group, note, _, _, _ in registry() if group == "meta")
+        for mode in ("standby", "draft"):
+            if mode == "draft":
+                Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
+                self.settings.update(mode="draft", cutover_at_utc=PUB)
+            item = self.items(render_bundle(self.root, [self.row], settings=self.settings)[0])[0]
+            body = item.findtext("{" + CONTENT_NS + "}encoded")
+            self.assertEqual(item.findtext("title"), self.row["title"])
+            self.assertEqual(body.count("*"), 4)
+            self.assertEqual(body.count(note), 1)
+            self.assertIn("<h2>Facebook</h2>", body)
+            self.assertIn("Facebook* и Telegram", body)
+            self.assertIn("Moore Threads и MetaX", body)
+            self.assertIn('href="https://example.org/Instagram"', body)
+            self.assertEqual(self.approved_path.read_bytes(), original)
+
+    def test_dzen_legal_notes_are_idempotent_and_table_only_is_note_only(self):
+        from scripts.site_legal_notes import dzen_body
+        body = "<p><b>Meta</b> и Instagram.</p><p>Meta повторно.</p>"
+        marked = dzen_body(body)
+        self.assertIn("<b>Meta</b>* и Instagram*", marked)
+        self.assertEqual(marked, dzen_body(marked))
+        self.assertEqual(dzen_body("<p>Moore Threads и MetaX.</p>"), "<p>Moore Threads и MetaX.</p>")
+        table = "<table><tr><td>Instagram</td></tr></table>"
+        marked = dzen_body(table)
+        self.assertTrue(marked.startswith(table + "\\n<p>* "))
+        self.assertNotIn("Instagram*</td>", marked)
+        self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", "Meta"))
+        self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", extra="Instagram"))
+
     def test_full_original_dzen_body_cover_guid_and_date(self):
         original = self.approved_path.read_bytes()
         output = render(self.root, [self.row])

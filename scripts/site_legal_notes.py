@@ -43,8 +43,9 @@ def registry():
 
 class TextRuns(HTMLParser):
     """Collect visible prose with source offsets; preserve all other HTML verbatim."""
-    def __init__(self, fragment):
+    def __init__(self, fragment, *, table_note_only=False):
         super().__init__(convert_charrefs=False)
+        self.table_note_only = table_note_only
         self.runs = []
         self.stack = []
         self.offsets = [0]
@@ -73,6 +74,8 @@ class TextRuns(HTMLParser):
             return
         line, col = self.getpos()
         heading = any(tag in ("h1", "h2", "h3", "h4", "h5", "h6") for tag, _ in self.stack)
+        if self.table_note_only and any(tag == "table" for tag, _ in self.stack):
+            heading = True
         self.runs.append((self.offsets[line - 1] + col, data, heading))
 
 
@@ -85,7 +88,7 @@ def _matches(text, pattern):
 def _annotate(fragment, title="", extra="", *, plain=False):
     if NOTE_CLASS in fragment or 'data-hpii-legal="1"' in fragment:
         return fragment, ""
-    runs = TextRuns(fragment).runs
+    runs = TextRuns(fragment, table_note_only=plain).runs
     context = "\n".join((title, extra, *(text for _, text, _ in runs)))
     rules = registry()
     marked, notes, insertions = set(), {}, []
@@ -133,6 +136,32 @@ def annotate(fragment, title="", extra="", *, plain=False):
     except Exception as error:
         print("::warning::HPII_LEGAL_NOTES_FAILED " + str(error), file=sys.stderr)
         return fragment, ""
+
+
+def dzen_body(fragment, title="", extra=""):
+    """Plain stars/paragraphs survive RSS import and clipboard sanitization.
+
+    Keep already appended exact registry notes, without treating them as mentions.
+    No changes to the approved source; failures leave the original export intact.
+    """
+    try:
+        known = dict((group, "<p>* " + escape(note) + "</p>")
+                     for group, note, _, _, _ in registry())
+        original = fragment
+        previous = []
+        while True:
+            end = fragment.rstrip()
+            hit = next((p for p in known.values() if end.endswith(p)), None)
+            if hit is None:
+                break
+            previous.insert(0, hit)
+            fragment = end[:-len(hit)].rstrip("\\n")
+        body, notes = _annotate(fragment, title, extra, plain=True)
+        paragraphs = list(dict.fromkeys(([p for p in notes.split("\\n") if p] + previous)))
+        return body + ("\\n" + "\\n".join(paragraphs) if paragraphs else "")
+    except Exception as error:
+        print("::warning::HPII_DZEN_LEGAL_NOTES_FAILED " + str(error), file=sys.stderr)
+        return original if "original" in locals() else fragment
 
 
 def article_body(fragment, title="", extra=""):
