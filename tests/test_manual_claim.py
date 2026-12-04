@@ -42,6 +42,50 @@ class ManualClaimTests(unittest.TestCase):
     def read_pool(self):
         return json.loads((self.root / manual_claim.POOL).read_text())
 
+    def test_exact_claim_is_bound_and_respects_protected_routes(self):
+        chosen = self.pool["items"][6]
+        request = {**manual_claim.BODY, "action":"claim_exact",
+                   "pool_id":chosen["id"], "pool_sequence":chosen["sequence"], "human_authorized":True}
+        protected = self.pool["items"][2]
+        bad = self.request("manual-exact-000001", {**request, "pool_id":protected["id"], "pool_sequence":3})
+        good = self.request("manual-exact-000002", request)
+        duplicate = self.request("manual-exact-000003", request)
+        results = manual_claim.consume(self.root, now=LATER)
+        self.assertEqual(results[bad]["status"], "rejected")
+        self.assertEqual(results[good]["pool_sequence"], 7)
+        self.assertEqual(results[duplicate]["status"], "rejected")
+        from unittest.mock import patch
+        rec = results[good]
+        approve = {**manual_claim.BODY, "action":"approve", "claim_request":good,
+                   **{k:rec[k] for k in ("pool_id","pool_sequence","claimed_at")},
+                   "expected_note":"", "note":"Human approved exact story",
+                   "human_authorized":True, "article_id":"fixture-exact", "story_sha":"a"*40}
+        name = self.request("manual-exact-000004", approve)
+        with patch("scripts.manual_claim.approved_story"):
+            self.assertEqual(manual_claim.consume(self.root,now=LATER)[name]["status"],"closed_approved")
+        self.assertEqual(self.read_pool()["items"][6]["article_id"], "fixture-exact")
+
+    def test_reconcile_only_explicit_approved_story_without_fake_reserve(self):
+        from unittest.mock import patch
+        item = self.pool["items"][0]
+        request = {**manual_claim.BODY, "action":"reconcile_approved",
+                   "pool_id":item["id"], "pool_sequence":1, "human_authorized":True,
+                   "article_id":"fixture-approved", "story_sha":"a"*40,
+                   "expected_note":"", "note":"Verified approved story identity"}
+        bad = self.request("manual-repair-000001", {**request,"pool_sequence":2})
+        busy = self.request("manual-repair-000002", {**request,"pool_id":self.pool["items"][4]["id"],"pool_sequence":5})
+        good = self.request("manual-repair-000003", request)
+        with patch("scripts.manual_claim.approved_story"):
+            rec = manual_claim.consume(self.root,now=LATER)
+        self.assertEqual(rec[bad]["status"],"rejected")
+        self.assertEqual(rec[busy]["status"],"rejected")
+        self.assertEqual(rec[good]["status"],"closed_approved")
+        after = self.read_pool()
+        self.assertEqual(after["items"][0]["article_id"],"fixture-approved")
+        self.assertIsNone(after["items"][0]["review_started_at"])
+        self.assertEqual(after["items"][4],self.pool["items"][4])
+        self.assertEqual(manual_claim.consume(self.root,now=LATER),{})
+
     def test_hot_fifo_then_ordinary_and_idempotence(self):
         a = self.request("manual-op-000001")
         b = self.request("manual-op-000002")
