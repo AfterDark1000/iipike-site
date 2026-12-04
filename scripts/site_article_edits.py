@@ -20,6 +20,8 @@ RID = re.compile(r"[a-f0-9]{32}\Z")
 DIR = Path("data/article_edits")
 UPLOAD_NAME = re.compile(r"owner-[a-f0-9]{32}\.webp\Z")
 MAX_UPLOAD = 450000
+MAX_BATCH = 8
+MAX_IMAGES = 24
 
 
 def json_text(data):
@@ -94,12 +96,68 @@ def original_markdown(root, data):
     return original
 
 
+def uploads(req):
+    return req.get("illustrations", [req["illustration"]] if "illustration" in req else [])
+
+
+def valid_uploads(req):
+    if "illustration" in req and "illustrations" in req:
+        return False
+    values = uploads(req)
+    return (isinstance(values, list) and len(values) <= MAX_BATCH
+            and ("illustrations" not in req or bool(values))
+            and all(upload_valid(x) for x in values)
+            and len({x["name"] for x in values}) == len(values))
+
+
+def staged_images(root, slug, req, before, after, *, inbox=False, replay=False):
+    values = uploads(req)
+    prefix = "illustrations/" + slug + "/"
+    expected = {prefix + x["name"] for x in values}
+    if len(after) > MAX_IMAGES:
+        raise ValueError("At most 24 illustrations per article")
+    if values and len({b["src"] for b in after}) != len(after):
+        raise ValueError("Duplicate illustration reference")
+    if replay:
+        if not expected.issubset({b["src"] for b in after}):
+            raise ValueError("Missing replay illustration reference")
+    else:
+        extra = added_images(before, after)
+        if len(extra) != len(values) or {b["src"] for b in extra} != expected:
+            raise ValueError("New illustration must appear exactly once in this article; upload every new image")
+    assets = {}
+    from PIL import Image
+    for upload in values:
+        src = prefix + upload["name"]
+        staged = root / DIR / "uploads" / slug / upload["name"]
+        asset = (Path("editorial_inbox") / src if inbox else root / image_asset(src))
+        if (not inbox and (asset.exists() or asset.is_symlink())) or not staged.is_file() or staged.is_symlink():
+            raise ValueError("Illustration missing or would overwrite an existing asset")
+        if not (5000 if inbox else 1) <= staged.stat().st_size <= MAX_UPLOAD or git_blob(staged) != upload["sha"]:
+            raise ValueError("Illustration upload hash or size mismatch")
+        raw = staged.read_bytes()
+        try:
+            with Image.open(io.BytesIO(raw)) as pic:
+                if (pic.format != "WEBP" or pic.width < 700 or pic.height < (320 if inbox else 100)
+                        or max(pic.size) > 2000 or pic.width * pic.height > 4000000
+                        or getattr(pic, "is_animated", False)):
+                    raise ValueError("Invalid illustration format or dimensions")
+                pic.verify()
+            with Image.open(io.BytesIO(raw)) as pic:
+                pic.load()
+        except (OSError, Image.DecompressionBombError) as exc:
+            raise ValueError("Invalid illustration image") from exc
+        assets[asset] = raw
+    return assets
+
+
 def request_valid(req, slug):
     return (isinstance(req, dict)
             and ("target" not in req or req["target"] == "inbox")
             and set(req)-{"target"} in ({"schema_version","article_id","request_id","base_sha","article_markdown"},
-                             {"schema_version","article_id","request_id","base_sha","article_markdown","illustration"})
-            and ("illustration" not in req or upload_valid(req["illustration"]))
+                             {"schema_version","article_id","request_id","base_sha","article_markdown","illustration"},
+                             {"schema_version","article_id","request_id","base_sha","article_markdown","illustrations"})
+            and valid_uploads(req)
             and req["schema_version"] == 1 and req["article_id"] == slug
             and isinstance(req["request_id"], str) and RID.fullmatch(req["request_id"])
             and isinstance(req["base_sha"], str) and SHA.fullmatch(req["base_sha"])
@@ -133,34 +191,7 @@ def apply_request(root, slug, req):
     validate_blocks(blocks)
     existing = images(data["paragraphs"])
     new = images(blocks)
-    upload = req.get("illustration")
-    extra = added_images(existing, new)
-    asset, raw = None, None
-    if upload:
-        src = "illustrations/" + slug + "/" + upload["name"]
-        if len(extra) != 1 or extra[0]["src"] != src or any(b["src"] == src for b in existing):
-            raise ValueError("New illustration must appear exactly once in this article")
-        staged = root / DIR / "uploads" / slug / upload["name"]
-        asset = root / image_asset(src)
-        if asset.exists() or asset.is_symlink() or not staged.is_file() or staged.is_symlink():
-            raise ValueError("Illustration missing or would overwrite an existing asset")
-        if not 1 <= staged.stat().st_size <= MAX_UPLOAD or git_blob(staged) != upload["sha"]:
-            raise ValueError("Illustration upload hash or size mismatch")
-        raw = staged.read_bytes()
-        from PIL import Image
-        try:
-            with Image.open(io.BytesIO(raw)) as pic:
-                if (pic.format != "WEBP" or pic.width < 700 or pic.height < 100
-                        or max(pic.size) > 2000 or pic.width * pic.height > 4000000
-                        or getattr(pic, "is_animated", False)):
-                    raise ValueError("Invalid illustration format or dimensions")
-                pic.verify()
-            with Image.open(io.BytesIO(raw)) as pic:
-                pic.load()
-        except (OSError, Image.DecompressionBombError) as error:
-            raise ValueError("Invalid illustration image") from error
-    elif extra:
-        raise ValueError("Existing images and their order must remain unchanged; upload a new illustration")
+    assets = staged_images(root, slug, req, existing, new)
     if body == data["article_markdown"]:
         return {}
     updated = dict(data, article_markdown=body, paragraphs=blocks,
@@ -171,29 +202,30 @@ def apply_request(root, slug, req):
     html = render_article(updated, records, catalog, registry=load_registry(root),
                           dossier_ids=load_ids(root))
     outputs = {}
-    if asset is not None:
-        asset.parent.mkdir(parents=True, exist_ok=True)
-        with asset.open("xb") as stream:
-            stream.write(raw)
+    created = []
     try:
+        for asset, raw in assets.items():
+            asset.parent.mkdir(parents=True, exist_ok=True)
+            with asset.open("xb") as stream:
+                created.append(asset)
+                stream.write(raw)
         rss, derivatives = render_bundle(root, records, staged=updated)
-        expected = (root / "assets/dzen" / slug / ("inline-" + upload["name"] + ".jpg")
-                    if upload else None)
+        expected = {root / "assets/dzen" / slug / ("inline-" + asset.name + ".jpg")
+                    for asset in assets}
         for dest, value in derivatives.items():
             if dest.is_symlink():
                 raise ValueError("Unexpected Dzen image symlink")
             if dest.is_file():
-                if dest == expected or dest.read_bytes() != value:
+                if dest in expected or dest.read_bytes() != value:
                     raise ValueError("Dzen derivative would overwrite an asset")
-            elif dest == expected or (dest.parent == root/"assets/dzen"/slug
+            elif dest in expected or (dest.parent == root/"assets/dzen"/slug
                                      and TABLE_NAME.fullmatch(dest.name)):
                 outputs[dest] = value
             else:
                 raise ValueError("Unrelated Dzen JPEG missing or stale")
-        if asset is not None:
-            outputs[asset] = raw
+        outputs.update(assets)
     finally:
-        if asset is not None:
+        for asset in created:
             asset.unlink()
     outputs.update({path:json_text(updated), page:html, root/"dzen-rss.xml":rss,
                     root/DIR/"applied"/(slug+".json"):json_text(marker)})
@@ -214,49 +246,15 @@ def inbox_edit_plan(root, slug, req, source):
     body = req["article_markdown"].strip()
     after = markdown_to_blocks(body)
     validate_blocks(after)
-    upload = req.get("illustration")
-    asset = None
-    raw = None
-    if upload:
-        asset = Path("editorial_inbox/illustrations") / slug / upload["name"]
-        staged = root / DIR / "uploads" / slug / upload["name"]
-        if not staged.is_file() or staged.is_symlink() or git_blob(staged) != upload["sha"]:
-            raise ValueError("Illustration upload hash or size mismatch")
-        raw = staged.read_bytes()
-        from PIL import Image
-        if not 5000 <= len(raw) <= MAX_UPLOAD:
-            raise ValueError("Inbox illustration must be 5 KB to 450 KB")
-        try:
-            with Image.open(io.BytesIO(raw)) as pic:
-                if (pic.format != "WEBP" or pic.width < 700 or pic.height < 320
-                        or max(pic.size) > 2000 or pic.width * pic.height > 4000000
-                        or getattr(pic, "is_animated", False)):
-                    raise ValueError("Invalid inbox illustration format or dimensions")
-                pic.verify()
-            with Image.open(io.BytesIO(raw)) as pic:
-                pic.load()
-        except (OSError, Image.DecompressionBombError) as exc:
-            raise ValueError("Invalid inbox illustration") from exc
-        if sum(b["src"] == "illustrations/" + slug + "/" + upload["name"]
-               for b in images(after)) != 1:
-            raise ValueError("New illustration must appear exactly once")
-    # An already applied request can be replayed after a receipt push conflict.
-    # The caller must additionally verify the exact uploaded asset in Git.
-    if doc["article_markdown"] == body:
-        return {}, asset, raw
+    replay = doc["article_markdown"] == body
     actual = hashlib.sha1(b"blob " + str(len(source)).encode() + b"\0" + source).hexdigest()
-    if actual != req["base_sha"]:
+    if not replay and actual != req["base_sha"]:
         raise ValueError("Inbox article changed since opening; reload and reapply edits")
-    extra = added_images(images(before), images(after))
-    if upload:
-        if len(extra) != 1 or extra[0]["src"] != "illustrations/" + slug + "/" + upload["name"]:
-            raise ValueError("Only the new uploaded illustration can be added")
-    elif extra:
-        raise ValueError("Upload each new illustration with its text reference")
-    if len({b["src"] for b in images(after)}) != len(images(after)):
-        raise ValueError("Duplicate illustration reference")
+    assets = staged_images(root, slug, req, images(before), images(after), inbox=True, replay=replay)
+    if replay:
+        return {}, assets
     updated = dict(doc, article_markdown=body)
-    return {path:json_text(updated).encode("utf-8"), **({asset:raw} if asset else {})}, asset, raw
+    return {path:json_text(updated).encode("utf-8"), **assets}, assets
 
 
 def apply_inbox_request(root, slug, req):
@@ -278,9 +276,9 @@ def apply_inbox_request(root, slug, req):
         # Recovery after the intake commit succeeded but its receipt was delayed
         # until after the article was published.
         if live.get("article_markdown") == body:
-            if req.get("illustration"):
-                asset = root / "assets/editorial/inline" / slug / req["illustration"]["name"]
-                if not asset.is_file() or asset.is_symlink() or git_blob(asset) != req["illustration"]["sha"]:
+            for upload in uploads(req):
+                asset = root / "assets/editorial/inline" / slug / upload["name"]
+                if not asset.is_file() or asset.is_symlink() or git_blob(asset) != upload["sha"]:
                     raise ValueError("Published illustration differs from request")
             return {}, True
         snapshot = root / story
@@ -304,8 +302,8 @@ def apply_inbox_request(root, slug, req):
             raise ValueError("Missing inbox source or illustration: "+path.as_posix())
         return r.stdout
     source = get(story)
-    changes, asset, raw = inbox_edit_plan(root, slug, req, source)
-    if asset:
+    changes, assets = inbox_edit_plan(root, slug, req, source)
+    for asset, raw in assets.items():
         existing = get(asset, optional=True)
         if not changes:
             if existing != raw:
@@ -375,13 +373,18 @@ def process(root=ROOT):
                 dest.write_bytes(value)
             else:
                 dest.write_text(value, encoding="utf-8")
-        if req.get("illustration"):
-            staged = root / DIR / "uploads" / slug / req["illustration"]["name"]
+        retained = []
+        for upload in uploads(req):
+            staged = root / DIR / "uploads" / slug / upload["name"]
             if staged.is_file() and not staged.is_symlink():
-                if req.get("target") == "inbox" and result["status"] == "rejected":
-                    result["retained_illustration"] = req["illustration"]["name"]
+                if result["status"] == "rejected":
+                    retained.append(upload["name"])
                 else:
                     staged.unlink()
+        if retained:
+            result["retained_illustrations"] = retained
+            if len(retained) == 1:
+                result["retained_illustration"] = retained[0]
         receipt.parent.mkdir(parents=True, exist_ok=True)
         receipt.write_text(json_text(result), encoding="utf-8")
         print("ARTICLE_EDIT", slug, result["status"], flush=True)

@@ -191,7 +191,8 @@ def draft_html(root, sid, blocks, images):
             images[target] = contents
             alt = escape(block["alt"], quote=True)
             parts.append('<figure><img src="' + BASE + "/" + relative + '" alt="' + alt
-                         + '"><figcaption>' + alt + '</figcaption></figure>')
+                         + '">' + ('<figcaption>' + alt + '</figcaption>'
+                                    if block["alt"].strip() else '') + '</figure>')
         elif kind == "lead":
             # A site lead is bold by CSS; RSS must express it explicitly.
             body = inline(block["text"]).replace("<b>", "").replace("</b>", "")

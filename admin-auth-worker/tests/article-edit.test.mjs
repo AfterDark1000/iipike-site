@@ -56,6 +56,10 @@ test("article illustration payload accepts only the bounded owner WebP shape",()
  const body={article_id:"one",base_sha:sha,article_markdown:"Текст"};
  const image={name:"owner-"+"a".repeat(32)+".webp",base64:"AAAA"};
  assert.ok(__test.validArticleEdit({...body,illustration:image}));
+ const second={...image,name:"owner-"+"b".repeat(32)+".webp"};
+ assert.ok(__test.validArticleEdit({...body,illustrations:[image,second]}));
+ for(const bad of [[],[image,image],Array.from({length:9},(_,i)=>({...image,name:"owner-"+String(i).repeat(32)+".webp"}))])assert.ok(!__test.validArticleEdit({...body,illustrations:bad}));
+ assert.ok(!__test.validArticleEdit({...body,illustration:image,illustrations:[second]}));
  for(const bad of [{...image,name:"../one.webp"},{...image,name:"test.png"},{...image,base64:"!"},{...image,base64:"A".repeat(600004)},{...image,sha:"unexpected"}]){
    assert.ok(!__test.validArticleEdit({...body,illustration:bad}));
  }
@@ -69,7 +73,8 @@ test("owner image and edit request commit atomically without overwriting publish
  const hash=createHash("sha1").update("blob "+image.length+"\0").update(image).digest("hex");
  const upload="data/article_edits/uploads/one/"+name,asset="assets/editorial/inline/one/"+name;
  const doc={slug:"one",status:"approved",title:"Статья",cover:"assets/editorial/one.webp",article_markdown:"Текст"};
- let existing=false,conflict=false;
+ const second="owner-"+"e".repeat(32)+".webp";
+ let existing=false,conflict=false,batchMode=false;
  globalThis.fetch=async(url,opts={})=>{
    const u=String(url);
    if(u==="https://github.com/login/oauth/access_token")return Response.json({access_token:"user-token"});
@@ -80,6 +85,7 @@ test("owner image and edit request commit atomically without overwriting publish
    if(p==="/contents/content/approved/one.json?ref="+head)return box(doc,sha);
    if(p==="/contents/editorial_inbox/stories/one.json?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/data/article_edits/requests/one.json?ref="+head||p==="/contents/data/article_edits/receipts/one.json?ref="+head||p==="/contents/"+upload+"?ref="+head)return Response.json({}, {status:404});
+   if(p==="/contents/data/article_edits/uploads/one/"+second+"?ref="+head||p==="/contents/assets/editorial/inline/one/"+second+"?ref="+head)return Response.json({}, {status:404});
    if(p==="/contents/"+asset+"?ref="+head)return Response.json({}, {status:existing?200:404});
    if(p==="/git/commits/"+head)return Response.json({tree:{sha:"e".repeat(40)}});
    const payload=JSON.parse(opts.body);writes.push(p);
@@ -87,9 +93,10 @@ test("owner image and edit request commit atomically without overwriting publish
    if(p==="/git/trees"){
      assert.equal(payload.base_tree,"e".repeat(40));
      assert.deepEqual(payload.tree[0],{path:upload,mode:"100644",type:"blob",sha:hash});
-     assert.equal(payload.tree[1].path,"data/article_edits/requests/one.json");
-     const req=JSON.parse(payload.tree[1].content);
-     assert.equal(req.base_sha,sha);assert.deepEqual(req.illustration,{name,sha:hash});assert.ok(req.article_markdown.includes(name));
+     if(batchMode)assert.deepEqual(payload.tree[1],{path:"data/article_edits/uploads/one/"+second,mode:"100644",type:"blob",sha:hash});
+     const record=payload.tree[batchMode?2:1];assert.equal(record.path,"data/article_edits/requests/one.json");
+     const req=JSON.parse(record.content);
+     assert.equal(req.base_sha,sha);if(batchMode)assert.deepEqual(req.illustrations,[{name,sha:hash},{name:second,sha:hash}]);else assert.deepEqual(req.illustration,{name,sha:hash});assert.ok(req.article_markdown.includes(name));
      return Response.json({sha:"f".repeat(40)},{status:201});
    }
    if(p==="/git/commits"){assert.deepEqual(payload.parents,[head]);return Response.json({sha:next},{status:201})}
@@ -108,6 +115,13 @@ test("owner image and edit request commit atomically without overwriting publish
    conflict=false;writes.length=0;
    const res=await send(d);assert.equal(res.status,202,await res.clone().text());
    assert.deepEqual(writes,["/git/blobs","/git/trees","/git/commits","/git/refs/heads/main"]);
+   batchMode=true;writes.length=0;
+   const {illustration,...plain}=d;
+   const batch={...plain,article_markdown:d.article_markdown+"\n\n![Вторая](illustrations/one/"+second+")",illustrations:[illustration,{...illustration,name:second}]};
+   assert.equal((await send({...batch,article_markdown:d.article_markdown})).status,400);
+   assert.equal(writes.length,0);
+   const savedBatch=await send(batch);assert.equal(savedBatch.status,202,await savedBatch.clone().text());
+   assert.deepEqual(writes,["/git/blobs","/git/blobs","/git/trees","/git/commits","/git/refs/heads/main"]);
  }finally{globalThis.fetch=saved}
 });
 

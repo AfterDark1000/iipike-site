@@ -103,15 +103,16 @@ try{
   await call("Emulation.setDeviceMetricsOverride",{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await until("mobile stacked",async()=>{const v=await snapshot();return v.rt>v.lt+v.lh-3?v:null});
   // Real image conversion and insertion, with the owner's API replaced by a fixture.
-  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};window.prompt=()=>"Тестовая иллюстрация";window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=900;c.height=500;const ctx=c.getContext("2d");ctx.fillStyle="#847daf";ctx.fillRect(0,0,900,500);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"fixture.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
-  await until("new illustration visible in preview",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).some(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900)'));
+  await evaluate('(async()=>{const t=document.getElementById("body"),f=document.getElementById("imageFile");t.setSelectionRange(20,20);f.click=()=>{};let captions=["","Тестовая иллюстрация"];window.prompt=()=>captions.shift();window.confirm=()=>true;document.getElementById("addImage").click();const c=document.createElement("canvas");c.width=900;c.height=500;const ctx=c.getContext("2d");ctx.fillStyle="#847daf";ctx.fillRect(0,0,900,500);const blob=await new Promise(ok=>c.toBlob(ok,"image/png"));const dt=new DataTransfer();dt.items.add(new File([blob],"fixture-empty.png",{type:"image/png"}));dt.items.add(new File([blob],"fixture.png",{type:"image/png"}));f.files=dt.files;f.dispatchEvent(new Event("change"))})()');
+  await until("new illustration visible in preview",async()=>evaluate('Array.from(document.querySelectorAll("#preview img")).filter(x=>x.src.startsWith("blob:")&&x.complete&&x.naturalWidth===900).length===2'));
   const placement=await evaluate('(()=>{const t=document.getElementById("body").value;return t.indexOf("Контрольный абзац 1.")<t.indexOf("![Тестовая иллюстрация]")&&t.indexOf("![Тестовая иллюстрация]")<t.indexOf("Контрольный абзац 2.")})()');
   assert.equal(placement,true);
   await evaluate('document.getElementById("save").click()');
-  await until("image edit sent",async()=>evaluate('window.sentEdit?.illustration?.base64?.length>0'));
-  const submitted=await evaluate('({name:window.sentEdit.illustration.name,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha})');
-  assert.match(submitted.name,/^owner-[a-f0-9]{32}\.webp$/);
-  assert.ok(submitted.body.includes(submitted.name));assert.equal(submitted.base,fixture.base_sha);
+  await until("image edit sent",async()=>evaluate('window.sentEdit?.illustrations?.length===2'));
+  const submitted=await evaluate('({files:window.sentEdit.illustrations,body:window.sentEdit.article_markdown,base:window.sentEdit.base_sha})');
+  for(const file of submitted.files){assert.match(file.name,/^owner-[a-f0-9]{32}\.webp$/);assert.ok(file.base64.length);assert.ok(submitted.body.includes(file.name))}
+  assert.ok(submitted.body.includes("![](illustrations/fixture/"+submitted.files[0].name+")"));
+  assert.equal(submitted.base,fixture.base_sha);
   console.log("PASS: aligned pane heights, bidirectional paragraph mapping, end, toggle, mobile, image conversion/preview/save");
 }finally{
   ws?.close();chrome.kill();server.close();
