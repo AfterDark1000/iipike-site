@@ -136,7 +136,8 @@ class DzenRssTests(unittest.TestCase):
         source, page, cover = (self.root / p for p in
                                (LEGAL_PILOT_SOURCE, LEGAL_PILOT_PAGE, LEGAL_PILOT_COVER))
         source.parent.mkdir(parents=True)
-        source.write_text(("Meta и Instagram. Meta повторно. " * 20), encoding="utf-8")
+        source.write_text(("Meta и Instagram. Meta повторно. " * 10) + "\n\n" +
+                          ("Контрольный абзац. " * 12), encoding="utf-8")
         page.write_text('<meta name="robots" content="noindex,nofollow,noarchive">')
         cover.parent.mkdir(parents=True)
         Image.new("RGB", (960, 540), "red").save(cover, "JPEG")
