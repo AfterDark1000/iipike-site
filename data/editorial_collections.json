@@ -16,8 +16,8 @@
     },
     {
       "group": "ai_biology_genetic_research_20261203",
-      "title": "Наука с нейросетями: от генетического кода до поведения опухолей",
-      "state": "collecting",
+      "title": "От генетического кода до раковых клеток. Четыре научные разработки с ИИ",
+      "state": "ready_for_editor",
       "primary_sequence": 752,
       "members": [
         {
@@ -31,9 +31,13 @@
         {
           "sequence": 805,
           "pool_id": "n-a78d2b622948e419"
+        },
+        {
+          "sequence": 867,
+          "pool_id": "n-8e258907410711b0"
         }
       ],
-      "note": "№752 и №835 относятся к CodonFM 5B: https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA: https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace: https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread ; исходная работа 2 ноября, а не декабрь. Общее направление — биологические механизмы, генетика и рак; не смешивать предсказания, микроскопию и клинические результаты. №867 кандидат после проверки. №813 остаётся самостоятельной. Не открывать без отдельного согласия."
+      "note": "№752/835 CodonFM 5B: https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA: https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace: https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread ; работа 02.11. №867 HRD-Fuse: https://www.nature.com/articles/s41588-026-02861-y ; https://news.nus.edu.sg/harnessing-ai-to-decode-tumour-dna-and-predict-treatment-response/ ; прогноз HRD и ответа на платиновую терапию, без установленной проспективной клинической проверки. Не выдавать лабораторные результаты за лечение. Оригинальные графики и микрофото из источников; проверить права. №813 отдельно. Открыто по утверждению главреда."
     },
     {
       "group": "ai_cinema_industry_20261204",
@@ -314,8 +318,8 @@
     },
     {
       "group": "ai_toolkit_20261203",
-      "title": "ИИ-инструментарий: полезные открытые проекты",
-      "state": "collecting",
+      "title": "Пять ИИ-инструментов, о которых вы могли не знать",
+      "state": "ready_for_editor",
       "primary_sequence": 865,
       "members": [
         {
@@ -329,9 +333,17 @@
         {
           "sequence": 887,
           "pool_id": "n-fb89575b05f0672d"
+        },
+        {
+          "sequence": 897,
+          "pool_id": "n-2d98f76c0cdd8aa7"
+        },
+        {
+          "sequence": 898,
+          "pool_id": "n-927402cf20a7474f"
         }
       ],
-      "note": "№865 https://github.com/debpalash/voicestudio (проверить дату, зависимости, локальность, поддержку языков и лицензии); №887 https://github.com/pierridotite/mobile-agent-testers (проект с ноября, проверить требования и платные зависимости, реальный параллелизм). №897 и 898 кандидаты после проверки. Репозитории найдены, проекты самостоятельно не запускались. Открывать при наличии самостоятельной ценности и явного согласия главреда. №846 — JetBrains Air, мобильное управление программирующими агентами; отделять ранний доступ 15.11 от демонстрации мобильного приложения 01.12. Документация https://www.jetbrains.com/help/air/air-on-mobile.html ; демонстрация https://www.youtube.com/watch?v=S7fhzShnHxw ; уточнить доступность и ограничения."
+      "note": "№865 VoiceStudio: https://github.com/debpalash/voicestudio ; локальная речь, проверить зависимости/языки. №846 JetBrains Air: https://www.jetbrains.com/help/air/air-on-mobile.html ; ранний доступ 15.11, мобильное демо 01.12, вычисления удалённые. №887 https://github.com/pierridotite/mobile-agent-testers ; проверить параллелизм и зависимости. №897 https://draftmux.raine.dev/ ; https://github.com/raine/draftmux ; MIT, Windows/Linux/macOS, Claude Code/pi. №898 https://github.com/Guitarist-Tools/guitarist.tools ; https://guitarist.tools/app.html (демо не открылось); разделение дорожек desktop, Python 3.12/FFmpeg/extraction engine; Gemini API опционален. Проверить требования, лицензии, оригинальные скриншоты и права. Не обещать бесплатность сторонних API. Открыто по утверждению главреда."
     },
     {
       "group": "ai_unusual_model_launches_20261203",
