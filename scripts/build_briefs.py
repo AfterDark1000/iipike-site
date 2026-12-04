@@ -18,6 +18,8 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from scripts.site_rich_text import strip_chatgpt_utm
+
 APPROVED=Path("data/briefs/approved.json")
 CANDIDATES=Path("data/briefs/candidates.json")
 SITE=Path("briefs/index.html")
@@ -152,7 +154,7 @@ def card(r):
             '<h3><a href="'+escape(slug)+'/">'+escape(r["headline"])+'</a></h3>'
             '<p>'+escape(r["body"])+'</p><div class="brief-links">'
             '<a href="'+escape(slug)+'/">Постоянная ссылка ↗</a>'
-            '<a href="'+escape(r["source_url"],quote=True)+'" target="_blank" rel="noopener noreferrer">'
+            '<a href="'+escape(strip_chatgpt_utm(r["source_url"]),quote=True)+'" target="_blank" rel="noopener noreferrer">'
             'Первоисточник: '+escape(r["source"])+' ↗</a></div></div></article>')
 
 
@@ -201,7 +203,7 @@ def render_page(r):
 <main class="wrap brief-article"><p class="brief-kicker"><a href="../">← Новости коротко</a> / {escape(r["topic"])}</p>
 <h1>{head}</h1><p class="brief-date"><time datetime="{escape(r["published_at_utc"])}">{date_label(r["published_at_utc"])}</time></p>
 <p class="brief-full-text">{body}</p>
-<p class="brief-source">Первоисточник: <a href="{escape(r["source_url"],quote=True)}" rel="noopener noreferrer" target="_blank">{escape(r["source"])} ↗</a></p>
+<p class="brief-source">Первоисточник: <a href="{escape(strip_chatgpt_utm(r["source_url"]),quote=True)}" rel="noopener noreferrer" target="_blank">{escape(r["source"])} ↗</a></p>
 <p class="brief-return"><a href="../">Ещё короткие новости →</a></p>
 </main><footer class="footer"><div class="wrap">Хроники Пикирующего ИИ · <a href="../">Новости коротко</a></div></footer>
 <script defer src="../../assets/social-footer.js"></script></body></html>

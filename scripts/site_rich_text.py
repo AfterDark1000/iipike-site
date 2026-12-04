@@ -6,7 +6,7 @@ are never clickable. No full Markdown or browser script execution.
 """
 import html
 import re
-from urllib.parse import urlsplit
+from urllib.parse import unquote_plus, urlsplit
 
 TEXT_TYPES = frozenset({"lead", "p", "h2", "h3", "quote"})
 LIST_TYPES = frozenset({"ul", "ol"})
@@ -56,6 +56,39 @@ def safe_href(value):
     return value
 
 
+def strip_chatgpt_utm(value):
+    """Remove only ChatGPT's source marker from external editorial URLs.
+
+    Leave first-party URLs and all other query components byte-for-byte intact.
+    This is a render-only safeguard, not a change to approved source or validation.
+    """
+    try:
+        parsed = urlsplit(value)
+        host = parsed.hostname
+        if parsed.scheme != "https" or not host:
+            return value
+        host = host.lower().rstrip(".")
+        if host == "iipike.ru" or host.endswith(".iipike.ru"):
+            return value
+        before_fragment, hash_mark, fragment = value.partition("#")
+        prefix, query_mark, query = before_fragment.partition("?")
+        if not query_mark:
+            return value
+        parts = query.split("&")
+        kept = []
+        for part in parts:
+            key, equals, val = part.partition("=")
+            if (equals and unquote_plus(key).lower() == "utm_source"
+                    and unquote_plus(val).lower() == "chatgpt.com"):
+                continue
+            kept.append(part)
+        if len(kept) == len(parts):
+            return value
+        return prefix + ("?" + "&".join(kept) if kept else "") + hash_mark + fragment
+    except (ValueError, TypeError, AttributeError, UnicodeError):
+        return value
+
+
 def inline_html(text, site_links=None, *, _links=True, _depth=0):
     """Escape ALL source HTML; selectively render a small Markdown subset."""
     if not isinstance(text, str):
@@ -79,6 +112,7 @@ def inline_html(text, site_links=None, *, _links=True, _depth=0):
                 if parsed.hostname == "dzen.ru":
                     canonical = "https://dzen.ru" + parsed.path.rstrip("/")
                     link = safe_href(site_links.get(canonical, link))
+            link = strip_chatgpt_utm(link)
             # External sources stay in a new tab; site crosslinks navigate locally.
             attrs = (' target="_blank" rel="noopener noreferrer"'
                      if urlsplit(link).hostname != "iipike.ru" else "")

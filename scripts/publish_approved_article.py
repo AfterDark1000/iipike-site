@@ -23,7 +23,7 @@ if str(ROOT) not in sys.path:
 from scripts.site_rubrics import RUBRICS, render_all, populated, navigation, publication_date, publication_label
 from scripts.site_related import catalog_entries, validate_reference, validate_links, render_links, explicit_site_crosslinks, canonical_dzen_url
 from scripts.site_home import update_home, sorted_published
-from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE
+from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm
 from scripts.site_dossier import article_marker, load_ids
 from scripts.site_related_cards import select_site_cards, remove_duplicate_related_ids
 from scripts.site_entities import (render_article_entity_nav, load_registry,
@@ -222,6 +222,7 @@ def site_article_sources(blocks, primary_url):
     create a second bibliography below the story. Ordinary lists,
     footnotes and unsupported shapes remain untouched.
     """
+    primary_url = strip_chatgpt_utm(primary_url)
     if len(blocks) >= 2:
         marker, references = blocks[-2:]
         if (marker.get("type") == "p"
@@ -234,7 +235,7 @@ def site_article_sources(blocks, primary_url):
                 if not matched:
                     break
                 label, url = matched.groups()
-                safe_href(url)
+                url = strip_chatgpt_utm(safe_href(url))
                 if url not in seen:
                     extras.append((label, url))
                     seen.add(url)
@@ -247,7 +248,7 @@ def site_article_sources(blocks, primary_url):
             link = _SOURCE_LINK.fullmatch(matched.group(1))
             if link:
                 label, url = link.groups()
-                safe_href(url)
+                url = strip_chatgpt_utm(safe_href(url))
                 return blocks[:-1], ([] if url == primary_url else [(label, url)])
     return blocks, []
 
@@ -312,7 +313,7 @@ def render_article(data, records=None, catalog=None, registry=None, dossier_ids=
     source_aside = (
         "" if provenance_only else
         '<aside class="sources"><h3>Первоисточник</h3>\n'
-        '<a href="' + quote(data["source_url"]) +
+        '<a href="' + quote(strip_chatgpt_utm(data["source_url"])) +
         '" target="_blank" rel="noopener noreferrer">'
         + quote(data["source_title"]) + ' ↗</a>\n</aside>'
     )
