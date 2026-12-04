@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 11 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 356
+**В очереди:** 12 · **Готовы:** 0 · **Ждут интервал:** 12 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 356
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -23,6 +23,7 @@
 | **9** | [Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-aerial-sense-cellular-drone-tracking-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 14:07 (Усть-Катав)**; пауза до 05.12.2026 00:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-aerial-sense-cellular-drone-tracking-20261201.webp) |
 | **10** | [Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-olivia-rent-eviction-raleigh-20261119.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 15:07 (Усть-Катав)**; пауза до 05.12.2026 00:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-olivia-rent-eviction-raleigh-20261119.webp) |
 | **11** | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 16:07 (Усть-Катав)**; пауза до 05.12.2026 00:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp) |
+| **12** | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-robot-companion-ethics-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 17:07 (Усть-Катав)**; пауза до 05.12.2026 00:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -31,7 +32,6 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-62-astra-historical-drawings-1808-20261124.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 11:42 | Нет |
-| [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-robot-companion-ethics-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 04.12.2026 21:42 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
