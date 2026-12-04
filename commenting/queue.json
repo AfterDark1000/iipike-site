@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:59:19.637049Z",
+  "updated_at": "2026-12-04T23:53:24.424884Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
-      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
+      "last_success_at": "2026-12-04T23:53:24.424884Z",
       "error": null,
       "fresh_matches": 7
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
-      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
+      "last_success_at": "2026-12-04T23:53:24.424884Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,9 +31,9 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
       "last_success_at": "2026-12-04T16:57:21.985164Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
     },
     {
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
-      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
+      "last_success_at": "2026-12-04T23:53:24.424884Z",
       "error": null,
       "fresh_matches": 4
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
-      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
+      "last_success_at": "2026-12-04T23:53:24.424884Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-04T21:59:19.637049Z",
-      "last_success_at": "2026-12-04T21:59:19.637049Z",
+      "checked_at": "2026-12-04T23:53:24.424884Z",
+      "last_success_at": "2026-12-04T23:53:24.424884Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-12-05",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -161,12 +161,14 @@
       "first_seen_at": "2026-12-04T16:57:21.985164Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T16:57:21.985164Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Показательно, когда из шестисот отзывов всего два за проект. Местные жители явно не готовы делиться водой и розеткой с дата-центром.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T23:53:24.424884Z",
+      "reason": "Взял статистику обращений местных жителей против проекта и отметил реакцию на нагрузку дата-центра.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T23:53:24.424884Z"
     },
     {
       "id": "1ed02d4f554766126b55a4dd",
@@ -180,12 +182,14 @@
       "first_seen_at": "2026-12-04T16:57:21.985164Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-04T16:57:21.985164Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Главное, чтобы при коротком замыкании чат-бот не начал сам себе переписывать прошивку под капотом.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-04T23:53:24.424884Z",
+      "reason": "Обратил внимание на упоминание коротких замыканий при самодельном подключении ИИ к старой машине.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T23:53:24.424884Z"
     },
     {
       "id": "a4092082b5e18f533d9c06ca",
@@ -347,12 +351,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Интересно, как приложение будет справляться с шумом и быстрой речью в реальных условиях, а не на демонстрации.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-04T16:57:21.985164Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2026-12-04T23:53:24.424884Z",
+      "reason": "Зацепился за приложение для перевода жестового языка и усомнился в его работе на практике.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-04T23:53:24.424884Z"
     },
     {
       "id": "8d634613862e3fdc6f13837d",
@@ -2535,40 +2541,6 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-11-28T10:18:29.366218Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "f0f6135ea14126457e65e5fc",
-      "title": "HMD представила смартфон за $110, и в нем даже есть ИИ. HMD Rise получил батарею 5000 мАч и Android 16 Go Edition",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/28/hmd-predstavila-smartfon-za-110-i-v-nem-daze-est-ii-hmd-rise-polucil-batareiu-5000-mac-i-android-16-go-edition.html",
-      "published_at": "2026-11-27T22:16:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T01:55:15.242488Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "f5465a208d260fdca6024f02",
-      "title": "Samsung научит смартфоны Galaxy менять ракурс уже сделанных фотографий с помощью ИИ — функция уже реализована в One UI 9.5 Beta",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/28/samsung-naucit-smartfony-galaxy-meniat-rakurs-uze-sdelannyx-fotografii-s-pomoshhiu-ii-funkciia-uze-realizovana-v-one-ui-95-beta.html",
-      "published_at": "2026-11-27T22:11:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T01:55:15.242488Z",
       "views": null,
       "comments": null,
       "status": "pending",
