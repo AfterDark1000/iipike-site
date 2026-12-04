@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_brain_signal_decoding_20261204",
+    "title": "Насколько близко нейросети подобрались к чтению мыслей?",
+    "state": "ready_for_editor",
+    "primary_sequence": 919,
+    "members": [
+      {
+        "sequence": 919,
+        "pool_id": "n-059782901df1cf3f"
+      },
+      {
+        "sequence": 962,
+        "pool_id": "n-1cd6ae5215751532"
+      }
+    ],
+    "note": "№919 Sabi BrainLLM: https://mind.sabi.com/about ; https://mind.sabi.com — неинвазивная ЭЭГ, 40 категорий стимулов, top-1 36% одной записи против 2,5% случайного, 81% при объединении 31 зрителя; внутренний отчёт, демо не тестировалось. №962 GLANCE: https://arxiv.org/abs/2612.06225 — 13 записей четырёх пациентов, sEEG, ранжирование 100 известных предложений, Recall@10 15,13% против 10%; препринт. Не сопоставлять метрики напрямую, не утверждать чтение произвольных мыслей. Оригинальные схемы/демо из источников с проверкой прав. Ведущая №919, готово к редактуре, бомбический приоритет отдельной заявкой."
+  }
+}
