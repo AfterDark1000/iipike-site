@@ -313,7 +313,7 @@ def render_index(registry):
                 kind + '/' + e(entry["key"]) + '/">' +
                 icon_markup(entry["key"], "../") +
                 '<span class="entity-tile__copy"><strong>' + e(entry["name"]) +
-                '</strong>' + catalog_marker(entry["key"]) + '<span>Материалов: ' + str(len(entry["article_ids"])) +
+                catalog_marker(entry["key"]) + '</strong><span>Материалов: ' + str(len(entry["article_ids"])) +
                 '</span></span></a>'
                 for entry in entries
             )

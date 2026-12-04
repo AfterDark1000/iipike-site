@@ -118,9 +118,9 @@ class PublicEntityCatalogTests(unittest.TestCase):
         self.assertEqual(catalog_marker("muse"), "")
         self.assertEqual(catalog_marker("moore-threads"), "")
         index = (ROOT / "entities/index.html").read_text(encoding="utf-8")
-        self.assertIn('<strong>Meta</strong><sup aria-hidden="true">*</sup>', index)
-        self.assertIn('<strong>Instagram</strong><sup aria-hidden="true">*</sup>', index)
-        self.assertNotIn('<strong>Muse</strong><sup', index)
+        self.assertIn('<strong>Meta<sup aria-hidden="true">*</sup></strong>', index)
+        self.assertIn('<strong>Instagram<sup aria-hidden="true">*</sup></strong>', index)
+        self.assertNotIn('<strong>Muse<sup', index)
         self.assertEqual(index.count('class="article-legal-note"'), 1)
         for kind, key, name in (("companies", "meta", "Meta"), ("products", "instagram", "Instagram"), ("products", "muse", "Muse")):
             page = (ROOT / "entities" / kind / key / "index.html").read_text(encoding="utf-8")
