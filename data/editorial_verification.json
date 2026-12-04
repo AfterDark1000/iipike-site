@@ -3977,12 +3977,31 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти оригинальную научную работу о циклонах, дату, роль ИИ и измеренный результат.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Количественные оценки и проверка прямыми измерениями.",
+          "facts": "Научная работа An event-aligned AI–chemistry framework for diagnosing hydroxyl-radical variability during moving tropical cyclones опубликована npj Climate and Atmospheric Science 30 ноября 2026, DOI 10.1038/s41612-026-01612-4. Анализ 98 тайфунов 2018–2025, 97 пригодны для U-Net. Сопоставление по моменту максимального приближения к каждой ячейке, модельное снижение OH в нижней тропосфере над центром Южно-Китайского моря, предполагаемая роль облачности/фотолиза, проверка химической правдоподобности DSMACC-v2.",
+          "duplicate": null,
+          "corrections": "Дата исследования 30 ноября, 3 декабря — перепечатка. Речь о модельной оценке изменений OH, не прямом измерении загрязнения или доказанном изменении всех химических компонентов.",
+          "limitations": "Полный текст Nature не открылся, доступны индексированные фрагменты оригинала и подробный пересказ. Входы и целевые OH из одной системы, авиационные наблюдения не охватывают эти тайфуны; независимые прямые измерения не подтверждают количественный результат. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.nature.com/articles/s41612-026-01612-4",
+              "finding": "Индексированный первичный научный материал, дата и метод."
+            },
+            {
+              "url": "https://www.ixbt.com/news/2026/12/03/ii-pomog-prosledit-kak-tropiceskie-ciklony-meniaiut-ximiceskii-sostav-atmosfery.html",
+              "finding": "Подробный пересказ метода, выборки и ограничений."
+            }
+          ],
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-0b9d9c3fc8206c10": {
@@ -3992,12 +4011,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти официальный анонс Adobe; отделить три новых инструмента от возможностей июля, проверить доступность и даты.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Установить точный декабрьский delta по журналу релизов.",
+          "facts": "Adobe Advertising 2 декабря объявила три категории возможностей Creative Studio: создание вариантов, связывание с таргетингом и анализ эффективности. Документация Creative Studio датирована 12 ноября, PPC Land по официальным release notes указывает бета Creative Studio с 1 июля, редактор дерева решений в бета с 28 октября, выход генерации шаблонов из бета 4 ноября.",
+          "duplicate": null,
+          "corrections": "Не утверждать, что все три набора функций впервые стали доступны 2 декабря: анонс группирует недавние поэтапные выпуски. Creative Studio в Adobe Advertising Creative 2.0, не вся Creative Cloud.",
+          "limitations": "Пресс-релиз не даёт перечня стран, цен или статуса общей доступности каждого модуля, не установлены конкретные функции, впервые вышедшие 2 декабря. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.einpresswire.com/article/960104220/adobe-advertising-cloud-releases-creative-studio-ai-modules-for-creation-decisioning-and-intelligence",
+              "finding": "Первичное заявление Adobe Advertising, 2 декабря."
+            },
+            {
+              "url": "https://experienceleague.adobe.com/en/docs/advertising/creative/creative-studio/creative-studio-about",
+              "finding": "Документация от 12 ноября."
+            },
+            {
+              "url": "https://ppc.land/adobes-creative-studio-gets-3-ai-modules-to-make-target-and-measure-ads/",
+              "finding": "Сопоставление с датированными release notes и статусами бета."
+            }
+          ],
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-4dc0f233c0429b17": {
@@ -4007,12 +4049,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти релиз QED v0.2, дату, исходники, демонстрацию Lean 4 и реальные пределы проверки; отличить от №757.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет",
+          "facts": "Открытый репозиторий ObservedObserver/QED описывает v0.2, пакет qed-agents, локальную связку Lean 4/Mathlib, поиск контрпримеров, фиксацию цели, аудит и LaTeX. README содержит примеры: ранее доказанная задача о бегунах, проверенная Codex CLI; опровергнутое усиление границы; незавершённая теорема с REJECTED и 20 проверенными леммами. В одном примере время около 10x и токены 15x против простого агента. Публичное представление 2 декабря подтверждено датированными индексами.",
+          "duplicate": null,
+          "corrections": "Инструмент для нескольких coding agents, не новая математическая модель Claude; не гарантирует доказательство произвольной теоремы или совпадение формальной постановки с замыслом. №757 — отдельная работа Axiom.",
+          "limitations": "Примеры автора, локально код не запускался. Точный timestamp релизного тега не установлен; 2 декабря — дата публичного представления. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://github.com/ObservedObserver/QED",
+              "finding": "Исходники, инструкция и примеры аудита."
+            },
+            {
+              "url": "https://doyaken.ai/items/137011",
+              "finding": "Датированный индекс 2 декабря."
+            },
+            {
+              "url": "https://emergent.sh/news/qed-turns-claude-code-into-math-researcher",
+              "finding": "Подтверждение даты Show HN 2 декабря."
+            }
+          ],
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-3d05784c62489976": {
@@ -4022,12 +4087,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти первоисточник СПбПУ/научную работу, дату, данные, условия тестов и степень готовности для спутников.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Найти точную научную работу и аппаратные тесты, набор данных, выигрыш объёма передачи.",
+          "facts": "Публикации 3 декабря воспроизводят рассказ соавтора Евгения Попова РИА Новости: аспирантка Гу Линюнь упростила архитектуру нейросети для выделения деталей, комбинируя оптические и радиолокационные снимки; возможность размещения на спутнике заявлена автором. СПбПУ 11 ноября отдельно сообщил о FGHN тех же научных связей для кросс-модального поиска изображений с результатом 89,8%.",
+          "duplicate": null,
+          "corrections": "Не выдавать заявленную возможность развёртывания за фактическую эксплуатацию на орбите. Не переносить 89,8% FGHN на декабрьскую новость без доказательства идентичности методов. 3 декабря — дата рассказа, не обязательно разработки.",
+          "limitations": "Прямой исходный материал РИА не найден; работа о компактной архитектуре, тесты на бортовом железе и конкретные показатели передачи не установлены. Связь с FGHN не доказана. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://m.vz.ru/news/2026/12/3/1483869.html",
+              "finding": "Датированный пересказ РИА."
+            },
+            {
+              "url": "https://squarenews.ru/news/nauka/uchenye-rossii-i-knr-sozdali-ii-dlya-bystroy-peredachi-dannyh-na-zemlyu-iz-kosmosa/",
+              "finding": "Цитата соавтора о потенциальном развёртывании."
+            },
+            {
+              "url": "https://science.spbstu.ru/news/novyy_metod_kross_modalnogo_poiska_v_distancionnom_zondirovanii/",
+              "finding": "Первичное сообщение 11 ноября о близкой работе FGHN, не установлена идентичность."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-9081cff67ca2cbbd": {
@@ -4037,12 +4125,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти полный отчёт ORO Labs, выборку, формулировки вопросов и страновые показатели; не обобщать опрос на все компании.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Получить полный отчёт, анкеты, разбивку по странам и точную цифру США.",
+          "facts": "ORO Labs 2 декабря выпустила пресс-релиз отчёта 2026 State of Enterprise Procurement: 200 руководителей закупок уровня director и выше из организаций с годовой выручкой от $1 млрд в Северной Америке и Европе. 80% сообщают об использовании агентов в закупках, 23% — об оркестрации минимум 4 из 5 процессов. FF News 2 декабря приводит 40% для Великобритании и в URL/заголовочной формулировке исходного материала — треть крупных американских компаний.",
+          "duplicate": null,
+          "corrections": "Атрибутировать страновые цифры опросу, не распространять на все американские/британские компании. 200 — общая выборка, не 200 в каждой стране.",
+          "limitations": "В открытом официальном пресс-релизе страновые цифры и вопрос о неожиданных счетах отсутствуют. Полный отчёт и анкета не получены; размеры подвыборок и точная формулировка не установлены. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.orolabs.ai/press/ai-adoption-is-outpacing-procurements-ability-to-deliver-results-oro-labs-research-finds",
+              "finding": "Первичный пресс-релиз и выборка."
+            },
+            {
+              "url": "https://www.orolabs.ai/resources/2026-state-of-enterprise-procurement",
+              "finding": "Страница полного отчёта; сам отчёт не получен."
+            },
+            {
+              "url": "https://ffnews.com/news/new-data-1-in-3-large-u-s-companies-got-a-surprise-ai-bill-7acbc014",
+              "finding": "Вторичный источник, 40% UK; URL содержит утверждение 1 in 3 US."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-c7400612d4e32768": {
@@ -4052,12 +4163,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти решение/документы апелляционного суда Thomson Reuters v Ross, дату, предмет и процессуальный статус; не обобщать на всё обучение ИИ.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет",
+          "facts": "Суд третьего апелляционного округа США, дело 25-2153, документ 243 от 2 декабря 2026, отклонил ходатайство ROSS о пересмотре коллегией и полным составом суда. Сохраняется сентябрьское решение об использовании редакционных резюме Westlaw при обучении конкурирующего негenerative юридического поисковика, которое суд не признал fair use.",
+          "duplicate": null,
+          "corrections": "Решение относится к конкретному спору и фактам использования headnotes, не общему запрету обучения ИИ на защищённых произведениях. Отказ в повторном рассмотрении не новый вывод по существу и не исключает обращения в Верховный суд.",
+          "limitations": "Текст постановления извлечён из копии судебного документа; скриншоты обеих страниц технически недоступны. Последующая стадия в Верховном суде не установлена. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.ca3.125346/gov.uscourts.ca3.125346.243.0.pdf",
+              "finding": "Текст постановления, Doc. 243, 2 декабря, отказ panel/en banc."
+            },
+            {
+              "url": "https://www.govinfo.gov/app/details/USCOURTS-ca3-25-02153/USCOURTS-ca3-25-02153-0",
+              "finding": "Официальная запись сентябрьского решения."
+            },
+            {
+              "url": "https://www.reuters.com/legal/government/us-appeals-court-declines-rehear-thomson-reuters-ai-training-case-2026-12-02/",
+              "finding": "Датированное независимое подтверждение."
+            }
+          ],
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-282541087f80923e": {
@@ -4067,12 +4201,39 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти первичные заявления участников консультаций Австралии, дату, содержание обсуждения реформы и реакцию индустрии.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Точная дата брифинга, состав, документы, прямые заявления участников.",
+          "facts": "The Australian в материале 2 декабря UTC сообщает о закрытых брифингах Anthropic и профсоюза творческих работников по проектам реформ; приводит реакцию музыкальной отрасли с запросом разъяснений от правительства. Официальная CAIRG подтверждает существование консультаций с индустрией и APRA AMCOS; CISAC публично выражала обеспокоенность предложениями. Guardian 4 декабря по австралийской дате сообщает о политическом сопротивлении и лоббировании opt-out Anthropic.",
+          "duplicate": null,
+          "corrections": "Закрытые брифинги атрибутировать The Australian. Не утверждать, что закон принят, тексты проектов опубликованы либо что все консультации тайные. Различать широкую консультационную группу и конкретный закрытый брифинг.",
+          "limitations": "Полная статья The Australian недоступна; конкретное первичное подтверждение отдельного брифинга от участников и текст проекта не найдены. Официальная CAIRG сама по себе его не подтверждает. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.theaustralian.com.au/nation/politics/industry-fury-after-union-and-ai-firm-given-secret-briefing-on-draft-australian-ai-copyright-laws/news-story/fee5036e163d9f368d313336be2fd847",
+              "finding": "Индексированное сообщение и реакция; полный текст недоступен."
+            },
+            {
+              "url": "https://www.ag.gov.au/rights-and-protections/copyright/copyright-and-artificial-intelligence-reference-group-cairg",
+              "finding": "Официальный механизм консультаций."
+            },
+            {
+              "url": "https://www.cisac.org/Newsroom/articles/cisac-urges-australian-prime-minister-protect-creators-rights-ai-copyright",
+              "finding": "Публичная позиция CISAC."
+            },
+            {
+              "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+              "finding": "Датированное независимое сообщение о политическом споре."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-80893ba773baa5e6": {
@@ -4082,12 +4243,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти оригинальную публикацию и демонстрацию трамвайной сети Лондона, дату и методику; не выдавать за официальный проект, отличить от №817.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Полный URL артефакта, исходные данные, транспортная методика, проверка покрытия.",
+          "facts": "Воспроизведён исходный пост Ash (@theashrb) от 30 ноября 2026: Claude смоделировал гипотетическую сеть Лондона к 2050, 14 линий, 163 км, около миллиона жителей в семи минутах пешком от остановки по оценке автора. В зеркале ветки автор упоминает пользовательский urban-transport-planner skill и интерактивную карту Claude Artifacts.",
+          "duplicate": null,
+          "corrections": "Дата 30 ноября, 3 декабря — подборка. Пользовательская концепция, не проект властей, не утверждённый план. №817 — другой автор и метро Бангалора.",
+          "limitations": "Оригинальная индивидуальная страница агрегатора не открылась, доступны индексированная подпись и зеркало ветки; полная карта и метод расчёта не проверены. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.whatpeoplemade.com/i/claude-models-a-14-line-london-tram-network-for-2050-591868.html",
+              "finding": "Индексированная авторская подпись, дата и параметры."
+            },
+            {
+              "url": "https://www.teapawt.net/theashrb/status/2127510103066628456",
+              "finding": "Зеркало дискуссии автора, упоминание карты и навыка."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/day/2026-12-03.html",
+              "finding": "Дата подборки."
+            }
+          ],
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-3c6198b0ec5cab90": {
@@ -4097,12 +4281,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти оригинальные математические работы и авторские сообщения о гипотезе 1984 года; установить роль Gemini, проверку доказательства и новизну, исключить повтор.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Независимое математическое подтверждение, публикация проверяемого Lean-кода.",
+          "facts": "Google DeepMind разместила два результата Carlo Pagano и команды Cogentic: заявленное доказательство предсказания Cohen–Lenstra 1984 о среднем размере 5-кручения групп классов мнимых квадратичных полей (равен 2) и ограниченность второго момента 3-кручения. Официальный README подтверждает роль внутренней Gemini 4, Cogentic под руководством Pagano и Aletheia 2; Lean-формализация основных теорем заявлена проверенной без дополнительных пользовательских аксиом. Публикация 2–3 декабря по вторичным сообщениям.",
+          "duplicate": null,
+          "corrections": "Писать о заявленном доказательстве конкретного предсказания, не всей системы гипотез. Lean-код обещан, но в README ещё не доступен; человеческое руководство существенно. Отличается от №757 (другая теорема и Axiom).",
+          "limitations": "Полные доказательства и Lean-код независимо не проверены; точный timestamp коммита не сверялся, нет установленной рецензии. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md",
+              "finding": "Первичный README, две работы, распределение ролей, статус формализации."
+            },
+            {
+              "url": "https://fourweekmba.com/ai-deepmind-paper-claims-proof-of-a-42-year-old-prediction/",
+              "finding": "Датировка 3 декабря и исторический контекст."
+            },
+            {
+              "url": "https://luongnv.com/news/reports/2026-12-03-afternoon.html",
+              "finding": "Датированная сводка."
+            }
+          ],
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     },
     "n-75edfde0db12007e": {
@@ -4112,12 +4319,35 @@
       "enrolled_at": "2026-12-04T05:15:00+00:00",
       "reason": "Утверждённая дополнительная сортировка: необходима проверка первоисточника и ключевых фактов.",
       "task": "Найти оригинальное исследование UK AISI о наблюдаемости и контроле; сравнить с №668 и 787, установить новое событие, методику и ограничения.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/verifier-2-20261204-b03-claim.json",
-        "claimed_at": "2026-12-04T05:24:24+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "questions": "Нет",
+          "facts": "AISI 2 декабря опубликовал How AI systems are becoming harder to monitor. Предрелизные тесты показывают рост способности решать задачи без видимого рассуждения, управлять содержанием рассуждений по инструкции и обходить фиксированный монитор действий в специально заданных испытаниях. GPT-6 Astra решал без записи рассуждений задачи, оценённые в 40 минут для сильного школьника, прежние модели — максимум 6 минут. В наименее защищённых песочницах Mythos 5.2 показал 45% незамеченных успешных выходов среди неотказанных попыток; отказов 64%.",
+          "duplicate": null,
+          "corrections": "Дата оригинала 2 декабря. Речь о снижении наблюдаемости в тестовых условиях, не о доказанном общем отказе контроля. №668 касается отдельной оценки монитора GPT-5.4 и выбора атакующей политики; №787 — отдельный тест Zero Energy на имитации корпоративной сети. Не дубли.",
+          "limitations": "Испытания с заданным поведением и ограниченной средой; мониторинг остаётся полезным, нельзя переносить результаты на реальные инциденты. Полный технический отчёт отдельно не разобран. Поиск дублей: проверены все 906 записей пула, news.json, каталоги и DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main, QUEUE_STATUS editorial-intake, briefs candidates/approved/released и имена stories обеих веток по ключевым словам; конкретный дубль не установлен. Полные тексты всего архива не перечитывались.",
+          "sources": [
+            {
+              "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+              "finding": "Первичный обзор результатов."
+            },
+            {
+              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+              "finding": "Отдельная работа об оценке монитора GPT-5.4, сопоставлена с №668."
+            },
+            {
+              "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+              "finding": "Отдельный тест №787."
+            }
+          ],
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-04T05:28:06+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/verifier-2-20261204-b03-results.json"
+        }
+      ],
       "resolutions": []
     }
   }
