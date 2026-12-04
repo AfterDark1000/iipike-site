@@ -793,6 +793,18 @@
           "source_url": "https://www.stepfun.com/step-5/"
         }
       ]
+    },
+    {
+      "key": "booz-allen",
+      "name": "Booz Allen",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "evidence": [
+        {
+          "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
+          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1559,6 +1571,19 @@
         {
           "article_id": "ai-models-of-day-20261201-03",
           "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ]
+    },
+    {
+      "key": "nvidia-aerial-sense",
+      "name": "NVIDIA Aerial Sense",
+      "status": "candidate",
+      "first_seen": "2026-12-04",
+      "company": "nvidia",
+      "evidence": [
+        {
+          "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
+          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ]
     }
