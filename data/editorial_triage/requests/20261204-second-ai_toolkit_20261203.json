@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261203",
+    "title": "ИИ-инструментарий: полезные открытые проекты",
+    "state": "collecting",
+    "primary_sequence": 865,
+    "members": [
+      {
+        "sequence": 846,
+        "pool_id": "n-d206e86bff948f1d"
+      },
+      {
+        "sequence": 865,
+        "pool_id": "n-8bee61d896b5e33a"
+      },
+      {
+        "sequence": 887,
+        "pool_id": "n-fb89575b05f0672d"
+      }
+    ],
+    "note": "№865 https://github.com/debpalash/voicestudio (проверить дату, зависимости, локальность, поддержку языков и лицензии); №887 https://github.com/pierridotite/mobile-agent-testers (проект с ноября, проверить требования и платные зависимости, реальный параллелизм). №897 и 898 кандидаты после проверки. Репозитории найдены, проекты самостоятельно не запускались. Открывать при наличии самостоятельной ценности и явного согласия главреда. №846 — JetBrains Air, мобильное управление программирующими агентами; отделять ранний доступ 15.11 от демонстрации мобильного приложения 01.12. Документация https://www.jetbrains.com/help/air/air-on-mobile.html ; демонстрация https://www.youtube.com/watch?v=S7fhzShnHxw ; уточнить доступность и ограничения."
+  }
+}
