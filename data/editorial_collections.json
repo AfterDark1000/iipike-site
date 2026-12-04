@@ -134,7 +134,7 @@
     {
       "group": "ai_editable_graphics_20261204",
       "title": "ИИ для редактируемой графики",
-      "state": "collecting",
+      "state": "ready_for_editor",
       "primary_sequence": 808,
       "members": [
         {
@@ -144,9 +144,13 @@
         {
           "sequence": 850,
           "pool_id": "n-5380ede6c85e4e35"
+        },
+        {
+          "sequence": 952,
+          "pool_id": "n-53b6a60178116eac"
         }
       ],
-      "note": "№808 — Baidu: превращение изображения в редактируемую векторную графику; №850 — Ming-Image-0.2-Design-Layer, разложение изображения на прозрачные слои; карточка модели с оригинальными примерами https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer . Проверить дату, лицензию, демонстрации, условия доступа; не смешивать с прежним Ming-Image-0.2-Design (№638). Общий вопрос — как редактировать результат генерации, а не просто получить картинку. Открытие только после отдельного одобрения."
+      "note": "№808 Baidu: https://github.com/baidu/Unlimited-SVG — редактируемая векторная графика. №850 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer — прозрачные слои; отличать от №638. №952 SpeLL https://doi.org/10.1145/3830398.3830697 — редактируемые 3D-эффекты из библиотеки ресурсов, работа 01.11, сообщение университета 03.12; сверить. Общий сюжет: возможность дорабатывать сгенерированное по элементам. Проверить лицензии, доступность, демонстрации и даты. Брать оригинальные иллюстрации, проверить права. Открыто по утверждению главреда."
     },
     {
       "group": "ai_education_experiments_20261129",
@@ -259,6 +263,23 @@
       ]
     },
     {
+      "group": "ai_intimate_image_law_20261204",
+      "title": "ИИ и закон: запрет сервисов виртуального раздевания и иск против xAI",
+      "state": "ready_for_editor",
+      "primary_sequence": 928,
+      "members": [
+        {
+          "sequence": 928,
+          "pool_id": "n-fb20f8cc39a97d60"
+        },
+        {
+          "sequence": 941,
+          "pool_id": "n-905953afa4aeda2f"
+        }
+      ],
+      "note": "№928 https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply — уточнить норму, дату и область действия. №941 https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/ — иск, не судебное решение. Два события с общей темой создания интимных изображений без согласия. Проверить точные юридические формулировки. Не публиковать такие изображения. Открыто с утверждённым горячим приоритетом (отдельная заявка)."
+    },
+    {
       "group": "ai_low_compute_retro_hardware_20261125",
       "title": "ИИ на старом и слабом железе",
       "state": "ready_for_editor",
@@ -282,6 +303,35 @@
           "pool_id": "n-4fd24093a1461ec1"
         }
       ]
+    },
+    {
+      "group": "ai_models_general_20261201_04",
+      "title": "Нейросети дня, 1–4 декабря 2026 г.: от индийской нейросети до модели с 2,74 триллиона параметров",
+      "state": "ready_for_editor",
+      "primary_sequence": 917,
+      "members": [
+        {
+          "sequence": 917,
+          "pool_id": "n-fea85aa16f5cd4ab"
+        },
+        {
+          "sequence": 946,
+          "pool_id": "n-30073375ab84d148"
+        },
+        {
+          "sequence": 948,
+          "pool_id": "n-1cd10d8a1480ca78"
+        },
+        {
+          "sequence": 951,
+          "pool_id": "n-c9cb8750827a0b7e"
+        },
+        {
+          "sequence": 977,
+          "pool_id": "n-55124cc56ef2156d"
+        }
+      ],
+      "note": "№917 MiniMax M4: https://github.com/MiniMax-AI/MiniMax-M4 — проверить 2,74T/66B и фактическую доступность весов. №946 https://huggingface.co/Qwen/Qwen4-35B-A3B ; №948 https://huggingface.co/RecursiveSI/flint-v1.1 ; №951 https://openeurollm.eu/blog/prelude-announcement ; №977 https://soket.ai/news/eka-1-launch-and-seed-round . События 1–4 декабря; сверить даты, веса, лицензии, контекст, цены и метрики по первоисточникам. Не смешивать обещание выпуска с релизом. Оригинальные графики с проверкой прав. Открыто по утверждению главреда."
     },
     {
       "group": "ai_models_of_day_20261202_03",
@@ -315,6 +365,39 @@
         }
       ],
       "note": "Релизы 1–3 декабря. №828 https://allenai.org/blog/molmoweb2 ; демо https://molmoweb.allen.ai/ . №832 https://fish.audio/blog/fish-audio-s3-pro/ — 68 языков, бесплатный вариант API, аудиопримеры. №852 https://allenai.org/blog/molmo3 ; демо https://narrative.allen.ai/molmo3 — 03.12, 4B/8B, пространственные навыки, открытые артефакты, оценки авторов; отдельный релиз от №828. №882 https://www.stepfun.com/step-5/ — 01.12 по датированным публикациям, официальный сайт индексируется, веса ещё не открыты; сравнение с Preview. №888 https://subq.ai/introducing-subq-savant — 4 млн контекста, $0,10/млн входных ($0,40 за 4 млн), $0,50/млн выходных отдельно; графики. №903 https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/ — 03.12, разработка приложений, не клиническое одобрение; схемы. Права на иллюстрации проверить. №830 не включать."
+    },
+    {
+      "group": "ai_models_specialized_20261203",
+      "title": "Нейросети дня, 3 декабря 2026 г.: специализированные модели",
+      "state": "ready_for_editor",
+      "primary_sequence": 918,
+      "members": [
+        {
+          "sequence": 918,
+          "pool_id": "n-9f27ec5da40b6e33"
+        },
+        {
+          "sequence": 947,
+          "pool_id": "n-5b4d4ce6066b77ba"
+        },
+        {
+          "sequence": 976,
+          "pool_id": "n-e8feed5cdff82f8a"
+        },
+        {
+          "sequence": 978,
+          "pool_id": "n-8527a94b2d59e263"
+        },
+        {
+          "sequence": 979,
+          "pool_id": "n-8dc9697714491a75"
+        },
+        {
+          "sequence": 980,
+          "pool_id": "n-244ec5673361314a"
+        }
+      ],
+      "note": "№918 https://bfl.ai/blog/flux-3-1 ; №947 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini ; №976 https://microsoft.ai/news/mai-transcribe-2-5/ ; №978 https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347 ; №979 https://huggingface.co/LightOriginsHQ/LightNav-0.5 ; №980 https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 . Сверить даты событий (ориентир 3 декабря), доступность, задачи, цены, лицензии и заявленные тесты. Для Microsoft проверить цену за час и языки. Оригинальные примеры и графики с проверкой прав. Открыто по утверждению главреда."
     },
     {
       "group": "ai_toolkit_20261203",
@@ -361,6 +444,23 @@
         }
       ],
       "note": "№674: Алексей Фатеев, llm.asm, запуск без обычной ОС; в текущем описании 22 КБ, в исходной карточке 24 КБ — перепроверить версии. №678: тот же автор, GLM-5.3-Flash 321B-A18B в платном Colab G4, RTX PRO 6000 Blackwell 96 ГБ VRAM, 176 GiB RAM, сжатые веса; скорость и расходы со слов автора, не проверены независимо. Сохранить для тематической подборки, не выпускать отдельно; прежнюю подборку о старом железе не менять."
+    },
+    {
+      "group": "amazon_formal_ai_verification_20261204",
+      "title": "Amazon пытается контролировать нейросети с помощью математики",
+      "state": "ready_for_editor",
+      "primary_sequence": 967,
+      "members": [
+        {
+          "sequence": 967,
+          "pool_id": "n-ef51164c5e16cce1"
+        },
+        {
+          "sequence": 968,
+          "pool_id": "n-7d4b272d12bedb4b"
+        }
+      ],
+      "note": "№967 Project C2: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss — заявлены >800 ошибок в 22 открытых проектах; проверить критерии и подтверждение. №968 AWS Greenlight: https://aws.amazon.com/greenlight/ — формальные правила для агентов, предварительная версия; не обещать непреодолимость или абсолютную безопасность. Общий сюжет — формальная математическая проверка результатов/действий ИИ. Сверить даты re:Invent, границы результатов и статус доступа. Оригинальные иллюстрации только с проверкой прав. Открыто по утверждению главреда."
     }
   ]
 }
