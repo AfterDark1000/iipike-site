@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-04",
-  "source": "data/editorial_triage/requests/20261204-second-triage-approved-routes.json",
+  "source": "data/editorial_triage/requests/20261204-second-ai_toolkit_20261203.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -4260,8 +4260,10 @@
     {
       "sequence": 808,
       "pool_id": "n-7092f5ca514269dc",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "defer",
+      "group": "ai_editable_graphics_20261204",
+      "group_primary": 808
     },
     {
       "sequence": 809,
@@ -4498,6 +4500,14 @@
       "decision": "manual"
     },
     {
+      "sequence": 846,
+      "pool_id": "n-d206e86bff948f1d",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_toolkit_20261203",
+      "group_primary": 865
+    },
+    {
       "sequence": 847,
       "pool_id": "n-978d15b9496dd8f9",
       "decision": "manual",
@@ -4514,6 +4524,14 @@
       "pool_id": "n-445f89227060bf49",
       "decision": "manual",
       "lane": "hold"
+    },
+    {
+      "sequence": 850,
+      "pool_id": "n-5380ede6c85e4e35",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_editable_graphics_20261204",
+      "group_primary": 808
     },
     {
       "sequence": 851,
@@ -4664,6 +4682,14 @@
       "pool_id": "n-228a762313761c81",
       "lane": "long",
       "decision": "bomb"
+    },
+    {
+      "sequence": 875,
+      "pool_id": "n-5e5fa42252ebf600",
+      "lane": "hold",
+      "decision": "defer",
+      "group": "ai_cinema_industry_20261204",
+      "group_primary": 875
     },
     {
       "sequence": 876,
