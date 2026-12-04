@@ -58,6 +58,29 @@ class VKRSS(unittest.TestCase):
                          "https://iipike.ru/articles/editorial-vk-story/")
         self.assertEqual(len(images), 1)
 
+    def test_legal_notes_mark_actual_vk_copy_only(self):
+        row = self.row("legal-story", title="Facebook в полном заголовке",
+                       summary="Павел Дуров в исходном анонсе.",
+                       vk_title="Meta и нейросети",
+                       vk_summary="Meta* и Instagram. Meta повторно. Moore Threads и MetaX.")
+        xml, images = vk.render(self.root, [row], settings=self.active())
+        item = ET.fromstring(xml).find("./channel/item")
+        self.assertEqual(item.findtext("title"), row["vk_title"])
+        desc = item.findtext("description")
+        self.assertIn("Meta* и Instagram*. Meta повторно.", desc)
+        self.assertNotIn("Meta**", desc)
+        self.assertEqual(desc.count("* Meta Platforms Inc."), 1)
+        self.assertNotIn("Павел Дуров", desc)
+        self.assertNotIn("Threads*", desc)
+        self.assertEqual(len(images), 1)
+
+    def test_title_only_has_note_without_modifying_title(self):
+        row = self.row("title-only", vk_title="Meta", vk_summary="Обычный анонс.")
+        xml, _ = vk.render(self.root, [row], settings=self.active())
+        item = ET.fromstring(xml).find("./channel/item")
+        self.assertEqual(item.findtext("title"), "Meta")
+        self.assertIn("<p>* Meta Platforms Inc.", item.findtext("description"))
+
     def test_missing_vk_copy_keeps_original_title_summary(self):
         row = self.row("plain-story")
         xml, _ = vk.render(self.root, [row], settings=self.active())
