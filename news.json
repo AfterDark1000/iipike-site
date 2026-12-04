@@ -11605,5 +11605,28 @@
     "products": [
       "copilot"
     ]
+  },
+  {
+    "title": "Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?",
+    "summary": "Cerence подала иск к ElevenLabs, заявив о нарушении пяти патентов. Претензии касаются голосовых агентов, платформы озвучки и API. Один из патентов описывает промежуточную реплику помощника, пока тот готовит ответ.",
+    "published": "2026-12-04",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076514/crnc-20260930.htm",
+    "cover": "assets/editorial/cerence-elevenlabs-voice-patent-lawsuit-20261119.webp",
+    "rubric": "news",
+    "vk_title": "⚖️ Cerence подала в суд на ElevenLabs из-за ПЯТИ патентов",
+    "vk_summary": "В иске фигурируют голосовые агенты, сервис озвучки и API ElevenLabs. Один из патентов описывает, как голосовой помощник произносит короткую реплику, пока готовит ответ. Суд пока не установил нарушения.",
+    "published_at_utc": "2026-12-04T15:45:49Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-19",
+    "id": "cerence-elevenlabs-voice-patent-lawsuit-20261119",
+    "url": "articles/cerence-elevenlabs-voice-patent-lawsuit-20261119/",
+    "topics": [
+      "audio",
+      "agents"
+    ],
+    "companies": [
+      "elevenlabs"
+    ],
+    "products": []
   }
 ]
