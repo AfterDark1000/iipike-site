@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261205-864-checkpoint55.json",
+  "request_sha256": "2c5c8479eeaff032050429492b1b6d091928ac8a9e90da820c6c30dca6e749c3",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-27d295907596dd9b",
+  "pool_sequence": 864,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-04T19:39:04.094668+00:00",
+  "note": "Проверены официальный анонс BAIR 02.12.2026, arXiv 2610.29932 (21.10), таблица FrontierCS 2, репозиторий. Декабрьский инфоповод — публичное представление результатов 20 моделей; 28/48 Opus, 26/48 Carbon и Argon, 24/48 Sonnet, 22/48 Astra. 5 часов, изолированный агент, проверка по скрытым задачам и метрикам; стоимость оценочная. Перелинковка по каталогу 6b11aa782680b012bd5ec515. Текст и соцпосты на утверждении."
+}
