@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_unusual_model_launches_20261203",
+    "title": "Как энтузиасты заставляют нейросети работать там, где никто не ожидал",
+    "state": "ready_for_editor",
+    "primary_sequence": 674,
+    "members": [
+      {
+        "sequence": 674,
+        "pool_id": "n-13d84a0fbee44558"
+      },
+      {
+        "sequence": 678,
+        "pool_id": "n-39b3935330ef3123"
+      },
+      {
+        "sequence": 983,
+        "pool_id": "n-f883b97264f369b6"
+      }
+    ],
+    "note": "№674: Алексей Фатеев, llm.asm https://github.com/alesha-pro/llm.asm — запуск без обычной ОС; 22/24 КБ, перепроверить версии. №678: тот же автор, GLM-5.3-Flash 321B-A18B в платном Colab G4, RTX PRO 6000 Blackwell 96 ГБ VRAM, 176 GiB RAM, сжатые веса. №983: развитие llm.asm, Qwen4-35B-A3B на RTX 3090 без Linux и стандартного стека CUDA; до 150 токенов/с заявлено автором. Сверить даты/коммиты, метрики, условия, объемы памяти и расходы; не выдавать авторские замеры за независимые, не смешивать три эксперимента. Оригинальные скриншоты с проверкой прав. Открыто по утверждению главреда, бомбический приоритет отдельной заявкой. Прежнюю подборку о старом железе не менять."
+  }
+}
