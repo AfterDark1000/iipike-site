@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_robot_motion_touch_20261205",
+    "title": "Роботы наступают. Как машины осваивают новые движения и ощущения",
+    "state": "ready_for_editor",
+    "primary_sequence": 1007,
+    "members": [
+      {
+        "sequence": 995,
+        "pool_id": "n-8afb08d916d79db9"
+      },
+      {
+        "sequence": 996,
+        "pool_id": "n-103a078f7e41ea75"
+      },
+      {
+        "sequence": 1007,
+        "pool_id": "n-db5c6a2a70ec0bfc"
+      },
+      {
+        "sequence": 1008,
+        "pool_id": "n-53e1812fdb5f2f50"
+      },
+      {
+        "sequence": 1010,
+        "pool_id": "n-a2c0107729fe926f"
+      }
+    ],
+    "note": "№995 RoboMo https://arxiv.org/abs/2612.06159 — движения по музыке и тексту. №996 RoboLINE https://arxiv.org/abs/2612.06297 — ориентация на говорящего в движении. №1007 SeeingTouch https://arxiv.org/abs/2612.06044 — тактильные данные как изображение на дисплее захвата. №1008 SageVLA-A2 https://arxiv.org/abs/2612.06090 — история наблюдений для манипуляций. №1010 DexNDF https://arxiv.org/abs/2612.06306 — перенос навыков захвата. Сверить даты, реальные аппараты, результаты и условия экспериментов, физические испытания отдельно от симуляций. Оригинальные схемы и демонстрации с проверкой прав. Открыто по утверждению главреда."
+  }
+}
