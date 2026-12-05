@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "228fb4626e8e6c40a4044772a0895f022f8c7abc",
-  "source_blob_sha": "8096323e25e085b28cd6ab9aa809351c80261a85",
-  "snapshot_date": "2026-12-04",
+  "source_commit": "62a55665542c40b16e08466ae385f4e05e614c35",
+  "source_blob_sha": "1955aa6fd67ebe93d382e3bdd24d45c944ea6886",
+  "snapshot_date": "2026-12-05",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b12f17fda40f44389cc59eb",
+      "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
+      "dzen_url": "https://dzen.ru/a/axLxf9pA9EOJzFnr",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Голливудские звёзды хотят сохранить право на собственное лицо и голос даже после смерти. 30 ноября британский профсоюз работников индустрии развлечений Equity опубликовал открытое письмо министру культуры Великобритании Лизе Нэнди с требованием законодательно защитить людей от несанкционированного создания цифровых двойников. Обращение подписали более пяти тысяч членов профсоюза, в том числе Кейт Бланшетт, Кейт Уинсл",
+      "published_at_utc": "2026-12-05T06:01:50+00:00"
+    },
+    {
+      "dzen_id": "6b12e0752680b012bd6644ef",
+      "title": "Claude перебрался на наручные часы и готов разговаривать даже без смартфона",
+      "dzen_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Отправляясь на прогулку с нейросетью, телефон можно оставить дома. 1 декабря Anthropic выпустила официальное приложение Claude для Apple Watch. Причём доступно оно даже пользователям бесплатного тарифа. С нейросетью можно начать новый голосовой разговор или продолжить один из недавних. В настройках приложения доступны выбор модели, голоса, языка и скорости речи. Claude с вашего разрешения узнает, где вы находитесь, з",
+      "published_at_utc": "2026-12-05T04:01:46+00:00"
+    },
     {
       "dzen_id": "6b12cb2a2680b012bd65b5b6",
       "title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
