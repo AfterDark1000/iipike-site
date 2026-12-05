@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261205",
+    "title": "ИИ-инструментарий: новые инструменты от разработчиков",
+    "state": "collecting",
+    "primary_sequence": 989,
+    "members": [
+      {
+        "sequence": 989,
+        "pool_id": "n-794f5c7408ec713a"
+      },
+      {
+        "sequence": 1012,
+        "pool_id": "n-5b55d9719cddbce6"
+      }
+    ],
+    "note": "№989 Forma https://github.com/wrong-nebula/forma — компактный движок 3D-моделирования для ИИ-агентов, не полная замена Blender. №1012 OfflaneAI https://offlaneai.com — браузерные инструменты, заявлена локальная обработка. Уточнить даты релизов, лицензии, условия доступа и действительно локальные операции. Оригинальные скриншоты с проверкой прав. №988 KiTherm кандидат только после проверки и нового решения главреда. Не менять готовую подборку №865. Продолжать накопление, не открывать до отдельного одобрения."
+  }
+}
