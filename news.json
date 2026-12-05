@@ -11817,5 +11817,32 @@
       "mistral"
     ],
     "products": []
+  },
+  {
+    "title": "Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA",
+    "summary": "Энтузиаст Caveman Tech оптимизировал сборку llama.cpp и получил 49,9 токена в секунду на GTX 1660 Super против 44,1 у DGX Spark в опубликованном тесте той же модели.",
+    "published": "2026-12-05",
+    "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731",
+    "cover": "assets/editorial/gtx-1660-super-dgx-spark-llama-cpp-20261201.webp",
+    "rubric": "news",
+    "vk_title": "💻 Семилетняя видеокарта обогнала современный СУПЕРКОМПЬЮТЕР",
+    "vk_summary": "Энтузиаст раскрыл потенциал GTX 1660 Super, изменив два параметра сборки программы для запуска локальных нейросетей.",
+    "published_at_utc": "2026-12-05T09:45:53Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-01",
+    "id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+    "url": "articles/gtx-1660-super-dgx-spark-llama-cpp-20261201/",
+    "topics": [
+      "engineering",
+      "infrastructure",
+      "models"
+    ],
+    "companies": [
+      "nvidia",
+      "ggml-org"
+    ],
+    "products": [
+      "llama-cpp"
+    ]
   }
 ]

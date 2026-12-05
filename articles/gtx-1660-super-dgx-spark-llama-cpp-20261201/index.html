@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Энтузиаст Caveman Tech оптимизировал сборку llama.cpp и получил 49,9 токена в секунду на GTX 1660 Super против 44,1 у DGX Spark в опубликованном тесте той же модели."><meta property="og:type" content="article">
+<meta property="og:title" content="Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA"><meta property="og:description" content="Энтузиаст Caveman Tech оптимизировал сборку llama.cpp и получил 49,9 токена в секунду на GTX 1660 Super против 44,1 у DGX Spark в опубликованном тесте той же модели.">
+<meta property="og:image" content="https://iipike.ru/assets/editorial/gtx-1660-super-dgx-spark-llama-cpp-20261201.webp">
+<meta property="og:url" content="https://iipike.ru/articles/gtx-1660-super-dgx-spark-llama-cpp-20261201/"><meta property="article:published_time" content="2026-12-05T09:45:53Z">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA", "mainEntityOfPage": "https://iipike.ru/articles/gtx-1660-super-dgx-spark-llama-cpp-20261201/", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "Хроники Пикирующего ИИ"}, "datePublished": "2026-12-05T09:45:53Z", "image": "https://iipike.ru/assets/editorial/gtx-1660-super-dgx-spark-llama-cpp-20261201.webp"}</script>
+<link rel="canonical" href="https://iipike.ru/articles/gtx-1660-super-dgx-spark-llama-cpp-20261201/"><title>Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA — ХПИИ</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/entities.css">
+<link rel="alternate" type="application/rss+xml" href="../../feed.xml" title="Новости ХПИИ">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml"></head>
+<body><header class="header"><div class="wrap bar">
+<a class="logo" href="../../index.html"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu"><a href="../">Статьи</a><a href="../../index.html">Главная</a></nav></div></header>
+<main class="wrap"><div class="article-title"><a href="../">← Все статьи</a>
+<p class="kicker"><a href="../../rubrics/news/">Новости ИИ</a></p><h1>Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA</h1>
+<p class="summary">Энтузиаст Caveman Tech оптимизировал сборку llama.cpp и получил 49,9 токена в секунду на GTX 1660 Super против 44,1 у DGX Spark в опубликованном тесте той же модели.</p><p class="date">Опубликовано: 5 декабря 2026 · 14:45</p><nav class="topic-links" aria-label="Темы статьи"><a href="../../topics/engineering/">Инженерия и устройства</a><a href="../../topics/infrastructure/">Инфраструктура ИИ</a><a href="../../topics/models/">Модели и исследования</a></nav><nav class="article-entity-links" aria-label="Компании и продукты статьи"><span class="article-entity-links-label">Компании и продукты</span><a href="../../entities/companies/nvidia/"><img src="../../assets/entity-icons/nvidia.svg" alt="" loading="lazy">NVIDIA</a><a href="../../entities/companies/ggml-org/"><img src="../../assets/entity-icons/ggml-org.svg" alt="" loading="lazy">ggml-org (команда открытого проекта)</a><a href="../../entities/products/llama-cpp/"><img src="../../assets/entity-icons/llama-cpp.svg" alt="" loading="lazy">llama.cpp</a></nav></div>
+<figure class="cover"><img src="../../assets/editorial/gtx-1660-super-dgx-spark-llama-cpp-20261201.webp" alt="Обложка: Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA" width="1600" height="900"></figure>
+<section class="article-body"><aside class="sources"><h3>Первоисточник</h3>
+<a href="https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731" target="_blank" rel="noopener noreferrer">Caveman Tech — результаты тестирования GTX 1660 Super ↗</a>
+</aside><article class="article-text"><p class="lead"><strong>Семилетняя игровая видеокарта с 6 ГБ памяти обошла в генерации текста машину со 128 ГБ.</strong></p>
+<p>1 декабря разработчик под псевдонимом <em>Caveman Tech</em> опубликовал результаты экспериментов с <strong>GeForce GTX 1660 Super</strong>.</p>
+<p>На старой игровой видеокарте с 6 ГБ памяти он запустил нейросеть Llama 3.1 8B и сравнил полученные результаты с опубликованными тестами <strong>NVIDIA DGX Spark</strong>, специализированного компьютера для работы с искусственным интеллектом.</p>
+<p>Одна и та же модель, один и тот же тест генерации текста.</p>
+<ul class="editorial-list"><li>GTX 1660 Super: <strong>49,9 токена в секунду</strong>.</li><li>DGX Spark: <strong>44,1 токена в секунду</strong>.</li></ul>
+<p>Старушка оказалась быстрее на 13%.</p>
+<h2>Семь лет зря пылилась?</h2>
+<p>Видеокарты серии GTX 16 лишены тензорных ядер, специально предназначенных для ускорения вычислений нейросетей.</p>
+<p>При стандартной сборке <strong>llama.cpp</strong>, программы для локального запуска языковых моделей, использовался неэффективный для этих видеокарт способ вычислений.</p>
+<p>Энтузиаст изменил параметры сборки и задействовал более подходящий алгоритм.</p>
+<p>В тесте с Mistral 7B скорость обработки входящего текста выросла со 147 до 768 токенов в секунду. Более чем в пять раз.</p>
+<figure class="editorial-inline-figure"><img loading="lazy" decoding="async" src="../../assets/editorial/inline/gtx-1660-super-dgx-spark-llama-cpp-20261201/owner-20b7640c5147552790a7073d7d090b98.webp" alt=""></figure>
+<h2>В чём старушка всё-таки проигрывает?</h2>
+<p>У DGX Spark целых 128 ГБ общей памяти. На нём запускаются гораздо более крупные нейросети.</p>
+<p>Да и с обработкой пользовательских запросов современный компьютер справляется почти в семь раз быстрее.</p>
+<p>Преимущество GTX 1660 Super проявилось именно при генерации ответа небольшой нейросетью, которая целиком помещается в её видеопамяти. Здесь существенную роль играет пропускная способность памяти, а она у старой видеокарты выше: 336 против 273 ГБ/с.</p>
+<h2>Доставайте старые видеокарты</h2>
+<p>Недавно энтузиасты уже удивляли нас своими экспериментами: нейросеть уместили на дискету, а компьютер из 80-х превратили в ИИ-программиста.</p>
+<a class="editorial-related-card" href="https://iipike.ru/articles/ai-low-compute-retro-hardware-20261121/" aria-label="По теме: Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?"><img loading="lazy" decoding="async" src="../../assets/editorial/ai-low-compute-retro-hardware-20261121.webp" alt=""><span class="editorial-related-card-copy"><span class="editorial-related-card-eyebrow">По теме</span><span class="editorial-related-card-title">Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?</span><span class="editorial-related-card-meta">Новости ИИ · 1 декабря 2026</span></span></a>
+<p>Теперь очередь дошла до старых игровых видеокарт.</p>
+<p>Caveman Tech выложил подробные результаты тестирования и <a class="editorial-inline-link" href="https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731" target="_blank" rel="noopener noreferrer">инструкции на GitHub</a>.</p>
+<p>Пригодятся они и владельцам GTX 1650 и GTX 1660 Ti.</p></article></section></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
+<script defer src="../../assets/social-footer.js"></script></body></html>
