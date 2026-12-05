@@ -10,3 +10,5 @@ Before committing, run:
 - `python3 -m unittest discover -s tests -p 'test_approved_publisher.py' -v`
 
 Review the complete diff, including every paginated archive and rubric page. Include generated changes in the same PR and merge only after passing CI. Also check affected feeds, topic/entity/dossier pages, and the original article; the archive helper deliberately does not write those. Do not weaken existing publication or editorial validation. A scheduled publisher may reconcile only canonical archive/rubric listing drift after its existing safety tests, without changing the source catalog or queue.
+
+If an owner-approved correction already exists in editorial-intake and the current published approved source, verify both against each other and synchronize any stale main editorial_inbox/stories mirror in the same PR. Preserve original revisions in Git history; never silently alter intake records or bypass the published-inbox audit.
