@@ -11963,5 +11963,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода",
+    "summary": "Эрик Реймонд рассказал, как с помощью GPT-6.2 Sol за 12 дней провёл 131 цикл проверки Reposurgeon и исправил 1013 дефектов.",
+    "published": "2026-12-05",
+    "source_url": "https://x.com/esrtweet/status/2126312548098044183",
+    "cover": "assets/editorial/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp",
+    "rubric": "news",
+    "vk_title": "💻 Тысяча исправленных ОШИБОК без единой строчки кода вручную",
+    "vk_summary": "Эрик Реймонд рассказал о двенадцатидневном марафоне с GPT-6.2 Sol, который закончился только тогда, когда нейросеть начала находить совершенно экзотические дефекты.",
+    "published_at_utc": "2026-12-05T14:45:47Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-27",
+    "id": "eric-raymond-reposurgeon-gpt-62-sol-audit-20261127",
+    "url": "articles/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127/",
+    "topics": [
+      "development",
+      "models"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "gpt-6"
+    ]
   }
 ]
