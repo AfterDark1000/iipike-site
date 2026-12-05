@@ -11794,5 +11794,28 @@
       "meta"
     ],
     "products": []
+  },
+  {
+    "title": "Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд",
+    "summary": "Mistral представила Crashtral для быстрого прогнозирования деформации автомобилей при лобовых столкновениях. Модель помогает отбирать перспективные конструкции до подробных симуляций и физических краш-тестов.",
+    "published": "2026-12-05",
+    "source_url": "https://arxiv.org/html/2612.04257v1#S5.SS3",
+    "cover": "assets/editorial/mistral-crashtral-car-crash-prediction-20261203.webp",
+    "rubric": "news",
+    "vk_title": "🚗 ИИ научился проводить виртуальные КРАШ-ТЕСТЫ",
+    "vk_summary": "Нейросеть Crashtral предсказывает деформацию автомобиля при лобовом столкновении, позволяя инженерам быстрее отсеивать неудачные конструктивные решения.",
+    "published_at_utc": "2026-12-05T08:30:57Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-03",
+    "id": "mistral-crashtral-car-crash-prediction-20261203",
+    "url": "articles/mistral-crashtral-car-crash-prediction-20261203/",
+    "topics": [
+      "engineering",
+      "models"
+    ],
+    "companies": [
+      "mistral"
+    ],
+    "products": []
   }
 ]
