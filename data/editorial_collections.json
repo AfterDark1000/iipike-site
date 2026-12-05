@@ -417,6 +417,35 @@
       "note": "№918 https://bfl.ai/blog/flux-3-1 ; №947 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini ; №976 https://microsoft.ai/news/mai-transcribe-2-5/ ; №978 https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347 ; №979 https://huggingface.co/LightOriginsHQ/LightNav-0.5 ; №980 https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 . Сверить даты событий (ориентир 3 декабря), доступность, задачи, цены, лицензии и заявленные тесты. Для Microsoft проверить цену за час и языки. Оригинальные примеры и графики с проверкой прав. Открыто по утверждению главреда."
     },
     {
+      "group": "ai_robot_motion_touch_20261205",
+      "title": "Роботы наступают. Как машины осваивают новые движения и ощущения",
+      "state": "ready_for_editor",
+      "primary_sequence": 1007,
+      "members": [
+        {
+          "sequence": 995,
+          "pool_id": "n-8afb08d916d79db9"
+        },
+        {
+          "sequence": 996,
+          "pool_id": "n-103a078f7e41ea75"
+        },
+        {
+          "sequence": 1007,
+          "pool_id": "n-db5c6a2a70ec0bfc"
+        },
+        {
+          "sequence": 1008,
+          "pool_id": "n-53e1812fdb5f2f50"
+        },
+        {
+          "sequence": 1010,
+          "pool_id": "n-a2c0107729fe926f"
+        }
+      ],
+      "note": "№995 RoboMo https://arxiv.org/abs/2612.06159 — движения по музыке и тексту. №996 RoboLINE https://arxiv.org/abs/2612.06297 — ориентация на говорящего в движении. №1007 SeeingTouch https://arxiv.org/abs/2612.06044 — тактильные данные как изображение на дисплее захвата. №1008 SageVLA-A2 https://arxiv.org/abs/2612.06090 — история наблюдений для манипуляций. №1010 DexNDF https://arxiv.org/abs/2612.06306 — перенос навыков захвата. Сверить даты, реальные аппараты, результаты и условия экспериментов, физические испытания отдельно от симуляций. Оригинальные схемы и демонстрации с проверкой прав. Открыто по утверждению главреда."
+    },
+    {
       "group": "ai_toolkit_20261203",
       "title": "Пять ИИ-инструментов, о которых вы могли не знать",
       "state": "ready_for_editor",
@@ -446,9 +475,26 @@
       "note": "№865 VoiceStudio: https://github.com/debpalash/voicestudio ; локальная речь, проверить зависимости/языки. №846 JetBrains Air: https://www.jetbrains.com/help/air/air-on-mobile.html ; ранний доступ 15.11, мобильное демо 01.12, вычисления удалённые. №887 https://github.com/pierridotite/mobile-agent-testers ; проверить параллелизм и зависимости. №897 https://draftmux.raine.dev/ ; https://github.com/raine/draftmux ; MIT, Windows/Linux/macOS, Claude Code/pi. №898 https://github.com/Guitarist-Tools/guitarist.tools ; https://guitarist.tools/app.html (демо не открылось); разделение дорожек desktop, Python 3.12/FFmpeg/extraction engine; Gemini API опционален. Проверить требования, лицензии, оригинальные скриншоты и права. Не обещать бесплатность сторонних API. Открыто по утверждению главреда."
     },
     {
+      "group": "ai_toolkit_20261205",
+      "title": "ИИ-инструментарий: новые инструменты от разработчиков",
+      "state": "collecting",
+      "primary_sequence": 989,
+      "members": [
+        {
+          "sequence": 989,
+          "pool_id": "n-794f5c7408ec713a"
+        },
+        {
+          "sequence": 1012,
+          "pool_id": "n-5b55d9719cddbce6"
+        }
+      ],
+      "note": "№989 Forma https://github.com/wrong-nebula/forma — компактный движок 3D-моделирования для ИИ-агентов, не полная замена Blender. №1012 OfflaneAI https://offlaneai.com — браузерные инструменты, заявлена локальная обработка. Уточнить даты релизов, лицензии, условия доступа и действительно локальные операции. Оригинальные скриншоты с проверкой прав. №988 KiTherm кандидат только после проверки и нового решения главреда. Не менять готовую подборку №865. Продолжать накопление, не открывать до отдельного одобрения."
+    },
+    {
       "group": "ai_unusual_model_launches_20261203",
       "title": "Как энтузиасты заставляют нейросети работать там, где никто не ожидал",
-      "state": "collecting",
+      "state": "ready_for_editor",
       "primary_sequence": 674,
       "members": [
         {
@@ -458,9 +504,13 @@
         {
           "sequence": 678,
           "pool_id": "n-39b3935330ef3123"
+        },
+        {
+          "sequence": 983,
+          "pool_id": "n-f883b97264f369b6"
         }
       ],
-      "note": "№674: Алексей Фатеев, llm.asm, запуск без обычной ОС; в текущем описании 22 КБ, в исходной карточке 24 КБ — перепроверить версии. №678: тот же автор, GLM-5.3-Flash 321B-A18B в платном Colab G4, RTX PRO 6000 Blackwell 96 ГБ VRAM, 176 GiB RAM, сжатые веса; скорость и расходы со слов автора, не проверены независимо. Сохранить для тематической подборки, не выпускать отдельно; прежнюю подборку о старом железе не менять."
+      "note": "№674: Алексей Фатеев, llm.asm https://github.com/alesha-pro/llm.asm — запуск без обычной ОС; 22/24 КБ, перепроверить версии. №678: тот же автор, GLM-5.3-Flash 321B-A18B в платном Colab G4, RTX PRO 6000 Blackwell 96 ГБ VRAM, 176 GiB RAM, сжатые веса. №983: развитие llm.asm, Qwen4-35B-A3B на RTX 3090 без Linux и стандартного стека CUDA; до 150 токенов/с заявлено автором. Сверить даты/коммиты, метрики, условия, объемы памяти и расходы; не выдавать авторские замеры за независимые, не смешивать три эксперимента. Оригинальные скриншоты с проверкой прав. Открыто по утверждению главреда, бомбический приоритет отдельной заявкой. Прежнюю подборку о старом железе не менять."
     },
     {
       "group": "amazon_formal_ai_verification_20261204",
