@@ -1,11 +1,61 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "62a55665542c40b16e08466ae385f4e05e614c35",
-  "source_blob_sha": "1955aa6fd67ebe93d382e3bdd24d45c944ea6886",
+  "source_commit": "f42750b933bba34e718377c63af69516cfaac43c",
+  "source_blob_sha": "be0b0c965db4703bd82419e37d90c3a3ed1b7854",
   "snapshot_date": "2026-12-05",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1348d834e0bf79e4ab4b28",
+      "title": "Канада готовится отключать государственные сайты после хакерских атак с применением ИИ",
+      "dzen_url": "https://dzen.ru/a/axNI2DTgv3nkq0so",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Хакеры получили доступ примерно к 125 тысячам документов, содержащих коммерческую и военную информацию. 30 ноября правительство Канады сообщило, что на протяжении нескольких недель обнаруживало подозрительную активность внутри своих компьютерных сетей...",
+      "published_at_utc": "2026-12-05T16:01:11+00:00"
+    },
+    {
+      "dzen_id": "6b1337cd34e0bf79e4ab1766",
+      "title": "Немое кино зазвучит. В CapCut пришла нейросеть для озвучки целых сцен",
+      "dzen_url": "https://dzen.ru/a/axM3zTTgv3nkqxdm",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Из готовой озвучки нейросеть выделяет даже голос одного конкретного персонажа. 30 ноября китайская ByteDance представила Seed Audio 1.5. Модель анализирует видеоряд и определяет, в какой момент должны звучать реплики, музыка и шумы окружающего мира...",
+      "published_at_utc": "2026-12-05T12:00:31+00:00"
+    },
+    {
+      "dzen_id": "6b13188b34e0bf79e4aac00a",
+      "title": "Google добавит кнопку «не учиться» на ваших поисковых запросах, но есть подвох",
+      "dzen_url": "https://dzen.ru/a/axMYizTgv3nkqsAK",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Удаление истории поиска не избавит Google от данных, уже отобранных для обучения нейросетей. 30 ноября компания объявила о разделении двух настроек: сохранения поисковой активности и её использования для обучения ИИ...",
+      "published_at_utc": "2026-12-05T14:00:40+00:00"
+    },
+    {
+      "dzen_id": "6b130a5c2680b012bd674772",
+      "title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
+      "dzen_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "У нейросети в новом офисном пакете будет даже собственный курсор. 30 ноября на конференции re:Invent компания Amazon представила три новых приложения в составе AWS Quick: текстовый редактор Quick Docs, электронные таблицы Quick Sheets и редактор презентаций Quick Slides...",
+      "published_at_utc": "2026-12-05T08:02:45+00:00"
+    },
+    {
+      "dzen_id": "6b12f94d34e0bf79e4aa646e",
+      "title": "Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160",
+      "dzen_url": "https://dzen.ru/a/axL5TTTgv3nkqmRu",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "По налоговому праву кандидат набрал 100 из 100 при среднем балле 30,18. На первом этапе государственного экзамена в Южной Корее единственная ошибка была в вопросе о государственных финансах. Он прошёл и второй этап, а потом выложил результаты в блоге...",
+      "published_at_utc": "2026-12-05T10:01:18+00:00"
+    },
     {
       "dzen_id": "6b12f17fda40f44389cc59eb",
       "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
