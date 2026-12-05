@@ -3,7 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const {ageMinutes, dueAgeMinutes, evaluateRun, latestNonCancelled,
   evaluatePagesBuilds, evaluateNewsPool, selectedReleaseFromLogs, verifySitePublication,
-  unrecoveredPublisherFailures, canAutoCloseIncident} = require('../scripts/watchdog.js');
+  productionPublisherRuns, unrecoveredPublisherFailures, canAutoCloseIncident} = require('../scripts/watchdog.js');
 const NOW = Date.parse('2026-11-06T10:00:00Z');
 const run = (date, conclusion='success') => ({created_at:date, status:'completed', conclusion, html_url:'https://github.com/example'});
 
@@ -54,6 +54,40 @@ test('failed publisher run alarms even if latest workflow finished green without
     runs,'2026-11-06T09:45:00Z',NOW).length,0);
   assert.equal(unrecoveredPublisherFailures(
     runs,null,NOW).length,2);
+});
+
+test('issue #655: technical branch failure cannot trigger or hide a production alarm', async () => {
+  const technical = {...run('2026-11-06T09:59:00Z','failure'),
+    id:655, head_branch:'fix/archive-consistency-guard-20261205', event:'push'};
+  const healthy = {...run('2026-11-06T09:45:00Z'), id:1, head_branch:'main', event:'schedule'};
+  const productionFailure = {...run('2026-11-06T09:50:00Z','failure'),
+    id:2, head_branch:'main', event:'push'};
+  const technicalGreen = {...technical, id:3, conclusion:'success'};
+  const technicalRunning = {...technical, id:4, status:'in_progress', conclusion:null};
+  const unknown = {...technical, id:5, head_branch:null};
+  let returned = [technical, unknown, healthy];
+  const github = {rest:{actions:{listWorkflowRuns:async args => {
+    assert.deepEqual(args, {owner:'AfterDark1000',repo:'iipike-site',
+      workflow_id:'site-first-scheduled-release.yml',branch:'main',per_page:20});
+    return {data:{workflow_runs:returned}};
+  }}}};
+  let runs = await productionPublisherRuns(github);
+  assert.deepEqual(runs.map(r=>r.id), [1]);
+  assert.equal(evaluateRun('publisher',runs,85,NOW,'url'),null);
+  assert.equal(unrecoveredPublisherFailures(runs,'2026-11-06T09:40:00Z',NOW).length,0);
+
+  // Even a main-branch YAML failure with no jobs must be retained.
+  returned = [technicalGreen, technicalRunning, productionFailure, healthy];
+  runs = await productionPublisherRuns(github);
+  assert.deepEqual(runs.map(r=>r.id), [2,1]);
+  assert.match(evaluateRun('publisher',runs,85,NOW,'url'),/failure/);
+  assert.deepEqual(unrecoveredPublisherFailures(runs,
+    '2026-11-06T09:45:00Z',NOW).map(r=>r.id),[2]);
+
+  // A technical success cannot mask a missing production heartbeat.
+  returned = [technicalGreen];
+  runs = await productionPublisherRuns(github);
+  assert.match(evaluateRun('publisher',runs,85,NOW,'url'),/Не найден завершённый запуск/);
 });
 
 test('scheduled future slot is not overdue', () => {
