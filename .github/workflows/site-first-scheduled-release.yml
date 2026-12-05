@@ -38,6 +38,8 @@ jobs:
   release-due-one:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Read current production code and full Git refs
         uses: actions/checkout@v4
