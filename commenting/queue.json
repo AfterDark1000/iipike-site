@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T20:54:47.447086Z",
+  "updated_at": "2026-12-05T23:14:02.012609Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
-      "last_success_at": "2026-12-05T20:54:47.447086Z",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "last_success_at": "2026-12-05T23:14:02.012609Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
-      "last_success_at": "2026-12-05T20:54:47.447086Z",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "last_success_at": "2026-12-05T23:14:02.012609Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
+      "status": "error",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
       "last_success_at": "2026-12-05T20:54:47.447086Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
-      "last_success_at": "2026-12-05T20:54:47.447086Z",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "last_success_at": "2026-12-05T23:14:02.012609Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
-      "last_success_at": "2026-12-05T20:54:47.447086Z",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "last_success_at": "2026-12-05T23:14:02.012609Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T20:54:47.447086Z",
-      "last_success_at": "2026-12-05T20:54:47.447086Z",
+      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "last_success_at": "2026-12-05T23:14:02.012609Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -73,11 +73,11 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Обработано статей: 2"
   },
   "usage": {
     "date": "2026-12-06",
-    "attempted": 3
+    "attempted": 5
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -408,10 +408,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-05T23:14:02.012609Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-05T23:14:02.012609Z"
     },
     {
       "id": "9368242de7e19a50870bae54",
@@ -446,10 +450,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Странно слышать про «восстание машин» в контексте реальных угроз. Куда вероятнее, что мы просто вовремя не заметим, как отдали алгоритмам все ключевые доступы.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-05T23:14:02.012609Z",
+      "reason": "Взял цитату про незаметное внедрение ИИ и порассуждал о реальном риске потери контроля.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-05T23:14:02.012609Z"
     },
     {
       "id": "228b6177719876d96383e4c3",
@@ -2226,69 +2234,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "2ae6cdb43b27c382396b348c",
-      "title": "Нейросеть без Linux: энтузиаст написал операционную систему на 24 КБ для запуска Qwen3 — она загружается за 74 миллисекунды",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/29/neiroset-bez-linux-entuziast-napisal-operacionnuiu-sistemu-na-24-kb-dlia-zapuska-qwen3-ona-zagruzaetsia-za-74-millisekundy.html",
-      "published_at": "2026-11-28T22:27:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T23:58:12.729525Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Запуск за 74 миллисекунды впечатляет, но модель Qwen3-0.6B всё-таки крошечная. Интересно, сколько времени ушло на написание самого ассемблерного кода ради такого ускорения.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-28T23:58:12.729525Z",
-      "reason": "Зацепился за рекордную скорость загрузки легкой модели на ассемблере.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-28T23:58:12.729525Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "4052ae02309322ad7f4aa83f",
-      "title": "Смартфоны Samsung Galaxy S27 получат десятки новых функций Galaxy AI — их обнаружили в бета-версии One UI 9.5",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/29/smartfony-samsung-galaxy-s27-polucat-desiatki-novyx-funkcii-galaxy-ai-ix-obnaruzili-v-beta-versii-one-ui-95.html",
-      "published_at": "2026-11-28T22:18:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T23:58:12.729525Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-28T23:58:12.729525Z",
-      "reason": "Не прошёл проверку: Статья указывает, что функции упираются в софтовый идентификатор версии ИИ (20271) и код приложений, а не в «аппаратный замок», поэтому фактическая предпосылка",
-      "fact_review": "rejected",
-      "generated_at": "2026-11-28T23:58:12.729525Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "64823e85ba137a00240efd86",
-      "title": "ИИ-система получила разрешение FDA оценивать риск рака груди на пять лет вперёд",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/28/ii-sistema-polucila-razresenie-fda-ocenivat-risk-raka-grudi-na-piat-let-vpered.html",
-      "published_at": "2026-11-28T20:59:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T23:58:12.729525Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как клиники будут внедрять этот код для страховок. Получается, алгоритм одобрили, а реальная оплата таких прогнозов появится только через полтора года.",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-11-29T07:11:57.298647Z",
-      "reason": "Зацепился за дату ввода кода CPT и затронул вопрос страхового возмещения.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-29T07:11:57.298647Z"
     }
   ]
 }
