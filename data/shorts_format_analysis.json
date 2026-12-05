@@ -1,193 +1,167 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-04T03:36:00Z",
-  "status": "ok",
+  "generated_at_utc": "2026-12-05T11:12:47Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "hiJt2x5BVes",
-      "url": "https://www.youtube.com/shorts/hiJt2x5BVes",
-      "title": "🛍️ Buying Tech at a Village Market?😂😂 #highlights #comedy #lifeisbutadream #funny #comedymoments",
-      "channel": "VIRATIAN KITABUL 18",
-      "published_at": "2026-12-02T11:17:19Z",
-      "duration_seconds": 11,
-      "views": 31730,
-      "likes": 114,
-      "subscribers": 320,
+      "id": "pqfzGT5_tDs",
+      "url": "https://www.youtube.com/shorts/pqfzGT5_tDs",
+      "title": "😱 3 Simple Science Experiments That Looks Like A Magic🪄🧪 #shorts",
+      "channel": "Prabu's Fact Zone",
+      "published_at": "2026-12-03T11:35:32Z",
+      "duration_seconds": 39,
+      "views": 199695,
+      "likes": null,
+      "subscribers": 55400,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-04T03:36:00Z",
+      "statistics_checked_at": "2026-12-05T11:12:47Z",
       "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": 1036.5,
-      "rank_score": 13.63,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 5152.0,
+      "rank_score": 14.69,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "На видео показан диалог двух мужчин на рынке у прилавка со старыми весовыми гирями. Один мужчина одет в светлую рубашку с полотенцем на плече (продавец), второй — в футболку с принтом (покупатель). Смена кадров между планами собеседников.",
-        "observed_audio": "Разговор на иностранном языке (бенгали или хинди) с эмоциональной интонацией между двумя мужчинами.",
-        "hook_0_3s": "Покупатель с улыбкой обращается к продавцу у весов, задавая абсурдный вопрос о покупке килограмма мобильных телефонов.",
+        "observed_visuals": "demonstration of science experiments, including ice cubes, a candle under glass, and an orange in water",
+        "observed_audio": "speech in a foreign language with an energetic pacing",
+        "hook_0_3s": "a white object being held over a candle flame with tongs",
         "timeline": [
           {
-            "time": "00:00 - 00:01",
-            "visible_action": "Продавец улыбается, покупатель в футболке с принтом говорит у прилавка с весами.",
-            "editing": "Прямая склейка",
+            "time": "00:00",
+            "visible_action": "tongs holding an egg over a candle",
+            "editing": "fast cuts",
             "confidence": "seen"
           },
           {
-            "time": "00:02 - 00:04",
-            "visible_action": "Смена ракурса на продавца, затем обратно на покупателя, который жестикулирует руками.",
-            "editing": "Смена кадра (резкий монтаж)",
+            "time": "00:04",
+            "visible_action": "number 3 countdown on screen, water poured, ice cubes and thread placed",
+            "editing": "transition and cuts",
             "confidence": "seen"
           },
           {
-            "time": "00:05 - 00:07",
-            "visible_action": "Продавец удивленно смотрит, покупатель продолжает шутить и показывать жесты.",
-            "editing": "Смена кадра",
+            "time": "00:14",
+            "visible_action": "number 2 countdown, candle in plate with colored water, covered by glass",
+            "editing": "jump cuts",
             "confidence": "seen"
           },
           {
-            "time": "00:08 - 00:10",
-            "visible_action": "Продавец указывает пальцем и эмоционально отвечает покупателю.",
-            "editing": "Смена кадра",
+            "time": "00:31",
+            "visible_action": "number 1 countdown, orange peeled and dropped into a glass of water compared to unpeeled one",
+            "editing": "cut to new scene",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Юмористический диалог-скетч с абсурдным запросом покупателя в привычной бытовой обстановке и реакцией продавца.",
-        "transfer_to_hpii": "Использовать механику абсурдного заказа для новости об ИИ: показ диалога, где пользователь просит у «обычного сервиса» невозможную техническую функцию генерации будущего, а система отвечает в духе рынка.",
-        "what_not_to_copy": "Не копировать визуальный ряд рынка, старые весы, одежду персонажей и дословный текст реплик.",
-        "limitations": "Перевод реплик не производился детально, оценивалась только визуальная и общая звуковая драматургия.",
+        "format_mechanic": "compilation of DIY science experiments with countdown numbers and voiceover",
+        "transfer_to_hpii": "demonstrating quick visual proofs or visual logic steps for an AI news digest",
+        "what_not_to_copy": "cluttered watermarks, rapid jarring transitions, and non-informative filler b-roll",
+        "limitations": "audio language is not transcribed word-for-word, only general observation",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-04T03:36:04Z",
+      "analyzed_at_utc": "2026-12-05T11:12:55Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "OhK3zORvANo",
-      "url": "https://www.youtube.com/shorts/OhK3zORvANo",
-      "title": "All Human Body Organs Explained in 3D 😱 | Amazing Human Anatomy Facts | Full Body GuideEnglish",
-      "channel": "Vlog Se Gyan Tak – Chandan",
-      "published_at": "2026-11-28T05:21:09Z",
-      "duration_seconds": 177,
-      "views": 342461,
-      "likes": 13237,
-      "subscribers": 59500,
+      "id": "WZ-1-WnfqsA",
+      "url": "https://www.youtube.com/shorts/WZ-1-WnfqsA",
+      "title": "Why Is the Sea Salty? 🌊 The Surprising Science Behind Ocean Water! #shorts",
+      "channel": "How to do!",
+      "published_at": "2026-12-03T13:55:31Z",
+      "duration_seconds": 31,
+      "views": 33924,
+      "likes": 170,
+      "subscribers": 27,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-04T03:36:00Z",
+      "statistics_checked_at": "2026-12-05T11:12:47Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 240.5,
-      "rank_score": 12.61,
+      "growth_views_per_hour": 1012.7,
+      "rank_score": 13.62,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Animated skeleton character with muscular details standing in a lab setting, presenting various anatomical organs with playful gestures and close-up CGI diagrams.",
-        "observed_audio": "Voiceover in Hindi explaining human organs with comedic commentary, accompanied by upbeat background music and sound effects.",
-        "hook_0_3s": "Animated skeleton points to itself on a blue background while voiceover introduces the human body.",
+        "observed_visuals": "Animated video showing prehistoric characters (caveman, woman, boy, dog) on a beach. The caveman tastes ocean water, gets disgusted, and then an educational animation explains the water cycle, rain dissolving minerals, rivers carrying salt to the sea, and evaporation leaving salt behind.",
+        "observed_audio": "Voiceover explaining why the ocean is salty, accompanied by sound effects (water splashes, comedic sound effects for the caveman's reaction, background music).",
+        "hook_0_3s": "A caveman stands on a beach near the ocean with his family, asking why the ocean is salty while scooping water into his hands.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Skeleton standing in a lab setting pointing to its chest.",
-            "editing": "Direct shot with 3D anatomical overlay.",
+            "visible_action": "Wide shot of a beach with prehistoric characters standing near the ocean.",
+            "editing": "Direct cut",
             "confidence": "seen"
           },
           {
             "time": "00:02",
-            "visible_action": "Close-up CGI rendering of internal organs like brain, heart, and lungs.",
-            "editing": "Fast transition with callout labels.",
+            "visible_action": "Caveman scoops ocean water and drinks it.",
+            "editing": "Zoom in",
             "confidence": "seen"
           },
           {
-            "time": "00:08",
-            "visible_action": "Skeleton touching its head to introduce the brain.",
-            "editing": "Zoom-in to animated brain cross-section.",
+            "time": "00:05",
+            "visible_action": "Caveman reacts with disgust, making a funny face; family laughs.",
+            "editing": "Character expressions cut",
             "confidence": "seen"
           },
           {
-            "time": "00:17",
-            "visible_action": "Skeleton gesturing towards its chest, showing the heart.",
-            "editing": "Animation zoom into beating heart graphics.",
+            "time": "00:10",
+            "visible_action": "Animation transitions to rain falling on mountains and washing minerals into rivers.",
+            "editing": "Scene transition to mountains",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:20",
+            "visible_action": "Animation shows water evaporation from the sea leaving salt behind, followed by underwater coral reef scenes.",
+            "editing": "Pan and zoom through water cycle steps",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:27",
+            "visible_action": "Return to beach scene where caveman holds a cup of water, looking displeased while the boy points and smiles.",
+            "editing": "Cut back to characters",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Anatomy explainer led by an anthropomorphic skeleton mascot using comedic tone, rapid object breakdowns, and visual metaphors.",
-        "transfer_to_hpii": "An AI agent breaking down complex algorithmic neural networks or internal code architectures using a humorous mascot character to simplify deep tech concepts for users.",
-        "what_not_to_copy": "Excessive reliance on anatomical jargon and humorous tropes that distract from core technical insights.",
-        "limitations": "Rapid transitions and specific visual text callouts might require manual verification for exact medical terms.",
+        "format_mechanic": "Educational storytelling using animated characters to explain a scientific phenomenon through a humorous narrative arc.",
+        "transfer_to_hpii": "Use a character-driven humorous explainer format to break down complex or surprising AI news (e.g., how an AI model trains on data just like rivers wash minerals into the sea).",
+        "what_not_to_copy": "Do not copy the prehistoric theme or the specific joke about drinking seawater.",
+        "limitations": "Audio lyrics and precise dialogue wording are summarized rather than fully transcribed.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-04T03:36:13Z",
+      "analyzed_at_utc": "2026-12-05T11:13:02Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "u_4Gg2AJDck",
-      "url": "https://www.youtube.com/shorts/u_4Gg2AJDck",
-      "title": "😱 3 Simple Science Experiments That Look Like Magic✨🧪 #shorts",
-      "channel": "Prabu's Fact Zone",
-      "published_at": "2026-11-30T05:45:25Z",
-      "duration_seconds": 38,
-      "views": 48473,
+      "id": "Ltx5hLy_dkM",
+      "url": "https://www.youtube.com/shorts/Ltx5hLy_dkM",
+      "title": "🍧💐🍦 #piyumaliedirisinghe #shorts #new #short #funny #usa #funnyshorts #ytshorts #ytshortsindia #song",
+      "channel": "P & E Vibez",
+      "published_at": "2026-11-30T12:00:08Z",
+      "duration_seconds": 120,
+      "views": 130765,
       "likes": null,
-      "subscribers": 54600,
+      "subscribers": 32700,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-04T03:36:00Z",
+      "statistics_checked_at": "2026-12-05T11:12:47Z",
       "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 37.6,
-      "rank_score": 8.95,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Видео содержит демонстрацию различных научно-популярных экспериментов и фокусов: с бумагой на воде, со стаканом и стрелками, с бутылкой и воздушным шаром, с салфетками и стаканами с подкрашенной водой, а также с летающим на нитке бумажным призраком при помощи магнита.",
-        "observed_audio": "Мужской закадровый голос на другом языке комментирует происходящие эксперименты, звучат переходы между пунктами.",
-        "hook_0_3s": "Крупный план рук, опускающих бумажку с скрепкой на воду в стакане, быстро задающий интригу.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Руки кладут бумажку со скрепкой в стакан с водой.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04 - 00:10",
-            "visible_action": "Демонстрация фокуса со стрелками на бумаге за стаканом воды.",
-            "editing": "Переход с анимированной цифрой три",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:11 - 00:19",
-            "visible_action": "Мужчина пытается надуть шарик на горлышке бутылки, затем проделывает дырочку внизу бутылки.",
-            "editing": "Переход с цифрой два",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:25",
-            "visible_action": "Салфетки соединяют стаканы с разноцветной водой.",
-            "editing": "Наложение эмодзи лайков",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26 - 00:37",
-            "visible_action": "Изготовление бумажного призрака на нитке и демонстрация его парения под действием магнита.",
-            "editing": "Переход с цифрой один и финальные склейки",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Подборка занимательных научно-популярных опытов с динамичной сменой кадров, закадровыми комментариями и обратным отсчетом.",
-        "transfer_to_hpii": "Использовать механику смены кадров и динамичный отсчет для подачи подборки новостей об искусственном интеллекте или свежих ИИ-инструментах.",
-        "what_not_to_copy": "Не следует копировать фокусы с водой и бумагой, а также чужой аудиоряд и визуальный стиль оформления.",
-        "limitations": "Анализ основывается исключительно на визуальном и звуковом ряде видеоролика.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-04T03:36:21Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 587.5,
+      "rank_score": 12.12,
+      "viral_status": "candidate_verified_stats",
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "Ltx5hLy_dkM",
+      "code": "analysis_failed"
+    }
+  ]
 }
