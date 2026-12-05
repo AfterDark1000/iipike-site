@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 369 · **В каталоге Дзена подтверждены:** 350 · **Не подтверждены, уже на сайте:** 18 · **Не подтверждены, ждут сайт:** 1
+**Всего одобренных:** 369 · **В каталоге Дзена подтверждены:** 350 · **Не подтверждены, уже на сайте:** 19 · **Не подтверждены, ждут сайт:** 0
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -32,6 +32,7 @@
 | 16 | [Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-olivia-rent-eviction-raleigh-20261119.md) | 05.12.2026, 18:30 | [На сайте](https://iipike.ru/articles/ai-olivia-rent-eviction-raleigh-20261119/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-olivia-rent-eviction-raleigh-20261119.webp) |
 | 17 | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.md) | 05.12.2026, 19:45 | [На сайте](https://iipike.ru/articles/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp) |
 | 18 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/gpt-62-astra-historical-drawings-1808-20261124.md) | 05.12.2026, 21:01 | [На сайте](https://iipike.ru/articles/gpt-62-astra-historical-drawings-1808-20261124/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-62-astra-historical-drawings-1808-20261124.webp) |
+| 19 | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-robot-companion-ethics-20261202.md) | 05.12.2026, 22:15 | [На сайте](https://iipike.ru/articles/china-robot-companion-ethics-20261202/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -39,7 +40,7 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-robot-companion-ethics-20261202.md) | **Не ранее 05.12.2026 22:07 (Усть-Катав)** | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
+| — | Нет материалов | — | — | — |
 
 ## 3. Подтверждены опубликованными в Дзене
 
