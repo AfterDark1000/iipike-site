@@ -2,19 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 366
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 367
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **05.12.2026 18:30 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **05.12.2026 19:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 19:37 (Усть-Катав)**; пауза до 05.12.2026 19:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp) |
-| **2** | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-62-astra-historical-drawings-1808-20261124.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 20:37 (Усть-Катав)**; пауза до 05.12.2026 19:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-62-astra-historical-drawings-1808-20261124.webp) |
-| **3** | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-robot-companion-ethics-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 21:37 (Усть-Катав)**; пауза до 05.12.2026 19:30 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
+| **1** | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-62-astra-historical-drawings-1808-20261124.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 20:52 (Усть-Катав)**; пауза до 05.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-62-astra-historical-drawings-1808-20261124.webp) |
+| **2** | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-robot-companion-ethics-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 05.12.2026 21:52 (Усть-Катав)**; пауза до 05.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -28,6 +27,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://iipike.ru/articles/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127/) | 05.12.2026 19:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp) |
 | [Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили](https://iipike.ru/articles/ai-olivia-rent-eviction-raleigh-20261119/) | 05.12.2026 18:30 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-olivia-rent-eviction-raleigh-20261119.webp) |
 | [Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи](https://iipike.ru/articles/nvidia-aerial-sense-cellular-drone-tracking-20261201/) | 05.12.2026 17:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-aerial-sense-cellular-drone-tracking-20261201.webp) |
 | [Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram](https://iipike.ru/articles/telegram-dictator-mac-ai-agent-20261202/) | 05.12.2026 16:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/telegram-dictator-mac-ai-agent-20261202.webp) |
