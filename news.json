@@ -11725,5 +11725,31 @@
       "openai"
     ],
     "products": []
+  },
+  {
+    "title": "Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент",
+    "summary": "Британский парламентский комитет запросил у Anthropic полный отчёт независимой организации METR или удалённые из публичной версии материалы и объяснение причин их исключения.",
+    "published": "2026-12-05",
+    "source_url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+    "cover": "assets/editorial/anthropic-metr-report-uk-parliament-20261127.webp",
+    "rubric": "news",
+    "vk_title": "📑 Британские депутаты запросили отчёт Anthropic БЕЗ КУПЮР",
+    "vk_summary": "Независимые исследователи обнаружили, что темпы развития нейросетей компании примерно удвоились. Однако значительную часть доказательств Anthropic исключила из публичной версии отчёта.",
+    "published_at_utc": "2026-12-05T04:45:45Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-11-27",
+    "id": "anthropic-metr-report-uk-parliament-20261127",
+    "url": "articles/anthropic-metr-report-uk-parliament-20261127/",
+    "topics": [
+      "safety",
+      "society",
+      "models"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
