@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 981,
+      "pool_id": "n-70b54d76a6851852",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 982,
+      "pool_id": "n-0887e4a78a51642b",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не установлены первичная работа ТГУ и результаты исследования внимания студентов.",
+      "verification_task": "Найти первичный анонс/научную работу, дату, выборку, используемые датчики, методику, результаты и ограничения; отличить демонстрацию от доказанной эффективности."
+    },
+    {
+      "sequence": 984,
+      "pool_id": "n-a962efa8e9ff8c6e",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 985,
+      "pool_id": "n-95449ab79fe1c5d4",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Утверждение автора о создании Linux-совместимого ядра агентами Gemini за семь часов.",
+      "verification_task": "Найти оригинальные исходники и демонстрацию; установить, что создано, какие компоненты переиспользованы, время, вклад человека и агентов, отличие от ранее опубликованных OS-проектов."
+    },
+    {
+      "sequence": 986,
+      "pool_id": "n-4c94522b97bf6a2b",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не найден оригинал демонстрации персонального учителя из старой камеры.",
+      "verification_task": "Установить автора, дату, исходную демонстрацию, модели Claude/Gemini и реальную функциональность; проверить, что камера списанная, характер обратной связи и ограничения."
+    },
+    {
+      "sequence": 987,
+      "pool_id": "n-8cf4ce86872631e5",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не найдены исходная демонстрация и фильм, степень автономности режиссуры не установлена.",
+      "verification_task": "Найти публикацию Анджело Манало, фильм и исходники движка Rust; проверить дату, вклад Claude Code и человека, происхождение архивных материалов и синтез звука."
+    },
+    {
+      "sequence": 988,
+      "pool_id": "n-5c670d693a6c7e8e",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не подтверждены доступность и лицензия KiTherm и авторство ИИ.",
+      "verification_task": "Найти репозиторий, дату релиза, лицензию, платформы, описание теплового моделирования, вклад Claude и ограничения расчётов."
+    },
+    {
+      "sequence": 990,
+      "pool_id": "n-cd3cca152b314f77",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 991,
+      "pool_id": "n-3b967ec027bebd52",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 992,
+      "pool_id": "n-4cb875fa8c036c79",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 993,
+      "pool_id": "n-b845905d65b31875",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 994,
+      "pool_id": "n-4d233fcb8e8623e4",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 997,
+      "pool_id": "n-ac83f1683ca0dde4",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 998,
+      "pool_id": "n-283d5072a1846d52",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 999,
+      "pool_id": "n-058ce40c5ace5053",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1000,
+      "pool_id": "n-63cb14c196622b61",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1001,
+      "pool_id": "n-058b02e571a9a449",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не найдена исходная научная работа о предсказании диабета за десять лет.",
+      "verification_task": "Найти оригинал, дату, популяцию UK Biobank и Дании, тип диабета, выборку, метрики, валидацию и смысл горизонта прогнозирования."
+    },
+    {
+      "sequence": 1002,
+      "pool_id": "n-ae6e41076dd1310e",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1003,
+      "pool_id": "n-76802c55601ffaae",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1004,
+      "pool_id": "n-bd81f46973836b4b",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1005,
+      "pool_id": "n-e6ccbfb3a9271d01",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1006,
+      "pool_id": "n-acc40f0908c2cae4",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1009,
+      "pool_id": "n-ff9773d3ba93bafd",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1011,
+      "pool_id": "n-9ebc49b235af9d0a",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Не подтверждены размер счёта, связь с ИИ и обстоятельства уведомления Google.",
+      "verification_task": "Найти оригинальное сообщение автора и документы о начислениях; проверить валюту, услуги, сумму, задержку уведомления, дату события и позицию Google. HN https://news.ycombinator.com/item?id=50760520"
+    },
+    {
+      "sequence": 1013,
+      "pool_id": "n-29f47e78f4c577b0",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1014,
+      "pool_id": "n-67c381181e95bb9b",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1015,
+      "pool_id": "n-a22ac22f580a4fb5",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1016,
+      "pool_id": "n-a987ac0c75d424db",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1017,
+      "pool_id": "n-a193e0a25575c267",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1018,
+      "pool_id": "n-54964a95fe4c80d4",
+      "lane": "short",
+      "decision": "short"
+    }
+  ]
+}
