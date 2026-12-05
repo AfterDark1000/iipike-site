@@ -22,6 +22,7 @@ import sys
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.social_release_delay import rss_watermark
+from scripts.site_legal_notes import dzen_body
 BASE = "https://iipike.ru"
 FILE = "vk-rss.xml"
 CONFIG = "data/vk_rss_export.json"
@@ -168,9 +169,11 @@ def render(root, rows, *, settings=None):
         url = BASE + "/" + row["url"]
         title = row.get("vk_title", row["title"])
         summary = row.get("vk_summary", row["summary"])
+        # Only the visible VK teaser/title count, not the full site article.
+        marked_summary = dzen_body('<p>' + escape(summary) + '</p>', title)
         description = ('<p><img src="' + escape(img_url, quote=True)
                        + '" alt="' + escape(title, quote=True)
-                       + '"></p><p>' + escape(summary) + '</p>')
+                       + '"></p>' + marked_summary)
         items.append(
             "<item><title>" + escape(title) + "</title>"
             "<link>" + escape(url) + "</link>"
