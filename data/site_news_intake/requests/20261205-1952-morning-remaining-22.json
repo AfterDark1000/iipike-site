@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "Сбер выпустил приложение для общения с глухими без переводчика",
+      "source_url": "https://penzavzglyad.ru/news/213273/sber-zapustil-pervoe-v-mire-prilozhenie-s-iskusstvennym-intellektom-dlya-perevoda-russkogo-zhestovogo-yazyka",
+      "summary": "4 декабря: Мира, перевод русского жестового языка; проверить заявление о мировом первенстве.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Российские учёные подключили ИИ к изучению внимания студентов",
+      "source_url": "https://www.nkj.ru/prtnews/60981/",
+      "summary": "2–4 декабря: ТГУ показал систему сопоставления движений глаз, пульса и учебных результатов.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Энтузиаст запустил Qwen4 на видеокарте без операционной системы и драйверов",
+      "source_url": "https://news.nabulines.com/2026/12/04",
+      "summary": "4 декабря: RTX 3090 без Linux и CUDA; со слов автора, найти оригинал.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Claude за четыре дня написал настольную операционную систему",
+      "source_url": "https://news.nabulines.com/2026/12/04",
+      "summary": "4 декабря: ядро 739 КБ, MIT; со слов автора, проверить отличие от прежних проектов.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Команда нейросетей Gemini написала ядро Linux на Rust за семь часов",
+      "source_url": "https://news.nabulines.com/2026/12/04",
+      "summary": "4 декабря: запуск Sway, zsh, btop; со слов автора, проверить вклад и оригинал.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Списанную настольную камеру превратили в персонального учителя",
+      "source_url": "https://www.whatpeoplemade.com/day/2026-12-04.html",
+      "summary": "4 декабря: обратная связь по рукописным конспектам через Claude и Gemini; со слов автора.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Claude научился самостоятельно режиссировать документальные фильмы",
+      "source_url": "https://www.whatpeoplemade.com/day/2026-12-04.html",
+      "summary": "4 декабря: Анджело Манало показал Claude Code и движок Rust для архивных материалов и синтезированного звука; со слов автора.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Инженер создал бесплатный симулятор нагрева печатных плат с помощью Claude",
+      "source_url": "https://www.whatpeoplemade.com/day/2026-12-04.html",
+      "summary": "4 декабря: KiTherm, моделирование тепловых процессов; со слов автора, код написан ИИ.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Для нейросетей создали миниатюрную альтернативу Blender",
+      "source_url": "https://fervorai.dev/briefings/2026-12-04-1509/",
+      "summary": "4 декабря: Forma в трендах GitHub, 3D-движок Rust для агентов; установить дату релиза.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Amazon начала убирать говорящие ИИ-игрушки из продажи",
+      "source_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "3–4 декабря: предварительное одобрение товаров, фильтрация и родительский контроль; продолжение ноябрьской истории.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "YouTube собирается лишить полностью нейросетевую музыку части доходов",
+      "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "summary": "4 декабря: заявленные меры по выплатам, маркировке и синтетическим голосам; проверить сроки и условия.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "OpenAI подключила нейросети к поиску ошибок в бизнес-процессах",
+      "source_url": "https://openai.com/business/customer-stories/intuit/",
+      "summary": "3 декабря: Intuit NightFalcon; заявлено 87% реальных уязвимостей среди найденных проблем.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "В фундаментальных библиотеках для работы нейросетей обнаружили 66 неизвестных ошибок",
+      "source_url": "https://arxiv.org/abs/2612.05654",
+      "summary": "3 декабря: TensorLean, формальная проверка FlashAttention, DeepGEMM и Liger Kernel.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Мозг робота уменьшили на 60% и запустили даже на Raspberry Pi",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "4 декабря: Ash-Droid и Ash-Libero, сравнения с π0.5 в симуляции; проверить физические испытания.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Человекоподобных роботов научили танцевать под музыку с учётом законов физики",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "summary": "4 декабря: RoboMo, генерация движений по тексту и музыке; найти препринт.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Робота научили поворачиваться к говорящему человеку, не прекращая движения",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "summary": "4 декабря: RoboLINE, изображение и пространственный звук для навигации; найти оригинал.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Исследователи попытались сократить потребление памяти длинноконтекстных нейросетей на 90%",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "summary": "4 декабря: Ark, выборочное сохранение и сжатие информации, модели до 2 млрд параметров; найти препринт.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "ElevenLabs объединила генерацию изображений, видео, музыки и озвучки в одном API",
+      "source_url": "https://zlio.com/daily/2026-12-04.html",
+      "summary": "Зацепка 4 декабря: звуковые эффекты и синхронизация губ; найти официальный анонс.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "ИИ-агентам доверили самостоятельно управлять рекламой в Google",
+      "source_url": "https://zlio.com/daily/2026-12-04.html",
+      "summary": "Зацепка 4 декабря: Emergent, уточнить возможности и дату запуска.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Xiaomi готовит ИИ-очки, отслеживающие движения глаз",
+      "source_url": "https://zlio.com/daily/2026-12-04.html",
+      "summary": "Зацепка 4 декабря: предварительное бронирование, камера 50 Мп, ожидаемая презентация 10 декабря; проверить.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Нейросеть пытается предсказывать развитие диабета за десять лет до диагноза",
+      "source_url": "https://artificialprism.com/daily/2026-12-04/",
+      "summary": "Зацепка 4 декабря: почти 20 тысяч участников UK Biobank и 1700 жителей Дании; найти исследование и дату.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Higgsfield превращает фотографии в мультфильмы",
+      "source_url": "https://artificialprism.com/daily/2026-12-04/",
+      "summary": "Сообщение 3 декабря: Isekai, короткая анимация из фото и видео; найти официальный анонс.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    }
+  ]
+}
