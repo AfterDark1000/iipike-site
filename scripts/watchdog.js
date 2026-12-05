@@ -24,6 +24,16 @@ function latestNonCancelled(runs) {
 // A later green workflow check is not proof the failed release actually
 // reached the site. Compare failed run timestamps to LAST public publication.
 // Returning one stable component incident prevents issue spam during retries.
+async function productionPublisherRuns(github) {
+  // Filter at the API so technical branch runs cannot consume the 20-run window.
+  // Defend locally as well: a test branch can have an invalid workflow with no jobs.
+  const response = await github.rest.actions.listWorkflowRuns({
+    owner: OWNER, repo: SITE, workflow_id: 'site-first-scheduled-release.yml',
+    branch: 'main', per_page: 20
+  });
+  return (response.data.workflow_runs || []).filter(run => run.head_branch === 'main');
+}
+
 function unrecoveredPublisherFailures(runs, newestPublication, nowMs) {
   const publishedMs = Date.parse(newestPublication || '');
   return runs.filter(r => r.status === 'completed' && r.conclusion === 'failure' &&
@@ -180,7 +190,7 @@ async function main({github, context, core}) {
   // A healthy later cron proves the scheduler ran, not that a failed article shipped.
   // Remember the exact failed release ID from the real publication step logs.
   try {
-    const r = await runs(SITE, 'site-first-scheduled-release.yml');
+    const r = await productionPublisherRuns(github);
     checked.add('site-scheduler-heartbeat');
     const problem = evaluateRun('очереди iipike.ru', r, 85, now,
       'https://github.com/' + OWNER + '/' + SITE + '/actions/workflows/site-first-scheduled-release.yml');
@@ -398,5 +408,5 @@ async function main({github, context, core}) {
   await core.summary.addRaw(summary.join('\n') + '\n').write();
 }
 module.exports = {main, ageMinutes, dueAgeMinutes, latestNonCancelled,
-  unrecoveredPublisherFailures, evaluateRun,
+  productionPublisherRuns, unrecoveredPublisherFailures, evaluateRun,
   evaluatePagesBuilds, evaluateNewsPool, selectedReleaseFromLogs, verifySitePublication, canAutoCloseIncident};
