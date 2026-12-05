@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-04",
-  "source": "data/editorial_triage/requests/20261204-evening-brain-decoding-919-962.json",
+  "approved_date": "2026-12-05",
+  "source": "data/editorial_triage/requests/20261205-evening-30-approved.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -5380,6 +5380,186 @@
       "decision": "linked_secondary",
       "group": "ai_models_specialized_20261203",
       "group_primary": 918
+    },
+    {
+      "sequence": 981,
+      "pool_id": "n-70b54d76a6851852",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 982,
+      "pool_id": "n-0887e4a78a51642b",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 984,
+      "pool_id": "n-a962efa8e9ff8c6e",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 985,
+      "pool_id": "n-95449ab79fe1c5d4",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 986,
+      "pool_id": "n-4c94522b97bf6a2b",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 987,
+      "pool_id": "n-8cf4ce86872631e5",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 988,
+      "pool_id": "n-5c670d693a6c7e8e",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 990,
+      "pool_id": "n-cd3cca152b314f77",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 991,
+      "pool_id": "n-3b967ec027bebd52",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 992,
+      "pool_id": "n-4cb875fa8c036c79",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 993,
+      "pool_id": "n-b845905d65b31875",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 994,
+      "pool_id": "n-4d233fcb8e8623e4",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 997,
+      "pool_id": "n-ac83f1683ca0dde4",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 998,
+      "pool_id": "n-283d5072a1846d52",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 999,
+      "pool_id": "n-058ce40c5ace5053",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1000,
+      "pool_id": "n-63cb14c196622b61",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1001,
+      "pool_id": "n-058b02e571a9a449",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1002,
+      "pool_id": "n-ae6e41076dd1310e",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1003,
+      "pool_id": "n-76802c55601ffaae",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1004,
+      "pool_id": "n-bd81f46973836b4b",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1005,
+      "pool_id": "n-e6ccbfb3a9271d01",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1006,
+      "pool_id": "n-acc40f0908c2cae4",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1009,
+      "pool_id": "n-ff9773d3ba93bafd",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1011,
+      "pool_id": "n-9ebc49b235af9d0a",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1013,
+      "pool_id": "n-29f47e78f4c577b0",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1014,
+      "pool_id": "n-67c381181e95bb9b",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1015,
+      "pool_id": "n-a22ac22f580a4fb5",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1016,
+      "pool_id": "n-a987ac0c75d424db",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1017,
+      "pool_id": "n-a193e0a25575c267",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1018,
+      "pool_id": "n-54964a95fe4c80d4",
+      "lane": "short",
+      "decision": "short"
     }
   ]
 }
