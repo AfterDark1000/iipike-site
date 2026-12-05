@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:37:13.534151Z",
+  "updated_at": "2026-12-05T17:09:37.873951Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
-      "last_success_at": "2026-12-05T12:37:13.534151Z",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
+      "last_success_at": "2026-12-05T17:09:37.873951Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 2
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
-      "last_success_at": "2026-12-05T12:37:13.534151Z",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
+      "last_success_at": "2026-12-05T17:09:37.873951Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
+      "status": "error",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
       "last_success_at": "2026-12-05T12:37:13.534151Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
-      "last_success_at": "2026-12-05T12:37:13.534151Z",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
+      "last_success_at": "2026-12-05T17:09:37.873951Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
-      "last_success_at": "2026-12-05T12:37:13.534151Z",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
+      "last_success_at": "2026-12-05T17:09:37.873951Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T12:37:13.534151Z",
-      "last_success_at": "2026-12-05T12:37:13.534151Z",
+      "checked_at": "2026-12-05T17:09:37.873951Z",
+      "last_success_at": "2026-12-05T17:09:37.873951Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-12-05",
-    "attempted": 15
+    "attempted": 18
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -135,12 +135,14 @@
       "first_seen_at": "2026-12-04T21:59:19.637049Z",
       "views": null,
       "comments": null,
-      "status": "read_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Логика железная: переходить на новые стандарты надо не потому, что взломают сегодня, а из-за привычки копить чужие зашифрованные архивы. Полезная паранойя на годы вперед.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-05T07:37:07.051483Z",
-      "reason": "Не удалось прочитать статью целиком (TimeoutError)"
+      "last_attempt_at": "2026-12-05T17:09:37.873951Z",
+      "reason": "Зацепился за фразу про сценарий «собрать сейчас, расшифровать потом» и оценил практический смысл заблаговременного перехода.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-05T17:09:37.873951Z"
     },
     {
       "id": "86196b24c39c20e126b79a75",
@@ -322,12 +324,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Покажите мне этого энтузиаста, который будет обучать модель на каллиграфических записках императоров. Там впору не дата-сайентистов звать, а криптограмов-медиевистов.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-05T07:37:07.051483Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2026-12-05T17:09:37.873951Z",
+      "reason": "Выделил деталь про распознавание почерков исторических личностей и добавил иронии насчет сложности такой разметки.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-05T17:09:37.873951Z"
     },
     {
       "id": "13cac3e4f0e967fc44bc1a77",
@@ -434,10 +438,14 @@
       "first_seen_at": "2026-12-04T14:05:58.419906Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Восемьсот участников для сбора базы — цифра внушительная, но интересно, как модель справляется с диалектами жестов в разных городах. Без живой практики в реальных магазинах или поликлиниках тут точно не обойтись.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-05T17:09:37.873951Z",
+      "reason": "Оперся на цифру в 800 участников и поднял вопрос о региональных особенностях жестового языка.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-05T17:09:37.873951Z"
     },
     {
       "id": "91c218b96ebbb051296aa171",
@@ -2403,40 +2411,6 @@
       "source_name": "iXBT.com",
       "source_url": "https://www.ixbt.com/news/2026/11/28/lenovo-nacala-predustanavlivat-na-nekotorye-svoi-pk-chatgpt-a-openai-predlagaet-bonusy-pokupateliam-takix-sistem.html",
       "published_at": "2026-11-28T17:51:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T18:25:40.838248Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "3a7f9c08f1475b0270efff20",
-      "title": "OpenAI и Anthropic заподозрили во взломе RSA: учёные обсуждают слухи об алгоритме, способном поставить под угрозу безопасность всего интернета",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/28/openai-i-anthropic-zapodozrili-vo-vzlome-rsa-ucenye-obsuzdaiut-sluxi-ob-algoritme-sposobnom-postavit-pod-ugrozu-bezopasnost-vsego-interneta.html",
-      "published_at": "2026-11-28T13:55:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-28T18:25:40.838248Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "92ea1dba304d6ac52cff0fd8",
-      "title": "Nvidia разогнала обучение ИИ-моделей до 13 эксафлопс на 12 288 ускорителях",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/28/nvidia-razognala-obucenie-ii-modelei-do-13-eksaflops-na-12-288-uskoriteliax.html",
-      "published_at": "2026-11-28T13:10:00Z",
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-11-28T18:25:40.838248Z",
