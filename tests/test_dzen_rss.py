@@ -129,33 +129,6 @@ class DzenRssTests(unittest.TestCase):
         self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", "Meta"))
         self.assertIn("<p>* ", dzen_body("<p>Текст.</p>", extra="Instagram"))
 
-    def test_legal_pilot_is_draft_only_additive_and_removable(self):
-        from PIL import Image
-        from scripts.build_dzen_rss import LEGAL_PILOT_SOURCE, LEGAL_PILOT_PAGE, LEGAL_PILOT_COVER
-        Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
-        source, page, cover = (self.root / p for p in
-                               (LEGAL_PILOT_SOURCE, LEGAL_PILOT_PAGE, LEGAL_PILOT_COVER))
-        source.parent.mkdir(parents=True)
-        source.write_text(("Meta и Instagram. Meta повторно. " * 10) + "\n\n" +
-                          ("Контрольный абзац. " * 12), encoding="utf-8")
-        page.write_text('<meta name="robots" content="noindex,nofollow,noarchive">')
-        cover.parent.mkdir(parents=True)
-        Image.new("RGB", (960, 540), "red").save(cover, "JPEG")
-        self.settings.update(mode="draft", cutover_at_utc=PUB, max_items=1)
-        xml, _ = render_bundle(self.root, [self.row], settings=self.settings)
-        items = self.items(xml)
-        self.assertEqual(len(items), 2)
-        self.assertIn("legal-02.html", items[0].findtext("guid"))
-        self.assertIn("НЕ ПУБЛИКОВАТЬ", items[0].findtext("title"))
-        self.assertIn("Meta* и Instagram*", items[0].findtext("{" + CONTENT_NS + "}encoded"))
-        self.assertEqual(items[1].findtext("guid"), "https://iipike.ru/" + self.row["url"])
-        active, _ = render_bundle(self.root, [self.row], settings=dict(self.settings, mode="active"))
-        self.assertEqual(len(self.items(active)), 1)
-        source.unlink()
-        clean, _ = render_bundle(self.root, [self.row], settings=self.settings)
-        self.assertEqual(len(self.items(clean)), 1)
-        self.assertEqual(ET.tostring(self.items(clean)[0]), ET.tostring(items[1]))
-
     def test_full_original_dzen_body_cover_guid_and_date(self):
         original = self.approved_path.read_bytes()
         output = render(self.root, [self.row])

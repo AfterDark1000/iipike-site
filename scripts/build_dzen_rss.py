@@ -238,41 +238,6 @@ def draft_html(root, sid, blocks, images):
     return "\n".join(parts)
 
 
-# Temporary, explicitly requested draft-only acceptance fixture.
-LEGAL_PILOT_SOURCE = Path("lab/dzen-rss-test/legal-02.md")
-LEGAL_PILOT_PAGE = Path("lab/dzen-rss-test/legal-02.html")
-LEGAL_PILOT_TITLE = "ТЕСТ RSS ХПИИ — НЕ ПУБЛИКОВАТЬ (02): Meta"
-LEGAL_PILOT_DATE = "2026-12-04T19:34:42Z"
-LEGAL_PILOT_COVER = "assets/dzen/dzen-rss-test-20261202/cover.jpg"
-
-
-def legal_pilot_item(root):
-    source, page, cover_path = (root / LEGAL_PILOT_SOURCE, root / LEGAL_PILOT_PAGE,
-                                root / LEGAL_PILOT_COVER)
-    if not source.is_file():
-        return None
-    if any(p.is_symlink() or not p.is_file() for p in (source, page, cover_path)):
-        raise ValueError("Missing isolated legal pilot fixture")
-    if '<meta name="robots" content="noindex,nofollow,noarchive">' not in page.read_text(encoding="utf-8"):
-        raise ValueError("Legal pilot page must be noindex")
-    blocks = markdown_to_blocks(source.read_text(encoding="utf-8"))
-    if any(block["type"] in ("image", "table") for block in blocks):
-        raise ValueError("Legal pilot must not generate new images")
-    body = dzen_body(draft_html(root, "dzen-rss-test-20261202", blocks, {}),
-                     LEGAL_PILOT_TITLE)
-    cover, url = BASE + "/" + LEGAL_PILOT_COVER, BASE + "/" + LEGAL_PILOT_PAGE.as_posix()
-    full = ('<p><img src="' + cover + '" alt="' + escape(LEGAL_PILOT_TITLE, quote=True)
-            + '"></p>\n' + body)
-    return ("<item><title>" + escape(LEGAL_PILOT_TITLE) + "</title><link>" + url
-            + '</link><guid isPermaLink="true">' + url + "</guid><pubDate>"
-            + format_datetime(utc(LEGAL_PILOT_DATE), usegmt=True)
-            + "</pubDate><description>Служебная проверка юридических сносок. Не публиковать.</description>"
-            + "<category>native-draft</category><category>format-article</category>"
-            + '<enclosure url="' + cover + '" length="' + str(cover_path.stat().st_size)
-            + '" type="image/jpeg"/><content:encoded>' + cdata(full)
-            + "</content:encoded></item>")
-
-
 def render_bundle(root, records, *, staged=None, settings=None):
     """Build deterministic RSS 2.0 for published site-first approved stories."""
     settings = settings or read_settings(root)
@@ -362,14 +327,6 @@ def render_bundle(root, records, *, staged=None, settings=None):
             "<content:encoded>" + cdata(full) + "</content:encoded>"
             "</item>"
         )
-    # Additional slot: never displace a real draft, never export in active mode.
-    if draft and len(items) < 100:
-        try:
-            pilot = legal_pilot_item(root)
-            if pilot:
-                items.insert(0, pilot)
-        except (OSError, ValueError) as error:
-            print("::warning::DZEN_LEGAL_PILOT_SKIPPED " + str(error), file=sys.stderr)
     feed = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:content="' + CONTENT_NS + '">'
