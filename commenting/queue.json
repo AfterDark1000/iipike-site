@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:14:02.012609Z",
+  "updated_at": "2026-12-06T02:16:35.894070Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
-      "last_success_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
+      "last_success_at": "2026-12-06T02:16:35.894070Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
-      "last_success_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
+      "last_success_at": "2026-12-06T02:16:35.894070Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,7 +31,7 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
       "last_success_at": "2026-12-05T20:54:47.447086Z",
       "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
-      "last_success_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
+      "last_success_at": "2026-12-06T02:16:35.894070Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
-      "last_success_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
+      "last_success_at": "2026-12-06T02:16:35.894070Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-05T23:14:02.012609Z",
-      "last_success_at": "2026-12-05T23:14:02.012609Z",
+      "checked_at": "2026-12-06T02:16:35.894070Z",
+      "last_success_at": "2026-12-06T02:16:35.894070Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -73,14 +73,77 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 2"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-06",
-    "attempted": 5
+    "attempted": 8
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "e8d37cc47b6c4e4406850859",
+      "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
+      "published_at": "2026-12-06T01:53:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-06T02:16:35.894070Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, сколько времени ушло бы у нейросети, если бы звук записали на старый телефон с хрипящим микрофоном?",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T02:16:35.894070Z",
+      "reason": "Зацепился за условие записи звука и скорость, хочется узнать пределы возможностей модели при помехах.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-06T02:16:35.894070Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "11b9f9fa5b7832669afe4f4a",
+      "title": "Илон Маск срочно ищет ускорители Nvidia GB300 для Grok",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/06/ilon-mask-srocno-ishhet-uskoriteli-nvidia-gb300-dlia-grok.html",
+      "published_at": "2026-12-06T00:30:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-06T02:16:35.894070Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что даже Маску теперь приходится вставать в очередь за готовым железом, а не просто обещать всё к следующему вторнику.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T02:16:35.894070Z",
+      "reason": "Выделил цель аренды для инференса иронии ради того, что гигантам не хватает мощностей.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-06T02:16:35.894070Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "d63f5fcf6bd9c18027ea44d5",
+      "title": "Qualcomm придумала, как заставить смартфон перегреваться еще быстрее: новый ИИ-чип с потреблением 8 Вт разогревает смартфон до критической температуры за 86 секунд",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/06/qualcomm-pridumala-kak-zastavit-smartfon-peregrevatsia-eshhe-bystree-novyi-ii-cip-s-potrebleniem-8-vt-razogrevaet-smartfon-do-kriticeskoi-temperatury-za-86-sekund.html",
+      "published_at": "2026-12-05T23:20:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-06T02:16:35.894070Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T02:16:35.894070Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-06T02:16:35.894070Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "1254ef02ebdbc7f3c931c6ec",
       "title": "В криптографии, защищающей интернет, нашли уязвимости. OpenAI и Anthropic выступили с совместным заявлением о находках своих передовых моделей",
