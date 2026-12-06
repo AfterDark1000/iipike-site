@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e60a8b3159a8da8fa0a748afd75c26df52bb9bcc",
-  "source_blob_sha": "46f633930e3a4d0277060c4e751ce26bd40853ef",
+  "source_commit": "837888a4cb704f5b68da258f84a2e5ced9589fde",
+  "source_blob_sha": "c9c5af1021757c9791a545bd359cb40c068f2778",
   "snapshot_date": "2026-12-06",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,36 @@
       "source": "editorial_archive.json",
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо",
       "published_at_utc": "2026-12-06T12:22:59+00:00"
+    },
+    {
+      "dzen_id": "6b14435234e0bf79e4ae0d41",
+      "title": "Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент",
+      "dzen_url": "https://dzen.ru/a/axRDUjTgv3nkrg1B",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Скрыть от публики большую часть самых ценных материалов независимой проверки решила сама Anthropic. Почти три месяца исследователи из независимой организации METR работали внутри Anthropic. Они изучали результаты испытаний ещё не выпущенных нейросетей, данные об их обучении и работу инженеров компании. 5 ноября эксперты опубликовали отчёт. Выяснилось, что за последний год темпы улучшения нейросетей Anthropic в тестах",
+      "published_at_utc": "2026-12-06T17:34:29+00:00"
+    },
+    {
+      "dzen_id": "6b14319334e0bf79e4add9f0",
+      "title": "Бельгийцы создали чат-бота, который отвечает на вопросы, не расшифровывая их",
+      "dzen_url": "https://dzen.ru/a/axQxkzTgv3nkrdnw",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Доверять свои секреты новому защищённому чат-боту пока не советуют даже его создатели. 30 ноября бельгийская компания Belfort Labs открыла доступ к экспериментальной нейросети Bel-0, созданной на основе Llama 3.1 8B от Meta*. Сообщение шифруется ещё на устройстве пользователя. В таком виде оно поступает на сервер, где нейросеть обрабатывает его и формирует зашифрованный ответ. В читаемый текст ответ превращается уже",
+      "published_at_utc": "2026-12-06T15:32:36+00:00"
+    },
+    {
+      "dzen_id": "6b13c0c52680b012bd6b8fdb",
+      "title": "Пока вы спите, он учится. Американцы придумали компьютер с персональной нейросетью",
+      "dzen_url": "https://dzen.ru/a/axPAxSaAsBK9a4_b",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За $2000 покупателю предлагают искусственный интеллект, который будет каждую ночь изучать события его дня. 30 ноября американский стартап Deepshard открыл приём заказов на Truffle¹, компактный домашний компьютер со встроенным ИИ-помощником. Устройство подключается к аккаунтам пользователя, работает с перепиской и документами, напоминает о делах и самостоятельно предлагает помощь. Но главная его особенность заключаетс",
+      "published_at_utc": "2026-12-06T13:31:58+00:00"
     },
     {
       "dzen_id": "6b13afbc2680b012bd6b29f5",
