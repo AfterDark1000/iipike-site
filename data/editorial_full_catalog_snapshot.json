@@ -1,11 +1,61 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9cba70d2ca575411ff23b324f46930fec62869b7",
-  "source_blob_sha": "742e44cf4831083ac91b35d335004c586813aa2e",
+  "source_commit": "e60a8b3159a8da8fa0a748afd75c26df52bb9bcc",
+  "source_blob_sha": "46f633930e3a4d0277060c4e751ce26bd40853ef",
   "snapshot_date": "2026-12-06",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b149b5934e0bf79e4af0854",
+      "title": "Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram",
+      "dzen_url": "https://dzen.ru/a/axSbWTTgv3nkrwhU",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо",
+      "published_at_utc": "2026-12-06T12:22:59+00:00"
+    },
+    {
+      "dzen_id": "6b13afbc2680b012bd6b29f5",
+      "title": "От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?",
+      "dzen_url": "https://dzen.ru/a/axOvvCaAsBK9ayn1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для подготовки искусственного интеллекта использовали около тысячи научных диссертаций. 1 декабря сотрудники Института ядерной физики СО РАН и научного центра СКИФ сообщили об испытаниях ИИ-помощника для управления линейным ускорителем частиц...",
+      "published_at_utc": "2026-12-06T10:00:28+00:00"
+    },
+    {
+      "dzen_id": "6b139dfcda40f44389ce54d0",
+      "title": "Можно ли обнаружить рак кожи с помощью смартфона? Врачи проверили десять ИИ-приложений",
+      "dzen_url": "https://dzen.ru/a/axOd_NpA9EOJzlTQ",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Одно из приложений пропустило все двадцать случаев меланомы. 1 декабря в журнале Annals of Internal Medicine вышло исследование американских дерматологов, проверивших приложения для смартфонов, которые обещают определить опасность родинки по фотографии...",
+      "published_at_utc": "2026-12-06T08:02:53+00:00"
+    },
+    {
+      "dzen_id": "6b138c40c77e7d324be22cc3",
+      "title": "Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?",
+      "dzen_url": "https://dzen.ru/a/axOMQMd-fTJL4izD",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Cerence считает, что ElevenLabs нарушила пять патентов, в том числе на способы синтеза голоса. Иск поступил в федеральный суд округа Делавэр 19 ноября. Cerence перечислила в нём голосовых агентов ElevenLabs, сервис озвучки и API...",
+      "published_at_utc": "2026-12-06T06:01:49+00:00"
+    },
+    {
+      "dzen_id": "6b137e162680b012bd6a0892",
+      "title": "Microsoft начала показывать сотрудникам, сколько они тратят на ИИ",
+      "dzen_url": "https://dzen.ru/a/axN-FiaAsBK9agiS",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Сотрудник, который постоянно запускает ИИ-агентов, порой тратит в сто раз больше токенов, чем коллега, который изредка пишет в чат. Расходы на ИИ в Microsoft теперь видят и подрядчики. Им, как и штатным сотрудникам, приходят уведомления о расходе...",
+      "published_at_utc": "2026-12-06T04:00:28+00:00"
+    },
     {
       "dzen_id": "6b136d102680b012bd69a083",
       "title": "Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish",
