@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "39335c51b23336f5539bd9874bde61f6c064c29b",
-  "source_blob_sha": "f19a70143002474123ca202c75fe631f7565d4ae",
-  "snapshot_date": "2026-12-05",
+  "source_commit": "9cba70d2ca575411ff23b324f46930fec62869b7",
+  "source_blob_sha": "742e44cf4831083ac91b35d335004c586813aa2e",
+  "snapshot_date": "2026-12-06",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b136d102680b012bd69a083",
+      "title": "Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish",
+      "dzen_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "На 50-м ходу пешка Chatarunga стала ферзём и тут же поставила мат Stockfish. Соперников свёл программист Диди Дас. Он написал Chatarunga с помощью трёх нейросетей и 27 ноября выпустил вторую версию движка...",
+      "published_at_utc": "2026-12-06T02:01:08+00:00"
+    },
     {
       "dzen_id": "6b135b54c77e7d324be1110c",
       "title": "Мужчина поручил нейросети анализировать свои свидания и остался без Tinder",
