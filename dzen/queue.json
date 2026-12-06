@@ -2,55 +2,63 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/axAT2s7x_G85Qj3n",
-      "title": "Нейросети для соцсетей: как подготовить идеи и контент-план",
-      "published_at": "2026-12-05T09:13:44.000Z",
+      "url": "https://dzen.ru/a/aw1p5ObYDDer1I5V",
+      "title": "Нейросеть для работы с документами: как разобрать PDF, договор и таблицу",
+      "published_at": "2026-12-06T07:02:54.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-05T12:59:35.147Z",
+      "first_seen_at": "2026-12-06T12:56:26.716Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/aw1pNzEtFn3JZLkO",
-      "title": "Лимиты Gemini: почему нейросеть просит подождать",
-      "published_at": "2026-12-05T07:03:11.000Z",
+      "url": "https://dzen.ru/a/axSDMOOeESZSwY0r",
+      "title": "«Идите в колл-центр, нормальная работа!» Один звонок, который заставил меня дослушать скрипт до конца и даже подумать",
+      "published_at": "2026-12-06T07:01:24.000Z",
+      "source_name": "Блог НЕгуры",
+      "first_seen_at": "2026-12-06T12:56:27.620Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/axLV9XxTfV9KquP3",
+      "title": "Бесплатные нейросети для генерации: что выбрать для текста, изображений, звука и видео",
+      "published_at": "2026-12-06T05:02:39.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-05T12:59:35.147Z",
+      "first_seen_at": "2026-12-06T12:56:26.716Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-05T12:59:33.708Z",
+      "attempted_at": "2026-12-06T12:56:25.432Z",
       "failures": 0,
-      "next_at": "2026-12-05T13:59:33.708Z"
+      "next_at": "2026-12-06T13:56:25.432Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-05T12:59:35.148Z",
+      "attempted_at": "2026-12-06T12:56:26.716Z",
       "failures": 0,
-      "next_at": "2026-12-05T13:59:35.148Z"
+      "next_at": "2026-12-06T13:56:26.716Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-05T12:59:35.605Z",
+      "attempted_at": "2026-12-06T12:56:27.172Z",
       "failures": 0,
-      "next_at": "2026-12-05T13:59:35.605Z"
+      "next_at": "2026-12-06T13:56:27.172Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-05T12:59:36.029Z",
+      "attempted_at": "2026-12-06T12:56:27.620Z",
       "failures": 0,
-      "next_at": "2026-12-05T13:59:36.029Z"
+      "next_at": "2026-12-06T13:56:27.620Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-05T12:59:36.499Z",
+      "attempted_at": "2026-12-06T12:56:28.059Z",
       "failures": 0,
-      "next_at": "2026-12-05T13:59:36.499Z"
+      "next_at": "2026-12-06T13:56:28.059Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 47522522945,
+    "id": 47652031998,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 2
+    "added": 3
   }
 }
