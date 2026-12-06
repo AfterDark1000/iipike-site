@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-05T11:12:47Z",
+  "generated_at_utc": "2026-12-06T10:55:00Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,158 +9,164 @@
   },
   "videos": [
     {
-      "id": "pqfzGT5_tDs",
-      "url": "https://www.youtube.com/shorts/pqfzGT5_tDs",
-      "title": "😱 3 Simple Science Experiments That Looks Like A Magic🪄🧪 #shorts",
-      "channel": "Prabu's Fact Zone",
-      "published_at": "2026-12-03T11:35:32Z",
-      "duration_seconds": 39,
-      "views": 199695,
-      "likes": null,
-      "subscribers": 55400,
+      "id": "reywTfTY_yU",
+      "url": "https://www.youtube.com/shorts/reywTfTY_yU",
+      "title": "Kya karu mai iska.?😤 #ytshorts #funny #comedy #corporate",
+      "channel": "Infoneo Technologies",
+      "published_at": "2026-12-01T14:30:26Z",
+      "duration_seconds": 90,
+      "views": 322331,
+      "likes": 7489,
+      "subscribers": 722000,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-05T11:12:47Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 5152.0,
-      "rank_score": 14.69,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "demonstration of science experiments, including ice cubes, a candle under glass, and an orange in water",
-        "observed_audio": "speech in a foreign language with an energetic pacing",
-        "hook_0_3s": "a white object being held over a candle flame with tongs",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "tongs holding an egg over a candle",
-            "editing": "fast cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04",
-            "visible_action": "number 3 countdown on screen, water poured, ice cubes and thread placed",
-            "editing": "transition and cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:14",
-            "visible_action": "number 2 countdown, candle in plate with colored water, covered by glass",
-            "editing": "jump cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:31",
-            "visible_action": "number 1 countdown, orange peeled and dropped into a glass of water compared to unpeeled one",
-            "editing": "cut to new scene",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "compilation of DIY science experiments with countdown numbers and voiceover",
-        "transfer_to_hpii": "demonstrating quick visual proofs or visual logic steps for an AI news digest",
-        "what_not_to_copy": "cluttered watermarks, rapid jarring transitions, and non-informative filler b-roll",
-        "limitations": "audio language is not transcribed word-for-word, only general observation",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-05T11:12:55Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "WZ-1-WnfqsA",
-      "url": "https://www.youtube.com/shorts/WZ-1-WnfqsA",
-      "title": "Why Is the Sea Salty? 🌊 The Surprising Science Behind Ocean Water! #shorts",
-      "channel": "How to do!",
-      "published_at": "2026-12-03T13:55:31Z",
-      "duration_seconds": 31,
-      "views": 33924,
-      "likes": 170,
-      "subscribers": 27,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-05T11:12:47Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 1012.7,
-      "rank_score": 13.62,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Animated video showing prehistoric characters (caveman, woman, boy, dog) on a beach. The caveman tastes ocean water, gets disgusted, and then an educational animation explains the water cycle, rain dissolving minerals, rivers carrying salt to the sea, and evaporation leaving salt behind.",
-        "observed_audio": "Voiceover explaining why the ocean is salty, accompanied by sound effects (water splashes, comedic sound effects for the caveman's reaction, background music).",
-        "hook_0_3s": "A caveman stands on a beach near the ocean with his family, asking why the ocean is salty while scooping water into his hands.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Wide shot of a beach with prehistoric characters standing near the ocean.",
-            "editing": "Direct cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:02",
-            "visible_action": "Caveman scoops ocean water and drinks it.",
-            "editing": "Zoom in",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:05",
-            "visible_action": "Caveman reacts with disgust, making a funny face; family laughs.",
-            "editing": "Character expressions cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:10",
-            "visible_action": "Animation transitions to rain falling on mountains and washing minerals into rivers.",
-            "editing": "Scene transition to mountains",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20",
-            "visible_action": "Animation shows water evaporation from the sea leaving salt behind, followed by underwater coral reef scenes.",
-            "editing": "Pan and zoom through water cycle steps",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:27",
-            "visible_action": "Return to beach scene where caveman holds a cup of water, looking displeased while the boy points and smiles.",
-            "editing": "Cut back to characters",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Educational storytelling using animated characters to explain a scientific phenomenon through a humorous narrative arc.",
-        "transfer_to_hpii": "Use a character-driven humorous explainer format to break down complex or surprising AI news (e.g., how an AI model trains on data just like rivers wash minerals into the sea).",
-        "what_not_to_copy": "Do not copy the prehistoric theme or the specific joke about drinking seawater.",
-        "limitations": "Audio lyrics and precise dialogue wording are summarized rather than fully transcribed.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-05T11:13:02Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "Ltx5hLy_dkM",
-      "url": "https://www.youtube.com/shorts/Ltx5hLy_dkM",
-      "title": "🍧💐🍦 #piyumaliedirisinghe #shorts #new #short #funny #usa #funnyshorts #ytshorts #ytshortsindia #song",
-      "channel": "P & E Vibez",
-      "published_at": "2026-11-30T12:00:08Z",
-      "duration_seconds": 120,
-      "views": 130765,
-      "likes": null,
-      "subscribers": 32700,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-05T11:12:47Z",
+      "statistics_checked_at": "2026-12-06T10:55:00Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 587.5,
-      "rank_score": 12.12,
+      "growth_views_per_hour": 2126.2,
+      "rank_score": 12.82,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "Мужчина в офисе общается с девушкой в черно-белой клетчатой рубашке; затем они перемещаются по офисному коридору, сидят за столом с ноутбуками и выясняют отношения.",
+        "observed_audio": "Разговор на повышенных тонах на нерусском языке с характерными быстрыми репликами персонажей в комедийной манере.",
+        "hook_0_3s": "Начало видео: заголовок на экране «When your saali joins your office Part 3», мужчина за столом смотрит на входящую девушку.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Девушка входит в офис, мужчина смотрит на нее.",
+            "editing": "Прямая склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03",
+            "visible_action": "Диалог за рабочим столом, смена ракурсов.",
+            "editing": "Быстрые монтажные склейки",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:15",
+            "visible_action": "Мужчина выходит из кабинета, девушка следует за ним.",
+            "editing": "Смена локации в коридоре",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:34",
+            "visible_action": "Спор в коридоре возле дверей офиса.",
+            "editing": "Динамичный монтаж",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:51",
+            "visible_action": "Возврат персонажей за рабочий стол с ноутбуками.",
+            "editing": "Смена плана на средний",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:11",
+            "visible_action": "Мужчина собирает вещи и пытается уйти, девушка удерживает его.",
+            "editing": "Ускоренная смена кадров сбора вещей",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Комедийная мини-сценка (скетч) с диалогами про бытовые/семейные ситуации в офисных декорациях с регулярными эмоциональными реакциями героев.",
+        "transfer_to_hpii": "Создать скетч о ситуации, когда ИИ-ассистент начинает вести себя как излишне заботливый или навязчивый родственник, влезая во все рабочие переписки и звонки.",
+        "what_not_to_copy": "Не копировать сюжетные перипетии с родственниками, избыточный бытовой юмор и затянутые диалоги без перевода.",
+        "limitations": "Перевод реплик неполный, воспринимается только общая эмоциональная динамика конфликта.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-06T10:55:05Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "zaWs6MDH5hQ",
+      "url": "https://www.youtube.com/shorts/zaWs6MDH5hQ",
+      "title": "ചന്ദ്രൻ എന്താ നമ്മുടെ കൂടെ വരുന്നത്? 🌕|നമ്മൾ എവിടെ പോയാലും ചന്ദ്രൻ കൂടെയുണ്ടോ? 😳 |Moon Follows You?!",
+      "channel": "enthyeee ",
+      "published_at": "2026-11-30T11:30:12Z",
+      "duration_seconds": 47,
+      "views": 31232,
+      "likes": null,
+      "subscribers": 265,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-06T10:55:00Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 51.3,
+      "rank_score": 10.54,
       "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Animated video featuring a character in a bus looking at the moon at night, explaining the parallax effect through diagrams and visual comparisons.",
+        "observed_audio": "Voiceover in Malayalam explaining the phenomenon of the moon seeming to follow the bus, with background music.",
+        "hook_0_3s": "Character looks surprised out of a bus window at night with the moon visible.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:03",
+            "visible_action": "Animated character inside a bus looking out the window at night.",
+            "editing": "Direct shot with English subtitles overlay.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:10",
+            "visible_action": "Bus driving past houses and palm trees with the moon staying in the background.",
+            "editing": "Side-view animation showing movement.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:10 - 00:20",
+            "visible_action": "Character pointing and reacting to the moon's persistence.",
+            "editing": "Switching between interior and exterior views.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:20 - 00:30",
+            "visible_action": "Diagrams explaining parallax and distance to the moon.",
+            "editing": "Infographic style animations and text overlays.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:30 - 00:46",
+            "visible_action": "Comparison layers of trees, houses, hills, and the moon, followed by character's final comedic reaction.",
+            "editing": "Layered graphic breakdown ending with character close-up.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Explaining a common everyday illusion through animated storytelling and scientific breakdown using layered graphics.",
+        "transfer_to_hpii": "Use the same visual breakdown technique to explain how AI hallucination or algorithmic bias works by contrasting immediate data layers with background constraints.",
+        "what_not_to_copy": "Do not copy the cartoon bus animation or the specific topic about the moon.",
+        "limitations": "Audio lyrics are translated via subtitles; precise semantic nuances of Malayalam audio are inferred through English text context.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-06T10:55:09Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "u_4Gg2AJDck",
+      "url": "https://www.youtube.com/shorts/u_4Gg2AJDck",
+      "title": "😱 3 Simple Science Experiments That Look Like Magic✨🧪 #shorts",
+      "channel": "Prabu's Fact Zone",
+      "published_at": "2026-11-30T05:45:25Z",
+      "duration_seconds": 38,
+      "views": 50359,
+      "likes": null,
+      "subscribers": 55800,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-06T10:55:00Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 44.8,
+      "rank_score": 8.63,
+      "viral_status": "unconfirmed",
       "status": "failed",
       "failure": "API HTTP 503"
     }
   ],
   "errors": [
     {
-      "video_id": "Ltx5hLy_dkM",
+      "video_id": "u_4Gg2AJDck",
       "code": "analysis_failed"
     }
   ]
