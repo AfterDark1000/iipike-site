@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:22:40.983759Z",
+  "updated_at": "2026-12-06T19:14:16.067973Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 3
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 0
     },
     {
       "id": "techinsider",
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "iguides",
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T13:22:40.983759Z",
-      "last_success_at": "2026-12-06T13:22:40.983759Z",
+      "checked_at": "2026-12-06T19:14:16.067973Z",
+      "last_success_at": "2026-12-06T19:14:16.067973Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -76,8 +76,8 @@
     "message": "Новых статей для подготовки нет"
   },
   "usage": {
-    "date": "2026-12-06",
-    "attempted": 10
+    "date": "2026-12-07",
+    "attempted": 0
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -2047,69 +2047,6 @@
       "reason": "Модель не дала точную опору на текст статьи",
       "fact_review": "rejected",
       "generated_at": "2026-11-29T22:51:51.824950Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "e679dbdb3f6408318fcf40f5",
-      "title": "Армия США объявила о плане создания центров обработки данных для искусственного интеллекта на военных базах",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/29/armiia-ssa-obieiavila-o-plane-sozdaniia-centrov-obrabotki-dannyx-dlia-iskusstvennogo-intellekta-na-voennyx-bazax.html",
-      "published_at": "2026-11-29T18:07:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-29T22:51:51.824950Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересное условие про две недели автономной работы от собственной генерации. Похоже, дата-центрам под ИИ теперь придётся обрастать собственными электростанциями.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-29T22:51:51.824950Z",
-      "reason": "Выделил жесткие требования по автономному энергоснабжению баз.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-29T22:51:51.824950Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "0c43c462e8f6ff1075bb6f23",
-      "title": "В Северной Корее представили ИИ-чат-бот «Источник мудрости» — политику ему обсуждать запрещено",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/29/v-severnoi-koree-predstavili-ii-cat-bot-istocnik-mudrosti-politiku-emu-obsuzdat-zapreshheno.html",
-      "published_at": "2026-11-29T16:58:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-29T22:51:51.824950Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Главное ограничение нового чат-бота — полный запрет на политику. Сразу понятно, какие темы в стране самые технологичные.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-29T22:51:51.824950Z",
-      "reason": "Зацепился за запрет обсуждать политику в ИИ-системе.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-29T22:51:51.824950Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "ac03d34f3656e06060f3ff19",
-      "title": "Голосование за лучший гаджет с ИИ 2026 года: выбирают читатели Hi-Tech Mail",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/159102-best-gadget-2026-luchshiy-gadzhet-s-ii/",
-      "published_at": "2026-11-29T14:51:34Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-29T16:29:19.437071Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Наушники с 4G в кейсе — это занятно. Получается, можно скидывать записи на расшифровку в облако вообще без смартфона под рукой.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-29T16:29:19.437071Z",
-      "reason": "Выделил необычную деталь с автономным LTE-модулем прямо в зарядном чехле гаджета.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-29T16:29:19.437071Z",
       "link_status": "dzen_link_missing"
     }
   ]
