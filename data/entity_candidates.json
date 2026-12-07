@@ -1165,6 +1165,42 @@
           "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
         }
       ]
+    },
+    {
+      "key": "uber",
+      "name": "Uber",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+        }
+      ]
+    },
+    {
+      "key": "motional",
+      "name": "Motional",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+        }
+      ]
+    },
+    {
+      "key": "hyundai-motor-group",
+      "name": "Hyundai Motor Group",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+        }
+      ]
     }
   ],
   "products": [
@@ -2338,6 +2374,19 @@
         {
           "article_id": "sans-ai-font-anti-scraping-20261202",
           "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        }
+      ]
+    },
+    {
+      "key": "ioniq-5",
+      "name": "IONIQ 5",
+      "company": "hyundai-motor-group",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
         }
       ]
     }
