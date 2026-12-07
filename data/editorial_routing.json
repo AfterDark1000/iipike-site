@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-07",
-  "source": "data/editorial_triage/requests/20261207-toolkit-add-kitherm.json",
+  "source": "data/editorial_triage/requests/20261207-hot61-943-to-short.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -5130,8 +5130,8 @@
     {
       "sequence": 943,
       "pool_id": "n-1c1ec531470d4dc1",
-      "lane": "long",
-      "decision": "hot"
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 944,
