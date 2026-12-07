@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_of_day_20261204_06",
+    "title": "Нейросети дня, 4–6 декабря 2026 г.",
+    "state": "ready_for_editor",
+    "primary_sequence": 1073,
+    "members": [
+      {
+        "sequence": 1015,
+        "pool_id": "n-a22ac22f580a4fb5"
+      },
+      {
+        "sequence": 1049,
+        "pool_id": "n-0ca5ef178d483a8e"
+      },
+      {
+        "sequence": 1073,
+        "pool_id": "n-2a60639bc32d7d53"
+      },
+      {
+        "sequence": 1074,
+        "pool_id": "n-2d2e679eb62eda21"
+      },
+      {
+        "sequence": 1075,
+        "pool_id": "n-e92152ecb59a0d59"
+      },
+      {
+        "sequence": 1078,
+        "pool_id": "n-e9d724043263bf82"
+      }
+    ],
+    "note": "Выпуск за 4–6 декабря с пропущенными более ранними релизами, даты обозначать явно. №1015 MiniCPM5-15B-A2.5B — 3 декабря, сверить версию; №1049 MGC Music — 5 декабря, уточнить доступность; №1073 Sico-GUI — сверить дату 4–5 декабря, управление Android; №1074 Vernier — карточка 2 декабря, исследование, проверить дату и детализацию; №1075 FLUNG 8B — исследовательский релиз 3 декабря, некоммерческая лицензия; №1078 Chronos-3 — 6 декабря, прогнозирование с текстовым контекстом. Проверить первоисточники, лицензии, доступность, даты и оригинальные иллюстрации. Старые готовые группы 917 и 918 сохраняются отдельно."
+  }
+}
