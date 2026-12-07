@@ -1033,6 +1033,30 @@
           "source_url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
         }
       ]
+    },
+    {
+      "key": "ustwo-studios",
+      "name": "ustwo studios",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        }
+      ]
+    },
+    {
+      "key": "plai",
+      "name": "plai",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2154,6 +2178,19 @@
         {
           "article_id": "gemini-cohen-lenstra-proof-20261203",
           "source_url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+        }
+      ]
+    },
+    {
+      "key": "pillowfort",
+      "name": "Pillowfort",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
         }
       ]
     }
