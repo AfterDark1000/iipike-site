@@ -13735,12 +13735,12 @@
       "summary": "Сообщение 3 декабря: M4, обещаны открытые веса; нужен оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-04T14:23:21+00:00",
       "review_started_at": "2026-12-07T04:25:50.119786+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "917 MiniMax M4 — 3.12, API $0.8/$3.1 за млн токенов, веса обещаны; 946 Qwen4 — 4.12, Apache 2.0, 35B/3B плюс дополнительные компоненты, 1M; 948 Flint 1.1 — подтверждён доступ Vercel 2.12, 39.8B/2.5B; 951 Prelude — 2.12 по официальному индексу блога, базовая модель; 977 EKA-1 — открытые веса 1.12, 26.3B/3.6B. Единый выпуск «Нейросети дня, 4–6 декабря 2026 г.»: группы 917+918+1073, всего 17 записей. После «берём» один story ID ai-models-of-day-20261204-06, три штатные approve с одним SHA; закрыть и перечитать все 17. Проверены scripts/manual_claim.py и scripts/site_news_pool.py: отдельное закрытие каждой группы допустимо с общим article_id. Прежние маршруты не менять. Ссылки очищены. На утверждении."
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Главред утвердил единый выпуск из 17 новостей по группам 917, 918, 1073. Статья и соцпосты сохранены; Dzen external links false; Threads/X с Dzen link. Общий article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-9f27ec5da40b6e33",
@@ -13750,12 +13750,12 @@
       "summary": "Сообщение 3 декабря: генерация и редактирование за три секунды; проверить оригинал и условия.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-04T14:23:21+00:00",
       "review_started_at": "2026-12-07T04:25:50.148704+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "918 FLUX 3.1 — 3.12, 1MP за 3 с по заявлению BFL, $0.015/$0.030; 947 SOV-Omni-1-Mini — 3.12, Gemma 4 31B, текстовый выход, Apache 2.0; 976 MAI Transcribe — 3.12, 65 языков, $0.10/час; 978 Sarashina — 3.12, бесплатная API-бета; 979 LightNav — 3.12, специальная лицензия; 980 PaddleOCR-VL-1.8 — 3.12, 0.9B, Apache 2.0. Единый выпуск «Нейросети дня, 4–6 декабря 2026 г.»: группы 917+918+1073, всего 17 записей. После «берём» один story ID ai-models-of-day-20261204-06, три штатные approve с одним SHA; закрыть и перечитать все 17. Проверены scripts/manual_claim.py и scripts/site_news_pool.py: отдельное закрытие каждой группы допустимо с общим article_id. Прежние маршруты не менять. Ссылки очищены. На утверждении."
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Главред утвердил единый выпуск из 17 новостей по группам 917, 918, 1073. Статья и соцпосты сохранены; Dzen external links false; Threads/X с Dzen link. Общий article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-059782901df1cf3f",
@@ -14170,12 +14170,12 @@
       "summary": "4 декабря: Qwen4-35B-A3B, открытая модель; проверить карточку конкретного релиза.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T14:47:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №917, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-5b4d4ce6066b77ba",
@@ -14185,12 +14185,12 @@
       "summary": "3 декабря: SOV-Omni-1-Mini для голосовых агентов и вызова инструментов; нужна карточка модели.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T14:47:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №918, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-1cd10d8a1480ca78",
@@ -14200,12 +14200,12 @@
       "summary": "Сообщение 4 декабря: открытые веса модели для агентной разработки; проверить дату выпуска.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T14:47:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №917, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-6531d03b5b984110",
@@ -14245,12 +14245,12 @@
       "summary": "Зацепка: Prelude 9B, упоминание от 4 декабря; найти официальный релиз.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T14:47:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №917, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-53b6a60178116eac",
@@ -14620,12 +14620,12 @@
       "summary": "Кандидат для «Нейросетей дня»: распознавание речи, публичное предварительное тестирование; найти карточку и дату.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T15:26:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №918, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-55124cc56ef2156d",
@@ -14635,12 +14635,12 @@
       "summary": "Кандидат для «Нейросетей дня»: 26,3 млрд параметров; проверить карточку и дату.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T15:26:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №917, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-8527a94b2d59e263",
@@ -14650,12 +14650,12 @@
       "summary": "Кандидат для «Нейросетей дня»: японская модель, бесплатная бета с изображениями; проверить релиз.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T15:26:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №918, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-8dc9697714491a75",
@@ -14665,12 +14665,12 @@
       "summary": "Кандидат для «Нейросетей дня»: модель навигации роботов; найти карточку и дату.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T15:26:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №918, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-244ec5673361314a",
@@ -14680,12 +14680,12 @@
       "summary": "Кандидат для «Нейросетей дня»: распознавание документов с расширенной поддержкой письменностей; проверить релиз.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-04T15:26:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №918, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-70b54d76a6851852",
@@ -15205,12 +15205,12 @@
       "summary": "Кандидат для «Нейросетей дня»: OpenBMB, локальные агентные задачи, мобильные тесты; проверить дату и оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-05T15:39:18+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №1073, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-a987ac0c75d424db",
@@ -15715,12 +15715,12 @@
       "summary": "5 декабря: Migu Music представила MGC Music в Чэнду; проверить рейтинг Artificial Analysis и доступность.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-06T18:15:48+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №1073, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-d9cfe2b81d1e8333",
@@ -16075,12 +16075,12 @@
       "summary": "5 декабря: опубликованы модели Sico-GUI; технический отчёт датирован 30 ноября. Уточнить дату и ссылки отдельных моделей.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-07T03:25:36+00:00",
       "review_started_at": "2026-12-07T04:25:50.090451+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "1015 MiniCPM5 — 3.12, 15B/2.5B, авторские замеры iPhone; 1049 MGC Music — презентация 5.12 подтверждена китайскими СМИ, первоисточник компании и условия внешнего доступа не найдены; 1073 Sico-GUI — 4.12 по карточке, 4 модели, MIT; 1074 Vernier — исследование 29.11, HRRR 3 км→100 м, дата весов не подтверждена (карточка HF недоступна); 1075 FLUNG — 3.12, CC BY-NC 4.0; 1078 Chronos-3 — 6.12 по GitHub, 5 размеров, текстовый контекст через LLM. Единый выпуск «Нейросети дня, 4–6 декабря 2026 г.»: группы 917+918+1073, всего 17 записей. После «берём» один story ID ai-models-of-day-20261204-06, три штатные approve с одним SHA; закрыть и перечитать все 17. Проверены scripts/manual_claim.py и scripts/site_news_pool.py: отдельное закрытие каждой группы допустимо с общим article_id. Прежние маршруты не менять. Ссылки очищены. На утверждении."
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Главред утвердил единый выпуск из 17 новостей по группам 917, 918, 1073. Статья и соцпосты сохранены; Dzen external links false; Threads/X с Dzen link. Общий article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-2d2e679eb62eda21",
@@ -16090,12 +16090,12 @@
       "summary": "Зацепка вне окна: препринт от 29 ноября, модель Vernier зарегистрирована 2 декабря. Повышает разрешение прогнозов с 3 км до 100 м.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-07T03:25:36+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №1073, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-e92152ecb59a0d59",
@@ -16105,12 +16105,12 @@
       "summary": "Зацепка вне окна: исследование FLUNG 8B от 3 декабря, некоммерческая лицензия.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-07T03:25:36+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №1073, article_id=ai-models-of-day-20261204-06"
     },
     {
       "id": "n-edfb727e838df000",
@@ -16150,12 +16150,12 @@
       "summary": "Релиз Chronos-3 от 6 декабря по журналу проекта; учитывает текстовый контекст будущих событий.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-07T03:25:36+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T05:18:32+00:00",
+      "article_id": "ai-models-of-day-20261204-06",
+      "note": "Объединено с №1073, article_id=ai-models-of-day-20261204-06"
     }
   ]
 }

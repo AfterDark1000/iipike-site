@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-approve918-57.json",
+  "request_sha256": "1024bc1c8645206a0b8e48061ffd32b60ca80f6cbce1c6e329c671261362a01a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-9f27ec5da40b6e33",
+  "pool_sequence": 918,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-07T04:25:50.148704+00:00",
+  "note": "Главред утвердил единый выпуск из 17 новостей по группам 917, 918, 1073. Статья и соцпосты сохранены; Dzen external links false; Threads/X с Dzen link. Общий article_id=ai-models-of-day-20261204-06",
+  "merged_members": [
+    {
+      "pool_id": "n-5b4d4ce6066b77ba",
+      "pool_sequence": 947,
+      "article_id": "ai-models-of-day-20261204-06"
+    },
+    {
+      "pool_id": "n-e8feed5cdff82f8a",
+      "pool_sequence": 976,
+      "article_id": "ai-models-of-day-20261204-06"
+    },
+    {
+      "pool_id": "n-8527a94b2d59e263",
+      "pool_sequence": 978,
+      "article_id": "ai-models-of-day-20261204-06"
+    },
+    {
+      "pool_id": "n-8dc9697714491a75",
+      "pool_sequence": 979,
+      "article_id": "ai-models-of-day-20261204-06"
+    },
+    {
+      "pool_id": "n-244ec5673361314a",
+      "pool_sequence": 980,
+      "article_id": "ai-models-of-day-20261204-06"
+    }
+  ]
+}
