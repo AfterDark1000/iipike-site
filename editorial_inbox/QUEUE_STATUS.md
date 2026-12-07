@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 3 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 16 · **Заблокированы:** 0 · **Опубликованы через site-first:** 374
+**В очереди:** 5 · **Готовы:** 0 · **Ждут интервал:** 5 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 16 · **Заблокированы:** 0 · **Опубликованы через site-first:** 374
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -15,7 +15,8 @@
 | **1** | [⚡ Сбер показал автосимулятор, в котором дорога появляется прямо под колёсами](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-wm-1-5-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 15:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sber-kandinsky-wm-1-5-20261202.webp) |
 | **2** | [⚡ Google нашла способ сделать раковые клетки заметнее для иммунной системы при помощи ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-cellgemma-cancer-immunotherapy-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 16:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-cellgemma-cancer-immunotherapy-20261201.webp) |
 | **3** | [⚡ Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-astra-aisi-zero-energy-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 17:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-astra-aisi-zero-energy-20261201.webp) |
-| **4** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 18:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
+| **4** | [⚡ Apple обвинила OpenAI в краже 481 коммерческого секрета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/apple-openai-481-trade-secrets-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 18:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apple-openai-481-trade-secrets-20261201.webp) |
+| **5** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 19:52 (Усть-Катав)**; пауза до 07.12.2026 15:48 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -23,7 +24,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Apple обвинила OpenAI в краже 481 коммерческого секрета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/apple-openai-481-trade-secrets-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:21 · Срочно | Нет |
 | [Девять техногигантов предупредили о новой угрозе для интернета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-post-quantum-encryption-warning-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 13:55 · Срочно | Нет |
 | [Запрет на виртуальное раздевание людей в Европе столкнулся с проблемой уже в первый день](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/eu-ai-nudification-ban-enforcement-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:31 · Срочно | Нет |
 | [Character.AI нашла покупателя, но остался один деликатный вопрос](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/character-ai-auction-buyer-privacy-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:40 · Срочно | Нет |
@@ -39,6 +39,7 @@
 | [Австралийцы придумали шрифт, который превращает обычный текст в абракадабру для ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sans-ai-font-anti-scraping-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:42 | Нет |
 | [«Матрица» наоборот: американцы привезли в Лас-Вегас 150 тысяч клеток крысиного мозга и нашли им необычное занятие](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tbc-rat-neurons-blackjack-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:00 | Нет |
 | [14-летний школьник обучил свою нейросеть и показал, сколько это стоит](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/lyra-326m-rtx3060ti-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:10 | Нет |
+| [Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/qure-ai-lung-cancer-missed-xray-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:25 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
