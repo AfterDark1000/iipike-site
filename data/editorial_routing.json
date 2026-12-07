@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-07",
-  "source": "data/editorial_triage/requests/owner-move-d32ca9bd7f5783efbaa88a6d0c1a6753.json",
+  "source": "data/editorial_triage/requests/owner-move-a6a5256e110a85f3ecda44de276d4cc8.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -5638,10 +5638,10 @@
       "group_primary": 1019
     },
     {
-      "sequence": 1020,
       "pool_id": "n-650adfef360907d5",
-      "decision": "hot",
-      "lane": "long"
+      "sequence": 1020,
+      "decision": "short",
+      "lane": "short"
     },
     {
       "sequence": 1021,
