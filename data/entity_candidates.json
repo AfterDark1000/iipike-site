@@ -2414,6 +2414,19 @@
         }
       ],
       "company": "the-biological-computing-co"
+    },
+    {
+      "key": "nvidia-rtx-3060-ti",
+      "name": "GeForce RTX 3060 Ti",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "lyra-326m-rtx3060ti-20261202",
+          "source_url": "https://github.com/luka0x12/Lyra"
+        }
+      ]
     }
   ]
 }
