@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "837888a4cb704f5b68da258f84a2e5ced9589fde",
-  "source_blob_sha": "c9c5af1021757c9791a545bd359cb40c068f2778",
-  "snapshot_date": "2026-12-06",
+  "source_commit": "fed2670d94ea38d3b8d0815d257074bd47f95f15",
+  "source_blob_sha": "466b079b4575d241ac1fe18b7eb3a2fca5370982",
+  "snapshot_date": "2026-12-07",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо",
       "published_at_utc": "2026-12-06T12:22:59+00:00"
+    },
+    {
+      "dzen_id": "6b145508da40f44389d05f48",
+      "title": "Китай предложил учёным обучать нейросети прямо в космосе",
+      "dzen_url": "https://dzen.ru/a/axRVCNpA9EOJ0F9I",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Шесть нейросетей уже прошли испытания на высоте 700 километров над Землёй. 27 ноября Пекинский институт перспективных космических технологий открыл исследователям доступ к вычислительным мощностям спутника Chenguang-1 («Чэньгуан-1»). Аппарат массой около 400 килограммов запустили ещё 24 июля. За четыре месяца на орбите он прошёл 66 испытаний, в ходе которых инженеры проверили работу четырёх специализированных и двух",
+      "published_at_utc": "2026-12-07T02:02:10+00:00"
     },
     {
       "dzen_id": "6b14435234e0bf79e4ae0d41",
