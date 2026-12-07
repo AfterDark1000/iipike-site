@@ -1249,6 +1249,30 @@
           "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
         }
       ]
+    },
+    {
+      "key": "eth-zurich",
+      "name": "ETH Zurich",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-agents-mass-profiling-detectives-20261201",
+          "source_url": "https://arxiv.org/abs/2612.02638"
+        }
+      ]
+    },
+    {
+      "key": "cedar-research",
+      "name": "Cedar Research",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-agents-mass-profiling-detectives-20261201",
+          "source_url": "https://arxiv.org/abs/2612.02638"
+        }
+      ]
     }
   ],
   "products": [
