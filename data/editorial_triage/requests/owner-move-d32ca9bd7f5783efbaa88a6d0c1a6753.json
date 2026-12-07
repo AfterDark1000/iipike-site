@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "action": "owner_move_route",
+  "worker": "hpii-admin-owner",
+  "approval": "explicit_owner_admin_confirmation",
+  "items": [
+    {
+      "pool_id": "n-d2d724b1555b69f3",
+      "sequence": 1072
+    }
+  ],
+  "decision": "short"
+}
