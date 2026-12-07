@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-bomb-949-approve61.json",
+  "request_sha256": "44075ddfa80fe5f62aafe967fc7cc66e073ca83fe64a6354e6cb23155b42aab6",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-6531d03b5b984110",
+  "pool_sequence": 949,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-07T10:03:37.564261+00:00",
+  "note": "Утверждено главредом. Текст и соцпосты переданы главреду на утверждение. Первоисточники: https://github.com/luka0x12/Lyra ; https://luka0x12.github.io/Lyra/ ; https://huggingface.co/luka0x12/Lyra-326M-Instruct . Автор сообщает возраст 14 лет, Сербия, 326 млн параметров, 6,4 млрд токенов, RTX 3060 Ti, около 180 часов, 57 кВт·ч. Перелинковка GTX 1660 Super. Заголовок и абзацы исправлены по указанию главреда; ссылки без UTM.",
+  "merged_members": []
+}
