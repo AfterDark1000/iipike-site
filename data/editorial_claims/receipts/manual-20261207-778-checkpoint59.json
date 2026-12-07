@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-778-checkpoint59.json",
+  "request_sha256": "f97697d8909ac6680ae20553d7e8fbec0b327ebb29be2816c3e693728aaebea5",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-ca502e2df9c1b49a",
+  "pool_sequence": 778,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-07T06:49:26.825929+00:00",
+  "note": "Горячая по FIFO, claim_exact по указанию главреда. Анонс 01.12.2026, а не 02.12: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex ; https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/ ; https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/?type=Enterprise . Kyber Galaxy совместная разработка NVIDIA/SpaceX для орбитальных дата-центров, первый запуск планируется на 2027, 72 Rubin GPU/36 Vera CPU, целевой объём и масса 1/3 земного NVL72, расчётный пик 3,6 экзафлопс NVFP4, радиационная устойчивость, жидкостный контур/радиаторы, солнечное питание. Цена не названа. Новый инфоповод, не дубль №569. Перелинковка Starmind dzen_id 6b0d826c0bebac3c9399b696 https://dzen.ru/a/aw2CbAvrrDyTmbaW — полный текст сайта проверен в GitHub, сам Дзен недоступен. @NVIDIA и @SpaceX подтверждены официальными коммуникациями. Текст на утверждении; бомбические не брать."
+}
