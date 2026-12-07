@@ -13500,7 +13500,7 @@
       "review_started_at": "2026-12-07T06:58:12.364621+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "Проверен официальный README Google DeepMind https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md и история коммитов от 03.12.2026 https://github.com/google-deepmind/superhuman/commits; опубликованы две рукописи. Заявлено доказательство предсказания Коэна—Ленстры для 5-кручения в мнимых квадратичных полях (предельное среднее 2) и ограниченности второго момента 3-кручения. Cogentic на внутренней Gemini 4 нашёл исходную идею и дальнейшие шаги, Карло Пагано направлял исследование и обобщил подход с помощью Aletheia 2. Авторы сообщают о формализации главных теорем в Lean 4, код ещё обещан; независимого подтверждения не найдено. PDF размещены, но прямое чтение недоступно; содержание сверено с README и https://thefile.news/story/deepmind-cohen-lenstra-proofs-dec3. Архив и очередь проверены, дублей нет. Перелинковка Amazon/Isabelle подтверждена каталогом 6b0d84b7a014ea4e04aa7e11 https://dzen.ru/a/aw2Et6AU6k4Eqn4R и news.json amazon-autocorrode-isabelle-20261118. X @GoogleDeepMind подтверждён официальным каналом. Текст и соцпосты на утверждении."
     },
     {
       "id": "n-47f375831e896daa",
