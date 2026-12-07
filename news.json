@@ -12127,5 +12127,38 @@
       "qwen",
       "flux"
     ]
+  },
+  {
+    "title": "Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих",
+    "summary": "В тесте FrontierCS 2 нейросети восстанавливали удалённые из кода научных работ разработки и пытались превзойти исходные показатели. Claude Opus 5.5 справилась с 28 задачами из 48.",
+    "published": "2026-12-07",
+    "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "cover": "assets/editorial/frontiercs-2-ai-research-code-20261202.webp",
+    "rubric": "news",
+    "vk_title": "🔬 Нейросети бросили вызов АВТОРАМ научных работ",
+    "vk_summary": "Исследователи удалили ключевые разработки из кода 48 научных проектов и поручили искусственному интеллекту создать более эффективные решения. Лучший результат показала Claude Opus 5.5, справившись с 28 заданиями.",
+    "published_at_utc": "2026-12-07T07:15:47Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-02",
+    "id": "frontiercs-2-ai-research-code-20261202",
+    "url": "articles/frontiercs-2-ai-research-code-20261202/",
+    "topics": [
+      "science",
+      "development",
+      "models"
+    ],
+    "companies": [
+      "google",
+      "openai",
+      "meta",
+      "deepseek",
+      "anthropic"
+    ],
+    "products": [
+      "claude",
+      "gemini",
+      "gpt-6",
+      "muse"
+    ]
   }
 ]
