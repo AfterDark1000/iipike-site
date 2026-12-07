@@ -1129,6 +1129,42 @@
           "source_url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
         }
       ]
+    },
+    {
+      "key": "rmit",
+      "name": "RMIT University",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        }
+      ]
+    },
+    {
+      "key": "tbwa",
+      "name": "TBWA",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        }
+      ]
+    },
+    {
+      "key": "australian-writers-guild",
+      "name": "Australian Writers' Guild",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+        }
+      ]
     }
   ],
   "products": [
@@ -2289,6 +2325,19 @@
         {
           "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
           "source_url": "https://mind.sabi.com/about"
+        }
+      ]
+    },
+    {
+      "key": "sans-ai",
+      "name": "Sans AI",
+      "company": "rmit",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
         }
       ]
     }
