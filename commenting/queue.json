@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T01:28:59.918831Z",
+  "updated_at": "2026-12-07T03:25:41.221212Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
-      "last_success_at": "2026-12-07T01:28:59.918831Z",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
+      "last_success_at": "2026-12-07T03:25:41.221212Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
-      "last_success_at": "2026-12-07T01:28:59.918831Z",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
+      "last_success_at": "2026-12-07T03:25:41.221212Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "status": "error",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
       "last_success_at": "2026-12-07T01:28:59.918831Z",
-      "error": null,
-      "fresh_matches": 1
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
-      "last_success_at": "2026-12-07T01:28:59.918831Z",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
+      "last_success_at": "2026-12-07T03:25:41.221212Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
-      "last_success_at": "2026-12-07T01:28:59.918831Z",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
+      "last_success_at": "2026-12-07T03:25:41.221212Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,16 +64,16 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T01:28:59.918831Z",
-      "last_success_at": "2026-12-07T01:28:59.918831Z",
+      "checked_at": "2026-12-07T03:25:41.221212Z",
+      "last_success_at": "2026-12-07T03:25:41.221212Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "idle",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 1"
+    "message": "Новых статей для подготовки нет"
   },
   "usage": {
     "date": "2026-12-07",
