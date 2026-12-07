@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor62-994-checkpoint-01.json",
+  "request_sha256": "ed8e2c53c6c11b1c4109a5dd08d2d67d5b53b07d05c92041fa3afdcfe12976ad",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-4d233fcb8e8623e4",
+  "pool_sequence": 994,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-07T11:14:13.109545+00:00",
+  "note": "07.12: официальный анонс Multiverse Computing и техническая статья Hugging Face от 04.12 подтверждают Ash-Droid/Libero, 58.3/59.7% сокращения параметров, Jetson 8 GB 230/221 мс, Raspberry Pi 5 INT8 7.1 против 16.9 с. Сравнение успешности только в симуляторах; SO-101 упомянут как испытанный, контролируемое сравнение физических роботов ещё предстоит. Лицензия с порогом годовой выручки $20 млн. Перелинковка ZeroHero подтверждена каталогом: 6b0ecd17da40f44389bf8cd0. Текст на утверждении."
+}
