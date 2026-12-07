@@ -11650,12 +11650,12 @@
       "summary": "Kyber Galaxy; проверить оригинальный анонс.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-02T15:13:01+00:00",
       "review_started_at": "2026-12-07T06:49:26.825929+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Горячая по FIFO, claim_exact по указанию главреда. Анонс 01.12.2026, а не 02.12: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex ; https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/ ; https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/?type=Enterprise . Kyber Galaxy совместная разработка NVIDIA/SpaceX для орбитальных дата-центров, первый запуск планируется на 2027, 72 Rubin GPU/36 Vera CPU, целевой объём и масса 1/3 земного NVL72, расчётный пик 3,6 экзафлопс NVFP4, радиационная устойчивость, жидкостный контур/радиаторы, солнечное питание. Цена не названа. Новый инфоповод, не дубль №569. Перелинковка Starmind dzen_id 6b0d826c0bebac3c9399b696 https://dzen.ru/a/aw2CbAvrrDyTmbaW — полный текст сайта проверен в GitHub, сам Дзен недоступен. @NVIDIA и @SpaceX подтверждены официальными коммуникациями. Текст на утверждении; бомбические не брать."
+      "closed_at": "2026-12-07T06:56:08+00:00",
+      "article_id": "nvidia-spacex-kyber-galaxy-20261201",
+      "note": "Главред утвердил новый заголовок, текст без изменений. Story, Threads, X и ВК сохранены, site_queue priority, перелинковка Starmind. Ждём обложку."
     },
     {
       "id": "n-7593512e2da125af",
