@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 372 · **В каталоге Дзена подтверждены:** 363 · **Не подтверждены, уже на сайте:** 7 · **Не подтверждены, ждут сайт:** 2
+**Всего одобренных:** 373 · **В каталоге Дзена подтверждены:** 363 · **Не подтверждены, уже на сайте:** 8 · **Не подтверждены, ждут сайт:** 2
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -21,6 +21,7 @@
 | 5 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/gpt-62-astra-historical-drawings-1808-20261124.md) | 05.12.2026, 21:01 | [На сайте](https://iipike.ru/articles/gpt-62-astra-historical-drawings-1808-20261124/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-62-astra-historical-drawings-1808-20261124.webp) |
 | 6 | [Китай запретит роботам влюблять в себя людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-robot-companion-ethics-20261202.md) | 05.12.2026, 22:15 | [На сайте](https://iipike.ru/articles/china-robot-companion-ethics-20261202/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
 | 7 | [Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/fateev-llm-asm-baremetal-qwen4-20261204.md) | 07.12.2026, 10:01 | [На сайте](https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/fateev-llm-asm-baremetal-qwen4-20261204.webp) |
+| 8 | [Нейросети дня, 4–6 декабря 2026 г.: час аудио за шесть секунд, модель на 2,74 триллиона параметров и ещё 15 новинок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-models-of-day-20261204-06.md) | 07.12.2026, 11:15 | [На сайте](https://iipike.ru/articles/ai-models-of-day-20261204-06/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-of-day-20261204-06.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -28,8 +29,8 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/frontiercs-2-ai-research-code-20261202.md) | **Не ранее 07.12.2026 11:07 (Усть-Катав)**; пауза до 07.12.2026 11:01 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/frontiercs-2-ai-research-code-20261202.webp) |
-| 2 | [Нейросети дня, 4–6 декабря 2026 г.: час аудио за шесть секунд, модель на 2,74 триллиона параметров и ещё 15 новинок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-models-of-day-20261204-06.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-of-day-20261204-06.webp) |
+| 1 | [В Южной Корее придумали, как брать кровь из вены без участия медсестры](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/kimm-robot-blood-draw-20261202.md) | **Не ранее 07.12.2026 12:22 (Усть-Катав)**; пауза до 07.12.2026 12:15 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/kimm-robot-blood-draw-20261202.webp) |
+| 2 | [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/frontiercs-2-ai-research-code-20261202.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/frontiercs-2-ai-research-code-20261202.webp) |
 
 ## 3. Подтверждены опубликованными в Дзене
 
