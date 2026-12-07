@@ -65,3 +65,15 @@ test('reject non-Markdown input instead of silently discarding it', () => {
   const rewrite = createResolver([local], [evidence]);
   assert.throws(() => rewrite(null), TypeError);
 });
+
+test('optional external link policy preserves default and Dzen internal links', () => {
+  const {applyDzenLinkPolicy} = require('../scripts/dzen_crosslink_rewrite.cjs');
+  const original = '**[Демо](https://example.org/demo)** и [Дзен](' + dzen + ')\n' +
+    '| [GitHub](https://github.com/example/model) | [Ложный Дзен](https://dzen.ru.evil.org/a/abc) |\n' +
+    'https://example.org/raw. ![Иллюстрация](illustrations/story/image.webp)';
+  assert.equal(applyDzenLinkPolicy(original), original);
+  assert.equal(applyDzenLinkPolicy(original, true), original);
+  assert.equal(applyDzenLinkPolicy(original, false), '**Демо** и [Дзен](' + dzen + ')\n' +
+    '| GitHub | Ложный Дзен |\nссылка. ![Иллюстрация](illustrations/story/image.webp)');
+  assert.throws(() => applyDzenLinkPolicy(original, 'false'), TypeError);
+});

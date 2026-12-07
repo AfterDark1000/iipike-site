@@ -130,6 +130,54 @@ def inline_html(text, site_links=None, *, _links=True, _depth=0):
     return "".join(fragments)
 
 
+# Opt-in Dzen-only projection. Do not mutate approved article text or media.
+_DZEN_ARTICLE_LINK = re.compile(r"https://dzen\.ru/a/[A-Za-z0-9_-]{16}\Z")
+_DZEN_LINK_OR_URL = re.compile(
+    r"(?<!!)\[(?P<label>[^\]\n]{1,200})\]\((?P<href>[^)\n]{1,2000})\)"
+    r"|(?P<bare>https?://[^\s<>\[\]()|*]+)"
+)
+
+
+def dzen_external_links(data):
+    value = data.get("dzen_external_links", True)
+    if type(value) is not bool:
+        raise ValueError("dzen_external_links must be a boolean")
+    return value
+
+
+def dzen_link_text(text):
+    """Unlink external targets; keep labels and canonical Dzen article links."""
+    def replace(match):
+        if match.group("href") is not None:
+            if _DZEN_ARTICLE_LINK.fullmatch(match.group("href")):
+                return match.group(0)
+            return dzen_link_text(match.group("label"))
+        raw = match.group("bare")
+        url = raw.rstrip(".,;:!?")
+        if _DZEN_ARTICLE_LINK.fullmatch(url):
+            return raw
+        return "ссылка" + raw[len(url):]
+    return _DZEN_LINK_OR_URL.sub(replace, text)
+
+
+def dzen_link_blocks(blocks):
+    result = []
+    for block in blocks:
+        copy = dict(block)
+        for key in ("text", "attribution"):
+            if key in copy:
+                copy[key] = dzen_link_text(copy[key])
+        if "items" in copy:
+            copy["items"] = [dzen_link_text(value) for value in copy["items"]]
+        if copy["type"] == "table":
+            copy["headers"] = [dzen_link_text(value) for value in copy["headers"]]
+            copy["rows"] = [[dzen_link_text(value) for value in row] for row in copy["rows"]]
+        if copy["type"] == "image":
+            copy["alt"] = dzen_link_text(copy["alt"])
+        result.append(copy)
+    return result
+
+
 def _text(value, label, limit=12000):
     if not isinstance(value, str) or not value.strip() or len(value) > limit:
         raise ValueError(f"Missing/invalid {label}")

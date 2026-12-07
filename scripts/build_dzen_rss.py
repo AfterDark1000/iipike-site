@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset
+from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset, dzen_external_links, dzen_link_blocks, dzen_link_text
 from scripts.dzen_table_images import table_images, table_links
 from scripts.social_release_delay import rss_watermark, dzen_admitted_ids
 from scripts.site_legal_notes import dzen_body, TextRuns
@@ -278,6 +278,9 @@ def render_bundle(root, records, *, staged=None, settings=None):
             continue
         if watermark is not None and when > watermark and sid not in early_ids:
             continue
+        if not dzen_external_links(data):
+            blocks = dzen_link_blocks(blocks)
+            row = dict(row, summary=dzen_link_text(row["summary"]))
         candidates.append((when, row["id"], row, blocks, cover_path))
     candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
 

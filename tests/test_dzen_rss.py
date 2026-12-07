@@ -65,6 +65,36 @@ class DzenRssTests(unittest.TestCase):
         root = ET.fromstring(xml)
         return root.findall("./channel/item")
 
+    def test_opt_out_dzen_links_only_keeps_original_and_internal_links(self):
+        from PIL import Image
+        from scripts.site_rich_text import markdown_to_blocks, render_blocks
+        self.source["article_markdown"] = SOURCE + (
+            "\n\n- **[Демо](https://example.org/demo)**\n"
+            "- https://example.org/raw.\n\n"
+            "| Модель | Ссылка |\n| --- | --- |\n"
+            "| A | [Репозиторий](https://github.com/example/model) |\n"
+            "| B | [Дзен](" + DZEN_LINK + ") |")
+        self.source["paragraphs"] = markdown_to_blocks(self.source["article_markdown"])
+        self.source["dzen_external_links"] = False
+        self.approved_path.write_text(json.dumps(self.source), encoding="utf-8")
+        original = self.approved_path.read_bytes()
+        site = render_blocks(self.source["paragraphs"])
+        self.assertIn('href="https://example.org/demo"', site)
+        self.assertIn('href="https://github.com/example/model"', site)
+        for mode in ("standby", "draft"):
+            if mode == "draft":
+                Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
+                self.settings.update(mode="draft", cutover_at_utc=PUB)
+            item = self.items(render_bundle(self.root, [self.row], settings=self.settings)[0])[0]
+            body = item.findtext("{" + CONTENT_NS + "}encoded")
+            self.assertIn('href="' + DZEN_LINK + '"', body)
+            self.assertIn("Демо", body)
+            self.assertNotIn("https://example.org", body)
+            self.assertNotIn("https://github.com/example/model", body)
+            self.assertNotIn("https://openai.com/index/", body)
+            self.assertEqual(self.approved_path.read_bytes(), original)
+            self.assertEqual(item.findtext("guid"), "https://iipike.ru/" + self.row["url"])
+
     def test_chatgpt_utm_guard_applies_to_dzen_body_and_table_links(self):
         from scripts.site_rich_text import markdown_to_blocks
         from scripts.dzen_table_images import table_links

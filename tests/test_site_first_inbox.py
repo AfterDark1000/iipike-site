@@ -69,6 +69,21 @@ class SiteFirstInboxTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"dimensions"):
             illustrations_info(self.root, ID, [{"type":"image","src":src,"alt":""}])
 
+    def test_dzen_link_policy_is_optional_strict_and_preserved(self):
+        validate_story(self.root, ID, today=UTC.date())
+        for bad in ("false", 0, None):
+            self.story["dzen_external_links"] = bad
+            self.save_story()
+            with self.assertRaisesRegex(ValueError, "dzen_external_links"):
+                validate_story(self.root, ID, today=UTC.date())
+        self.story["dzen_external_links"] = False
+        self.save_story()
+        self.save_cover()
+        staged = stage(self.root, ID, apply=True, now=UTC)
+        self.assertIs(staged["dzen_external_links"], False)
+        self.assertEqual(staged["paragraphs"], self.story["paragraphs"])
+        self.assertIs(approved_article(self.root, ID)["dzen_external_links"], False)
+
     def test_optional_vk_copy_reaches_approved_source_without_changing_article(self):
         self.story["vk_title"] = "🧬 Google ищет ПРИЧИНЫ БОЛЕЗНЕЙ"
         self.story["vk_summary"] = "ИИ исследует влияние вариантов ДНК на гены."
