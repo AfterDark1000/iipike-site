@@ -22,7 +22,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.site_rubrics import RUBRICS, render_all, populated, navigation, publication_date, publication_label
 from scripts.site_related import catalog_entries, validate_reference, validate_links, render_links, explicit_site_crosslinks, canonical_dzen_url
-from scripts.site_home import update_home, sorted_published
+from scripts.site_home import plan_home, sorted_published
 from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm, dzen_external_links
 from scripts.site_legal_notes import article_body
 from scripts.site_dossier import article_marker, load_ids
@@ -532,15 +532,18 @@ def publish(root, slug, apply=False):
     catalog = catalog_entries(root) if data.get("dzen_id") or data.get("related_dzen_ids") else {}
     dossier_ids = load_ids(root)
     dzen_xml, dzen_images = render_dzen_rss_bundle(root, updated, staged=data)
+    home, home_images = plan_home((root / "index.html").read_text(encoding="utf-8"), updated,
+                                  root=root, generate=True)
     outputs = {
         **dzen_images,
+        **home_images,
         dest: render_article(data, updated, catalog, registry=next_registry, dossier_ids=dossier_ids),
         entries_path: json.dumps(updated, ensure_ascii=False, indent=2) + "\n",
         **render_catalog_pages(updated, root),
         root / "feed.xml": render_feed(updated, (root / "feed.xml").read_text(encoding="utf-8")),
         root / "dzen-rss.xml": dzen_xml,
         root / "sitemap.xml": render_sitemap(updated, root=root),
-        root / "index.html": update_home((root / "index.html").read_text(encoding="utf-8"), updated, root=root),
+        root / "index.html": home,
     }
     outputs.update(render_all(updated, root))
     outputs.update(render_all_topics(updated, root))

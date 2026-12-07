@@ -224,6 +224,7 @@ def proposed_changes():
                "rubrics/", "topics/", "entities/")
     exact = {"news.json", "feed.xml", "dzen-rss.xml", "vk-rss.xml", "sitemap.xml", "index.html",
              "data/entity_registry.json"}
+    from scripts.home_images import is_home_derivative
     changed = []
     for row in output:
         name = row[3:]
@@ -234,7 +235,7 @@ def proposed_changes():
         # Continue blocking EVERY other unexpected path.
         if re.fullmatch(r"(?:[a-zA-Z0-9_-]+/)*__pycache__/[a-zA-Z0-9_.-]+\.pyc", name):
             continue
-        if name not in exact and not name.startswith(allowed):
+        if name not in exact and not name.startswith(allowed) and not is_home_derivative(name):
             raise ValueError("Unexpected modified file from publisher: " + name)
         changed.append(name)
     if not changed:
@@ -348,6 +349,14 @@ def auto_publish_site(story_id, base_sha, source_paths):
                     or git("ls-tree", base_sha, "--", path).stdout.strip()):
                 raise ValueError("Refusing unexpected Dzen table derivative: " + path)
         optional_files.update(table_paths)
+    from scripts.home_images import is_home_derivative, verify_new_derivatives
+    home_paths = {path for path in changed if is_home_derivative(path)}
+    if home_paths:
+        for path in home_paths:
+            if git("ls-tree", base_sha, "--", path).stdout.strip():
+                raise ValueError("Refusing overwrite of existing homepage derivative: " + path)
+        verify_new_derivatives(Path("."), home_paths)
+        optional_files.update(home_paths)
     unexpected = changed - expected_files - optional_files - rubric_files - topic_files
     # Continuations must be exact generator outputs for compiler-approved listings.
     from scripts.site_rubrics import _LISTING_FILENAME

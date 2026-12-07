@@ -135,6 +135,23 @@ jobs:
           }
           if {'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs'} <= set(changed) <= dzen_link_policy_scope:
               exact.update(dzen_link_policy_scope)
+          # Homepage thumbnails integration: strictly the reviewed code/config
+          # scope, not article content, covers or publication metadata.
+          home_image_scope = {
+              'scripts/home_images.py', 'scripts/site_home.py', 'scripts/site_dossier.py',
+              'scripts/build_home_published.py', 'scripts/build_dossier.py',
+              'scripts/publish_approved_article.py', 'scripts/site_first_release_pr.py',
+              'tests/test_home_images.py', 'tests/test_homepage.py',
+              'data/home_images.json', 'docs/HOME_IMAGES.md',
+              '.github/workflows/home-images-safety.yml',
+              '.github/workflows/homepage-focus-refresh.yml',
+              '.github/workflows/dossier-refresh.yml',
+              '.github/workflows/homepage-safety.yml',
+              '.github/workflows/hpii-publication-time-labels.yml',
+              '.github/workflows/entity-directory-safety.yml',
+          }
+          if {'scripts/home_images.py', 'scripts/site_home.py'} <= set(changed) <= home_image_scope:
+              exact.update(home_image_scope)
           # Reviewed editorial priority change: only this exact no-publication
           # scope, after all offline site tests above. Never allow data/article writes.
           editorial_priority_scope = {

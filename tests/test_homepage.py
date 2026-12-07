@@ -67,7 +67,11 @@ class HomepageTests(unittest.TestCase):
         self.assertEqual(update_home(self.html, records), self.html)
         newest = sorted_published(records)[0]
         self.assertIn('href="' + newest["url"] + '"', self.html)
-        self.assertIn('src="' + newest["cover"] + '"', self.html)
+        import hashlib
+        original = 'src="' + newest["cover"] + '"'
+        if original not in self.html:
+            fingerprint = hashlib.sha256((ROOT / newest["cover"]).read_bytes()).hexdigest()
+            self.assertIn('src="assets/thumbs/home-v1/' + fingerprint + '-', self.html)
         # The newest story can be pinned (sentence-case date) or on the main news card (uppercase date).
         visible_date = publication_date(newest["published"])
         self.assertTrue(visible_date in self.html or visible_date.upper() in self.html)

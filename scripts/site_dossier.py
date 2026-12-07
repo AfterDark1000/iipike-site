@@ -4,6 +4,7 @@ import re
 from pathlib import Path
 from html import escape
 from scripts.site_rubrics import publication_label
+from scripts.home_images import plan_home_images
 
 PATH = "data/dossier.json"
 START = "<!-- HPII_DOSSIER_START -->"
@@ -79,17 +80,23 @@ def home_section(records,ids):
             +navigation+'\n  </section>')
 
 
-def update_home_dossier(html,records,root):
+def plan_home_dossier(html,records,root,*,generate=False,regenerate=frozenset()):
     # Older fixtures and uninstalled deployments have no special-project slot.
     if START not in html and END not in html:
         if (Path(root)/PATH).is_file():
             raise ValueError("Dossier homepage slot missing")
-        return html
+        return html, {}
     if html.count(START)!=1 or html.count(END)!=1:
         raise ValueError("Duplicate Dossier homepage markers")
     before,rest=html.split(START,1)
     _,after=rest.split(END,1)
-    return before+START+"\n"+home_section(records,load_ids(root))+"\n"+END+after
+    section, images = plan_home_images(root,home_section(records,load_ids(root)),records,
+                                       generate=generate,regenerate=regenerate)
+    return before+START+"\n"+section+"\n"+END+after, images
+
+
+def update_home_dossier(html,records,root):
+    return plan_home_dossier(html,records,root)[0]
 
 def article_marker(sid,ids):
     if sid not in ids:

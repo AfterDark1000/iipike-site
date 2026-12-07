@@ -27,6 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - run: |
           python3 -m unittest discover -s tests -p 'test_publication_times.py' -v
           python3 scripts/backfill_publication_times.py
@@ -43,6 +44,7 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: true
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - name: Refresh only visible dates and indexes
         shell: bash
         run: |

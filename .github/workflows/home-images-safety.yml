@@ -1,0 +1,80 @@
+name: HPII responsive image integration safety (NO PUBLICATION)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/home_images.py'
+      - 'tests/test_home_images.py'
+      - '.github/workflows/home-images-safety.yml'
+      - 'data/home_images.json'
+      - 'scripts/site_home.py'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check Pillow
+      - name: Pure planning and rollback tests
+        run: python3 -m unittest discover -s tests -p 'test_home_images.py' -v
+      - name: Inventory all homepage build entrypoints
+        run: |
+          git grep -nE 'update_home\(|update_home_dossier\(|build_home_published\.py|build_dossier\.py' -- scripts .github/workflows || true
+          git diff --exit-code
+
+      - name: Exercise real catalog, safe staging, rollback, and no writes on check
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json,shutil,tempfile
+          from pathlib import Path
+          from scripts.site_home import plan_home, update_home
+          from scripts.home_images import CONFIG, verify_new_derivatives, COVER
+          repo=Path(".")
+          records=json.loads((repo/"news.json").read_text())
+          with tempfile.TemporaryDirectory() as temp:
+              root=Path(temp)
+              for rel in ("index.html","news.json","data/home_focus.json","data/dossier.json"):
+                  source=repo/rel
+                  if source.is_file():
+                      target=root/rel
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      shutil.copyfile(source,target)
+              config=root/CONFIG
+              config.parent.mkdir(parents=True,exist_ok=True)
+              config.write_text('{"schema_version":1,"enabled":false}\n')
+              home=root/"index.html"
+              baseline=update_home(home.read_text(),records,root=root)
+              home.write_text(baseline)
+              originals={}
+              for r in records:
+                  cover=r["cover"]
+                  if COVER.fullmatch(cover) and cover in baseline and (repo/cover).is_file():
+                      p=root/cover
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      shutil.copyfile(repo/cover,p)
+                      originals[cover]=hashlib.sha256(p.read_bytes()).hexdigest()
+              config.write_text('{"schema_version":1,"enabled":true}\n')
+              rendered, assets=plan_home(baseline,records,root=root,generate=True)
+              assert assets and rendered.count('fetchpriority="high"')==1
+              assert 'srcset=' in rendered and 'assets/thumbs/home-v1/' in rendered
+              assert all(not p.exists() for p in assets)
+              assert home.read_text()==baseline
+              for p,raw in assets.items():
+                  p.parent.mkdir(parents=True,exist_ok=True)
+                  p.write_bytes(raw)
+              home.write_text(rendered)
+              verify_new_derivatives(root,[p.relative_to(root).as_posix() for p in assets])
+              assert update_home(rendered,records,root=root)==rendered
+              assert not plan_home(rendered,records,root=root,generate=True)[1]
+              assert all(hashlib.sha256((root/p).read_bytes()).hexdigest()==sha for p,sha in originals.items())
+              print("FULL_HOME_PILOT",len(assets),sum(len(b) for b in assets.values()))
+              config.write_text('{"schema_version":1,"enabled":false}\n')
+              assert update_home(rendered,records,root=root)==baseline
+              print("FULL_HOME_ROLLBACK_OK")
+          PY
+          git diff --exit-code
