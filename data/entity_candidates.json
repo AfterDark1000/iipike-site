@@ -949,6 +949,18 @@
           "source_url": "https://www.nst.re.kr/eng/selectBbsNttView.do?bbsNo=54&key=318&nttNo=52934"
         }
       ]
+    },
+    {
+      "key": "spaitial",
+      "name": "SpAItial",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "spaitial-echo-3-mesh-20261201",
+          "source_url": "https://spaitial.ai/blog/echo-3-mesh-release"
+        }
+      ]
     }
   ],
   "products": [
@@ -2014,6 +2026,19 @@
         {
           "article_id": "ai-models-of-day-20261204-06",
           "source_url": "https://github.com/amazon-science/chronos-forecasting"
+        }
+      ]
+    },
+    {
+      "key": "echo-3-mesh",
+      "name": "Echo-3 Mesh",
+      "company": "spaitial",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "spaitial-echo-3-mesh-20261201",
+          "source_url": "https://spaitial.ai/blog/echo-3-mesh-release"
         }
       ]
     }
