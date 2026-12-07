@@ -44,4 +44,22 @@ function createResolver(news, catalogEntries) {
   };
 }
 
-module.exports = {createResolver};
+
+function dzenLinkText(text) {
+  // Same projection as scripts/site_rich_text.py. Descriptive labels stay;
+  // bare external addresses get a neutral non-linkable label.
+  const internal = /^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/;
+  return text.replace(/(?<!!)\[([^\]\n]{1,200})\]\(([^)\n]{1,2000})\)|(https?:\/\/[^\s<>\[\]()|*]+)/g,
+    (match, label, href, bare) => {
+      if (href !== undefined) return internal.test(href) ? match : dzenLinkText(label);
+      const url = bare.replace(/[.,;:!?]+$/, '');
+      return internal.test(url) ? bare : 'ссылка' + bare.slice(url.length);
+    });
+}
+
+function applyDzenLinkPolicy(text, value = true) {
+  if (typeof value !== 'boolean') throw new TypeError('dzen_external_links must be a boolean');
+  return value ? text : dzenLinkText(text);
+}
+
+module.exports = {createResolver, applyDzenLinkPolicy};
