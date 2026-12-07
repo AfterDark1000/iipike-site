@@ -841,6 +841,102 @@
           "source_url": "https://github.com/alesha-pro/llm.asm"
         }
       ]
+    },
+    {
+      "key": "recursive",
+      "name": "Recursive",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        }
+      ]
+    },
+    {
+      "key": "openeurollm",
+      "name": "OpenEuroLLM",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      ]
+    },
+    {
+      "key": "soket-ai",
+      "name": "Soket AI",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://soket.ai/news/eka-1-launch-and-seed-round"
+        }
+      ]
+    },
+    {
+      "key": "openbmb",
+      "name": "OpenBMB",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://github.com/openbmb/MiniCPM"
+        }
+      ]
+    },
+    {
+      "key": "migu-music",
+      "name": "Migu Music",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://www.ithome.com/1/037/515.htm"
+        }
+      ]
+    },
+    {
+      "key": "sb-intuitions",
+      "name": "SB Intuitions",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347"
+        }
+      ]
+    },
+    {
+      "key": "light-origins",
+      "name": "Light Origins",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/LightOriginsHQ/LightNav-0.5"
+        }
+      ]
+    },
+    {
+      "key": "allen-institute-for-ai",
+      "name": "Allen Institute for AI",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://arxiv.org/abs/2611.39922"
+        }
+      ]
     }
   ],
   "products": [
@@ -1711,6 +1807,201 @@
         {
           "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
           "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
+        }
+      ]
+    },
+    {
+      "key": "minimax-m4",
+      "name": "MiniMax M4",
+      "company": "minimax",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ]
+    },
+    {
+      "key": "flint",
+      "name": "Flint",
+      "company": "recursive",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+        }
+      ]
+    },
+    {
+      "key": "prelude",
+      "name": "Prelude",
+      "company": "openeurollm",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      ]
+    },
+    {
+      "key": "eka-1",
+      "name": "EKA-1",
+      "company": "soket-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://soket.ai/news/eka-1-launch-and-seed-round"
+        }
+      ]
+    },
+    {
+      "key": "flung",
+      "name": "FLUNG",
+      "company": "black-forest-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/black-forest-labs/flung-8b"
+        }
+      ]
+    },
+    {
+      "key": "minicpm",
+      "name": "MiniCPM",
+      "company": "openbmb",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://github.com/openbmb/MiniCPM"
+        }
+      ]
+    },
+    {
+      "key": "sico-gui",
+      "name": "Sico-GUI",
+      "company": "microsoft",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/microsoft/Sico-GUI-9B"
+        }
+      ]
+    },
+    {
+      "key": "mgc-music",
+      "name": "MGC Music",
+      "company": "migu-music",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://www.ithome.com/1/037/515.htm"
+        }
+      ]
+    },
+    {
+      "key": "mai-transcribe",
+      "name": "MAI Transcribe",
+      "company": "microsoft",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ]
+    },
+    {
+      "key": "sov-omni",
+      "name": "SOV-Omni",
+      "company": "salesforce",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+        }
+      ]
+    },
+    {
+      "key": "sarashina",
+      "name": "Sarashina",
+      "company": "sb-intuitions",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347"
+        }
+      ]
+    },
+    {
+      "key": "paddleocr",
+      "name": "PaddleOCR",
+      "company": "baidu",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://github.com/PaddlePaddle/PaddleOCR"
+        }
+      ]
+    },
+    {
+      "key": "lightnav",
+      "name": "LightNav",
+      "company": "light-origins",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://huggingface.co/LightOriginsHQ/LightNav-0.5"
+        }
+      ]
+    },
+    {
+      "key": "vernier",
+      "name": "Vernier",
+      "company": "allen-institute-for-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://arxiv.org/abs/2611.39922"
+        }
+      ]
+    },
+    {
+      "key": "chronos",
+      "name": "Chronos",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "source_url": "https://github.com/amazon-science/chronos-forecasting"
         }
       ]
     }
