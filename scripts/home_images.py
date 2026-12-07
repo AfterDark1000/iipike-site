@@ -53,7 +53,7 @@ def safe_path(root, rel):
         raise ValueError("Symlink not allowed for homepage derivative")
     return path
 
-def variants_for(root, src, role, *, generate):
+def variants_for(root, src, role, *, generate, regenerate=frozenset()):
     from PIL import Image, ImageOps
     path = safe_path(root, src)
     original = path.read_bytes()
@@ -70,7 +70,7 @@ def variants_for(root, src, role, *, generate):
             h = max(1, round(im.height * w / im.width))
             rel = FOLDER / f"{fingerprint}-{w}x{h}.webp"
             dest = safe_path(root, rel)
-            if dest.is_file():
+            if dest.is_file() and rel.as_posix() not in regenerate:
                 with Image.open(dest) as existing:
                     if existing.format != "WEBP" or existing.size != (w,h):
                         raise ValueError("Invalid cached derivative")
@@ -84,7 +84,7 @@ def variants_for(root, src, role, *, generate):
             result.append((rel.as_posix(),w,h))
     return result, outputs
 
-def plan_home_images(root, markup, records, *, generate=False, force=None):
+def plan_home_images(root, markup, records, *, generate=False, force=None, regenerate=frozenset()):
     """Return (HTML, new derivative bytes). Only known published covers, no writes.
 
     Each card is independent: on failure leave the original tag completely intact.
@@ -108,7 +108,7 @@ def plan_home_images(root, markup, records, *, generate=False, force=None):
         try:
             key = (src,role)
             if key not in cache:
-                cache[key] = variants_for(root,src,role,generate=generate)
+                cache[key] = variants_for(root,src,role,generate=generate,regenerate=regenerate)
             variants, new = cache[key]
             outputs.update(new)
             default,w,h = variants[0]
@@ -121,7 +121,9 @@ def plan_home_images(root, markup, records, *, generate=False, force=None):
                 'fetchpriority="high"' if role=="feature" else 'decoding="async"',
             ]
             return ATTR.sub("",tag)[:-1]+" "+" ".join(attrs)+">"
-        except (OSError, ValueError, ImportError, RuntimeError) as error:
+        except Exception as error:
+            # Isolate decoder/encoder failures (including Pillow-specific errors)
+            # to this optional derivative, not the article publication.
             warn(src,error)
             return tag
     return IMAGE.sub(replace,markup), outputs
@@ -129,3 +131,48 @@ def plan_home_images(root, markup, records, *, generate=False, force=None):
 def is_home_derivative(path):
     p = Path(path)
     return p.parent == FOLDER and NAME.fullmatch(p.name) is not None
+
+
+def verify_new_derivatives(root, paths):
+    """Only exact deterministic new files referenced by the canonical home."""
+    root = Path(root)
+    paths = set(paths)
+    if not paths:
+        return
+    if not all(is_home_derivative(p) for p in paths):
+        raise ValueError("Unexpected homepage derivative path")
+    if not enabled(root):
+        raise ValueError("Homepage derivatives disabled")
+    from scripts.site_home import plan_home
+    records = json.loads((root / "news.json").read_text(encoding="utf-8"))
+    actual = (root / "index.html").read_text(encoding="utf-8")
+    expected, outputs = plan_home(actual, records, root=root, generate=True, regenerate=paths)
+    for path in paths:
+        dest = root / path
+        if (path not in expected or path not in actual or dest not in outputs
+                or safe_path(root,path).read_bytes() != outputs[dest]):
+            raise ValueError("Unexpected or noncanonical homepage derivative: " + path)
+
+
+def verify_staged(root):
+    """Validate additions only; never permit overwriting/deleting a cache file."""
+    import subprocess
+    root = Path(root)
+    def git(*args):
+        return subprocess.check_output(["git",*args],cwd=root,text=True)
+    all_paths = set(git("diff","--cached","--name-only","--","assets/thumbs/").splitlines())
+    additions = set(git("diff","--cached","--name-only","--diff-filter=A","--","assets/thumbs/").splitlines())
+    if all_paths != additions:
+        raise ValueError("Homepage derivatives must be new files only")
+    if git("diff","--name-only","--","index.html","assets/thumbs/").strip():
+        raise ValueError("Unstaged homepage changes during derivative verification")
+    verify_new_derivatives(root, additions)
+    print("Verified new homepage derivatives:",len(additions))
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-staged",action="store_true",required=True)
+    parser.parse_args()
+    verify_staged(Path("."))

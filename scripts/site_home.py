@@ -3,7 +3,8 @@ from html import escape
 import json
 from pathlib import Path
 import re
-from scripts.site_dossier import update_home_dossier
+from scripts.site_dossier import plan_home_dossier
+from scripts.home_images import plan_home_images
 from scripts.site_rubrics import RUBRICS, publication_date, publication_date_caps, publication_sort_key, publication_label
 
 START = "<!-- HPII_PUBLISHED_SECTION_START -->"
@@ -142,8 +143,8 @@ def render_home_section(records, focus_items=()):
   </section>'''
 
 
-def update_home(existing_html, records, *, root=None):
-    """Refresh both indexable editorial picks and latest first-party articles."""
+def plan_home(existing_html, records, *, root=None, generate=False, regenerate=frozenset()):
+    """Plan canonical homepage HTML and optional new derivatives without writes."""
     if root is None:
         root = Path(__file__).resolve().parents[1]
     focus_items = load_focus_items(root)
@@ -164,10 +165,24 @@ def update_home(existing_html, records, *, root=None):
     for first, last in ((START, END), (FOCUS_START, FOCUS_END)):
         if existing_html.count(first) != 1 or existing_html.count(last) != 1:
             raise ValueError("Homepage section boundaries must be unique: " + first)
-    before, rest = existing_html.split(START, 1)
-    _, after = rest.split(END, 1)
-    updated = before + START + "\n" + render_home_section(records, focus_items) + "\n" + END + after
-    before, rest = updated.split(FOCUS_START, 1)
-    _, after = rest.split(FOCUS_END, 1)
-    updated = before + FOCUS_START + "\n" + render_focus_section(records, focus_items) + "\n" + FOCUS_END + after
-    return update_home_dossier(updated, records, root)
+    outputs = {}
+    updated = existing_html
+    for first, last, section in (
+        (START, END, render_home_section(records, focus_items)),
+        (FOCUS_START, FOCUS_END, render_focus_section(records, focus_items)),
+    ):
+        projected, images = plan_home_images(root, section, records, generate=generate,
+                                            regenerate=regenerate)
+        outputs.update(images)
+        before, rest = updated.split(first, 1)
+        _, after = rest.split(last, 1)
+        updated = before + first + "\n" + projected + "\n" + last + after
+    updated, images = plan_home_dossier(updated, records, root, generate=generate,
+                                        regenerate=regenerate)
+    outputs.update(images)
+    return updated, outputs
+
+
+def update_home(existing_html, records, *, root=None):
+    """Read-only projection: use only already existing, validated derivatives."""
+    return plan_home(existing_html, records, root=root)[0]
