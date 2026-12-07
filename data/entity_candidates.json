@@ -1213,6 +1213,18 @@
           "source_url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai"
         }
       ]
+    },
+    {
+      "key": "alphabet",
+      "name": "Alphabet",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-gemini-school-parents-lawsuit-20261201",
+          "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
+        }
+      ]
     }
   ],
   "products": [
@@ -1801,6 +1813,10 @@
         {
           "article_id": "google-search-ai-training-controls-20261130",
           "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "article_id": "google-gemini-school-parents-lawsuit-20261201",
+          "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
         }
       ]
     },
