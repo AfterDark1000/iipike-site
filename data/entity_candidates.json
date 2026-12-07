@@ -1309,6 +1309,30 @@
           "source_url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact"
         }
       ]
+    },
+    {
+      "key": "multiverse-computing",
+      "name": "Multiverse Computing",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    },
+    {
+      "key": "physical-intelligence",
+      "name": "Physical Intelligence",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
     }
   ],
   "products": [
@@ -2551,6 +2575,32 @@
         {
           "article_id": "sber-mira-sign-language-20261204",
           "source_url": "https://www.sberbank.ru/ru/person/inclusivetech/mira"
+        }
+      ]
+    },
+    {
+      "key": "ash",
+      "name": "Ash",
+      "company": "multiverse-computing",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    },
+    {
+      "key": "pi0-5",
+      "name": "π0.5",
+      "company": "physical-intelligence",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ]
     }
