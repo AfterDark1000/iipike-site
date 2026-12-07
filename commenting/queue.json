@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T21:49:35.391845Z",
+  "updated_at": "2026-12-07T01:28:59.918831Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,23 +64,44 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-06T21:49:35.391845Z",
-      "last_success_at": "2026-12-06T21:49:35.391845Z",
+      "checked_at": "2026-12-07T01:28:59.918831Z",
+      "last_success_at": "2026-12-07T01:28:59.918831Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "idle",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Новых статей для подготовки нет"
+    "message": "Обработано статей: 1"
   },
   "usage": {
     "date": "2026-12-07",
-    "attempted": 0
+    "attempted": 1
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "22e134af45a14063d2d1e0a6",
+      "title": "Google, OpenAI, Anthropic приостановили часть исследований по просьбе АНБ",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/science/2026/12/07/google-openai-anthropic-priostanovili-chast-issledovaniy-po-prosbe-anb.html",
+      "published_at": "2026-12-07T00:05:19Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-07T01:28:59.918831Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "В Anthropic работы заморожены аж с октября. Интересно, как они будут проверять остальных, если код открытый и крутится где угодно?",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-07T01:28:59.918831Z",
+      "reason": "Зацепился за конкретные сроки заморозки исследований и сомнительность контроля за остальными игроками.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-07T01:28:59.918831Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "c9188e941c3de137843c8aee",
       "title": "YouTube Premium и YouTube Music перестают платить отчисления за полностью созданную ИИ музыку",
