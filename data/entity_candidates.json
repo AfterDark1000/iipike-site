@@ -997,6 +997,18 @@
           "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869703"
         }
       ]
+    },
+    {
+      "key": "university-of-pennsylvania",
+      "name": "University of Pennsylvania",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2092,6 +2104,19 @@
         {
           "article_id": "nvidia-spacex-kyber-galaxy-20261201",
           "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        }
+      ]
+    },
+    {
+      "key": "cellgemma",
+      "name": "CellGemma",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         }
       ]
     }
