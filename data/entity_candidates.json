@@ -829,6 +829,18 @@
           "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
         }
       ]
+    },
+    {
+      "key": "alexey-fateev",
+      "name": "Alexey Fateev",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "source_url": "https://github.com/alesha-pro/llm.asm"
+        }
+      ]
     }
   ],
   "products": [
@@ -1660,6 +1672,45 @@
         {
           "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
           "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
+        }
+      ]
+    },
+    {
+      "key": "llm-asm",
+      "name": "llm.asm",
+      "company": "alexey-fateev",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "source_url": "https://github.com/alesha-pro/llm.asm"
+        }
+      ]
+    },
+    {
+      "key": "glm",
+      "name": "GLM",
+      "company": "z-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
+        }
+      ]
+    },
+    {
+      "key": "google-colab",
+      "name": "Google Colab",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
         }
       ]
     }
