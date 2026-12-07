@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 1 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 22 · **Заблокированы:** 0 · **Опубликованы через site-first:** 378
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 22 · **Заблокированы:** 0 · **Опубликованы через site-first:** 379
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **07.12.2026 19:45 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **07.12.2026 21:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [⚡ Character.AI нашла покупателя, но остался один деликатный вопрос](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/character-ai-auction-buyer-privacy-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 20:52 (Усть-Катав)**; пауза до 07.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/character-ai-auction-buyer-privacy-20261202.webp) |
-| **2** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 21:52 (Усть-Катав)**; пауза до 07.12.2026 20:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
+| **1** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 22:07 (Усть-Катав)**; пауза до 07.12.2026 22:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -48,6 +47,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Character.AI нашла покупателя, но остался один деликатный вопрос](https://iipike.ru/articles/character-ai-auction-buyer-privacy-20261202/) | 07.12.2026 21:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/character-ai-auction-buyer-privacy-20261202.webp) |
 | [Apple обвинила OpenAI в краже 481 коммерческого секрета](https://iipike.ru/articles/apple-openai-481-trade-secrets-20261201/) | 07.12.2026 19:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apple-openai-481-trade-secrets-20261201.webp) |
 | [Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев](https://iipike.ru/articles/openai-astra-aisi-zero-energy-20261201/) | 07.12.2026 18:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-astra-aisi-zero-energy-20261201.webp) |
 | [Google нашла способ сделать раковые клетки заметнее для иммунной системы при помощи ИИ](https://iipike.ru/articles/google-cellgemma-cancer-immunotherapy-20261201/) | 07.12.2026 17:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-cellgemma-cancer-immunotherapy-20261201.webp) |
