@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261207-next-5-j36d.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-b9b7bee890a15259",
+      "pool_sequence": 764,
+      "title": "Теперь в намеренном саботаже работы обвиняют и Codex",
+      "source_url": "https://news.ycombinator.com/item?id=50722618",
+      "claimed_at": "2026-12-07T10:15:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-236d09599cbc589e",
+      "pool_sequence": 836,
+      "title": "Нейросети пока не готовы лечить новорождённых",
+      "source_url": "https://bioengineer.org/review-finds-large-language-models-unready-for-routine-neonatal-and-infant-care",
+      "claimed_at": "2026-12-07T10:15:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-90523622a32ea022",
+      "pool_sequence": 838,
+      "title": "Российский рынок программного обеспечения для ИИ вырос почти впятеро за пять лет",
+      "source_url": "https://www1.ru/news/2026/12/03/neiroseti-prinosiat-milliardy-rynok-ii-v-rossii-vyros-pocti-v-piat-raz.html",
+      "claimed_at": "2026-12-07T10:15:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-445f89227060bf49",
+      "pool_sequence": 849,
+      "title": "ByteDance создала Seedance Space для генерации иммерсивного видео",
+      "source_url": "https://epoch0.tokyo/daily/2026-12-03/en",
+      "claimed_at": "2026-12-07T10:15:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-7d103541747d04e0",
+      "pool_sequence": 861,
+      "title": "Сбер начал готовить специалистов по редактированию текстов нейросетей",
+      "source_url": "https://www.cnews.ru/news/line/2026-12-03_sber_nachal_gotovit_ii-redaktorov",
+      "claimed_at": "2026-12-07T10:15:56+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
