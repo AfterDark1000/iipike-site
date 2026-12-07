@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261207-bomb60-next931.json",
+  "pool_id": "n-8860cbd0bd52876b",
+  "pool_sequence": 931,
+  "claimed_at": "2026-12-07T09:40:34.307460+00:00",
+  "expected_note": "",
+  "note": "Утверждено главредом. Источники: https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai ; https://lbbonline.com/news/rmit-awg-tbwa-sans-ai ; https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj . Подмена кодов, локальная обработка, OCR обходит защиту. Перелинковка ScrapeBench 6b06b84035f7bd064e0a2458. Статья и соцпосты сохранены.",
+  "human_authorized": true,
+  "article_id": "sans-ai-font-anti-scraping-20261202",
+  "story_sha": "8019a72af6bf7d24f90f8865d0fc4858de2150d1"
+}
