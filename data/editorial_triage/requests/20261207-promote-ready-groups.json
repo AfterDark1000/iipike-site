@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 917,
+      "pool_id": "n-fea85aa16f5cd4ab",
+      "group": "ai_models_general_20261201_04"
+    },
+    {
+      "sequence": 918,
+      "pool_id": "n-9f27ec5da40b6e33",
+      "group": "ai_models_specialized_20261203"
+    },
+    {
+      "sequence": 1019,
+      "pool_id": "n-b4e6e686902845da",
+      "group": "ai_encryption_risk_20261205"
+    },
+    {
+      "sequence": 1073,
+      "pool_id": "n-2a60639bc32d7d53",
+      "group": "ai_models_of_day_20261204_06"
+    }
+  ]
+}
