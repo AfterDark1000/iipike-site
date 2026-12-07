@@ -1201,6 +1201,18 @@
           "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
         }
       ]
+    },
+    {
+      "key": "the-biological-computing-co",
+      "name": "The Biological Computing Co.",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "tbc-rat-neurons-blackjack-20261202",
+          "source_url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai"
+        }
+      ]
     }
   ],
   "products": [
@@ -2389,6 +2401,19 @@
           "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
         }
       ]
+    },
+    {
+      "key": "mischief-1",
+      "name": "Mischief 1",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "tbc-rat-neurons-blackjack-20261202",
+          "source_url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai"
+        }
+      ],
+      "company": "the-biological-computing-co"
     }
   ]
 }
