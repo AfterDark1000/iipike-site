@@ -1225,6 +1225,30 @@
           "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
         }
       ]
+    },
+    {
+      "key": "qure-ai",
+      "name": "Qure.ai",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+        }
+      ]
+    },
+    {
+      "key": "university-hospitals",
+      "name": "University Hospitals",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+        }
+      ]
     }
   ],
   "products": [
@@ -2443,6 +2467,19 @@
           "source_url": "https://github.com/luka0x12/Lyra"
         }
       ]
+    },
+    {
+      "key": "qxr-ln",
+      "name": "qXR-LN",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+        }
+      ],
+      "company": "qure-ai"
     }
   ]
 }
