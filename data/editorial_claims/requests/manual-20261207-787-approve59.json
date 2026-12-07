@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261207-hot59-f.json",
+  "pool_id": "n-827add57d78b7514",
+  "pool_sequence": 787,
+  "claimed_at": "2026-12-07T07:03:06.715945+00:00",
+  "expected_note": "Горячая FIFO по указанию главреда. Первичные публикации 01.12.2026: https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date ; https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra ; https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response . Полигон Zero Energy создавали 5 месяцев, первая серия GPT-6.2 Astra 12/12, GPT-6 Astra 11/11 завершённых (один прерван по инфраструктурной причине), GPT-5.6 Sol без успеха. Без преднамеренно заложенного пути взлома, без активной команды защитников, с отключёнными киберограничениями и ошибочно предоставленным начальным доступом; интернет выключен. NCSC призывает пересмотреть оценку риска и ускорить защитные меры. Дублей не найдено. Перелинковка Microsoft ARTEX dzen_id 6b09e0a18eddac0c4dcef004 https://dzen.ru/a/awngoY7drAxNzvAE; текст сайта прочитан, Дзен не открылся. X @OpenAI и @AISecurityInst проверены по официальным ресурсам. Текст на утверждении.",
+  "note": "Главред утвердил новый заголовок, текст без изменений. Story, Threads, X и ВК сохранены, site_queue priority, перелинковка ARTEX. Ждём обложку.",
+  "human_authorized": true,
+  "article_id": "openai-astra-aisi-zero-energy-20261201",
+  "story_sha": "eecc40233708fca631a5a88def7e9cc592dae053",
+  "included_pool_ids": []
+}
