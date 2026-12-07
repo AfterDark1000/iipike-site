@@ -1,0 +1,64 @@
+name: HPII — weekly SEO audit (READ ONLY)
+on:
+  schedule:
+    - cron: '15 4 * * 1'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/weekly_seo_audit.py'
+      - 'tests/test_weekly_seo_audit.py'
+      - '.github/workflows/weekly-seo-audit.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hpii-weekly-seo-${{ github.event_name == 'pull_request' && github.ref || 'public' }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p 'test_weekly_seo_audit.py' -v
+  audit:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Retrieve previous successful report (if available)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/seo-previous"
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/weekly-seo-audit.yml/runs?branch=main&status=success&per_page=20" --jq '[.workflow_runs[] | select(.event=="schedule" or .event=="workflow_dispatch")][0].id // empty' || true)
+          if [ -n "$previous" ]; then
+            gh run download "$previous" -n hpii-seo-report -D "$RUNNER_TEMP/seo-previous" || true
+          fi
+      - name: Measure public home and reference article (3 samples per device)
+        env:
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+        run: |
+          python3 scripts/weekly_seo_audit.py --out "$RUNNER_TEMP/seo-report" --previous "$RUNNER_TEMP/seo-previous/measurements.json"
+      - name: Summarize report
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/seo-report/summary.md" ]; then
+            cat "$RUNNER_TEMP/seo-report/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No measurement report available" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hpii-seo-report
+          path: ${{ runner.temp }}/seo-report/
+          if-no-files-found: warn
+          retention-days: 45
