@@ -1081,6 +1081,18 @@
           "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
         }
       ]
+    },
+    {
+      "key": "sabi",
+      "name": "Sabi",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+          "source_url": "https://mind.sabi.com/about"
+        }
+      ]
     }
   ],
   "products": [
@@ -2228,6 +2240,19 @@
         {
           "article_id": "tacit-silent-speech-headphones-20261201",
           "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+        }
+      ]
+    },
+    {
+      "key": "brainllm",
+      "name": "BrainLLM",
+      "company": "sabi",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+          "source_url": "https://mind.sabi.com/about"
         }
       ]
     }
