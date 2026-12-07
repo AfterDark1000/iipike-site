@@ -961,6 +961,30 @@
           "source_url": "https://spaitial.ai/blog/echo-3-mesh-release"
         }
       ]
+    },
+    {
+      "key": "positive-technologies",
+      "name": "Positive Technologies",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "pt-itmo-fake-hacker-ai-20261201",
+          "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
+        }
+      ]
+    },
+    {
+      "key": "itmo",
+      "name": "Университет ИТМО",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "pt-itmo-fake-hacker-ai-20261201",
+          "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
+        }
+      ]
     }
   ],
   "products": [
