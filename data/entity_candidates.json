@@ -2119,6 +2119,19 @@
           "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         }
       ]
+    },
+    {
+      "key": "cogentic",
+      "name": "Cogentic",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "gemini-cohen-lenstra-proof-20261203",
+          "source_url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
+        }
+      ]
     }
   ]
 }
