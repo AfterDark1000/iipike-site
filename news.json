@@ -12181,5 +12181,33 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "NVIDIA придумала, как отправить суперкомпьютер в космос без потери мощности",
+    "summary": "NVIDIA и SpaceX представили Kyber Galaxy — вычислительную систему для орбитальных дата-центров на базе Vera Rubin. Первый запуск намечен на 2027 год.",
+    "published": "2026-12-07",
+    "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "cover": "assets/editorial/nvidia-spacex-kyber-galaxy-20261201.webp",
+    "rubric": "news",
+    "vk_title": "🚀 NVIDIA готовит СУПЕРКОМПЬЮТЕР к полёту в космос",
+    "vk_summary": "Вместе со SpaceX компания разработала Kyber Galaxy для орбитальных дата-центров. Система объединяет 72 ускорителя Rubin и 36 процессоров Vera, получает питание от солнечных батарей и отводит тепло через радиаторы. Запуск намечен на 2027 год.",
+    "published_at_utc": "2026-12-07T09:47:54Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-01",
+    "id": "nvidia-spacex-kyber-galaxy-20261201",
+    "url": "articles/nvidia-spacex-kyber-galaxy-20261201/",
+    "topics": [
+      "infrastructure",
+      "engineering",
+      "science"
+    ],
+    "companies": [
+      "nvidia",
+      "spacex"
+    ],
+    "products": [
+      "nvidia-vera-rubin",
+      "starmind"
+    ]
   }
 ]
