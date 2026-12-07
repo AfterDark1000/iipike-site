@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-07",
-  "source": "data/editorial_triage/requests/20261207-hot61-943-to-short.json",
+  "source": "data/editorial_triage/requests/owner-move-d32ca9bd7f5783efbaa88a6d0c1a6753.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -5948,10 +5948,10 @@
       "lane": "long"
     },
     {
-      "sequence": 1072,
       "pool_id": "n-d2d724b1555b69f3",
-      "decision": "bomb",
-      "lane": "long"
+      "sequence": 1072,
+      "decision": "short",
+      "lane": "short"
     },
     {
       "sequence": 1073,
