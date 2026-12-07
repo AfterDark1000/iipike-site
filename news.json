@@ -12257,5 +12257,31 @@
       "google"
     ],
     "products": []
+  },
+  {
+    "title": "Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев",
+    "summary": "GPT-6.2 Astra и GPT-6 Astra прошли сложнейшее испытание британского AISI на изолированном киберполигоне Zero Energy во всех завершённых попытках.",
+    "published": "2026-12-07",
+    "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "cover": "assets/editorial/openai-astra-aisi-zero-energy-20261201.webp",
+    "rubric": "skynet",
+    "vk_title": "🔐 Нейросети OpenAI с первой попытки прошли сложнейший КИБЕРТЕСТ",
+    "vk_summary": "Британские специалисты пять месяцев создавали защищённую виртуальную сеть для испытаний ИИ. GPT-6.2 Astra справилась во всех 12 запусках, GPT-6 Astra — во всех 11 завершённых. Тест проводился с отключёнными ограничениями моделей и без команды, отражающей атаки.",
+    "published_at_utc": "2026-12-07T13:31:04Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-01",
+    "id": "openai-astra-aisi-zero-energy-20261201",
+    "url": "articles/openai-astra-aisi-zero-energy-20261201/",
+    "topics": [
+      "cybersecurity",
+      "safety",
+      "models"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "gpt-6"
+    ]
   }
 ]
