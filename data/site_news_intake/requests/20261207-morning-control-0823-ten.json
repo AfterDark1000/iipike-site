@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "Apple задумалась о собственном магазине ИИ-агентов",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "6 декабря: по сведениям Марка Гурмана, обсуждается интеграция агентов приложений с Siri. Не анонс.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "В России создают отдельную нейросеть для школьников",
+      "source_url": "https://www.interfax.ru/amp/1133683",
+      "summary": "6 декабря объявлен ориентир представления модели — сентябрь 2027 года. Минпросвещения, Минцифры и Сбер.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Стартап с оценкой $100 миллионов закрывает конструктор приложений на ИИ",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "6 декабря: Anything рекомендует миграцию на Replit.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "ИИ-агенты превзошли лучшие человеческие методы на большинстве задач FantasticML",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "summary": "5 декабря: 48 экспертно проверенных задач машинного обучения; совокупный результат агентов требует уточнения, большинство методов используют известные идеи.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Microsoft выложила модели для управления приложениями Android",
+      "source_url": "https://huggingface.co/microsoft",
+      "summary": "5 декабря: опубликованы модели Sico-GUI; технический отчёт датирован 30 ноября. Уточнить дату и ссылки отдельных моделей.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Нейросеть превращает прогноз погоды в карту с детализацией до 100 метров",
+      "source_url": "https://arxiv.org/abs/2611.39922",
+      "summary": "Зацепка вне окна: препринт от 29 ноября, модель Vernier зарегистрирована 2 декабря. Повышает разрешение прогнозов с 3 км до 100 м.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Создатели FLUX взялись за языковые модели",
+      "source_url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "summary": "Зацепка вне окна: исследование FLUNG 8B от 3 декабря, некоммерческая лицензия.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Microsoft объединяет компьютеры через USB4 для запуска нейросетей",
+      "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602",
+      "summary": "Зацепка: developer preview доступен с 4 декабря, первоначальный анонс раньше.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Нейросеть на 35 миллиардов параметров запустили с контекстом 256 тысяч на 24 ГБ видеопамяти",
+      "source_url": "https://zellige.ai/research/basinkv-qwen4",
+      "summary": "Заявление разработчиков BasinKV, требуется независимая проверка.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    },
+    {
+      "title": "Amazon научила прогнозирующую нейросеть понимать человеческие объяснения",
+      "source_url": "https://github.com/amazon-science/chronos-forecasting",
+      "summary": "Релиз Chronos-3 от 6 декабря по журналу проекта; учитывает текстовый контекст будущих событий.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal"
+    }
+  ]
+}
