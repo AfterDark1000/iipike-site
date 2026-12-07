@@ -30,20 +30,35 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import hashlib,json
+          import hashlib,json,shutil,tempfile
           from pathlib import Path
           from scripts.site_home import plan_home, update_home
-          from scripts.home_images import CONFIG, verify_new_derivatives
-          root=Path(".")
-          home=root/"index.html"
-          config=root/CONFIG
-          records=json.loads((root/"news.json").read_text())
-          baseline=home.read_text()
-          original_config=config.read_bytes()
-          originals={r["cover"]:hashlib.sha256((root/r["cover"]).read_bytes()).hexdigest()
-                     for r in records if (root/r["cover"]).is_file() and r["cover"] in baseline}
-          config.write_text('{"schema_version":1,"enabled":true}\n')
-          try:
+          from scripts.home_images import CONFIG, verify_new_derivatives, COVER
+          repo=Path(".")
+          records=json.loads((repo/"news.json").read_text())
+          with tempfile.TemporaryDirectory() as temp:
+              root=Path(temp)
+              for rel in ("index.html","news.json","data/home_focus.json","data/dossier.json"):
+                  source=repo/rel
+                  if source.is_file():
+                      target=root/rel
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      shutil.copyfile(source,target)
+              config=root/CONFIG
+              config.parent.mkdir(parents=True,exist_ok=True)
+              config.write_text('{"schema_version":1,"enabled":false}\n')
+              home=root/"index.html"
+              baseline=update_home(home.read_text(),records,root=root)
+              home.write_text(baseline)
+              originals={}
+              for r in records:
+                  cover=r["cover"]
+                  if COVER.fullmatch(cover) and cover in baseline and (repo/cover).is_file():
+                      p=root/cover
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      shutil.copyfile(repo/cover,p)
+                      originals[cover]=hashlib.sha256(p.read_bytes()).hexdigest()
+              config.write_text('{"schema_version":1,"enabled":true}\n')
               rendered, assets=plan_home(baseline,records,root=root,generate=True)
               assert assets and rendered.count('fetchpriority="high"')==1
               assert 'srcset=' in rendered and 'assets/thumbs/home-v1/' in rendered
@@ -53,7 +68,7 @@ jobs:
                   p.parent.mkdir(parents=True,exist_ok=True)
                   p.write_bytes(raw)
               home.write_text(rendered)
-              verify_new_derivatives(root,[p.as_posix() for p in assets])
+              verify_new_derivatives(root,[p.relative_to(root).as_posix() for p in assets])
               assert update_home(rendered,records,root=root)==rendered
               assert not plan_home(rendered,records,root=root,generate=True)[1]
               assert all(hashlib.sha256((root/p).read_bytes()).hexdigest()==sha for p,sha in originals.items())
@@ -61,10 +76,5 @@ jobs:
               config.write_text('{"schema_version":1,"enabled":false}\n')
               assert update_home(rendered,records,root=root)==baseline
               print("FULL_HOME_ROLLBACK_OK")
-          finally:
-              home.write_text(baseline)
-              config.write_bytes(original_config)
-              for p in assets if 'assets' in locals() else []:
-                  p.unlink()
           PY
           git diff --exit-code
