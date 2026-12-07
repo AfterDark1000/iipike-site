@@ -121,6 +121,20 @@ jobs:
                    'data/article_edits/.gitkeep', '.github/workflows/dzen-reading-queue.yml',
                    'assets/social-footer.js', 'admin/article-edit/index.html', 'admin/article-edit/app.js',
                    'admin-auth-worker/tests/article-edit.test.mjs', 'docs/ARTICLE_EDITS.md', 'tests/article-edit-scroll-browser.mjs', 'tests/rubric-r2-production-browser.mjs'}
+          # Reviewed Dzen-only link opt-out: permit the two JS files only
+          # within this exact no-publication patch. RSS parity and all offline
+          # tests still run; no permission to modify published articles/data.
+          dzen_link_policy_scope = {
+              '.github/workflows/entity-directory-safety.yml',
+              '.github/workflows/dzen-reading-queue.yml',
+              'scripts/site_rich_text.py', 'scripts/publish_approved_article.py',
+              'scripts/site_first_inbox.py', 'scripts/build_dzen_rss.py',
+              'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs',
+              'tests/test_dzen_rss.py', 'tests/test_site_first_inbox.py',
+              'editorial_inbox/README.md', 'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md',
+          }
+          if {'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs'} <= set(changed) <= dzen_link_policy_scope:
+              exact.update(dzen_link_policy_scope)
           # Reviewed editorial priority change: only this exact no-publication
           # scope, after all offline site tests above. Never allow data/article writes.
           editorial_priority_scope = {
