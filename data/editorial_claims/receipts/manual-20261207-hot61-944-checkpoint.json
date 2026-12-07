@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-hot61-944-checkpoint.json",
+  "request_sha256": "b7cd169d1aaacf184b6e6c84edea85acd9f31387eb724981936e2c84d479700d",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-8c673653679e728b",
+  "pool_sequence": 944,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-07T11:01:51.484078+00:00",
+  "note": "07.12.2026, редактор 61: подтверждён документ DeepSeek AI Systemic Risk Management Policy Summary, опубликован 03.12; архив оригинала https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf ; архив страницы 03.12 https://web.archive.org/web/20261203123008/https://www.deepseek.com/en/transparency/ ; на действующей https://www.deepseek.com/en/transparency/ ссылка отсутствует, исходный PDF недоступен. 06.12 независимая проверка https://fourweekmba.com/ai-deepseek-pulls-its-new-ai-risk-policy-from-its-website/ ; причина удаления и действие политики не установлены. Уровни L1–L3 в 4 областях риска, L3 открытые веса только с документированным запасом безопасности. Дублей в пуле не выявлено. Связь с deepseek-shutdown-override, Dzen 6ae0b944bf532254301e86e7 https://dzen.ru/a/auC5RL9TIlQwHobn . Рубрика news, темы safety/models, company deepseek; конкретная модель не заявлена. X @deepseek_ai проверен. Черновик на утверждении."
+}
