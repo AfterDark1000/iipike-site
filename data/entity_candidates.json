@@ -1009,6 +1009,30 @@
           "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         }
       ]
+    },
+    {
+      "key": "ai-security-institute",
+      "name": "AI Security Institute (AISI)",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "openai-astra-aisi-zero-energy-20261201",
+          "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        }
+      ]
+    },
+    {
+      "key": "uk-national-cyber-security-centre",
+      "name": "National Cyber Security Centre (NCSC)",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "openai-astra-aisi-zero-energy-20261201",
+          "source_url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+        }
+      ]
     }
   ],
   "products": [
