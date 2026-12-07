@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-06T10:55:00Z",
+  "generated_at_utc": "2026-12-07T12:08:32Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,164 +9,152 @@
   },
   "videos": [
     {
-      "id": "reywTfTY_yU",
-      "url": "https://www.youtube.com/shorts/reywTfTY_yU",
-      "title": "Kya karu mai iska.?😤 #ytshorts #funny #comedy #corporate",
-      "channel": "Infoneo Technologies",
-      "published_at": "2026-12-01T14:30:26Z",
-      "duration_seconds": 90,
-      "views": 322331,
-      "likes": 7489,
-      "subscribers": 722000,
+      "id": "pqfzGT5_tDs",
+      "url": "https://www.youtube.com/shorts/pqfzGT5_tDs",
+      "title": "😱 3 Simple Science Experiments That Looks Like A Magic🪄🧪 #shorts",
+      "channel": "Prabu's Fact Zone",
+      "published_at": "2026-12-03T11:35:32Z",
+      "duration_seconds": 39,
+      "views": 214999,
+      "likes": null,
+      "subscribers": 56100,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-06T10:55:00Z",
+      "statistics_checked_at": "2026-12-07T12:08:32Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 283.0,
+      "rank_score": 12.36,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Руки показывают научные фокусы/эксперименты: яйцо над свечой, лед в воде с ниткой, свеча в воде под стаканом и апельсин в стакане с водой.",
+        "observed_audio": "Музыкальное сопровождение и голос за кадром на тамильском языке.",
+        "hook_0_3s": "Крупный план щипцов, держащих белое яйцо над горящей свечой на голубом фоне.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:03",
+            "visible_action": "Демонстрация яиц и свечи с помощью щипцов",
+            "editing": "Быстрая смена кадров",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:13",
+            "visible_action": "Опыт со льдом, ниткой и солью в емкости с водой",
+            "editing": "Склейка с нумерацией шагов",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:14 - 00:25",
+            "visible_action": "Свеча в тарелке с подкрашенной водой накрывается стаканом, вода втягивается внутрь",
+            "editing": "Смена кадра, крупный план",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:26 - 00:30",
+            "visible_action": "Манипуляции со свечой на яйце и стаканом",
+            "editing": "Вставка графических иконок лайка и сердца",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:31 - 00:38",
+            "visible_action": "Очищенный и неочищенный апельсины опускаются в стакан с водой, один тонет, второй плавает",
+            "editing": "Финальная склейка",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Подборка наглядных физических экспериментов с пошаговым показом результата для удержания внимания.",
+        "transfer_to_hpii": "Использовать механику быстрой демонстрации контринтуитивных фактов об ИИ: например, показ сгенерированной нейросетью аномалии с последующим разоблачением.",
+        "what_not_to_copy": "Не копировать детские физические опыты со свечами и едой, не использовать водяные знаки сторонних каналов.",
+        "limitations": "Перевод речи за кадром не производился, оценивалась только визуальная и монтажная структура.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-07T12:08:37Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "WZ-1-WnfqsA",
+      "url": "https://www.youtube.com/shorts/WZ-1-WnfqsA",
+      "title": "Why Is the Sea Salty? 🌊 The Surprising Science Behind Ocean Water! #shorts",
+      "channel": "How to do!",
+      "published_at": "2026-12-03T13:55:31Z",
+      "duration_seconds": 31,
+      "views": 34015,
+      "likes": 171,
+      "subscribers": 35,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-07T12:08:32Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 1.3,
+      "rank_score": 9.24,
+      "viral_status": "candidate_verified_stats",
+      "status": "failed",
+      "failure": "API HTTP 503"
+    },
+    {
+      "id": "hiJt2x5BVes",
+      "url": "https://www.youtube.com/shorts/hiJt2x5BVes",
+      "title": "🛍️ Buying Tech at a Village Market?😂😂 #highlights #comedy #lifeisbutadream #funny #comedymoments",
+      "channel": "VIRATIAN KITABUL 18",
+      "published_at": "2026-12-02T11:17:19Z",
+      "duration_seconds": 11,
+      "views": 34927,
+      "likes": 122,
+      "subscribers": 420,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-07T12:08:32Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 2126.2,
-      "rank_score": 12.82,
-      "viral_status": "unconfirmed",
+      "growth_views_per_hour": 1.0,
+      "rank_score": 8.95,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Мужчина в офисе общается с девушкой в черно-белой клетчатой рубашке; затем они перемещаются по офисному коридору, сидят за столом с ноутбуками и выясняют отношения.",
-        "observed_audio": "Разговор на повышенных тонах на нерусском языке с характерными быстрыми репликами персонажей в комедийной манере.",
-        "hook_0_3s": "Начало видео: заголовок на экране «When your saali joins your office Part 3», мужчина за столом смотрит на входящую девушку.",
+        "observed_visuals": "На видео запечатлен диалог двух мужчин на рынке у прилавка со старыми механическими весами. Один мужчина в рубашке и шарфе стоит за прилавком, другой в футболке с принтом велосипедов делает заказ. Смена кадров идет между ними в формате диалога.",
+        "observed_audio": "Мужчины разговаривают на бенгальском языке с эмоциональной интонацией, звучит диалог купли-продажи с абсурдным юмором.",
+        "hook_0_3s": "Покупатель подходит к привкусу и задорно просит взвесить 1 кг мобильных телефонов, вызывая удивленную реакцию продавца.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Девушка входит в офис, мужчина смотрит на нее.",
+            "time": "00:00 - 00:01",
+            "visible_action": "Покупатель в футболке с принтом обращается к продавцу за прилавком со старыми весами.",
             "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:03",
-            "visible_action": "Диалог за рабочим столом, смена ракурсов.",
-            "editing": "Быстрые монтажные склейки",
+            "time": "00:02 - 00:04",
+            "visible_action": "Продавец удивленно жестикулирует, покупатель с улыбкой уточняет свой абсурдный заказ про килограмм устройств.",
+            "editing": "Смена ракурса на собеседников",
             "confidence": "seen"
           },
           {
-            "time": "00:15",
-            "visible_action": "Мужчина выходит из кабинета, девушка следует за ним.",
-            "editing": "Смена локации в коридоре",
+            "time": "00:05 - 00:08",
+            "visible_action": "Продолжение диалога с шутками про зарядки и Wi-Fi, смена крупных планов лиц.",
+            "editing": "Быстрая смена кадров диалога",
             "confidence": "seen"
           },
           {
-            "time": "00:34",
-            "visible_action": "Спор в коридоре возле дверей офиса.",
-            "editing": "Динамичный монтаж",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:51",
-            "visible_action": "Возврат персонажей за рабочий стол с ноутбуками.",
-            "editing": "Смена плана на средний",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:11",
-            "visible_action": "Мужчина собирает вещи и пытается уйти, девушка удерживает его.",
-            "editing": "Ускоренная смена кадров сбора вещей",
+            "time": "00:09 - 00:10",
+            "visible_action": "Продавец разводит руками в шутливом недоумении.",
+            "editing": "Финал сцены",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Комедийная мини-сценка (скетч) с диалогами про бытовые/семейные ситуации в офисных декорациях с регулярными эмоциональными реакциями героев.",
-        "transfer_to_hpii": "Создать скетч о ситуации, когда ИИ-ассистент начинает вести себя как излишне заботливый или навязчивый родственник, влезая во все рабочие переписки и звонки.",
-        "what_not_to_copy": "Не копировать сюжетные перипетии с родственниками, избыточный бытовой юмор и затянутые диалоги без перевода.",
-        "limitations": "Перевод реплик неполный, воспринимается только общая эмоциональная динамика конфликта.",
+        "format_mechanic": "Юмористический скетч-диалог в бытовой обстановке с абсурдным запросом, ломающим ожидания зрителя.",
+        "transfer_to_hpii": "Использовать абсурдную бытовую ситуацию (покупка ИИ на вес в обычном магазине) для объяснения масштаба или сложности новостей об искусственном интеллекте.",
+        "what_not_to_copy": "Не копировать конкретный рынок, реплики про телефоны и локальный колорит, не привязываться к оригинальному языку.",
+        "limitations": "Понимание диалога опирается только на визуальные эмоции и общую суть, точный перевод реплик не верифицирован.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-06T10:55:05Z",
+      "analyzed_at_utc": "2026-12-07T12:08:44Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
-    },
-    {
-      "id": "zaWs6MDH5hQ",
-      "url": "https://www.youtube.com/shorts/zaWs6MDH5hQ",
-      "title": "ചന്ദ്രൻ എന്താ നമ്മുടെ കൂടെ വരുന്നത്? 🌕|നമ്മൾ എവിടെ പോയാലും ചന്ദ്രൻ കൂടെയുണ്ടോ? 😳 |Moon Follows You?!",
-      "channel": "enthyeee ",
-      "published_at": "2026-11-30T11:30:12Z",
-      "duration_seconds": 47,
-      "views": 31232,
-      "likes": null,
-      "subscribers": 265,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-06T10:55:00Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 51.3,
-      "rank_score": 10.54,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Animated video featuring a character in a bus looking at the moon at night, explaining the parallax effect through diagrams and visual comparisons.",
-        "observed_audio": "Voiceover in Malayalam explaining the phenomenon of the moon seeming to follow the bus, with background music.",
-        "hook_0_3s": "Character looks surprised out of a bus window at night with the moon visible.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Animated character inside a bus looking out the window at night.",
-            "editing": "Direct shot with English subtitles overlay.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:03 - 00:10",
-            "visible_action": "Bus driving past houses and palm trees with the moon staying in the background.",
-            "editing": "Side-view animation showing movement.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:10 - 00:20",
-            "visible_action": "Character pointing and reacting to the moon's persistence.",
-            "editing": "Switching between interior and exterior views.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:30",
-            "visible_action": "Diagrams explaining parallax and distance to the moon.",
-            "editing": "Infographic style animations and text overlays.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:30 - 00:46",
-            "visible_action": "Comparison layers of trees, houses, hills, and the moon, followed by character's final comedic reaction.",
-            "editing": "Layered graphic breakdown ending with character close-up.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Explaining a common everyday illusion through animated storytelling and scientific breakdown using layered graphics.",
-        "transfer_to_hpii": "Use the same visual breakdown technique to explain how AI hallucination or algorithmic bias works by contrasting immediate data layers with background constraints.",
-        "what_not_to_copy": "Do not copy the cartoon bus animation or the specific topic about the moon.",
-        "limitations": "Audio lyrics are translated via subtitles; precise semantic nuances of Malayalam audio are inferred through English text context.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-06T10:55:09Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "u_4Gg2AJDck",
-      "url": "https://www.youtube.com/shorts/u_4Gg2AJDck",
-      "title": "😱 3 Simple Science Experiments That Look Like Magic✨🧪 #shorts",
-      "channel": "Prabu's Fact Zone",
-      "published_at": "2026-11-30T05:45:25Z",
-      "duration_seconds": 38,
-      "views": 50359,
-      "likes": null,
-      "subscribers": 55800,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-06T10:55:00Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 44.8,
-      "rank_score": 8.63,
-      "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
     }
   ],
   "errors": [
     {
-      "video_id": "u_4Gg2AJDck",
+      "video_id": "WZ-1-WnfqsA",
       "code": "analysis_failed"
     }
   ]
