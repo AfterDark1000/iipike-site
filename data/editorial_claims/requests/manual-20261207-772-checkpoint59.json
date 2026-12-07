@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "checkpoint",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261207-hot59-c.json",
+  "pool_id": "n-533d7415e994b13a",
+  "pool_sequence": 772,
+  "claimed_at": "2026-12-07T06:40:46.629433+00:00",
+  "expected_note": "",
+  "note": "Горячая, выбрана по указанию главреда только hot через claim_exact, резерв подтверждён. 2 декабря Сбер объявил открытие Kandinsky WM 1.5: https://habr.com/ru/companies/sberbank/articles/1110862/ ; https://www.kandinskylab.ai/en/models/world-model-1-5/ ; https://github.com/kandinskylab/kandinsky-wm-1.5 ; https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV. Видео с дорожными сценариями, управление траекторией, временем события; AR keyboard demo, четыре варианта MIT. Демонстрация на AI Journey до 1,5 с задержки по сообщению Сбера, не универсальная скорость. PAI-Bench-G оценка разработчиков Qwen3-VL, 78,06% общий, 81,80% сложные против Cosmos 3 Nano 74,94%/67,18%; не безопасность автопилота. Дублей не выявлено: обзор AI Journey не содержит релиза WM 1.5. Перелинковка Cosmos: dzen_id 6aef173f8c4f2d1ca599743b https://dzen.ru/a/au8XP4xPLRylmXQ7, текст сайта прочитан через GitHub, Дзен напрямую недоступен. Официальный X @kandinskylab_ai подтверждён https://kandinskylab.ai/ru/contacts/. Текст на утверждении; бомбические не захватывать."
+}
