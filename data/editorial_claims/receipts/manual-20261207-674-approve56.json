@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-674-approve56.json",
+  "request_sha256": "864ee2c55abd6af53d364db7a2ec691a1cb01cea30bbf07a82a1ccdd70e10110",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-13d84a0fbee44558",
+  "pool_sequence": 674,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-06T19:07:31.196057+00:00",
+  "note": "Главред утвердил единую статью по 674, 678 и 983. Статья, Threads, X и ВК сохранены, ссылки без рекламных параметров.",
+  "merged_members": [
+    {
+      "pool_id": "n-39b3935330ef3123",
+      "pool_sequence": 678,
+      "article_id": "fateev-llm-asm-baremetal-qwen4-20261204"
+    },
+    {
+      "pool_id": "n-f883b97264f369b6",
+      "pool_sequence": 983,
+      "article_id": "fateev-llm-asm-baremetal-qwen4-20261204"
+    }
+  ]
+}

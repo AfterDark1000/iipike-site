@@ -10090,12 +10090,12 @@
       "summary": "llm.asm; уточнить дату оригинального релиза.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-11-29T04:06:08+00:00",
       "review_started_at": "2026-12-06T19:07:31.196057+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Группа ai_unusual_model_launches_20261203: 674, 678 (n-39b3935330ef3123), 983 (n-f883b97264f369b6). Все три проекта одного автора Alexey Fateev. Проверены README llm.asm и 02-baremetal-os, исторический обзор 26.11 (24252 байта ядро, 613.66 MiB веса), авторский README colab-g4-glm53 (тест 23.11, 102.3 токена/с, 10.05 CU/час, 200 CU Pro), демонстрация 04.12 по зеркалу X и официальному GitHub (RTX 3090, Qwen4-35B-A3B, 145–150 ток/с, live reload). Прямые ссылки X недоступны; оригинальные репозитории доступны. Перелинковка по каталогу 6b0e8dfc34e0bf79e49d2c28. Статья не обзор релизов моделей. Текст на утверждении."
+      "closed_at": "2026-12-07T04:23:09+00:00",
+      "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+      "note": "Главред утвердил единую статью по 674, 678 и 983. Статья, Threads, X и ВК сохранены, ссылки без рекламных параметров."
     },
     {
       "id": "n-bd5069223ab03377",
@@ -10150,12 +10150,12 @@
       "summary": "Заявленный запуск GLM-5.3-Flash Uncensored.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-29T04:06:08+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T04:23:09+00:00",
+      "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+      "note": "Объединено с №674, article_id=fateev-llm-asm-baremetal-qwen4-20261204"
     },
     {
       "id": "n-1d983de93937541d",
@@ -14725,12 +14725,12 @@
       "summary": "4 декабря: RTX 3090 без Linux и CUDA; со слов автора, найти оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-05T14:53:18+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T04:23:09+00:00",
+      "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+      "note": "Объединено с №674, article_id=fateev-llm-asm-baremetal-qwen4-20261204"
     },
     {
       "id": "n-a962efa8e9ff8c6e",
