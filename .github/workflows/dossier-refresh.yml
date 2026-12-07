@@ -34,6 +34,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - run: python3 -m unittest discover -s tests -p 'test_site_dossier.py' -v
       - if: github.event_name == 'pull_request'
         run: python3 scripts/build_dossier.py --check
@@ -58,6 +59,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - name: Refresh only Dossier decoration and archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -69,7 +71,9 @@ jobs:
             python3 scripts/build_dossier.py
             python3 scripts/build_dossier.py --check
             git add -- index.html dossier/index.html articles/
-            if git diff --cached --name-only | grep -Ev '^(index\.html|dossier/index\.html|articles/[a-z0-9-]+/index\.html)$'; then
+            if [ -d assets/thumbs/home-v1 ]; then git add -- assets/thumbs/home-v1; fi
+            python3 -m scripts.home_images --verify-staged
+            if git diff --cached --name-only | grep -Ev '^(index\.html|dossier/index\.html|articles/[a-z0-9-]+/index\.html|assets/thumbs/home-v1/[a-f0-9]{64}-[0-9]+x[0-9]+\.webp)$'; then
               echo 'Unexpected path'; exit 1
             fi
             if git diff --cached --quiet; then

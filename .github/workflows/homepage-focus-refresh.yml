@@ -6,6 +6,8 @@ on:
       - 'data/home_focus.json'
       - 'data/HOME_FOCUS_GUIDE.md'
       - 'scripts/site_home.py'
+      - 'scripts/home_images.py'
+      - 'data/home_images.json'
       - 'assets/site.css'
       - 'tests/test_homepage_focus.py'
       - '.github/workflows/homepage-focus-refresh.yml'
@@ -27,6 +29,7 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: true
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - name: Regenerate only homepage from current approved catalog
         run: python3 scripts/build_home_published.py
       - name: Verify four picks, render and site HTML
@@ -40,9 +43,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -eu
-          if ! git diff --quiet -- index.html; then
-            git add -- index.html
-            test "$(git diff --cached --name-only)" = "index.html"
+          git add -- index.html
+          if [ -d assets/thumbs/home-v1 ]; then git add -- assets/thumbs/home-v1; fi
+          python3 -m scripts.home_images --verify-staged
+          if git diff --cached --name-only | grep -Ev '^(index\.html|assets/thumbs/home-v1/[a-f0-9]{64}-[0-9]+x[0-9]+\.webp)$'; then
+            echo 'Unexpected path'; exit 1
+          fi
+          if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "site: refresh four-rubric editorial focus"

@@ -71,6 +71,7 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --disable-pip-version-check pillow
       - name: Validate homepage markup, dependencies and inline JavaScript
         run: |
           python3 -m unittest discover -s tests -p 'test_admin_dashboard.py' -v

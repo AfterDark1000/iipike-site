@@ -25,3 +25,46 @@ jobs:
         run: |
           git grep -nE 'update_home\(|update_home_dossier\(|build_home_published\.py|build_dossier\.py' -- scripts .github/workflows || true
           git diff --exit-code
+
+      - name: Exercise real catalog, safe staging, rollback, and no writes on check
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from scripts.site_home import plan_home, update_home
+          from scripts.home_images import CONFIG, verify_new_derivatives
+          root=Path(".")
+          home=root/"index.html"
+          config=root/CONFIG
+          records=json.loads((root/"news.json").read_text())
+          baseline=home.read_text()
+          original_config=config.read_bytes()
+          originals={r["cover"]:hashlib.sha256((root/r["cover"]).read_bytes()).hexdigest()
+                     for r in records if (root/r["cover"]).is_file() and r["cover"] in baseline}
+          config.write_text('{"schema_version":1,"enabled":true}\n')
+          try:
+              rendered, assets=plan_home(baseline,records,root=root,generate=True)
+              assert assets and rendered.count('fetchpriority="high"')==1
+              assert 'srcset=' in rendered and 'assets/thumbs/home-v1/' in rendered
+              assert all(not p.exists() for p in assets)
+              assert home.read_text()==baseline
+              for p,raw in assets.items():
+                  p.parent.mkdir(parents=True,exist_ok=True)
+                  p.write_bytes(raw)
+              home.write_text(rendered)
+              verify_new_derivatives(root,[p.as_posix() for p in assets])
+              assert update_home(rendered,records,root=root)==rendered
+              assert not plan_home(rendered,records,root=root,generate=True)[1]
+              assert all(hashlib.sha256((root/p).read_bytes()).hexdigest()==sha for p,sha in originals.items())
+              print("FULL_HOME_PILOT",len(assets),sum(len(b) for b in assets.values()))
+              config.write_text('{"schema_version":1,"enabled":false}\n')
+              assert update_home(rendered,records,root=root)==baseline
+              print("FULL_HOME_ROLLBACK_OK")
+          finally:
+              home.write_text(baseline)
+              config.write_bytes(original_config)
+              for p in assets if 'assets' in locals() else []:
+                  p.unlink()
+          PY
+          git diff --exit-code
