@@ -2516,6 +2516,19 @@
         }
       ],
       "company": "qure-ai"
+    },
+    {
+      "key": "sber-mira",
+      "name": "Мира",
+      "company": "sber",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "evidence": [
+        {
+          "article_id": "sber-mira-sign-language-20261204",
+          "source_url": "https://www.sberbank.ru/ru/person/inclusivetech/mira"
+        }
+      ]
     }
   ]
 }
