@@ -2,19 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 371
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 372
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **07.12.2026 11:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **07.12.2026 12:15 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/frontiercs-2-ai-research-code-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 12:22 (Усть-Катав)**; пауза до 07.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/frontiercs-2-ai-research-code-20261202.webp) |
-| **2** | [В Южной Корее придумали, как брать кровь из вены без участия медсестры](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kimm-robot-blood-draw-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 13:22 (Усть-Катав)**; пауза до 07.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/kimm-robot-blood-draw-20261202.webp) |
-| **3** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 14:22 (Усть-Катав)**; пауза до 07.12.2026 12:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
+| **1** | [В Южной Корее придумали, как брать кровь из вены без участия медсестры](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kimm-robot-blood-draw-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 13:22 (Усть-Катав)**; пауза до 07.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/kimm-robot-blood-draw-20261202.webp) |
+| **2** | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/spaitial-echo-3-mesh-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 07.12.2026 14:22 (Усть-Катав)**; пауза до 07.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -24,13 +23,18 @@
 |---|---|---|---|---|
 | [Сбер показал автосимулятор, в котором дорога появляется прямо под колёсами](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-kandinsky-wm-1-5-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:45 · Срочно | Нет |
 | [NVIDIA придумала, как отправить суперкомпьютер в космос без потери мощности](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-spacex-kyber-galaxy-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:55 · Срочно | Нет |
+| [Google нашла способ сделать раковые клетки заметнее для иммунной системы при помощи ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-cellgemma-cancer-immunotherapy-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:01 · Срочно | Нет |
+| [Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-astra-aisi-zero-energy-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:13 · Срочно | Нет |
 | [Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/pt-itmo-fake-hacker-ai-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:46 | Нет |
 | [Нейросеть обошла звёзд корейской эстрады, но за наградой так никто и не вышел](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meomuru-inkigayo-ai-song-20261129.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:55 | Нет |
+| [Gemini помогла найти доказательство математической гипотезы, над которой бились 42 года](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gemini-cohen-lenstra-proof-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:05 | Нет |
+| [Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-pillowfort-game-creation-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:15 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://iipike.ru/articles/frontiercs-2-ai-research-code-20261202/) | 07.12.2026 12:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/frontiercs-2-ai-research-code-20261202.webp) |
 | [Нейросети дня, 4–6 декабря 2026 г.: час аудио за шесть секунд, модель на 2,74 триллиона параметров и ещё 15 новинок](https://iipike.ru/articles/ai-models-of-day-20261204-06/) | 07.12.2026 11:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-of-day-20261204-06.webp) |
 | [Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA](https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/) | 07.12.2026 10:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/fateev-llm-asm-baremetal-qwen4-20261204.webp) |
 | [Китай запретит роботам влюблять в себя людей](https://iipike.ru/articles/china-robot-companion-ethics-20261202/) | 05.12.2026 22:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
