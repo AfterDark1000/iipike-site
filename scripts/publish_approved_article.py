@@ -23,7 +23,7 @@ if str(ROOT) not in sys.path:
 from scripts.site_rubrics import RUBRICS, render_all, populated, navigation, publication_date, publication_label
 from scripts.site_related import catalog_entries, validate_reference, validate_links, render_links, explicit_site_crosslinks, canonical_dzen_url
 from scripts.site_home import update_home, sorted_published
-from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm
+from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm, dzen_external_links
 from scripts.site_legal_notes import article_body
 from scripts.site_dossier import article_marker, load_ids
 from scripts.site_related_cards import select_site_cards, remove_duplicate_related_ids
@@ -79,6 +79,7 @@ def approved_article(root, slug):
     if data.get("slug") != slug:
         raise ValueError("Approved source slug does not match CLI argument")
     validated_vk_fields(data)
+    dzen_external_links(data)
     rubric = need_text(data, "rubric", 80)
     if rubric not in RUBRICS:
         raise ValueError("Invalid article rubric: " + rubric)
