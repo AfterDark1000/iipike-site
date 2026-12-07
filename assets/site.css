@@ -226,7 +226,7 @@
 .hpi-social-youtube{--hpi-icon:#f3aa9c}
 .hpi-social-rutube{--hpi-icon:#b8dfc4}
 .hpi-social-instagram{--hpi-icon:#e6b6d6}
-.hpi-social-paused{opacity:.63}
+.hpi-social-paused{opacity:.85}
 .hpi-social-paused:hover,.hpi-social-paused:focus-visible{opacity:1}
 .hpi-social-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:19px;padding-top:18px;color:#adb3b2;font-size:11px;letter-spacing:.025em}
 @media(max-width:930px){.hpi-social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

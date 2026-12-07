@@ -70,6 +70,21 @@ class SocialFooterTests(unittest.TestCase):
                                     capture_output=True, text=True, timeout=10)
             self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_paused_card_text_contrast(self):
+        opacity = float(re.search(r"\.hpi-social-paused\{opacity:([.\d]+)\}", self.css)[1])
+        # Composite the paused card and its small text over the dark footer.
+        # Check even against a black backdrop (conservative lower bound).
+        def rgb(value):
+            return tuple(int(value[i:i+2],16) for i in (0,2,4))
+        def mix(color):
+            return tuple(v*opacity for v in rgb(color))
+        def luminance(color):
+            values=[v/255 for v in color]
+            return sum(w*(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4)
+                       for w,v in zip((.2126,.7152,.0722),values))
+        self.assertGreaterEqual((luminance(mix("b7bfbe"))+.05) /
+                                (luminance(mix("2a3035"))+.05),4.5)
+
     def test_footer_legal_copy_matches_registry(self):
         registry = json.loads((ROOT / "data/legal_notices.json").read_text(encoding="utf-8"))
         note = next(g["footer_note"] for g in registry["groups"] if g["id"] == "meta")
