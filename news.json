@@ -12067,5 +12067,35 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA",
+    "summary": "Алексей Фатеев разработал собственную операционную среду для нейросетей, запустил Qwen4 на RTX 3090 без обычной ОС и драйверов, а также испытал модель на 321 млрд параметров в Google Colab.",
+    "published": "2026-12-07",
+    "source_url": "https://github.com/alesha-pro/llm.asm",
+    "cover": "assets/editorial/fateev-llm-asm-baremetal-qwen4-20261204.webp",
+    "rubric": "news",
+    "vk_title": "👾 Программист заставил нейросеть работать на ГОЛОМ ЖЕЛЕЗЕ",
+    "vk_summary": "Алексей Фатеев разработал собственную операционную среду для запуска искусственного интеллекта. Qwen4 работает непосредственно с оборудованием компьютера, создаёт приложения и обновляет их без перезапуска.",
+    "published_at_utc": "2026-12-07T05:01:13Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-04",
+    "id": "fateev-llm-asm-baremetal-qwen4-20261204",
+    "url": "articles/fateev-llm-asm-baremetal-qwen4-20261204/",
+    "topics": [
+      "engineering",
+      "development",
+      "models"
+    ],
+    "companies": [
+      "nvidia",
+      "alibaba",
+      "google",
+      "z-ai"
+    ],
+    "products": [
+      "qwen",
+      "google-ai-pro"
+    ]
   }
 ]

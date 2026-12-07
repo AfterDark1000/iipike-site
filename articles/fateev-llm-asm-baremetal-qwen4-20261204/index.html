@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Алексей Фатеев разработал собственную операционную среду для нейросетей, запустил Qwen4 на RTX 3090 без обычной ОС и драйверов, а также испытал модель на 321 млрд параметров в Google Colab."><meta property="og:type" content="article">
+<meta property="og:title" content="Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA"><meta property="og:description" content="Алексей Фатеев разработал собственную операционную среду для нейросетей, запустил Qwen4 на RTX 3090 без обычной ОС и драйверов, а также испытал модель на 321 млрд параметров в Google Colab.">
+<meta property="og:image" content="https://iipike.ru/assets/editorial/fateev-llm-asm-baremetal-qwen4-20261204.webp">
+<meta property="og:url" content="https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/"><meta property="article:published_time" content="2026-12-07T05:01:13Z">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA", "mainEntityOfPage": "https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "Хроники Пикирующего ИИ"}, "datePublished": "2026-12-07T05:01:13Z", "image": "https://iipike.ru/assets/editorial/fateev-llm-asm-baremetal-qwen4-20261204.webp"}</script>
+<link rel="canonical" href="https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/"><title>Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA — ХПИИ</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/entities.css">
+<link rel="alternate" type="application/rss+xml" href="../../feed.xml" title="Новости ХПИИ">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml"></head>
+<body><header class="header"><div class="wrap bar">
+<a class="logo" href="../../index.html"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu"><a href="../">Статьи</a><a href="../../index.html">Главная</a></nav></div></header>
+<main class="wrap"><div class="article-title"><a href="../">← Все статьи</a>
+<p class="kicker"><a href="../../rubrics/news/">Новости ИИ</a></p><h1>Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA</h1>
+<p class="summary">Алексей Фатеев разработал собственную операционную среду для нейросетей, запустил Qwen4 на RTX 3090 без обычной ОС и драйверов, а также испытал модель на 321 млрд параметров в Google Colab.</p><p class="date">Опубликовано: 7 декабря 2026 · 10:01</p><nav class="topic-links" aria-label="Темы статьи"><a href="../../topics/engineering/">Инженерия и устройства</a><a href="../../topics/development/">Разработка и код</a><a href="../../topics/models/">Модели и исследования</a></nav><nav class="article-entity-links" aria-label="Компании и продукты статьи"><span class="article-entity-links-label">Компании и продукты</span><a href="../../entities/companies/google/"><img src="../../assets/entity-icons/google.svg" alt="" loading="lazy">Google</a><a href="../../entities/companies/nvidia/"><img src="../../assets/entity-icons/nvidia.svg" alt="" loading="lazy">NVIDIA</a><a href="../../entities/companies/alibaba/"><img src="../../assets/entity-icons/alibaba.svg" alt="" loading="lazy">Alibaba</a><a href="../../entities/companies/z-ai/"><img src="../../assets/entity-icons/z-ai.svg" alt="" loading="lazy">Z.AI</a><a href="../../entities/products/qwen/"><img src="../../assets/entity-icons/qwen.svg" alt="" loading="lazy">Qwen</a><a href="../../entities/products/google-ai-pro/"><img src="../../assets/entity-icons/google-ai-pro.svg" alt="" loading="lazy">Google AI Pro</a></nav></div>
+<figure class="cover"><img src="../../assets/editorial/fateev-llm-asm-baremetal-qwen4-20261204.webp" alt="Обложка: Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA" width="1600" height="900"></figure>
+<section class="article-body"><aside class="sources"><h3>Первоисточник</h3>
+<a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener noreferrer">Alexey Fateev: llm.asm ↗</a>
+</aside><article class="article-text"><p class="lead">Пока Алексей Фатеев играл в Space Invaders, нейросеть переписывала код игры и обновляла её без перезапуска.</p>
+<p>4 декабря разработчик продемонстрировал работу <strong>Qwen4-35B-A3B</strong> на видеокарте RTX 3090. Вместо привычной операционной системы он использовал собственную среду, написанную на ассемблере.</p>
+<p>Нейросеть меняла оформление системы, создавала игры и писала приложения на языке C. В одном из экспериментов она разработала калькулятор, пока Фатеев продолжал играть.</p>
+<p>При коротких запросах скорость генерации достигала 150 токенов в секунду.</p>
+<h2>Операционная система размером в 24 КБ</h2>
+<p>Свой проект <strong>llm.asm</strong> Фатеев представил ещё 25 ноября.</p>
+<p>Первая версия операционной системы занимала 24 КБ и запускала нейросеть Qwen3-0.6B непосредственно на процессоре компьютера. Файлы самой нейросети хранились отдельно и занимали 614 МБ.</p>
+<p>Систему снабдили поддержкой клавиатуры, экрана и многоядерных процессоров.</p>
+<p>С тех пор разработчик продолжил расширять её возможности. Размер ядра в текущей конфигурации вырос до 50 КБ.</p>
+<p>Энтузиасты уже запускали нейросети на дискетах и компьютерах из 80-х. Фатеев решил избавиться от программных посредников между нейросетью и железом.</p>
+<a class="editorial-related-card" href="https://iipike.ru/articles/ai-low-compute-retro-hardware-20261121/" aria-label="По теме: Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?"><img loading="lazy" decoding="async" src="../../assets/editorial/ai-low-compute-retro-hardware-20261121.webp" alt=""><span class="editorial-related-card-copy"><span class="editorial-related-card-eyebrow">По теме</span><span class="editorial-related-card-title">Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?</span><span class="editorial-related-card-meta">Новости ИИ · 1 декабря 2026</span></span></a>
+<h2>321 миллиард параметров по подписке Google</h2>
+<p>Между экспериментами с операционными системами Фатеев нашёл применение вычислительным ресурсам, входящим в подписку Google AI.</p>
+<p>26 ноября он продемонстрировал запуск <strong>GLM-5.3-Flash</strong> на 321 миллиард параметров в облачной среде Google Colab.</p>
+<p>На сервере с видеокартой RTX PRO 6000 Blackwell, оснащённой 96 ГБ видеопамяти, сжатая модель генерировала 102 токена в секунду.</p>
+<p>По расчётам разработчика, вычислительных ресурсов подписки Google AI Pro за 20 долларов в месяц хватит на 20 часов такой работы.</p>
+<p>Исходный код своих разработок Фатеев опубликовал на GitHub.</p></article></section></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
+<script defer src="../../assets/social-footer.js"></script></body></html>
