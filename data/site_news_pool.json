@@ -16726,6 +16726,51 @@
       "closed_at": null,
       "article_id": null,
       "note": ""
+    },
+    {
+      "id": "n-e0e03f2247270836",
+      "sequence": 1117,
+      "title": "Cohere Transcribe 2 — открытая нейросеть для распознавания речи",
+      "source_url": "https://cohere.com/blog/transcribe-2",
+      "summary": "7 декабря: заявлены 2 млрд параметров, 14 языков, временные метки слов и Apache 2.0. Проверить сравнительные тесты и доступность весов. Кандидат для «Нейросетей дня».",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-07T16:42:30+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
+    },
+    {
+      "id": "n-bde8841b7e4fb8e3",
+      "sequence": 1118,
+      "title": "Cohere Transcribe 2 Nano — компактная нейросеть для распознавания речи",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "summary": "7 декабря: заявлены 450 млн параметров и улучшение средней точности относительно предыдущей двухмиллиардной модели на 14 языках. Кандидат для совместного сюжета с Transcribe 2.",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-07T16:42:30+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
+    },
+    {
+      "id": "n-9a3edb46e38c8126",
+      "sequence": 1119,
+      "title": "MGC Music — китайский конкурент Suno",
+      "source_url": "https://www.ithome.com/1/037/515.htm",
+      "summary": "Сообщение от 5 декабря: традиционная китайская музыка, управляемая генерация и редактирование композиций. Вторичный источник; проверить дату, первоисточник и доступность. Кандидат для «Нейросетей дня».",
+      "origin": "ХПИИ — добытчик новостей",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-07T16:42:30+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
     }
   ]
 }

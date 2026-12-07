@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "request": "20261207-models-extra-transcribe-mgc.json",
+  "request_sha256": "224d2c670c6793bd635f097bd3e8c22fc856e186edfd95c744d6780733cd4b5e",
+  "status": "imported",
+  "added": [
+    {
+      "sequence": 1117,
+      "id": "n-e0e03f2247270836",
+      "title": "Cohere Transcribe 2 — открытая нейросеть для распознавания речи"
+    },
+    {
+      "sequence": 1118,
+      "id": "n-bde8841b7e4fb8e3",
+      "title": "Cohere Transcribe 2 Nano — компактная нейросеть для распознавания речи"
+    },
+    {
+      "sequence": 1119,
+      "id": "n-9a3edb46e38c8126",
+      "title": "MGC Music — китайский конкурент Suno"
+    }
+  ],
+  "duplicates": [],
+  "error": null
+}
