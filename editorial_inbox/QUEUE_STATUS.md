@@ -2,11 +2,11 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 369
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 1 · **Опубликованы через site-first:** 370
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **05.12.2026 22:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **07.12.2026 10:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
@@ -20,13 +20,13 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/frontiercs-2-ai-research-code-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 00:03 | Нет |
-| [Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/fateev-llm-asm-baremetal-qwen4-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 09:22 | Нет |
+| [Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/frontiercs-2-ai-research-code-20261202.json) | ⛔ Заблокирована: ошибка статьи | Ошибка проверки статьи: Unknown, repeated or excessive editorial companies | — | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/frontiercs-2-ai-research-code-20261202.webp) |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA](https://iipike.ru/articles/fateev-llm-asm-baremetal-qwen4-20261204/) | 07.12.2026 10:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/fateev-llm-asm-baremetal-qwen4-20261204.webp) |
 | [Китай запретит роботам влюблять в себя людей](https://iipike.ru/articles/china-robot-companion-ethics-20261202/) | 05.12.2026 22:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-companion-ethics-20261202.webp) |
 | [Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты](https://iipike.ru/articles/gpt-62-astra-historical-drawings-1808-20261124/) | 05.12.2026 21:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-62-astra-historical-drawings-1808-20261124.webp) |
 | [Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода](https://iipike.ru/articles/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127/) | 05.12.2026 19:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127.webp) |
