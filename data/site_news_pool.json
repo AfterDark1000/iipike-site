@@ -13945,12 +13945,12 @@
       "summary": "Зацепка: подмена символьных кодов, расширение Chrome; проверить дату и устойчивость к OCR.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-04T14:23:21+00:00",
       "review_started_at": "2026-12-07T09:40:34.307460+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-07T09:43:20+00:00",
+      "article_id": "sans-ai-font-anti-scraping-20261202",
+      "note": "Утверждено главредом. Источники: https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai ; https://lbbonline.com/news/rmit-awg-tbwa-sans-ai ; https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj . Подмена кодов, локальная обработка, OCR обходит защиту. Перелинковка ScrapeBench 6b06b84035f7bd064e0a2458. Статья и соцпосты сохранены."
     },
     {
       "id": "n-75c552d02e5c4915",
