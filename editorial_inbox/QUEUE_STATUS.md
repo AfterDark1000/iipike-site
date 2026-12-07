@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 5 · **Готовы:** 0 · **Ждут интервал:** 5 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 16 · **Заблокированы:** 0 · **Опубликованы через site-first:** 374
+**В очереди:** 5 · **Готовы:** 0 · **Ждут интервал:** 5 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 18 · **Заблокированы:** 0 · **Опубликованы через site-first:** 374
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -29,6 +29,7 @@
 | [Character.AI нашла покупателя, но остался один деликатный вопрос](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/character-ai-auction-buyer-privacy-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:40 · Срочно | Нет |
 | [Uber выпустил на дороги такси без водителей, но есть нюанс](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uber-motional-driverless-robotaxi-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:59 · Срочно | Нет |
 | [Родители школьников подали в суд на Google, но не хотят от неё денег](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-school-parents-lawsuit-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:12 · Срочно | Нет |
+| [У ChatGPT обнаружилась привычка, которая может стоить OpenAI 155 миллионов евро](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/icecat-openai-lawsuit-155m-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:35 · Срочно | Нет |
 | [Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/pt-itmo-fake-hacker-ai-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:46 | Нет |
 | [Нейросеть обошла звёзд корейской эстрады, но за наградой так никто и не вышел](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meomuru-inkigayo-ai-song-20261129.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:55 | Нет |
 | [Gemini помогла найти доказательство математической гипотезы, над которой бились 42 года](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gemini-cohen-lenstra-proof-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:05 | Нет |
@@ -40,6 +41,7 @@
 | [«Матрица» наоборот: американцы привезли в Лас-Вегас 150 тысяч клеток крысиного мозга и нашли им необычное занятие](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tbc-rat-neurons-blackjack-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:00 | Нет |
 | [14-летний школьник обучил свою нейросеть и показал, сколько это стоит](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/lyra-326m-rtx3060ti-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:10 | Нет |
 | [Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/qure-ai-lung-cancer-missed-xray-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:25 | Нет |
+| [Учёные выяснили, во сколько обойдётся слежка за вами с помощью нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-agents-mass-profiling-detectives-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:34 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
