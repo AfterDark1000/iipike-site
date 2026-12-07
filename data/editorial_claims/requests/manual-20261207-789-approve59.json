@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261207-hot59-g.json",
+  "pool_id": "n-b428597b78fbeb1f",
+  "pool_sequence": 789,
+  "claimed_at": "2026-12-07T07:17:37.420936+00:00",
+  "expected_note": "Горячая FIFO по указанию главреда. Проект изменённого иска 30.11.2026 (дело 5:26-cv-07078-EJD, документ 218-1, прочитан PDF и скриншоты стр. 3,13): https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple_Inc_v_Liu_et_al__candce-26-07078__0218.1.pdf . Реестр дела подтверждает подачу amended complaint №220 01.12, встречные требования №217 27.11: https://ailawsuittracker.com/cases/apple-inc-v-liu-5-26-cv-07078/ ; сам CourtListener недоступен. В августе 104, сейчас не менее 481 предполагаемого коммерческого секрета; утверждения Apple о копировании рабочего MacBook Тангом Таном, документах и расчётах, спор об использовании данных. Позиция OpenAI https://openai.com/index/apple-is-getting-this-wrong/ , компания оспаривает обвинения; судебного установления кражи нет. Новый инфоповод после №653, не дубль. Перелинковка dzen_id 6b0ea9df2680b012bd4bd635 https://dzen.ru/a/aw6p3yaAsBK9S9Y1 , полный текст сайта проверен, Дзен напрямую недоступен. X @OpenAI подтверждено официальной справкой, @Apple — 9to5Mac, прямые профили недоступны. Текст на утверждении.",
+  "note": "Главред утвердил новый заголовок, текст без изменений. Story, Threads, X и ВК сохранены, site_queue priority, перелинковка со встречным иском OpenAI. Ждём обложку.",
+  "human_authorized": true,
+  "article_id": "apple-openai-481-trade-secrets-20261201",
+  "story_sha": "2bfb6629c426ca23bd16ac82e5ab1e12e03ee52b",
+  "included_pool_ids": []
+}
