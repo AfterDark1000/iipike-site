@@ -1,0 +1,27 @@
+name: HPII responsive image integration safety (NO PUBLICATION)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/home_images.py'
+      - 'tests/test_home_images.py'
+      - '.github/workflows/home-images-safety.yml'
+      - 'data/home_images.json'
+      - 'scripts/site_home.py'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check Pillow
+      - name: Pure planning and rollback tests
+        run: python3 -m unittest discover -s tests -p 'test_home_images.py' -v
+      - name: Inventory all homepage build entrypoints
+        run: |
+          git grep -nE 'update_home\(|update_home_dossier\(|build_home_published\.py|build_dossier\.py' -- scripts .github/workflows || true
+          git diff --exit-code
