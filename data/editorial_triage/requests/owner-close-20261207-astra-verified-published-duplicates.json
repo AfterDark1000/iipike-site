@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "action": "owner_close_stale",
+  "worker": "hpii-admin-owner",
+  "approval": "explicit_owner_admin_confirmation",
+  "items": [
+    {
+      "pool_id": "n-50ea28ea61dc33f3",
+      "sequence": 417
+    },
+    {
+      "pool_id": "n-8ac044537ea6e862",
+      "sequence": 433
+    },
+    {
+      "pool_id": "n-057d4299e928b311",
+      "sequence": 703
+    },
+    {
+      "pool_id": "n-11b227befcd95705",
+      "sequence": 715
+    },
+    {
+      "pool_id": "n-1fe8c3258487c9c2",
+      "sequence": 812
+    }
+  ]
+}
