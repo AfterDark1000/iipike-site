@@ -77,3 +77,30 @@ test('optional external link policy preserves default and Dzen internal links', 
     '| GitHub | Ложный Дзен |\nссылка. ![Иллюстрация](illustrations/story/image.webp)');
   assert.throws(() => applyDzenLinkPolicy(original, 'false'), TypeError);
 });
+
+test('Dzen opt-out drops external-only paragraphs, never meaningful prose or internal links', () => {
+  const {applyDzenLinkPolicy} = require('../scripts/dzen_crosslink_rewrite.cjs');
+  const original = [
+    'Модель [доступна бесплатно](https://example.org/service).',
+    '[Скачать модель](https://example.org/weights) · [GitHub](https://example.org/repo).',
+    '**[Только документация](https://example.org/docs)**.',
+    'https://example.org/bare.',
+    '[Внутренняя статья](' + dzen + ').',
+    '[Внутренняя статья](' + dzen + ') · [Документация](https://example.org/docs).',
+    '## [Название раздела](https://example.org/section)',
+    '- [Демо](https://example.org/demo)',
+    '![Иллюстрация](illustrations/story/image.webp)',
+    '| [Модель](https://example.org) | Примечание |\n| --- | --- |',
+    '[Один](https://example.org/last).'
+  ].join('\n\n');
+  assert.equal(applyDzenLinkPolicy(original, false), [
+    'Модель доступна бесплатно.',
+    '[Внутренняя статья](' + dzen + ').',
+    '[Внутренняя статья](' + dzen + ') · Документация.',
+    '## Название раздела',
+    '- Демо',
+    '![Иллюстрация](illustrations/story/image.webp)',
+    '| Модель | Примечание |\n| --- | --- |'
+  ].join('\n\n'));
+  assert.equal(applyDzenLinkPolicy(original), original);
+});

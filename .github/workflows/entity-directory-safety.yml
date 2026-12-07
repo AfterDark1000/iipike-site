@@ -132,6 +132,7 @@ jobs:
               'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs',
               'tests/test_dzen_rss.py', 'tests/test_site_first_inbox.py',
               'editorial_inbox/README.md', 'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md',
+              'dzen-rss.xml', # canonical render is checked below for RSS changes
           }
           if {'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs'} <= set(changed) <= dzen_link_policy_scope:
               exact.update(dzen_link_policy_scope)

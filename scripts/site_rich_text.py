@@ -160,9 +160,31 @@ def dzen_link_text(text):
     return _DZEN_LINK_OR_URL.sub(replace, text)
 
 
+def dzen_external_link_paragraph(text):
+    """True for a paragraph made only of external URLs/links and separators.
+
+    Do not discard prose, headings, list items, table cells, or image captions.
+    A canonical Dzen link protects the entire paragraph from deletion.
+    """
+    if "\n" in text or "\r" in text:
+        return False
+    matches = list(_DZEN_LINK_OR_URL.finditer(text))
+    if not matches:
+        return False
+    for match in matches:
+        href = match.group("href")
+        url = href if href is not None else match.group("bare").rstrip(".,;:!?")
+        if not url.startswith(("http://", "https://")) or _DZEN_ARTICLE_LINK.fullmatch(url):
+            return False
+    residue = _DZEN_LINK_OR_URL.sub("", text)
+    return re.fullmatch(r"[\s·,;.!?*]*", residue) is not None
+
+
 def dzen_link_blocks(blocks):
     result = []
     for block in blocks:
+        if block["type"] == "p" and dzen_external_link_paragraph(block["text"]):
+            continue
         copy = dict(block)
         for key in ("text", "attribution"):
             if key in copy:

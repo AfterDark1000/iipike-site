@@ -279,6 +279,7 @@ def render_bundle(root, records, *, staged=None, settings=None):
         if watermark is not None and when > watermark and sid not in early_ids:
             continue
         if not dzen_external_links(data):
+            # Dzen-only projection also removes standalone external link paragraphs.
             blocks = dzen_link_blocks(blocks)
             row = dict(row, summary=dzen_link_text(row["summary"]))
         candidates.append((when, row["id"], row, blocks, cover_path))
