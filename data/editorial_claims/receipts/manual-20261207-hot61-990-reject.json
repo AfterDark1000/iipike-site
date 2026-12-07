@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261207-hot61-990-reject.json",
+  "request_sha256": "49a46f4ae36052fb1a96032395219d258140419ecf7e46e8733ff6e63b1c0fd2",
+  "worker": "hpii-manual-editor",
+  "status": "closed_rejected",
+  "pool_id": "n-cd3cca152b314f77",
+  "pool_sequence": 990,
+  "pool_status": "rejected",
+  "claimed_at": "2026-12-07T11:18:53.325013+00:00",
+  "note": "07.12.2026, редактор 61: подтверждено заявление Fairplay от 02.12 https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/ (большинство детских ИИ-игрушек снято, ответ Amazon о предварительном одобрении); тесты PIRG от 17.11 https://pirg.org/edfund/resources/trouble-in-toyland-2026/ (7 игрушек, опасные ответы, фото в Minor Mode); требования и исключения по Ars Technica 03.12 https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/ ; Seller Central https://sellercentral.amazon.com/help/hub/reference/external/GKJRA3FRPRKVBJJS открывает JS-заглушку, поэтому детали по цитируемому Ars документу. Событие 02.12, не 03–04.12. Продолжение №517 (approved), не дубль: amazon-ebay-ai-toys-safety-open-letter-20261123, Dzen 6b055aa57f1b565ad2a8f7eb https://dzen.ru/a/awVapX8bVlrSqPfr . Рубрика news, темы society/safety, amazon; Fairplay/PIRG проверить как кандидатов. @amazon подтверждён, @fairplayforkids с официального сайта. Черновик на утверждении.\nГлавред отклонил продолжение истории: отдельный выпуск нецелесообразен. Предыдущая публикация №517 остаётся без изменений."
+}
