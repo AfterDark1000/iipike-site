@@ -69,7 +69,12 @@ class DzenRssTests(unittest.TestCase):
         from PIL import Image
         from scripts.site_rich_text import markdown_to_blocks, render_blocks
         self.source["article_markdown"] = SOURCE + (
-            "\n\n- **[Демо](https://example.org/demo)**\n"
+            "\n\n[Скачать модель](https://example.org/weights) · [GitHub](https://example.org/repo).\n\n"
+            "**[Только документация](https://example.org/docs)**.\n\n"
+            "https://example.org/bare.\n\n"
+            "Модель [доступна бесплатно](https://example.org/service).\n\n"
+            "[Внутренняя статья](" + DZEN_LINK + ").\n\n"
+            "- **[Демо](https://example.org/demo)**\n"
             "- https://example.org/raw.\n\n"
             "| Модель | Ссылка |\n| --- | --- |\n"
             "| A | [Репозиторий](https://github.com/example/model) |\n"
@@ -89,6 +94,11 @@ class DzenRssTests(unittest.TestCase):
             body = item.findtext("{" + CONTENT_NS + "}encoded")
             self.assertIn('href="' + DZEN_LINK + '"', body)
             self.assertIn("Демо", body)
+            self.assertNotIn("Скачать модель · GitHub", body)
+            self.assertNotIn("Только документация", body)
+            self.assertIn("Модель доступна бесплатно.", body)
+            self.assertIn("Внутренняя статья", body)
+            self.assertIn("<li>", body)
             self.assertNotIn("https://example.org", body)
             self.assertNotIn("https://github.com/example/model", body)
             self.assertNotIn("https://openai.com/index/", body)

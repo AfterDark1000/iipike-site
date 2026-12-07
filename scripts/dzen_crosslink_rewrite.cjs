@@ -57,9 +57,27 @@ function dzenLinkText(text) {
     });
 }
 
+function externalLinkParagraph(text) {
+  // Keep in sync with dzen_external_link_paragraph in site_rich_text.py.
+  if (/[\r\n]/.test(text)) return false;
+  const pattern = /(?<!!)\[([^\]\n]{1,200})\]\(([^)\n]{1,2000})\)|(https?:\/\/[^\s<>\[\]()|*]+)/g;
+  const matches = [...text.matchAll(pattern)];
+  if (!matches.length) return false;
+  const internal = /^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/;
+  if (matches.some(([, label, href, bare]) => {
+    const url = href !== undefined ? href : bare.replace(/[.,;:!?]+$/, '');
+    return !/^https?:\/\//.test(url) || internal.test(url);
+  })) return false;
+  return /^[\s·,;.!?*]*$/.test(text.replace(pattern, ''));
+}
+
 function applyDzenLinkPolicy(text, value = true) {
   if (typeof value !== 'boolean') throw new TypeError('dzen_external_links must be a boolean');
-  return value ? text : dzenLinkText(text);
+  if (value) return text;
+  // Only whole standalone paragraphs; never strip a line inside a list/table.
+  return dzenLinkText(text.split(/\r?\n[ \t]*\r?\n/)
+    .filter(block => !externalLinkParagraph(block.trim()))
+    .join('\n\n'));
 }
 
 module.exports = {createResolver, applyDzenLinkPolicy};
