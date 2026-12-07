@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261207-hot59-e.json",
+  "pool_id": "n-0c5bebb85f03f0fc",
+  "pool_sequence": 785,
+  "claimed_at": "2026-12-07T06:58:12.343636+00:00",
+  "expected_note": "Горячая FIFO, claim_exact по указанию главреда. Релиз 01.12.2026, не 02.12: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ ; https://deepmind.google/models/gemma/cellgemma/ ; https://huggingface.co/google/cellgemma-e4b . Препринт https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf#page=3 (доступен извлечённый текст, скриншоты PDF недоступны). >564 млн состояний клеток, >1 млн симуляций, 19880 генов и 15000 веществ. Из 5 кандидатов три увеличили GPNMB, наиболее успешный усилил CAR-T в двух из трёх клеточных линий рака щитовидной железы, третья осталась устойчивой. Лабораторное исследование, не лечение пациентов. Apache 2.0, одна современная GPU рабочей станции. Дублей не найдено. Перелинковка AlphaGenome 2 dzen_id 6af92f91f5a98257e912b82f https://dzen.ru/a/avkvkfWpglfpErgv — текст сайта проверен, Дзен напрямую недоступен. X @GoogleDeepMind указан в сообщении о релизе. Текст на утверждении.",
+  "note": "Главред утвердил текст без изменений. Story, Threads, X и ВК сохранены, site_queue priority, перелинковка AlphaGenome 2. Ждём обложку.",
+  "human_authorized": true,
+  "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
+  "story_sha": "e2c9cf464aa0c3a7fb462ca385b646027963655c",
+  "included_pool_ids": []
+}
