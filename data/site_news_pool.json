@@ -15955,12 +15955,12 @@
       "summary": "5 декабря: авторский тест 43 заданий на видеокарте с 11 ГБ памяти; Qwen4 обошла GigaChat4 и Inkling. Найти оригинал и проверить методику.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-06T18:23:58+00:00",
       "review_started_at": "2026-12-08T08:54:56.771958+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "08.12.2026, редактор 63. Первичный авторский отчёт 05.12 https://habr.com/ru/articles/1116306/ и код https://github.com/SkalaSkalolaz/gguf-skill-bench проверены. GTX 1080 Ti 11GB, 12 моделей GGUF, 43 задания, ctx32768, reasoning off. Общий рейтинг Qwen4 91%, GigaChat4 90%; 5 ролей: coder Qwen4, author GigaChat4 93.9% 17.9 t/s, auto Distill.APEX, deep Swift, root Qwen3-Coder. Общий провал struct_metrics (сумма байт). Таблица противоречит описанию по ru Qwen4; не использовать этот показатель; скорость Qwen4 не измерена. Перелинковка GTX1660 Super https://dzen.ru/a/axSJlyaAsBK9cCo_ подтверждена каталогом (6b1489972680b012bd702a3f). Черновик на утверждении."
+      "closed_at": "2026-12-08T09:07:05+00:00",
+      "article_id": "gtx-1080-ti-local-ai-benchmark-20261205",
+      "note": "Утверждено главредом 08.12.2026. Удалено стоп-слово «Причём», остальной текст и соцпосты сохранены без изменений. Ожидается обложка."
     },
     {
       "id": "n-d924a78dd5a58652",
