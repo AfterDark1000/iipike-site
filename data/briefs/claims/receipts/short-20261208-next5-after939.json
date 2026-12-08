@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after939.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-52012628f5077cfc",
+      "pool_sequence": 940,
+      "title": "ИИ-агентам выдают собственные удостоверения личности",
+      "source_url": "https://www.salesforce.com/news/stories/agent-identity-business-context",
+      "claimed_at": "2026-12-08T06:15:14+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-1c1ec531470d4dc1",
+      "pool_sequence": 943,
+      "title": "Еврокомиссия предъявила Meta претензии из-за мошеннической рекламы с ИИ",
+      "source_url": "https://ai.info/daily/2026-12-04",
+      "claimed_at": "2026-12-08T06:15:14+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-9748d9aff846b5c2",
+      "pool_sequence": 945,
+      "title": "Российская нейросеть поможет выбрать оптимальный день для ЭКО",
+      "source_url": "https://www1.ru/news/2026/12/04/rossiiskii-ii-pomozet-povysit-sansy-na-uspesnoe-eko.html",
+      "claimed_at": "2026-12-08T06:15:14+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-817afca40915ce7a",
+      "pool_sequence": 954,
+      "title": "За компанию, защищающую пользователей от ИИ-агентов, предложили 700 миллионов долларов",
+      "source_url": "https://appdevelopermagazine.com/f5-to-acquire-zenity",
+      "claimed_at": "2026-12-08T06:15:14+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-119680b5bfb05884",
+      "pool_sequence": 966,
+      "title": "Человекоподобного робота наняли проверять военные самолёты",
+      "source_url": "https://www.prnewswire.com/news-releases/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections-302957365.html",
+      "claimed_at": "2026-12-08T06:15:14+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
