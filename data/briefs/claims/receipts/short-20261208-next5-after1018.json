@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after1018.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-650adfef360907d5",
+      "pool_sequence": 1020,
+      "title": "OpenAI обвинили в ограничении доступа независимых проверяющих к своим нейросетям",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "claimed_at": "2026-12-08T08:41:45+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5b0b6ca51b3d8f65",
+      "pool_sequence": 1030,
+      "title": "Британский король собрал руководителей ИИ-гигантов и представил десять принципов развития искусственного интеллекта",
+      "source_url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "claimed_at": "2026-12-08T08:41:45+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-61ca9b99e147e731",
+      "pool_sequence": 1043,
+      "title": "Московский медицинский ИИ распространился уже на 78 регионов России",
+      "source_url": "https://www1.ru/news/2026/12/06/pocti-80-regionov-podkliucilis-k-platforme-mosmedii.html",
+      "claimed_at": "2026-12-08T08:41:45+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-49bafcd74f2a11b8",
+      "pool_sequence": 1058,
+      "title": "Великобритания опасается остаться без передовых нейросетей из-за собственного законодательства",
+      "source_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "claimed_at": "2026-12-08T08:41:45+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-2d5f451276cd678e",
+      "pool_sequence": 1069,
+      "title": "Apple задумалась о собственном магазине ИИ-агентов",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "claimed_at": "2026-12-08T08:41:45+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
