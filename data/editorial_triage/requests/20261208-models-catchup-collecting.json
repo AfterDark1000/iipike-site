@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_catchup_20261208",
+    "title": "Нейросети, которые вы могли пропустить",
+    "state": "collecting",
+    "primary_sequence": 746,
+    "members": [
+      {
+        "sequence": 461,
+        "pool_id": "n-f7c5fc96307a13fd"
+      },
+      {
+        "sequence": 627,
+        "pool_id": "n-1a9b21a9784c2946"
+      },
+      {
+        "sequence": 746,
+        "pool_id": "n-47bb3376ffa7931e"
+      },
+      {
+        "sequence": 747,
+        "pool_id": "n-be9370131d0f76e4"
+      },
+      {
+        "sequence": 781,
+        "pool_id": "n-ee3f6f2b54140a0d"
+      },
+      {
+        "sequence": 804,
+        "pool_id": "n-61ea041d4b28c4b0"
+      }
+    ],
+    "note": "Догоняющий обзор пропущенных ноябрьских и декабрьских релизов, утверждён главредом. №461 AURA-5B, №627 SenseNova-RoboRSI-27B, №746 Clipstral, №747 Olmicro, №781 DR Tulu 2, №804 Xiaomi-Robotics-U1. Перед открытием сверить официальные даты, веса, лицензии, возможности, доступность, отсутствие дублей и добавить остальные подтверждённые кандидаты. Не открывать до завершения проверки состава."
+  }
+}
