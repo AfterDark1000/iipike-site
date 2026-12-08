@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_formal_math_20261204",
+    "title": "Как нейросети доказывают теоремы",
+    "state": "ready_for_editor",
+    "primary_sequence": 757,
+    "members": [
+      {
+        "sequence": 757,
+        "pool_id": "n-1e42ee986beb0abb"
+      },
+      {
+        "sequence": 879,
+        "pool_id": "n-4dc0f233c0429b17"
+      },
+      {
+        "sequence": 1056,
+        "pool_id": "n-23a23dc42140f6b1"
+      },
+      {
+        "sequence": 1112,
+        "pool_id": "n-5dc58970dfba4d7b"
+      }
+    ],
+    "note": "№879 QED https://github.com/ObservedObserver/QED — связка программирующих агентов и Lean 4/Mathlib, примеры автора, код не запускался, не гарантирует решения произвольной теоремы. №757 отдельная работа Axiom по формализации известной теоремы; уточнить первоисточник. №901 оставить самостоятельной бомбической. Продолжать накопление; не открывать без нового одобрения.\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй."
+  }
+}
