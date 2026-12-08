@@ -117,3 +117,7 @@
 @media(max-width:900px){.brief-wire .brief-day{grid-template-columns:118px minmax(0,1fr);gap:18px}.brief-wire .brief-item{grid-template-columns:53px minmax(0,1fr);gap:12px}.brief-wire .brief-clock{font-size:17px}}
 @media(max-width:700px){.brief-wire-page.home-v1 .bar{gap:13px;padding-block:15px}.brief-wire{padding-top:22px}.brief-wire .brief-day{display:block;padding:16px 0}.brief-wire .brief-day-title{font-size:19px;margin:0 0 12px}.brief-wire .brief-day-list{display:grid;gap:11px}.brief-wire .brief-item,.brief-wire .brief-item:first-child,.brief-wire .brief-item:last-child{grid-template-columns:minmax(0,1fr);gap:6px;border:1px solid var(--line);border-radius:10px;background:#fffdf7;padding:14px 15px}.brief-wire .brief-clock{font-size:13px}.brief-wire .brief-item h3{font-size:19px}.brief-wire .brief-item p{font-size:14px;line-height:1.6}.brief-wire .brief-links{font-size:11px}}
 @media(max-width:520px){.brief-wire .brief-hero{align-items:flex-start;flex-direction:column;gap:13px;padding-bottom:15px}.brief-wire .brief-hero h1{font-size:36px}.brief-wire .brief-deck{font-size:14px}.brief-wire .brief-rss{padding:7px 10px}.brief-wire .brief-list-top h2{font-size:17px}.brief-wire .brief-list-top>a{white-space:normal;text-align:right}}
+
+/* Inline crosslinks in short news: distinguish from surrounding prose. */
+.brief-inline-link{color:#38675a;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.brief-inline-link:focus-visible{outline:2px solid #38675a;outline-offset:3px}

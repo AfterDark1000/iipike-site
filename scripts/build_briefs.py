@@ -33,6 +33,31 @@ ID=re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 POOL_ID=re.compile(r"n-[0-9a-f]{16}\Z")
 ISSUE=re.compile(r"https://github\.com/AfterDark1000/iipike-site/issues/[1-9]\d*\Z")
 BASE="https://iipike.ru"
+# Only explicit Markdown hyperlinks to published full articles on our site.
+# Preserve all legacy plain text verbatim; never interpret arbitrary HTML.
+BODY_LINK = re.compile(r"(?<!!)\[([^\]\r\n]{1,200})\]\(([^)\r\n]{1,2000})\)")
+SITE_ARTICLE_LINK = re.compile(r"https://iipike\.ru/articles/([a-z0-9]+(?:-[a-z0-9]+)*)/\Z")
+
+def brief_body(text, published_ids=None):
+    """Return visible text and escaped HTML, without changing approved bytes."""
+    if not isinstance(text, str) or len(text) > 4096 or any(c in text for c in "\r\n"):
+        raise ValueError("A short brief must be one paragraph")
+    visible, rendered, pos = [], [], 0
+    for match in BODY_LINK.finditer(text):
+        label, href = match.groups()
+        target = SITE_ARTICLE_LINK.fullmatch(href)
+        if not target or (published_ids is not None and target[1] not in published_ids):
+            raise ValueError("Brief inline link must point to a published canonical HPII article")
+        before = text[pos:match.start()]
+        visible.extend((before, label))
+        rendered.extend((escape(before), '<a class="brief-inline-link" href="' +
+                         escape(href, quote=True) + '">' + escape(label) + '</a>'))
+        pos = match.end()
+    tail = text[pos:]
+    visible.append(tail)
+    rendered.append(escape(tail))
+    return "".join(visible), "".join(rendered)
+
 
 def safe_https(raw):
     if not isinstance(raw,str) or len(raw)>2048:
@@ -81,6 +106,8 @@ def validated(root):
     candidates={c["slug"]:c for c in read_candidates(root)}
     published=json.loads((root/"news.json").read_text(encoding="utf-8"))
     prior_sources={v.get("source_url") for v in published}
+    published_ids={v["id"] for v in published if isinstance(v.get("id"),str)
+                   and v.get("url")=="articles/"+v["id"]+"/"}
     seen_ids=set();seen_pool=set();seen_sources=set();out=[]
     required={"slug","pool_id","pool_sequence","headline","topic","event_date","source","source_url",
               "body","status","approved_by","approval_ref","approved_at_utc","published_at_utc"}
@@ -103,8 +130,9 @@ def validated(root):
             raise ValueError("Invalid brief topic")
         if not isinstance(row["headline"],str) or not 15<=len(row["headline"])<=120:
             raise ValueError("Bad headline")
-        if not isinstance(row["body"],str) or not 180<=len(row["body"])<=650 or "\n" in row["body"]:
-            raise ValueError("A short brief must be 180-650 characters in one paragraph")
+        visible, _ = brief_body(row["body"], published_ids)
+        if not 180<=len(visible)<=650:
+            raise ValueError("A short brief must be 180-650 visible characters in one paragraph")
         if row["event_date"]!=cand["event_date"] or not re.fullmatch(r"20\d\d-\d\d-\d\d",row["event_date"]):
             raise ValueError("Invalid event date")
         if not isinstance(row["pool_sequence"],int) or row["pool_sequence"]<1:
@@ -153,7 +181,7 @@ def card(r):
             '<time class="brief-clock" datetime="'+escape(r["published_at_utc"])+'" aria-label="'+escape(label)+'">'+clock+'</time>'
             '<div class="brief-copy"><div class="brief-meta"><span class="brief-topic" data-topic="'+topic+'">'+topic+'</span></div>'
             '<h3><a href="'+escape(slug)+'/">'+escape(r["headline"])+'</a></h3>'
-            '<p>'+escape(r["body"])+'</p><div class="brief-links">'
+            '<p>'+brief_body(r["body"])[1]+'</p><div class="brief-links">'
             '<a href="'+escape(slug)+'/">Постоянная ссылка ↗</a>'
             '<a href="'+escape(strip_chatgpt_utm(r["source_url"]),quote=True)+'" target="_blank" rel="noopener noreferrer">'
             'Первоисточник: '+escape(r["source"])+' ↗</a></div></div></article>')
@@ -191,12 +219,12 @@ def home_strip(rows):
     return "\n".join(result)
 
 def render_page(r):
-    head=escape(r["headline"]);body=escape(r["body"]);canonical=BASE+"/briefs/"+r["slug"]+"/"
+    head=escape(r["headline"]);visible,body=brief_body(r["body"]);canonical=BASE+"/briefs/"+r["slug"]+"/"
     body, legal_notes = annotate(body, r["headline"], r["source"])
     legal_notes = "\n" + legal_notes if legal_notes else ""
     return f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{escape(r["body"][:155],quote=True)}">
+<meta name="description" content="{escape(visible[:155],quote=True)}">
 <link rel="canonical" href="{canonical}"><meta property="og:type" content="article">
 <meta property="og:title" content="{escape(head,quote=True)}">
 <meta property="og:url" content="{canonical}">
@@ -216,8 +244,12 @@ def feed(rows):
     entries=[]
     for r in rows[:50]:
         url=BASE+"/briefs/"+r["slug"]+"/"
+        visible, html = brief_body(r["body"])
+        # RSS descriptions with hyperlinks are escaped HTML. Keep historical
+        # plain descriptions byte-for-byte unchanged.
+        description = escape(html if visible != r["body"] else r["body"])
         entries.append('<item><title>'+escape(r["headline"])+'</title><link>'+url+
-          '</link><guid isPermaLink="true">'+url+'</guid><description>'+escape(r["body"])+
+          '</link><guid isPermaLink="true">'+url+'</guid><description>'+description+
           '</description><pubDate>'+datetime.fromisoformat(r["published_at_utc"].replace("Z","+00:00")).strftime("%a, %d %b %Y %H:%M:%S +0000")+
           '</pubDate></item>')
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>ХПИИ — Новости коротко</title>'
