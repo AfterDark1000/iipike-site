@@ -361,6 +361,18 @@
           "source_url": "https://labs.scale.com/blog/rsi-bench"
         }
       ]
+    },
+    {
+      "key": "intel",
+      "name": "Intel",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+        }
+      ]
     }
   ],
   "products": [
@@ -673,6 +685,45 @@
         {
           "article_id": "gtx-1080-ti-local-ai-benchmark-20261205",
           "source_url": "https://habr.com/ru/articles/1116306/"
+        }
+      ]
+    },
+    {
+      "key": "windows",
+      "name": "Windows",
+      "company": "microsoft",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+        }
+      ]
+    },
+    {
+      "key": "ryzen-ai-max",
+      "name": "AMD Ryzen AI Max",
+      "company": "amd",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+        }
+      ]
+    },
+    {
+      "key": "gpt-oss",
+      "name": "GPT-OSS",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
         }
       ]
     }
