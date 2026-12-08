@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T16:38:13.616040Z",
+  "updated_at": "2026-12-08T22:20:17.759127Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
-      "last_success_at": "2026-12-08T16:38:13.616040Z",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
+      "last_success_at": "2026-12-08T22:20:17.759127Z",
       "error": null,
       "fresh_matches": 4
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
-      "last_success_at": "2026-12-08T16:38:13.616040Z",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
+      "last_success_at": "2026-12-08T22:20:17.759127Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
+      "status": "error",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
       "last_success_at": "2026-12-08T16:38:13.616040Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
-      "last_success_at": "2026-12-08T16:38:13.616040Z",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
+      "last_success_at": "2026-12-08T22:20:17.759127Z",
       "error": null,
       "fresh_matches": 3
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
-      "last_success_at": "2026-12-08T16:38:13.616040Z",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
+      "last_success_at": "2026-12-08T22:20:17.759127Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,23 +64,65 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-08T16:38:13.616040Z",
-      "last_success_at": "2026-12-08T16:38:13.616040Z",
+      "checked_at": "2026-12-08T22:20:17.759127Z",
+      "last_success_at": "2026-12-08T22:20:17.759127Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-08",
-    "attempted": 12
+    "date": "2026-12-09",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "4e6f3b7464825dd613c01550",
+      "title": "Исторический рубеж для кибербезопасности: Anthropic запретила применять Claude для взлома шифрования",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/08/istoriceskii-rubez-dlia-kiberbezopasnosti-anthropic-zapretila-primeniat-claude-dlia-vzloma-sifrovaniia.html",
+      "published_at": "2026-12-08T20:24:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T22:20:17.759127Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T22:20:17.759127Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-08T22:20:17.759127Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "9027cde5d95332584a92f726",
+      "title": "Дожили: Nothing встроила ИИ-диктофон в наушники за $199. Они ещё и на подписку вас подсадят",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/dozhili_nothing_vstroila_ii_diktofon_v_naushniki_za_199_oni_eshchye_i_na_podpisku_vas_podsadyat/",
+      "published_at": "2026-12-08T19:02:39Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T22:20:17.759127Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как долго проживет встроенная память на 512 мегабайт при записи лекций в высоком качестве. Всего пара десятков часов — и придется постоянно сливать файлы наружу.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T22:20:17.759127Z",
+      "reason": "Вопрос к реальному объему памяти устройства при долгой записи.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-08T22:20:17.759127Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "2012993ea6c27e315069a23a",
       "title": "Anthropic и OpenAI нашли слабости в криптографических механизмах",
@@ -112,10 +154,14 @@
       "first_seen_at": "2026-12-08T16:38:13.616040Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Полезный эффект от нейросетей у трети опрошенных ограничился только привлечением зевак. Покупать больше не стали, зато картинок и постов теперь генерируют вагон.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-08T22:20:17.759127Z",
+      "reason": "Любопытная деталь о росте внимания без роста реальных продаж.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-08T22:20:17.759127Z"
     },
     {
       "id": "f8516767104804e9ca5f4412",
@@ -2053,78 +2099,6 @@
       "reason": "Зацепился за ограничение прав для чтения в календаре.",
       "fact_review": "passed",
       "generated_at": "2026-12-02T08:56:48.755343Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "3ab16ce8406142ebbe223f5e",
-      "title": "Anthropic отложила обучение своей следующей ИИ-модели и перевела более 100 специалистов на задачи безопасности",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/02/anthropic-otlozila-obucenie-svoei-sleduiushhei-ii-modeli-i-perevela-bolee-100-specialistov-na-zadaci-bezopasnosti.html",
-      "published_at": "2026-12-01T21:05:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-02T04:19:29.854739Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-02T04:19:29.854739Z",
-      "reason": "Модель не дала точную опору на текст статьи",
-      "fact_review": "rejected",
-      "generated_at": "2026-12-02T04:19:29.854739Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "6c783be3facf139b98ad9a60",
-      "title": "Учёные Google DeepMind предложили готовить защиту от коллективного сверхинтеллекта, который может возникнуть из роя ИИ-агентов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/01/ucenye-google-deepmind-predlozili-gotovit-zashhitu-ot-kollektivnogo-sverxintellekta-kotoryi-mozet-vozniknut-iz-roia-ii-agentov.html",
-      "published_at": "2026-12-01T20:56:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-02T04:19:29.854739Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "964c3e9e4ed8b850e1f04f60",
-      "title": "Индийский ИИ-стартап Rocket закроет платформу для создания приложений 31 декабря",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/01/indiiskii-ii-startap-rocket-zakroet-platformu-dlia-sozdaniia-prilozenii-31-dekabria.html",
-      "published_at": "2026-12-01T20:26:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-02T04:19:29.854739Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "77fad9df94d6af03eec37c5c",
-      "title": "Разработчики Linux удалили почти 9000 строк кода, чтобы избавиться от потока ИИ-отчётов об ошибках",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/01/razrabotciki-linux-udalili-pocti-9000-strok-koda-ctoby-izbavitsia-ot-potoka-ii-otcetov-ob-osibkax.html",
-      "published_at": "2026-12-01T20:18:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-02T04:19:29.854739Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
       "link_status": "dzen_link_missing"
     }
   ]
