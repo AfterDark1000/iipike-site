@@ -40,10 +40,12 @@ jobs:
           persist-credentials: false
       - name: Validate independent short-news format and human-approval gate
         run: |
-          python3 -m unittest discover -s tests -p 'test_briefs.py' -v
-          python3 -m unittest discover -s tests -p 'test_brief_release_schedule.py' -v
+          # Validate the freshly generated projection, not stale checked-in
+          # pages when a renderer-only change is under review.
           python3 scripts/build_briefs.py --write
           python3 scripts/build_briefs.py --check
+          python3 -m unittest discover -s tests -p 'test_briefs.py' -v
+          python3 -m unittest discover -s tests -p 'test_brief_release_schedule.py' -v
       - name: Prevent changes to the full article publisher
         run: |
           if git diff --name-only | grep -Ev '^(index.html|briefs/)'; then
