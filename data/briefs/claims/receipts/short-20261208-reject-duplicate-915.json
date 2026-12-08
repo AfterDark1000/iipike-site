@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-reject-duplicate-915.json",
+  "request_sha256": "2aeccbfe791143d42c79b02787237de0c278a790de5cd14b9497c3814578ae0d",
+  "status": "closed_duplicate",
+  "pool_id": "n-b0a17d48f7a5101d",
+  "pool_sequence": 915,
+  "lane": "hold",
+  "decision": "reject_after_verification",
+  "priority": "normal",
+  "pool_status": "rejected",
+  "duplicate_of": "n-90523622a32ea022",
+  "duplicate_sequence": 838,
+  "removed_candidate": null
+}
