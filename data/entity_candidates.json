@@ -469,6 +469,18 @@
           "source_url": "https://www.spirit-ai.com/en/research/spirit-v1-8"
         }
       ]
+    },
+    {
+      "key": "mats",
+      "name": "MATS",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "pretrainbench-ai-trains-ai-20261204",
+          "source_url": "https://www.matsprogram.org/research/pretrainbench"
+        }
+      ]
     }
   ],
   "products": [
@@ -689,6 +701,10 @@
         {
           "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
           "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
+        },
+        {
+          "article_id": "pretrainbench-ai-trains-ai-20261204",
+          "source_url": "https://github.com/PreTrainBench/PreTrainBench"
         }
       ]
     },
@@ -1040,6 +1056,19 @@
         {
           "article_id": "yandex-alice-action-pin-20261202",
           "source_url": "https://yandex.ru/company/news/02-12-2026-01"
+        }
+      ]
+    },
+    {
+      "key": "pretrainbench",
+      "name": "PreTrainBench",
+      "company": "mats",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "pretrainbench-ai-trains-ai-20261204",
+          "source_url": "https://www.matsprogram.org/research/pretrainbench"
         }
       ]
     }
