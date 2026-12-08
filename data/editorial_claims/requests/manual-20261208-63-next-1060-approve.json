@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261208-63-next-1060.json",
+  "pool_id": "n-e8d37cc47b6c4e44",
+  "pool_sequence": 1024,
+  "claimed_at": "2026-12-08T07:13:58.070517+00:00",
+  "expected_note": "08.12.2026, редактор 63. Открыт первоисточник https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/ и комментарии автора poetry_in_shm. Публикация в начале декабря, уже освещена 03.12 (TechRadar); 06.12 — дата iXBT, не события. 2 минуты записи при 20 mph (~32 км/ч), Opus 5.5 Max, ~18 минут анализа, спектрограмма и частоты; автор уточнил предположения о геометрии подшипника и переднем приводе. Задний ступичный подшипник подтвержден механиком со слов владельца, независимых документов нет. Перелинковка Skyfall https://dzen.ru/a/au1SIfQ4dGnYC1v8 подтверждена каталогом. Черновик на утверждении.",
+  "note": "Утверждено главредом 08.12.2026. Сохранена последняя редакция с новым заголовком, выделениями ключевых фактов и сокращённым финалом. Threads/X/ВК сохранены. Ожидается обложка.",
+  "human_authorized": true,
+  "article_id": "claude-car-noise-diagnosis-20261203",
+  "story_sha": "e2a45483804d308d2c30a56dd01d11400090187d"
+}
