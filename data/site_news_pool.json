@@ -16120,12 +16120,12 @@
       "summary": "Зацепка: developer preview доступен с 4 декабря, первоначальный анонс раньше.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-07T03:25:36+00:00",
       "review_started_at": "2026-12-08T09:10:42.773081+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "08.12.2026, редактор 63. Официальный анонс Microsoft 19.11 с обновлением 04.12 https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602 и журнал релиза https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-future-platforms/preview-build-29716-1001 подтверждают developer preview 04.12. AMD: 3 Ryzen AI Max+ 395, 128 GB каждый, Qwen3-235B-A22B Q4, Microsoft 18.5 t/s, AMD 21.98. Intel: 3/4 ПК 64 GB каждый, GPT-OSS-120B, 1K контекст 49.4/54.2 t/s. USB4 40 Gbps+, полносвязная топология, N-1 портов на ПК; Insider Experimental Future Platforms, test signing, Secure Boot off, отдельные тестовые ПК; fork llama.cpp. Перелинковка GTX1660 Super https://dzen.ru/a/axSJlyaAsBK9cCo_ ранее подтверждена каталогом, ID 6b1489972680b012bd702a3f; свежий news.json подтверждает наличие аналога на сайте. Черновик на утверждении."
+      "closed_at": "2026-12-08T10:13:43+00:00",
+      "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+      "note": "Утверждено главредом 08.12.2026. Сохранена сокращённая редакция без повторов и переходов, таблица, перелинковка и соцпосты. Ожидается обложка."
     },
     {
       "id": "n-b2bccf2ba5e82cc2",
