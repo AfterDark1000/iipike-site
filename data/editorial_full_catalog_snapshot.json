@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "ded1e9b61c02f7be2e09cb29857a4655d7cbda4f",
-  "source_blob_sha": "f278a65e6a7d3bb0f79fa960f8fae0df463e5e9b",
+  "source_commit": "55e74c2341a2f8ac559ac523e4e0ff0dc8b7491b",
+  "source_blob_sha": "6710d10d2f4d8a5e9052996b0752c694c512da50",
   "snapshot_date": "2026-12-08",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться...",
       "published_at_utc": "2026-12-08T08:32:30+00:00"
+    },
+    {
+      "dzen_id": "6b174f45da40f44389d91202",
+      "title": "Google нашла способ сделать раковые клетки заметнее для иммунной системы при помощи ИИ",
+      "dzen_url": "https://dzen.ru/a/axdPRdpA9EOJ2RIC",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросеть Google перебрала 15 тысяч химических соединений в поисках веществ, которые помогут иммунным клеткам распознавать и уничтожать раковые. 1 декабря Google DeepMind открыла доступ к модели CellGemma, обученной на данных о более чем 564 миллионах состояний человеческих клеток...",
+      "published_at_utc": "2026-12-08T13:32:19+00:00"
     },
     {
       "dzen_id": "6b173e41da40f44389d8e200",
