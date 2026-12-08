@@ -27,42 +27,6 @@
       ]
     },
     {
-      "key": "beijing-xingchen-future-space-technology-research-institute",
-      "name": "北京星辰未来空间技术研究院",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "china-chenguang-orbital-ai-platform-20261127",
-          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
-        }
-      ]
-    },
-    {
-      "key": "beijing-guidao-chenguang-technology",
-      "name": "北京轨道辰光科技有限公司",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "china-chenguang-orbital-ai-platform-20261127",
-          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
-        }
-      ]
-    },
-    {
-      "key": "northwestern-university",
-      "name": "Northwestern University",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "evidence": [
-        {
-          "article_id": "ai-skin-cancer-apps-accuracy-study-20261201",
-          "source_url": "https://news.feinberg.northwestern.edu/2026/12/02/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy/"
-        }
-      ]
-    },
-    {
       "key": "allen-institute-for-ai",
       "name": "Allen Institute for AI",
       "status": "candidate",
@@ -537,18 +501,6 @@
       ]
     },
     {
-      "key": "left-to-solve",
-      "name": "Left to Solve",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "left-to-solve-ai-math-problems-20261126",
-          "source_url": "https://lefttosolve.com/news/board-open"
-        }
-      ]
-    },
-    {
       "key": "sber-evolution",
       "name": "Evolution",
       "company": "sber",
@@ -571,32 +523,6 @@
         {
           "article_id": "ai-drug-design-oridtp-20261125",
           "source_url": "https://www.nature.com/articles/s41586-026-11338-1"
-        }
-      ]
-    },
-    {
-      "key": "chenguang-1",
-      "name": "Chenguang-1",
-      "company": "beijing-guidao-chenguang-technology",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "china-chenguang-orbital-ai-platform-20261127",
-          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
-        }
-      ]
-    },
-    {
-      "key": "suice",
-      "name": "SUICE",
-      "company": "beijing-xingchen-future-space-technology-research-institute",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "china-chenguang-orbital-ai-platform-20261127",
-          "source_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202611/t20261130_4960644.html"
         }
       ]
     },
@@ -679,19 +605,6 @@
       ]
     },
     {
-      "key": "llm-asm",
-      "name": "llm.asm",
-      "company": "alexey-fateev",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
-          "source_url": "https://github.com/alesha-pro/llm.asm"
-        }
-      ]
-    },
-    {
       "key": "glm",
       "name": "GLM",
       "company": "z-ai",
@@ -770,19 +683,6 @@
         {
           "article_id": "ai-models-of-day-20261204-06",
           "source_url": "https://github.com/amazon-science/chronos-forecasting"
-        }
-      ]
-    },
-    {
-      "key": "nvidia-kyber-galaxy",
-      "name": "Kyber Galaxy",
-      "company": "nvidia",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "nvidia-spacex-kyber-galaxy-20261201",
-          "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
         }
       ]
     },
