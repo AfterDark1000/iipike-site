@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Архив подтверждённых связей после слияния PR #704. Исходные доказательства сохранены; неподтверждённые связи остаются в очереди.",
+  "registry_commit": "4b5fda77c1a6b6c79e18c89df18dd427896830b1",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [],
+  "products": [
+    {
+      "candidate": {
+        "key": "kandinsky",
+        "name": "Kandinsky",
+        "company": "sber",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "sber-kandinsky-wm-1-5-20261202",
+            "source_url": "https://habr.com/ru/companies/sberbank/articles/1110862/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sber-kandinsky-wm-1-5-20261202",
+          "decision": "registered",
+          "registry_key": "kandinsky"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "hy4-flash",
+        "name": "Hy4 flash",
+        "company": "tencent",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "tencent-hy4-flash-open-weights-20261118",
+            "source_url": "https://github.com/Tencent-Hunyuan/Hy4-flash"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "tencent-hy4-flash-open-weights-20261118",
+          "decision": "registered",
+          "registry_key": "hy4-flash"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "aws-quick",
+        "name": "AWS Quick",
+        "company": "amazon",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "amazon-quick-office-ai-agents-20261130",
+            "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "amazon-quick-office-ai-agents-20261130",
+          "decision": "registered",
+          "registry_key": "aws-quick"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "elevenreader",
+        "name": "ElevenReader",
+        "company": "elevenlabs",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+            "source_url": "https://elevenlabs.io/blog/the-odyssey-michael-caine"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "decision": "registered",
+          "registry_key": "elevenreader"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "elevenlabs-iconic-marketplace",
+        "name": "ElevenLabs Iconic Marketplace",
+        "company": "elevenlabs",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+            "source_url": "https://elevenlabs.io/blog/announcing-partnership-with-sir-michael-caine-to-newly-launched-iconic-marketplace"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
+          "decision": "registered",
+          "registry_key": "elevenlabs-iconic-marketplace"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "google-search",
+        "name": "Google Search",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "google-search-ai-training-controls-20261130",
+            "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-search-ai-training-controls-20261130",
+          "decision": "registered",
+          "registry_key": "google-search"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "seed-audio-1-5",
+        "name": "Seed Audio 1.5",
+        "company": "bytedance",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+            "source_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+          "decision": "registered",
+          "registry_key": "seed-audio-1-5"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "capcut",
+        "name": "CapCut",
+        "company": "bytedance",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+            "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+          "decision": "registered",
+          "registry_key": "capcut"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "dreamina",
+        "name": "Dreamina",
+        "company": "bytedance",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+            "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
+          "decision": "registered",
+          "registry_key": "dreamina"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "crashtral",
+        "name": "Crashtral",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "mistral",
+        "evidence": [
+          {
+            "article_id": "mistral-crashtral-car-crash-prediction-20261203",
+            "source_url": "https://arxiv.org/html/2612.04257v1#S5.SS3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "mistral-crashtral-car-crash-prediction-20261203",
+          "decision": "registered",
+          "registry_key": "crashtral"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "molmoweb",
+        "name": "MolmoWeb 2",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "ai2",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://allenai.org/blog/molmoweb2"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "molmoweb"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "fish-audio-s3-pro",
+        "name": "Fish Audio S3 Pro",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "fish-audio",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://fish.audio/blog/fish-audio-s3-pro/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "fish-audio-s3-pro"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "molmo",
+        "name": "Molmo 3",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "ai2",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://allenai.org/blog/molmo3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "molmo"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "medgemma",
+        "name": "MedGemma 2",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "google",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "medgemma"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nvidia-aerial-sense",
+        "name": "NVIDIA Aerial Sense",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "nvidia",
+        "evidence": [
+          {
+            "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
+            "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
+          "decision": "registered",
+          "registry_key": "nvidia-aerial-sense"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "minimax-m4",
+        "name": "MiniMax M4",
+        "company": "minimax",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://github.com/MiniMax-AI/MiniMax-M4"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "minimax-m4"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "flung",
+        "name": "FLUNG",
+        "company": "black-forest-labs",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/black-forest-labs/flung-8b"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "flung"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sico-gui",
+        "name": "Sico-GUI",
+        "company": "microsoft",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/microsoft/Sico-GUI-9B"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "sico-gui"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "mai-transcribe",
+        "name": "MAI Transcribe",
+        "company": "microsoft",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "mai-transcribe"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "cellgemma",
+        "name": "CellGemma",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
+          "decision": "registered",
+          "registry_key": "cellgemma"
+        }
+      ]
+    }
+  ]
+}
