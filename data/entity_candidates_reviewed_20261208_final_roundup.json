@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Заключительная сверка выпуска 7–8 декабря после PR #725. Beam 2 отложена до релиза; исходные доказательства сохранены.",
+  "registry_commit": "9e43b0be56450852616d10b44f669aea33589159",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "fal",
+        "name": "fal",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://fal.ai/learn/devs/happywan"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "fal"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "respan",
+        "name": "Respan",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://www.respan.ai/blog/introducing-span-3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "respan"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "shengshu-technology",
+        "name": "ShengShu Technology",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://github.com/shengshu-ai/Vidu-S3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "shengshu-technology"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "cohere",
+        "name": "Cohere",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://cohere.com/blog/transcribe-2"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "cohere"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "spirit-ai",
+        "name": "Spirit AI",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://www.spirit-ai.com/en/research/spirit-v1-8"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "spirit-ai"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "span-03",
+        "name": "Span-03",
+        "company": "respan",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://www.respan.ai/blog/introducing-span-3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "span-03"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "vidu",
+        "name": "Vidu",
+        "company": "shengshu-technology",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://huggingface.co/GensPI/Vidu-S3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "vidu"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "cohere-transcribe",
+        "name": "Cohere Transcribe",
+        "company": "cohere",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://cohere.com/blog/transcribe-2"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "cohere-transcribe"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "spirit",
+        "name": "Spirit",
+        "company": "spirit-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "spirit"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "subq-snap",
+        "name": "SubQ Snap",
+        "company": "subquadratic",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://subq.ai/subq-snap-1-3"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "registered",
+          "registry_key": "subq-snap"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "beam",
+        "name": "Beam",
+        "company": "reflection-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261207-08",
+            "source_url": "https://reflection.ai/blog/pretraining-beam2"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261207-08",
+          "decision": "needs_confirmation",
+          "note": "Объявлено завершение предварительного обучения Beam 2, веса ещё не опубликованы. Повторно рассмотреть после релиза."
+        }
+      ]
+    }
+  ]
+}
