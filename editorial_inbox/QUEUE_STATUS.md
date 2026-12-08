@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 25 · **Готовы:** 0 · **Ждут интервал:** 25 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 5 · **Заблокированы:** 0 · **Опубликованы через site-first:** 386
+**В очереди:** 26 · **Готовы:** 0 · **Ждут интервал:** 26 · **Срочная очередь:** 4 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 386
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -37,6 +37,7 @@
 | **23** | [Нейросетям выдали 16 видеокарт и сутки на создание собственного искусственного интеллекта](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/pretrainbench-ai-trains-ai-20261204.json) | ⏳ Ждёт часовой интервал | **Не ранее 09.12.2026 21:07 (Усть-Катав)**; пауза до 08.12.2026 17:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/pretrainbench-ai-trains-ai-20261204.webp) |
 | **24** | [Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-pillowfort-game-creation-20261203.json) | ⏳ Ждёт часовой интервал | **Не ранее 09.12.2026 22:07 (Усть-Катав)**; пауза до 08.12.2026 17:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-pillowfort-game-creation-20261203.webp) |
 | **25** | [Microsoft предложила запускать огромные нейросети на нескольких компьютерах, соединённых USB-кабелями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-usb4-rdma-local-ai-20261204.json) | ⏳ Ждёт часовой интервал | **Не ранее 09.12.2026 23:07 (Усть-Катав)**; пауза до 08.12.2026 17:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-usb4-rdma-local-ai-20261204.webp) |
+| **26** | [Программист устроил соревнование 12 нейросетей на девятилетней видеокарте](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gtx-1080-ti-local-ai-benchmark-20261205.json) | ⏳ Ждёт часовой интервал | **Не ранее 10.12.2026 00:07 (Усть-Катав)**; пауза до 08.12.2026 17:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gtx-1080-ti-local-ai-benchmark-20261205.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -46,7 +47,6 @@
 |---|---|---|---|---|
 | [YouTube перестаёт платить за песни нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/youtube-ai-music-payouts-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 10:55 · Срочно | Нет |
 | [Amazon разогнала свою новую нейросеть в 5 раз](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-ergo-trainium3sr-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 11:13 · Срочно | Нет |
-| [Программист устроил соревнование 12 нейросетей на девятилетней видеокарте](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gtx-1080-ti-local-ai-benchmark-20261205.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 14:06 | Нет |
 | [В китайском парке развлечений уже работают 500 роботов, а теперь их хотят выпустить в город](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/agibot-chimelong-500-robots-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 15:28 | Нет |
 | [Разработчик выиграл $427 500 на конкурсе интеллекта, заставив ИИ-агентов работать в команде](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/arc-prize-2026-fields-model-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 15:29 | Нет |
 
