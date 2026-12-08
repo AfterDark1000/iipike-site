@@ -6694,12 +6694,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинал и интерактивную демонстрацию Парижа.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Найти оригинальную демонстрацию и публичный адрес интерактивной сцены.",
+          "corrections": "Указывать реконструкцию части города, не всего Парижа; дата 3 декабря. Не обещать исторически точную копию.",
+          "sources": [
+            {
+              "url": "https://teapaw.org/GeokenAI/status/2128518276821160237",
+              "finding": "Зеркало исходного датированного поста."
+            },
+            {
+              "url": "https://github.com/sandbase-lab/awesome-gemini-4-neon",
+              "finding": "Сторонний каталог упоминает Three.js-сцену."
+            }
+          ],
+          "limitations": "Рабочая интерактивная сцена, исходный код и точность геометрии не проверены; доступно зеркало авторского заявления. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Зеркало публикации George Kenwright (@GeokenAI) от 3 декабря 15:54 UTC: автор сообщает, что дал Gemini 4 Neon восьмиминутный непрерывный фильм Клода Лелуша 1976 года C’était un rendez-vous и попросил воссоздать часть Парижа в Three.js. Сторонний каталог примеров Gemini упоминает эту сцену.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-edc34a339ee12690": {
@@ -6709,12 +6728,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальный фильм и авторское описание.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Найти оригинальную доступную видеозапись и производственные материалы.",
+          "corrections": "Датировать оригинал 30 ноября, не 5 декабря. Текстовыми запросами генерировалось видео, но монтаж выполнялся отдельно. Это трейлер, не полный фильм.",
+          "sources": [
+            {
+              "url": "https://www.nitter.gq/ToshiArte/status/2127507975715660106",
+              "finding": "Зеркало датированного сообщения автора и перечень инструментов."
+            },
+            {
+              "url": "https://thegenerated.com/notes/toshi-s-dust-before-the-storm-throws-horses-quad-20261202",
+              "finding": "Вторичная публикация 2 декабря."
+            }
+          ],
+          "limitations": "Полное видео и проектные файлы не изучены, отсутствие референсов подтверждается только словами автора. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Найдено зеркало авторского сообщения ToshiArte от 30 ноября 2026: DUST BEFORE THE STORM, автор заявляет генерацию видеосцен текстом в Seedance 2.5 без исходных изображений и визуальных референсов. Музыка Suno, монтаж Adobe Premiere; автор упоминает итерации запросов. 2 декабря об этом написал The Generated.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-7a947fbed342e0d7": {
@@ -6724,12 +6762,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить первоисточник Cooperation Bench и результаты.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Нет существенных вопросов по основному факту.",
+          "corrections": "Указать дату 1 декабря и метрику pass³; не путать с долей отдельных успешных попыток. Оценка конкретных агентных конфигураций в симуляции.",
+          "sources": [
+            {
+              "url": "https://labs.scale.com/blog/cooperation-bench",
+              "finding": "Датированный официальный анонс и устройство теста."
+            },
+            {
+              "url": "https://labs.scale.com/leaderboard/cooperation-bench",
+              "finding": "Метрики и рейтинг."
+            }
+          ],
+          "limitations": "Тест создан Scale, не измеряет все реальные рабочие ситуации. Закрытые задачи и отсутствие собственной репликации ограничивают проверку. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Scale Labs опубликовала Cooperation Bench 1 декабря: 75 задач в симулированной компании с 11 рабочими инструментами, 25 публичных и 50 закрытых задач. В рейтинге 22 конфигурации; GPT-6.2 Astra (Codex max) решает 38,7% задач во всех трёх прогонах, 57,3% отдельных попыток; Claude Fable 5.2 — 36%, Gemini 4 Neon — 22,7% по pass³.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-2eb5161aef3dd2bc": {
@@ -6739,12 +6796,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Установить доказательства предполагаемой дистилляции Gemini.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Найти подтверждение Google и технические свидетельства.",
+          "corrections": "Дата оригинала 2 декабря; атрибутировать сообщения об атаках и блокировках The Information, не утверждать доказанную успешную дистилляцию.",
+          "sources": [
+            {
+              "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+              "finding": "Индексированный оригинал 2 декабря."
+            },
+            {
+              "url": "https://www.benzinga.com/content/63817896/google-s-gemini-becomes-hottest-distillation-target-china-after-rivals-crack-down",
+              "finding": "Пересказ в день оригинала."
+            },
+            {
+              "url": "https://www.techmeme.com/261202/p47",
+              "finding": "Индекс ссылки и сообщения о блокировках."
+            }
+          ],
+          "limitations": "Полная статья и технические доказательства не получены; нет независимого подтверждения конкретных компаний, эффективности или публичного комментария Google. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "The Information 2 декабря со ссылкой на осведомлённых людей сообщило о попытках китайских разработчиков извлекать возможности Gemini 4 Carbon и Neon после усиления защиты Anthropic и OpenAI. Пересказ от 2 декабря и Techmeme подтверждают происхождение сообщения. №1098 — ранее выявленный дубль данной карточки.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-1432183c789ee280": {
@@ -6754,12 +6834,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить официальный релиз Copilot Code и доступность.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Нет существенных вопросов по основному факту.",
+          "corrections": "Не называть общедоступной бесплатной функцией для всех пользователей Windows. Указать расширение preview, страны и тарифы.",
+          "sources": [
+            {
+              "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+              "finding": "Первичный анонс, доступность и ограничения."
+            },
+            {
+              "url": "https://support.microsoft.com/en-au/microsoft-365-copilot/get-started-with-copilot-code",
+              "finding": "Официальная документация."
+            }
+          ],
+          "limitations": "Самостоятельный запуск не проводился; дата выхода для остальных стран и пользователей не названа. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Microsoft 4 декабря расширила предварительный доступ Copilot Code для участников Windows Insider в США и Канаде с личной учётной записью Microsoft и подпиской Microsoft 365 Premium или Pro. Требуется Copilot для Windows версии 157.0.4341.60 или выше. Можно создавать инструменты по текстовым поручениям; GitHub необязателен, контекст Chat/Cowork не переносится. Используется лимит ИИ подписки.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-7a9eb5e1e55c6fae": {
@@ -6769,12 +6868,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Установить дату разработки и реальные испытания ИИ-штурмана.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Найти запись реестра и протоколы испытаний.",
+          "corrections": "Описывать как систему планирования и поддержки регулирования движения, не как доказанный автономный судовой автопилот.",
+          "sources": [
+            {
+              "url": "https://www.vvsu.ru/news/211974/",
+              "finding": "Официальное сообщение 7 декабря, метод и регистрация."
+            },
+            {
+              "url": "https://xn--80aa3ak5a.xn--p1ai/news/ii-pomozhet-sdelat-dvizhenie-morskikh-sudov-bezopasnee/?region=KYA",
+              "finding": "Датированное сообщение 6 декабря."
+            }
+          ],
+          "limitations": "Точная дата и номер регистрации не установлены, испытания на реальных судах и измерения эффективности не описаны. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "ВВГУ 7 декабря официально сообщил о ПО Виктора Гриняка и Дениса Крамаренко. Оно анализирует исторические траектории судов, характерные скорости и курсы, оценивает отклонения и формирует команды возвращения на нормативный маршрут. Университет сообщает о регистрации ПО как результата интеллектуальной деятельности.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-993244b4882702ec": {
@@ -6784,12 +6902,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти демонстрацию и измеренные результаты робота.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Уточнить протокол испытаний и результаты будущих полевых проверок.",
+          "corrections": "15% роста урожайности и 20% экономии удобрений — оценки разработчиков, не измеренные результаты полевых испытаний. Дата демонстрации 2–4 декабря, не 6 декабря.",
+          "sources": [
+            {
+              "url": "https://earth.spbu.ru/",
+              "finding": "Официальный сайт института с упоминанием представления разработки на конгрессе."
+            },
+            {
+              "url": "https://1prime.ru/20261202/robot-875742899.html?chat_room_id=875742899",
+              "finding": "Датированное сообщение со ссылкой на пресс-службу."
+            },
+            {
+              "url": "https://poisknews.ru/desyatiletie-nauki-i-tehnologij/predstavleno-na-kmu-nazemnyj-robot-agroskaut-zaglyanet-pod-listya-i-najdet-bolezni-nevidimye-s-drona/",
+              "finding": "Подробности интервью проректора, условия и ограничения."
+            }
+          ],
+          "limitations": "Нет количественных результатов точности распознавания, полевых испытаний и экономической эффективности. На сайте института найдено упоминание анонса, полная отдельная первичная публикация не получена. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "СПбГУ представил наземный робот-агроскаут на Конгрессе молодых учёных 2–4 декабря; сообщение пресс-службы цитируется 2 декабря. Робот работает совместно с дроном, осматривает растения снизу, измеряет параметры почвы и предназначен для точечной обработки. Нейросеть обучена более чем на 4000 изображений. В 2026 прототип испытан в ботаническом саду; полевые испытания планируются.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-3497e6dee9449e3a": {
@@ -6799,12 +6940,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Подтвердить FAR-1 и масштаб внедрения 500 роботов.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Уточнить распределение по типам роботов и условия внешнего доступа.",
+          "corrections": "Не утверждать одновременное подключение всех 500 именно 4 декабря; это накопленный масштаб к дате анонса. Не называть публично доступным релизом.",
+          "sources": [
+            {
+              "url": "https://far.amazon/blog/far-1-base/",
+              "finding": "Официальный анонс 4 декабря, раздел Already in production."
+            },
+            {
+              "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+              "finding": "Официальное пояснение архитектуры и внутреннего статуса."
+            },
+            {
+              "url": "https://robotsbeat.com/amazon-far-1-robotics-model-500-production-robots/",
+              "finding": "Вторичное подтверждение сообщения."
+            }
+          ],
+          "limitations": "Цифра 500 и результаты сообщены Amazon; независимый подсчёт, конкретные типы машин и степень автономности не установлены. Технический PDF не изучался. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Amazon FAR 4 декабря представила внутреннюю базовую мультимодальную модель FAR-1 на 62 млрд параметров. По заявлению команды, модель уже задействована примерно на 500 производственных роботах. Объединяет обработку текста, изображений, глубины и сегментации, поддерживает восприятие и генерацию. План на 2027 — увеличение масштаба в десять раз.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-1e748912201539ac": {
@@ -6814,12 +6978,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальную демонстрацию робота и условия работы.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Проверить, что именно изменилось с июня, дату подключения HarmonyOS.",
+          "corrections": "Не называть декабрьскую публикацию первым выпуском. Восемь — категории применения, не число конкретных объектов. Пользователь сам кладёт мусор в робота у двери; самостоятельная мойка пока планируется.",
+          "sources": [
+            {
+              "url": "https://app.xinhuanet.com/news/article.html?articleId=20260617afcadab7612a45beb7082b0455a93b17",
+              "finding": "Публикация 17 июня: выпуск и восемь категорий."
+            },
+            {
+              "url": "https://www.ithome.com/1/037/591.htm",
+              "finding": "Сообщение 6 декабря со ссылкой на Чэнду и описание функций."
+            }
+          ],
+          "limitations": "Первичное сообщение городского канала и сайт производителя не получены; нет точного числа машин, объектов и независимых измерений. Дата старта каждого пилота не установлена. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Xinhua уже 17 июня 2026 сообщило о выпуске X2 YeNiao и применении в восьми категориях пространств: жилые комплексы, медицина, общежития и другие. Робот вызывает лифт, принимает мусор у двери, самостоятельно отвозит его к станции и заряжается. 6 декабря IT Home со ссылкой на городской канал Чэнду вновь сообщает о коммерческих пилотах и интеграции HarmonyOS.",
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-f06aa3bae82d333e": {
@@ -6829,12 +7012,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить демонстрацию и длительность вращения ручки.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
-        "claimed_at": "2026-12-08T06:41:30+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "questions": "Нет существенных вопросов по основному факту.",
+          "corrections": "Датировать работу 3 декабря; 98% — среднее по десяти задачам, 20 минут — отдельные длительные прогоны, не каждый тест.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.41908",
+              "finding": "Первичная работа, дата, методика, результаты."
+            },
+            {
+              "url": "https://www.teapaw.org/GalbotRobotics/status/2128899884032155882",
+              "finding": "Зеркало сообщения Galbot."
+            },
+            {
+              "url": "https://robrief.com/en/articles/galbot-robopser-pen-spinning-zero-to-98-percent",
+              "finding": "Вторичное описание результатов."
+            }
+          ],
+          "limitations": "Результаты авторов, независимой репликации и самостоятельного просмотра полного непрерывного видео нет. Обучение включало корректировки человека. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+          "facts": "Препринт RoboPSer датирован 3 декабря 2026. На двух конструкциях роботизированной кисти исследователи проверили десять задач по 50 попыток; средняя успешность 98%, шесть задач 100%. На отдельных задачах непрерывное вращение превышало 20 минут, отдельная задача с другим предметом — 30 минут. Заявление Galbot соответствует препринту.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T06:44:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
+        }
+      ],
       "resolutions": []
     },
     "n-5b6ab721735fb77d": {
