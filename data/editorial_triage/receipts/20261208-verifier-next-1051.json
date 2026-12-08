@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261208-verifier-next-1051.json",
+  "request_sha256": "f21edc8d5233c5ecc8df1852cc622e6e594f14e6f9c4e1027b03bf3b7f7eb1a2",
+  "status": "applied",
+  "applied": [
+    1134,
+    1133,
+    1116,
+    1115,
+    1114,
+    1113,
+    1112,
+    1111,
+    1110,
+    1109
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-bd777097327f35b4",
+      "sequence": 1134,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальный рассказ участника Reef Futures и реальные инструменты.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7dae7954e0fdf9c2",
+      "sequence": 1133,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Проверить историю изменений предупреждения Steam об ИИ.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7cde6255884543ff",
+      "sequence": 1116,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти полный фильм, авторскую публикацию и инструменты.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-4f44a5354e1a2f10",
+      "sequence": 1115,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальный проект медицинского помощника, проверить локальность; не утверждать медицинскую эффективность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b03c66734a114c8a",
+      "sequence": 1114,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти проект GPT-chan для Codex и реальные функции.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-a73750df2e1df70b",
+      "sequence": 1113,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти демонстрацию и код анимации Live2D.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-5dc58970dfba4d7b",
+      "sequence": 1112,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Проверить список 109 гипотез, их открытый статус и доказательства.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-9dd5b16707615112",
+      "sequence": 1111,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти код и демонстрацию браузерной виртуализированной геометрии.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-98686804fc53b119",
+      "sequence": 1110,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальную демонстрацию гоночной ванны в Unity.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-19b7744338a72b54",
+      "sequence": 1109,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти карту транспорта Вены, автора и подтверждение числа запросов.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
+        "claimed_at": "2026-12-08T05:51:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
