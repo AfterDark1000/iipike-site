@@ -12596,5 +12596,34 @@
       "gpt-6",
       "claude"
     ]
+  },
+  {
+    "title": "OpenAI передумала лишать компанию Маска своих нейросетей",
+    "summary": "OpenAI заключила новое соглашение со SpaceX и сохранит доступ к своим нейросетям в бывшем Cursor, который теперь называется Grok Build. Пользователям станут доступны Astra и Sol 6.2.",
+    "published": "2026-12-08",
+    "source_url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+    "cover": "assets/editorial/openai-spacex-grok-build-20261202.webp",
+    "rubric": "news",
+    "vk_title": "🤝 OpenAI ПЕРЕДУМАЛА отключать нейросети в бывшем Cursor",
+    "vk_summary": "Компания заключила новое соглашение со SpaceX. Пользователям переименованного в Grok Build редактора станут доступны даже флагманские модели OpenAI, включая Astra.",
+    "published_at_utc": "2026-12-08T15:45:49Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-02",
+    "id": "openai-spacex-grok-build-20261202",
+    "url": "articles/openai-spacex-grok-build-20261202/",
+    "topics": [
+      "agents",
+      "models"
+    ],
+    "companies": [
+      "openai",
+      "spacex",
+      "cursor",
+      "xai"
+    ],
+    "products": [
+      "grok",
+      "gpt-6"
+    ]
   }
 ]
