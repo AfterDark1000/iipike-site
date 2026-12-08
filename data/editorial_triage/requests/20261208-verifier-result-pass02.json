@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "action": "verification_result",
+  "worker": "hpii-news-verifier",
+  "items": [
+    {
+      "sequence": 1108,
+      "pool_id": "n-289f3cc1d333f197",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "partly_confirmed",
+      "facts": "Higurashi выпустила Haru-122B-A10B-Preview 3 декабря. Автор Ryu 6 декабря сообщил о запуске версии NVFP4 объёмом около 70 ГБ на двух V100 и системе с 64 ГБ RAM посредством самостоятельно портированного движка Strata; сообщил о записи диалога. Модель имеет 122 млрд общих и около 10 млрд активных параметров.",
+      "corrections": "Указывать квантованную версию, 64 ГБ системной RAM, кастомный движок и дату 6 декабря. Не утверждать, что 70 ГБ весов целиком поместились в VRAM или что измерена скорость в реальном времени.",
+      "limitations": "Точный объём VRAM, распределение памяти, скорость/задержка и код порта не установлены; видео не воспроизведено, заявление доступно в зеркале. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти код Strata-порта, конфигурацию GPU и измерения задержки.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://teapawt.org/_ryu15_",
+          "finding": "Зеркало авторского сообщения с конфигурацией и NVFP4."
+        },
+        {
+          "url": "https://github.com/higurashi-ai/Haru",
+          "finding": "Официальная документация и дата выпуска."
+        },
+        {
+          "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
+          "finding": "Карточка базовой модели и требования BF16."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/real-time-122b-voice-model-running-on-two-v100s-140060.html",
+          "finding": "Индексированная карточка демонстрации."
+        }
+      ]
+    },
+    {
+      "sequence": 1107,
+      "pool_id": "n-901c4d99153030e5",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "partly_confirmed",
+      "facts": "В зеркалах поста RezAIT00 от 6 декабря описан виртуальный город на цилиндре музыкальной шкатулки: синтезированная кодом мелодия и анимация башен. Автор заявляет один запрос без правок, около $23 в пересчёте на API, без готовых 3D- и аудиофайлов. Назвал Sonnet 5.5 и предположил маршрутизацию на Sonnet 5.6 next.",
+      "corrections": "Указать, что это программная визуализация, а $23 — оценка автора по API-тарифам, не проверенный счёт. Версия Sonnet 5.6 не подтверждена разработчиком.",
+      "limitations": "Полный ролик, код и расход токенов не проверены; карточка напрямую не открылась, текст доступен в индексе и зеркалах. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти исходный код, ролик и расчёт стоимости.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://nitter.cf/RezAIT00",
+          "finding": "Индексированное зеркало заявления от 6 декабря."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/a-living-city-music-box-coded-from-one-prompt-234759.html",
+          "finding": "Индексированная карточка с исходной цитатой; прямое открытие не удалось."
+        },
+        {
+          "url": "https://www.sotwe.com/ridho_mrr",
+          "finding": "Зеркало ретвита с оценкой стоимости."
+        }
+      ]
+    },
+    {
+      "sequence": 1106,
+      "pool_id": "n-f922d84ea97852ee",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "partly_confirmed",
+      "facts": "Найден испаноязычный пост @WormWoodMotorCO в зеркале: автор сообщил, что с Claude удалил лишнее ПО Xiaomi для дедушки и бабушки, заблокировал приложения и возможность изменения громкости, Wi-Fi и мобильных данных; работа ещё требовала доработки. Wccftech 7 декабря описывает фотографии телефона, подключённого через USB-отладку к MacBook, и итоговый экран. Карточка датирует исходный пост 6 декабря.",
+      "corrections": "Атрибутировать автору, указать дату 6 декабря. Не называть это новой версией Android или официальной функцией Xiaomi/Claude.",
+      "limitations": "Исходный пост напрямую не открыт, точная модель телефона, команды, настройки и долговременная работоспособность не проверены. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти исходный пост и технические подробности.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/inicolasprieto",
+          "finding": "Зеркало испаноязычного заявления."
+        },
+        {
+          "url": "https://wccftech.com/claude-debloat-xiaomi-phone-senior-friendly-android-setup/",
+          "finding": "Индексированная публикация от 7 декабря; прямое открытие не удалось."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/a-simplified-android-phone-for-grandparents-debloated-wi-014284.html",
+          "finding": "Датированная карточка."
+        }
+      ]
+    },
+    {
+      "sequence": 1105,
+      "pool_id": "n-caa4fe516e0b2ac1",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "partly_confirmed",
+      "facts": "Зеркало публикации Kaiven подтверждает заявление автора о процедурной сцене с 341535 зданиями в пределах кольца Яманотэ на основе реальных контуров, 30 станциями и 24-секундной демонстрацией. Автор описывает генерацию сцены с помощью Claude skill. Карточка датируется 5 декабря.",
+      "corrections": "Описывать как авторскую виртуальную реконструкцию части Токио, а число зданий как заявленное; не как точную цифровую копию всех зданий города.",
+      "limitations": "Исходные картографические данные, соответствие геометрии, код и число зданий независимо не проверены, видео не воспроизведено. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти конкретный исходный пост, skill и источники картографических данных.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/Kaiven_official",
+          "finding": "Зеркало авторского текста и упоминание видео."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/tokyo-regenerated-341-535-buildings-from-one-map-198995.html",
+          "finding": "Индексированная датированная карточка."
+        }
+      ]
+    },
+    {
+      "sequence": 1104,
+      "pool_id": "n-ff516ab64f6e4e48",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "correction_required",
+      "facts": "Зеркало поста Solvaix от 5 декабря: пять агентов Claude Opus 5.5 проектировали инженерные системы условного восьмиэтажного офиса, шестой проверял; автор заявляет 4,5 часа, шесть циклов проверки, 371 устранённую проблему, около 4000 элементов. Автор прямо называет результат визуализацией данных прогонов. Указаны нормы IBC 2021, NEC 2023, NFPA 13.",
+      "corrections": "Не утверждать отсутствие всех инженерных ошибок: устранены выявленные автоматической проверкой проблемы по словам автора. Шестой агент проверял, пять проектировали. Это экспериментальная визуализация, не утверждённый строительный проект.",
+      "limitations": "Нет независимой экспертизы инженером, исходных расчётов, подтверждения соответствия всем нормам или готовности к строительству. В архиве найден предыдущий материал про другой эксперимент Solvaix (одноэтажный дом), не конкретный дубль. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти полные расчёты и критерии проверки, установить вклад человека.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://teapawt.net/Solvaix",
+          "finding": "Зеркало датированного авторского поста с методикой и числами."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/six-agents-designed-a-full-mep-plan-for-an-8-story-offic-208514.html",
+          "finding": "Индексированная карточка эксперимента."
+        }
+      ]
+    },
+    {
+      "sequence": 1103,
+      "pool_id": "n-1b7e48529f6bdcca",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "confirmed",
+      "facts": "Открыт официальный репозиторий MiniMax-AI/MFlashKV с MIT-лицензией и документацией ввода-вывода NVMe для CUDA и Ascend. Репозиторий создан 5 декабря, технический отчёт добавлен 6 декабря по данным вторичного разбора. MFlashKV позволяет хранить KV-кэш на SSD и получать нужные блоки заранее при адаптированной разреженной схеме внимания. По разбору отчёта MiniMax: при 768 сессиях 38,5 тыс. токенов/с против 38,8 тыс. при полном HBM; при целевой медианной задержке до 25 мс на выходной токен — 53,8 тыс. токенов/с, 1,39 раза базовой системы.",
+      "corrections": "Дату открытия уточнить: 5–6 декабря, не 7 декабря. Не переносить показатели на произвольные модели/обычные ПК; опубликованный движок не является универсальным подключаемым ускорителем.",
+      "limitations": "Числа извлечены из вторичного разбора технического отчёта, сам PDF не анализировался; независимая проверка отсутствует. Требуется специфическое оборудование и адаптация модели. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Сверить точные таблицы отчёта и условия измерений при дальнейшей работе.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "finding": "Первичный репозиторий и README."
+        },
+        {
+          "url": "https://neuralbrew.ai/en/articles/2026/12/minimax-mflashkv-ssd-kv-cache-open-source-limits/",
+          "finding": "Дата, измерения и границы применимости по техническому отчёту."
+        },
+        {
+          "url": "https://www.advanceintelligence.ai/2026-12-06",
+          "finding": "Датированное сообщение об открытии кода 6 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1099,
+      "pool_id": "n-7338d3b655b6669d",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "partly_confirmed",
+      "facts": "Найден первоначальный разбор скрытой функциональности TestingCatalog от 6 декабря: в сборке Antigravity обнаружены 200 дизайнов аватаров PixelBots, разделы личных/командных агентов, статусы и элементы настройки. Видеозацепка auricxofficial от 6 декабря и сообщения о строках кода от 26 ноября. Официального релиза не обнаружено.",
+      "corrections": "Указывать утечку/анализ скрытых ресурсов, не подтверждённый запуск круглосуточных агентов. Названия Gemini Bots и PixelBots не установлены как окончательные; круглосуточная работа остаётся предположением.",
+      "limitations": "Нет демонстрации исполнения задач, доступности бэкенда, даты запуска, тарифов и подтверждения Google. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Подтверждение Google и рабочая демонстрация.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/",
+          "finding": "Первичный разбор скрытых ресурсов и видео, ограничения."
+        },
+        {
+          "url": "https://pasqualepillitteri.it/en/news/40214/gemini-bots-antigravity-leak-google-always-on-agent",
+          "finding": "Хронология утечки и обновление 7 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1098,
+      "pool_id": "n-df416fe8b6555b00",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "correction_required",
+      "facts": "Найден оригинал The Information от 2 декабря 2026 (в Азии 3 декабря): со ссылкой на осведомлённых людей сообщает, что китайские разработчики нацелились на дистилляцию Gemini 4 Carbon и Neon после усиления защиты других провайдеров. Последующие публикации 5–6 декабря пересказывают тот же материал. №1036 описывает тот же источник, модели и событие.",
+      "corrections": "Указать 2 декабря как дату оригинального сообщения и атрибуцию The Information. Не утверждать независимо доказанное копирование, успех дистилляции или официальное признание блокировок Google.",
+      "limitations": "Доступен индексированный фрагмент оригинала; полный текст и технические доказательства, имена конкретных компаний и официальный ответ Google не установлены. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Найти полный оригинал и публичное подтверждение Google.",
+      "duplicate": {
+        "pool_id": "n-2eb5161aef3dd2bc",
+        "sequence": 1036
+      },
+      "sources": [
+        {
+          "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+          "finding": "Индексированный оригинал со ссылкой на источники."
+        },
+        {
+          "url": "https://www.benzinga.com/content/63817896/google-s-gemini-becomes-hottest-distillation-target-china-after-rivals-crack-down",
+          "finding": "Пересказ 2 декабря, 19:00 ET."
+        },
+        {
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "finding": "Пересказ 5 декабря того же сообщения."
+        },
+        {
+          "url": "https://www.techmeme.com/261202/p47",
+          "finding": "Датированная ссылка на оригинал и упоминание блокировок."
+        }
+      ]
+    },
+    {
+      "sequence": 1096,
+      "pool_id": "n-c91f168339e5f27f",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "confirmed",
+      "facts": "Официальный анонс Finance Last Exam v1.0 от MiniMax датирован 5 декабря. 28 рабочих заданий в пяти финансовых направлениях, около 40 специалистов участвовали в подготовке; 1346 двоичных критериев, включая 89 жёстких условий допуска, восемь моделей и 1344 контейнерных прогона. Сопоставляются короткое поручение и подробная инструкция. Публичны методология, обезличенные профили задач, рейтинг, но исходные исполняемые пакеты закрыты. Оценивание организовано разработчиком с внешними моделями-судьями.",
+      "corrections": "Дату релиза исправить на 5 декабря. Это benchmark выполнения профессиональных рабочих задач, не квалификационный экзамен или лицензирование финансистов.",
+      "limitations": "Не независимая сертификация профессиональной пригодности; закрытые задания ограничивают воспроизводимость, оценки относятся к указанным моделям и протоколу. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Нет существенных вопросов по основному факту.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://www.minimax.io/blog/finance-last-exam",
+          "finding": "Официальный анонс, методология, дата и ограничения."
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/Finance-Last-Exam",
+          "finding": "Публичный репозиторий и рейтинг."
+        }
+      ]
+    },
+    {
+      "sequence": 1094,
+      "pool_id": "n-a88a1c893bce4dc3",
+      "revision": 2,
+      "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+      "conclusion": "confirmed",
+      "facts": "Препринт MedLean авторов Zhihao Tang, Chao Li, Jun Zhao опубликован на arXiv 3 декабря. Четыре онкологических руководства NCCN/CSCO, 1861 формализованное правило, 23 машинно проверенные теоремы ядра Lean 4, аудит Z3. В 428 синтетических структурированных сценариях авторы сообщают о нулевом выпуске планов, классифицированных системой как высокорисковые, и сертификации полного плана 98,4% для DeepSeek-V4.1-Flash и 100% для GPT-6.2-Astra.",
+      "corrections": "Указывать препринт, дату 3 декабря и синтетические сценарии. Формальная проверка соответствия закодированным правилам не гарантирует медицинскую правильность, безопасность для реального пациента или клиническую эффективность.",
+      "limitations": "Авторы прямо указывают, что это не внедрённая клиническая система; ошибки извлечения данных из реальных медкарт не исследованы внутри ядра. Независимая репликация и клинические испытания не установлены. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "questions": "Проверить рецензирование, доступность кода и будущую клиническую валидацию.",
+      "duplicate": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06157",
+          "finding": "Первичный препринт в HTML, дата, методика, результаты и раздел ограничений."
+        }
+      ]
+    }
+  ]
+}
