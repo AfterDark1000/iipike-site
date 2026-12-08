@@ -1997,6 +1997,22 @@
       "article_ids": [
         "ai-education-learning-evidence-dartmouth-20261120"
       ]
+    },
+    {
+      "key": "meshy",
+      "name": "Meshy",
+      "description": "Разработка ИИ-инструментов для создания трёхмерных моделей.",
+      "article_ids": [
+        "meshy-agent-desktop-3d-printing-20261130"
+      ]
+    },
+    {
+      "key": "spaitial",
+      "name": "SpAItial",
+      "description": "Разработка моделей искусственного интеллекта для реконструкции трёхмерных пространств.",
+      "article_ids": [
+        "spaitial-echo-3-mesh-20261201"
+      ]
     }
   ],
   "products": [
@@ -3470,6 +3486,24 @@
         "ai-four-digital-housekeeping-20261130"
       ],
       "company": "cybernucleus"
+    },
+    {
+      "key": "meshy-agent",
+      "name": "Meshy Agent",
+      "description": "Настольный ИИ-агент для проектирования трёхмерных моделей и подготовки к 3D-печати.",
+      "article_ids": [
+        "meshy-agent-desktop-3d-printing-20261130"
+      ],
+      "company": "meshy"
+    },
+    {
+      "key": "echo-3-mesh",
+      "name": "Echo-3 Mesh",
+      "description": "Модель для создания редактируемых трёхмерных копий помещений с сохранением реальных размеров.",
+      "article_ids": [
+        "spaitial-echo-3-mesh-20261201"
+      ],
+      "company": "spaitial"
     }
   ]
 }
