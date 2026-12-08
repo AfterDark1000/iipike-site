@@ -214,6 +214,23 @@ linkSave.addEventListener("click",async function(){
  }catch(e){var errors={dzen_url_already_linked:"Эта ссылка уже привязана к другой статье.",article_already_linked:"У статьи уже есть другая подтверждённая ссылка.",route_not_found:"Сервер ещё не обновлён."};linkStatus.textContent=errors[e.message]||("Не удалось сохранить: "+e.message);linkSave.disabled=false;linkInput.disabled=false}
  finally{linkBusy=false}
 });
+
+function urgentPublicationButton(target,id,title,action){
+ var site=action==="site_now",btn=append(target,el("button",site?"small primary":"small",site?"Опубликовать сейчас":"Дзен без 12 ч"));
+ btn.type="button";
+ var status=append(target,el("div","item-meta"));status.setAttribute("role","status");
+ btn.addEventListener("click",async function(){
+  if(btn.disabled||!window.HpiiAdminAuth)return;
+  var prompt=site?"Выпустить сейчас на сайт, вне очереди и без часового интервала?":"Разрешить досрочную передачу в RSS Дзена только этой статьи? Сначала статья должна выйти на сайте.";
+  if(!window.confirm(prompt+"\n\n"+title))return;
+  btn.disabled=true;status.textContent="Отправляю запрос…";
+  try{
+   var result=await window.HpiiAdminAuth.fetchApi("/api/urgent-publication",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:id,action:action})});
+   if(!["requested","already_requested"].includes(result.status))throw Error("Ответ не подтверждён");
+   status.textContent=result.status==="already_requested"?"Запрос уже зарегистрирован.":"Запрос принят. Ожидает обработки GitHub Actions.";
+  }catch(e){var errors={urgent_request_active:"Другой срочный выпуск ещё не завершён.",article_already_published:"Статья уже вышла.",article_already_linked:"Дзен уже подтверждён.",story_not_approved:"Статья не утверждена.",cover_missing:"Нет обложки.",route_not_found:"Сервер ещё не обновлён."};status.textContent=errors[e.message]||("Запрос не подтверждён: "+e.message);btn.disabled=false}
+ });
+}
 function item(target,o,type){var row=append(target,el("article","item"+(type==="dzen"?" item-dzen":"")));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
 if(type==="dzen"){var check=el("input");check.type="checkbox";check.checked=selected.has(o.id);check.title="Включить обложку в ZIP";check.setAttribute("aria-label","Выбрать обложку: "+o.title);check.disabled=!o.cover;check.addEventListener("change",function(){if(check.checked)selected.add(o.id);else selected.delete(o.id)});heading.appendChild(check);heading.appendChild(document.createTextNode(" "))}
 if(type==="problem"&&o.coverPosition)heading.appendChild(el("span","cover-position","№ "+o.coverPosition+" · "));
@@ -239,6 +256,8 @@ if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
 var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
 if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
 }}
+if(type==="queue"&&o.cover){var publishId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(publishId){var urgentOps=group("action-urgent");urgentPublicationButton(urgentOps,publishId,o.title,"dzen_now");urgentPublicationButton(urgentOps,publishId,o.title,"site_now")}}
+if(type==="done"||type==="dzen"&&o.sitePublished&&!o.dzen){var urgentId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(urgentId&&!canonicalLinks.has(urgentId))urgentPublicationButton(group("action-urgent"),urgentId,o.title,"dzen_now")}
 if(type==="queue"||type==="problem"){var inboxId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(inboxId){var editQueue=append(ops,el("a",null,"✎ Править статью"));editQueue.href="/admin/article-edit/?id="+encodeURIComponent(inboxId)}}
 if(type==="done"||type==="dzen"&&o.sitePublished){var editId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(editId&&/^[a-z0-9-]+$/.test(editId)){var edit=append(ops,el("a",null,"✎ Править статью"));edit.href="/admin/article-edit/?id="+encodeURIComponent(editId)}}
 return row}

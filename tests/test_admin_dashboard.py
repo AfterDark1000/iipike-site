@@ -85,6 +85,12 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertIn("github.rest.actions.createWorkflowDispatch", release)
         self.assertIn("workflow_id: 'dzen-reading-queue.yml'", release)
 
+    def test_owner_urgent_publication_controls(self):
+        self.assertIn("Опубликовать сейчас", self.html)
+        self.assertIn("Дзен без 12 ч", self.html)
+        self.assertIn('/api/urgent-publication', self.html)
+        self.assertIn('window.confirm(prompt+', self.html)
+
     def test_dzen_tools_present(self):
         for label in ("Копировать заголовок", "Копировать текст с оформлением",
                       "Скачать выбранные обложки ZIP"):
