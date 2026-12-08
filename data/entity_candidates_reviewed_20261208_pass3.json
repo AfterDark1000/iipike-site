@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Архив подтверждённых связей после слияния PR #682. Исходные доказательства сохранены.",
+  "registry_commit": "485c7c0b0cde135c44b62e4210015238bb4f63e2",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "meshy",
+        "name": "Meshy",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "meshy-agent-desktop-3d-printing-20261130",
+            "source_url": "https://www.meshy.ai/agent-desktop"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "meshy-agent-desktop-3d-printing-20261130",
+          "decision": "registered",
+          "registry_key": "meshy"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "spaitial",
+        "name": "SpAItial",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "spaitial-echo-3-mesh-20261201",
+            "source_url": "https://spaitial.ai/blog/echo-3-mesh-release"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "spaitial-echo-3-mesh-20261201",
+          "decision": "registered",
+          "registry_key": "spaitial"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "meshy-agent",
+        "name": "Meshy Agent",
+        "company": "meshy",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "meshy-agent-desktop-3d-printing-20261130",
+            "source_url": "https://www.meshy.ai/agent-desktop"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "meshy-agent-desktop-3d-printing-20261130",
+          "decision": "registered",
+          "registry_key": "meshy-agent"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "echo-3-mesh",
+        "name": "Echo-3 Mesh",
+        "company": "spaitial",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "spaitial-echo-3-mesh-20261201",
+            "source_url": "https://spaitial.ai/blog/echo-3-mesh-release"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "spaitial-echo-3-mesh-20261201",
+          "decision": "registered",
+          "registry_key": "echo-3-mesh"
+        }
+      ]
+    }
+  ]
+}
