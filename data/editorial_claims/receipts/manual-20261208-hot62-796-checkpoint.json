@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-hot62-796-checkpoint.json",
+  "request_sha256": "11f6d36e76d05fcdc1cdab192cd70f553bf279c99b6f26cace28ab3936680132",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-fdd20f6a26ab8c91",
+  "pool_sequence": 796,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T06:28:57.849164+00:00",
+  "note": "08.12.2026 редактор 62. Проверены официальные анонсы https://yandex.ru/company/news/02-12-2026-01 и https://www.yandex.ru/company/news/03-12-2026-01 , справка https://alice.yandex.ru/support/ru/assistant/chat/agent-act.html . Агент доступен в РФ подписчикам Алиса Плюс, 30 дней пробного периода новым пользователям опции, 2 недели удвоенных лимитов, пакеты 1000–12000 квантов 399–3699 руб.; звонки, фоновые и регулярные задачи, отдельный сервер, подтверждение покупок/заказов/бронирований. Пин 19990 руб., 10 ч без подписки, 690 руб./50 ч, 1190 руб. безлимит/MCP, 3 месяца полный пробный доступ. Включена №797 n-ca5fb5474ee63b29 из группы yandex_alice_action_pin_20261203. Предыдущая статья сайта yandex-pin-ai-secretary-20261124, подтвержденный адрес https://dzen.ru/a/aw2CMux-mh1gQswp из news.json; новое событие — доступность, не повтор анонса. X @yandex подтверждается зеркалами профиля, прямой X недоступен. Рубрика news, темы agents/ai-in-russia; черновик на утверждении."
+}
