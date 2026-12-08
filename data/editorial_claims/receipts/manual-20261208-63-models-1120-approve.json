@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-models-1120-approve.json",
+  "request_sha256": "aa9e312b802d79a98f9f3ffc43a6ca3205b296e3fa0972e5d4a6daadb7bfdb7a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-5e1a72814ea162d8",
+  "pool_sequence": 1120,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-08T06:25:30.368285+00:00",
+  "note": "Утверждено главредом 08.12.2026. Включены все девять записей зарегистрированного накопителя ai_models_day_20261207_08. HappyWan и Span-03 — главные сюжеты. Статья и соцпосты сохранены, ожидается обложка.",
+  "merged_members": [
+    {
+      "pool_id": "n-e0e03f2247270836",
+      "pool_sequence": 1117,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-bde8841b7e4fb8e3",
+      "pool_sequence": 1118,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-943ea335abf7738a",
+      "pool_sequence": 1121,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-ee9e1979d341ba26",
+      "pool_sequence": 1122,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-b0a84d326b2bc75b",
+      "pool_sequence": 1123,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-eb7bc4c93af469ce",
+      "pool_sequence": 1124,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-125d883b78bc0c03",
+      "pool_sequence": 1128,
+      "article_id": "ai-models-of-day-20261207-08"
+    },
+    {
+      "pool_id": "n-e002f1466b6542b4",
+      "pool_sequence": 1129,
+      "article_id": "ai-models-of-day-20261207-08"
+    }
+  ]
+}

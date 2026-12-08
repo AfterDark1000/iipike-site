@@ -16735,12 +16735,12 @@
       "summary": "7 декабря: заявлены 2 млрд параметров, 14 языков, временные метки слов и Apache 2.0. Проверить сравнительные тесты и доступность весов. Кандидат для «Нейросетей дня».",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-07T16:42:30+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-bde8841b7e4fb8e3",
@@ -16750,12 +16750,12 @@
       "summary": "7 декабря: заявлены 450 млн параметров и улучшение средней точности относительно предыдущей двухмиллиардной модели на 14 языках. Кандидат для совместного сюжета с Transcribe 2.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-07T16:42:30+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-9a3edb46e38c8126",
@@ -16780,12 +16780,12 @@
       "summary": "7 декабря: официальный релиз HappyWan через fal, заявлены до 70 референсов, синхронный звук и сохранение внешности персонажей. Связь с Black Falcon проверить; прежняя зацепка №1034, новый инфоповод — релиз.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": "2026-12-08T06:25:30.368285+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "08.12.2026, редактор 63. Подборка ai_models_day_20261207_08, 9 записей; главные HappyWan и Span-03. Проверены первоисточники fal (https://fal.ai/learn/devs/happywan), Respan (индексированный полный анонс 07.12), Cohere (https://docs.cohere.com/changelog/transcribe-2), Reflection (https://reflection.ai/blog/pretraining-beam2), inclusionAI (https://huggingface.co/inclusionAI/Ling-3.2-flash), Spirit AI (индексированный пресс-релиз 07.12), SubQ (https://subq.ai/subq-snap-1-3), Vidu (https://huggingface.co/GensPI/Vidu-S3). HappyWan 45 с/70 референсов, связь с Black Falcon официально не подтверждена; Span-03 ранний доступ, 5 кадров/с, $0.20/ч, память заявление; Beam 2 только pretraining; Cohere без русского; Vidu веса Avatar/Editing по условиям доступа, Game не подтверждён. Архив: предыдущий выпуск https://dzen.ru/a/axZn7TTgv3nktEVE. Черновик на утверждении."
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Утверждено главредом 08.12.2026. Включены все девять записей зарегистрированного накопителя ai_models_day_20261207_08. HappyWan и Span-03 — главные сюжеты. Статья и соцпосты сохранены, ожидается обложка."
     },
     {
       "id": "n-943ea335abf7738a",
@@ -16795,12 +16795,12 @@
       "summary": "8 декабря: Reflection AI сообщила о предварительном обучении Beam 2 на 30,7 трлн токенов. Последующие этапы продолжаются, веса пока не выпущены.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-ee9e1979d341ba26",
@@ -16810,12 +16810,12 @@
       "summary": "7 декабря: Ling 3.2 Flash, заявлены 560 млрд параметров, 25 млрд активных, мультимодальность, контекст до миллиона токенов, MIT. Проверить спецификации и размер весов; кандидат для «Нейросетей дня».",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-b0a84d326b2bc75b",
@@ -16825,12 +16825,12 @@
       "summary": "7 декабря: Spirit v1.8. По эксперименту разработчика, 500 часов обучения дали меньшую ошибку предсказания действий, чем 5000 часов у предыдущей версии.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-eb7bc4c93af469ce",
@@ -16840,12 +16840,12 @@
       "summary": "7 декабря: SubQ Snap 1.3, специализированная модель принятия решений. Заявлена обработка до 2500 вариантов ответа за запрос. Проверить условия измерения.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-5d9af821e2f7755a",
@@ -16900,12 +16900,12 @@
       "summary": "7 декабря: семейство Vidu S3, взаимодействие с виртуальными персонажами и изменение сцены во время генерации. S3-Game описана в исследовании, её веса пока не подтверждены. Дополнительный источник https://github.com/shengshu-ai/Vidu-S3.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-e002f1466b6542b4",
@@ -16915,12 +16915,12 @@
       "summary": "7 декабря: Respan Span-03 для анализа визуальной информации в реальном времени. Ранний доступ, характеристики памяти заявлены разработчиком.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-08T05:32:01+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T06:42:09+00:00",
+      "article_id": "ai-models-of-day-20261207-08",
+      "note": "Объединено с №1120, article_id=ai-models-of-day-20261207-08"
     },
     {
       "id": "n-f58d010746dbdb64",
