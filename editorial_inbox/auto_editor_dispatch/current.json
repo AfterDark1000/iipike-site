@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-08T06:02:46.644307+00:00",
-  "valid_until": "2026-12-08T07:32:46.644307+00:00",
+  "prepared_at": "2026-12-08T06:17:18.458608+00:00",
+  "valid_until": "2026-12-08T07:47:18.458608+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -140,8 +140,8 @@
     "kind": "resume"
   },
   "main_guard": {
-    "data/site_news_pool.json": "bd305381d14cc481fdeb1dfdfcc111267adc7b25",
-    "data/editorial_routing.json": "aaaaf4992a6d2ffa27a8056a821fafea1ebf1687",
+    "data/site_news_pool.json": "225ec02b8789e4e791029fc6424124e59bcfaa7d",
+    "data/editorial_routing.json": "31da561684bc0649875bdf08a173c113e33bed2f",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
     "news.json": "45e5602a01b2416e56a25ad54a3b01bcac43ad37"
