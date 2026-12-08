@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-08",
-  "source": "data/editorial_triage/requests/manual-20261208-editor64-1090-short.json",
+  "source": "data/editorial_triage/requests/editor63-short1039-20261208.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -5780,8 +5780,8 @@
     {
       "sequence": 1039,
       "pool_id": "n-c072254706acbae4",
-      "decision": "hot",
-      "lane": "long"
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 1040,
