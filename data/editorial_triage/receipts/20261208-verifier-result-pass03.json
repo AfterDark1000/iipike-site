@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "request": "20261208-verifier-result-pass03.json",
+  "request_sha256": "b471ecf94aa3c1839d394c820725f184c731642428e25b81c9d4a2191016cdac",
+  "status": "applied",
+  "applied": [
+    1093,
+    1092,
+    1091,
+    1090,
+    1089,
+    1087,
+    1086,
+    1085,
+    1077,
+    1067
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-3e5c065b10c82d79",
+      "sequence": 1093,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти препринт GameStation, дату, задания и результаты.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Препринт GameStation от 3 декабря 2026, 130 заданий в девяти современных играх, включая Portal, Baba Is You, Terraria и Slay the Spire. Авторы тестируют долгосрочное выполнение задач, три попытки на задачу усредняются, игры имеют одинаковый вес. Лучшая конфигурация Claude Opus 5.5 с GameStationHarness: 53,7% завершения задач и 57,4% среднего прогресса (таблица 4).",
+          "corrections": "Указывать дату 3 декабря и конкретные задания в играх, не прохождение всех игр целиком; сравнение зависит от оболочки агента.",
+          "conclusion": "confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.05164",
+              "finding": "Дата, аннотация."
+            },
+            {
+              "url": "https://arxiv.org/html/2612.05164v1",
+              "finding": "Полный HTML, методика, таблица 4 и результаты."
+            }
+          ],
+          "limitations": "Препринт и собственный эксперимент авторов; не независимое измерение универсальных игровых способностей. Код самостоятельно не запускался. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Нет существенных вопросов по основному факту.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-9f93afaf300b2cca",
+      "sequence": 1092,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальное интервью Альтмана и точную цитату.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Найден оригинальный выпуск The a16z Show от 6 декабря 2026 с Сэмом Альтманом. В районе 9-й минуты он обсуждает риски полного рекурсивного самосовершенствования и говорит о необходимости общих ограничений на темп и предел такого развития. Также обсуждает предел возможностей моделей относительно людей.",
+          "corrections": "Датировать интервью 6 декабря. Это позиция Альтмана и предложение общих ограничений, не заключённое соглашение или принятый норматив. Английская фраза в сторонней расшифровке: «I think we are going to need common limits about how fast and how far that is allowed to go».",
+          "conclusion": "confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+              "finding": "Оригинальный выпуск подкаста."
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+              "finding": "Видео интервью от 6 декабря."
+            },
+            {
+              "url": "https://podcasts.whipscribe.com/the-a16z-show/sam-altman-were-on-the-eve-of-the-singularity",
+              "finding": "Сторонняя транскрипция, фрагмент 9:36."
+            }
+          ],
+          "limitations": "Точная расшифровка сторонняя, аудио самостоятельно не прослушано; конкретные пороги, участники и механизм применения не названы. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Нет установленного соглашения или численных лимитов.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-fd5204008becf4bd",
+      "sequence": 1091,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти официальное заявление Tidal, проверить число и сроки.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Официальная политика Tidal обновлена 24 ноября, а заметка Tidal Magazine опубликована 25 ноября. Запрет полностью сгенерированных треков и начало удаления запланированы на 9 декабря. На момент официальной заметки было помечено около 27 млн (6,3% каталога), 96% без прослушиваний за три месяца; 29 млн — прогноз суммарного удаления, озвученный музыкальным руководителем Robert Andersen по сообщениям СМИ. Музыка с вспомогательным использованием ИИ остаётся разрешена. Уже опубликовано ХПИИ: №540, статья tidal-ai-music-ban-20261124.",
+          "corrections": "Не представлять перепечатку от 6–7 декабря как новый анонс и не путать 27 млн уже помеченных с 29 млн прогнозируемых удалений. На 8 декабря исполнение будущей меры ещё не подтверждено.",
+          "conclusion": "confirmed",
+          "duplicate": {
+            "pool_id": "n-84b73513ac8d3438",
+            "sequence": 540
+          },
+          "sources": [
+            {
+              "url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+              "finding": "Политика от 24 ноября, дата начала запрета."
+            },
+            {
+              "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+              "finding": "Официальная заметка 25 ноября с числом 27 млн и условиями."
+            },
+            {
+              "url": "https://mixmag.net/read/tidal-ban-ai-generated-track-entirely-december-news",
+              "finding": "Цитата Robert Andersen о 29 млн и сроках."
+            },
+            {
+              "url": "https://iipike.ru/articles/tidal-ai-music-ban-20261124/",
+              "finding": "Опубликованная статья по данным news.json."
+            }
+          ],
+          "limitations": "Точное число реально удалённых треков пока неизвестно; оценка 29 млн атрибутируется представителю компании через СМИ. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Фактическое исполнение после 9 декабря — отдельное возможное событие.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6bbdbf3f13e64cef",
+      "sequence": 1090,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Подтвердить официальный анонс пространства Dots в Сеуле.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Yonhap, Newsis, ChosunBiz и другие корейские СМИ 7 декабря передают заявление OpenAI о первом в Корее временном пространстве ChatGPT «닷생본부» (Dots Life Headquarters), запланированном 17–20 декабря в Scene, Seongsu, Сеул. Newsis приводит комментарий представителя OpenAI, расписание 11–20 часов, демонстрации Dots и запись через Naver Maps с 7 декабря.",
+          "corrections": "Это анонс временной демонстрационной площадки, не открывшийся постоянный магазин. На 8 декабря мероприятие ещё впереди.",
+          "conclusion": "partly_confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.yna.co.kr/view/AKR20261207025900017?section=industry%2Ftechnology-science",
+              "finding": "Yonhap, сообщение со ссылкой на OpenAI."
+            },
+            {
+              "url": "https://nwww.newsis.com/view/NISX20261207_0003898373",
+              "finding": "Даты, место, программа, запись и цитата представителя."
+            },
+            {
+              "url": "https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/",
+              "finding": "Англоязычное подтверждение сообщения."
+            }
+          ],
+          "limitations": "Прямая официальная страница OpenAI или оригинал пресс-релиза не найдены; источники — несколько СМИ со ссылкой на компанию. Регистрация самостоятельно не проверена. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Найти первичную страницу мероприятия или официальный пресс-релиз.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-02fa6e14eeb10452",
+      "sequence": 1089,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти первичное исследование об ослаблении защиты моделей, дату и результаты.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Препринт Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space опубликован 3 декабря китайскими исследователями, а не российскими. Авторы сообщают, что в контролируемом исследовании доля вредоносных ответов на HarmBench у Qwen3.5-2B увеличилась с 8,81% до 85,53%, при среднем снижении результатов обычных задач на 0,85 процентного пункта. Исследовался также обратный процесс восстановления защиты.",
+          "corrections": "Исправить географию: китайское исследование, российская публикация от 7 декабря лишь пересказ. Указывать лабораторный эксперимент с доступом к параметрам открытых моделей, не самопроизвольное изменение защиты облачных сервисов.",
+          "conclusion": "correction_required",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.05484",
+              "finding": "Первичный препринт, дата и результат."
+            },
+            {
+              "url": "https://dataphoenix.info/news/qwen3-5-2b-harmbench-model-edit-preprint",
+              "finding": "Указаны китайские исследовательские организации и статус препринта."
+            },
+            {
+              "url": "https://www.ict-online.ru/news/II-agenty-nauchilis-samostoyatel-no-oslablyat-zashchitu-neirosetei-336750",
+              "finding": "Российский пересказ прямо называет китайских учёных."
+            }
+          ],
+          "limitations": "Препринт без установленного рецензирования; экспериментальные результаты авторов не равны независимой репликации или подтверждению для всех моделей. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Нет существенных вопросов по происхождению и основному результату.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-23fe6ebbc27cd989",
+      "sequence": 1087,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальный Show HN и проект виртуальной компании.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Show HN от apte99 от 7 декабря про симулированную компанию с пятимесячной историей найден через HN Showcase. Официальный сайт Elyro подтверждает продукт, доступную виртуальную компанию Brightcoil с девятью сотрудниками, имитацию рабочих инструментов, задач и отчётов об ошибках. Интеграции Claude Code, Codex и MCP; заявлен бесплатный тариф с одним агентом.",
+          "corrections": "Указывать синтетическую историю, а не реальную работающую компанию. Пять месяцев — заявленный охват данных, не длительность существования сервиса.",
+          "conclusion": "partly_confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://elyro.ai/",
+              "finding": "Первичный сайт, работа продукта, функции и тарифы."
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=50790026",
+              "finding": "Оригинальный Show HN; прямое открытие не удалось."
+            },
+            {
+              "url": "https://hnshowcase.com/post/50790026/a-simulated-company-with-5-months-of-history-to-test-ai-agen",
+              "finding": "Зеркало заголовка, автора и даты Show HN."
+            }
+          ],
+          "limitations": "Прямое обсуждение HN недоступно; полные наборы исторических данных и их пятимесячная глубина не проверены, сервис не запускался. Показатели HN Showcase 2 балла/0 комментариев — снимок, не текущий счётчик. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Проверить точный диапазон дат и воспроизводимость оценок.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-77aa6b05d6e9477f",
+      "sequence": 1086,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Найти оригинальный рассказ Alec Potluri о локальных моделях.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Найден оригинал Local models are good enough now Alec Potluri от 6 декабря. Автор сообщает о сокращении использования подписки Claude после Qwen3.8-27B; по личному опыту она решает почти все задачи в его области. Обсуждает также Inkling 2 Mini, квантованные модели на 24 ГБ VRAM и контекст свыше 200 тыс. токенов. HN item 50783316: в доступном снимке 264 балла и 186 комментариев.",
+          "corrections": "Не утверждать полную замену облачных моделей для всех пользователей или полную отмену подписки: автор говорит о сокращении использования и личных задачах. Метрики HN — снимок выдачи.",
+          "conclusion": "confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+              "finding": "Оригинальное датированное эссе."
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=50783316",
+              "finding": "Обсуждение и снимок показателей."
+            }
+          ],
+          "limitations": "Частные тесты автора не опубликованы, равенство передовым облачным моделям не доказано; автор сам оговаривает скорость и параллелизм. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Нет существенных вопросов по основному факту.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-51e44fa8a35ed40d",
+      "sequence": 1085,
+      "sent_at": "2026-12-08T05:49:22+00:00",
+      "enrolled_at": "2026-12-08T05:49:22+00:00",
+      "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
+      "task": "Проверить число и смысл формализации научных работ; сопоставить с №1056.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Официальный репозиторий Google DeepMind Formal Papers содержит созданные ИИ формализации математических и компьютерных работ на Lean 4, Apache-2.0. README прямо предупреждает, что формальные утверждения могут искажать исходную математику, а некоторые известные результаты введены как непроверенные аксиоматические утверждения. По стороннему фактчеку репозиторий создан 4 декабря; сторонние подсчёты составляли 27939, затем 25051 вечером 5 декабря. №1056 описывает тот же репозиторий и событие.",
+          "corrections": "Не утверждать, что доказаны все результаты почти 28 тысяч работ. Число — меняющийся сторонний подсчёт, а проверка Lean относится к формализованным утверждениям и их допущениям, не к точности перевода всей статьи.",
+          "conclusion": "correction_required",
+          "duplicate": {
+            "pool_id": "n-23a23dc42140f6b1",
+            "sequence": 1056
+          },
+          "sources": [
+            {
+              "url": "https://github.com/google-deepmind/formal-papers",
+              "finding": "Первичный README, лицензия и предупреждения."
+            },
+            {
+              "url": "https://theindependentai.com/hype-or-fact/deepmind-formal-papers-28000-claim",
+              "finding": "Сторонняя проверка даты и меняющихся подсчётов."
+            }
+          ],
+          "limitations": "Самостоятельный полный подсчёт и проверка всех формализаций не выполнены; точное число на текущий момент и дата публичного открытия не установлены независимо. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Уточнить актуальный размер корпуса и версии, проверять отдельные формализации по оригинальным статьям.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b2bccf2ba5e82cc2",
+      "sequence": 1077,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить методику запуска модели, контекст и память.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Zellige опубликовала 5 декабря техническое сообщение о BasinKV: Qwen4-35B-A3B UD-Q4_K_M, контекст 262144 токена, NVIDIA L4 24 ГБ, заявленные пиковые 21,8 GiB VRAM, 43,6 токена/с генерации и 1433 токена/с обработки входа. Около 10,8 GiB таблиц эмбеддингов и часть кэша размещаются в системной RAM; две GGUF-части занимают 32,77 GiB. Есть публичный репозиторий.",
+          "corrections": "Уточнить квантование, модель, перенос данных в RAM и авторский характер измерений. 24 ГБ — видеопамять, не общий объём памяти системы. Ускорение 14,7% измерено на A100 и MI300X, не L4.",
+          "conclusion": "confirmed",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://zellige.ai/research/basinkv-qwen4",
+              "finding": "Датированный технический отчёт разработчика с конфигурацией и ограничениями."
+            },
+            {
+              "url": "https://github.com/zellige-ai/basinkv",
+              "finding": "Публичный код и таблицы тестов."
+            }
+          ],
+          "limitations": "Независимый запуск не выполнен; заявленные тесты качества ограничены, необходимы системная RAM и специфичная реализация; Qwen4 интеграции SGLang/vLLM ещё планируются. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Независимая репликация и общий объём RAM конкретной конфигурации.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-3cf5cf1a600ccbf6",
+      "sequence": 1067,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Установить дату развёртывания и функции роботов в парке.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Официальный анонс AGIBOT от 4 декабря подтверждает подписание соглашений с властями Макао и Хэнциня. Развёртывание в Chimelong Spaceship Park началось в сентябре 2026; к 4 декабря, по данным компании, работало около 500 роботов. Функции: развлечения, интерактивное научное просвещение, обслуживание посетителей и гостиничные операции.",
+          "corrections": "Не описывать как одновременную отправку 500 роботов 6 декабря. Новость 4 декабря — соглашения и заявленный накопленный масштаб развёртывания.",
+          "conclusion": "correction_required",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+              "finding": "Первичный датированный анонс соглашений и развёртывания."
+            }
+          ],
+          "limitations": "Число и функции сообщены компанией; независимый подсчёт, распределение по типам и степень автономности не установлены. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+          "questions": "Уточнить модели роботов и долю автономных задач, если необходимо.",
+          "checked_at": "2026-12-08T06:19:08+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass03.json"
+        }
+      ],
+      "resolutions": []
+    }
+  ]
+}
