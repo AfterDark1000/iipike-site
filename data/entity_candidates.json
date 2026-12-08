@@ -397,6 +397,42 @@
           "source_url": "https://agibot.com/news/newsroom/post-123"
         }
       ]
+    },
+    {
+      "key": "arc-prize",
+      "name": "ARC Prize",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "arc-prize-2026-fields-model-20261204",
+          "source_url": "https://arcprize.org/competitions/2026"
+        }
+      ]
+    },
+    {
+      "key": "fields-model",
+      "name": "Fields Model",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "arc-prize-2026-fields-model-20261204",
+          "source_url": "https://arcprize.org/competitions/2026"
+        }
+      ]
+    },
+    {
+      "key": "tufa-labs",
+      "name": "Tufa Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "arc-prize-2026-fields-model-20261204",
+          "source_url": "https://arcprize.org/competitions/2026"
+        }
+      ]
     }
   ],
   "products": [
@@ -748,6 +784,19 @@
         {
           "article_id": "microsoft-usb4-rdma-local-ai-20261204",
           "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+        }
+      ]
+    },
+    {
+      "key": "arc-agi",
+      "name": "ARC-AGI",
+      "company": "arc-prize",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "arc-prize-2026-fields-model-20261204",
+          "source_url": "https://arcprize.org/competitions/2026"
         }
       ]
     }
