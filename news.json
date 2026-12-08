@@ -12625,5 +12625,30 @@
       "grok",
       "gpt-6"
     ]
+  },
+  {
+    "title": "Amazon разогнала свою новую нейросеть в 5 раз",
+    "summary": "Amazon представила модель Ergo с открытыми весами и систему Trainium3SR, ускоряющую генерацию до 2200 токенов в секунду.",
+    "published": "2026-12-08",
+    "source_url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "cover": "assets/editorial/amazon-ergo-trainium3sr-20261201.webp",
+    "rubric": "news",
+    "vk_title": "⚡ Amazon нашла способ ускорить нейросеть ПОЧТИ ВПЯТЕРО",
+    "vk_summary": "Для новой модели Ergo разработали специальный процессор со сверхбыстрой памятью. Скорость генерации достигает 2200 токенов в секунду. Веса нейросети уже доступны для скачивания.",
+    "published_at_utc": "2026-12-08T17:45:51Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-01",
+    "id": "amazon-ergo-trainium3sr-20261201",
+    "url": "articles/amazon-ergo-trainium3sr-20261201/",
+    "topics": [
+      "models",
+      "engineering"
+    ],
+    "companies": [
+      "amazon"
+    ],
+    "products": [
+      "trainium"
+    ]
   }
 ]
