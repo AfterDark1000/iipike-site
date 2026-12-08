@@ -7174,12 +7174,43 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти карту транспорта Вены, автора и подтверждение числа запросов.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Уточнить, что отображаемые координаты расчётные, не GPS и не гарантированное местоположение всех машин. Миллион запросов — HTTP-запросы, не пользователи; цифры по словам автора. Дата события 2–5 декабря, не 7 декабря.",
+          "questions": "Проверить живую карту и метрики при доступе.",
+          "facts": "Найден открытый репозиторий marselnenaj/tiny-maps. Зеркала авторских публикаций фиксируют карту 2 декабря, отображение движущегося транспорта 3 декабря и отчёт 5 декабря: 609 запросов к ИИ, 305 коммитов, 60 часов и свыше миллиона HTTP-запросов за пять дней. Автор поясняет, что Wiener Linien предоставляет времена отправления, а положение транспорта интерполируется по расписанию и геометрии маршрута; при отсутствии живых данных используется расписание.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://github.com/marselnenaj/tiny-maps",
+              "finding": "Первичный открытый репозиторий."
+            },
+            {
+              "url": "https://maps.nenaj.at/wien",
+              "finding": "Адрес карты, прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/live-vienna-transit-map-built-with-claude-hits-1m-reques-813754.html",
+              "finding": "Индексированная карточка с цитатой автора и датой."
+            },
+            {
+              "url": "https://xitter.gq/Cl__An",
+              "finding": "Индексированное зеркало ответа автора о расчётных координатах."
+            },
+            {
+              "url": "https://www.teapaw.org/ajeshks",
+              "finding": "Индексированное зеркало сообщений от 2–3 декабря."
+            }
+          ],
+          "limitations": "Сайт карты не открылся; статистика посещений и корректность расчёта не проверены независимо. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-98686804fc53b119": {
@@ -7189,12 +7220,35 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальную демонстрацию гоночной ванны в Unity.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Это авторский игровой прототип с участием человека, не самостоятельное создание физического автомобиля нейросетью. 15 часов и доля работы — заявления автора.",
+          "questions": "Найти полный оригинальный видеоролик и доступную сборку.",
+          "facts": "Найдены ссылка на исходный пост Stefan_3D_AI и разбор от 6 декабря с кадрами авторского видео. Автор заявляет о 15 часах разработки управляемого багги в форме ванны в Unity 6, подвеске, нитро и анимированном водителе. Использовал Hermes Agent с Claude Fable 5.2/Opus 5.5, Meshy T3, GPT Image 2.5, Blender. По разбору около 90% работы через текстовые запросы; отдельный узел подвески собирался вручную.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+              "finding": "Ссылка на оригинал из разбора; не открылся."
+            },
+            {
+              "url": "https://opendrama.ai/create/wiki/bathtub-buggy-unity-6-hermes-agent-meshy-t3-15-hours",
+              "finding": "Датированный разбор с кадрами и описанием ручной работы."
+            },
+            {
+              "url": "https://instalker.org/Stefan_3D_AI",
+              "finding": "Индексированное зеркало авторского заявления."
+            }
+          ],
+          "limitations": "Прямой пост X не открылся; доступны кадры и вторичная реконструкция процесса. Исходники и игровая сборка не проверены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-9dd5b16707615112": {
@@ -7204,12 +7258,35 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти код и демонстрацию браузерной виртуализированной геометрии.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Называть самостоятельным движком с принципами, напоминающими Nanite, не переносом кода Epic Nanite. Участие Gemini по заявлению автора. Дата 5 декабря.",
+          "questions": "При необходимости уточнить лицензию и независимо измерить производительность.",
+          "facts": "Эрик Флорензано опубликовал 5 декабря сообщение о создании с Gemini 4 Neon движка виртуализированной геометрии в WebGPU. Найден открытый репозиторий ericflo/webgpu-virtual-mesh и браузерная демо-страница, документация описывает потоковую загрузку микрогеометрии и уровни детализации, пять сцен, статическую раздачу данных.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://github.com/ericflo/webgpu-virtual-mesh",
+              "finding": "Первичный репозиторий и документация."
+            },
+            {
+              "url": "https://webgpu-virtual-mesh.neuralcolumn.com/",
+              "finding": "Доступная демо-страница."
+            },
+            {
+              "url": "https://www.xitter.gq/ericflo/status/2129085785773338991",
+              "finding": "Зеркало датированного сообщения автора."
+            }
+          ],
+          "limitations": "Демо-страница открыта, но графический запуск и производительность не проверены. Не установлены точная лицензия и объём вклада ИИ. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-5dc58970dfba4d7b": {
@@ -7219,12 +7296,31 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить список 109 гипотез, их открытый статус и доказательства.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Формулировать как заявление проекта о 109 математических результатах; не утверждать, что независимо подтверждено решение 109 ранее открытых гипотез. Улучшение границы не обязательно решает задачу целиком. Формальная проверка не устанавливает научную новизну.",
+          "questions": "Проверить отдельно каждую задачу или выбранные результаты по исходной литературе и независимым экспертам; проверить соответствие Lean исходным утверждениям.",
+          "facts": "5 декабря автор LuminaBench заявил о 109 результатах с GPT-6.2 Astra и Gemini 4 Neon. Открытый MIT-репозиторий solved-conjectures содержит каталог результатов, ссылки на исходные математические работы, PDF, Lean, Python и аудиты. Среди результатов есть доказательства, опровержения, контрпримеры и улучшение верхней границы A(24,8,6) до 88. README описывает сверку формулировок другой моделью, сборку Lean, проверку аксиом и численную проверку; отдельно отмечена формализация известного примера, не решающая основную задачу Green.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://github.com/LuminaBench/solved-conjectures",
+              "finding": "Репозиторий с каталогом и описанием процедуры проверки."
+            },
+            {
+              "url": "https://teapawt.org/LuminaBench/status/2129305912900981027",
+              "finding": "Зеркало заявления автора и ссылка на репозиторий."
+            }
+          ],
+          "limitations": "Не воспроизведены Lean-сборки, не проверены все 109 исходных формулировок, история публикаций и открытый статус каждой задачи. Независимое признание математиками не установлено. Внутренние аудиты проекта не равны внешнему рецензированию. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-a73750df2e1df70b": {
@@ -7234,12 +7330,35 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти демонстрацию и код анимации Live2D.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Указывать альфа-версию с ограниченным доступом, а не общедоступный релиз или полную автономную анимацию любой иллюстрации. Открытый код только планируется, если верить заявлению автора.",
+          "questions": "Точный функционал альфы, лицензия, условия подписки, исходники.",
+          "facts": "Автор @lnkiai сообщает об альфа-версии VTuber kit v1.0.0 с ускоренным созданием PSD и фоновым управлением Live2D Cubism Editor агентом. Индексированное сообщение от 5 декабря указывает доступ только подписчикам. Карточка 6–7 декабря описывает создание Live2D-модели из иллюстрации. Разработка управления редактором описывалась ещё в ноябре.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://www.nitter.cf/lnkiai/status/2129163643992580528",
+              "finding": "Индексированное зеркало сообщения о выпуске альфы; прямое открытие недоступно."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/ai-drives-cubism-editor-to-turn-one-illustration-into-a-178612.html",
+              "finding": "Карточка проекта."
+            },
+            {
+              "url": "https://karasukami.com/en/news/lnkiai-live2d-modeling-agent-cubism-editor/",
+              "finding": "Более ранняя разработка управления Cubism."
+            }
+          ],
+          "limitations": "Код, полноценная демонстрация и независимые результаты не проверены. Ранний прототип существовал до декабря. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b03c66734a114c8a": {
@@ -7249,12 +7368,35 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти проект GPT-chan для Codex и реальные функции.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Называть неофициальным пользовательским питомцем/набором анимаций для поддерживающего их Codex Desktop, не самостоятельным ИИ-агентом. Дата подборки 7 декабря.",
+          "questions": "Нет существенных вопросов по основному факту.",
+          "facts": "Открыт первичный репозиторий OrangeOrcaDraws/gpt-chan-codex-pet, MIT, содержит pet.json, спрайты, preview.html, установщики. README описывает 9 анимаций, 16 направлений взгляда, состояние Failed с ERR!, анимацию печати и встроенный слот питомца Codex Desktop. Инструкции для macOS, Linux и Windows. Авторский пост индексируется 5 декабря.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet",
+              "finding": "Исходный репозиторий, лицензия, инструкция и перечень состояний."
+            },
+            {
+              "url": "https://teapaw.org/OrangeOrcaDraws",
+              "finding": "Зеркало сообщения автора."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/gpt-chan-a-custom-pet-for-codex-desktop-675874.html",
+              "finding": "Датированная индексированная карточка."
+            }
+          ],
+          "limitations": "Не устанавливался и не запускался; точная дата первого коммита не проверена. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-4f44a5354e1a2f10": {
@@ -7264,12 +7406,35 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный проект медицинского помощника, проверить локальность; не утверждать медицинскую эффективность.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Локальность и время разработки атрибутировать автору; не утверждать медицинскую эффективность или пригодность для диагностики.",
+          "questions": "Найти репозиторий, точную дату, сетевые зависимости, функции и ограничения.",
+          "facts": "Автор Ashutosh Shrivastava (@ai_for_success) заявляет о семейном офлайн-помощнике на MedGemma 2 и Ollama. Карточка 6–7 декабря описывает создание с Antigravity и Gemini 4 Neon примерно за два часа. MedGemma 2 действительно доступна в библиотеке Ollama.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://teapaw.org/ai_for_success?filter=posts",
+              "finding": "Индексированное зеркало заявления автора; полный пост не найден."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/offline-family-medical-assistant-built-with-medgemma-2-482211.html",
+              "finding": "Описание прототипа и инструментов."
+            },
+            {
+              "url": "https://ollama.com/library/medgemma2",
+              "finding": "Подтверждает доступность модели."
+            }
+          ],
+          "limitations": "Код, полный оригинальный пост и запуск без сети не проверены. Наличие модели в Ollama не доказывает офлайн-работу всего приложения. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-7cde6255884543ff": {
@@ -7279,12 +7444,31 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти полный фильм, авторскую публикацию и инструменты.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Указать автора и использование генератора, не утверждать автономное создание фильма целиком. Дата поста 6 декабря, подборки 7 декабря.",
+          "questions": "Найти доступную полную видеозапись и производственный разбор.",
+          "facts": "Найдено зеркало авторского поста Chris (@everestchris6) от 6 декабря с названием The AI Apocalypse и указанием Seedance 2.5. Подборка указывает длительность 291 секунда (4:51).",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://teapawt.org/everestchris6/status/2129647263010222242",
+              "finding": "Зеркало авторского поста."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/a-short-film-called-the-ai-apocalypse-made-with-seedance-222242.html",
+              "finding": "Индексированная карточка, длительность и инструмент."
+            }
+          ],
+          "limitations": "Полный фильм не просмотрен, длительность взята из карточки. Сценарий, монтаж, звук, дополнительные инструменты и степень участия человека не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-7dae7954e0fdf9c2": {
@@ -7294,12 +7478,39 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить историю изменений предупреждения Steam об ИИ.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Не утверждать доказанное применение ИИ в определённых компонентах игры; уведомление содержит условную формулировку. Не приписывать удаление реакции игроков без подтверждения.",
+          "questions": "Где именно использован ИИ и почему меняли уведомление?",
+          "facts": "На странице Marvel's Iron Man в Steam сейчас присутствует уведомление о возможном использовании генеративного ИИ для предварительно созданного или генерируемого во время игры контента. PC Gamer 7 декабря зафиксировал исчезновение на несколько часов и возвращение без изменения текста. Destructoid также сообщает об удалении и восстановлении. Игра ещё не выпущена.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://store.steampowered.com/app/2494670/Marvels_Iron_Man/",
+              "finding": "Первичная текущая страница и точный смысл уведомления."
+            },
+            {
+              "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+              "finding": "Датированное свидетельство удаления и восстановления."
+            },
+            {
+              "url": "https://www.destructoid.com/ea-iron-man-reportedly-aidisclosure-steam-page-now-its-gone/",
+              "finding": "Второе свидетельство, индексированный заголовок."
+            },
+            {
+              "url": "https://steamdb.info/app/2494670/history/",
+              "finding": "История изменений недоступна."
+            }
+          ],
+          "limitations": "SteamDB history не открылся; хронология опирается на свидетельства СМИ. Причина изменений и публичный ответ EA не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     },
     "n-bd777097327f35b4": {
@@ -7309,12 +7520,31 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный рассказ участника Reef Futures и реальные инструменты.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-1051.json",
-        "claimed_at": "2026-12-08T05:51:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "corrections": "Датировать оригинал 6 декабря, обсуждение 7 декабря. Атрибутировать наблюдения автору; не выдавать пример с GoPro за независимо подтверждённый конкретный эксперимент.",
+          "questions": "Какие конкретно команды и инструменты использовали агенты?",
+          "facts": "Оригинальная заметка Nathan от 6 декабря 2026 с Reef Futures описывает личные наблюдения: полевые специалисты применяют ИИ-агентов для создания систем разметки состояния кораллов, сайтов сбора средств и интеграции научного ПО. Многие, по его словам, не имеют опыта программирования. Claude и применение модели классификации болезней к записи GoPro приведены как пример доступного рабочего процесса. Обсуждение HN датировано 7 декабря.",
+          "duplicate": null,
+          "sources": [
+            {
+              "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+              "finding": "Оригинальная датированная заметка участника."
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=50797510",
+              "finding": "Обсуждение заметки."
+            }
+          ],
+          "limitations": "Названия конкретных систем, код, число пользователей и измеренная эффективность не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-08T05:54:46+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
+        }
+      ],
       "resolutions": []
     }
   }
