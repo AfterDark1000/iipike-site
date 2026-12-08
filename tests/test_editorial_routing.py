@@ -371,5 +371,71 @@ class RoutingTests(unittest.TestCase):
             self.assertEqual(briefs_claim.consume(root, now=NOW), {})
 
 
+    def test_reject_stale_short_request(self):
+        import json
+        from scripts import briefs_claim
+        from scripts.editorial_routing import short_work_in_progress, claim_short_batch
+        pool, routes = fixture()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pool, item = claim_short(pool, routes=routes, root=root, now=NOW)
+            route_doc = {"schema_version": 1, "approved_date": "2026-11-19",
+                         "source": "test", "source_pool_sha": "test", "note": "test",
+                         "items": list(routes.values())}
+            candidate = {"status": "pending_review", "pool_id": item["id"],
+                         "slug": "short-test", "headline": "Short test",
+                         "body": "Draft", "fact_check": "test", "source_url": item["source_url"]}
+            for path, obj in ((briefs_claim.POOL, pool),
+                              (Path("data/editorial_routing.json"), route_doc),
+                              (Path("data/briefs/candidates.json"), {"schema_version": 1, "items": [candidate]})):
+                dest = root / path
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(json.dumps(obj), encoding="utf-8")
+            req = root / briefs_claim.REQUESTS / "reject-stale-short-001.json"
+            req.parent.mkdir(parents=True)
+            body = {"schema_version": 1, "action": "reject_short",
+                    "worker": "hpii-short-editor", "pool_id": item["id"],
+                    "pool_sequence": item["sequence"], "claimed_at": NOW,
+                    "reason": "stale", "human_authorized": True}
+            self.assertTrue(short_work_in_progress(pool, root=root))
+            for wrong in ({"human_authorized": False}, {"human_authorized": 1},
+                          {"reason": "unknown"}, {"reason": None}):
+                req.write_text(json.dumps({**body, **wrong}))
+                with self.assertRaises(ValueError):
+                    briefs_claim.read_request(req)
+                with self.assertRaises(ValueError):
+                    briefs_claim.return_to_long(pool, route_doc, {"items": []},
+                                                {"items": []}, {**body, **wrong}, now=NOW)
+            for wrong in ({"pool_sequence": 99}, {"claimed_at": "2026-11-20T05:00:00+00:00"}):
+                with self.assertRaises(ValueError):
+                    briefs_claim.return_to_long(pool, route_doc, {"items": []},
+                                                {"items": []}, {**body, **wrong}, now=NOW)
+            with self.assertRaisesRegex(ValueError, "Approved"):
+                briefs_claim.return_to_long(pool, route_doc, {"items": []},
+                                            {"items": [{"pool_id": item["id"]}]}, body, now=NOW)
+            foreign = copy.deepcopy(pool)
+            foreign["items"][0]["note"] = "Other editor"
+            with self.assertRaisesRegex(ValueError, "another worker"):
+                briefs_claim.return_to_long(foreign, route_doc, {"items": []},
+                                            {"items": []}, body, now=NOW)
+            req.write_text(json.dumps(body))
+            receipt = briefs_claim.consume(root, now=NOW)[req.name]
+            self.assertEqual(receipt["status"], "closed_short")
+            self.assertEqual(receipt["reason"], "stale")
+            self.assertEqual(receipt["removed_candidate"], "short-test")
+            saved = json.loads((root / briefs_claim.POOL).read_text())
+            self.assertEqual(saved["items"][0]["status"], "rejected")
+            self.assertEqual(saved["items"][0]["closed_at"], NOW)
+            self.assertIn("reject_short: stale", saved["items"][0]["note"])
+            self.assertEqual(saved["items"][1:], pool["items"][1:])
+            after_routes = json.loads((root / "data/editorial_routing.json").read_text())
+            self.assertEqual(after_routes["items"][0]["lane"], "hold")
+            self.assertEqual(after_routes["items"][0]["decision"], "reject_after_verification")
+            self.assertEqual(after_routes["items"][1:], route_doc["items"][1:])
+            self.assertEqual(json.loads((root / "data/briefs/candidates.json").read_text())["items"], [])
+            self.assertFalse(short_work_in_progress(saved, root=root))
+            self.assertEqual(briefs_claim.consume(root, now=NOW), {})
+
+
 if __name__ == "__main__":
     unittest.main()

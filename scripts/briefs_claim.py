@@ -29,9 +29,13 @@ def read_request(path):
     if (type(obj) is not dict or type(obj.get("schema_version")) is not int or
             obj.get("schema_version") != 1 or obj.get("worker") != "hpii-short-editor"):
         raise ValueError("Invalid short-editor request body")
-    if obj.get("action") in {"return_to_long", "reject_duplicate"}:
+    if obj.get("action") in {"return_to_long", "reject_duplicate", "reject_short"}:
         fields = {"schema_version", "action", "worker", "pool_id",
                   "pool_sequence", "claimed_at"}
+        if obj["action"] == "reject_short":
+            fields |= {"reason", "human_authorized"}
+            if obj.get("human_authorized") is not True or obj.get("reason") != "stale":
+                raise ValueError("Short rejection requires stale reason and human authorization")
         if obj["action"] == "reject_duplicate":
             fields |= {"duplicate_of", "duplicate_sequence", "human_authorized"}
             if (obj.get("human_authorized") is not True or
@@ -74,7 +78,15 @@ def return_to_long(pool, route_doc, candidates, approved, req, *, now=None):
     if len(drafts) > 1 or any(x["status"] != "pending_review" for x in drafts):
         raise ValueError("Conflicting short candidate")
     rejecting = req.get("action") == "reject_duplicate"
-    if rejecting:
+    rejecting_stale = req.get("action") == "reject_short"
+    if rejecting_stale:
+        if req.get("human_authorized") is not True or req.get("reason") != "stale":
+            raise ValueError("Short rejection requires stale reason and human authorization")
+        next_pool, target = site_news_pool.transition(
+            pool, rid, "reject", now=now,
+            note="Устаревшая новость; отклонено по решению главреда (reject_short: stale)")
+        lane, decision = "hold", "reject_after_verification"
+    elif rejecting:
         original = next((x for x in pool["items"] if x["id"] == req["duplicate_of"]), None)
         if (req.get("human_authorized") is not True or original is None or
                 original["id"] == rid or original["sequence"] != req["duplicate_sequence"] or
@@ -99,6 +111,7 @@ def return_to_long(pool, route_doc, candidates, approved, req, *, now=None):
         "pool_id": rid, "pool_sequence": target["sequence"], "lane": lane,
         "decision": decision, "priority": target["priority"], "pool_status": target["status"],
         **({"duplicate_of": req["duplicate_of"], "duplicate_sequence": req["duplicate_sequence"]} if rejecting else {}),
+        **({"reason": req["reason"], "human_authorized": True} if rejecting_stale else {}),
         "removed_candidate": drafts[0]["slug"] if drafts else None
     }
 
@@ -130,7 +143,7 @@ def consume(root=ROOT, *, now=None):
             old = json.loads(receipt_path.read_text(encoding="utf-8"))
             if old.get("request_sha256") != digest:
                 raise ValueError("Immutable short-editor request changed after acknowledgment")
-            if old.get("status") not in {"reserved", "no_short_news", "short_work_in_progress", "rejected", "returned_to_long", "closed_duplicate"}:
+            if old.get("status") not in {"reserved", "no_short_news", "short_work_in_progress", "rejected", "returned_to_long", "closed_duplicate", "closed_short"}:
                 raise ValueError("Invalid existing short-editor receipt")
             continue
         try:
@@ -150,7 +163,9 @@ def consume(root=ROOT, *, now=None):
                 outputs[path.name] = {
                     "schema_version": 1, "request": path.name,
                     "request_sha256": digest,
-                    "status": "closed_duplicate" if count["action"] == "reject_duplicate" else "returned_to_long",
+                    "status": {"reject_duplicate": "closed_duplicate",
+                               "reject_short": "closed_short",
+                               "return_to_long": "returned_to_long"}[count["action"]],
                     **details
                 }
                 continue
