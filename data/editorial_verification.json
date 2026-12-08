@@ -6682,8 +6682,11 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинал Reddit и подтверждение диагностики автомобиля автором.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass06.json",
+        "claimed_at": "2026-12-08T06:47:41+00:00"
+      },
       "history": [],
       "resolutions": []
     },

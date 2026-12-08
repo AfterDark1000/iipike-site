@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "request": "20261208-verifier-next-pass06.json",
+  "request_sha256": "f21edc8d5233c5ecc8df1852cc622e6e594f14e6f9c4e1027b03bf3b7f7eb1a2",
+  "status": "applied",
+  "applied": [
+    1024
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-e8d37cc47b6c4e44",
+      "sequence": 1024,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинал Reddit и подтверждение диагностики автомобиля автором.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass06.json",
+        "claimed_at": "2026-12-08T06:47:41+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
