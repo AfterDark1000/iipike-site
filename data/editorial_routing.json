@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-08",
-  "source": "data/editorial_triage/requests/20261208-verifier-approved-39.json",
+  "source": "data/editorial_triage/requests/20261208-verified-ai_virtual_worlds_20261208.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -3940,8 +3940,8 @@
     {
       "sequence": 757,
       "pool_id": "n-1e42ee986beb0abb",
-      "lane": "hold",
-      "decision": "defer",
+      "lane": "long",
+      "decision": "linked_primary",
       "group": "ai_formal_math_20261204",
       "group_primary": 757
     },
@@ -5732,16 +5732,20 @@
       "lane": "long"
     },
     {
-      "pool_id": "n-698387c876a4a3f3",
       "sequence": 1032,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-698387c876a4a3f3",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
-      "pool_id": "n-edc34a339ee12690",
       "sequence": 1033,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-edc34a339ee12690",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_indie_cinema_2_20261203",
+      "group_primary": 818
     },
     {
       "sequence": 1034,
@@ -5792,10 +5796,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-993244b4882702ec",
       "sequence": 1042,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-993244b4882702ec",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_robots_20261208",
+      "group_primary": 1046
     },
     {
       "sequence": 1043,
@@ -5804,10 +5810,12 @@
       "lane": "short"
     },
     {
-      "pool_id": "n-3497e6dee9449e3a",
       "sequence": 1044,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-3497e6dee9449e3a",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_robots_20261208",
+      "group_primary": 1046
     },
     {
       "sequence": 1045,
@@ -5816,10 +5824,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-f06aa3bae82d333e",
       "sequence": 1046,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-f06aa3bae82d333e",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_robots_20261208",
+      "group_primary": 1046
     },
     {
       "sequence": 1047,
@@ -5848,10 +5858,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-b904ed37b52dc32c",
       "sequence": 1051,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-b904ed37b52dc32c",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_robots_20261208",
+      "group_primary": 1046
     },
     {
       "sequence": 1052,
@@ -5878,10 +5890,12 @@
       "lane": "long"
     },
     {
-      "pool_id": "n-23a23dc42140f6b1",
       "sequence": 1056,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-23a23dc42140f6b1",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_formal_math_20261204",
+      "group_primary": 757
     },
     {
       "sequence": 1057,
@@ -6012,10 +6026,12 @@
       "lane": "long"
     },
     {
-      "pool_id": "n-b2bccf2ba5e82cc2",
       "sequence": 1077,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-b2bccf2ba5e82cc2",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_hardware_limits_20261208",
+      "group_primary": 1077
     },
     {
       "sequence": 1078,
@@ -6174,10 +6190,12 @@
       "lane": "short"
     },
     {
-      "pool_id": "n-1b7e48529f6bdcca",
       "sequence": 1103,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-1b7e48529f6bdcca",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_hardware_limits_20261208",
+      "group_primary": 1077
     },
     {
       "sequence": 1104,
@@ -6186,10 +6204,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-caa4fe516e0b2ac1",
       "sequence": 1105,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-caa4fe516e0b2ac1",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
       "pool_id": "n-f922d84ea97852ee",
@@ -6198,40 +6218,52 @@
       "lane": "long"
     },
     {
-      "pool_id": "n-901c4d99153030e5",
       "sequence": 1107,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-901c4d99153030e5",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
-      "pool_id": "n-289f3cc1d333f197",
       "sequence": 1108,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-289f3cc1d333f197",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_hardware_limits_20261208",
+      "group_primary": 1077
     },
     {
-      "pool_id": "n-19b7744338a72b54",
       "sequence": 1109,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-19b7744338a72b54",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
-      "pool_id": "n-98686804fc53b119",
       "sequence": 1110,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-98686804fc53b119",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
-      "pool_id": "n-9dd5b16707615112",
       "sequence": 1111,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-9dd5b16707615112",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_virtual_worlds_20261208",
+      "group_primary": 1105
     },
     {
-      "pool_id": "n-5dc58970dfba4d7b",
       "sequence": 1112,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-5dc58970dfba4d7b",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_formal_math_20261204",
+      "group_primary": 757
     },
     {
       "pool_id": "n-a73750df2e1df70b",
@@ -6252,10 +6284,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-7cde6255884543ff",
       "sequence": 1116,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-7cde6255884543ff",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_indie_cinema_2_20261203",
+      "group_primary": 818
     },
     {
       "sequence": 1117,
