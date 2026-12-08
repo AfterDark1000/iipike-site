@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T15:08:36.559440Z",
+  "updated_at": "2026-12-08T00:00:28.867953Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
-      "last_success_at": "2026-12-07T15:08:36.559440Z",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
+      "last_success_at": "2026-12-08T00:00:28.867953Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
-      "last_success_at": "2026-12-07T15:08:36.559440Z",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
+      "last_success_at": "2026-12-08T00:00:28.867953Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,7 +31,7 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
       "last_success_at": "2026-12-07T10:29:49.828042Z",
       "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
-      "last_success_at": "2026-12-07T15:08:36.559440Z",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
+      "last_success_at": "2026-12-08T00:00:28.867953Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -52,11 +52,11 @@
       "name": "TechInsider",
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
-      "last_success_at": "2026-12-07T10:29:49.828042Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
+      "last_success_at": "2026-12-08T00:00:28.867953Z",
+      "error": null,
+      "fresh_matches": 1
     },
     {
       "id": "iguides",
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-07T15:08:36.559440Z",
-      "last_success_at": "2026-12-07T15:08:36.559440Z",
+      "checked_at": "2026-12-08T00:00:28.867953Z",
+      "last_success_at": "2026-12-08T00:00:28.867953Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 3
     }
   ],
   "generator": {
@@ -76,11 +76,83 @@
     "message": "Обработано статей: 2"
   },
   "usage": {
-    "date": "2026-12-07",
-    "attempted": 7
+    "date": "2026-12-08",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "dad53c12b04eb38e78e27eb3",
+      "title": "Chronos-3: Amazon научила ИИ прогнозировать спрос и нагрузку с учётом событий из текстовых сообщений",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/08/chronos-3-amazon-naucila-ii-prognozirovat-spros-i-nagruzku-s-ucetom-sobytii-iz-tekstovyx-soobshhenii.html",
+      "published_at": "2026-12-07T21:50:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T00:00:28.867953Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "7002f4010bd554ecd3de5dc0",
+      "title": "Nvidia и Cerebras объединились, чтобы ИИ-агенты быстрее выполняли многошаговые задачи",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/07/nvidia-i-cerebras-obieedinilis-ctoby-ii-agenty-bystree-vypolniali-mnogosagovye-zadaci.html",
+      "published_at": "2026-12-07T17:11:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T00:00:28.867953Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "f470c7b86c1c6e1d53b13183",
+      "title": "Народный конкурент всяким Ray-Ban. Xiaomi показала AI Glasses Pro с разными формами оправы и ИИ",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/narodnyy_konkurent_vsyakim_ray_ban_xiaomi_pokazala_ai_glasses_pro_s_raznymi_formami_opravy_i_ii/",
+      "published_at": "2026-12-07T16:30:00Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T00:00:28.867953Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "747dd2442f8f186b0a116547",
+      "title": "Российский ИИ-суперапп GPTunneL анонсировал ИИ-агента Grom Agent на AI Awards 2026",
+      "source_id": "techinsider",
+      "source_name": "TechInsider",
+      "source_url": "https://www.techinsider.ru/editorial/news-1751237-rossiiskii-ii-superapp-gptunnel-anonsiroval-ii-agenta-grom-agent-na-ai-awards-2026/",
+      "published_at": "2026-12-07T15:20:00Z",
+      "channel_url": "https://dzen.ru/techinsider",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-08T00:00:28.867953Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что агент заменил кучу SaaS-сервисов, но для его создания тоже наверняка понадобилась целая команда разработчиков. Интересно, во сколько в итоге обошлась поддержка такой самописной платформы.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-08T00:00:28.867953Z",
+      "reason": "Зацепился за создание платформы силами ИИ-агента и затронул тему реальных затрат на её поддержку.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-08T00:00:28.867953Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "d10f47f13db0542832eae2f7",
       "title": "Сотрудница стартапа заменила ИИ-агентами всю маркетинговую команду",
@@ -222,9 +294,9 @@
       "comments": null,
       "status": "read_error",
       "comment": "",
-      "attempts": 1,
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-07T15:08:36.559440Z",
+      "last_attempt_at": "2026-12-08T00:00:28.867953Z",
       "reason": "Не удалось прочитать статью целиком (URLError)"
     },
     {
@@ -239,12 +311,14 @@
       "first_seen_at": "2026-12-07T10:29:49.828042Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-07T10:29:49.828042Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Пятнадцать процентов урока на возню с техникой — это прямо щедро для школы. Если планшеты решат эту проблему, учителям станет намного проще работать.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-08T00:00:28.867953Z",
+      "reason": "Выделил цифру потерь учебного времени и усомнился в реальной пользе внедрения железа.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-08T00:00:28.867953Z"
     },
     {
       "id": "ec7e073ae04eeb1f83bb79da",
@@ -2033,69 +2107,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "edbb96902f6dfc903518a59e",
-      "title": "Lada Azimut поступает в продажу: три комплектации, два двигателя и голосовой помощник с ИИ",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/gadgets/lada_azimut_postupaet_v_prodazhu_tri_komplektatsii_dva_dvigatelya_i_golosovoy_pomoshchnik_s_ii/",
-      "published_at": "2026-11-30T21:00:00Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-30T21:22:35.120389Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "За автономный голосовой помощник отдельный плюс, потому что остаться без печки в глухой дороге из-за пропавшей связи — так себе удовольствие.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T21:22:35.120389Z",
-      "reason": "Задета деталь про работу голосового помощника без интернета, оценено практическое удобство в дороге.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-30T21:22:35.120389Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "c15f40d2ca6c5428314dadfd",
-      "title": "ИИ Claude взломал одну из самых сложных систем шифрования в мире — защиту от квантовых компьютеров",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/30/ii-claude-vzlomal-odnu-iz-samyx-sloznyx-sistem-sifrovaniia-v-mire-zashhitu-ot-kvantovyx-kompiuterov.html",
-      "published_at": "2026-11-30T20:25:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-30T21:22:35.120389Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Удобно взламывать защиту с помощью технологии, которой еще нет на массовом рынке. Главное вовремя предупредить, пока никто не проверил.",
-      "attempts": 1,
-      "last_attempt_at": "2026-11-30T21:22:35.120389Z",
-      "reason": "Выделено условие про будущий квантовый компьютер, добавлена ирония насчет опережающих заявлений.",
-      "fact_review": "passed",
-      "generated_at": "2026-11-30T21:22:35.120389Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "2101e119d753509615140fe3",
-      "title": "Nvidia ограничит удалённый доступ к своим ускорителям для ИИ по всему миру",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/11/30/nvidia-ogranicit-udalennyi-dostup-k-svoim-uskoriteliam-dlia-ii-po-vsemu-miru.html",
-      "published_at": "2026-11-30T19:33:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-11-30T21:22:35.120389Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Инструмент для проверки локализации графических процессоров звучит серьезно, но интересно, как они планируют физически проверять всех подряд партнеров по всему миру.",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-01T06:48:09.282794Z",
-      "reason": "Зацепился за физические проверки и новые правила экспортного контроля оборудования Nvidia.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-01T06:48:09.282794Z"
     }
   ]
 }
