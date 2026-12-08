@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Сверка с текущим публичным реестром после параллельных пополнений. Доказательства сохранены.",
+  "registry_commit": "5023c5a94fa080728058a8ac5620e2d839f4d955",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "allen-institute-for-ai",
+        "name": "Allen Institute for AI",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://arxiv.org/abs/2611.39922"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "merged_family",
+          "registry_key": "ai2"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "uber",
+        "name": "Uber",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "uber-motional-driverless-robotaxi-20261202",
+            "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "decision": "registered",
+          "registry_key": "uber"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "motional",
+        "name": "Motional",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "uber-motional-driverless-robotaxi-20261202",
+            "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "decision": "registered",
+          "registry_key": "motional"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "hyundai-motor-group",
+        "name": "Hyundai Motor Group",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "uber-motional-driverless-robotaxi-20261202",
+            "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "decision": "registered",
+          "registry_key": "hyundai-motor-group"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "oridtp",
+        "name": "ORIDTP",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "company": "tencent",
+        "evidence": [
+          {
+            "article_id": "ai-drug-design-oridtp-20261125",
+            "source_url": "https://www.nature.com/articles/s41586-026-11338-1"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-drug-design-oridtp-20261125",
+          "decision": "registered",
+          "registry_key": "oridtp"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "apple-watch",
+        "name": "Apple Watch",
+        "company": "apple",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "claude-apple-watch-20261201",
+            "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "claude-apple-watch-20261201",
+          "decision": "registered",
+          "registry_key": "apple-watch"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "tinder",
+        "name": "Tinder",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "company": "match-group",
+        "evidence": [
+          {
+            "article_id": "claude-secret-dating-recordings-hinge-20261129",
+            "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "claude-secret-dating-recordings-hinge-20261129",
+          "decision": "registered",
+          "registry_key": "tinder"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "hermes-agent",
+        "name": "Hermes Agent",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "nous-research",
+        "evidence": [
+          {
+            "article_id": "telegram-dictator-mac-ai-agent-20261202",
+            "source_url": "https://macos.telegram.org/dictator/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "decision": "merged_family",
+          "registry_key": "hermes"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nvidia-gtx-1660-super",
+        "name": "GeForce GTX 1660 Super",
+        "company": "nvidia",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "evidence": [
+          {
+            "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+            "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+          "decision": "registered",
+          "registry_key": "nvidia-gtx-1660-super"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nvidia-dgx-spark",
+        "name": "NVIDIA DGX Spark",
+        "company": "nvidia",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "evidence": [
+          {
+            "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+            "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+          "decision": "registered",
+          "registry_key": "nvidia-dgx-spark"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "glm",
+        "name": "GLM",
+        "company": "z-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+            "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "decision": "registered",
+          "registry_key": "glm"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "google-colab",
+        "name": "Google Colab",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+            "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "decision": "registered",
+          "registry_key": "google-colab"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sov-omni",
+        "name": "SOV-Omni",
+        "company": "salesforce",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "sov-omni"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "paddleocr",
+        "name": "PaddleOCR",
+        "company": "baidu",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://github.com/PaddlePaddle/PaddleOCR"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "paddleocr"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "vernier",
+        "name": "Vernier",
+        "company": "allen-institute-for-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://arxiv.org/abs/2611.39922"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "vernier"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "chronos",
+        "name": "Chronos",
+        "company": "amazon",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://github.com/amazon-science/chronos-forecasting"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "chronos"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ioniq-5",
+        "name": "IONIQ 5",
+        "company": "hyundai-motor-group",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "uber-motional-driverless-robotaxi-20261202",
+            "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uber-motional-driverless-robotaxi-20261202",
+          "decision": "registered",
+          "registry_key": "ioniq-5"
+        }
+      ]
+    }
+  ]
+}
