@@ -124,6 +124,52 @@ class BriefFeedTests(unittest.TestCase):
                              "https://iipike.ru/briefs/"+c["slug"]+"/")
         finally:temp.cleanup()
 
+    def test_inline_site_links_in_detail_wire_rss_and_approval(self):
+        temp,root=self.fixture()
+        try:
+            c=copy.deepcopy(self.candidates()[0])
+            target="test-published-crosslink"
+            url=b.BASE+"/articles/"+target+"/"
+            label="предыдущий материал ХПИИ"
+            text="Ранее мы писали о проверке моделей. " * 6
+            c["body"]=text+"Подробнее в ["+label+"]("+url+")."
+            candidates=json.loads((root/b.CANDIDATES).read_text())
+            candidates["items"]=[c]
+            (root/b.CANDIDATES).write_text(json.dumps(candidates,ensure_ascii=False))
+            row=self.publish_row(c)
+            (root/b.APPROVED).write_text(json.dumps({"schema_version":1,"items":[row]},ensure_ascii=False))
+            (root/"news.json").write_text(json.dumps([{"id":target,"url":"articles/"+target+"/"}]))
+            self.assertEqual(b.validated(root),[row])
+            anchor='<a class="brief-inline-link" href="'+url+'">'+label+'</a>'
+            self.assertIn(anchor,b.card(row))
+            page=b.render_page(row)
+            self.assertIn(anchor,page)
+            self.assertNotIn("["+label+"]",page)
+            description=ET.fromstring(b.feed([row])).findtext("./channel/item/description")
+            self.assertIn(anchor,description)
+            self.assertNotEqual(b.approval_sha256(row),b.approval_sha256(dict(row,body=row["body"].replace(target,"other"))))
+            (root/"news.json").write_text("[]")
+            with self.assertRaisesRegex(ValueError,"published canonical"):
+                b.validated(root)
+        finally:temp.cleanup()
+
+    def test_inline_links_escape_html_and_reject_unsafe_destinations(self):
+        url=b.BASE+"/articles/published-story/"
+        visible,html=b.brief_body('Обычный <script> & [<b> & текст]('+url+')')
+        self.assertEqual(visible,'Обычный <script> & <b> & текст')
+        self.assertIn("&lt;script&gt; &amp;",html)
+        self.assertIn("&lt;b&gt; &amp; текст</a>",html)
+        self.assertNotIn("<script>",html)
+        for bad in ("javascript:alert", "http://iipike.ru/articles/test/",
+                    "https://evil.example/articles/test/",
+                    "https://iipike.ru.evil.example/articles/test/",
+                    "https://iipike.ru/articles/test/?utm_source=chatgpt.com",
+                    "https://iipike.ru/articles/../test/"):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError,"published canonical"):
+                b.brief_body("Текст [ссылка]("+bad+")")
+        plain="Обычный **текст** & <символ>"
+        self.assertEqual(b.brief_body(plain),(plain,b.escape(plain)))
+
     def test_unapproved_wrong_text_duplicate_and_bad_url_fail_closed(self):
         temp,root=self.fixture()
         try:
