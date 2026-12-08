@@ -11950,12 +11950,12 @@
       "summary": "2 декабря. RSI Bench от Scale AI: 45 исследовательских задач; заявленный результат GPT-6.2 Astra — 29,7% разрыва до теоретического максимума.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T08:57:11+00:00",
+      "article_id": "discovery-loop-rsi-bench-20261202",
+      "note": "Объединено с №877, article_id=discovery-loop-rsi-bench-20261202"
     },
     {
       "id": "n-aa2f945543ccfef4",
@@ -13135,12 +13135,12 @@
       "summary": "2 декабря. Discovery Loop под руководством Джеффа Дина сообщает о более чем 5000 автоматизированных циклах улучшения моделей и инфраструктуры; проверить заявления.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-03T17:29:23+00:00",
       "review_started_at": "2026-12-08T08:40:28.049158+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T08:57:11+00:00",
+      "article_id": "discovery-loop-rsi-bench-20261202",
+      "note": "08.12.2026, редактор 62. Утверждено главредом. Включена №798 из группы ai_self_improvement_investment_benchmark_20261203. Источники: https://www.discoveryloop.com/blog/our-seed-round/ ; https://labs.scale.com/blog/rsi-bench ; https://labs.scale.com/leaderboard/rsi-bench . Перелинковка по архиву: 6afa95e5f8ad2a1742c378f8 и 6b046c0ae9dfbb3c778aa612; два дополнительных абзаца согласованы. Предыдущий checkpoint не отправлялся."
     },
     {
       "id": "n-a37a3f380fd25105",
@@ -15960,7 +15960,7 @@
       "review_started_at": "2026-12-08T08:54:56.771958+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "08.12.2026, редактор 63. Первичный авторский отчёт 05.12 https://habr.com/ru/articles/1116306/ и код https://github.com/SkalaSkalolaz/gguf-skill-bench проверены. GTX 1080 Ti 11GB, 12 моделей GGUF, 43 задания, ctx32768, reasoning off. Общий рейтинг Qwen4 91%, GigaChat4 90%; 5 ролей: coder Qwen4, author GigaChat4 93.9% 17.9 t/s, auto Distill.APEX, deep Swift, root Qwen3-Coder. Общий провал struct_metrics (сумма байт). Таблица противоречит описанию по ru Qwen4; не использовать этот показатель; скорость Qwen4 не измерена. Перелинковка GTX1660 Super https://dzen.ru/a/axSJlyaAsBK9cCo_ подтверждена каталогом (6b1489972680b012bd702a3f). Черновик на утверждении."
     },
     {
       "id": "n-d924a78dd5a58652",

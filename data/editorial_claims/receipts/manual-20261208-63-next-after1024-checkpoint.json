@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-next-after1024-checkpoint.json",
+  "request_sha256": "e36d1a0cc26ef64e3ba5f63ebe9b7d9ca1fa5bbd7919c9c537e55a600d4a9a86",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-b493ac62495464b4",
+  "pool_sequence": 1065,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T08:54:56.771958+00:00",
+  "note": "08.12.2026, редактор 63. Первичный авторский отчёт 05.12 https://habr.com/ru/articles/1116306/ и код https://github.com/SkalaSkalolaz/gguf-skill-bench проверены. GTX 1080 Ti 11GB, 12 моделей GGUF, 43 задания, ctx32768, reasoning off. Общий рейтинг Qwen4 91%, GigaChat4 90%; 5 ролей: coder Qwen4, author GigaChat4 93.9% 17.9 t/s, auto Distill.APEX, deep Swift, root Qwen3-Coder. Общий провал struct_metrics (сумма байт). Таблица противоречит описанию по ru Qwen4; не использовать этот показатель; скорость Qwen4 не измерена. Перелинковка GTX1660 Super https://dzen.ru/a/axSJlyaAsBK9cCo_ подтверждена каталогом (6b1489972680b012bd702a3f). Черновик на утверждении."
+}

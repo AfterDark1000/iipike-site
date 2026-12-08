@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-hot62-877-approve.json",
+  "request_sha256": "587d9cff0388f000ac1f5faab70da4e63dacffe50d22a4a06ded444085a3ed79",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-43ea29e1b28fcffc",
+  "pool_sequence": 877,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-08T08:40:28.049158+00:00",
+  "note": "08.12.2026, редактор 62. Утверждено главредом. Включена №798 из группы ai_self_improvement_investment_benchmark_20261203. Источники: https://www.discoveryloop.com/blog/our-seed-round/ ; https://labs.scale.com/blog/rsi-bench ; https://labs.scale.com/leaderboard/rsi-bench . Перелинковка по архиву: 6afa95e5f8ad2a1742c378f8 и 6b046c0ae9dfbb3c778aa612; два дополнительных абзаца согласованы. Предыдущий checkpoint не отправлялся.",
+  "merged_members": [
+    {
+      "pool_id": "n-dcbc8d376d9aee1c",
+      "pool_sequence": 798,
+      "article_id": "discovery-loop-rsi-bench-20261202"
+    }
+  ]
+}
