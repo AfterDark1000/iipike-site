@@ -3,18 +3,6 @@
   "note": "Внутренняя очередь кандидатов редакции ХПИИ (не публичный реестр). Запись здесь не создаёт страницы, не разрешает ключи в companies/products и не запускает публикацию. Продвижение в data/entity_registry.json — отдельная проверенная операция.",
   "companies": [
     {
-      "key": "entergy",
-      "name": "Entergy",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "meta-ai-data-centers-net-zero-20261119",
-          "source_url": "https://about.fb.com/news/2026/07/teachers-local-businesses-win-as-meta-expands-louisiana-data-center/"
-        }
-      ]
-    },
-    {
       "key": "sber",
       "name": "Сбер",
       "status": "candidate",
@@ -27,35 +15,11 @@
       ]
     },
     {
-      "key": "stanford-university",
-      "name": "Stanford University",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "stanford-tracer-icu-delirium-20261120",
-          "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
-        },
-        {
-          "article_id": "ai-scientist-society-agent-swarms-20261121",
-          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
-        }
-      ]
-    },
-    {
       "key": "mit",
       "name": "Massachusetts Institute of Technology",
       "status": "candidate",
       "first_seen": "2026-12-01",
       "evidence": [
-        {
-          "article_id": "ai-scientist-society-agent-swarms-20261121",
-          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
-        },
-        {
-          "article_id": "medical-ai-test-reliability-20261127",
-          "source_url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
-        },
         {
           "article_id": "openai-claude-poincare-four-sphere-20261208",
           "source_url": "https://math.mit.edu/~drew/exotic4sphere/"
@@ -71,18 +35,6 @@
         {
           "article_id": "russia-sovereign-ai-models-20261127",
           "source_url": "https://www.interfax.ru/russia/1131877"
-        }
-      ]
-    },
-    {
-      "key": "cirg",
-      "name": "Cryptography Incident Review Group (CIRG)",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "claude-post-quantum-cryptography-20261130",
-          "source_url": "https://cirg.org/statements/1/"
         }
       ]
     },
@@ -107,30 +59,6 @@
         {
           "article_id": "medical-ai-test-reliability-20261127",
           "source_url": "https://www.nature.com/articles/s41746-026-03455-y"
-        }
-      ]
-    },
-    {
-      "key": "dana-farber-cancer-institute",
-      "name": "Dana-Farber Cancer Institute",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "medical-ai-test-reliability-20261127",
-          "source_url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
-        }
-      ]
-    },
-    {
-      "key": "blender-foundation",
-      "name": "Blender Foundation",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "ai-indie-visual-cinema-20261127",
-          "source_url": "https://imabazu.com/p/2126356079672193493/"
         }
       ]
     },
@@ -171,42 +99,6 @@
       ]
     },
     {
-      "key": "metr",
-      "name": "METR",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "anthropic-metr-report-uk-parliament-20261127",
-          "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
-        }
-      ]
-    },
-    {
-      "key": "budker-institute-nuclear-physics",
-      "name": "Институт ядерной физики им. Г. И. Будкера СО РАН",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "gigachat-skif-accelerator-ai-scientist-20261201",
-          "source_url": "https://srf-skif.ru/index.php/%D0%A3%D1%87%D0%B5%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BB%D0%B8_%D0%B8_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BB%D0%B8_%D0%98%D0%98-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%D0%BE%D0%BC_%D0%A1%D0%9A%D0%98%D0%A4"
-        }
-      ]
-    },
-    {
-      "key": "skif",
-      "name": "ЦКП «СКИФ»",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "gigachat-skif-accelerator-ai-scientist-20261201",
-          "source_url": "https://srf-skif.ru/index.php/%D0%A3%D1%87%D0%B5%D0%BD%D1%8B%D0%B5_%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%BB%D0%B8_%D0%B8_%D0%B8%D1%81%D0%BF%D1%8B%D1%82%D0%B0%D0%BB%D0%B8_%D0%98%D0%98-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%B0_%D0%B4%D0%BB%D1%8F_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D1%83%D1%81%D0%BA%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%D0%BE%D0%BC_%D0%A1%D0%9A%D0%98%D0%A4"
-        }
-      ]
-    },
-    {
       "key": "speech-technology-center",
       "name": "Группа компаний ЦРТ",
       "status": "candidate",
@@ -231,78 +123,6 @@
       ]
     },
     {
-      "key": "stellantis",
-      "name": "Stellantis",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "evidence": [
-        {
-          "article_id": "mistral-crashtral-car-crash-prediction-20261203",
-          "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
-        }
-      ]
-    },
-    {
-      "key": "booz-allen",
-      "name": "Booz Allen",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "evidence": [
-        {
-          "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
-          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-        }
-      ]
-    },
-    {
-      "key": "uc-berkeley",
-      "name": "University of California, Berkeley",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "frontiercs-2-ai-research-code-20261202",
-          "source_url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
-        }
-      ]
-    },
-    {
-      "key": "openeurollm",
-      "name": "OpenEuroLLM",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://openeurollm.eu/blog/prelude-announcement"
-        }
-      ]
-    },
-    {
-      "key": "openbmb",
-      "name": "OpenBMB",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://github.com/openbmb/MiniCPM"
-        }
-      ]
-    },
-    {
-      "key": "migu-music",
-      "name": "Migu Music",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://www.ithome.com/1/037/515.htm"
-        }
-      ]
-    },
-    {
       "key": "allen-institute-for-ai",
       "name": "Allen Institute for AI",
       "status": "candidate",
@@ -311,18 +131,6 @@
         {
           "article_id": "ai-models-of-day-20261204-06",
           "source_url": "https://arxiv.org/abs/2611.39922"
-        }
-      ]
-    },
-    {
-      "key": "kimm",
-      "name": "Korea Institute of Machinery and Materials (KIMM)",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "kimm-robot-blood-draw-20261202",
-          "source_url": "https://www.nst.re.kr/eng/selectBbsNttView.do?bbsNo=54&key=318&nttNo=52934"
         }
       ]
     },
@@ -363,30 +171,6 @@
       ]
     },
     {
-      "key": "university-of-pennsylvania",
-      "name": "University of Pennsylvania",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-        }
-      ]
-    },
-    {
-      "key": "ai-security-institute",
-      "name": "AI Security Institute (AISI)",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "openai-astra-aisi-zero-energy-20261201",
-          "source_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
-        }
-      ]
-    },
-    {
       "key": "ustwo-studios",
       "name": "ustwo studios",
       "status": "candidate",
@@ -407,18 +191,6 @@
         {
           "article_id": "google-pillowfort-game-creation-20261203",
           "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-        }
-      ]
-    },
-    {
-      "key": "io-products",
-      "name": "io Products",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "apple-openai-481-trade-secrets-20261201",
-          "source_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple_Inc_v_Liu_et_al__candce-26-07078__0218.1.pdf"
         }
       ]
     },
@@ -455,18 +227,6 @@
         {
           "article_id": "eu-ai-nudification-ban-enforcement-20261202",
           "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
-        }
-      ]
-    },
-    {
-      "key": "smirks-and-pangs-acquisition",
-      "name": "Smirks and Pangs Acquisition",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "character-ai-auction-buyer-privacy-20261202",
-          "source_url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
         }
       ]
     },
@@ -900,19 +660,6 @@
       ]
     },
     {
-      "key": "tracer",
-      "name": "TRACER",
-      "company": "stanford-university",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "stanford-tracer-icu-delirium-20261120",
-          "source_url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium"
-        }
-      ]
-    },
-    {
       "key": "oridtp",
       "name": "ORIDTP",
       "status": "candidate",
@@ -935,19 +682,6 @@
         {
           "article_id": "ai-drug-design-oridtp-20261125",
           "source_url": "https://openai.com/index/introducing-medchembench/"
-        }
-      ]
-    },
-    {
-      "key": "blender",
-      "name": "Blender",
-      "company": "blender-foundation",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "ai-indie-visual-cinema-20261127",
-          "source_url": "https://imabazu.com/p/2126356079672193493/"
         }
       ]
     },
@@ -1156,45 +890,6 @@
         {
           "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
           "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
-        }
-      ]
-    },
-    {
-      "key": "prelude",
-      "name": "Prelude",
-      "company": "openeurollm",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://openeurollm.eu/blog/prelude-announcement"
-        }
-      ]
-    },
-    {
-      "key": "minicpm",
-      "name": "MiniCPM",
-      "company": "openbmb",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://github.com/openbmb/MiniCPM"
-        }
-      ]
-    },
-    {
-      "key": "mgc-music",
-      "name": "MGC Music",
-      "company": "migu-music",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://www.ithome.com/1/037/515.htm"
         }
       ]
     },
