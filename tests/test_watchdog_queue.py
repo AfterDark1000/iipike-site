@@ -58,7 +58,7 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(result['newest_id'], 'published-one')
 
 
-    def test_backlog_only_its_actual_hourly_slots_can_be_overdue(self):
+    def test_backlog_only_its_actual_two_hour_slots_can_be_overdue(self):
         local = dt.timezone(dt.timedelta(hours=5))
         last = dt.datetime(2026, 11, 11, 8, 15, tzinfo=local)
         ready = dt.datetime(2026, 11, 9, 15, 0, tzinfo=local)
@@ -74,7 +74,7 @@ class SnapshotTests(unittest.TestCase):
             {'id': 'meta-muse-ember-agents-pricing-20261109',
              'ready_at': ready + dt.timedelta(minutes=4), 'not_before': None},
         ]
-        now = dt.datetime(2026, 11, 11, 11, 5, tzinfo=local)
+        now = dt.datetime(2026, 11, 11, 12, 5, tzinfo=local)
         overdue = w.overdue_publications(pending, last, now)
         self.assertEqual(overdue, [{
             'id': 'dimension9-claude-live-horror-game-20261106',
@@ -99,10 +99,10 @@ class SnapshotTests(unittest.TestCase):
         ]
         before = dt.datetime(2026, 11, 11, 10, 30, tzinfo=local)
         self.assertEqual(w.overdue_publications(pending, last, before), [])
-        after = dt.datetime(2026, 11, 11, 12, 13, tzinfo=local)
+        after = dt.datetime(2026, 11, 11, 14, 13, tzinfo=local)
         overdue = w.overdue_publications(pending, last, after)
         self.assertEqual(overdue, [
-            {'id': 'first', 'minutes': 171},
+            {'id': 'first', 'minutes': 231},
             {'id': 'second', 'minutes': 111},
         ])
         self.assertNotIn('future', [row['id'] for row in overdue])
@@ -155,7 +155,7 @@ class SnapshotTests(unittest.TestCase):
         last.return_value = dt.datetime(2026, 11, 6, 5, tzinfo=UTC)
         ready.return_value = [{'id': 'overdue-one', 'ready_at': dt.datetime(2026, 11, 6, 6, tzinfo=UTC), 'not_before': None}]
         result = w.snapshot(NOW)
-        self.assertEqual(result['overdue'], [{'id':'overdue-one', 'minutes':233}])
+        self.assertEqual(result['overdue'], [{'id':'overdue-one', 'minutes':173}])
 
 class NewsPoolMonitorTests(unittest.TestCase):
     @staticmethod
