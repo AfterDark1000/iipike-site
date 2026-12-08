@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Архив подтверждённых связей после слияния PR #691. Исходные доказательства сохранены, новые неподтверждённые связи остаются в очереди.",
+  "registry_commit": "53dc4fd22bd8eeea8cfe8a799e4fcef89a487993",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "university-of-richmond",
+        "name": "University of Richmond",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "richmond-datareel-ai-film-analysis-20261120",
+            "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "richmond-datareel-ai-film-analysis-20261120",
+          "decision": "registered",
+          "registry_key": "university-of-richmond"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ovhcloud",
+        "name": "OVHcloud",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-low-compute-retro-hardware-20261121",
+            "source_url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "decision": "registered",
+          "registry_key": "ovhcloud"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "kittenml",
+        "name": "KittenML",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-low-compute-retro-hardware-20261121",
+            "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "decision": "registered",
+          "registry_key": "kittenml"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "belfort-labs",
+        "name": "Belfort Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+            "source_url": "https://belfortlabs.com/blog/bel-0"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "decision": "registered",
+          "registry_key": "belfort-labs"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "deepshard",
+        "name": "Deepshard",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "deepshard-truffle-home-ai-computer-20261130",
+            "source_url": "https://truffle.net/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "deepshard-truffle-home-ai-computer-20261130",
+          "decision": "registered",
+          "registry_key": "deepshard"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "subquadratic",
+        "name": "Subquadratic",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://subq.ai/introducing-subq-savant"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "subquadratic"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "stepfun",
+        "name": "StepFun",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://www.stepfun.com/step-5/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "stepfun"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "telegram",
+        "name": "Telegram",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "evidence": [
+          {
+            "article_id": "telegram-dictator-mac-ai-agent-20261202",
+            "source_url": "https://macos.telegram.org/dictator/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "decision": "registered",
+          "registry_key": "telegram"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "recursive",
+        "name": "Recursive",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "recursive"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "soket-ai",
+        "name": "Soket AI",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://soket.ai/news/eka-1-launch-and-seed-round"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "soket-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sb-intuitions",
+        "name": "SB Intuitions",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "sb-intuitions"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "light-origins",
+        "name": "Light Origins",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/LightOriginsHQ/LightNav-0.5"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "light-origins"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "datareel",
+        "name": "DataReel",
+        "company": "university-of-richmond",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "richmond-datareel-ai-film-analysis-20261120",
+            "source_url": "https://news.richmond.edu/releases/article/-/28955/university-of-richmond-distant-viewing-lab-releases-datareel-a-new-ai-tool-for-film-research.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "richmond-datareel-ai-film-analysis-20261120",
+          "decision": "registered",
+          "registry_key": "datareel"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "olala-mini-7a1b",
+        "name": "Olala mini 7A1B",
+        "company": "ovhcloud",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-low-compute-retro-hardware-20261121",
+            "source_url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B-GGUF"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "decision": "registered",
+          "registry_key": "olala-mini-7a1b"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "kitten-tts-2-pico",
+        "name": "Kitten TTS 2 Pico",
+        "company": "kittenml",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-low-compute-retro-hardware-20261121",
+            "source_url": "https://huggingface.co/KittenML/kitten-tts-2-pico"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-low-compute-retro-hardware-20261121",
+          "decision": "registered",
+          "registry_key": "kitten-tts-2-pico"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "bel-0",
+        "name": "Bel-0",
+        "company": "belfort-labs",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+            "source_url": "https://belfortlabs.com/blog/bel-0"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "belfort-bel-0-encrypted-ai-inference-20261130",
+          "decision": "registered",
+          "registry_key": "bel-0"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "truffle-1",
+        "name": "Truffle¹",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "company": "deepshard",
+        "evidence": [
+          {
+            "article_id": "deepshard-truffle-home-ai-computer-20261130",
+            "source_url": "https://truffle.net/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "deepshard-truffle-home-ai-computer-20261130",
+          "decision": "registered",
+          "registry_key": "truffle-1"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "subq-savant",
+        "name": "SubQ Savant",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "subquadratic",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://subq.ai/introducing-subq-savant"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "subq-savant"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "step-5",
+        "name": "Step 5",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "stepfun",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261201-03",
+            "source_url": "https://www.stepfun.com/step-5/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261201-03",
+          "decision": "registered",
+          "registry_key": "step-5"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "telegram-dictator",
+        "name": "Dictator",
+        "status": "candidate",
+        "first_seen": "2026-12-04",
+        "company": "telegram",
+        "evidence": [
+          {
+            "article_id": "telegram-dictator-mac-ai-agent-20261202",
+            "source_url": "https://macos.telegram.org/dictator/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "telegram-dictator-mac-ai-agent-20261202",
+          "decision": "registered",
+          "registry_key": "telegram-dictator"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "flint",
+        "name": "Flint",
+        "company": "recursive",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "flint"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "eka-1",
+        "name": "EKA-1",
+        "company": "soket-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://soket.ai/news/eka-1-launch-and-seed-round"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "eka-1"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sarashina",
+        "name": "Sarashina",
+        "company": "sb-intuitions",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "sarashina"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "lightnav",
+        "name": "LightNav",
+        "company": "light-origins",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261204-06",
+            "source_url": "https://huggingface.co/LightOriginsHQ/LightNav-0.5"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261204-06",
+          "decision": "registered",
+          "registry_key": "lightnav"
+        }
+      ]
+    }
+  ]
+}
