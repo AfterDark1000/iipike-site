@@ -3890,6 +3890,186 @@
         "claude-secret-dating-recordings-hinge-20261129"
       ],
       "company": "match-group"
+    },
+    {
+      "key": "kandinsky",
+      "name": "Kandinsky",
+      "description": "Семейство генеративных моделей Сбера, включая модели изображений, видео и виртуальных сред.",
+      "article_ids": [
+        "sber-kandinsky-wm-1-5-20261202"
+      ],
+      "company": "sber"
+    },
+    {
+      "key": "hy4-flash",
+      "name": "Hy4 flash",
+      "description": "Модель Tencent с открытыми весами и разреженной активацией параметров.",
+      "article_ids": [
+        "tencent-hy4-flash-open-weights-20261118"
+      ],
+      "company": "tencent"
+    },
+    {
+      "key": "aws-quick",
+      "name": "AWS Quick",
+      "description": "Платформа ИИ-агентов и офисных инструментов для совместной работы с документами.",
+      "article_ids": [
+        "amazon-quick-office-ai-agents-20261130"
+      ],
+      "company": "amazon"
+    },
+    {
+      "key": "elevenreader",
+      "name": "ElevenReader",
+      "description": "Приложение для прослушивания текстов и аудиокниг с синтезированными голосами.",
+      "article_ids": [
+        "michael-caine-ai-voice-digital-legacy-20261201"
+      ],
+      "company": "elevenlabs"
+    },
+    {
+      "key": "elevenlabs-iconic-marketplace",
+      "name": "ElevenLabs Iconic Marketplace",
+      "description": "Каталог лицензируемых цифровых голосов известных людей.",
+      "article_ids": [
+        "michael-caine-ai-voice-digital-legacy-20261201"
+      ],
+      "company": "elevenlabs"
+    },
+    {
+      "key": "seed-audio-1-5",
+      "name": "Seed Audio 1.5",
+      "description": "Модель генерации, разделения и дубляжа звуковых дорожек для видео.",
+      "article_ids": [
+        "bytedance-seed-audio-1-5-capcut-20261130"
+      ],
+      "company": "bytedance"
+    },
+    {
+      "key": "capcut",
+      "name": "CapCut",
+      "description": "Видеоредактор с инструментами генеративного искусственного интеллекта.",
+      "article_ids": [
+        "bytedance-seed-audio-1-5-capcut-20261130"
+      ],
+      "company": "bytedance"
+    },
+    {
+      "key": "dreamina",
+      "name": "Dreamina",
+      "description": "Сервис генеративных инструментов для создания мультимедийного контента.",
+      "article_ids": [
+        "bytedance-seed-audio-1-5-capcut-20261130"
+      ],
+      "company": "bytedance"
+    },
+    {
+      "key": "crashtral",
+      "name": "Crashtral",
+      "description": "Модель прогнозирования деформации кузова автомобиля при столкновении.",
+      "article_ids": [
+        "mistral-crashtral-car-crash-prediction-20261203"
+      ],
+      "company": "mistral"
+    },
+    {
+      "key": "molmoweb",
+      "name": "MolmoWeb 2",
+      "description": "Семейство открытых моделей для работы с веб-сайтами.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "ai2"
+    },
+    {
+      "key": "fish-audio-s3-pro",
+      "name": "Fish Audio S3 Pro",
+      "description": "Многоязычная модель синтеза речи для точного произношения сложных фрагментов.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "fish-audio"
+    },
+    {
+      "key": "molmo",
+      "name": "Molmo 3",
+      "description": "Мультимодальная модель для понимания трёхмерной геометрии по изображениям.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "ai2"
+    },
+    {
+      "key": "medgemma",
+      "name": "MedGemma 2",
+      "description": "Семейство медицинских моделей для анализа изображений и медицинских документов.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "google"
+    },
+    {
+      "key": "nvidia-aerial-sense",
+      "name": "NVIDIA Aerial Sense",
+      "description": "Платформа обнаружения и отслеживания объектов по радиосигналам сетей мобильной связи.",
+      "article_ids": [
+        "nvidia-aerial-sense-cellular-drone-tracking-20261201"
+      ],
+      "company": "nvidia"
+    },
+    {
+      "key": "minimax-m4",
+      "name": "MiniMax M4",
+      "description": "Флагманская мультимодальная языковая модель MiniMax.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "minimax"
+    },
+    {
+      "key": "flung",
+      "name": "FLUNG",
+      "description": "Экспериментальная языковая модель с параллельной генерацией фрагментов текста.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "black-forest-labs"
+    },
+    {
+      "key": "sico-gui",
+      "name": "Sico-GUI",
+      "description": "Семейство моделей для управления интерфейсами Android.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "microsoft"
+    },
+    {
+      "key": "mai-transcribe",
+      "name": "MAI Transcribe",
+      "description": "Модель распознавания речи с разделением говорящих и временными метками.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "microsoft"
+    },
+    {
+      "key": "cellgemma",
+      "name": "CellGemma",
+      "description": "Открытая исследовательская модель прогнозирования реакции человеческих клеток на вмешательства.",
+      "article_ids": [
+        "google-cellgemma-cancer-immunotherapy-20261201"
+      ],
+      "company": "google"
+    },
+    {
+      "key": "google-search",
+      "name": "Google Search",
+      "description": "Поисковый сервис Google и связанные с ним функции искусственного интеллекта.",
+      "article_ids": [
+        "google-search-ai-training-controls-20261130"
+      ],
+      "company": "google"
     }
   ]
 }
