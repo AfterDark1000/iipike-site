@@ -80,3 +80,23 @@
 | minimax.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/minimax-color.svg) | `beb7adb86ec70eb994e17e95fbae1a08ef70c31d` |
 | kling.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/kling-color.svg) | `199e2804d1bcc06629ea78af1d1406fcf9213cb4` |
 | claude-code.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/claudecode-color.svg) | `ed1293c473d1b6fca5403f7abddaa9147fa46d72` |
+
+## Пакет 4 — 08.12.2026
+
+13 фирменных цветных знаков вместо заглушек и монохромных вариантов. Источники — проверяемые сторонние библиотеки, не прямые выгрузки бренд-центров. Контуры и цвета исходников сохранены, удалены только XML-пролог и внешние пробелы. Существующие цветные логотипы не заменялись; файлы локальные, без внешних ресурсов.
+
+| Файл | Источник | Git blob SHA исходника |
+|---|---|---|
+| telegram.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/telegram.svg) | `63f7a8926ec8c2244d165ee76b992b38daf9ceeb` |
+| instagram.svg | [SVG](https://github.com/pheralb/svgl/blob/main/static/library/instagram-icon.svg) | `e5a717f71eb177402d9200166231813e677722d7` |
+| google-maps.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/google-maps.svg) | `be7a5cdd5c9395d601351c40c4bf3f7a33202c65` |
+| firebase.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/firebase-icon.svg) | `a877e28c2a6bca099d860f363bc727e48fd93807` |
+| microsoft-edge.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/microsoft-edge.svg) | `2fa37cefe6be2338e9b8a221d22081ba8fdf7a5f` |
+| cohere.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/cohere-color.svg) | `94bcb82cf9844e0c9b3aeffb543d23fe9bf93f04` |
+| tencent.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/tencent-color.svg) | `98da272a2653a7f83efff57a63eee03fe25783a5` |
+| replit.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/replit-icon.svg) | `03d23e255ab9ca5e7c7317d7f992c8f70e98f43d` |
+| sap.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/sap.svg) | `6813a8b5c3e3b11b778ec4268189ed0cfc4e7883` |
+| red-hat.svg | [SVG](https://github.com/gilbarbara/logos/blob/main/logos/redhat-icon.svg) | `be44f0727b5a1d1e765b509b1366fbe1c74ebb8f` |
+| blender.svg | [SVG](https://github.com/pheralb/svgl/blob/main/static/library/blender.svg) | `332195833a7a009685bfe0c27e083eaed8cf0dd0` |
+| vidu.svg | [SVG](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/vidu-color.svg) | `f3d890240deef944ecf33ac60905d922102a4bcb` |
+| amazon.svg | [SVG](https://github.com/edent/SuperTinyIcons/blob/master/images/svg/amazon.svg) | `7957c2054fdb7419632a82108f1dbc239391a8ce` |
