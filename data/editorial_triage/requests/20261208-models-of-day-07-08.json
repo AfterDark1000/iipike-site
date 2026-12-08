@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_of_day_20261207_08",
+    "title": "Нейросети дня, 7–8 декабря 2026 г.",
+    "state": "ready_for_editor",
+    "primary_sequence": 1122,
+    "members": [
+      {
+        "sequence": 1117,
+        "pool_id": "n-e0e03f2247270836"
+      },
+      {
+        "sequence": 1118,
+        "pool_id": "n-bde8841b7e4fb8e3"
+      },
+      {
+        "sequence": 1121,
+        "pool_id": "n-943ea335abf7738a"
+      },
+      {
+        "sequence": 1122,
+        "pool_id": "n-ee9e1979d341ba26"
+      },
+      {
+        "sequence": 1123,
+        "pool_id": "n-b0a84d326b2bc75b"
+      },
+      {
+        "sequence": 1124,
+        "pool_id": "n-eb7bc4c93af469ce"
+      },
+      {
+        "sequence": 1128,
+        "pool_id": "n-125d883b78bc0c03"
+      }
+    ],
+    "note": "Единый выпуск из семи записей. №1117/1118 Cohere Transcribe 2 и Nano: https://cohere.com/blog/transcribe-2 ; https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano — проверить языки, размеры, веса, лицензии и сравнения. №1121 Beam 2: https://reflection.ai/blog/pretraining-beam2 — завершено предварительное обучение, веса не выпущены. №1122 Ling 3.2 Flash: https://huggingface.co/inclusionAI/Ling-3.2-flash — сверить параметры, размер весов, контекст, лицензию. №1123 Spirit v1.8: https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html — сравнение по эксперименту разработчика, не универсальное десятикратное ускорение. №1124 SubQ Snap 1.3: https://subq.ai/subq-snap-1-3 — проверить условия задержки и число вариантов. №1128 Vidu S3: https://huggingface.co/GensPI/Vidu-S3 ; https://github.com/shengshu-ai/Vidu-S3 — различать открытые модели и исследовательскую S3-Game. Сверить даты, доступность, первоисточники, оригинальные иллюстрации и отсутствие дублей перед статьёй. HappyWan, Magenta RealTime 3 и Span-03 отдельно. Открыто по утверждению главреда."
+  }
+}
