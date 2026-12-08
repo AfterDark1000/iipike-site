@@ -24,7 +24,8 @@ class AdminOverviewTests(unittest.TestCase):
         self.assertNotIn("api.github.com/repos/", self.html)
         self.assertNotIn('method="post"', self.html.lower())
         # Owner mutations are restricted to the authenticated gateway.
-        self.assertEqual(self.html.count('method:"POST"'), 1)
+        self.assertEqual(self.html.count('method:"POST"'), 2)
+        self.assertIn('window.HpiiAdminAuth.fetchApi("/api/urgent-publication"', self.html)
         self.assertIn('window.HpiiAdminAuth.fetchApi("/api/dzen-link"', self.html)
         self.assertIn("localStorage.setItem(MARKS_KEY", self.html)
         self.assertIn("Отметки для Дзена сохраняются только в текущем браузере", self.html)
