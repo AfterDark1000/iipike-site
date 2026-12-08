@@ -117,3 +117,29 @@
 @media(max-width:900px){.brief-wire .brief-day{grid-template-columns:118px minmax(0,1fr);gap:18px}.brief-wire .brief-item{grid-template-columns:53px minmax(0,1fr);gap:12px}.brief-wire .brief-clock{font-size:17px}}
 @media(max-width:700px){.brief-wire-page.home-v1 .bar{gap:13px;padding-block:15px}.brief-wire{padding-top:22px}.brief-wire .brief-day{display:block;padding:16px 0}.brief-wire .brief-day-title{font-size:19px;margin:0 0 12px}.brief-wire .brief-day-list{display:grid;gap:11px}.brief-wire .brief-item,.brief-wire .brief-item:first-child,.brief-wire .brief-item:last-child{grid-template-columns:minmax(0,1fr);gap:6px;border:1px solid var(--line);border-radius:10px;background:#fffdf7;padding:14px 15px}.brief-wire .brief-clock{font-size:13px}.brief-wire .brief-item h3{font-size:19px}.brief-wire .brief-item p{font-size:14px;line-height:1.6}.brief-wire .brief-links{font-size:11px}}
 @media(max-width:520px){.brief-wire .brief-hero{align-items:flex-start;flex-direction:column;gap:13px;padding-bottom:15px}.brief-wire .brief-hero h1{font-size:36px}.brief-wire .brief-deck{font-size:14px}.brief-wire .brief-rss{padding:7px 10px}.brief-wire .brief-list-top h2{font-size:17px}.brief-wire .brief-list-top>a{white-space:normal;text-align:right}}
+
+/* B1 reader: scoped to published short-news detail pages only. */
+.brief-reader-page{background:#ebe7dc;color:var(--ink)}
+.brief-reader-page .home-v1-rubrics{background:var(--paper)}
+.brief-reader-page .bl-main{max-width:984px;padding-top:30px;padding-bottom:44px}
+.brief-reader-page .bl-back,.brief-reader-page .bl-end a{color:#38675a;font:650 14px/1.45 system-ui,sans-serif;text-decoration:none}
+.brief-reader-page .bl-back{display:inline-block;margin-bottom:16px}
+.brief-reader-page .bl-story{background:#fffdf8;border:1px solid #d9d4c8;border-radius:20px;padding:clamp(22px,4vw,48px);box-shadow:0 12px 40px #29362a10}
+.brief-reader-page .bl-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px;font:500 13px/1.4 system-ui,sans-serif;color:#626b63}
+.brief-reader-page .bl-topic{display:inline-block;padding:4px 9px;background:#dce9ee;color:#465f74;border-radius:5px;font:750 11px/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.brief-reader-page .bl-story h1{font:750 clamp(27px,3.4vw,38px)/1.18 system-ui,sans-serif;letter-spacing:-.032em;margin:0 0 20px;overflow-wrap:anywhere;text-wrap:wrap}
+.brief-reader-page .brief-full-text{font:400 clamp(17px,1.65vw,19px)/1.7 system-ui,sans-serif;margin:0 0 22px;overflow-wrap:anywhere}.brief-reader-page .brief-full-text strong{font-weight:750}
+.brief-reader-page .bl-source{border-top:1px solid #d8ddd0;padding-top:16px;margin:0;font:600 14px/1.5 system-ui,sans-serif;color:#526058}
+.brief-reader-page .bl-source a{color:#38675a;text-underline-offset:3px;overflow-wrap:anywhere}
+.brief-reader-page .bl-end{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
+.brief-reader-page a:focus-visible{outline:2px solid #38675a;outline-offset:3px}
+
+.brief-reader-page .brief-full-text{max-width:none}
+.brief-reader-page .article-legal-note{margin:0 0 18px!important}
+.brief-reader-page .bl-topic[data-topic="Наука"]{background:#e1ecd9;color:#527342}
+.brief-reader-page .bl-topic[data-topic="Бизнес"]{background:#eee7d2;color:#80622e}
+.brief-reader-page .bl-topic[data-topic="Общество"]{background:#ede2d5;color:#8a5e43}
+.brief-reader-page .bl-topic[data-topic="Культура"]{background:#f0dfe4;color:#925b66}
+.brief-reader-page .bl-topic[data-topic="Безопасность"]{background:#f1ded0;color:#91513b}
+.brief-reader-page .bl-topic[data-topic="Робототехника"]{background:#e9e1ee;color:#635b7b}
+@media(max-width:600px){.brief-reader-page .bl-main{padding-top:18px;padding-bottom:30px;padding-inline:12px}.brief-reader-page .bl-story{padding:20px 17px;border-radius:13px}.brief-reader-page .bl-story h1{font-size:clamp(24px,6.7vw,30px);line-height:1.19;margin-bottom:16px}.brief-reader-page .bl-meta{font-size:12px;margin-bottom:12px}.brief-reader-page .brief-full-text{font-size:17px;line-height:1.65}.brief-reader-page .bl-end{font-size:13px}.brief-reader-page .bl-back{margin-bottom:12px}}
