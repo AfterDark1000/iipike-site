@@ -27,18 +27,6 @@
       ]
     },
     {
-      "key": "allen-institute-for-ai",
-      "name": "Allen Institute for AI",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://arxiv.org/abs/2611.39922"
-        }
-      ]
-    },
-    {
       "key": "positive-technologies",
       "name": "Positive Technologies",
       "status": "candidate",
@@ -155,42 +143,6 @@
         {
           "article_id": "sans-ai-font-anti-scraping-20261202",
           "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
-        }
-      ]
-    },
-    {
-      "key": "uber",
-      "name": "Uber",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "uber-motional-driverless-robotaxi-20261202",
-          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
-        }
-      ]
-    },
-    {
-      "key": "motional",
-      "name": "Motional",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "uber-motional-driverless-robotaxi-20261202",
-          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
-        }
-      ]
-    },
-    {
-      "key": "hyundai-motor-group",
-      "name": "Hyundai Motor Group",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "uber-motional-driverless-robotaxi-20261202",
-          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
         }
       ]
     },
@@ -514,32 +466,6 @@
       ]
     },
     {
-      "key": "oridtp",
-      "name": "ORIDTP",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "company": "tencent",
-      "evidence": [
-        {
-          "article_id": "ai-drug-design-oridtp-20261125",
-          "source_url": "https://www.nature.com/articles/s41586-026-11338-1"
-        }
-      ]
-    },
-    {
-      "key": "apple-watch",
-      "name": "Apple Watch",
-      "company": "apple",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "claude-apple-watch-20261201",
-          "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
-        }
-      ]
-    },
-    {
       "key": "google-search",
       "name": "Google Search",
       "company": "google",
@@ -553,58 +479,6 @@
       ]
     },
     {
-      "key": "tinder",
-      "name": "Tinder",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "company": "match-group",
-      "evidence": [
-        {
-          "article_id": "claude-secret-dating-recordings-hinge-20261129",
-          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-        }
-      ]
-    },
-    {
-      "key": "hermes-agent",
-      "name": "Hermes Agent",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "nous-research",
-      "evidence": [
-        {
-          "article_id": "telegram-dictator-mac-ai-agent-20261202",
-          "source_url": "https://macos.telegram.org/dictator/"
-        }
-      ]
-    },
-    {
-      "key": "nvidia-gtx-1660-super",
-      "name": "GeForce GTX 1660 Super",
-      "company": "nvidia",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "evidence": [
-        {
-          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
-          "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
-        }
-      ]
-    },
-    {
-      "key": "nvidia-dgx-spark",
-      "name": "NVIDIA DGX Spark",
-      "company": "nvidia",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "evidence": [
-        {
-          "article_id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
-          "source_url": "https://gist.github.com/Cavemanmining/b1ccb2d1d0e3b414eaab595346566731"
-        }
-      ]
-    },
-    {
       "key": "glm",
       "name": "GLM",
       "company": "z-ai",
@@ -612,77 +486,8 @@
       "first_seen": "2026-12-07",
       "evidence": [
         {
-          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
-          "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
-        },
-        {
           "article_id": "pretrainbench-ai-trains-ai-20261204",
           "source_url": "https://github.com/PreTrainBench/PreTrainBench"
-        }
-      ]
-    },
-    {
-      "key": "google-colab",
-      "name": "Google Colab",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
-          "source_url": "https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53"
-        }
-      ]
-    },
-    {
-      "key": "sov-omni",
-      "name": "SOV-Omni",
-      "company": "salesforce",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
-        }
-      ]
-    },
-    {
-      "key": "paddleocr",
-      "name": "PaddleOCR",
-      "company": "baidu",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://github.com/PaddlePaddle/PaddleOCR"
-        }
-      ]
-    },
-    {
-      "key": "vernier",
-      "name": "Vernier",
-      "company": "allen-institute-for-ai",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://arxiv.org/abs/2611.39922"
-        }
-      ]
-    },
-    {
-      "key": "chronos",
-      "name": "Chronos",
-      "company": "amazon",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://github.com/amazon-science/chronos-forecasting"
         }
       ]
     },
@@ -748,19 +553,6 @@
         {
           "article_id": "sans-ai-font-anti-scraping-20261202",
           "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
-        }
-      ]
-    },
-    {
-      "key": "ioniq-5",
-      "name": "IONIQ 5",
-      "company": "hyundai-motor-group",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "uber-motional-driverless-robotaxi-20261202",
-          "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas"
         }
       ]
     },
