@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "1f7755e9537eee86849e8656de46ed1f5cb5955f",
-  "source_blob_sha": "3b2657f525cccea13c762d030da2ab81f19b9e42",
+  "source_commit": "2816bf8b3ac1b64250a95e733d97cb49360187ec",
+  "source_blob_sha": "830999a4100d163fea6001b554b1040f013de3db",
   "snapshot_date": "2026-12-08",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться...",
       "published_at_utc": "2026-12-08T08:32:30+00:00"
+    },
+    {
+      "dzen_id": "6b1772c32680b012bd81c508",
+      "title": "Apple обвинила OpenAI в краже 481 коммерческого секрета",
+      "dzen_url": "https://dzen.ru/a/axdywyaAsBK9gcUI",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Бывший руководитель разработки iPhone и Apple Watch, по утверждению Apple, перед увольнением скопировал на личный ноутбук десятки тысяч конфиденциальных файлов и всю рабочую переписку. 1 декабря Apple подала обновлённый иск против OpenAI, её подразделения io Products и двух бывших сотрудников...",
+      "published_at_utc": "2026-12-08T17:31:20+00:00"
     },
     {
       "dzen_id": "6b1761052680b012bd8159a3",
