@@ -27,66 +27,6 @@
       ]
     },
     {
-      "key": "ubisoft",
-      "name": "Ubisoft",
-      "status": "candidate",
-      "first_seen": "2026-11-28",
-      "evidence": [
-        {
-          "article_id": "ubisoft-generative-ai-pitch-pressure-20261126",
-          "source_url": "https://www.verticalslice.news/ubisofts-internal-pitching-process-is-becoming-increasingly-ai-pilled/"
-        }
-      ]
-    },
-    {
-      "key": "airi",
-      "name": "AIRI",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "airi-zerohero-small-ai-agents-20261128",
-          "source_url": "https://arxiv.org/abs/2611.34635"
-        }
-      ]
-    },
-    {
-      "key": "sierra",
-      "name": "Sierra",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "voice-ai-funding-crunchbase-20261118",
-          "source_url": "https://sierra.ai/blog/better-customer-experiences-built-on-sierra"
-        }
-      ]
-    },
-    {
-      "key": "deepgram",
-      "name": "Deepgram",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "voice-ai-funding-crunchbase-20261118",
-          "source_url": "https://news.crunchbase.com/venture/voice-ai-startup-funding-peaks-2026/"
-        }
-      ]
-    },
-    {
-      "key": "architect-labs",
-      "name": "Architect Labs",
-      "status": "candidate",
-      "first_seen": "2026-11-30",
-      "evidence": [
-        {
-          "article_id": "architect-labs-frostbite-ai-cpu-20261118",
-          "source_url": "https://architectlabs.com/blog/frostbite"
-        }
-      ]
-    },
-    {
       "key": "stanford-university",
       "name": "Stanford University",
       "status": "candidate",
@@ -99,30 +39,6 @@
         {
           "article_id": "ai-scientist-society-agent-swarms-20261121",
           "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
-        }
-      ]
-    },
-    {
-      "key": "alphaxiv",
-      "name": "alphaXiv",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-scientist-society-agent-swarms-20261121",
-          "source_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists"
-        }
-      ]
-    },
-    {
-      "key": "replit",
-      "name": "Replit",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-scientist-society-agent-swarms-20261121",
-          "source_url": "https://frontier.replit.com/throwing-headcount-at-the-problem/"
         }
       ]
     },
@@ -147,42 +63,6 @@
       ]
     },
     {
-      "key": "shanghai-jiao-tong-university",
-      "name": "Shanghai Jiao Tong University",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-drug-design-oridtp-20261125",
-          "source_url": "https://gift.sjtu.edu.cn/news/1253"
-        }
-      ]
-    },
-    {
-      "key": "every-cure",
-      "name": "Every Cure",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-drug-design-oridtp-20261125",
-          "source_url": "https://www.businesswire.com/news/home/20261116021743/en/"
-        }
-      ]
-    },
-    {
-      "key": "openevidence",
-      "name": "OpenEvidence",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-drug-design-oridtp-20261125",
-          "source_url": "https://www.businesswire.com/news/home/20261116021743/en/"
-        }
-      ]
-    },
-    {
       "key": "isp-ras",
       "name": "Институт системного программирования РАН",
       "status": "candidate",
@@ -203,18 +83,6 @@
         {
           "article_id": "claude-post-quantum-cryptography-20261130",
           "source_url": "https://cirg.org/statements/1/"
-        }
-      ]
-    },
-    {
-      "key": "sap",
-      "name": "SAP",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "ai-employment-hiring-sap-anthropic-20261130",
-          "source_url": "https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/"
         }
       ]
     },
@@ -251,42 +119,6 @@
         {
           "article_id": "medical-ai-test-reliability-20261127",
           "source_url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119"
-        }
-      ]
-    },
-    {
-      "key": "openclaw-foundation",
-      "name": "OpenClaw Foundation",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "ai-everyday-task-limits-hfe-shellbench-20261124",
-          "source_url": "https://arxiv.org/html/2611.32946v1"
-        }
-      ]
-    },
-    {
-      "key": "parsewave",
-      "name": "Parsewave",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "ai-everyday-task-limits-hfe-shellbench-20261124",
-          "source_url": "https://arxiv.org/html/2611.32946v1"
-        }
-      ]
-    },
-    {
-      "key": "red-hat",
-      "name": "Red Hat",
-      "status": "candidate",
-      "first_seen": "2026-12-02",
-      "evidence": [
-        {
-          "article_id": "ai-everyday-task-limits-hfe-shellbench-20261124",
-          "source_url": "https://arxiv.org/html/2611.32946v1"
         }
       ]
     },
@@ -347,66 +179,6 @@
         {
           "article_id": "anthropic-metr-report-uk-parliament-20261127",
           "source_url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
-        }
-      ]
-    },
-    {
-      "key": "shortical",
-      "name": "Shortical",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
-          "source_url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/"
-        }
-      ]
-    },
-    {
-      "key": "stan-lee-universe",
-      "name": "Stan Lee Universe",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
-          "source_url": "https://elevenlabs.io/blog/introducing-stan-lee-on-elevenlabs"
-        }
-      ]
-    },
-    {
-      "key": "cerence",
-      "name": "Cerence",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "cerence-elevenlabs-voice-patent-lawsuit-20261119",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076514/crnc-20260930.htm"
-        }
-      ]
-    },
-    {
-      "key": "granola",
-      "name": "Granola",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "claude-secret-dating-recordings-hinge-20261129",
-          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-        }
-      ]
-    },
-    {
-      "key": "match-group",
-      "name": "Match Group",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "claude-secret-dating-recordings-hinge-20261129",
-          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
         }
       ]
     },
@@ -1111,19 +883,6 @@
       ]
     },
     {
-      "key": "eva",
-      "name": "EVA",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "company": "shanghai-jiao-tong-university",
-      "evidence": [
-        {
-          "article_id": "ai-drug-design-oridtp-20261125",
-          "source_url": "https://www.nature.com/articles/s42256-026-01321-w"
-        }
-      ]
-    },
-    {
       "key": "medchembench",
       "name": "MedChemBench",
       "status": "candidate",
@@ -1345,32 +1104,6 @@
         {
           "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
           "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
-        }
-      ]
-    },
-    {
-      "key": "granola",
-      "name": "Granola",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "company": "granola",
-      "evidence": [
-        {
-          "article_id": "claude-secret-dating-recordings-hinge-20261129",
-          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-        }
-      ]
-    },
-    {
-      "key": "hinge",
-      "name": "Hinge",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "company": "match-group",
-      "evidence": [
-        {
-          "article_id": "claude-secret-dating-recordings-hinge-20261129",
-          "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
         }
       ]
     },
