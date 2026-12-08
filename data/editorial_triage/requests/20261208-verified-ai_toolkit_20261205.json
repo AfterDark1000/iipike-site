@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261205",
+    "title": "ИИ-инструментарий: новые инструменты от разработчиков",
+    "state": "ready_for_editor",
+    "primary_sequence": 989,
+    "members": [
+      {
+        "sequence": 988,
+        "pool_id": "n-5c670d693a6c7e8e"
+      },
+      {
+        "sequence": 989,
+        "pool_id": "n-794f5c7408ec713a"
+      },
+      {
+        "sequence": 1012,
+        "pool_id": "n-5b55d9719cddbce6"
+      },
+      {
+        "sequence": 1087,
+        "pool_id": "n-23fe6ebbc27cd989"
+      },
+      {
+        "sequence": 1113,
+        "pool_id": "n-a73750df2e1df70b"
+      },
+      {
+        "sequence": 1114,
+        "pool_id": "n-b03c66734a114c8a"
+      }
+    ],
+    "note": "№989 Forma https://github.com/wrong-nebula/forma — компактный движок 3D-моделирования для ИИ-агентов, не полная замена Blender. №1012 OfflaneAI https://offlaneai.com — браузерные инструменты, заявлена локальная обработка. Уточнить даты релизов, лицензии, условия доступа и действительно локальные операции. Оригинальные скриншоты с проверкой прав. №988 KiTherm кандидат только после проверки и нового решения главреда. Не менять готовую подборку №865. Продолжать накопление, не открывать до отдельного одобрения.\n№988 KiTherm подтверждён Проверятором: https://github.com/samerps/KiTherm — GPL-3.0, Windows/Linux/macOS, тепловое моделирование плат; ранний этап, критические расчёты перепроверять. Авторство Claude Code по README, под руководством человека. Продолжать накопление.\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй."
+  }
+}
