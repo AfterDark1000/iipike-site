@@ -48,8 +48,15 @@ def verify_push_intent(event, *, now=None, git_cmd=run_git, read=Path.read_text)
             or not re.fullmatch("[a-f0-9]{40}", after)
             or before == "0" * 40):
         raise ValueError("Invalid before/after Git commit IDs")
-    if git_cmd("rev-parse", "HEAD") != after:
-        raise ValueError("Current checkout is not exactly the pushed commit")
+    head = git_cmd("rev-parse", "HEAD")
+    if head != after:
+        # The workflow checks out current main, which may advance while queued.
+        # Accept only a descendant of the actual push, with neither release
+        # control changed. Validate the original push diff and marker below.
+        if git_cmd("merge-base", after, head) != after:
+            raise ValueError("Current checkout does not descend from the pushed commit")
+        if git_cmd("diff", "--name-only", after, head, "--", REQUEST_PATH, KICK_PATH):
+            raise ValueError("Release control changed after the pushed commit")
     changes = git_cmd("diff", "--name-only", before, after).splitlines()
     message = event.get("head_commit", {}).get("message", "")
     if changes == [KICK_PATH] and QUEUE_MARKER in message:

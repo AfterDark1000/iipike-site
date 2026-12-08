@@ -58,6 +58,7 @@ jobs:
           python3 scripts/sync_archive_pages.py --check
       - name: Check safe scheduled-publication selection
         run: |
+          python3 -m unittest discover -s tests -p 'test_site_first_release_intent.py' -v
           python3 -m unittest discover -s tests -p 'test_site_publication_queue.py' -v
           python3 -m unittest discover -s tests -p 'test_site_existing_release_branch.py' -v
           python3 -m unittest discover -s tests -p 'test_site_first_release_pr.py' -v
