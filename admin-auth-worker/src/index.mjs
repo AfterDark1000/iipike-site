@@ -604,11 +604,11 @@ async function receiveCover(env, request, login) {
 }
 
 // Owner-only manual covers for the ordinary approved site-first inbox.
-// Never modify a story, replace an existing cover, or publish directly.
+// Never modify a story or publish directly; replacement requires an explicit pinned cover snapshot.
 const INTAKE_REF = "editorial-intake";
 const COVER_SUFFIXES = ["webp","png","jpg","jpeg"];
 const validManualId = id => typeof id==="string" && id.length<=72 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
-async function manualCoverState(env,id){
+async function manualCoverState(env,id,replace=false){
   if(!validManualId(id))return {status:400,error:"invalid_article_id"};
   const head=await githubJson("/git/ref/heads/"+INTAKE_REF,env);
   const base=head.data?.object?.sha;
@@ -629,8 +629,10 @@ async function manualCoverState(env,id){
      typeof doc.title!=="string"||!doc.title.trim()||!SHA40.test(story.data.sha))
     return {status:409,error:"story_not_approved"};
   const present=covers.flatMap((c,i)=>c.status===200?[{ext:COVER_SUFFIXES[i],sha:c.data.sha}]:[]);
-  if(present.length)return {status:409,error:"cover_already_exists"};
-  return {status:200,id,title:doc.title,story_sha:story.data.sha,base};
+  if(present.some(c=>!SHA40.test(c.sha)))return {status:502,error:"cover_lookup_failed"};
+  if(present.length&&!replace)return {status:409,error:"cover_already_exists"};
+  if(replace&&!present.length)return {status:409,error:"cover_changed"};
+  return {status:200,id,title:doc.title,story_sha:story.data.sha,base,present,cover_snapshot:present.map(c=>c.ext+":"+c.sha).join(",")};
 }
 async function receiveManualCover(env,request){
   if(Number(request.headers.get("content-length")||0)>900_000)return fail(413,"image_too_large");
@@ -638,15 +640,17 @@ async function receiveManualCover(env,request){
   let data;try{data=await request.formData()}catch{return fail(400,"bad_upload_form")}
   const fields=[...data.keys()].sort().join(",");
   const id=data.get("article_id"),expected=data.get("story_sha"),file=data.get("file");
-  if(fields!=="article_id,file,story_sha"||!validManualId(id)||!SHA40.test(expected)||
+  const replace=fields==="article_id,cover_snapshot,file,story_sha";
+  if((!replace&&fields!=="article_id,file,story_sha")||!validManualId(id)||!SHA40.test(expected)||
      !file||typeof file.arrayBuffer!=="function"||file.size<15000||file.size>800000||
      file.name!==id+".webp")return fail(400,"invalid_manual_cover");
   const raw=new Uint8Array(await file.arrayBuffer());
   let size;try{size=webpDimensions(raw)}catch{return fail(400,"invalid_webp")}
   if(size.width<780||size.height<430)return fail(400,"webp_dimensions_invalid");
-  const state=await manualCoverState(env,id);
+  const state=await manualCoverState(env,id,replace);
   if(state.status!==200)return fail(state.status,state.error);
   if(state.story_sha!==expected)return fail(409,"story_changed");
+  if(replace&&data.get("cover_snapshot")!==state.cover_snapshot)return fail(409,"cover_changed");
   const parent=await githubJson("/git/commits/"+state.base,env);
   const treeBase=parent.data?.tree?.sha;
   if(parent.status!==200||!SHA40.test(treeBase))return fail(502,"cover_tree_unavailable");
@@ -655,10 +659,14 @@ async function receiveManualCover(env,request){
   const blob=await post("/git/blobs",{content:encodeBinaryToBase64(raw),encoding:"base64"});
   if(blob.status!==201||blob.data.sha!==sha)return fail(502,"image_sha_unverified");
   const path="editorial_inbox/covers/"+id+".webp";
-  const tree=await post("/git/trees",{base_tree:treeBase,tree:[{path,mode:"100644",type:"blob",sha}]});
+  const changes=[{path,mode:"100644",type:"blob",sha}];
+  if(replace)for(const c of state.present)if(c.ext!=="webp")changes.push({path:"editorial_inbox/covers/"+id+"."+c.ext,mode:"100644",type:"blob",sha:null});
+  const tree=await post("/git/trees",{base_tree:treeBase,tree:changes});
   if(tree.status!==201||!SHA40.test(tree.data.sha))return fail(502,"cover_tree_write_failed");
-  const commit=await post("/git/commits",{message:"cover(owner): attach "+id,tree:tree.data.sha,parents:[state.base]});
+  const commit=await post("/git/commits",{message:"cover(owner): "+(replace?"replace ":"attach ")+id,tree:tree.data.sha,parents:[state.base]});
   if(commit.status!==201||!SHA40.test(commit.data.sha))return fail(502,"cover_commit_failed");
+  const page=await githubJson("/contents/articles/"+id+"/index.html?ref=main",env);
+  if(page.status!==404)return fail(page.status===200?409:502,page.status===200?"article_already_published":"publication_lookup_failed");
   const write=await githubJson("/git/refs/heads/"+INTAKE_REF,env,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:commit.data.sha,force:false})});
   if(write.status!==200||write.data?.object?.sha!==commit.data.sha)return fail([409,422].includes(write.status)?409:502,"cover_branch_changed");
   const check=await githubJson("/contents/"+path+"?ref="+commit.data.sha,env);
@@ -1314,10 +1322,11 @@ export default {
         return dzenLinkRequest(env,body,headers);
       }
       if(url.pathname==="/api/manual-cover" && request.method==="GET"){
-        if([...url.searchParams.keys()].length!==1||!url.searchParams.has("article_id"))return fail(400,"invalid_article_id",headers);
+        const replace=url.searchParams.get("replace")==="1";
+        if([...url.searchParams.keys()].length!==(replace?2:1)||!url.searchParams.has("article_id"))return fail(400,"invalid_article_id",headers);
         try{
-          const state=await manualCoverState(env,url.searchParams.get("article_id"));
-          return state.status===200?send({ok:true,id:state.id,title:state.title,story_sha:state.story_sha},200,headers):fail(state.status,state.error,headers);
+          const state=await manualCoverState(env,url.searchParams.get("article_id"),replace);
+          return state.status===200?send({ok:true,id:state.id,title:state.title,story_sha:state.story_sha,...(replace?{cover_snapshot:state.cover_snapshot}:{})},200,headers):fail(state.status,state.error,headers);
         }catch{return fail(502,"cover_lookup_failed",headers)}
       }
       if(url.pathname==="/api/manual-cover" && request.method==="POST"){
