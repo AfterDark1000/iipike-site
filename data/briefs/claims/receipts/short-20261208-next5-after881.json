@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after881.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-c7400612d4e32768",
+      "pool_sequence": 893,
+      "title": "Американский суд отказался пересматривать важное решение о незаконном обучении ИИ",
+      "source_url": "https://www.reuters.com/legal/government/us-appeals-court-declines-rehear-thomson-reuters-ai-training-case-2026-12-02",
+      "claimed_at": "2026-12-08T05:43:03+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-2847d2dc134cc362",
+      "pool_sequence": 895,
+      "title": "В Шотландии открыли специальный курс по безопасности нейросетей и роботов",
+      "source_url": "https://www.hw.ac.uk/news/2026/heriot-watt-launches-robotics-and-ai-training-course-in-neural-network-safety",
+      "claimed_at": "2026-12-08T05:43:03+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-b044896ed047bcf8",
+      "pool_sequence": 904,
+      "title": "GitHub подключила Copilot ещё к 17 внешним сервисам",
+      "source_url": "https://superpowerdaily.com/posts/github-connects-copilot-to-17-more-services-including-azure-devops-and-trello",
+      "claimed_at": "2026-12-08T05:43:03+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-88382f84e5fe32b3",
+      "pool_sequence": 911,
+      "title": "Производители роботов взялись за автоматизацию птицеферм",
+      "source_url": "https://theaiinsider.tech/2026/12/03/speria-and-apelie-robotics-partner-to-explore-robots-for-poultry-farming",
+      "claimed_at": "2026-12-08T05:43:03+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-1da9b556995706c4",
+      "pool_sequence": 914,
+      "title": "«ИИ-агент» стал словом года в российской науке",
+      "source_url": "https://наука.рф/news/ii-agent-stal-slovom-goda-v-nauke-2026",
+      "claimed_at": "2026-12-08T05:43:03+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
