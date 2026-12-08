@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Первый проход 8 декабря: только уже подтверждённые связи опубликованных статей. Исходные доказательства сохранены, нерешённые доказательства остаются в очереди. Публичный реестр не изменяется.",
+  "registry_commit": "736303870662eccd404c58ce9e15864b37bc0a66",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "z-ai",
+        "name": "Z.AI",
+        "status": "candidate",
+        "first_seen": "2026-11-23",
+        "evidence": [
+          {
+            "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+            "source_url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+          "decision": "registered",
+          "registry_key": "z-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "moonshot-ai",
+        "name": "Moonshot AI",
+        "status": "candidate",
+        "first_seen": "2026-11-24",
+        "evidence": [
+          {
+            "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+            "source_url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+          "decision": "registered",
+          "registry_key": "moonshot-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ai2",
+        "name": "Ai2 (Allen Institute for AI)",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "ai2-theorizer-scientific-hypotheses-20261119",
+            "source_url": "https://allenai.org/blog/theorizer-in-asta"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai2-theorizer-scientific-hypotheses-20261119",
+          "decision": "registered",
+          "registry_key": "ai2"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "john-deere",
+        "name": "John Deere",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "john-deere-orchard-ai-acquisition-20261119",
+            "source_url": "https://www.deere.com/en-us/john-deere-news/john-deere-acquires-orchard-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "john-deere-orchard-ai-acquisition-20261119",
+          "decision": "registered",
+          "registry_key": "john-deere"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "orchard-ai",
+        "name": "Orchard AI",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "john-deere-orchard-ai-acquisition-20261119",
+            "source_url": "https://www.deere.com/en-us/john-deere-news/john-deere-acquires-orchard-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "john-deere-orchard-ai-acquisition-20261119",
+          "decision": "registered",
+          "registry_key": "orchard-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ideogram",
+        "name": "Ideogram",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "ideogram-4-6-image-editing-20261119",
+            "source_url": "https://ideogram.ai/models/4.6/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ideogram-4-6-image-editing-20261119",
+          "decision": "registered",
+          "registry_key": "ideogram"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "university-of-bristol",
+        "name": "University of Bristol",
+        "status": "candidate",
+        "first_seen": "2026-11-28",
+        "evidence": [
+          {
+            "article_id": "bristol-smart-walker-saw-20261118",
+            "source_url": "https://www.bristol.ac.uk/news/2026/november/bristol-researchers-develop-pioneering-technology-to-support-independent-living.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "bristol-smart-walker-saw-20261118",
+          "decision": "registered",
+          "registry_key": "university-of-bristol"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "kaspersky",
+        "name": "Лаборатория Касперского",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "kaspersky-ai-firewall-20261127",
+            "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "kaspersky-ai-firewall-20261127",
+          "decision": "registered",
+          "registry_key": "kaspersky"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ant-group",
+        "name": "Ant Group",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "ming-image-02-design-20261126",
+            "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "decision": "registered",
+          "registry_key": "ant-group"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "inclusionai",
+        "name": "InclusionAI",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "ming-image-02-design-20261126",
+            "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "decision": "registered",
+          "registry_key": "inclusionai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "malspark",
+        "name": "Malspark",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "hugging-face-malicious-gguf-models-20261127",
+            "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "hugging-face-malicious-gguf-models-20261127",
+          "decision": "registered",
+          "registry_key": "malspark"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "koppar",
+        "name": "Koppar",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "koppar-ai-usb-modem-20261128",
+            "source_url": "https://koppar.ai/blog/lte-modem-bring-up/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "koppar-ai-usb-modem-20261128",
+          "decision": "registered",
+          "registry_key": "koppar"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "stanford-university",
+        "name": "Stanford University",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+            "source_url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+          "decision": "registered",
+          "registry_key": "stanford-university"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "cybernucleus",
+        "name": "CyberNucleus Pty Ltd",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "ai-four-digital-housekeeping-20261130",
+            "source_url": "https://aibridge.sh/changelog"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-four-digital-housekeeping-20261130",
+          "decision": "registered",
+          "registry_key": "cybernucleus"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "dartmouth-college",
+        "name": "Dartmouth College",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+            "source_url": "https://home.dartmouth.edu/news/2026/11/dartmouth-pilot-new-approaches-ai-education"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-education-learning-evidence-dartmouth-20261120",
+          "decision": "registered",
+          "registry_key": "dartmouth-college"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "kimi",
+        "name": "Kimi",
+        "company": "moonshot-ai",
+        "status": "candidate",
+        "first_seen": "2026-11-24",
+        "evidence": [
+          {
+            "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+            "source_url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "us-china-ai-chip-distillation-curbs-20261126",
+          "decision": "registered",
+          "registry_key": "kimi"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "astra-for-law",
+        "name": "Astra for Law",
+        "company": "openai",
+        "status": "candidate",
+        "first_seen": "2026-11-26",
+        "evidence": [
+          {
+            "article_id": "openai-astra-for-law-20261117",
+            "source_url": "https://openai.com/index/astra-law-6-2/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "openai-astra-for-law-20261117",
+          "decision": "registered",
+          "registry_key": "astra-for-law"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "autocorrode",
+        "name": "AutoCorrode",
+        "company": "amazon",
+        "status": "candidate",
+        "first_seen": "2026-11-26",
+        "evidence": [
+          {
+            "article_id": "amazon-autocorrode-isabelle-20261118",
+            "source_url": "https://www.amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "amazon-autocorrode-isabelle-20261118",
+          "decision": "registered",
+          "registry_key": "autocorrode"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "microsoft-decision",
+        "name": "Microsoft Decision",
+        "company": "microsoft",
+        "status": "candidate",
+        "first_seen": "2026-11-26",
+        "evidence": [
+          {
+            "article_id": "microsoft-decision-1-1-20261117",
+            "source_url": "https://commandline.microsoft.com/microsoft-decision-model-ga/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "microsoft-decision-1-1-20261117",
+          "decision": "registered",
+          "registry_key": "microsoft-decision"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "theorizer",
+        "name": "Theorizer",
+        "company": "ai2",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "ai2-theorizer-scientific-hypotheses-20261119",
+            "source_url": "https://allenai.org/blog/theorizer-in-asta"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai2-theorizer-scientific-hypotheses-20261119",
+          "decision": "registered",
+          "registry_key": "theorizer"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "fruitscope-vision",
+        "name": "FruitScope Vision",
+        "company": "orchard-ai",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "john-deere-orchard-ai-acquisition-20261119",
+            "source_url": "https://www.orchard.ai/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "john-deere-orchard-ai-acquisition-20261119",
+          "decision": "registered",
+          "registry_key": "fruitscope-vision"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "canary-ai",
+        "name": "Canary AI",
+        "company": "orchard-ai",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "john-deere-orchard-ai-acquisition-20261119",
+            "source_url": "https://www.orchard.ai/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "john-deere-orchard-ai-acquisition-20261119",
+          "decision": "registered",
+          "registry_key": "canary-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ideogram-4-6",
+        "name": "Ideogram 4.6",
+        "company": "ideogram",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "ideogram-4-6-image-editing-20261119",
+            "source_url": "https://ideogram.ai/models/4.6/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ideogram-4-6-image-editing-20261119",
+          "decision": "merged_family",
+          "registry_key": "ideogram"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "saw-smart-walker",
+        "name": "SAW",
+        "company": "university-of-bristol",
+        "status": "candidate",
+        "first_seen": "2026-11-28",
+        "evidence": [
+          {
+            "article_id": "bristol-smart-walker-saw-20261118",
+            "source_url": "https://www.bristol.ac.uk/news/2026/november/bristol-researchers-develop-pioneering-technology-to-support-independent-living.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "bristol-smart-walker-saw-20261118",
+          "decision": "registered",
+          "registry_key": "saw-smart-walker"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "kaspersky-ai-firewall",
+        "name": "Kaspersky AI Firewall",
+        "company": "kaspersky",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "kaspersky-ai-firewall-20261127",
+            "source_url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "kaspersky-ai-firewall-20261127",
+          "decision": "registered",
+          "registry_key": "kaspersky-ai-firewall"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ming-image",
+        "name": "Ming-Image",
+        "company": "inclusionai",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "ming-image-02-design-20261126",
+            "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "decision": "registered",
+          "registry_key": "ming-image"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ling",
+        "name": "Ling",
+        "company": "inclusionai",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "ming-image-02-design-20261126",
+            "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ming-image-02-design-20261126",
+          "decision": "registered",
+          "registry_key": "ling"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "gguf-radar",
+        "name": "gguf-radar",
+        "company": "malspark",
+        "status": "candidate",
+        "first_seen": "2026-11-29",
+        "evidence": [
+          {
+            "article_id": "hugging-face-malicious-gguf-models-20261127",
+            "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "hugging-face-malicious-gguf-models-20261127",
+          "decision": "registered",
+          "registry_key": "gguf-radar"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ai-bridge",
+        "name": "AI Bridge",
+        "company": "cybernucleus",
+        "status": "candidate",
+        "first_seen": "2026-11-30",
+        "evidence": [
+          {
+            "article_id": "ai-four-digital-housekeeping-20261130",
+            "source_url": "https://aibridge.sh/changelog"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-four-digital-housekeeping-20261130",
+          "decision": "registered",
+          "registry_key": "ai-bridge"
+        }
+      ]
+    }
+  ]
+}
