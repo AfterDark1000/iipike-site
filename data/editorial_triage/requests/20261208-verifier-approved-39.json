@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "action": "verification_approve",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "pool_id": "n-e8d37cc47b6c4e44",
+      "sequence": 1024,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Атрибутировать диагноз и подтверждение механиком владельцу автомобиля; не утверждать независимую проверку редакцией или доказанную универсальную диагностическую способность. Оригинальный рассказ появился не позднее 3 декабря; 6 декабря — дата перепечатки iXBT. Точная календарная дата Reddit-поста не установлена (страница показывает относительную дату). Исходная аудиозапись, спектрограмма и документы автосервиса независимо не проверены. Поиск дублей по ключам в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного дубля. Полная сверка черновиков обеих веток, выпускной очереди и коротких candidates/approved/released не выполнена.",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/",
+          "finding": "Первичный рассказ пользователя, условия анализа и заявленное подтверждение механиком."
+        },
+        {
+          "url": "https://www.techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis",
+          "finding": "Датированный пересказ 3 декабря, ссылка на оригинал."
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+          "finding": "Пересказ 5 декабря, параметры эксперимента."
+        },
+        {
+          "url": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
+          "finding": "Перепечатка 6 декабря со ссылкой на Tom's Hardware."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b493ac62495464b4",
+      "sequence": 1065,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Скорость Qwen4 в этом прогоне не измерена; не заявлять универсальное превосходство. Авторский тест; есть противоречие между таблицей и текстом по русскому языку Qwen4, часть тестов ограничена стендом. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://habr.com/ru/articles/1116306/",
+          "finding": "Оригинальная методика и таблица."
+        },
+        {
+          "url": "https://ai-vestnik.ru/news/qwen4-oboshyol-gigachat4-i-inkling-v-benchmarke-iz-43-zadaniy-dlya-lokalnyh-gguf-e78229",
+          "finding": "Пересказ 5 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-6bbdbf3f13e64cef",
+      "sequence": 1090,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Это анонс временной демонстрационной площадки, не открывшийся постоянный магазин. На 8 декабря мероприятие ещё впереди. Прямая официальная страница OpenAI или оригинал пресс-релиза не найдены; источники — несколько СМИ со ссылкой на компанию. Регистрация самостоятельно не проверена. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261207025900017?section=industry%2Ftechnology-science",
+          "finding": "Yonhap, сообщение со ссылкой на OpenAI."
+        },
+        {
+          "url": "https://nwww.newsis.com/view/NISX20261207_0003898373",
+          "finding": "Даты, место, программа, запись и цитата представителя."
+        },
+        {
+          "url": "https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/",
+          "finding": "Англоязычное подтверждение сообщения."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3cf5cf1a600ccbf6",
+      "sequence": 1067,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Не описывать как одновременную отправку 500 роботов 6 декабря. Новость 4 декабря — соглашения и заявленный накопленный масштаб развёртывания. Число и функции сообщены компанией; независимый подсчёт, распределение по типам и степень автономности не установлены. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+          "finding": "Первичный датированный анонс соглашений и развёртывания."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-f922d84ea97852ee",
+      "sequence": 1106,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Атрибутировать автору, указать дату 6 декабря. Не называть это новой версией Android или официальной функцией Xiaomi/Claude. Исходный пост напрямую не открыт, точная модель телефона, команды, настройки и долговременная работоспособность не проверены. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/inicolasprieto",
+          "finding": "Зеркало испаноязычного заявления."
+        },
+        {
+          "url": "https://wccftech.com/claude-debloat-xiaomi-phone-senior-friendly-android-setup/",
+          "finding": "Индексированная публикация от 7 декабря; прямое открытие не удалось."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/a-simplified-android-phone-for-grandparents-debloated-wi-014284.html",
+          "finding": "Датированная карточка."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-bd777097327f35b4",
+      "sequence": 1134,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Датировать оригинал 6 декабря, обсуждение 7 декабря. Атрибутировать наблюдения автору; не выдавать пример с GoPro за независимо подтверждённый конкретный эксперимент. Названия конкретных систем, код, число пользователей и измеренная эффективность не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "finding": "Оригинальная датированная заметка участника."
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50797510",
+          "finding": "Обсуждение заметки."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-5b6ab721735fb77d",
+      "sequence": 1048,
+      "revision": 3,
+      "decision": "hot",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Атрибутировать обвинения Bloomberg, не утверждать вступивший в силу приговор. 15000 — запросы и ответы в исследованных логах, не число актов кражи. Дата расследования 3 декабря. Полный оригинал Bloomberg недоступен; точный правовой статус и даты инцидента не установлены. По Float нет доказательств утечки данных клиентов или партнёров. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://float.energy/news/a-statement-from-float",
+          "finding": "Первичное заявление компании 3 декабря."
+        },
+        {
+          "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+          "finding": "Оригинал расследования недоступен."
+        },
+        {
+          "url": "https://aicodingnews.si/news/2026/12/07/float-says-ai-agent-was-used-to-steal/",
+          "finding": "Пересказ заявления соавтора Bloomberg и позиции компании."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-02fa6e14eeb10452",
+      "sequence": 1089,
+      "revision": 3,
+      "decision": "hot",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Исправить географию: китайское исследование, российская публикация от 7 декабря лишь пересказ. Указывать лабораторный эксперимент с доступом к параметрам открытых моделей, не самопроизвольное изменение защиты облачных сервисов. Препринт без установленного рецензирования; экспериментальные результаты авторов не равны независимой репликации или подтверждению для всех моделей. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.05484",
+          "finding": "Первичный препринт, дата и результат."
+        },
+        {
+          "url": "https://dataphoenix.info/news/qwen3-5-2b-harmbench-model-edit-preprint",
+          "finding": "Указаны китайские исследовательские организации и статус препринта."
+        },
+        {
+          "url": "https://www.ict-online.ru/news/II-agenty-nauchilis-samostoyatel-no-oslablyat-zashchitu-neirosetei-336750",
+          "finding": "Российский пересказ прямо называет китайских учёных."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-9f93afaf300b2cca",
+      "sequence": 1092,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Датировать интервью 6 декабря. Это позиция Альтмана и предложение общих ограничений, не заключённое соглашение или принятый норматив. Английская фраза в сторонней расшифровке: «I think we are going to need common limits about how fast and how far that is allowed to go». Точная расшифровка сторонняя, аудио самостоятельно не прослушано; конкретные пороги, участники и механизм применения не названы. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+          "finding": "Оригинальный выпуск подкаста."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+          "finding": "Видео интервью от 6 декабря."
+        },
+        {
+          "url": "https://podcasts.whipscribe.com/the-a16z-show/sam-altman-were-on-the-eve-of-the-singularity",
+          "finding": "Сторонняя транскрипция, фрагмент 9:36."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-e25e3ad6d2abc68c",
+      "sequence": 1055,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Передавать как оценочное сравнение потенциальной угрозы, не утверждение о существующем оружии. Английский заголовок использует digital nuclear weapon, не bomb. Полная стенограмма и точная дословная фраза не проверены; видео не прослушано. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=uE-rFdhpKag",
+          "finding": "Видеофрагмент Fox News, дата и формулировка заголовка."
+        },
+        {
+          "url": "https://www.reaganfoundation.org/reagan-institute/press-releases/omb-director-russell-vought-cia-director-john-ratcliffe-to-speak-during-saturday",
+          "finding": "Официальное подтверждение даты и участника."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-7a947fbed342e0d7",
+      "sequence": 1035,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Указать дату 1 декабря и метрику pass³; не путать с долей отдельных успешных попыток. Оценка конкретных агентных конфигураций в симуляции. Тест создан Scale, не измеряет все реальные рабочие ситуации. Закрытые задачи и отсутствие собственной репликации ограничивают проверку. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://labs.scale.com/blog/cooperation-bench",
+          "finding": "Датированный официальный анонс и устройство теста."
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/cooperation-bench",
+          "finding": "Метрики и рейтинг."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1432183c789ee280",
+      "sequence": 1037,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Не называть общедоступной бесплатной функцией для всех пользователей Windows. Указать расширение preview, страны и тарифы. Самостоятельный запуск не проводился; дата выхода для остальных стран и пользователей не названа. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+          "finding": "Первичный анонс, доступность и ограничения."
+        },
+        {
+          "url": "https://support.microsoft.com/en-au/microsoft-365-copilot/get-started-with-copilot-code",
+          "finding": "Официальная документация."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-5e8bed1a8d398b41",
+      "sequence": 1064,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Не называть $12000 чистой экономией; учитывать оценку времени, подписки и гипотетические расходы на подрядчика. Автор применял также ChatGPT Pro и Grok. Коммерческое предложение и затраты не подтверждены документами; смета основана на оценках самого автора. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://habr.com/ru/articles/1116462/",
+          "finding": "Первичный рассказ и дополненная смета на 6 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-77aa6b05d6e9477f",
+      "sequence": 1086,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Не утверждать полную замену облачных моделей для всех пользователей или полную отмену подписки: автор говорит о сокращении использования и личных задачах. Метрики HN — снимок выдачи. Частные тесты автора не опубликованы, равенство передовым облачным моделям не доказано; автор сам оговаривает скорость и параллелизм. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "finding": "Оригинальное датированное эссе."
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50783316",
+          "finding": "Обсуждение и снимок показателей."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3e5c065b10c82d79",
+      "sequence": 1093,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Указывать дату 3 декабря и конкретные задания в играх, не прохождение всех игр целиком; сравнение зависит от оболочки агента. Препринт и собственный эксперимент авторов; не независимое измерение универсальных игровых способностей. Код самостоятельно не запускался. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.05164",
+          "finding": "Дата, аннотация."
+        },
+        {
+          "url": "https://arxiv.org/html/2612.05164v1",
+          "finding": "Полный HTML, методика, таблица 4 и результаты."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-7dae7954e0fdf9c2",
+      "sequence": 1133,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом; соблюдать фактологические ограничения. Не утверждать доказанное применение ИИ в определённых компонентах игры; уведомление содержит условную формулировку. Не приписывать удаление реакции игроков без подтверждения. SteamDB history не открылся; хронология опирается на свидетельства СМИ. Причина изменений и публичный ответ EA не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://store.steampowered.com/app/2494670/Marvels_Iron_Man/",
+          "finding": "Первичная текущая страница и точный смысл уведомления."
+        },
+        {
+          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+          "finding": "Датированное свидетельство удаления и восстановления."
+        },
+        {
+          "url": "https://www.destructoid.com/ea-iron-man-reportedly-aidisclosure-steam-page-now-its-gone/",
+          "finding": "Второе свидетельство, индексированный заголовок."
+        },
+        {
+          "url": "https://steamdb.info/app/2494670/history/",
+          "finding": "История изменений недоступна."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b2bccf2ba5e82cc2",
+      "sequence": 1077,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Уточнить квантование, модель, перенос данных в RAM и авторский характер измерений. 24 ГБ — видеопамять, не общий объём памяти системы. Ускорение 14,7% измерено на A100 и MI300X, не L4. Независимый запуск не выполнен; заявленные тесты качества ограничены, необходимы системная RAM и специфичная реализация; Qwen4 интеграции SGLang/vLLM ещё планируются. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://zellige.ai/research/basinkv-qwen4",
+          "finding": "Датированный технический отчёт разработчика с конфигурацией и ограничениями."
+        },
+        {
+          "url": "https://github.com/zellige-ai/basinkv",
+          "finding": "Публичный код и таблицы тестов."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-289f3cc1d333f197",
+      "sequence": 1108,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указывать квантованную версию, 64 ГБ системной RAM, кастомный движок и дату 6 декабря. Не утверждать, что 70 ГБ весов целиком поместились в VRAM или что измерена скорость в реальном времени. Точный объём VRAM, распределение памяти, скорость/задержка и код порта не установлены; видео не воспроизведено, заявление доступно в зеркале. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://teapawt.org/_ryu15_",
+          "finding": "Зеркало авторского сообщения с конфигурацией и NVFP4."
+        },
+        {
+          "url": "https://github.com/higurashi-ai/Haru",
+          "finding": "Официальная документация и дата выпуска."
+        },
+        {
+          "url": "https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview",
+          "finding": "Карточка базовой модели и требования BF16."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/real-time-122b-voice-model-running-on-two-v100s-140060.html",
+          "finding": "Индексированная карточка демонстрации."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1b7e48529f6bdcca",
+      "sequence": 1103,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Дату открытия уточнить: 5–6 декабря, не 7 декабря. Не переносить показатели на произвольные модели/обычные ПК; опубликованный движок не является универсальным подключаемым ускорителем. Числа извлечены из вторичного разбора технического отчёта, сам PDF не анализировался; независимая проверка отсутствует. Требуется специфическое оборудование и адаптация модели. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://github.com/MiniMax-AI/MFlashKV",
+          "finding": "Первичный репозиторий и README."
+        },
+        {
+          "url": "https://neuralbrew.ai/en/articles/2026/12/minimax-mflashkv-ssd-kv-cache-open-source-limits/",
+          "finding": "Дата, измерения и границы применимости по техническому отчёту."
+        },
+        {
+          "url": "https://www.advanceintelligence.ai/2026-12-06",
+          "finding": "Датированное сообщение об открытии кода 6 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-698387c876a4a3f3",
+      "sequence": 1032,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указывать реконструкцию части города, не всего Парижа; дата 3 декабря. Не обещать исторически точную копию. Рабочая интерактивная сцена, исходный код и точность геометрии не проверены; доступно зеркало авторского заявления. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://teapaw.org/GeokenAI/status/2128518276821160237",
+          "finding": "Зеркало исходного датированного поста."
+        },
+        {
+          "url": "https://github.com/sandbase-lab/awesome-gemini-4-neon",
+          "finding": "Сторонний каталог упоминает Three.js-сцену."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-caa4fe516e0b2ac1",
+      "sequence": 1105,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Описывать как авторскую виртуальную реконструкцию части Токио, а число зданий как заявленное; не как точную цифровую копию всех зданий города. Исходные картографические данные, соответствие геометрии, код и число зданий независимо не проверены, видео не воспроизведено. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/Kaiven_official",
+          "finding": "Зеркало авторского текста и упоминание видео."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/tokyo-regenerated-341-535-buildings-from-one-map-198995.html",
+          "finding": "Индексированная датированная карточка."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-901c4d99153030e5",
+      "sequence": 1107,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указать, что это программная визуализация, а $23 — оценка автора по API-тарифам, не проверенный счёт. Версия Sonnet 5.6 не подтверждена разработчиком. Полный ролик, код и расход токенов не проверены; карточка напрямую не открылась, текст доступен в индексе и зеркалах. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://nitter.cf/RezAIT00",
+          "finding": "Индексированное зеркало заявления от 6 декабря."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/a-living-city-music-box-coded-from-one-prompt-234759.html",
+          "finding": "Индексированная карточка с исходной цитатой; прямое открытие не удалось."
+        },
+        {
+          "url": "https://www.sotwe.com/ridho_mrr",
+          "finding": "Зеркало ретвита с оценкой стоимости."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-19b7744338a72b54",
+      "sequence": 1109,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Уточнить, что отображаемые координаты расчётные, не GPS и не гарантированное местоположение всех машин. Миллион запросов — HTTP-запросы, не пользователи; цифры по словам автора. Дата события 2–5 декабря, не 7 декабря. Сайт карты не открылся; статистика посещений и корректность расчёта не проверены независимо. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://github.com/marselnenaj/tiny-maps",
+          "finding": "Первичный открытый репозиторий."
+        },
+        {
+          "url": "https://maps.nenaj.at/wien",
+          "finding": "Адрес карты, прямое открытие недоступно."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/live-vienna-transit-map-built-with-claude-hits-1m-reques-813754.html",
+          "finding": "Индексированная карточка с цитатой автора и датой."
+        },
+        {
+          "url": "https://xitter.gq/Cl__An",
+          "finding": "Индексированное зеркало ответа автора о расчётных координатах."
+        },
+        {
+          "url": "https://www.teapaw.org/ajeshks",
+          "finding": "Индексированное зеркало сообщений от 2–3 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-98686804fc53b119",
+      "sequence": 1110,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Это авторский игровой прототип с участием человека, не самостоятельное создание физического автомобиля нейросетью. 15 часов и доля работы — заявления автора. Прямой пост X не открылся; доступны кадры и вторичная реконструкция процесса. Исходники и игровая сборка не проверены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+          "finding": "Ссылка на оригинал из разбора; не открылся."
+        },
+        {
+          "url": "https://opendrama.ai/create/wiki/bathtub-buggy-unity-6-hermes-agent-meshy-t3-15-hours",
+          "finding": "Датированный разбор с кадрами и описанием ручной работы."
+        },
+        {
+          "url": "https://instalker.org/Stefan_3D_AI",
+          "finding": "Индексированное зеркало авторского заявления."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-9dd5b16707615112",
+      "sequence": 1111,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Называть самостоятельным движком с принципами, напоминающими Nanite, не переносом кода Epic Nanite. Участие Gemini по заявлению автора. Дата 5 декабря. Демо-страница открыта, но графический запуск и производительность не проверены. Не установлены точная лицензия и объём вклада ИИ. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://github.com/ericflo/webgpu-virtual-mesh",
+          "finding": "Первичный репозиторий и документация."
+        },
+        {
+          "url": "https://webgpu-virtual-mesh.neuralcolumn.com/",
+          "finding": "Доступная демо-страница."
+        },
+        {
+          "url": "https://www.xitter.gq/ericflo/status/2129085785773338991",
+          "finding": "Зеркало датированного сообщения автора."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-993244b4882702ec",
+      "sequence": 1042,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. 15% роста урожайности и 20% экономии удобрений — оценки разработчиков, не измеренные результаты полевых испытаний. Дата демонстрации 2–4 декабря, не 6 декабря. Нет количественных результатов точности распознавания, полевых испытаний и экономической эффективности. На сайте института найдено упоминание анонса, полная отдельная первичная публикация не получена. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://earth.spbu.ru/",
+          "finding": "Официальный сайт института с упоминанием представления разработки на конгрессе."
+        },
+        {
+          "url": "https://1prime.ru/20261202/robot-875742899.html?chat_room_id=875742899",
+          "finding": "Датированное сообщение со ссылкой на пресс-службу."
+        },
+        {
+          "url": "https://poisknews.ru/desyatiletie-nauki-i-tehnologij/predstavleno-na-kmu-nazemnyj-robot-agroskaut-zaglyanet-pod-listya-i-najdet-bolezni-nevidimye-s-drona/",
+          "finding": "Подробности интервью проректора, условия и ограничения."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3497e6dee9449e3a",
+      "sequence": 1044,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Не утверждать одновременное подключение всех 500 именно 4 декабря; это накопленный масштаб к дате анонса. Не называть публично доступным релизом. Цифра 500 и результаты сообщены Amazon; независимый подсчёт, конкретные типы машин и степень автономности не установлены. Технический PDF не изучался. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://far.amazon/blog/far-1-base/",
+          "finding": "Официальный анонс 4 декабря, раздел Already in production."
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+          "finding": "Официальное пояснение архитектуры и внутреннего статуса."
+        },
+        {
+          "url": "https://robotsbeat.com/amazon-far-1-robotics-model-500-production-robots/",
+          "finding": "Вторичное подтверждение сообщения."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-f06aa3bae82d333e",
+      "sequence": 1046,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Датировать работу 3 декабря; 98% — среднее по десяти задачам, 20 минут — отдельные длительные прогоны, не каждый тест. Результаты авторов, независимой репликации и самостоятельного просмотра полного непрерывного видео нет. Обучение включало корректировки человека. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.41908",
+          "finding": "Первичная работа, дата, методика, результаты."
+        },
+        {
+          "url": "https://www.teapaw.org/GalbotRobotics/status/2128899884032155882",
+          "finding": "Зеркало сообщения Galbot."
+        },
+        {
+          "url": "https://robrief.com/en/articles/galbot-robopser-pen-spinning-zero-to-98-percent",
+          "finding": "Вторичное описание результатов."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b904ed37b52dc32c",
+      "sequence": 1051,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Не приписывать управление только Claude или локальное исполнение на дроне; это эксперимент с защитным контуром. Авторский блог не открылся, видео не воспроизведено; независимые повторные испытания не найдены. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "finding": "Первичная ссылка недоступна."
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+          "finding": "Подробный пересказ и ссылки на видео."
+        },
+        {
+          "url": "https://runtimewire.com/article/claude-found-a-wall-picture-from-a-100-drone-nine-seconds-at-a-time",
+          "finding": "Пересказ 5 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-23fe6ebbc27cd989",
+      "sequence": 1087,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указывать синтетическую историю, а не реальную работающую компанию. Пять месяцев — заявленный охват данных, не длительность существования сервиса. Прямое обсуждение HN недоступно; полные наборы исторических данных и их пятимесячная глубина не проверены, сервис не запускался. Показатели HN Showcase 2 балла/0 комментариев — снимок, не текущий счётчик. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://elyro.ai/",
+          "finding": "Первичный сайт, работа продукта, функции и тарифы."
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50790026",
+          "finding": "Оригинальный Show HN; прямое открытие не удалось."
+        },
+        {
+          "url": "https://hnshowcase.com/post/50790026/a-simulated-company-with-5-months-of-history-to-test-ai-agen",
+          "finding": "Зеркало заголовка, автора и даты Show HN."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-a73750df2e1df70b",
+      "sequence": 1113,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указывать альфа-версию с ограниченным доступом, а не общедоступный релиз или полную автономную анимацию любой иллюстрации. Открытый код только планируется, если верить заявлению автора. Код, полноценная демонстрация и независимые результаты не проверены. Ранний прототип существовал до декабря. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://www.nitter.cf/lnkiai/status/2129163643992580528",
+          "finding": "Индексированное зеркало сообщения о выпуске альфы; прямое открытие недоступно."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/ai-drives-cubism-editor-to-turn-one-illustration-into-a-178612.html",
+          "finding": "Карточка проекта."
+        },
+        {
+          "url": "https://karasukami.com/en/news/lnkiai-live2d-modeling-agent-cubism-editor/",
+          "finding": "Более ранняя разработка управления Cubism."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-b03c66734a114c8a",
+      "sequence": 1114,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Называть неофициальным пользовательским питомцем/набором анимаций для поддерживающего их Codex Desktop, не самостоятельным ИИ-агентом. Дата подборки 7 декабря. Не устанавливался и не запускался; точная дата первого коммита не проверена. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://github.com/OrangeOrcaDraws/gpt-chan-codex-pet",
+          "finding": "Исходный репозиторий, лицензия, инструкция и перечень состояний."
+        },
+        {
+          "url": "https://teapaw.org/OrangeOrcaDraws",
+          "finding": "Зеркало сообщения автора."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/gpt-chan-a-custom-pet-for-codex-desktop-675874.html",
+          "finding": "Датированная индексированная карточка."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-23a23dc42140f6b1",
+      "sequence": 1056,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Не считать каждую статью полностью доказанной; нет официального фиксированного числа. Репозитории появились 2–4 декабря по сторонним данным. Не пересчитан корпус, не проверены все доказательства и соответствие исходным статьям. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+      "sources": [
+        {
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "finding": "Официальный README и ограничения."
+        },
+        {
+          "url": "https://theindependentai.com/hype-or-fact/deepmind-formal-papers-28000-claim",
+          "finding": "Сторонние подсчёты."
+        },
+        {
+          "url": "https://ai.info/news/deepmind-formal-papers-lean-ai",
+          "finding": "Подсчёт 24223 папок на 6 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-5dc58970dfba4d7b",
+      "sequence": 1112,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Формулировать как заявление проекта о 109 математических результатах; не утверждать, что независимо подтверждено решение 109 ранее открытых гипотез. Улучшение границы не обязательно решает задачу целиком. Формальная проверка не устанавливает научную новизну. Не воспроизведены Lean-сборки, не проверены все 109 исходных формулировок, история публикаций и открытый статус каждой задачи. Независимое признание математиками не установлено. Внутренние аудиты проекта не равны внешнему рецензированию. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://github.com/LuminaBench/solved-conjectures",
+          "finding": "Репозиторий с каталогом и описанием процедуры проверки."
+        },
+        {
+          "url": "https://teapawt.org/LuminaBench/status/2129305912900981027",
+          "finding": "Зеркало заявления автора и ссылка на репозиторий."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-edc34a339ee12690",
+      "sequence": 1033,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Датировать оригинал 30 ноября, не 5 декабря. Текстовыми запросами генерировалось видео, но монтаж выполнялся отдельно. Это трейлер, не полный фильм. Полное видео и проектные файлы не изучены, отсутствие референсов подтверждается только словами автора. Проверены ключевые слова в полном пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md. Полная сверка stories обеих веток и выпускных/коротких очередей не выполнена; отсутствие других дублей не гарантируется.",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/ToshiArte/status/2127507975715660106",
+          "finding": "Зеркало датированного сообщения автора и перечень инструментов."
+        },
+        {
+          "url": "https://thegenerated.com/notes/toshi-s-dust-before-the-storm-throws-horses-quad-20261202",
+          "finding": "Вторичная публикация 2 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-7cde6255884543ff",
+      "sequence": 1116,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждён резерв для тематической подборки; не выпускать отдельно до утверждения состава. Указать автора и использование генератора, не утверждать автономное создание фильма целиком. Дата поста 6 декабря, подборки 7 декабря. Полный фильм не просмотрен, длительность взята из карточки. Сценарий, монтаж, звук, дополнительные инструменты и степень участия человека не установлены. Поиск дублей по тематическим ключам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md не выявил конкретного оригинала; черновики stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены. Отсутствие дубля не гарантировано.",
+      "sources": [
+        {
+          "url": "https://teapawt.org/everestchris6/status/2129647263010222242",
+          "finding": "Зеркало авторского поста."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/a-short-film-called-the-ai-apocalypse-made-with-seedance-222242.html",
+          "finding": "Индексированная карточка, длительность и инструмент."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-51e44fa8a35ed40d",
+      "sequence": 1085,
+      "revision": 3,
+      "decision": "reject",
+      "reason": "Утверждено отклонение дубля; оригинал №1056. Не утверждать, что доказаны все результаты почти 28 тысяч работ. Число — меняющийся сторонний подсчёт, а проверка Lean относится к формализованным утверждениям и их допущениям, не к точности перевода всей статьи. Самостоятельный полный подсчёт и проверка всех формализаций не выполнены; точное число на текущий момент и дата публичного открытия не установлены независимо. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "finding": "Первичный README, лицензия и предупреждения."
+        },
+        {
+          "url": "https://theindependentai.com/hype-or-fact/deepmind-formal-papers-28000-claim",
+          "finding": "Сторонняя проверка даты и меняющихся подсчётов."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-df416fe8b6555b00",
+      "sequence": 1098,
+      "revision": 3,
+      "decision": "reject",
+      "reason": "Утверждено отклонение дубля; оригинал №1036. Указать 2 декабря как дату оригинального сообщения и атрибуцию The Information. Не утверждать независимо доказанное копирование, успех дистилляции или официальное признание блокировок Google. Доступен индексированный фрагмент оригинала; полный текст и технические доказательства, имена конкретных компаний и официальный ответ Google не установлены. Поиск дублей по ключевым словам во всём пуле, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md выполнен; stories обеих веток, выпускная очередь и краткие candidates/approved/released полностью не проверены.",
+      "sources": [
+        {
+          "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+          "finding": "Индексированный оригинал со ссылкой на источники."
+        },
+        {
+          "url": "https://www.benzinga.com/content/63817896/google-s-gemini-becomes-hottest-distillation-target-china-after-rivals-crack-down",
+          "finding": "Пересказ 2 декабря, 19:00 ET."
+        },
+        {
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "finding": "Пересказ 5 декабря того же сообщения."
+        },
+        {
+          "url": "https://www.techmeme.com/261202/p47",
+          "finding": "Датированная ссылка на оригинал и упоминание блокировок."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-fd5204008becf4bd",
+      "sequence": 1091,
+      "revision": 3,
+      "decision": "reject",
+      "reason": "Утверждено отклонение дубля; оригинал №540. Не представлять перепечатку от 6–7 декабря как новый анонс и не путать 27 млн уже помеченных с 29 млн прогнозируемых удалений. На 8 декабря исполнение будущей меры ещё не подтверждено. Точное число реально удалённых треков пока неизвестно; оценка 29 млн атрибутируется представителю компании через СМИ. Дубли проверены по ключам в пуле всех статусов, news.json, data/editorial_full_catalog_snapshot.json и editorial_inbox/DZEN_QUEUE.md; полный просмотр stories обеих веток, выпускной очереди и кратких candidates/approved/released не выполнен.",
+      "sources": [
+        {
+          "url": "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+          "finding": "Политика от 24 ноября, дата начала запрета."
+        },
+        {
+          "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+          "finding": "Официальная заметка 25 ноября с числом 27 млн и условиями."
+        },
+        {
+          "url": "https://mixmag.net/read/tidal-ban-ai-generated-track-entirely-december-news",
+          "finding": "Цитата Robert Andersen о 29 млн и сроках."
+        },
+        {
+          "url": "https://iipike.ru/articles/tidal-ai-music-ban-20261124/",
+          "finding": "Опубликованная статья по данным news.json."
+        }
+      ]
+    }
+  ]
+}
