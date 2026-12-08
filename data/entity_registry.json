@@ -1213,7 +1213,8 @@
       "name": "METR",
       "description": "Оценка возможностей и рисков ИИ от METR.",
       "article_ids": [
-        "openai-apollo-embedded-evaluations-20261116"
+        "openai-apollo-embedded-evaluations-20261116",
+        "anthropic-metr-report-uk-parliament-20261127"
       ]
     },
     {
@@ -1982,7 +1983,9 @@
       "name": "Stanford University",
       "description": "Исследования искусственного интеллекта Стэнфордского университета.",
       "article_ids": [
-        "ai-education-learning-evidence-dartmouth-20261120"
+        "ai-education-learning-evidence-dartmouth-20261120",
+        "stanford-tracer-icu-delirium-20261120",
+        "ai-scientist-society-agent-swarms-20261121"
       ]
     },
     {
@@ -2263,6 +2266,151 @@
       "description": "Приложения знакомств и вопросы применения ИИ на этих платформах.",
       "article_ids": [
         "claude-secret-dating-recordings-hinge-20261129"
+      ]
+    },
+    {
+      "key": "entergy",
+      "name": "Entergy",
+      "description": "Энергоснабжение инфраструктуры и дата-центров искусственного интеллекта.",
+      "article_ids": [
+        "meta-ai-data-centers-net-zero-20261119"
+      ]
+    },
+    {
+      "key": "mit",
+      "name": "Massachusetts Institute of Technology",
+      "description": "Исследования искусственного интеллекта в науке, медицине и программировании.",
+      "article_ids": [
+        "ai-scientist-society-agent-swarms-20261121",
+        "medical-ai-test-reliability-20261127"
+      ]
+    },
+    {
+      "key": "cirg",
+      "name": "Cryptography Incident Review Group (CIRG)",
+      "description": "Экспертная оценка криптографических исследований и результатов ИИ.",
+      "article_ids": [
+        "claude-post-quantum-cryptography-20261130"
+      ]
+    },
+    {
+      "key": "dana-farber-cancer-institute",
+      "name": "Dana-Farber Cancer Institute",
+      "description": "Исследования применения ИИ в медицине и онкологии.",
+      "article_ids": [
+        "medical-ai-test-reliability-20261127"
+      ]
+    },
+    {
+      "key": "blender-foundation",
+      "name": "Blender Foundation",
+      "description": "Разработка открытого программного обеспечения для трёхмерной графики.",
+      "article_ids": [
+        "ai-indie-visual-cinema-20261127"
+      ]
+    },
+    {
+      "key": "budker-institute-nuclear-physics",
+      "name": "Институт ядерной физики им. Г. И. Будкера СО РАН",
+      "description": "Исследования применения искусственного интеллекта для управления научными установками.",
+      "article_ids": [
+        "gigachat-skif-accelerator-ai-scientist-20261201"
+      ]
+    },
+    {
+      "key": "skif",
+      "name": "ЦКП «СКИФ»",
+      "description": "Научная инфраструктура и применение ИИ для управления ускорительным оборудованием.",
+      "article_ids": [
+        "gigachat-skif-accelerator-ai-scientist-20261201"
+      ]
+    },
+    {
+      "key": "stellantis",
+      "name": "Stellantis",
+      "description": "Разработка автомобилей и применение искусственного интеллекта в инженерных расчётах.",
+      "article_ids": [
+        "mistral-crashtral-car-crash-prediction-20261203"
+      ]
+    },
+    {
+      "key": "booz-allen",
+      "name": "Booz Allen",
+      "description": "Разработка и внедрение технологий ИИ для инфраструктуры и прикладных задач.",
+      "article_ids": [
+        "nvidia-aerial-sense-cellular-drone-tracking-20261201"
+      ]
+    },
+    {
+      "key": "uc-berkeley",
+      "name": "University of California, Berkeley",
+      "description": "Исследования возможностей и надёжности искусственного интеллекта.",
+      "article_ids": [
+        "frontiercs-2-ai-research-code-20261202"
+      ]
+    },
+    {
+      "key": "openeurollm",
+      "name": "OpenEuroLLM",
+      "description": "Европейский исследовательский проект открытых языковых моделей.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "openbmb",
+      "name": "OpenBMB",
+      "description": "Разработка открытых моделей искусственного интеллекта.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "migu-music",
+      "name": "Migu Music",
+      "description": "Музыкальные сервисы и генеративные модели для работы со звуком.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "kimm",
+      "name": "Korea Institute of Machinery and Materials (KIMM)",
+      "description": "Исследования и разработки в области робототехники и применения ИИ.",
+      "article_ids": [
+        "kimm-robot-blood-draw-20261202"
+      ]
+    },
+    {
+      "key": "university-of-pennsylvania",
+      "name": "University of Pennsylvania",
+      "description": "Исследования искусственного интеллекта и его применения в биомедицине.",
+      "article_ids": [
+        "google-cellgemma-cancer-immunotherapy-20261201"
+      ]
+    },
+    {
+      "key": "ai-security-institute",
+      "name": "AI Security Institute (AISI)",
+      "description": "Исследования и испытания безопасности передовых моделей искусственного интеллекта.",
+      "article_ids": [
+        "openai-astra-aisi-zero-energy-20261201"
+      ]
+    },
+    {
+      "key": "io-products",
+      "name": "io Products",
+      "description": "Аппаратные разработки искусственного интеллекта подразделения OpenAI.",
+      "article_ids": [
+        "apple-openai-481-trade-secrets-20261201"
+      ]
+    },
+    {
+      "key": "smirks-and-pangs-acquisition",
+      "name": "Smirks and Pangs Acquisition",
+      "description": "Компания, предложившая приобрести активы Character.AI на аукционе.",
+      "article_ids": [
+        "character-ai-auction-buyer-privacy-20261202"
       ]
     }
   ],
@@ -4070,6 +4218,51 @@
         "google-search-ai-training-controls-20261130"
       ],
       "company": "google"
+    },
+    {
+      "key": "tracer",
+      "name": "TRACER",
+      "description": "Экспериментальная система наблюдения за пациентами реанимации с помощью ИИ.",
+      "article_ids": [
+        "stanford-tracer-icu-delirium-20261120"
+      ],
+      "company": "stanford-university"
+    },
+    {
+      "key": "blender",
+      "name": "Blender",
+      "description": "Открытый редактор трёхмерной графики, используемый в том числе в экспериментах с ИИ.",
+      "article_ids": [
+        "ai-indie-visual-cinema-20261127"
+      ],
+      "company": "blender-foundation"
+    },
+    {
+      "key": "prelude",
+      "name": "Prelude",
+      "description": "Открытая языковая модель европейского проекта OpenEuroLLM.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "openeurollm"
+    },
+    {
+      "key": "minicpm",
+      "name": "MiniCPM",
+      "description": "Семейство компактных моделей искусственного интеллекта, включая модели для локального запуска.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "openbmb"
+    },
+    {
+      "key": "mgc-music",
+      "name": "MGC Music",
+      "description": "Генеративная музыкальная модель с акцентом на китайские музыкальные традиции.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "migu-music"
     }
   ]
 }
