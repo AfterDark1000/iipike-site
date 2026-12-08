@@ -337,23 +337,23 @@ class PublicationQueueTests(unittest.TestCase):
         self.assertTrue(any(call.args and call.args[0] == "BLOCKED_INVALID_STORY:"
                             for call in output.call_args_list))
 
-    def test_spacing_one_hour_and_at_most_one_due(self):
+    def test_spacing_two_hours_and_at_most_one_due(self):
         items = [item("first", 5), item("second", 6)]
         with patch("scripts.site_publication_queue.latest_site_first_publication",
-                   return_value=NOW - dt.timedelta(minutes=59)):
+                   return_value=NOW - dt.timedelta(minutes=119)):
             self.assertIsNone(select_one(items, [], NOW))
         with patch("scripts.site_publication_queue.latest_site_first_publication",
-                   return_value=NOW - dt.timedelta(minutes=60)):
+                   return_value=NOW - dt.timedelta(minutes=120)):
             self.assertEqual(select_one(items, [], NOW)["id"], "first")
         with patch("scripts.site_publication_queue.latest_site_first_publication",
                    return_value=NOW - dt.timedelta(hours=2)):
             self.assertEqual(select_one(items, [], NOW)["id"], "first")
-        self.assertEqual(INTERVAL, dt.timedelta(hours=1))
+        self.assertEqual(INTERVAL, dt.timedelta(hours=2))
 
     def test_manual_target_without_urgency_cannot_jump_older_due_article(self):
         articles = [item("older", 5), item("chosen", 6)]
         with patch("scripts.site_publication_queue.latest_site_first_publication",
-                   return_value=NOW - dt.timedelta(hours=1)):
+                   return_value=NOW - dt.timedelta(hours=2)):
             with self.assertRaisesRegex(ValueError, "cannot bypass the next due"):
                 select_one(articles, [], NOW, target="chosen", urgent=False)
             self.assertEqual(select_one(articles, [], NOW, target="older")["id"],
@@ -380,7 +380,7 @@ class PublicationQueueTests(unittest.TestCase):
             # next normal release; no second post goes out immediately.
             self.assertIsNone(select_one(waiting, rows, NOW))
             self.assertEqual(select_one(waiting, rows,
-                                        NOW + dt.timedelta(minutes=40))["id"],
+                                        NOW + dt.timedelta(minutes=100))["id"],
                              "next-normal")
 
     def test_manual_target_cannot_publish_before_explicit_future_slot(self):
@@ -406,9 +406,9 @@ class PublicationQueueTests(unittest.TestCase):
             self.assertEqual(select_one([normal_one, normal_two], [], NOW)["id"],
                              "normal-one")
 
-    def test_fixed_time_does_not_reset_hourly_queue_clock(self):
+    def test_fixed_time_does_not_reset_two_hour_queue_clock(self):
         # The user's concrete model: queue at 16:17, timed at 16:30,
-        # queue still at 17:17 (not 17:30).
+        # queue still at 18:17 (not 18:30).
         local = dt.timezone(dt.timedelta(hours=5))
         queue_first = {"id": "queue-first", "published_at_utc": "2026-11-13T11:17:00Z",
                        "site_release_mode": "standard"}
@@ -429,10 +429,10 @@ class PublicationQueueTests(unittest.TestCase):
                 dt.datetime(2026, 11, 13, 16, 30, tzinfo=local))["id"], "fixed")
             self.assertIsNone(select_one(
                 [next_queue], [queue_first, timed_published],
-                dt.datetime(2026, 11, 13, 17, 16, tzinfo=local)))
+                dt.datetime(2026, 11, 13, 18, 16, tzinfo=local)))
             self.assertEqual(select_one(
                 [next_queue], [queue_first, timed_published],
-                dt.datetime(2026, 11, 13, 17, 17, tzinfo=local))["id"],
+                dt.datetime(2026, 11, 13, 18, 17, tzinfo=local))["id"],
                 "queue-second")
             self.assertEqual(latest_site_first_publication([queue_first, timed_published]),
                              dt.datetime(2026, 11, 13, 11, 17, tzinfo=UTC))
@@ -443,7 +443,7 @@ class PublicationQueueTests(unittest.TestCase):
         normal = item("normal", 3)
         with patch("scripts.site_publication_queue.latest_site_first_publication",
                    return_value=NOW - dt.timedelta(minutes=10)):
-            # The queue is waiting for its next hourly slot, but exact-time
+            # The queue is waiting for its next two-hour slot, but exact-time
             # release can go out regardless.
             self.assertEqual(select_one([normal, priority, fixed], [], NOW)["id"],
                              "fixed-time")
@@ -460,7 +460,7 @@ class PublicationQueueTests(unittest.TestCase):
             self.assertEqual(select_one([normal, fixed], [], now)["id"], "night-special")
             self.assertIsNone(select_one([normal], [], now))
 
-    def test_priority_queue_still_obeys_hourly_spacing(self):
+    def test_priority_queue_still_obeys_two_hour_spacing(self):
         priority = {**item("priority", 5), "lane": "priority"}
         with patch("scripts.site_publication_queue.latest_site_first_publication",
                    return_value=NOW - dt.timedelta(minutes=20)):
