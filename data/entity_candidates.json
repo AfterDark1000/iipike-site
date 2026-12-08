@@ -373,6 +373,30 @@
           "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
         }
       ]
+    },
+    {
+      "key": "agibot",
+      "name": "AGIBOT",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "agibot-chimelong-500-robots-20261204",
+          "source_url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+        }
+      ]
+    },
+    {
+      "key": "chimelong-group",
+      "name": "Chimelong Group",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "agibot-chimelong-500-robots-20261204",
+          "source_url": "https://agibot.com/news/newsroom/post-123"
+        }
+      ]
     }
   ],
   "products": [
