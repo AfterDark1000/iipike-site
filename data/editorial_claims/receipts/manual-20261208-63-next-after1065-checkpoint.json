@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-next-after1065-checkpoint.json",
+  "request_sha256": "05c98984b8a802ed65b2ae790147685c1fc253dac122132f024850576e456937",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-edfb727e838df000",
+  "pool_sequence": 1076,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T09:10:42.773081+00:00",
+  "note": "08.12.2026, редактор 63. Официальный анонс Microsoft 19.11 с обновлением 04.12 https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602 и журнал релиза https://learn.microsoft.com/en-us/windows-insider/release-notes/experimental-future-platforms/preview-build-29716-1001 подтверждают developer preview 04.12. AMD: 3 Ryzen AI Max+ 395, 128 GB каждый, Qwen3-235B-A22B Q4, Microsoft 18.5 t/s, AMD 21.98. Intel: 3/4 ПК 64 GB каждый, GPT-OSS-120B, 1K контекст 49.4/54.2 t/s. USB4 40 Gbps+, полносвязная топология, N-1 портов на ПК; Insider Experimental Future Platforms, test signing, Secure Boot off, отдельные тестовые ПК; fork llama.cpp. Перелинковка GTX1660 Super https://dzen.ru/a/axSJlyaAsBK9cCo_ ранее подтверждена каталогом, ID 6b1489972680b012bd702a3f; свежий news.json подтверждает наличие аналога на сайте. Черновик на утверждении."
+}
