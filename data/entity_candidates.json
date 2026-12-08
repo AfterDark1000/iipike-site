@@ -397,6 +397,30 @@
           "source_url": "https://www.matsprogram.org/research/pretrainbench"
         }
       ]
+    },
+    {
+      "key": "discovery-loop",
+      "name": "Discovery Loop",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"
+        }
+      ]
+    },
+    {
+      "key": "scale-ai",
+      "name": "Scale AI",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "source_url": "https://labs.scale.com/blog/rsi-bench"
+        }
+      ]
     }
   ],
   "products": [
@@ -763,6 +787,19 @@
           "source_url": "https://www.matsprogram.org/research/pretrainbench"
         }
       ]
+    },
+    {
+      "key": "rsi-bench",
+      "name": "RSI Bench",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "source_url": "https://labs.scale.com/blog/rsi-bench"
+        }
+      ],
+      "company": "scale-ai"
     }
   ]
 }
