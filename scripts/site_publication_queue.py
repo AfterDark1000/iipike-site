@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Private, hourly-spaced HPII site-first publication queue.
+"""Private, two-hour-spaced HPII site-first publication queue.
 
 The approved article and original cover remain ONLY on editorial-intake
 until selected for a public release. A GitHub cron examines the private
@@ -27,10 +27,10 @@ from scripts.site_related import catalog_entries, validate_links, explicit_site_
 from scripts.site_rich_text import markdown_to_blocks, validate_blocks, IMAGE_SOURCE
 
 SITE_TZ = ZoneInfo("Asia/Yekaterinburg")
-INTERVAL = dt.timedelta(minutes=60)
+INTERVAL = dt.timedelta(minutes=120)
 # Automatic recovery ends at the exact Gemini article (not a backlog count).
 # The one-off ordered catch-up worker can accelerate the preceding articles.
-# After Gemini is in public news.json, the ordinary 60-minute cadence resumes.
+# After Gemini is in public news.json, the ordinary 120-minute cadence resumes.
 RECOVERY_INTERVAL = dt.timedelta(minutes=30)
 RECOVERY_TARGET = "google-gemini-for-healthcare-20261110"
 RECOVERY_UNTIL = dt.datetime(2026, 11, 12, 14, 0, tzinfo=dt.timezone.utc)
@@ -110,7 +110,7 @@ def latest_site_first_publication(rows, *, main_ref=MAIN_REF):
         if not isinstance(sid, str) or not STABLE_ID.fullmatch(sid):
             continue
         # Timed articles publish independently and must not delay the next
-        # ordinary/priority hourly release. Legacy rows count as standard.
+        # ordinary/priority two-hour release. Legacy rows count as standard.
         if row.get("site_release_mode") == "timed":
             continue
         # The original historical imports have content/approved sources,
@@ -307,7 +307,7 @@ def select_one(items, rows, now, *, target=None, urgent=False):
     """Three independent lanes: timed > priority > standard.
 
     A timed release has an independent clock. Priority and standard share
-    one 60-minute publication clock; priority wins their next common slot.
+    one 120-minute publication clock; priority wins their next common slot.
     Every lane remains strictly approval+cover validated before selection.
     """
     if now.tzinfo is None:
