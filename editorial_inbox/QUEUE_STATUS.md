@@ -2,17 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 22 · **Заблокированы:** 0 · **Опубликованы через site-first:** 380
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 3 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 19 · **Заблокированы:** 0 · **Опубликованы через site-first:** 381
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **07.12.2026 22:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **08.12.2026 10:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| — | Готовых к выбору материалов нет | — | — | — |
+| **1** | [⚡ Uber выпустил на дороги такси без водителей, но есть нюанс](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uber-motional-driverless-robotaxi-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 11:52 (Усть-Катав)**; пауза до 08.12.2026 11:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/uber-motional-driverless-robotaxi-20261202.webp) |
+| **2** | [⚡ Девять техногигантов предупредили о новой угрозе для интернета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-post-quantum-encryption-warning-20261202.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 12:52 (Усть-Катав)**; пауза до 08.12.2026 11:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-post-quantum-encryption-warning-20261202.webp) |
+| **3** | [⚡ Родители школьников подали в суд на Google, но не хотят от неё денег](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-school-parents-lawsuit-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 13:52 (Усть-Катав)**; пауза до 08.12.2026 11:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-school-parents-lawsuit-20261201.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -20,10 +22,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Девять техногигантов предупредили о новой угрозе для интернета](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-post-quantum-encryption-warning-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 13:55 · Срочно | Нет |
-| [Запрет на виртуальное раздевание людей в Европе столкнулся с проблемой уже в первый день](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/eu-ai-nudification-ban-enforcement-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:31 · Срочно | Нет |
-| [Uber выпустил на дороги такси без водителей, но есть нюанс](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/uber-motional-driverless-robotaxi-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 14:59 · Срочно | Нет |
-| [Родители школьников подали в суд на Google, но не хотят от неё денег](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-school-parents-lawsuit-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:12 · Срочно | Нет |
 | [У ChatGPT обнаружилась привычка, которая может стоить OpenAI 155 миллионов евро](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/icecat-openai-lawsuit-155m-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 15:35 · Срочно | Нет |
 | [На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-un-climate-complaint-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 16:16 · Срочно | Нет |
 | [Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/pt-itmo-fake-hacker-ai-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:46 | Нет |
@@ -42,11 +40,13 @@
 | [Claude за четыре дня написал собственную операционную систему с графическим интерфейсом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/vibeos-claude-four-days-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 16:09 | Нет |
 | [Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/multiverse-ash-compact-robot-model-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 16:19 | Нет |
 | [ИИ нашел новый коронавирус?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-museum-bat-coronavirus-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 19:51 | Нет |
+| [Две нейросети опровергли математическую гипотезу, связанную с открытием Перельмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-claude-poincare-four-sphere-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 10:35 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Запрет на виртуальное раздевание людей в Европе столкнулся с проблемой уже в первый день](https://iipike.ru/articles/eu-ai-nudification-ban-enforcement-20261202/) | 08.12.2026 10:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/eu-ai-nudification-ban-enforcement-20261202.webp) |
 | [Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель](https://iipike.ru/articles/spaitial-echo-3-mesh-20261201/) | 07.12.2026 22:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/spaitial-echo-3-mesh-20261201.webp) |
 | [Character.AI нашла покупателя, но остался один деликатный вопрос](https://iipike.ru/articles/character-ai-auction-buyer-privacy-20261202/) | 07.12.2026 21:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/character-ai-auction-buyer-privacy-20261202.webp) |
 | [Apple обвинила OpenAI в краже 481 коммерческого секрета](https://iipike.ru/articles/apple-openai-481-trade-secrets-20261201/) | 07.12.2026 19:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apple-openai-481-trade-secrets-20261201.webp) |
