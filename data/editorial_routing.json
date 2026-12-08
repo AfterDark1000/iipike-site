@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-08",
-  "source": "data/editorial_triage/requests/20261208-models-catchup-collecting.json",
+  "source": "data/editorial_triage/requests/20261208-models-catchup-expand.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Chief-approved collection transition; no publication.",
   "items": [
@@ -2084,8 +2084,10 @@
     {
       "sequence": 467,
       "pool_id": "n-eaf01188aadd6144",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_catchup_20261208",
+      "group_primary": 746
     },
     {
       "sequence": 468,
@@ -2746,8 +2748,10 @@
     {
       "sequence": 575,
       "pool_id": "n-f5390a2aecae5dc0",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_catchup_20261208",
+      "group_primary": 746
     },
     {
       "sequence": 576,
@@ -3630,8 +3634,10 @@
     {
       "sequence": 712,
       "pool_id": "n-cd3827675fd6fde1",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_catchup_20261208",
+      "group_primary": 746
     },
     {
       "sequence": 713,
@@ -3642,8 +3648,10 @@
     {
       "sequence": 714,
       "pool_id": "n-9139b7038b86c6b6",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_catchup_20261208",
+      "group_primary": 746
     },
     {
       "sequence": 715,
@@ -4326,8 +4334,10 @@
     {
       "sequence": 816,
       "pool_id": "n-32f27fad36cd0173",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_catchup_20261208",
+      "group_primary": 746
     },
     {
       "pool_id": "n-c34184c7979e71f2",
