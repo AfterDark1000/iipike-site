@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-hot62-782-checkpoint.json",
+  "request_sha256": "a5db83b5664c5ec3879dc8810aa5607633071683846ce31c641a70cb9937696c",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-234ae706926aceed",
+  "pool_sequence": 782,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T06:01:41.982407+00:00",
+  "note": "08.12.2026, редактор 62. Подтверждены датированные первоисточники 01.12: https://www.aboutamazon.com/amazon-ergo ; https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip ; https://huggingface.co/Amazon-FMR/Ergo ; https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html . Ergo 1.1T/55B, контекст 1M, только текст, открытые веса по собственной лицензии; Bedrock >400 токенов/с, глобальные тарифы $1/$3 за миллион входных/выходных; Trainium3SR до 2200 токенов/с, limited preview, цена не объявлена. DeepSWE 74.2 против Kimi 77.9, сравнение Amazon, внутренний AI SWE уступает актуальным закрытым моделям. Группа amazon_ergo_trainium_20261203, включена вторичная №776 n-1086b484edf5f024. Архив сайта проверен, близкая статья TorchNeuron не имеет подтвержденного адреса Дзена в news.json; поиск в историческом каталоге не дал совпадений, активная внутренняя ссылка не добавлена. Черновик на утверждении."
+}
