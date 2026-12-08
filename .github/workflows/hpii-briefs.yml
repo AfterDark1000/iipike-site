@@ -40,10 +40,12 @@ jobs:
           persist-credentials: false
       - name: Validate independent short-news format and human-approval gate
         run: |
-          python3 -m unittest discover -s tests -p 'test_briefs.py' -v
-          python3 -m unittest discover -s tests -p 'test_brief_release_schedule.py' -v
+          # Validate the freshly generated projection, not stale checked-in
+          # pages when a renderer-only change is under review.
           python3 scripts/build_briefs.py --write
           python3 scripts/build_briefs.py --check
+          python3 -m unittest discover -s tests -p 'test_briefs.py' -v
+          python3 -m unittest discover -s tests -p 'test_brief_release_schedule.py' -v
       - name: Prevent changes to the full article publisher
         run: |
           if git diff --name-only | grep -Ev '^(index.html|briefs/)'; then
@@ -51,6 +53,49 @@ jobs:
             exit 1
           fi
           git diff --check
+
+  rebuild-released-briefs:
+    # Renderer updates must repair existing pages without releasing a new brief.
+    if: github.event_name == 'push'
+    needs: [test-briefs]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Rebuild already released briefs only after renderer changes
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet "$BEFORE" "$AFTER" -- scripts/build_briefs.py; then
+            echo 'No renderer change; no rebuild.'
+            exit 0
+          fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git switch --detach origin/main
+            test -z "$(git status --porcelain)"
+            python3 scripts/build_briefs.py --write
+            python3 scripts/build_briefs.py --check
+            git add -- index.html briefs/
+            git diff --cached --check
+            if git diff --cached --name-only | grep -Ev '^(index\.html|briefs/)'; then
+              echo 'UNSAFE: unexpected rebuild file'; exit 1
+            fi
+            test -z "$(git diff --name-only)"
+            if git diff --cached --quiet; then exit 0; fi
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'briefs: rebuild released pages after renderer update [skip ci]'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          echo 'Concurrent main changes; no unsafe rebuild committed.' >&2
+          exit 1
 
   release-approved-briefs:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

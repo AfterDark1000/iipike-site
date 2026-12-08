@@ -33,10 +33,32 @@ ID=re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 POOL_ID=re.compile(r"n-[0-9a-f]{16}\Z")
 ISSUE=re.compile(r"https://github\.com/AfterDark1000/iipike-site/issues/[1-9]\d*\Z")
 BASE="https://iipike.ru"
-# Only explicit Markdown hyperlinks to published full articles on our site.
-# Preserve all legacy plain text verbatim; never interpret arbitrary HTML.
+# Small editorial Markdown subset: emphasis and explicit links to published
+# full articles on our site. Never interpret arbitrary HTML.
 BODY_LINK = re.compile(r"(?<!!)\[([^\]\r\n]{1,200})\]\(([^)\r\n]{1,2000})\)")
 SITE_ARTICLE_LINK = re.compile(r"https://iipike\.ru/articles/([a-z0-9]+(?:-[a-z0-9]+)*)/\Z")
+
+EMPHASIS = re.compile(
+    r"(?<!\*)\*\*([^\s*](?:[^*\r\n]*[^\s*])?)\*\*(?!\*)"
+    r"|(?<!\*)\*([^\s*](?:[^*\r\n]*[^\s*])?)\*(?!\*)"
+)
+
+def brief_emphasis(text):
+    """Render only paired, nonempty editorial bold/italic; preserve lone stars."""
+    visible, rendered, pos = [], [], 0
+    for match in EMPHASIS.finditer(text):
+        before = text[pos:match.start()]
+        strong = match.group(1) is not None
+        label = match.group(1) if strong else match.group(2)
+        tag = "strong" if strong else "em"
+        visible.extend((before, label))
+        rendered.extend((escape(before), "<"+tag+">"+escape(label)+"</"+tag+">"))
+        pos = match.end()
+    tail = text[pos:]
+    visible.append(tail)
+    rendered.append(escape(tail))
+    return "".join(visible), "".join(rendered)
+
 
 def brief_body(text, published_ids=None):
     """Return visible text and escaped HTML, without changing approved bytes."""
@@ -48,14 +70,15 @@ def brief_body(text, published_ids=None):
         target = SITE_ARTICLE_LINK.fullmatch(href)
         if not target or (published_ids is not None and target[1] not in published_ids):
             raise ValueError("Brief inline link must point to a published canonical HPII article")
-        before = text[pos:match.start()]
-        visible.extend((before, label))
-        rendered.extend((escape(before), '<a class="brief-inline-link" href="' +
-                         escape(href, quote=True) + '">' + escape(label) + '</a>'))
+        before, before_html = brief_emphasis(text[pos:match.start()])
+        label_text, label_html = brief_emphasis(label)
+        visible.extend((before, label_text))
+        rendered.extend((before_html, '<a class="brief-inline-link" href="' +
+                         escape(href, quote=True) + '">' + label_html + '</a>'))
         pos = match.end()
-    tail = text[pos:]
+    tail, tail_html = brief_emphasis(text[pos:])
     visible.append(tail)
-    rendered.append(escape(tail))
+    rendered.append(tail_html)
     return "".join(visible), "".join(rendered)
 
 
@@ -245,7 +268,7 @@ def feed(rows):
     for r in rows[:50]:
         url=BASE+"/briefs/"+r["slug"]+"/"
         visible, html = brief_body(r["body"])
-        # RSS descriptions with hyperlinks are escaped HTML. Keep historical
+        # RSS descriptions with links or emphasis are escaped HTML. Keep historical
         # plain descriptions byte-for-byte unchanged.
         description = escape(html if visible != r["body"] else r["body"])
         entries.append('<item><title>'+escape(r["headline"])+'</title><link>'+url+

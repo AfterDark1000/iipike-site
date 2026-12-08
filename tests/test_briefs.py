@@ -167,8 +167,30 @@ class BriefFeedTests(unittest.TestCase):
                     "https://iipike.ru/articles/../test/"):
             with self.subTest(bad=bad), self.assertRaisesRegex(ValueError,"published canonical"):
                 b.brief_body("Текст [ссылка]("+bad+")")
-        plain="Обычный **текст** & <символ>"
+        plain="Обычный текст & <символ>"
         self.assertEqual(b.brief_body(plain),(plain,b.escape(plain)))
+
+    def test_short_body_emphasis_in_list_article_and_rss(self):
+        row = self.publish_row(self.candidates()[0])
+        url=b.BASE+"/articles/published-story/"
+        row["body"]="**Salesforce** и **OpenAI** в *Лондоне*. [**Подробнее**]("+url+"). <script> & одиночная звёздочка*."
+        before=copy.deepcopy(row)
+        visible, html=b.brief_body(row["body"], {"published-story"})
+        self.assertEqual(visible,"Salesforce и OpenAI в Лондоне. Подробнее. <script> & одиночная звёздочка*.")
+        self.assertIn("<strong>Salesforce</strong> и <strong>OpenAI</strong> в <em>Лондоне</em>",html)
+        self.assertIn('href="'+url+'"><strong>Подробнее</strong></a>',html)
+        self.assertIn("&lt;script&gt; &amp;",html)
+        for output in (b.card(row), b.render_page(row),
+                       ET.fromstring(b.feed([row])).findtext("./channel/item/description")):
+            self.assertIn("<strong>Salesforce</strong>",output)
+            self.assertIn("<em>Лондоне</em>",output)
+            self.assertNotIn("**Salesforce**",output)
+            self.assertNotIn("<script> &",output)
+        self.assertEqual(row,before)
+        self.assertIn('content="Salesforce и OpenAI в Лондоне.',b.render_page(row))
+        self.assertEqual(b.brief_body("Meta* и 2 * 3; ***текст***")[0],
+                         "Meta* и 2 * 3; ***текст***")
+        self.assertEqual(b.brief_body("**<img>**")[1],"<strong>&lt;img&gt;</strong>")
 
     def test_unapproved_wrong_text_duplicate_and_bad_url_fail_closed(self):
         temp,root=self.fixture()
