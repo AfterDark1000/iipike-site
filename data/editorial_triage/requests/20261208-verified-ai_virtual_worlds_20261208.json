@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_virtual_worlds_20261208",
+    "title": "Как энтузиасты создают виртуальные миры с ИИ",
+    "state": "ready_for_editor",
+    "primary_sequence": 1105,
+    "members": [
+      {
+        "sequence": 1032,
+        "pool_id": "n-698387c876a4a3f3"
+      },
+      {
+        "sequence": 1105,
+        "pool_id": "n-caa4fe516e0b2ac1"
+      },
+      {
+        "sequence": 1107,
+        "pool_id": "n-901c4d99153030e5"
+      },
+      {
+        "sequence": 1109,
+        "pool_id": "n-19b7744338a72b54"
+      },
+      {
+        "sequence": 1110,
+        "pool_id": "n-98686804fc53b119"
+      },
+      {
+        "sequence": 1111,
+        "pool_id": "n-9dd5b16707615112"
+      }
+    ],
+    "note": "\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй."
+  }
+}
