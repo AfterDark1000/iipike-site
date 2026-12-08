@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-editor64-a01-checkpoint.json",
+  "request_sha256": "dbf4cd55ceca12714181a6b1ba03cd8ac15e55854cde10c34d3e3da1a9995827",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-8cb7444b74bd1d32",
+  "pool_sequence": 1079,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T10:23:31.063856+00:00",
+  "note": "Фактчекинг завершён: официальный итог от 04.12.2026 https://arcprize.org/blog/arc-prize-2026-results-analysis; ARC-AGI-2 91,25%, главный приз $275 тыс., совокупный приз в таблице $427 500, ARC-AGI-3 72,56%, главный приз $700 тыс. не вручён. Методика Fields Model на Qwen3.8-Flash-Next, два независимых решателя и проверяющий агент; отчёт https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf. Каталог Дзена проверен, прямого дубля не найдено. Подготовлен текст, на утверждении главреда."
+}
