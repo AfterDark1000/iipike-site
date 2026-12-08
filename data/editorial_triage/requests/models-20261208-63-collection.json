@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261207_08",
+    "title": "Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино и непрерывное зрение",
+    "state": "ready_for_editor",
+    "primary_sequence": 1120,
+    "members": [
+      {
+        "sequence": 1117,
+        "pool_id": "n-e0e03f2247270836"
+      },
+      {
+        "sequence": 1118,
+        "pool_id": "n-bde8841b7e4fb8e3"
+      },
+      {
+        "sequence": 1120,
+        "pool_id": "n-5e1a72814ea162d8"
+      },
+      {
+        "sequence": 1121,
+        "pool_id": "n-943ea335abf7738a"
+      },
+      {
+        "sequence": 1122,
+        "pool_id": "n-ee9e1979d341ba26"
+      },
+      {
+        "sequence": 1123,
+        "pool_id": "n-b0a84d326b2bc75b"
+      },
+      {
+        "sequence": 1124,
+        "pool_id": "n-eb7bc4c93af469ce"
+      },
+      {
+        "sequence": 1128,
+        "pool_id": "n-125d883b78bc0c03"
+      },
+      {
+        "sequence": 1129,
+        "pool_id": "n-e002f1466b6542b4"
+      }
+    ],
+    "note": "Главред утвердил все девять записей, HappyWan и Span-03 — два главных сюжета выпуска. №1120 HappyWan https://fal.ai/happy-wan — 45 секунд, до 70 референсов, синхронный звук; №1129 Span-03 https://www.respan.ai/blog/introducing-span-3 — ранний доступ, 5 кадров/с, $0.20/ч, заявленная неограниченная память. №1117/1118 Cohere Transcribe 2/Nano; №1121 Beam 2 — завершено предварительное обучение, не релиз; №1122 Ling 3.2 Flash; №1123 Spirit v1.8 — сравнение ошибки предсказания действий в опыте разработчика; №1124 Snap 1.3 — 136 мс на задачу в Decision Index; №1128 Vidu S3 — Avatar и Editing, отдельная лицензия. Проверить доступ, цены, даты, ссылки, архив и ограничения. Открыто по прямому решению главреда."
+  }
+}
