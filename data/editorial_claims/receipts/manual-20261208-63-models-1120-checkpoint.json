@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-models-1120-checkpoint.json",
+  "request_sha256": "c03c7d5708fa248e730e3fde6f0eaa3218884599a35bcba78d175cba94ead0c5",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-5e1a72814ea162d8",
+  "pool_sequence": 1120,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T06:25:30.368285+00:00",
+  "note": "08.12.2026, редактор 63. Подборка ai_models_day_20261207_08, 9 записей; главные HappyWan и Span-03. Проверены первоисточники fal (https://fal.ai/learn/devs/happywan), Respan (индексированный полный анонс 07.12), Cohere (https://docs.cohere.com/changelog/transcribe-2), Reflection (https://reflection.ai/blog/pretraining-beam2), inclusionAI (https://huggingface.co/inclusionAI/Ling-3.2-flash), Spirit AI (индексированный пресс-релиз 07.12), SubQ (https://subq.ai/subq-snap-1-3), Vidu (https://huggingface.co/GensPI/Vidu-S3). HappyWan 45 с/70 референсов, связь с Black Falcon официально не подтверждена; Span-03 ранний доступ, 5 кадров/с, $0.20/ч, память заявление; Beam 2 только pretraining; Cohere без русского; Vidu веса Avatar/Editing по условиям доступа, Game не подтверждён. Архив: предыдущий выпуск https://dzen.ru/a/axZn7TTgv3nktEVE. Черновик на утверждении."
+}
