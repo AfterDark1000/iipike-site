@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-08",
+  "description": "Второй проход: явно некоммерческие государственные органы, профсоюз и физическое лицо вне текущего справочника компаний. Все доказательства сохранены; продукты и публичный реестр не затронуты. Записи допускают пересмотр для отдельного каталога.",
+  "registry_commit": "b54da08504054e1e348174cb3b623fc3bd710591",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "organization": "Организация, регулятор, университет, общественная инициатива или мероприятие вне текущего справочника компаний; сохранить для возможного отдельного каталога.",
+    "finance_or_market": "Инвестор, финансирование или рыночное упоминание; не самостоятельный участник ИИ-события в данном материале.",
+    "context": "Контекст, пример, сравнение или второстепенное упоминание; не самостоятельная карточка по этому материалу.",
+    "covered_by_parent": "Подразделение уже представленной компании; не создавать отдельную карточку на основании этой связи.",
+    "needs_confirmation": "Отложено: не подтверждена необходимая связь, точное название или разработчик; возможно повторное рассмотрение.",
+    "research_or_noncommercial": "Научный, открытый или государственный проект вне текущего справочника продуктов; сохранить для дальнейшего рассмотрения.",
+    "creative_work": "Творческое произведение, персонаж или результат использования ИИ, а не самостоятельный ИИ-инструмент.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт.",
+    "individual": "Физическое лицо, не компания; сохранить для возможного каталога персон."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "bank-of-england",
+        "name": "Bank of England",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "uk-financial-ai-agents-20261126",
+            "source_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "decision": "organization"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "financial-conduct-authority",
+        "name": "Financial Conduct Authority",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "uk-financial-ai-agents-20261126",
+            "source_url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "decision": "organization"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "hm-treasury",
+        "name": "HM Treasury",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "uk-financial-ai-agents-20261126",
+            "source_url": "https://www.gov.uk/government/speeches/economic-secretary-to-the-treasury-speech-at-techuk"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "uk-financial-ai-agents-20261126",
+          "decision": "organization"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "mintsifry",
+        "name": "Минцифры России",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "russia-sovereign-ai-models-20261127",
+            "source_url": "https://max.ru/mintsifry/AaIdA-pnGBQ"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "russia-sovereign-ai-models-20261127",
+          "decision": "organization"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "fnpr",
+        "name": "Федерация независимых профсоюзов России (ФНПР)",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "ai-employment-hiring-sap-anthropic-20261130",
+            "source_url": "https://www.interfax.ru/amp/1132296"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-employment-hiring-sap-anthropic-20261130",
+          "decision": "organization"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "alexey-fateev",
+        "name": "Alexey Fateev",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+            "source_url": "https://github.com/alesha-pro/llm.asm"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "fateev-llm-asm-baremetal-qwen4-20261204",
+          "decision": "individual"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "uk-national-cyber-security-centre",
+        "name": "National Cyber Security Centre (NCSC)",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "openai-astra-aisi-zero-energy-20261201",
+            "source_url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "openai-astra-aisi-zero-energy-20261201",
+          "decision": "organization"
+        }
+      ]
+    }
+  ],
+  "products": []
+}
