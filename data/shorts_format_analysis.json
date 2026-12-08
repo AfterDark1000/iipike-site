@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-07T12:08:32Z",
+  "generated_at_utc": "2026-12-08T13:42:10Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,145 +9,139 @@
   },
   "videos": [
     {
-      "id": "pqfzGT5_tDs",
-      "url": "https://www.youtube.com/shorts/pqfzGT5_tDs",
-      "title": "😱 3 Simple Science Experiments That Looks Like A Magic🪄🧪 #shorts",
-      "channel": "Prabu's Fact Zone",
-      "published_at": "2026-12-03T11:35:32Z",
-      "duration_seconds": 39,
-      "views": 214999,
-      "likes": null,
-      "subscribers": 56100,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-07T12:08:32Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 283.0,
-      "rank_score": 12.36,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Руки показывают научные фокусы/эксперименты: яйцо над свечой, лед в воде с ниткой, свеча в воде под стаканом и апельсин в стакане с водой.",
-        "observed_audio": "Музыкальное сопровождение и голос за кадром на тамильском языке.",
-        "hook_0_3s": "Крупный план щипцов, держащих белое яйцо над горящей свечой на голубом фоне.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Демонстрация яиц и свечи с помощью щипцов",
-            "editing": "Быстрая смена кадров",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:03 - 00:13",
-            "visible_action": "Опыт со льдом, ниткой и солью в емкости с водой",
-            "editing": "Склейка с нумерацией шагов",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:14 - 00:25",
-            "visible_action": "Свеча в тарелке с подкрашенной водой накрывается стаканом, вода втягивается внутрь",
-            "editing": "Смена кадра, крупный план",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26 - 00:30",
-            "visible_action": "Манипуляции со свечой на яйце и стаканом",
-            "editing": "Вставка графических иконок лайка и сердца",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:31 - 00:38",
-            "visible_action": "Очищенный и неочищенный апельсины опускаются в стакан с водой, один тонет, второй плавает",
-            "editing": "Финальная склейка",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Подборка наглядных физических экспериментов с пошаговым показом результата для удержания внимания.",
-        "transfer_to_hpii": "Использовать механику быстрой демонстрации контринтуитивных фактов об ИИ: например, показ сгенерированной нейросетью аномалии с последующим разоблачением.",
-        "what_not_to_copy": "Не копировать детские физические опыты со свечами и едой, не использовать водяные знаки сторонних каналов.",
-        "limitations": "Перевод речи за кадром не производился, оценивалась только визуальная и монтажная структура.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-07T12:08:37Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
       "id": "WZ-1-WnfqsA",
       "url": "https://www.youtube.com/shorts/WZ-1-WnfqsA",
       "title": "Why Is the Sea Salty? 🌊 The Surprising Science Behind Ocean Water! #shorts",
       "channel": "How to do!",
       "published_at": "2026-12-03T13:55:31Z",
       "duration_seconds": 31,
-      "views": 34015,
+      "views": 34066,
       "likes": 171,
-      "subscribers": 35,
+      "subscribers": 36,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-07T12:08:32Z",
+      "statistics_checked_at": "2026-12-08T13:42:10Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 1.3,
-      "rank_score": 9.24,
+      "growth_views_per_hour": 2.0,
+      "rank_score": 9.16,
       "viral_status": "candidate_verified_stats",
       "status": "failed",
       "failure": "API HTTP 503"
     },
     {
-      "id": "hiJt2x5BVes",
-      "url": "https://www.youtube.com/shorts/hiJt2x5BVes",
-      "title": "🛍️ Buying Tech at a Village Market?😂😂 #highlights #comedy #lifeisbutadream #funny #comedymoments",
-      "channel": "VIRATIAN KITABUL 18",
-      "published_at": "2026-12-02T11:17:19Z",
+      "id": "VFrAif_Cn-A",
+      "url": "https://www.youtube.com/shorts/VFrAif_Cn-A",
+      "title": "🤖 AI Robot Gives The Worst Exam Advice Ever",
+      "channel": "चिंटू-पिंटू की दुनिया",
+      "published_at": "2026-12-07T01:34:50Z",
       "duration_seconds": 11,
-      "views": 34927,
-      "likes": 122,
-      "subscribers": 420,
+      "views": 7659,
+      "likes": 48,
+      "subscribers": 16,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-07T12:08:32Z",
+      "statistics_checked_at": "2026-12-08T13:42:10Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 1.0,
-      "rank_score": 8.95,
-      "viral_status": "candidate_verified_stats",
+      "growth_views_per_hour": null,
+      "rank_score": 7.09,
+      "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "На видео запечатлен диалог двух мужчин на рынке у прилавка со старыми механическими весами. Один мужчина в рубашке и шарфе стоит за прилавком, другой в футболке с принтом велосипедов делает заказ. Смена кадров идет между ними в формате диалога.",
-        "observed_audio": "Мужчины разговаривают на бенгальском языке с эмоциональной интонацией, звучит диалог купли-продажи с абсурдным юмором.",
-        "hook_0_3s": "Покупатель подходит к привкусу и задорно просит взвесить 1 кг мобильных телефонов, вызывая удивленную реакцию продавца.",
+        "observed_visuals": "Парень в желтом худи эмоционально жестикулирует перед белым роботом с экраном-лицом. Робот отвечает жестами, его экран меняет выражения (улыбка, круги, иконки). В кадре появляются плавающие графические элементы интерфейса.",
+        "observed_audio": "Диалог на хинди между парнем и роботом на повышенных и эмоциональных тонах сменяется советом лечь спать.",
+        "hook_0_3s": "Парень в панике держится за голову перед роботом, эмоциональный крик о помощи с экзаменом.",
         "timeline": [
           {
             "time": "00:00 - 00:01",
-            "visible_action": "Покупатель в футболке с принтом обращается к продавцу за прилавком со старыми весами.",
-            "editing": "Прямая склейка",
+            "visible_action": "Парень в желтом худи схватился за голову и кричит на робота",
+            "editing": "Крупный план, смена ракурса",
             "confidence": "seen"
           },
           {
-            "time": "00:02 - 00:04",
-            "visible_action": "Продавец удивленно жестикулирует, покупатель с улыбкой уточняет свой абсурдный заказ про килограмм устройств.",
-            "editing": "Смена ракурса на собеседников",
+            "time": "00:02 - 00:03",
+            "visible_action": "Робот поднимает палец, лицо-экран меняет графику на схематичные значки",
+            "editing": "Смена кадра на робота",
             "confidence": "seen"
           },
           {
-            "time": "00:05 - 00:08",
-            "visible_action": "Продолжение диалога с шутками про зарядки и Wi-Fi, смена крупных планов лиц.",
-            "editing": "Быстрая смена кадров диалога",
+            "time": "00:04 - 00:05",
+            "visible_action": "Парень молитвенно складывает руки перед грудью с умоляющим выражением лица",
+            "editing": "Крупный план парня",
             "confidence": "seen"
           },
           {
-            "time": "00:09 - 00:10",
-            "visible_action": "Продавец разводит руками в шутливом недоумении.",
-            "editing": "Финал сцены",
+            "time": "00:06 - 00:08",
+            "visible_action": "Робот указывает пальцем, рядом появляются инфографики, парень хватается за лицо от разочарования",
+            "editing": "Средний план с двумя персонажами и графикой",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09",
+            "visible_action": "Парень отворачивается и опускает голову",
+            "editing": "Затемнение кадра",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Юмористический скетч-диалог в бытовой обстановке с абсурдным запросом, ломающим ожидания зрителя.",
-        "transfer_to_hpii": "Использовать абсурдную бытовую ситуацию (покупка ИИ на вес в обычном магазине) для объяснения масштаба или сложности новостей об искусственном интеллекте.",
-        "what_not_to_copy": "Не копировать конкретный рынок, реплики про телефоны и локальный колорит, не привязываться к оригинальному языку.",
-        "limitations": "Понимание диалога опирается только на визуальные эмоции и общую суть, точный перевод реплик не верифицирован.",
+        "format_mechanic": "Короткий юмористический диалог-скетч между человеком и антропоморфным ИИ-помощником с неожиданным сатирическим советом в конце.",
+        "transfer_to_hpii": "Использовать формат диалога человека с роботом для подачи новости о выходе новой языковой модели ИИ, которая шутит над ограничениями традиционного обучения или зубрежки.",
+        "what_not_to_copy": "Дословный текст реплик про экзамен и конкретный дизайн робота из видео.",
+        "limitations": "Аудиодорожка воспринимается без дословного перевода, слышна только интонация.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-07T12:08:44Z",
+      "analyzed_at_utc": "2026-12-08T13:42:22Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "DfhS76vzjjM",
+      "url": "https://www.youtube.com/shorts/DfhS76vzjjM",
+      "title": "🎇 Watch This Burning Fuse Reveal A Golden Surprise😱",
+      "channel": "AI contain",
+      "published_at": "2026-12-08T13:09:19Z",
+      "duration_seconds": 11,
+      "views": 4,
+      "likes": 1,
+      "subscribers": 473,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-08T13:42:10Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": null,
+      "rank_score": 1.61,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "Мужчина поджигает зажигалкой висящую веревку, которая постепенно прогорает до шара-основания, после чего из него появляется светящаяся фигура птицы (феникса) из искр.",
+        "observed_audio": "Звуки зажигалки, горения веревки, падения предмета и вспышки искр под закатную речь на хинди.",
+        "hook_0_3s": "Мужчина поджигает зажигалкой свисающую толстую веревку в мастерской, привлекая внимание к процессу.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:02",
+            "visible_action": "Мужчина подносит зажигалку к веревке и начинает ее поджигать.",
+            "editing": "Средний план, статика.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:06",
+            "visible_action": "Веревка горит сверху вниз, летят искры, огонь приближается к шару внизу.",
+            "editing": "Крупный план на горящую веревку.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:07 - 00:09",
+            "visible_action": "Взрыв или вспышка искр, из шара поднимается сияющая птица из искр.",
+            "editing": "Монтажная склейка на эффектный финальный кадр.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Демонстрация простого действия, переходящего в неожиданный визуальный спецэффект с вау-результатом.",
+        "transfer_to_hpii": "Показать процесс «возгорания» старой модели ИИ или привычного инструмента, из пепла которого рождается футуристичный ИИ-ассистент нового поколения.",
+        "what_not_to_copy": "Не повторять буквальное поджигание веревки и создание феникса из искр в мастерской.",
+        "limitations": "Аудиодорожка распознана как речь на хинди без детального перевода каждого слова.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-08T13:42:35Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
