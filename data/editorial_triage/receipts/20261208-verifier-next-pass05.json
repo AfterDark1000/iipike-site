@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261208-verifier-next-pass05.json",
+  "request_sha256": "f21edc8d5233c5ecc8df1852cc622e6e594f14e6f9c4e1027b03bf3b7f7eb1a2",
+  "status": "applied",
+  "applied": [
+    1046,
+    1045,
+    1044,
+    1042,
+    1041,
+    1037,
+    1036,
+    1035,
+    1033,
+    1032
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-f06aa3bae82d333e",
+      "sequence": 1046,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить демонстрацию и длительность вращения ручки.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1e748912201539ac",
+      "sequence": 1045,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальную демонстрацию робота и условия работы.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-3497e6dee9449e3a",
+      "sequence": 1044,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Подтвердить FAR-1 и масштаб внедрения 500 роботов.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-993244b4882702ec",
+      "sequence": 1042,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти демонстрацию и измеренные результаты робота.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7a9eb5e1e55c6fae",
+      "sequence": 1041,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Установить дату разработки и реальные испытания ИИ-штурмана.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1432183c789ee280",
+      "sequence": 1037,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить официальный релиз Copilot Code и доступность.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2eb5161aef3dd2bc",
+      "sequence": 1036,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Установить доказательства предполагаемой дистилляции Gemini.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-7a947fbed342e0d7",
+      "sequence": 1035,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить первоисточник Cooperation Bench и результаты.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-edc34a339ee12690",
+      "sequence": 1033,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальный фильм и авторское описание.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-698387c876a4a3f3",
+      "sequence": 1032,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинал и интерактивную демонстрацию Парижа.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass05.json",
+        "claimed_at": "2026-12-08T06:41:30+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
