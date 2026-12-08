@@ -20,7 +20,7 @@ class EditorialQueuePageTests(unittest.TestCase):
         scoped.start()
         self.addCleanup(scoped.stop)
 
-    def test_night_forecast_resumes_in_morning_with_hourly_spacing(self):
+    def test_night_forecast_resumes_in_morning_with_two_hour_spacing(self):
         local = dt.timezone(dt.timedelta(hours=5))
         now = dt.datetime(2026, 11, 8, 1, 30, tzinfo=local)
         def row(sid):
@@ -37,11 +37,11 @@ class EditorialQueuePageTests(unittest.TestCase):
         self.assertEqual([r["id"] for r, _ in forecast],
                          ["first", "second", "third"])
         self.assertEqual([when.astimezone(local).strftime("%H:%M")
-                          for _, when in forecast], ["07:07", "08:07", "09:07"])
+                          for _, when in forecast], ["07:07", "09:07", "11:07"])
         text = as_markdown(rows, None, now=now)
         self.assertIn("Ночная пауза:** 3", text)
         self.assertIn("Не ранее 08.11.2026 07:07", text)
-        self.assertIn("Не ранее 08.11.2026 08:07", text)
+        self.assertIn("Не ранее 08.11.2026 09:07", text)
 
     def test_next_cron_tick_skips_only_overnight_interval(self):
         local = dt.timezone(dt.timedelta(hours=5))
@@ -242,7 +242,7 @@ class EditorialQueuePageTests(unittest.TestCase):
             rows, last = scan_queue(now=NOW)
         self.assertEqual({r["id"]: r["status"] for r in rows}, {
             "cnas": "✅ Опубликована",
-            "collinear": "⏳ Ждёт часовой интервал",
+            "collinear": "⏳ Ждёт интервал",
             "hinton": "🖼️ Ждёт обложку",
         })
         page = as_markdown(rows, last)
@@ -253,7 +253,7 @@ class EditorialQueuePageTests(unittest.TestCase):
         self.assertIn("Репозиторий публичный", page)
         self.assertNotIn("<script>", page)
 
-    def test_fixed_time_lane_ignores_hourly_spacing_in_dashboard(self):
+    def test_fixed_time_lane_ignores_queue_spacing_in_dashboard(self):
         paths = "\n".join([
             "editorial_inbox/stories/fixed.json",
             "editorial_inbox/covers/fixed.webp",
@@ -290,9 +290,9 @@ class EditorialQueuePageTests(unittest.TestCase):
         self.assertEqual(fixed["status"], "🕒 Назначенное время наступило")
         self.assertEqual(fixed["lane"], "timed")
         self.assertIsNone(fixed["spacing_until"])
-        self.assertEqual(ordinary["status"], "⏳ Ждёт часовой интервал")
+        self.assertEqual(ordinary["status"], "⏳ Ждёт интервал")
         self.assertEqual(ordinary["spacing_until"],
-                         dt.datetime(2026, 11, 5, 11, 41, 13, tzinfo=UTC))
+                         dt.datetime(2026, 11, 5, 12, 41, 13, tzinfo=UTC))
         forecast = forecast_order(rows, stamp, now=now)
         self.assertEqual([r["id"] for r, _ in forecast], ["fixed", "regular"])
         page = as_markdown(rows, stamp, now=now)
@@ -337,7 +337,7 @@ class EditorialQueuePageTests(unittest.TestCase):
         def row(sid, ready, slot=None):
             return {
                 "id": sid, "title": sid, "eligible": True,
-                "status": "⏳ Ждёт часовой интервал",
+                "status": "⏳ Ждёт интервал",
                 "ready_at": dt.datetime(2026, 11, 6, ready, tzinfo=UTC),
                 "publish_at": slot,
                 "source_path": "editorial_inbox/stories/" + sid + ".json",
@@ -348,15 +348,15 @@ class EditorialQueuePageTests(unittest.TestCase):
         second = row("second-ready", 10)
         plan = forecast_order([second, future, first], last, now=now)
         self.assertEqual([r["id"] for r, _ in plan],
-                         ["first-ready", "second-ready", "old-but-future"])
+                         ["first-ready", "old-but-future", "second-ready"])
         self.assertEqual([when.strftime("%H:%M") for _, when in plan],
-                         ["10:22", "11:22", "13:07"])
+                         ["11:22", "13:07", "13:22"])
         self.assertEqual(next_cron_tick(dt.datetime(
             2026, 11, 6, 10, 15, 36, tzinfo=UTC)).strftime("%H:%M"), "10:22")
         page = as_markdown([second, future, first], last, now=now)
-        self.assertLess(page.index("first-ready"), page.index("second-ready"))
-        self.assertLess(page.index("second-ready"), page.index("old-but-future"))
-        self.assertIn("Не ранее 06.11.2026 15:22", page)
+        self.assertLess(page.index("first-ready"), page.index("old-but-future"))
+        self.assertLess(page.index("old-but-future"), page.index("second-ready"))
+        self.assertIn("Не ранее 06.11.2026 16:22", page)
         self.assertIn("Прогноз — не обещание", page)
 
     def test_invalid_dzen_reference_is_excluded_and_explained(self):

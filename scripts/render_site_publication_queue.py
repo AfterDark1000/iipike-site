@@ -172,7 +172,7 @@ def scan_queue(main=MAIN, inbox=INBOX, *, now=None):
                     status = "🌙 Ночная пауза"
                 elif spacing_until:
                     status = ("⏳ Ждёт ускоренный интервал"
-                              if spacing == RECOVERY_INTERVAL else "⏳ Ждёт часовой интервал")
+                              if spacing == RECOVERY_INTERVAL else "⏳ Ждёт интервал")
                 elif lane == "priority":
                     status = "⚡ Срочная очередь — готова"
                 else:
@@ -192,7 +192,7 @@ def scan_queue(main=MAIN, inbox=INBOX, *, now=None):
 
 def is_selectable(row):
     return row.get("eligible", row.get("status") in (
-        "🟢 Готова к выпуску", "⏳ Ждёт часовой интервал",
+        "🟢 Готова к выпуску", "⏳ Ждёт интервал", "⏳ Ждёт часовой интервал",
         "⏳ Ждёт ускоренный интервал",
         "🕒 Ожидает заданного времени", "🕒 Назначенное время наступило",
         "⚡ Срочная очередь — готова", "🌙 Ночная пауза"))
@@ -220,7 +220,7 @@ def next_cron_tick(when, *, allow_night=False):
 def forecast_order(rows, last, *, now=None):
     """Forecast three lanes without letting timed articles reset queue slots.
 
-    Priority and standard share hourly slots; timed articles are independent
+    Priority and standard share queue slots; timed articles are independent
     and can land between them. This is only an estimate: GitHub cron may lag.
     """
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -262,7 +262,7 @@ def forecast_order(rows, last, *, now=None):
             selected = timed.pop(0)
             tick = fixed_tick
             # If a fixed-time article occupies the same cron invocation,
-            # the queue waits for the next runner, NOT another full hour.
+            # the queue waits for the next runner, NOT another full queue interval.
             if regular and queue_tick <= tick:
                 queue_tick = next_cron_tick(tick + dt.timedelta(seconds=1))
         elif queue_candidate is not None:
@@ -318,12 +318,12 @@ def as_markdown(rows, last, *, now=None):
         + " · **Опубликованы через site-first:** " + str(len(released)),
         "",
         "Проверка каждые 15 минут; не более одной статьи за запуск. "
-        "Срочная очередь впереди обычной, вместе они делят часовые слоты. "
+        "Срочная очередь впереди обычной, вместе они делят общие слоты. "
         "Выпуск по назначенному времени не сдвигает очередь. "
         + ("Временно ускоренный интервал до публикации Gemini для больниц "
-           "(не дольше 12.11.2026 19:00 по Усть-Катаву); после неё — 60 минут. "
+           "(не дольше 12.11.2026 19:00 по Усть-Катаву); после неё — штатный интервал. "
            if release_interval(now, len(planned), [r["id"] for r, _ in planned]) == RECOVERY_INTERVAL
-           else "Стандартный интервал — 60 минут. ")
+           else f"Стандартный интервал — {int(INTERVAL.total_seconds() // 60)} минут. ")
         + "Автоматический выпуск приостанавливается "
         "ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется "
         "и продолжается утром. Порядок — по времени готовности текста "
