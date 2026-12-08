@@ -11155,12 +11155,12 @@
       "summary": "30 ноября: объединение инструментов программирования Cursor и Grok, поддержка сторонних моделей, совместная работа и управление агентами.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-01T18:12:04+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-08T07:15:24+00:00",
+      "article_id": "openai-spacex-grok-build-20261202",
+      "note": "Объединено с №833, article_id=openai-spacex-grok-build-20261202"
     },
     {
       "id": "n-47bb3376ffa7931e",
@@ -12475,12 +12475,12 @@
       "summary": "2 декабря. Сообщение о новом соглашении со SpaceX, доступе к моделям OpenAI в Grok Build и расширении доступности Astra.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-03T17:14:22+00:00",
       "review_started_at": "2026-12-08T07:02:22.209569+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "08.12.2026 редактор 62. Проверены оригинальные датированные заявления https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/ (28.08, обновления 12.11 и 02.12), https://grok.com/news/cursor-is-now-grok-build (30.11), https://forum.cursor.com/t/cursor-is-now-grok-build/179623 и Reuters https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/ . Отключение планировалось на 12.11, доступ временно продлен, новое соглашение 02.12 с усиленными условиями использования, доступ к GPT-6 включая Astra/Sol 6.2 по Reuters. Переименование 30.11, окно агентов в открытой бете, заявленная отзывчивость x3, общие проекты, удаленное управление TUI. Включена №745 n-d5a55367a744cfc8 из группы cursor_openai_agreement_20261202. Архив сайта и entries исторического каталога проверены: прежние новости о взломе Cursor и финансировании SpaceX не имеют прямой смысловой связи; перелинковка не добавлена. @OpenAI и @Build подтверждены опубликованным заявлением OpenAI в X, цитируемым Business Insider; @SpaceX подтвержден профилем. Рубрика news, темы agents/models. Черновик на утверждении."
+      "closed_at": "2026-12-08T07:15:24+00:00",
+      "article_id": "openai-spacex-grok-build-20261202",
+      "note": "08.12.2026 редактор 62. Проверены оригинальные датированные заявления https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/ (28.08, обновления 12.11 и 02.12), https://grok.com/news/cursor-is-now-grok-build (30.11), https://forum.cursor.com/t/cursor-is-now-grok-build/179623 и Reuters https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/ . Отключение планировалось на 12.11, доступ временно продлен, новое соглашение 02.12 с усиленными условиями использования, доступ к GPT-6 включая Astra/Sol 6.2 по Reuters. Переименование 30.11, окно агентов в открытой бете, заявленная отзывчивость x3, общие проекты, удаленное управление TUI. Включена №745 n-d5a55367a744cfc8 из группы cursor_openai_agreement_20261202. Архив сайта и entries исторического каталога проверены: прежние новости о взломе Cursor и финансировании SpaceX не имеют прямой смысловой связи; перелинковка не добавлена. @OpenAI и @Build подтверждены опубликованным заявлением OpenAI в X, цитируемым Business Insider; @SpaceX подтвержден профилем. Рубрика news, темы agents/models. Черновик на утверждении. Утверждено главредом 08.12.2026; включена №745."
     },
     {
       "id": "n-55a6fbecc033ef11",
@@ -15345,7 +15345,7 @@
       "review_started_at": "2026-12-08T07:13:58.070517+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "08.12.2026, редактор 63. Открыт первоисточник https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/ и комментарии автора poetry_in_shm. Публикация в начале декабря, уже освещена 03.12 (TechRadar); 06.12 — дата iXBT, не события. 2 минуты записи при 20 mph (~32 км/ч), Opus 5.5 Max, ~18 минут анализа, спектрограмма и частоты; автор уточнил предположения о геометрии подшипника и переднем приводе. Задний ступичный подшипник подтвержден механиком со слов владельца, независимых документов нет. Перелинковка Skyfall https://dzen.ru/a/au1SIfQ4dGnYC1v8 подтверждена каталогом. Черновик на утверждении."
     },
     {
       "id": "n-1140a8c197a399ec",

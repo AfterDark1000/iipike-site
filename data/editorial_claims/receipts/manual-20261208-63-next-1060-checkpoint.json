@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-next-1060-checkpoint.json",
+  "request_sha256": "bece7163d30bd4a6f3c003fa6d974ec80280b22d51bfff6d3ee06b42fd66de78",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-e8d37cc47b6c4e44",
+  "pool_sequence": 1024,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T07:13:58.070517+00:00",
+  "note": "08.12.2026, редактор 63. Открыт первоисточник https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/ и комментарии автора poetry_in_shm. Публикация в начале декабря, уже освещена 03.12 (TechRadar); 06.12 — дата iXBT, не события. 2 минуты записи при 20 mph (~32 км/ч), Opus 5.5 Max, ~18 минут анализа, спектрограмма и частоты; автор уточнил предположения о геометрии подшипника и переднем приводе. Задний ступичный подшипник подтвержден механиком со слов владельца, независимых документов нет. Перелинковка Skyfall https://dzen.ru/a/au1SIfQ4dGnYC1v8 подтверждена каталогом. Черновик на утверждении."
+}
