@@ -165,6 +165,93 @@ class CollectionTests(unittest.TestCase):
         _, manual = next_item(p, now=NOW, routing=m)
         self.assertEqual(manual["sequence"], 5)
 
+    def test_append_ready_preserves_primary_priority_routes_and_claim_order(self):
+        for priority in ("normal", "high", "bomb"):
+            with self.subTest(priority=priority):
+                pool, routes, cols = fixture()
+                value = collection(pool, (1, 2), state="ready_for_editor")
+                p, r, coll, _ = c.apply_request(pool, routes, cols, request(value), source="ready")
+                p["items"][0]["priority"] = priority
+                before = copy.deepcopy((p, r, coll))
+                expanded = collection(pool, (1, 2, 3), state="ready_for_editor")
+                pp, rr, cc, receipt = c.apply_request(p, r, coll, request(expanded), source="append")
+                self.assertEqual((p, r, coll), before)
+                self.assertEqual(pp, p)
+                self.assertEqual(cc["items"], [expanded])
+                self.assertEqual(rr["items"][:2], r["items"][:2])
+                self.assertEqual(rr["items"][3:], r["items"][3:])
+                self.assertEqual(rr["items"][2], dict(members(pool,(3,))[0],
+                    lane="hold", decision="linked_secondary", group=GROUP, group_primary=1))
+                self.assertEqual(receipt["applied"], [1, 2, 3])
+                mapped = {x["pool_id"]: x for x in rr["items"]}
+                claimed, chosen = next_item(pp, now=NOW, routing=mapped)
+                self.assertEqual(chosen["sequence"], 1)
+                self.assertFalse(routing.long_allowed(pp["items"][2], mapped))
+                self.assertEqual(c.apply_request(pp, rr, cc, request(expanded), source="replay")[:3],
+                                 (pp, rr, cc))
+                with self.assertRaisesRegex(ValueError, "reserved"):
+                    c.apply_request(claimed, rr, cc,
+                        request(collection(pool, (1,2,3,4), state="ready_for_editor")), source="after-claim")
+
+    def test_ready_append_conflicts_are_atomic(self):
+        pool, routes, cols = fixture()
+        p, r, coll, _ = c.apply_request(pool, routes, cols,
+            request(collection(pool, (1,2), state="ready_for_editor")), source="ready")
+        expanded = collection(pool, (1,2,3), state="ready_for_editor")
+        for seq in (1,2,3):
+            busy = copy.deepcopy(p)
+            busy["items"][seq-1].update(status="in_review", review_started_at=NOW)
+            before = copy.deepcopy((busy,r,coll))
+            with self.assertRaisesRegex(ValueError, "reserved"):
+                c.apply_request(busy,r,coll,request(expanded),source="conflict")
+            self.assertEqual((busy,r,coll),before)
+        closed = copy.deepcopy(p)
+        closed["items"][0].update(status="approved", review_started_at=NOW,
+                                   closed_at=NOW, article_id="approved-story")
+        with self.assertRaisesRegex(ValueError, "reserved"):
+            c.apply_request(closed,r,coll,request(expanded),source="closed")
+        for invalid, message in (
+            (dict(expanded, state="collecting"), "preserve readiness"),
+            (dict(expanded, primary_sequence=2), "primary"),
+            (collection(pool,(1,3),state="ready_for_editor"), "Removing"),
+        ):
+            with self.assertRaisesRegex(ValueError,message):
+                c.apply_request(p,r,coll,request(invalid),source="conflict")
+        hot = copy.deepcopy(p)
+        hot["items"][2]["priority"] = "high"
+        with self.assertRaisesRegex(ValueError,"Hot stories"):
+            c.apply_request(hot,r,coll,request(expanded),source="hot")
+
+    def test_ready_append_consumer_rechecks_claim_and_stale_membership(self):
+        pool,routes,cols = fixture()
+        p,r,coll,_ = c.apply_request(pool,routes,cols,
+            request(collection(pool,(1,2),state="ready_for_editor")),source="ready")
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            for rel,data in ((triage.POOL,p),(triage.ROUTES,r),(c.PATH,coll)):
+                dest=root/rel
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_text(json.dumps(data),encoding="utf-8")
+            reqdir=root/triage.REQUESTS
+            reqdir.mkdir(parents=True)
+            first=reqdir/"append-a.json"
+            first.write_text(json.dumps(request(collection(pool,(1,2,3),state="ready_for_editor"))),encoding="utf-8")
+            self.assertEqual(triage.consume(root)[first.name]["status"],"applied")
+            self.assertEqual(triage.consume(root),{})
+            stale=reqdir/"append-b.json"
+            stale.write_text(json.dumps(request(collection(pool,(1,2,4),state="ready_for_editor"))),encoding="utf-8")
+            self.assertEqual(triage.consume(root)[stale.name]["status"],"rejected")
+            fresh_pool=json.loads((root/triage.POOL).read_text())
+            fresh_routes=json.loads((root/triage.ROUTES).read_text())
+            mapped={x["pool_id"]:x for x in fresh_routes["items"]}
+            claimed,_=next_item(fresh_pool,now=NOW,routing=mapped)
+            (root/triage.POOL).write_text(json.dumps(claimed),encoding="utf-8")
+            before=[(root/x).read_bytes() for x in (triage.POOL,triage.ROUTES,c.PATH)]
+            after_claim=reqdir/"append-c.json"
+            after_claim.write_text(json.dumps(request(collection(pool,(1,2,3,4),state="ready_for_editor"))),encoding="utf-8")
+            self.assertEqual(triage.consume(root)[after_claim.name]["status"],"rejected")
+            self.assertEqual([(root/x).read_bytes() for x in (triage.POOL,triage.ROUTES,c.PATH)],before)
+
     def test_reject_reserved_item_and_bad_id_without_changes(self):
         pool, routes, cols = fixture()
         pool["items"][1].update(status="in_review", review_started_at=NOW)

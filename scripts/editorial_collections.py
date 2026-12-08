@@ -150,8 +150,14 @@ def apply_request(pool, routes_doc, collections_doc, request, *, source):
             incoming = {m["sequence"]: m["pool_id"] for m in col["members"]}
             if any(incoming.get(seq) != rid for seq, rid in old_members.items()):
                 raise ValueError("Removing a collection member requires approved release")
-            if old["state"] == "ready_for_editor" and incoming != old_members:
-                raise ValueError("Cannot append after collection is ready for editor")
+            # Ready means sufficient material, not a frozen group. An append
+            # must retain readiness; the all-members queued check below also
+            # checks the existing primary, which is the editor's reservation.
+            # The consumer commits against the same main snapshot and replans
+            # after a rejected non-fast-forward push, just like manual claims.
+            if (old["state"] == "ready_for_editor" and incoming != old_members
+                    and col["state"] != "ready_for_editor"):
+                raise ValueError("Appending a ready collection must preserve readiness")
         for m in col["members"]:
             seq, rid = m["sequence"], m["pool_id"]
             item = by_seq.get(seq)
