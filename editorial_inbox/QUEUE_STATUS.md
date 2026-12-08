@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 10 · **Готовы:** 0 · **Ждут интервал:** 10 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 382
+**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 11 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 382
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят часовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 60 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -22,6 +22,7 @@
 | **8** | [Учёные выяснили, во сколько обойдётся слежка за вами с помощью нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-agents-mass-profiling-detectives-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 19:52 (Усть-Катав)**; пауза до 08.12.2026 12:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-agents-mass-profiling-detectives-20261201.webp) |
 | **9** | [Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/pt-itmo-fake-hacker-ai-20261201.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 20:52 (Усть-Катав)**; пауза до 08.12.2026 12:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/pt-itmo-fake-hacker-ai-20261201.webp) |
 | **10** | [Gemini помогла найти доказательство математической гипотезы, над которой бились 42 года](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gemini-cohen-lenstra-proof-20261203.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 21:52 (Усть-Катав)**; пауза до 08.12.2026 12:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gemini-cohen-lenstra-proof-20261203.webp) |
+| **11** | [Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино за один запрос, бесконечная память и ещё семь новинок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-of-day-20261207-08.json) | ⏳ Ждёт часовой интервал | **Не ранее 08.12.2026 22:52 (Усть-Катав)**; пауза до 08.12.2026 12:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-of-day-20261207-08.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -33,6 +34,7 @@
 | [На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-un-climate-complaint-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 16:16 · Срочно | Нет |
 | [YouTube перестаёт платить за песни нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/youtube-ai-music-payouts-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 10:55 · Срочно | Нет |
 | [Amazon разогнала свою новую нейросеть в 5 раз](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-ergo-trainium3sr-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 11:13 · Срочно | Нет |
+| [Алиса научилась звонить по телефону вместо вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-action-pin-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 11:51 · Срочно | Нет |
 | [Нейросеть обошла звёзд корейской эстрады, но за наградой так никто и не вышел](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meomuru-inkigayo-ai-song-20261129.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 11:55 | Нет |
 | [Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-pillowfort-game-creation-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:15 | Нет |
 | [Для голосового общения с нейросетями больше не обязательно подавать голос](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tacit-silent-speech-headphones-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 12:25 | Нет |
@@ -43,7 +45,6 @@
 | [ИИ нашел новый коронавирус?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-museum-bat-coronavirus-20261204.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 07.12.2026 19:51 | Нет |
 | [Две нейросети опровергли математическую гипотезу, связанную с открытием Перельмана](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-claude-poincare-four-sphere-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 10:35 | Нет |
 | [Нейросетям доверили бизнес и выяснили, какие из них лучше обращаются с деньгами](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/andon-labs-ai-business-mmm-bench-20261205.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 10:55 | Нет |
-| [Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино за один запрос, бесконечная память и ещё семь новинок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-of-day-20261207-08.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 08.12.2026 11:41 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
