@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "55e74c2341a2f8ac559ac523e4e0ff0dc8b7491b",
-  "source_blob_sha": "6710d10d2f4d8a5e9052996b0752c694c512da50",
+  "source_commit": "1f7755e9537eee86849e8656de46ed1f5cb5955f",
+  "source_blob_sha": "3b2657f525cccea13c762d030da2ab81f19b9e42",
   "snapshot_date": "2026-12-08",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться...",
       "published_at_utc": "2026-12-08T08:32:30+00:00"
+    },
+    {
+      "dzen_id": "6b1761052680b012bd8159a3",
+      "title": "Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев",
+      "dzen_url": "https://dzen.ru/a/axdhBSaAsBK9gVmj",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Разработчики рассчитывали, что новое испытание надолго останется непосильным для искусственного интеллекта. 1 декабря британский Институт безопасности ИИ (AISI) опубликовал результаты испытаний трёх нейросетей OpenAI на киберполигоне Zero Energy...",
+      "published_at_utc": "2026-12-08T15:32:17+00:00"
     },
     {
       "dzen_id": "6b174f45da40f44389d91202",
