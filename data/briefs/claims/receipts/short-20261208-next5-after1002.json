@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after1002.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-bd81f46973836b4b",
+      "pool_sequence": 1004,
+      "title": "Нейросетям хотят доверить управление экспериментами с редкими изотопами",
+      "source_url": "https://news.northeastern.edu/2026/12/04/ai-research-assistant-rare-isotopes",
+      "claimed_at": "2026-12-08T07:13:08+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-acc40f0908c2cae4",
+      "pool_sequence": 1006,
+      "title": "Корейцы предлагают создавать компьютерные игры вместе с нейросетевым звукорежиссёром",
+      "source_url": "https://www.hellokpop.com/news/nc-ai-unveils-varco-sound-integration-in-verse8-for-holiday-game-jam",
+      "claimed_at": "2026-12-08T07:13:08+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-ff9773d3ba93bafd",
+      "pool_sequence": 1009,
+      "title": "Компьютерную игру превратили в полигон для искусственного интеллекта",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "claimed_at": "2026-12-08T07:13:08+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a193e0a25575c267",
+      "pool_sequence": 1017,
+      "title": "OpenAI предложила государственным учреждениям Калифорнии ChatGPT со скидкой",
+      "source_url": "https://ai.info/daily/2026-12-05",
+      "claimed_at": "2026-12-08T07:13:08+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-54964a95fe4c80d4",
+      "pool_sequence": 1018,
+      "title": "Google предложила обучать нейросети рассуждать без размеченных объяснений",
+      "source_url": "https://hysenlabs.com/news",
+      "claimed_at": "2026-12-08T07:13:08+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
