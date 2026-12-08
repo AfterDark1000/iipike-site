@@ -2016,6 +2016,102 @@
       "article_ids": [
         "spaitial-echo-3-mesh-20261201"
       ]
+    },
+    {
+      "key": "university-of-richmond",
+      "name": "University of Richmond",
+      "description": "Исследования и применение ИИ в гуманитарных науках.",
+      "article_ids": [
+        "richmond-datareel-ai-film-analysis-20261120"
+      ]
+    },
+    {
+      "key": "ovhcloud",
+      "name": "OVHcloud",
+      "description": "Облачная инфраструктура и модели искусственного интеллекта OVHcloud.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ]
+    },
+    {
+      "key": "kittenml",
+      "name": "KittenML",
+      "description": "Разработка компактных моделей синтеза речи.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ]
+    },
+    {
+      "key": "belfort-labs",
+      "name": "Belfort Labs",
+      "description": "Разработка технологий обработки зашифрованных данных искусственным интеллектом.",
+      "article_ids": [
+        "belfort-bel-0-encrypted-ai-inference-20261130"
+      ]
+    },
+    {
+      "key": "deepshard",
+      "name": "Deepshard",
+      "description": "Разработка персональных вычислительных устройств с локальным искусственным интеллектом.",
+      "article_ids": [
+        "deepshard-truffle-home-ai-computer-20261130"
+      ]
+    },
+    {
+      "key": "telegram",
+      "name": "Telegram",
+      "description": "Мессенджер Telegram и его разработки в области ИИ-помощников.",
+      "article_ids": [
+        "telegram-dictator-mac-ai-agent-20261202"
+      ]
+    },
+    {
+      "key": "subquadratic",
+      "name": "Subquadratic",
+      "description": "Разработка языковых моделей с большим контекстным окном.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ]
+    },
+    {
+      "key": "stepfun",
+      "name": "StepFun",
+      "description": "Разработка языковых и мультимодальных моделей искусственного интеллекта.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ]
+    },
+    {
+      "key": "recursive",
+      "name": "Recursive",
+      "description": "Разработка моделей искусственного интеллекта для программирования.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "soket-ai",
+      "name": "Soket AI",
+      "description": "Разработка языковых моделей с поддержкой индийских языков.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "sb-intuitions",
+      "name": "SB Intuitions",
+      "description": "Разработка японских языковых и мультимодальных моделей.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
+    },
+    {
+      "key": "light-origins",
+      "name": "Light Origins",
+      "description": "Разработка моделей пространственной навигации для роботов.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ]
     }
   ],
   "products": [
@@ -3507,6 +3603,114 @@
         "spaitial-echo-3-mesh-20261201"
       ],
       "company": "spaitial"
+    },
+    {
+      "key": "datareel",
+      "name": "DataReel",
+      "description": "Открытый сервис анализа фильмов и телесериалов с помощью ИИ.",
+      "article_ids": [
+        "richmond-datareel-ai-film-analysis-20261120"
+      ],
+      "company": "university-of-richmond"
+    },
+    {
+      "key": "olala-mini-7a1b",
+      "name": "Olala mini 7A1B",
+      "description": "Компактная языковая модель с разреженной активацией параметров для локальной работы.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ],
+      "company": "ovhcloud"
+    },
+    {
+      "key": "kitten-tts-2-pico",
+      "name": "Kitten TTS 2 Pico",
+      "description": "Миниатюрная многоязычная модель синтеза речи для локальных устройств.",
+      "article_ids": [
+        "ai-low-compute-retro-hardware-20261121"
+      ],
+      "company": "kittenml"
+    },
+    {
+      "key": "bel-0",
+      "name": "Bel-0",
+      "description": "Экспериментальная модель, обрабатывающая зашифрованные запросы с помощью гомоморфного шифрования.",
+      "article_ids": [
+        "belfort-bel-0-encrypted-ai-inference-20261130"
+      ],
+      "company": "belfort-labs"
+    },
+    {
+      "key": "truffle-1",
+      "name": "Truffle¹",
+      "description": "Домашний компьютер с локальным ИИ-помощником и персонализацией модели.",
+      "article_ids": [
+        "deepshard-truffle-home-ai-computer-20261130"
+      ],
+      "company": "deepshard"
+    },
+    {
+      "key": "telegram-dictator",
+      "name": "Dictator",
+      "description": "ИИ-помощник Telegram для Mac, работающий с приложениями и файлами пользователя.",
+      "article_ids": [
+        "telegram-dictator-mac-ai-agent-20261202"
+      ],
+      "company": "telegram"
+    },
+    {
+      "key": "subq-savant",
+      "name": "SubQ Savant",
+      "description": "Языковая модель с контекстным окном до четырёх миллионов токенов.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "subquadratic"
+    },
+    {
+      "key": "step-5",
+      "name": "Step 5",
+      "description": "Флагманская языковая модель StepFun.",
+      "article_ids": [
+        "ai-models-of-day-20261201-03"
+      ],
+      "company": "stepfun"
+    },
+    {
+      "key": "flint",
+      "name": "Flint",
+      "description": "Семейство моделей для самостоятельного изучения и редактирования программного кода.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "recursive"
+    },
+    {
+      "key": "eka-1",
+      "name": "EKA-1",
+      "description": "Языковая модель с поддержкой индийских языков и вызова внешних инструментов.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "soket-ai"
+    },
+    {
+      "key": "sarashina",
+      "name": "Sarashina",
+      "description": "Семейство моделей Sarashina, включая модели для анализа изображений.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "sb-intuitions"
+    },
+    {
+      "key": "lightnav",
+      "name": "LightNav",
+      "description": "Модель навигации роботов по инструкциям на естественном языке.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "light-origins"
     }
   ]
 }
