@@ -44,7 +44,7 @@ def active_publication_minutes(begin, end):
 
 
 def overdue_publications(pending, last, now, *, threshold_minutes=100):
-    """Compare with the REAL sequential hourly queue, not one shared due time.
+    """Compare with the REAL sequential two-hour queue, not one shared due time.
 
     The dashboard may slide its *forecast* forward on each inspection; a
     watchdog deadline must instead be anchored at the last published issue

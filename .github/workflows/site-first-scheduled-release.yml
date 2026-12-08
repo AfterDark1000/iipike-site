@@ -1,4 +1,4 @@
-name: HPII — site-first scheduled hourly queue
+name: HPII — site-first scheduled two-hour queue
 on:
   # Only exact owner-written control files can trigger site release.
   # An urgent file also needs a fresh matching commit message and validator.
@@ -17,7 +17,7 @@ on:
         type: string
         required: false
       urgent:
-        description: 'Bypass 60-minute interval and future slot for this exact ID (manual only)'
+        description: 'Bypass 120-minute interval and future slot for this exact ID (manual only)'
         type: boolean
         required: false
         default: false
