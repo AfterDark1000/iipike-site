@@ -968,6 +968,72 @@ async function dzenLinkRequest(env,body,headers){
   }catch{return fail(502,"dzen_link_unavailable",headers)}
 }
 
+
+const URGENT_SITE_PATH="/contents/.github/site-first-urgent-request.json";
+const URGENT_DZEN_PATH="/contents/data/dzen_rss_urgent_requests.json";
+async function ownerUrgentPublication(env,body,headers){
+  if(!body||typeof body!=="object"||Object.keys(body).sort().join(",")!=="action,article_id"||
+     !validManualId(body.article_id)||!["site_now","dzen_now"].includes(body.action))
+    return fail(400,"invalid_publication_request",headers);
+  const id=body.article_id,site=body.action==="site_now";
+  try{
+    const page=await githubJson("/contents/articles/"+id+"/index.html?ref=main",env);
+    if(![200,404].includes(page.status))return fail(502,"publication_lookup_failed",headers);
+    if(site&&page.status===200)return fail(409,"article_already_published",headers);
+    if(page.status===404){
+      const ref=await githubJson("/git/ref/heads/"+INTAKE_REF,env);
+      const base=ref.data?.object?.sha;
+      if(ref.status!==200||!SHA40.test(base))return fail(502,"article_lookup_failed",headers);
+      const at="?ref="+base;
+      const [story,...covers]=await Promise.all([
+        githubJson("/contents/editorial_inbox/stories/"+id+".json"+at,env),
+        ...COVER_SUFFIXES.map(ext=>githubJson("/contents/editorial_inbox/covers/"+id+"."+ext+at,env))
+      ]);
+      if(story.status===404)return fail(404,"article_not_found",headers);
+      if(story.status!==200||covers.some(x=>![200,404].includes(x.status)))return fail(502,"article_lookup_failed",headers);
+      const doc=decodeGitHubContent(story.data);
+      if(doc.id!==id||doc.status!=="editor_approved"||doc.approved_by!=="human_editor")
+        return fail(409,"story_not_approved",headers);
+      if(!covers.some(x=>x.status===200))return fail(409,"cover_missing",headers);
+    }else{
+      const news=await githubJson("/contents/news.json?ref=main",env);
+      if(news.status!==200)return fail(502,"publication_lookup_failed",headers);
+      const row=decodeGitHubContent(news.data).find(x=>x.id===id&&x.url==="articles/"+id+"/");
+      if(!row||row.dzen_id||row.dzen_url)return fail(409,"not_site_first_article",headers);
+      if(row.site_first_dzen_id||row.site_first_dzen_url)return fail(409,"article_already_linked",headers);
+    }
+    const path=site?URGENT_SITE_PATH:URGENT_DZEN_PATH;
+    const old=await githubJson(path+"?ref=main",env);
+    if(old.status!==200||!SHA40.test(old.data?.sha))return fail(502,"publication_control_unavailable",headers);
+    const previous=decodeGitHubContent(old.data);
+    let next,message;
+    if(site){
+      const age=Date.now()-Date.parse(previous.requested_at);
+      if(previous.urgent===true&&age>=-180000&&age<45*60000){
+        if(previous.story_id===id)return send({ok:true,status:"already_requested",article_id:id},200,headers);
+        if(!validManualId(previous.story_id))return fail(409,"urgent_request_active",headers);
+        const priorPage=await githubJson("/contents/articles/"+previous.story_id+"/index.html?ref=main",env);
+        if(priorPage.status!==200)return fail(409,"urgent_request_active",headers);
+      }
+      next={story_id:id,urgent:true,requested_at:new Date().toISOString().replace(/\.\d{3}Z$/,"Z")};
+      message="hpii: [hpii-urgent-release] "+id;
+    }else{
+      if(previous.schema_version!==1||Object.keys(previous).sort().join(",")!=="article_ids,schema_version"||
+         !Array.isArray(previous.article_ids)||previous.article_ids.some(x=>!validManualId(x))||
+         new Set(previous.article_ids).size!==previous.article_ids.length)
+        return fail(409,"invalid_urgent_registry",headers);
+      if(previous.article_ids.includes(id))return send({ok:true,status:"already_requested",article_id:id},200,headers);
+      next={schema_version:1,article_ids:[...previous.article_ids,id]};
+      message="dzen: owner authorizes early RSS admission for "+id;
+    }
+    const write=await githubJson(path,env,{method:"PUT",headers:{"content-type":"application/json"},
+      body:JSON.stringify({branch:"main",sha:old.data.sha,message,content:encodeGitHubContent(next)})});
+    if(![200,201].includes(write.status)||!SHA40.test(write.data?.commit?.sha))
+      return fail([409,422].includes(write.status)?409:502,"publication_request_failed",headers);
+    return send({ok:true,status:"requested",article_id:id,commit_sha:write.data.commit.sha},202,headers);
+  }catch{return fail(502,"publication_request_unavailable",headers)}
+}
+
 // Owner cleanup uses immutable triage requests, never a direct pool write.
 function validPoolClose(body){
   if(!body||typeof body!=="object"||Object.keys(body).sort().join(",")!=="items,request_id"||
@@ -1083,7 +1149,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
@@ -1230,6 +1296,14 @@ export default {
         const raw=await request.text();if(raw.length>16000)return fail(413,"request_too_large",headers);
         let body;try{body=JSON.parse(raw)}catch{return fail(400,"bad_json",headers)}
         return poolCloseRequest(env,body,headers,url.pathname==="/api/pool-move");
+      }
+      if(url.pathname==="/api/urgent-publication" && request.method==="POST"){
+        if(url.search)return fail(400,"unexpected_input",headers);
+        if((request.headers.get("content-type")||"").split(";")[0].trim()!=="application/json")return fail(415,"json_required",headers);
+        const raw=await request.text();
+        if(raw.length>1000)return fail(413,"request_too_large",headers);
+        let body;try{body=JSON.parse(raw)}catch{return fail(400,"bad_json",headers)}
+        return ownerUrgentPublication(env,body,headers);
       }
       if(url.pathname==="/api/dzen-link" && request.method==="POST"){
         if(url.search)return fail(400,"unexpected_input",headers);
