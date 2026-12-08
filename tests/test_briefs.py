@@ -24,6 +24,19 @@ class BriefFeedTests(unittest.TestCase):
             self.assertNotIn("utm_source=chatgpt.com", page)
         self.assertIn("utm_source=chatgpt.com", row["source_url"])
 
+    def test_b1_reader_preserves_public_content_and_navigation(self):
+        row = self.publish_row(self.candidates()[0])
+        page = b.render_page(row)
+        for markup in ('class="home-v1 brief-reader-page"', 'class="bl-story"',
+                       'class="brief-full-text"', 'id="brief-title"',
+                       'class="home-v1-rubrics"', 'class="bl-end"',
+                       'href="../../articles/"', 'assets/social-footer.js'):
+            self.assertIn(markup, page)
+        self.assertNotIn("brief-lab", page)
+        self.assertNotIn("/lab/", page)
+        self.assertNotIn("<img", page)
+        self.assertIn(row["published_at_utc"], page)
+
     def test_first_pilot_is_unpublished_until_exact_human_approval(self):
         candidates=self.candidates()
         # The original pilot has grown; regression tests must accept future briefs.

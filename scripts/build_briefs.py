@@ -200,15 +200,21 @@ def render_page(r):
 <link rel="canonical" href="{canonical}"><meta property="og:type" content="article">
 <meta property="og:title" content="{escape(head,quote=True)}">
 <meta property="og:url" content="{canonical}">
-<link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/briefs.css">
+<link rel="icon" href="../../assets/icon.svg"><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/briefs.css">
 <title>{head} — Новости коротко — ХПИИ</title></head>
-<body class="brief-page"><header class="header"><div class="wrap bar"><a class="logo" href="../../"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a><nav class="menu"><a href="../../">Главная</a><a href="../">Новости коротко</a><a href="../../articles/">Статьи</a></nav></div></header>
-<main class="wrap brief-article"><p class="brief-kicker"><a href="../">← Новости коротко</a> / {escape(r["topic"])}</p>
-<h1>{head}</h1><p class="brief-date"><time datetime="{escape(r["published_at_utc"])}">{date_label(r["published_at_utc"])}</time></p>
+<body class="home-v1 brief-reader-page"><header class="header"><div class="wrap bar">
+<a class="logo" href="../../" aria-label="Хроники Пикирующего ИИ — главная"><span class="badge" aria-hidden="true">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu home-menu" aria-label="Основное меню"><a href="../../articles/">Все статьи</a><a href="../" aria-current="page">Коротко</a><a href="../../dossier/">Досье</a><a href="../../entities/">Компании и продукты</a></nav></div></header><div class="home-v1-rubrics"><div class="wrap"><nav class="rubric-navigation" aria-label="Рубрики"><a href="../../rubrics/news/">Новости ИИ</a>
+<a href="../../rubrics/skynet/">Скайнет просыпается</a>
+<a href="../../rubrics/what-are-you-doing/">ИИ, ты чего творишь?</a>
+<a href="../../rubrics/quotes/">Громко сказано</a>
+<a href="../../rubrics/made-with-ai/">Сделано с ИИ</a></nav></div></div>
+<main class="wrap bl-main" aria-labelledby="brief-title"><a class="bl-back" href="../">← Новости коротко</a><article class="bl-story"><div class="bl-meta"><span class="bl-topic" data-topic="{escape(r["topic"],quote=True)}">{escape(r["topic"])}</span><time datetime="{escape(r["published_at_utc"])}">{date_label(r["published_at_utc"])}</time></div>
+<h1 id="brief-title">{head}</h1>
 <p class="brief-full-text">{body}</p>{legal_notes}
-<p class="brief-source">Первоисточник: <a href="{escape(strip_chatgpt_utm(r["source_url"]),quote=True)}" rel="noopener noreferrer" target="_blank">{escape(r["source"])} ↗</a></p>
-<p class="brief-return"><a href="../">Ещё короткие новости →</a></p>
-</main><footer class="footer"><div class="wrap">Хроники Пикирующего ИИ · <a href="../">Новости коротко</a></div></footer>
+<p class="bl-source">Первоисточник: <a href="{escape(strip_chatgpt_utm(r["source_url"]),quote=True)}" rel="noopener noreferrer" target="_blank">{escape(r["source"])} ↗</a></p></article>
+<nav class="bl-end" aria-label="Продолжить чтение"><a href="../">← Все короткие новости</a><a href="../../articles/">Большие материалы ↗</a></nav></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
 <script defer src="../../assets/social-footer.js"></script></body></html>
 '''
 
