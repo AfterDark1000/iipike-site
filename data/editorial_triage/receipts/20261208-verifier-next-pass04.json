@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261208-verifier-next-pass04.json",
+  "request_sha256": "f21edc8d5233c5ecc8df1852cc622e6e594f14e6f9c4e1027b03bf3b7f7eb1a2",
+  "status": "applied",
+  "applied": [
+    1065,
+    1064,
+    1062,
+    1061,
+    1060,
+    1056,
+    1055,
+    1052,
+    1051,
+    1048
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-b493ac62495464b4",
+      "sequence": 1065,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти результаты сравнения на GTX 1080 Ti и методику.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-5e8bed1a8d398b41",
+      "sequence": 1064,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальный рассказ SEO-специалиста и подтверждение сметы.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-2bb13ea7af8fac2e",
+      "sequence": 1062,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить авторский рассказ о ремонте рольставней.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c39a606a8f3fa215",
+      "sequence": 1061,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальный эксперимент с 3D-печатью и результат.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6710017d4e154cb4",
+      "sequence": 1060,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти исходный проект устройства Dot и стоимость.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-23a23dc42140f6b1",
+      "sequence": 1056,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить число работ и смысл формализации DeepMind.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-e25e3ad6d2abc68c",
+      "sequence": 1055,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти точную цитату директора ЦРУ и контекст.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1e770f5e37bb40c9",
+      "sequence": 1052,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Проверить исследование, число банкротств и условия симуляции.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-b904ed37b52dc32c",
+      "sequence": 1051,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальную демонстрацию управления дроном и условия.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-5b6ab721735fb77d",
+      "sequence": 1048,
+      "sent_at": "2026-12-07T04:11:44+00:00",
+      "enrolled_at": "2026-12-07T04:11:44+00:00",
+      "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
+      "task": "Найти оригинальное расследование и статус обвинений.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
+        "claimed_at": "2026-12-08T06:22:51+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
