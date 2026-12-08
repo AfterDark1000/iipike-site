@@ -1093,6 +1093,18 @@
           "source_url": "https://andonlabs.com/evals/mmm-bench"
         }
       ]
+    },
+    {
+      "key": "youtube",
+      "name": "YouTube",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "youtube-ai-music-payouts-20261204",
+          "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2155,6 +2167,19 @@
           "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ]
+    },
+    {
+      "key": "youtube-music",
+      "name": "YouTube Music",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "youtube-ai-music-payouts-20261204",
+          "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        }
+      ],
+      "company": "youtube"
     }
   ]
 }
