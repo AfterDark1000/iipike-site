@@ -6814,12 +6814,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальное расследование и статус обвинений.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Полный оригинал Bloomberg недоступен; точный правовой статус и даты инцидента не установлены. По Float нет доказательств утечки данных клиентов или партнёров. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "partly_confirmed",
+          "corrections": "Атрибутировать обвинения Bloomberg, не утверждать вступивший в силу приговор. 15000 — запросы и ответы в исследованных логах, не число актов кражи. Дата расследования 3 декабря.",
+          "sources": [
+            {
+              "url": "https://float.energy/news/a-statement-from-float",
+              "finding": "Первичное заявление компании 3 декабря."
+            },
+            {
+              "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+              "finding": "Оригинал расследования недоступен."
+            },
+            {
+              "url": "https://aicodingnews.si/news/2026/12/07/float-says-ai-agent-was-used-to-steal/",
+              "finding": "Пересказ заявления соавтора Bloomberg и позиции компании."
+            }
+          ],
+          "questions": "Уточнить статус дела по официальным судебным документам.",
+          "facts": "Float официально 3 декабря сообщила о краже исходного кода с использованием ИИ-агента и передаче материалов датским властям. Bloomberg от 3 декабря, по пересказам и заявлению соавтора, связывает дело с бывшим CTO и Claude Code; журналисты изучили более 15000 запросов и ответов. Float не называет человека или инструмент и сообщает о продолжающемся юридическом процессе.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b904ed37b52dc32c": {
@@ -6829,12 +6852,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальную демонстрацию управления дроном и условия.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Авторский блог не открылся, видео не воспроизведено; независимые повторные испытания не найдены. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "partly_confirmed",
+          "corrections": "Не приписывать управление только Claude или локальное исполнение на дроне; это эксперимент с защитным контуром.",
+          "sources": [
+            {
+              "url": "https://oleksgorpynich.com/blog/claude-drone",
+              "finding": "Первичная ссылка недоступна."
+            },
+            {
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+              "finding": "Подробный пересказ и ссылки на видео."
+            },
+            {
+              "url": "https://runtimewire.com/article/claude-found-a-wall-picture-from-a-100-drone-nine-seconds-at-a-time",
+              "finding": "Пересказ 5 декабря."
+            }
+          ],
+          "questions": "Проверить оригинальную демонстрацию.",
+          "facts": "Tom's Hardware и DroneXL описывают два авторских полёта Ryze Tello с Claude для поиска картины без карты. По данным автора, менее двух минут каждый, около 9 секунд на шаг, 5,6 секунды на решение модели. Применялся внешний компьютер и отдельный защитный механизм предотвращения столкновений.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-1e770f5e37bb40c9": {
@@ -6844,12 +6890,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить исследование, число банкротств и условия симуляции.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Результат относится к заданной экономической модели и конфигурациям; независимой репликации нет. Точная дата первоначальной публикации не установлена. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "confirmed",
+          "corrections": "Указать симуляцию Beer Game, не реальные компании. Основной эксперимент опубликован ранее, декабрьский повтор отдельно.",
+          "sources": [
+            {
+              "url": "https://ghollbeck.github.io/claude-coke-blog/",
+              "finding": "Первичная HTML-страница исследования и декабрьский повтор."
+            },
+            {
+              "url": "https://www.aib.vote/en/news/ai-agents-illicit-transactions-eth-zurich-study",
+              "finding": "Датированный пересказ 6 декабря."
+            }
+          ],
+          "questions": "Уточнить дату первого препринта.",
+          "facts": "Первичная страница ETH Zurich Agentic Systems Lab Claude Coke подтверждает 49 из 58 симуляций с банкротством хотя бы одной из четырёх компаний. Декабрьский повтор: 5 из 9, Claude Sonnet 5.5 сохранила платёжеспособность всех участников во всех своих прогонах.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-e25e3ad6d2abc68c": {
@@ -6859,12 +6924,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти точную цитату директора ЦРУ и контекст.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Полная стенограмма и точная дословная фраза не проверены; видео не прослушано. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "confirmed",
+          "corrections": "Передавать как оценочное сравнение потенциальной угрозы, не утверждение о существующем оружии. Английский заголовок использует digital nuclear weapon, не bomb.",
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=uE-rFdhpKag",
+              "finding": "Видеофрагмент Fox News, дата и формулировка заголовка."
+            },
+            {
+              "url": "https://www.reaganfoundation.org/reagan-institute/press-releases/omb-director-russell-vought-cia-director-john-ratcliffe-to-speak-during-saturday",
+              "finding": "Официальное подтверждение даты и участника."
+            }
+          ],
+          "questions": "Для прямой цитаты сверить звук выступления.",
+          "facts": "Организатор Reagan National Defense Forum подтверждает выступление John Ratcliffe 5 декабря. Видеопубликация Fox News с интервью Bret Baier передаёт сравнение ИИ с потенциальным цифровым ядерным оружием.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-23a23dc42140f6b1": {
@@ -6874,12 +6958,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить число работ и смысл формализации DeepMind.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Не пересчитан корпус, не проверены все доказательства и соответствие исходным статьям. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "correction_required",
+          "corrections": "Не считать каждую статью полностью доказанной; нет официального фиксированного числа. Репозитории появились 2–4 декабря по сторонним данным.",
+          "sources": [
+            {
+              "url": "https://github.com/google-deepmind/formal-papers",
+              "finding": "Официальный README и ограничения."
+            },
+            {
+              "url": "https://theindependentai.com/hype-or-fact/deepmind-formal-papers-28000-claim",
+              "finding": "Сторонние подсчёты."
+            },
+            {
+              "url": "https://ai.info/news/deepmind-formal-papers-lean-ai",
+              "finding": "Подсчёт 24223 папок на 6 декабря."
+            }
+          ],
+          "questions": "Уточнить число по конкретной ревизии корпуса.",
+          "facts": "Официальный README Formal Papers подтверждает открытый корпус AI-формализаций Lean 4, Apache-2.0, предупреждает о расхождении формальных утверждений с оригиналами и недоказанных megatheorems. Сторонние подсчёты 27939, 25051, затем 24223 папки 6 декабря. №1085 уже отмечен как дубль этой карточки в предыдущем проходе.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-6710017d4e154cb4": {
@@ -6889,12 +6996,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти исходный проект устройства Dot и стоимость.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Стоимость по словам автора; схема, код, API и независимые измерения не проверены. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "partly_confirmed",
+          "corrections": "Это клиентское устройство для Dot, не локальный запуск модели на микроконтроллере и не коммерческий продукт за $30.",
+          "sources": [
+            {
+              "url": "https://www.nitter.cf/vigyso/status/2129084901173625239",
+              "finding": "Зеркало оригинала и ответов автора."
+            },
+            {
+              "url": "https://agihunt.info/en/daily/2026-12-06",
+              "finding": "Вторичный дайджест."
+            }
+          ],
+          "questions": "Установить доступность исходников и поддерживаемого API.",
+          "facts": "Зеркало поста Vignesh от 5 декабря подтверждает заявленные $30, Waveshare ESP32-S3, AMOLED 2,06 дюйма. В ответах автор сообщает Wi-Fi и около двух часов активного использования; обсуждает открытие API в будущем.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-c39a606a8f3fa215": {
@@ -6904,12 +7030,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальный эксперимент с 3D-печатью и результат.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Оригинал X и зеркало недоступны; исходники и результат повторной печати не установлены. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "partly_confirmed",
+          "corrections": "47 — число частей сборки, не число напечатанных деталей. Не утверждать успешную повторную печать и устранение дефекта без проверки результата.",
+          "sources": [
+            {
+              "url": "https://x.com/Ben_Reinhardt/status/2129265009461277147",
+              "finding": "Оригинал недоступен."
+            },
+            {
+              "url": "https://agihunt.info/en/p/1a2473c14a3b8ac9cebad678c2c",
+              "finding": "Описание снимка и эксперимента."
+            }
+          ],
+          "questions": "Найти оригинальную демонстрацию и результат физического испытания.",
+          "facts": "Карточка от 6 декабря ссылается на Ben Reinhardt; описывает снимок CAD-системы с деревом сборки из 47 частей, анализ фотографий напечатанной детали, обнаружение зазоров и изменение модели с уточняющими вопросами человеку.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-2bb13ea7af8fac2e": {
@@ -6919,12 +7064,35 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить авторский рассказ о ремонте рольставней.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Оригинал X не открылся, переписка и календарная запись не проверены. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "partly_confirmed",
+          "corrections": "Не утверждать завершение физического ремонта; речь об организации визита по словам пользователя.",
+          "sources": [
+            {
+              "url": "https://x.com/VraserX/status/2129318699861438702",
+              "finding": "Оригинальный пост недоступен."
+            },
+            {
+              "url": "https://agihunt.info/en/p/1a247fe9f035ca873a04a1cd312",
+              "finding": "Пересказ авторского рассказа."
+            },
+            {
+              "url": "https://offmedian.com/kol/vraserx",
+              "finding": "Индекс авторского сообщения."
+            }
+          ],
+          "questions": "Состоялся ли ремонт, требовались ли подтверждения пользователя?",
+          "facts": "Найден рассказ VraserX от 6 декабря через агрегатор и индекс профиля: Dot нашёл ремонтную фирму, получил смету, согласовал визит и добавил календарную запись.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-5e8bed1a8d398b41": {
@@ -6934,12 +7102,27 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальный рассказ SEO-специалиста и подтверждение сметы.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Коммерческое предложение и затраты не подтверждены документами; смета основана на оценках самого автора. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "confirmed",
+          "corrections": "Не называть $12000 чистой экономией; учитывать оценку времени, подписки и гипотетические расходы на подрядчика. Автор применял также ChatGPT Pro и Grok.",
+          "sources": [
+            {
+              "url": "https://habr.com/ru/articles/1116462/",
+              "finding": "Первичный рассказ и дополненная смета на 6 декабря."
+            }
+          ],
+          "questions": "Независимая проверка стоимости и качества продукта не установлена.",
+          "facts": "Найден оригинальный рассказ SEO-специалиста. Сервер поднят 27 апреля, рабочая версия примерно за два месяца, доработки продолжались до декабря. По словам автора, предложение подрядчика $12000, подписки $1980, 350 часов собственного труда. В добавленной смете 572139 рублей самостоятельный вариант против 1268388 рублей подрядчика.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b493ac62495464b4": {
@@ -6949,12 +7132,31 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти результаты сравнения на GTX 1080 Ti и методику.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass04.json",
-        "claimed_at": "2026-12-08T06:22:51+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "limitations": "Авторский тест; есть противоречие между таблицей и текстом по русскому языку Qwen4, часть тестов ограничена стендом. Поиск дублей по ключам в полном пуле, news.json, каталоге и editorial_inbox/DZEN_QUEUE.md; полный просмотр черновиков обеих веток и выпускных/коротких очередей не выполнен.",
+          "conclusion": "confirmed",
+          "corrections": "Скорость Qwen4 в этом прогоне не измерена; не заявлять универсальное превосходство.",
+          "sources": [
+            {
+              "url": "https://habr.com/ru/articles/1116306/",
+              "finding": "Оригинальная методика и таблица."
+            },
+            {
+              "url": "https://ai-vestnik.ru/news/qwen4-oboshyol-gigachat4-i-inkling-v-benchmarke-iz-43-zadaniy-dlya-lokalnyh-gguf-e78229",
+              "finding": "Пересказ 5 декабря."
+            }
+          ],
+          "questions": "Уточнить противоречивые показатели у автора.",
+          "facts": "Авторский тест llama-runner: 12 моделей, 43 задания, GTX 1080 Ti 11 ГБ, контекст 32768, один слот, reasoning off. Qwen4 91%, GigaChat4 90%, Inkling 80%.",
+          "checked_at": "2026-12-08T06:33:51+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
+        }
+      ],
       "resolutions": []
     },
     "n-3cf5cf1a600ccbf6": {
