@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after966.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-d9a8850674e29db7",
+      "pool_sequence": 970,
+      "title": "Промышленного ИИ-агента научили работать без интернета",
+      "source_url": "https://ai.info/daily/2026-12-04",
+      "claimed_at": "2026-12-08T06:47:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-06e561890a194c0d",
+      "pool_sequence": 972,
+      "title": "Подключение дополнительных инструментов сделало ИИ-агента медленнее, но не умнее",
+      "source_url": "https://ai.info/daily/2026-12-04",
+      "claimed_at": "2026-12-08T06:47:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4cb875fa8c036c79",
+      "pool_sequence": 992,
+      "title": "OpenAI подключила нейросети к поиску ошибок в бизнес-процессах",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "claimed_at": "2026-12-08T06:47:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-283d5072a1846d52",
+      "pool_sequence": 998,
+      "title": "ElevenLabs объединила генерацию изображений, видео, музыки и озвучки в одном API",
+      "source_url": "https://zlio.com/daily/2026-12-04.html",
+      "claimed_at": "2026-12-08T06:47:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-ae6e41076dd1310e",
+      "pool_sequence": 1002,
+      "title": "Higgsfield превращает фотографии в мультфильмы",
+      "source_url": "https://artificialprism.com/daily/2026-12-04",
+      "claimed_at": "2026-12-08T06:47:23+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
