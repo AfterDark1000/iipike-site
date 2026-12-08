@@ -90,6 +90,47 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'repair: synchronize generated archive pages [skip ci]'
           git push origin HEAD:refs/heads/main
           echo 'Canonical archive repaired before release' >> "$GITHUB_STEP_SUMMARY"
+      - name: Refresh verified Dzen evidence before release selection
+        if: >-
+          inputs.inspect_only != true &&
+          (github.event_name != 'push' ||
+          steps.intent.outputs.mode == 'queue' ||
+          steps.intent.outputs.mode == 'urgent')
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          # Intent has already been verified. All archive repairs, if any,
+          # have been committed. Never discard unrelated local changes.
+          test -z "$(git status --porcelain)"
+          python3 -m unittest discover -s tests -p 'test_sync_editorial_catalog_snapshot.py' -v
+          path=data/editorial_full_catalog_snapshot.json
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git switch --detach origin/main
+            if ! python3 scripts/sync_editorial_catalog_snapshot.py --write; then
+              git restore --source=HEAD -- "$path"
+              echo "::warning::DZEN_CATALOG_REFRESH_UNAVAILABLE: keep existing verified evidence; unknown references remain blocked."
+              exit 0
+            fi
+            if git diff --quiet -- "$path"; then
+              echo "VERIFIED_DZEN_CATALOG_CURRENT"
+              exit 0
+            fi
+            test "$(git diff --name-only)" = "$path"
+            git add -- "$path"
+            test "$(git diff --cached --name-only)" = "$path"
+            git diff --cached --check
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: sync verified Dzen link evidence before release [skip ci]'
+            if git push origin HEAD:main; then
+              echo "VERIFIED_DZEN_CATALOG_REFRESHED"
+              exit 0
+            fi
+            echo "Concurrent main update; retry verified merge against latest catalog ($attempt)"
+          done
+          git fetch origin main
+          git switch --detach origin/main
+          echo "::warning::DZEN_CATALOG_REFRESH_DEFERRED: use latest committed verified evidence."
       - name: Release at most one eligible editor-approved story
         id: release
         if: >-

@@ -64,6 +64,22 @@ class VerifiedCatalogSyncTests(unittest.TestCase):
                            source_blob_sha="sha", source_commit="commit",
                            snapshot_date="2026-11-07")
 
+    def test_release_preflight_refreshes_only_verified_catalog_after_intent(self):
+        workflow = (ROOT / ".github/workflows/site-first-scheduled-release.yml").read_text()
+        start = workflow.index("      - name: Refresh verified Dzen evidence before release selection")
+        end = workflow.index("      - name: Release at most one eligible editor-approved story")
+        self.assertLess(workflow.index("      - name: Verify user-requested site release intent"), start)
+        self.assertLess(workflow.index("      - name: Commit only validated archive repairs"), start)
+        self.assertLess(start, end)
+        step = workflow[start:end]
+        for token in ("inputs.inspect_only != true", "steps.intent.outputs.mode == 'urgent'",
+                      "sync_editorial_catalog_snapshot.py --write", "git switch --detach origin/main",
+                      'git add -- "$path"', "git push origin HEAD:main",
+                      "DZEN_CATALOG_REFRESH_UNAVAILABLE", "unknown references remain blocked"):
+            self.assertIn(token, step)
+        self.assertNotIn("--force", step)
+        self.assertNotIn("news.json", step)
+
     def test_git_blob_hash(self):
         self.assertEqual(blob_sha(b"hello\n"), "ce013625030ba8dba906f756967f9e9ca394464a")
 
