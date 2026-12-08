@@ -2447,6 +2447,46 @@
       "article_ids": [
         "uber-motional-driverless-robotaxi-20261202"
       ]
+    },
+    {
+      "key": "fal",
+      "name": "fal",
+      "description": "Платформа доступа к генеративным моделям изображений, видео и других видов контента.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ]
+    },
+    {
+      "key": "respan",
+      "name": "Respan",
+      "description": "Разработка моделей искусственного интеллекта для непрерывного анализа видеопотоков.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ]
+    },
+    {
+      "key": "shengshu-technology",
+      "name": "ShengShu Technology",
+      "description": "Разработка генеративных моделей видео и интерактивных виртуальных персонажей.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ]
+    },
+    {
+      "key": "cohere",
+      "name": "Cohere",
+      "description": "Разработка языковых моделей и моделей распознавания речи.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ]
+    },
+    {
+      "key": "spirit-ai",
+      "name": "Spirit AI",
+      "description": "Разработка моделей искусственного интеллекта для управления роботами.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ]
     }
   ],
   "products": [
@@ -4409,6 +4449,51 @@
         "uber-motional-driverless-robotaxi-20261202"
       ],
       "company": "hyundai-motor-group"
+    },
+    {
+      "key": "span-03",
+      "name": "Span-03",
+      "description": "Модель непрерывного анализа видеопотока с учётом предыдущих событий; представлена в режиме раннего доступа.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ],
+      "company": "respan"
+    },
+    {
+      "key": "vidu",
+      "name": "Vidu",
+      "description": "Семейство генеративных видеомоделей, включая модели интерактивных аватаров и редактирования видеопотока.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ],
+      "company": "shengshu-technology"
+    },
+    {
+      "key": "cohere-transcribe",
+      "name": "Cohere Transcribe",
+      "description": "Семейство моделей преобразования речи в текст с временными метками.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ],
+      "company": "cohere"
+    },
+    {
+      "key": "spirit",
+      "name": "Spirit",
+      "description": "Семейство моделей для обучения роботов на записях физических действий.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ],
+      "company": "spirit-ai"
+    },
+    {
+      "key": "subq-snap",
+      "name": "SubQ Snap",
+      "description": "Модель выбора между вариантами действий для ИИ-агентов.",
+      "article_ids": [
+        "ai-models-of-day-20261207-08"
+      ],
+      "company": "subquadratic"
     }
   ]
 }
