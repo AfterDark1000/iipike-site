@@ -2112,6 +2112,158 @@
       "article_ids": [
         "ai-models-of-day-20261204-06"
       ]
+    },
+    {
+      "key": "ubisoft",
+      "name": "Ubisoft",
+      "description": "Разработка видеоигр и применение искусственного интеллекта в игровых проектах.",
+      "article_ids": [
+        "ubisoft-generative-ai-pitch-pressure-20261126"
+      ]
+    },
+    {
+      "key": "airi",
+      "name": "AIRI",
+      "description": "Исследования искусственного интеллекта и методов обучения компактных моделей.",
+      "article_ids": [
+        "airi-zerohero-small-ai-agents-20261128"
+      ]
+    },
+    {
+      "key": "architect-labs",
+      "name": "Architect Labs",
+      "description": "Разработка вычислительных архитектур с использованием ИИ-агентов.",
+      "article_ids": [
+        "architect-labs-frostbite-ai-cpu-20261118"
+      ]
+    },
+    {
+      "key": "alphaxiv",
+      "name": "alphaXiv",
+      "description": "Исследования коллективной работы ИИ-агентов и научная коммуникация.",
+      "article_ids": [
+        "ai-scientist-society-agent-swarms-20261121"
+      ]
+    },
+    {
+      "key": "replit",
+      "name": "Replit",
+      "description": "Платформа программирования и исследования совместной работы ИИ-агентов.",
+      "article_ids": [
+        "ai-scientist-society-agent-swarms-20261121"
+      ]
+    },
+    {
+      "key": "sap",
+      "name": "SAP",
+      "description": "Корпоративное программное обеспечение и применение искусственного интеллекта в бизнесе.",
+      "article_ids": [
+        "ai-employment-hiring-sap-anthropic-20261130"
+      ]
+    },
+    {
+      "key": "cerence",
+      "name": "Cerence",
+      "description": "Разработка голосовых помощников и технологий синтеза речи.",
+      "article_ids": [
+        "cerence-elevenlabs-voice-patent-lawsuit-20261119"
+      ]
+    },
+    {
+      "key": "sierra",
+      "name": "Sierra",
+      "description": "Разработка ИИ-агентов для обслуживания клиентов.",
+      "article_ids": [
+        "voice-ai-funding-crunchbase-20261118"
+      ]
+    },
+    {
+      "key": "deepgram",
+      "name": "Deepgram",
+      "description": "Разработка технологий распознавания речи и голосового ИИ.",
+      "article_ids": [
+        "voice-ai-funding-crunchbase-20261118"
+      ]
+    },
+    {
+      "key": "shanghai-jiao-tong-university",
+      "name": "Shanghai Jiao Tong University",
+      "description": "Исследования применения ИИ в науке и биомедицине.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ]
+    },
+    {
+      "key": "every-cure",
+      "name": "Every Cure",
+      "description": "Некоммерческая организация, применяющая ИИ для поиска новых назначений существующих лекарств.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ]
+    },
+    {
+      "key": "openevidence",
+      "name": "OpenEvidence",
+      "description": "Медицинская ИИ-платформа и инструменты поиска научных доказательств.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ]
+    },
+    {
+      "key": "openclaw-foundation",
+      "name": "OpenClaw Foundation",
+      "description": "Исследования и развитие технологий ИИ-агентов.",
+      "article_ids": [
+        "ai-everyday-task-limits-hfe-shellbench-20261124"
+      ]
+    },
+    {
+      "key": "parsewave",
+      "name": "Parsewave",
+      "description": "Участник исследований надёжности ИИ-агентов на повседневных задачах.",
+      "article_ids": [
+        "ai-everyday-task-limits-hfe-shellbench-20261124"
+      ]
+    },
+    {
+      "key": "red-hat",
+      "name": "Red Hat",
+      "description": "Разработка программного обеспечения и участие в исследованиях ИИ.",
+      "article_ids": [
+        "ai-everyday-task-limits-hfe-shellbench-20261124"
+      ]
+    },
+    {
+      "key": "shortical",
+      "name": "Shortical",
+      "description": "Создание экранных произведений с применением цифровых двойников актёров.",
+      "article_ids": [
+        "michael-caine-ai-voice-digital-legacy-20261201"
+      ]
+    },
+    {
+      "key": "stan-lee-universe",
+      "name": "Stan Lee Universe",
+      "description": "Лицензирование творческого наследия Стэна Ли, включая цифровое воспроизведение голоса.",
+      "article_ids": [
+        "michael-caine-ai-voice-digital-legacy-20261201"
+      ]
+    },
+    {
+      "key": "granola",
+      "name": "Granola",
+      "description": "Разработка ИИ-инструментов для конспектирования разговоров и встреч.",
+      "article_ids": [
+        "claude-secret-dating-recordings-hinge-20261129"
+      ]
+    },
+    {
+      "key": "match-group",
+      "name": "Match Group",
+      "description": "Приложения знакомств и вопросы применения ИИ на этих платформах.",
+      "article_ids": [
+        "claude-secret-dating-recordings-hinge-20261129"
+      ]
     }
   ],
   "products": [
@@ -3711,6 +3863,33 @@
         "ai-models-of-day-20261204-06"
       ],
       "company": "light-origins"
+    },
+    {
+      "key": "eva",
+      "name": "EVA",
+      "description": "Исследовательская модель для проектирования последовательностей РНК.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ],
+      "company": "shanghai-jiao-tong-university"
+    },
+    {
+      "key": "granola",
+      "name": "Granola",
+      "description": "Приложение для конспектирования встреч с помощью искусственного интеллекта.",
+      "article_ids": [
+        "claude-secret-dating-recordings-hinge-20261129"
+      ],
+      "company": "granola"
+    },
+    {
+      "key": "hinge",
+      "name": "Hinge",
+      "description": "Приложение знакомств компании Match Group.",
+      "article_ids": [
+        "claude-secret-dating-recordings-hinge-20261129"
+      ],
+      "company": "match-group"
     }
   ]
 }
