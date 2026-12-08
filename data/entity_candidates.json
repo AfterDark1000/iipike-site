@@ -445,6 +445,18 @@
           "source_url": "https://status.pipedream.com/"
         }
       ]
+    },
+    {
+      "key": "htsecurity",
+      "name": "htsecurity (разработчик AbueloOS)",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "claude-abueloos-grandparents-smartphone-20261206",
+          "source_url": "https://github.com/htsecurity/movil-abuelos"
+        }
+      ]
     }
   ],
   "products": [
@@ -822,6 +834,19 @@
         {
           "article_id": "perplexity-pipedream-cyberattack-20261204",
           "source_url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+        }
+      ]
+    },
+    {
+      "key": "abueloos",
+      "name": "AbueloOS",
+      "company": "htsecurity",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "claude-abueloos-grandparents-smartphone-20261206",
+          "source_url": "https://github.com/htsecurity/movil-abuelos"
         }
       ]
     }
