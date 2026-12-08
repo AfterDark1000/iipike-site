@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-63-next-1206-checkpoint.json",
+  "request_sha256": "eb02c4fd742671f47b495107a37b58753a745becac8be0ff5be9190a412e002a",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-a6e1b32b873ef9b2",
+  "pool_sequence": 1059,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T07:07:06.201692+00:00",
+  "note": "08.12.2026, редактор 63. PreTrainBench анонсирован 04.12, условия проверены по https://github.com/PreTrainBench/PreTrainBench и https://www.matsprogram.org/research/pretrainbench, датированный тред соавтора https://www.teapaw.org/MOfengenden/status/2128898216431104445; модели https://huggingface.co/PreTrainBench. Сайт pretrainbench.org недоступен напрямую; таблица результатов сверена по воспроизведению рейтинга https://wpnews.pro/news/pretrainbench-agents-train-lms-on-16-h100-gpus-for-24-hours-from-scratch и заявлению соавтора. 16 H100, 24 часа, 3 попытки на агента, 22 теста, Neon 35.6, Astra 34.7, Opus 31.8, Kimi 30.4, Sol 27.9, Fable 26.5, GLM 25.8, Haiku 25.5. Neon лучший запуск 36.6, 4.33B/1B active, 6 часов экспериментов, минимальные фактические вычисления среди 24 запусков по соавтору. Перелинковка FrontierCS 2 https://dzen.ru/a/axcMkMd-fTJL9qBe (адрес подтверждён каталогом из предыдущего прохода). Черновик на утверждении."
+}
