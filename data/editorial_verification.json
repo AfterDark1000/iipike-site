@@ -7054,8 +7054,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти работу MedLean, проверить границы формальной проверки.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7066,8 +7069,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный MiniMax Finance Last Exam и методику.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7078,8 +7084,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить доказательства дистилляции Gemini, сопоставить с №1036.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7090,8 +7099,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить происхождение утечки Gemini Bots.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7102,8 +7114,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить дату релиза MFlashKV и измерения оптимизации памяти.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7114,8 +7129,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный эксперимент проектирования коммуникаций, проверить автоматическую проверку и участие человека.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7126,8 +7144,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинал и демонстрацию виртуального Токио, проверить число зданий.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7138,8 +7159,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный рассказ о переделке Xiaomi для пожилых родственников.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7150,8 +7174,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти демонстрацию музыкального города и подтвердить затраты.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7162,8 +7189,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить запуск Haru-122B на двух V100, память и скорость.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass02.json",
+        "claimed_at": "2026-12-08T05:57:29+00:00"
+      },
       "history": [],
       "resolutions": []
     },
