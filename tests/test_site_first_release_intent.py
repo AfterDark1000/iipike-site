@@ -101,13 +101,42 @@ class UserUrgentIntentTests(unittest.TestCase):
                     read=lambda *args, **kw: source(requested_at=at),
                 )
 
-    def test_checkout_must_be_exact_pushed_commit(self):
+    def test_checkout_must_descend_from_pushed_commit(self):
         e = event("hpii: [hpii-urgent-release] " + SID)
         with self.assertRaisesRegex(ValueError, "pushed commit"):
             verify_push_intent(
                 e, now=NOW,
                 git_cmd=lambda *args: BEFORE, read=lambda *args, **kw: source(),
             )
+
+    def test_descendant_checkout_with_unchanged_control_accepts_exact_request(self):
+        head = "c" * 40
+        e = event("hpii: [hpii-urgent-release] " + SID)
+        def git(*args):
+            if args == ("rev-parse", "HEAD"):
+                return head
+            if args == ("merge-base", AFTER, head):
+                return AFTER
+            if args == ("diff", "--name-only", AFTER, head, "--", REQUEST_PATH, KICK_PATH):
+                return ""
+            return git_fake(REQUEST_PATH)(*args)
+        self.assertEqual(verify_push_intent(e, now=NOW, git_cmd=git,
+                         read=lambda *args, **kw: source()), ("urgent", SID))
+
+    def test_descendant_checkout_rejects_changed_control(self):
+        head = "c" * 40
+        e = event("hpii: [hpii-urgent-release] " + SID)
+        def git(*args):
+            if args == ("rev-parse", "HEAD"):
+                return head
+            if args == ("merge-base", AFTER, head):
+                return AFTER
+            if args == ("diff", "--name-only", AFTER, head, "--", REQUEST_PATH, KICK_PATH):
+                return REQUEST_PATH
+            raise AssertionError(args)
+        with self.assertRaisesRegex(ValueError, "control changed"):
+            verify_push_intent(e, now=NOW, git_cmd=git,
+                               read=lambda *args, **kw: source())
 
     def test_emergency_push_requires_verified_env_not_cron_or_regular_push(self):
         env = {
