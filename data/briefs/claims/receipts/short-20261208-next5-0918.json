@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-0918.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-9c63c86ddc1a60e7",
+      "pool_sequence": 862,
+      "title": "Школьницы и студентки создали ИИ-планировщик путешествий по России",
+      "source_url": "https://snob.ru/news/v-khakatone-dlia-shkolnits-i-studentok-ai-start-pobedil-proekt-dlia-puteshestvii-po-rossii",
+      "claimed_at": "2026-12-08T04:19:01+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-9889e87e04aa19eb",
+      "pool_sequence": 863,
+      "title": "Нейросети используют уже 60% российских предприятий топливно-энергетического комплекса",
+      "source_url": "https://www1.ru/news/2026/12/03/effekt-kratno-prevysaet-zatraty-na-vnedrenie-dolia-rossiiskix-kompanii-tek-primeniaiushhix-neiroseti-dostigla-60.html",
+      "claimed_at": "2026-12-08T04:19:01+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4b212457570d336d",
+      "pool_sequence": 881,
+      "title": "В Башкирии нейросеть обработала 7500 обращений граждан во время прямой линии главы региона",
+      "source_url": "https://bv02.info/news/localnews/2026-12-03/bashkiriya-vnedryaet-ii-v-gosupravlenie-bezopasnost-i-zhkh-4897832",
+      "claimed_at": "2026-12-08T04:19:01+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-6eb6dc74c6bd84f0",
+      "pool_sequence": 889,
+      "title": "Figma рассказала, как не дать ИИ-агентам испортить чужую работу над дизайном",
+      "source_url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform",
+      "claimed_at": "2026-12-08T04:19:01+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-edae4601b7c12909",
+      "pool_sequence": 890,
+      "title": "Нейросеть научили самостоятельно управлять сверхточным микроскопом",
+      "source_url": "https://www.nature.com/articles/s41592-026-03358-6",
+      "claimed_at": "2026-12-08T04:19:01+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
