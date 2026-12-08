@@ -746,23 +746,6 @@
         {
           "article_id": "sber-kandinsky-6-5-20261126",
           "source_url": "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
-        },
-        {
-          "article_id": "sber-kandinsky-wm-1-5-20261202",
-          "source_url": "https://habr.com/ru/companies/sberbank/articles/1110862/"
-        }
-      ]
-    },
-    {
-      "key": "hy4-flash",
-      "name": "Hy4 flash",
-      "company": "tencent",
-      "status": "candidate",
-      "first_seen": "2026-11-27",
-      "evidence": [
-        {
-          "article_id": "tencent-hy4-flash-open-weights-20261118",
-          "source_url": "https://github.com/Tencent-Hunyuan/Hy4-flash"
         }
       ]
     },
@@ -935,19 +918,6 @@
       ]
     },
     {
-      "key": "aws-quick",
-      "name": "AWS Quick",
-      "company": "amazon",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "amazon-quick-office-ai-agents-20261130",
-          "source_url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-        }
-      ]
-    },
-    {
       "key": "quick-docs",
       "name": "Quick Docs",
       "company": "amazon",
@@ -1013,32 +983,6 @@
       ]
     },
     {
-      "key": "elevenreader",
-      "name": "ElevenReader",
-      "company": "elevenlabs",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
-          "source_url": "https://elevenlabs.io/blog/the-odyssey-michael-caine"
-        }
-      ]
-    },
-    {
-      "key": "elevenlabs-iconic-marketplace",
-      "name": "ElevenLabs Iconic Marketplace",
-      "company": "elevenlabs",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "michael-caine-ai-voice-digital-legacy-20261201",
-          "source_url": "https://elevenlabs.io/blog/announcing-partnership-with-sir-michael-caine-to-newly-launched-iconic-marketplace"
-        }
-      ]
-    },
-    {
       "key": "apple-watch",
       "name": "Apple Watch",
       "company": "apple",
@@ -1059,51 +1003,8 @@
       "first_seen": "2026-12-03",
       "evidence": [
         {
-          "article_id": "google-search-ai-training-controls-20261130",
-          "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-        },
-        {
           "article_id": "google-gemini-school-parents-lawsuit-20261201",
           "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
-        }
-      ]
-    },
-    {
-      "key": "seed-audio-1-5",
-      "name": "Seed Audio 1.5",
-      "company": "bytedance",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
-          "source_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
-        }
-      ]
-    },
-    {
-      "key": "capcut",
-      "name": "CapCut",
-      "company": "bytedance",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
-          "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
-        }
-      ]
-    },
-    {
-      "key": "dreamina",
-      "name": "Dreamina",
-      "company": "bytedance",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "bytedance-seed-audio-1-5-capcut-20261130",
-          "source_url": "https://www.capcut.com/newsroom/seed-audio-1-5-launch"
         }
       ]
     },
@@ -1117,84 +1018,6 @@
         {
           "article_id": "claude-secret-dating-recordings-hinge-20261129",
           "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
-        }
-      ]
-    },
-    {
-      "key": "crashtral",
-      "name": "Crashtral",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "mistral",
-      "evidence": [
-        {
-          "article_id": "mistral-crashtral-car-crash-prediction-20261203",
-          "source_url": "https://arxiv.org/html/2612.04257v1#S5.SS3"
-        }
-      ]
-    },
-    {
-      "key": "molmoweb",
-      "name": "MolmoWeb 2",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "ai2",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261201-03",
-          "source_url": "https://allenai.org/blog/molmoweb2"
-        }
-      ]
-    },
-    {
-      "key": "fish-audio-s3-pro",
-      "name": "Fish Audio S3 Pro",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "fish-audio",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261201-03",
-          "source_url": "https://fish.audio/blog/fish-audio-s3-pro/"
-        }
-      ]
-    },
-    {
-      "key": "molmo",
-      "name": "Molmo 3",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "ai2",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261201-03",
-          "source_url": "https://allenai.org/blog/molmo3"
-        }
-      ]
-    },
-    {
-      "key": "medgemma",
-      "name": "MedGemma 2",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "google",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261201-03",
-          "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
-        }
-      ]
-    },
-    {
-      "key": "nvidia-aerial-sense",
-      "name": "NVIDIA Aerial Sense",
-      "status": "candidate",
-      "first_seen": "2026-12-04",
-      "company": "nvidia",
-      "evidence": [
-        {
-          "article_id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
-          "source_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
         }
       ]
     },
@@ -1277,19 +1100,6 @@
       ]
     },
     {
-      "key": "minimax-m4",
-      "name": "MiniMax M4",
-      "company": "minimax",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://github.com/MiniMax-AI/MiniMax-M4"
-        }
-      ]
-    },
-    {
       "key": "prelude",
       "name": "Prelude",
       "company": "openeurollm",
@@ -1299,19 +1109,6 @@
         {
           "article_id": "ai-models-of-day-20261204-06",
           "source_url": "https://openeurollm.eu/blog/prelude-announcement"
-        }
-      ]
-    },
-    {
-      "key": "flung",
-      "name": "FLUNG",
-      "company": "black-forest-labs",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://huggingface.co/black-forest-labs/flung-8b"
         }
       ]
     },
@@ -1329,19 +1126,6 @@
       ]
     },
     {
-      "key": "sico-gui",
-      "name": "Sico-GUI",
-      "company": "microsoft",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://huggingface.co/microsoft/Sico-GUI-9B"
-        }
-      ]
-    },
-    {
       "key": "mgc-music",
       "name": "MGC Music",
       "company": "migu-music",
@@ -1351,19 +1135,6 @@
         {
           "article_id": "ai-models-of-day-20261204-06",
           "source_url": "https://www.ithome.com/1/037/515.htm"
-        }
-      ]
-    },
-    {
-      "key": "mai-transcribe",
-      "name": "MAI Transcribe",
-      "company": "microsoft",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261204-06",
-          "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/"
         }
       ]
     },
@@ -1429,19 +1200,6 @@
         {
           "article_id": "nvidia-spacex-kyber-galaxy-20261201",
           "source_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
-        }
-      ]
-    },
-    {
-      "key": "cellgemma",
-      "name": "CellGemma",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "google-cellgemma-cancer-immunotherapy-20261201",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
         }
       ]
     },
