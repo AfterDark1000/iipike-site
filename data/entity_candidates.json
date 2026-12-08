@@ -433,6 +433,18 @@
           "source_url": "https://arcprize.org/competitions/2026"
         }
       ]
+    },
+    {
+      "key": "pipedream",
+      "name": "Pipedream",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "perplexity-pipedream-cyberattack-20261204",
+          "source_url": "https://status.pipedream.com/"
+        }
+      ]
     }
   ],
   "products": [
@@ -797,6 +809,19 @@
         {
           "article_id": "arc-prize-2026-fields-model-20261204",
           "source_url": "https://arcprize.org/competitions/2026"
+        }
+      ]
+    },
+    {
+      "key": "perplexity-computer",
+      "name": "Perplexity Computer",
+      "company": "perplexity",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "perplexity-pipedream-cyberattack-20261204",
+          "source_url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
         }
       ]
     }
