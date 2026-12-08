@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-20261208-next5-after914.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-b0a17d48f7a5101d",
+      "pool_sequence": 915,
+      "title": "Российский рынок программного обеспечения для ИИ приблизился к 100 миллиардам рублей",
+      "source_url": "https://spbit.ru/news/Issledovaniye-MWS-rynok-PO-dlya-II-v-Rossii-v-2026-dostignet-pochti-100-mlrd-rublei-336620",
+      "claimed_at": "2026-12-08T05:56:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-145eeaaa59971606",
+      "pool_sequence": 927,
+      "title": "Центробанк России предупредил о рисках применения ИИ на финансовом рынке",
+      "source_url": "https://www.interfax.ru/business/1133390",
+      "claimed_at": "2026-12-08T05:56:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-513ab1646c14ea47",
+      "pool_sequence": 934,
+      "title": "Детектор нейросетевых текстов Pangram привлёк 50 миллионов долларов",
+      "source_url": "https://aiday.qingxai.com/digest-2026-12-04-en",
+      "claimed_at": "2026-12-08T05:56:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-9e5b22f61795aee1",
+      "pool_sequence": 937,
+      "title": "WordPress обзаводится собственным ИИ-дизайнером сайтов",
+      "source_url": "https://ma.tt/2026/12/miles",
+      "claimed_at": "2026-12-08T05:56:23+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-889d13640e3708a8",
+      "pool_sequence": 939,
+      "title": "ChatGPT превращают в голосовой пульт управления бизнесом",
+      "source_url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/ph-salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt",
+      "claimed_at": "2026-12-08T05:56:23+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
