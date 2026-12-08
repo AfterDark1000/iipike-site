@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_robots_20261208",
+    "title": "Роботы наступают: новые навыки и способы обучения",
+    "state": "ready_for_editor",
+    "primary_sequence": 1046,
+    "members": [
+      {
+        "sequence": 1042,
+        "pool_id": "n-993244b4882702ec"
+      },
+      {
+        "sequence": 1044,
+        "pool_id": "n-3497e6dee9449e3a"
+      },
+      {
+        "sequence": 1046,
+        "pool_id": "n-f06aa3bae82d333e"
+      },
+      {
+        "sequence": 1051,
+        "pool_id": "n-b904ed37b52dc32c"
+      }
+    ],
+    "note": "\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй."
+  }
+}
