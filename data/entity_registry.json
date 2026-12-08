@@ -500,7 +500,8 @@
         "amazon-decart-ai-optimization-20261123",
         "cop31-antalya-ai-pledge-big-tech-20261117",
         "amazon-autocorrode-isabelle-20261118",
-        "amazon-quick-office-ai-agents-20261130"
+        "amazon-quick-office-ai-agents-20261130",
+        "ai-models-of-day-20261204-06"
       ]
     },
     {
@@ -994,7 +995,8 @@
       "description": "Корпоративные ИИ-агенты и исследования Salesforce.",
       "article_ids": [
         "salesforce-sfr-autord-ai-model-improvement-20261111",
-        "openai-chatgpt-for-sales-20261117"
+        "openai-chatgpt-for-sales-20261117",
+        "ai-models-of-day-20261204-06"
       ]
     },
     {
@@ -1240,7 +1242,8 @@
       "article_ids": [
         "us-879868-ai-chips-china-licenses-20261119",
         "baidu-token-exchange-ernie-55-20261112",
-        "bofa-fund-managers-ai-bubble-baidu-20261117"
+        "bofa-fund-managers-ai-bubble-baidu-20261117",
+        "ai-models-of-day-20261204-06"
       ]
     },
     {
@@ -1903,7 +1906,8 @@
       "description": "Исследования искусственного интеллекта и научные инструменты Allen Institute for AI.",
       "article_ids": [
         "ai2-theorizer-scientific-hypotheses-20261119",
-        "ai-models-of-day-20261201-03"
+        "ai-models-of-day-20261201-03",
+        "ai-models-of-day-20261204-06"
       ]
     },
     {
@@ -2411,6 +2415,30 @@
       "description": "Компания, предложившая приобрести активы Character.AI на аукционе.",
       "article_ids": [
         "character-ai-auction-buyer-privacy-20261202"
+      ]
+    },
+    {
+      "key": "uber",
+      "name": "Uber",
+      "description": "Платформа заказа поездок и внедрения беспилотных такси.",
+      "article_ids": [
+        "uber-motional-driverless-robotaxi-20261202"
+      ]
+    },
+    {
+      "key": "motional",
+      "name": "Motional",
+      "description": "Разработка и эксплуатация систем автономного вождения.",
+      "article_ids": [
+        "uber-motional-driverless-robotaxi-20261202"
+      ]
+    },
+    {
+      "key": "hyundai-motor-group",
+      "name": "Hyundai Motor Group",
+      "description": "Разработка автомобилей и технологии автономного вождения.",
+      "article_ids": [
+        "uber-motional-driverless-robotaxi-20261202"
       ]
     }
   ],
@@ -3628,7 +3656,8 @@
       "name": "Hermes",
       "description": "Модели и агентные разработки Hermes.",
       "article_ids": [
-        "microsoft-foundry-autopilot-ai-employees-20261119"
+        "microsoft-foundry-autopilot-ai-employees-20261119",
+        "telegram-dictator-mac-ai-agent-20261202"
       ],
       "company": "nous-research"
     },
@@ -4263,6 +4292,114 @@
         "ai-models-of-day-20261204-06"
       ],
       "company": "migu-music"
+    },
+    {
+      "key": "oridtp",
+      "name": "ORIDTP",
+      "description": "Исследовательская ИИ-платформа проектирования терапевтических пептидов с несколькими мишенями.",
+      "article_ids": [
+        "ai-drug-design-oridtp-20261125"
+      ],
+      "company": "tencent"
+    },
+    {
+      "key": "apple-watch",
+      "name": "Apple Watch",
+      "description": "Умные часы Apple с поддержкой приложений на основе искусственного интеллекта.",
+      "article_ids": [
+        "claude-apple-watch-20261201"
+      ],
+      "company": "apple"
+    },
+    {
+      "key": "tinder",
+      "name": "Tinder",
+      "description": "Приложение знакомств компании Match Group.",
+      "article_ids": [
+        "claude-secret-dating-recordings-hinge-20261129"
+      ],
+      "company": "match-group"
+    },
+    {
+      "key": "nvidia-gtx-1660-super",
+      "name": "GeForce GTX 1660 Super",
+      "description": "Видеокарта NVIDIA GeForce, используемая в том числе для локального запуска нейросетей.",
+      "article_ids": [
+        "gtx-1660-super-dgx-spark-llama-cpp-20261201"
+      ],
+      "company": "nvidia"
+    },
+    {
+      "key": "nvidia-dgx-spark",
+      "name": "NVIDIA DGX Spark",
+      "description": "Компактная вычислительная система NVIDIA для локальной работы с ИИ.",
+      "article_ids": [
+        "gtx-1660-super-dgx-spark-llama-cpp-20261201"
+      ],
+      "company": "nvidia"
+    },
+    {
+      "key": "glm",
+      "name": "GLM",
+      "description": "Семейство языковых моделей GLM компании Z.AI.",
+      "article_ids": [
+        "fateev-llm-asm-baremetal-qwen4-20261204"
+      ],
+      "company": "z-ai"
+    },
+    {
+      "key": "google-colab",
+      "name": "Google Colab",
+      "description": "Облачная среда выполнения программного кода и экспериментов с машинным обучением.",
+      "article_ids": [
+        "fateev-llm-asm-baremetal-qwen4-20261204"
+      ],
+      "company": "google"
+    },
+    {
+      "key": "sov-omni",
+      "name": "SOV-Omni",
+      "description": "Мультимодальная модель Salesforce для голосовых инструкций и работы с инструментами.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "salesforce"
+    },
+    {
+      "key": "paddleocr",
+      "name": "PaddleOCR",
+      "description": "Семейство моделей распознавания текста и структуры документов.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "baidu"
+    },
+    {
+      "key": "vernier",
+      "name": "Vernier",
+      "description": "Исследовательская модель уточнения прогноза погоды с учётом особенностей местности.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "ai2"
+    },
+    {
+      "key": "chronos",
+      "name": "Chronos",
+      "description": "Семейство моделей прогнозирования временных рядов Amazon.",
+      "article_ids": [
+        "ai-models-of-day-20261204-06"
+      ],
+      "company": "amazon"
+    },
+    {
+      "key": "ioniq-5",
+      "name": "IONIQ 5",
+      "description": "Электромобиль Hyundai, используемый в беспилотном такси Motional.",
+      "article_ids": [
+        "uber-motional-driverless-robotaxi-20261202"
+      ],
+      "company": "hyundai-motor-group"
     }
   ]
 }
