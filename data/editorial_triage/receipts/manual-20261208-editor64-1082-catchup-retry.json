@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-editor64-1082-catchup-retry.json",
+  "request_sha256": "bc6f1290e8c467ee90e4a4adf393cb6c8d4cf52573e27214120af9d0013fe263",
+  "status": "applied",
+  "applied": [
+    461,
+    467,
+    575,
+    627,
+    712,
+    714,
+    746,
+    747,
+    781,
+    804,
+    816,
+    1082
+  ],
+  "unchanged": [],
+  "skipped": []
+}
