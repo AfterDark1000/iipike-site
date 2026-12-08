@@ -1880,6 +1880,19 @@
         }
       ],
       "company": "youtube"
+    },
+    {
+      "key": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "amazon-ergo-trainium3sr-20261201",
+          "source_url": "https://huggingface.co/Amazon-FMR/Ergo"
+        }
+      ]
     }
   ]
 }
