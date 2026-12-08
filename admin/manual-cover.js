@@ -6,6 +6,7 @@
     status=$("manualCoverStatus"),submit=$("manualCoverSubmit"),close=$("manualCoverClose");
   let state=null,prepared=null,objectUrl=null,busy=false,version=0;
   const messages={
+    cover_changed:"Обложка изменилась. Закрой окно и заново выбери статью.",
     cover_already_exists:"Обложка уже есть. Ничего не перезаписано.",
     article_already_published:"Статья уже опубликована. Заменять её обложку здесь нельзя.",
     story_changed:"Текст изменился. Закрой окно и заново выбери статью.",
@@ -45,17 +46,17 @@
       return new File([result],id+".webp",{type:"image/webp"});
     }finally{bitmap.close()}
   }
-  async function open(id,title){
+  async function open(id,title,replace=false){
     if(busy||dialog.open||!window.HpiiAdminAuth)return;
     const run=++version;state=null;file.value="";clearPreview();lock(false);
-    $("manualCoverTitle").textContent=title;message("Проверяю, что статья утверждена и ждёт обложку…");
+    $("manualCoverTitle").textContent=title;$("manualCoverHeading").textContent=replace?"Заменить обложку":"Прикрепить обложку";submit.textContent=replace?"Заменить обложку":"Прикрепить к статье";message("Проверяю статью и обложку…");
     dialog.showModal();
     try{
-      const result=await window.HpiiAdminAuth.fetchApi("/api/manual-cover?article_id="+encodeURIComponent(id));
+      const result=await window.HpiiAdminAuth.fetchApi("/api/manual-cover?article_id="+encodeURIComponent(id)+(replace?"&replace=1":""));
       if(run!==version||!dialog.open)return;
-      if(result.id!==id||typeof result.story_sha!=="string")throw Error("Неверный ответ сервера.");
+      if(result.id!==id||typeof result.story_sha!=="string"||(replace&&!result.cover_snapshot))throw Error("Неверный ответ сервера.");
       state=result;$("manualCoverTitle").textContent=result.title;lock(false);
-      message("Выбери файл. До нажатия кнопки ничего не загружается.");
+      message(replace?"Выбери новую обложку. После подтверждения прежняя будет заменена без отдельной копии.":"Выбери файл. До нажатия кнопки ничего не загружается.");
     }catch(e){if(run===version&&dialog.open)message(messages[e.message]||("Проверка не прошла: "+e.message))}
   }
   file.addEventListener("change",async()=>{
@@ -74,7 +75,7 @@
     if(busy||!state||!prepared)return;
     lock(true);message("Прикрепляю обложку к статье…");
     try{
-      const form=new FormData();form.set("article_id",state.id);form.set("story_sha",state.story_sha);form.set("file",prepared,prepared.name);
+      const form=new FormData();form.set("article_id",state.id);form.set("story_sha",state.story_sha);form.set("file",prepared,prepared.name);if(state.cover_snapshot)form.set("cover_snapshot",state.cover_snapshot);
       const result=await window.HpiiAdminAuth.fetchApi("/api/manual-cover",{method:"POST",body:form});
       if(result.status!=="cover_attached"||result.article_id!==state.id||!result.commit_sha)throw Error("Подтверждение сохранения не получено.");
       state=null;prepared=null;message("✓ Обложка сохранена и проверена в GitHub. Статья поступит в обычную очередь выпуска. Публикация ещё не состоялась.");

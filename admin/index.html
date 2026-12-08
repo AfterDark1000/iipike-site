@@ -252,6 +252,7 @@ var primaryOps=group("action-primary");var b=append(primaryOps,el("button","smal
 if(o.cover||o.sitePublished){var assetOps=group("action-assets");if(o.cover){var down=append(assetOps,el("button","small","Обложка ↓"));down.addEventListener("click",function(){downloadCover(o)})}if(o.sitePublished){var illustrations=append(assetOps,el("button","small","Иллюстрации ↓"));illustrations.addEventListener("click",function(){openIllustrations(o)})}}
 if(o.dzen&&href(o.other)){var linkOps=group("action-link");anchor(linkOps,"Дзен ↗",o.other)}else if(o.other&&href(o.other)){var siteOps=group("action-link");anchor(siteOps,"На сайте ↗",o.other)}
 }else{anchor(ops,type==="done"?"Статья ↗":"В GitHub ↗",o.url);if(o.cover)anchor(ops,"Обложка ↗",o.cover);
+if((type==="queue"||type==="problem")&&o.cover){var replaceId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(replaceId){var replaceCover=append(ops,el("button","small","Заменить обложку ↑"));replaceCover.addEventListener("click",function(){window.HpiiManualCover.open(replaceId,o.title,true)})}}
 if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
 var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
 if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
