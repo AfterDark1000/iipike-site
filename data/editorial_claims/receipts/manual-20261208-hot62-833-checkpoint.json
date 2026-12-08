@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261208-hot62-833-checkpoint.json",
+  "request_sha256": "1b776e1898d1bc3eb63f1a154a8228f76a0488230cd3668be282288a4ab98993",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-b42ac281ecaf56c0",
+  "pool_sequence": 833,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-08T07:02:22.209569+00:00",
+  "note": "08.12.2026 редактор 62. Проверены оригинальные датированные заявления https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/ (28.08, обновления 12.11 и 02.12), https://grok.com/news/cursor-is-now-grok-build (30.11), https://forum.cursor.com/t/cursor-is-now-grok-build/179623 и Reuters https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/ . Отключение планировалось на 12.11, доступ временно продлен, новое соглашение 02.12 с усиленными условиями использования, доступ к GPT-6 включая Astra/Sol 6.2 по Reuters. Переименование 30.11, окно агентов в открытой бете, заявленная отзывчивость x3, общие проекты, удаленное управление TUI. Включена №745 n-d5a55367a744cfc8 из группы cursor_openai_agreement_20261202. Архив сайта и entries исторического каталога проверены: прежние новости о взломе Cursor и финансировании SpaceX не имеют прямой смысловой связи; перелинковка не добавлена. @OpenAI и @Build подтверждены опубликованным заявлением OpenAI в X, цитируемым Business Insider; @SpaceX подтвержден профилем. Рубрика news, темы agents/models. Черновик на утверждении."
+}
