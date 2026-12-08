@@ -662,6 +662,19 @@
         }
       ],
       "company": "scale-ai"
+    },
+    {
+      "key": "nvidia-gtx-1080-ti",
+      "name": "GeForce GTX 1080 Ti",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-08",
+      "evidence": [
+        {
+          "article_id": "gtx-1080-ti-local-ai-benchmark-20261205",
+          "source_url": "https://habr.com/ru/articles/1116306/"
+        }
+      ]
     }
   ]
 }
