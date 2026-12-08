@@ -6934,8 +6934,11 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Установить дату развёртывания и функции роботов в парке.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -6946,8 +6949,11 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить методику запуска модели, контекст и память.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -6958,8 +6964,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить число и смысл формализации научных работ; сопоставить с №1056.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -6970,8 +6979,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный рассказ Alec Potluri о локальных моделях.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -6982,8 +6994,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный Show HN и проект виртуальной компании.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -6994,8 +7009,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти первичное исследование об ослаблении защиты моделей, дату и результаты.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7006,8 +7024,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Подтвердить официальный анонс пространства Dots в Сеуле.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7018,8 +7039,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти официальное заявление Tidal, проверить число и сроки.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7030,8 +7054,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальное интервью Альтмана и точную цитату.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -7042,8 +7069,11 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти препринт GameStation, дату, задания и результаты.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261208-verifier-next-pass03.json",
+        "claimed_at": "2026-12-08T06:15:55+00:00"
+      },
       "history": [],
       "resolutions": []
     },
