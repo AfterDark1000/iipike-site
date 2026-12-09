@@ -12898,5 +12898,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Claude за четыре дня написал собственную операционную систему с графическим интерфейсом",
+    "summary": "ИИ-агенты создали vibeOS с файловым менеджером, редактором, сетевыми функциями и собственным ядром. Разработчик опубликовал исходный код под лицензией MIT.",
+    "published": "2026-12-10",
+    "source_url": "https://github.com/DimitriFourny/vibeOS",
+    "cover": "assets/editorial/vibeos-claude-four-days-20261204.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "Claude за четыре дня написал собственную операционную систему с графическим интерфейсом",
+    "vk_summary": "ИИ-агенты создали vibeOS с файловым менеджером, редактором, сетевыми функциями и собственным ядром. Разработчик опубликовал исходный код под лицензией MIT.",
+    "published_at_utc": "2026-12-09T19:25:47Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-04",
+    "id": "vibeos-claude-four-days-20261204",
+    "url": "articles/vibeos-claude-four-days-20261204/",
+    "topics": [
+      "agents",
+      "development"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
