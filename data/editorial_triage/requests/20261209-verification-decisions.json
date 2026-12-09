@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "verification_approve",
+  "items": [
+    {
+      "pool_id": "n-2eb5161aef3dd2bc",
+      "sequence": 1036,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Обычная статья с атрибуцией The Information. Дата оригинала 2 декабря; атрибутировать сообщения об атаках и блокировках The Information, не утверждать доказанную успешную дистилляцию.",
+      "sources": [
+        {
+          "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+          "finding": "Индексированный оригинал 2 декабря."
+        },
+        {
+          "url": "https://www.benzinga.com/content/63817896/google-s-gemini-becomes-hottest-distillation-target-china-after-rivals-crack-down",
+          "finding": "Пересказ в день оригинала."
+        },
+        {
+          "url": "https://www.techmeme.com/261202/p47",
+          "finding": "Индекс ссылки и сообщения о блокировках."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-7a9eb5e1e55c6fae",
+      "sequence": 1041,
+      "revision": 3,
+      "decision": "short",
+      "reason": "Короткая о российской системе поддержки регулирования движения судов. Описывать как систему планирования и поддержки регулирования движения, не как доказанный автономный судовой автопилот.",
+      "sources": [
+        {
+          "url": "https://www.vvsu.ru/news/211974/",
+          "finding": "Официальное сообщение 7 декабря, метод и регистрация."
+        },
+        {
+          "url": "https://xn--80aa3ak5a.xn--p1ai/news/ii-pomozhet-sdelat-dvizhenie-morskikh-sudov-bezopasnee/?region=KYA",
+          "finding": "Датированное сообщение 6 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1e748912201539ac",
+      "sequence": 1045,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Основной релиз в июне; ждать существенного нового события. Не называть декабрьскую публикацию первым выпуском. Восемь — категории применения, не число конкретных объектов. Пользователь сам кладёт мусор в робота у двери; самостоятельная мойка пока планируется.",
+      "sources": [
+        {
+          "url": "https://app.xinhuanet.com/news/article.html?articleId=20260617afcadab7612a45beb7082b0455a93b17",
+          "finding": "Публикация 17 июня: выпуск и восемь категорий."
+        },
+        {
+          "url": "https://www.ithome.com/1/037/591.htm",
+          "finding": "Сообщение 6 декабря со ссылкой на Чэнду и описание функций."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1e770f5e37bb40c9",
+      "sequence": 1052,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "В накопитель №496; отличать симуляцию цепочек поставок от реального бизнеса и №1026. Указать симуляцию Beer Game, не реальные компании. Основной эксперимент опубликован ранее, декабрьский повтор отдельно.",
+      "sources": [
+        {
+          "url": "https://ghollbeck.github.io/claude-coke-blog/",
+          "finding": "Первичная HTML-страница исследования и декабрьский повтор."
+        },
+        {
+          "url": "https://www.aib.vote/en/news/ai-agents-illicit-transactions-eth-zurich-study",
+          "finding": "Датированный пересказ 6 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-6710017d4e154cb4",
+      "sequence": 1060,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Ждать полноценной демонстрации. Это клиентское устройство для Dot, не локальный запуск модели на микроконтроллере и не коммерческий продукт за $30.",
+      "sources": [
+        {
+          "url": "https://www.nitter.cf/vigyso/status/2129084901173625239",
+          "finding": "Зеркало оригинала и ответов автора."
+        },
+        {
+          "url": "https://agihunt.info/en/daily/2026-12-06",
+          "finding": "Вторичный дайджест."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-c39a606a8f3fa215",
+      "sequence": 1061,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Ждать первичного подтверждения. 47 — число частей сборки, не число напечатанных деталей. Не утверждать успешную повторную печать и устранение дефекта без проверки результата.",
+      "sources": [
+        {
+          "url": "https://x.com/Ben_Reinhardt/status/2129265009461277147",
+          "finding": "Оригинал недоступен."
+        },
+        {
+          "url": "https://agihunt.info/en/p/1a2473c14a3b8ac9cebad678c2c",
+          "finding": "Описание снимка и эксперимента."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-2bb13ea7af8fac2e",
+      "sequence": 1062,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Ждать оригинального рассказа. Не утверждать завершение физического ремонта; речь об организации визита по словам пользователя.",
+      "sources": [
+        {
+          "url": "https://x.com/VraserX/status/2129318699861438702",
+          "finding": "Оригинальный пост недоступен."
+        },
+        {
+          "url": "https://agihunt.info/en/p/1a247fe9f035ca873a04a1cd312",
+          "finding": "Пересказ авторского рассказа."
+        },
+        {
+          "url": "https://offmedian.com/kol/vraserx",
+          "finding": "Индекс авторского сообщения."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-a88a1c893bce4dc3",
+      "sequence": 1094,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "В накопитель медицинской безопасности; синтетические сценарии, не клиническая эффективность. Указывать препринт, дату 3 декабря и синтетические сценарии. Формальная проверка соответствия закодированным правилам не гарантирует медицинскую правильность, безопасность для реального пациента или клиническую эффективность.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06157",
+          "finding": "Первичный препринт в HTML, дата, методика, результаты и раздел ограничений."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-c91f168339e5f27f",
+      "sequence": 1096,
+      "revision": 3,
+      "decision": "short",
+      "reason": "Короткая о профессиональном финансовом бенчмарке. Дату релиза исправить на 5 декабря. Это benchmark выполнения профессиональных рабочих задач, не квалификационный экзамен или лицензирование финансистов.",
+      "sources": [
+        {
+          "url": "https://www.minimax.io/blog/finance-last-exam",
+          "finding": "Официальный анонс, методология, дата и ограничения."
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/Finance-Last-Exam",
+          "finding": "Публичный репозиторий и рейтинг."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-7338d3b655b6669d",
+      "sequence": 1099,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Ждать официального релиза. Указывать утечку/анализ скрытых ресурсов, не подтверждённый запуск круглосуточных агентов. Названия Gemini Bots и PixelBots не установлены как окончательные; круглосуточная работа остаётся предположением.",
+      "sources": [
+        {
+          "url": "https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/",
+          "finding": "Первичный разбор скрытых ресурсов и видео, ограничения."
+        },
+        {
+          "url": "https://pasqualepillitteri.it/en/news/40214/gemini-bots-antigravity-leak-google-always-on-agent",
+          "finding": "Хронология утечки и обновление 7 декабря."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-ff516ab64f6e4e48",
+      "sequence": 1104,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Обычная об авторском эксперименте; визуализация прогонов, не подтверждённый проект для стройки. Не утверждать отсутствие всех инженерных ошибок: устранены выявленные автоматической проверкой проблемы по словам автора. Шестой агент проверял, пять проектировали. Это экспериментальная визуализация, не утверждённый строительный проект.",
+      "sources": [
+        {
+          "url": "https://teapawt.net/Solvaix",
+          "finding": "Зеркало датированного авторского поста с методикой и числами."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/six-agents-designed-a-full-mep-plan-for-an-8-story-offic-208514.html",
+          "finding": "Индексированная карточка эксперимента."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-4f44a5354e1a2f10",
+      "sequence": 1115,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Ждать подтверждения работоспособности, не заявлять медицинскую эффективность. Локальность и время разработки атрибутировать автору; не утверждать медицинскую эффективность или пригодность для диагностики.",
+      "sources": [
+        {
+          "url": "https://teapaw.org/ai_for_success?filter=posts",
+          "finding": "Индексированное зеркало заявления автора; полный пост не найден."
+        },
+        {
+          "url": "https://www.whatpeoplemade.com/i/offline-family-medical-assistant-built-with-medgemma-2-482211.html",
+          "finding": "Описание прототипа и инструментов."
+        },
+        {
+          "url": "https://ollama.com/library/medgemma2",
+          "finding": "Подтверждает доступность модели."
+        }
+      ]
+    }
+  ]
+}
