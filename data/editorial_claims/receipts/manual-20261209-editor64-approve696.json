@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-editor64-approve696.json",
+  "request_sha256": "1107625d6d44c3176b0b19a134b0dcb62f04738e9fe04b6f459e8f23cbb2695a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-078ccf2ef5c2d9af",
+  "pool_sequence": 696,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-09T09:38:20.749654+00:00",
+  "note": "Утверждено главредом 09.12.2026. Объединены №696 и №698, добавлен интерактивный финал; коллективное управление исключено, батарея атрибутирована заявленным характеристикам. Интервью ТАСС проверено. Статья и соцпосты сохранены.",
+  "merged_members": [
+    {
+      "pool_id": "n-2e1ee355f78bfdf3",
+      "pool_sequence": 698,
+      "article_id": "ubtech-walker-s3-home-robots-20261129"
+    }
+  ]
+}
