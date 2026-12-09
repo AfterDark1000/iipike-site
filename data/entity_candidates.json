@@ -601,6 +601,18 @@
           "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
         }
       ]
+    },
+    {
+      "key": "gray-swan",
+      "name": "Gray Swan",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
+        }
+      ]
     }
   ],
   "products": [
@@ -1212,6 +1224,19 @@
         {
           "article_id": "steam-ai-games-discoverability-20261202",
           "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+        }
+      ]
+    },
+    {
+      "key": "frontier-hazard-tracker",
+      "name": "Frontier Hazard Tracker",
+      "company": "gray-swan",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
         }
       ]
     }
