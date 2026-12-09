@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "19c7154186516e11d349ba0b72d6eb6f62b104aa",
-  "source_blob_sha": "e3d90892f30ff7b22c76db768189619b03f9a732",
+  "source_commit": "0639cbf7411b02e337247e56ad07d09bf4a96af0",
+  "source_blob_sha": "14f0ddb9a21f78307df45285bacb6909aaa95684",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1853bcc77e7d324bfe644e",
+      "title": "Uber выпустил на дороги такси без водителей, но есть нюанс",
+      "dzen_url": "https://dzen.ru/a/axhTvMd-fTJL_mRO",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В Лас-Вегасе пассажиры уже ездят на роботакси по цене обычного такси. 2 декабря подконтрольная Hyundai Motor Group компания Motional запустила коммерческие поездки на полностью беспилотных электрических кроссоверах IONIQ 5 через приложение Uber...",
+      "published_at_utc": "2026-12-09T03:31:26+00:00"
+    },
     {
       "dzen_id": "6b17b1eb2680b012bd834b81",
       "title": "Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино за один запрос, бесконечная память и ещё семь новинок",
