@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261205",
+    "title": "ИИ-инструментарий: новые инструменты от разработчиков",
+    "state": "ready_for_editor",
+    "primary_sequence": 989,
+    "members": [
+      {
+        "sequence": 988,
+        "pool_id": "n-5c670d693a6c7e8e"
+      },
+      {
+        "sequence": 989,
+        "pool_id": "n-794f5c7408ec713a"
+      },
+      {
+        "sequence": 1012,
+        "pool_id": "n-5b55d9719cddbce6"
+      },
+      {
+        "sequence": 1087,
+        "pool_id": "n-23fe6ebbc27cd989"
+      },
+      {
+        "sequence": 1113,
+        "pool_id": "n-a73750df2e1df70b"
+      },
+      {
+        "sequence": 1114,
+        "pool_id": "n-b03c66734a114c8a"
+      },
+      {
+        "sequence": 1147,
+        "pool_id": "n-5f4e4147fdaabb4f"
+      },
+      {
+        "sequence": 1159,
+        "pool_id": "n-b596cf605d6d0eb0"
+      }
+    ],
+    "note": "№989 Forma https://github.com/wrong-nebula/forma — компактный 3D-движок; №1012 OfflaneAI https://offlaneai.com — проверить локальность. №988 KiTherm https://github.com/samerps/KiTherm GPL-3.0, ранний этап, перепроверять расчёты. №1087 Elyro — виртуальная компания для тестов агентов; №1113 VTuber kit — ограниченная альфа; №1114 GPT-chan — неофициальный питомец Codex; №1147 ToolUniverse — научная публикация, не первый релиз; №1159 Eclipse AI Registry — бета. Сверить источники, даты, доступность, лицензии, дубли; учесть все выводы Проверятора."
+  }
+}
