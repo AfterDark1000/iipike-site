@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_medical_safety_20261209",
+    "title": "Кто проверяет медицинский искусственный интеллект?",
+    "state": "collecting",
+    "primary_sequence": 1161,
+    "members": [
+      {
+        "sequence": 1094,
+        "pool_id": "n-a88a1c893bce4dc3"
+      },
+      {
+        "sequence": 1161,
+        "pool_id": "n-ea21b69726531c59"
+      }
+    ],
+    "note": "№1094 MedLean — формальная проверка онкологических рекомендаций, синтетические случаи, не клиническая эффективность. Учесть выводы Проверятора. №1161 MedLog https://hms.harvard.edu/news/monitoring-medical-ai-real-world — мониторинг действий медицинского ИИ; сверить исследование и условия испытаний."
+  }
+}
