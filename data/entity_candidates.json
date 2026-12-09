@@ -469,6 +469,18 @@
           "source_url": "https://float.energy/news/a-statement-from-float"
         }
       ]
+    },
+    {
+      "key": "anything",
+      "name": "Anything",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "source_url": "https://www.anything.com/docs/closure"
+        }
+      ]
     }
   ],
   "products": [
@@ -859,6 +871,32 @@
         {
           "article_id": "claude-abueloos-grandparents-smartphone-20261206",
           "source_url": "https://github.com/htsecurity/movil-abuelos"
+        }
+      ]
+    },
+    {
+      "key": "skydive",
+      "name": "Skydive",
+      "company": "anything",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "source_url": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/"
+        }
+      ]
+    },
+    {
+      "key": "anything",
+      "name": "Anything",
+      "company": "anything",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "source_url": "https://www.anything.com/docs/closure"
         }
       ]
     }
