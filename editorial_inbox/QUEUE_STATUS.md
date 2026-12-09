@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 24 · **Готовы:** 0 · **Ждут интервал:** 24 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 394
+**В очереди:** 25 · **Готовы:** 0 · **Ждут интервал:** 25 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 394
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -36,6 +36,7 @@
 | **22** | [Разработчик выиграл $427 500 на конкурсе интеллекта, заставив ИИ-агентов работать в команде](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/arc-prize-2026-fields-model-20261204.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 11.12.2026 17:07 (Усть-Катав)**; пауза до 09.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/arc-prize-2026-fields-model-20261204.webp) |
 | **23** | [В китайском парке развлечений уже работают 500 роботов, а теперь их хотят выпустить в город](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/agibot-chimelong-500-robots-20261204.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 11.12.2026 19:07 (Усть-Катав)**; пауза до 09.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/agibot-chimelong-500-robots-20261204.webp) |
 | **24** | [Нейросеть помогла внуку решить извечную проблему пожилых владельцев смартфонов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-abueloos-grandparents-smartphone-20261206.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 11.12.2026 21:07 (Усть-Катав)**; пауза до 09.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-abueloos-grandparents-smartphone-20261206.webp) |
+| **25** | [«Мы на пороге сингулярности»: Сэм Альтман предупредил, что человечество приближается к переломному моменту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-singularity-ai-limits-20261206.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 11.12.2026 23:07 (Усть-Катав)**; пауза до 09.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-singularity-ai-limits-20261206.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -44,7 +45,7 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/float-claude-code-insider-theft-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 09:43 · Срочно | Нет |
-| [«Мы на пороге сингулярности»: Сэм Альтман предупредил, что человечество приближается к переломному моменту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-singularity-ai-limits-20261206.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 09:40 | Нет |
+| [Стартап за $100 000 000 закрывает свой ИИ-сервис и отдаёт клиентов конкуренту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anything-ai-app-builder-shutdown-20261206.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 10:00 · Срочно | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
