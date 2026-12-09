@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-chief-return-845-triage.json",
+  "request_sha256": "6801e0386a252d1c16592234211b12c60da1bd9f59f0fa2a6136103c904e4327",
+  "worker": "hpii-manual-editor",
+  "status": "returned",
+  "pool_id": "n-20802d8324157c08",
+  "pool_sequence": 845,
+  "pool_status": "queued",
+  "claimed_at": null,
+  "note": "Проверены arXiv 2611.41874 (30.11, редакция 02.12), HTML полного исследования, официальный GitHub llmsforall/millie-runtime. 177B, 6,7B активных, 56,3 ГБ весов, 12 ГБ RAM, потоковая загрузка; таблица 9 подтверждает скорости Q3 iPhone 14,1/9,9, REDMAGIC 9,6/7,2, длинный контекст из сохранённого состояния, охлаждение в длинных тестах. Часовой тест ternary 75→40% без охлаждения. Код и ссылки на веса опубликованы, прямое открытие Hugging Face не удалось. Перелинковка подтверждена каталогом. Текст на утверждении."
+}
