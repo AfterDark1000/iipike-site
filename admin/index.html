@@ -234,7 +234,7 @@ function urgentPublicationButton(target,id,title,action){
   }catch(e){var errors={urgent_request_active:"Другой срочный выпуск ещё не завершён.",article_already_published:"Статья уже вышла.",article_already_linked:"Дзен уже подтверждён.",story_not_approved:"Статья не утверждена.",cover_missing:"Нет обложки.",route_not_found:"Сервер ещё не обновлён."};status.textContent=errors[e.message]||("Запрос не подтверждён: "+e.message);btn.disabled=false}
  });
 }
-function item(target,o,type){var row=append(target,el("article","item item-"+type));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
+function item(target,o,type){var row=append(target,el("article","item"+(type==="dzen"?" item-dzen":" item-"+type)));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
 if(type==="dzen"){var check=el("input");check.type="checkbox";check.checked=selected.has(o.id);check.title="Включить обложку в ZIP";check.setAttribute("aria-label","Выбрать обложку: "+o.title);check.disabled=!o.cover;check.addEventListener("change",function(){if(check.checked)selected.add(o.id);else selected.delete(o.id)});heading.appendChild(check);heading.appendChild(document.createTextNode(" "))}
 if(type==="problem"&&o.coverPosition)heading.appendChild(el("span","cover-position","№ "+o.coverPosition+" · "));
 if(title){var a=append(heading,el("a",null,o.title));a.href=title;a.target="_blank";a.rel="noopener"}else heading.appendChild(document.createTextNode(o.title));
