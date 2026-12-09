@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1150,
+      "pool_id": "n-0f2d1c782b0ce8d4",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1149,
+      "pool_id": "n-7bf182a7c57873d1",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1137,
+      "pool_id": "n-4afb96457a0e4fd1",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1154,
+      "pool_id": "n-bca5bf63b0e2abb5",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1157,
+      "pool_id": "n-c4e52e5b3b26dafe",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1140,
+      "pool_id": "n-80878255120f398c",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1141,
+      "pool_id": "n-bcdb46c0d021b3e2",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1153,
+      "pool_id": "n-b2047fee7684a8df",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1155,
+      "pool_id": "n-32a70949230be954",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1143,
+      "pool_id": "n-63d06317381ccbf8",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1144,
+      "pool_id": "n-a400611dd9ff4692",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1145,
+      "pool_id": "n-38c3d23e09275581",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1146,
+      "pool_id": "n-dfa165b22d6900e0",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1152,
+      "pool_id": "n-62eb2e04d351d2ae",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1164,
+      "pool_id": "n-d725ffaed7575c7c",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1138,
+      "pool_id": "n-4ae528bc89f58136",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Найти оригинальные заявления Тима Суини и претензии игроков Fortnite, отделить подтверждённое использование ИИ от подозрений."
+    },
+    {
+      "sequence": 1139,
+      "pool_id": "n-6f9b27812120e7d9",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Найти оригинал Cofounder 3, проверить выручку, прибыль, сроки и участие человека."
+    },
+    {
+      "sequence": 1142,
+      "pool_id": "n-26eb5d1980c96a76",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Проверить эксперимент Assistant Axis, методику и ограничения вывода."
+    },
+    {
+      "sequence": 1156,
+      "pool_id": "n-c82667bcc54d0621",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Подтвердить White Circle, роль основателя, финансирование и оценку."
+    },
+    {
+      "sequence": 1158,
+      "pool_id": "n-22ce18a90c4d5932",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Проверить Agent Accepted, выборку, методику и знаменатель 57%."
+    },
+    {
+      "sequence": 1160,
+      "pool_id": "n-87f79c7de9d4e96c",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Найти официальный анонс Inco AI, подтверждение финансирования и конкретные результаты оптимизации."
+    },
+    {
+      "sequence": 1162,
+      "pool_id": "n-672ef8f2d1339b73",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Найти научную работу Mayo Clinic, проверить результаты, статус и доступность модели; возможный кандидат в Нейросети дня."
+    },
+    {
+      "sequence": 1163,
+      "pool_id": "n-b18595fc92b2ae7d",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "verification_task": "Установить фактическую дату запуска Generate Music в Premiere, доступность и условия использования."
+    }
+  ]
+}
