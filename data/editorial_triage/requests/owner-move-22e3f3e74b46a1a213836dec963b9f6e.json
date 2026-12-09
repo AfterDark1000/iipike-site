@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "action": "owner_move_route",
+  "worker": "hpii-admin-owner",
+  "approval": "explicit_owner_admin_confirmation",
+  "items": [
+    {
+      "pool_id": "n-03d0dea405ead97a",
+      "sequence": 704
+    },
+    {
+      "pool_id": "n-45fb6e6efe6d9a42",
+      "sequence": 705
+    },
+    {
+      "pool_id": "n-407bd4f06b92d419",
+      "sequence": 790
+    },
+    {
+      "pool_id": "n-6f48c91375772403",
+      "sequence": 858
+    },
+    {
+      "pool_id": "n-ecd00ee86832ae0a",
+      "sequence": 884
+    },
+    {
+      "pool_id": "n-f46b6cfed6fd847e",
+      "sequence": 925
+    },
+    {
+      "pool_id": "n-e6ccbfb3a9271d01",
+      "sequence": 1005
+    },
+    {
+      "pool_id": "n-dbd93546a072dcb2",
+      "sequence": 1047
+    },
+    {
+      "pool_id": "n-e25e3ad6d2abc68c",
+      "sequence": 1055
+    },
+    {
+      "pool_id": "n-32a70949230be954",
+      "sequence": 1155
+    }
+  ],
+  "decision": "hot"
+}
