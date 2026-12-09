@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-chief-return-1097-triage.json",
+  "request_sha256": "749fd5d2bd74272b28eb3de7636db8c7b840d53ccc9ac540beaae06cca005692",
+  "worker": "hpii-manual-editor",
+  "status": "returned",
+  "pool_id": "n-f67f44dc697a72d1",
+  "pool_sequence": 1097,
+  "pool_status": "queued",
+  "claimed_at": null,
+  "note": "Проверено по датированным первоисточникам Silverfort 07.12.2026: https://www.silverfort.com/the-ai-attack-lab-report/ и https://www.silverfort.com/press-news/silverfort-research-finds-ai-can-go-from-initial-access-to-full-compromise-in-under-12-minutes-with-little-human-guidance/ . Более 200 лабораторных запусков с заранее предоставленным доступом, намеренно внесенными типовыми слабостями; медианы 11:38 автономно и 4:40 под руководством специалиста, рекорд 3:27 в управляемом режиме. При дополнительных inline identity controls ни один агент не достиг цели, по данным самого поставщика защиты. Архив ai-hacker-admin-access освещал похожий сюжет, но новый отчет добавляет измерения и сравнение условий, а также результаты защитных испытаний. Предлагается самостоятельная горячая статья; не реальные взломы. На утверждении.\n09.12.2026: главред утвердил возврат старого резерва, повторная редактура без восстановления черновика. Сохранить горячий приоритет."
+}
