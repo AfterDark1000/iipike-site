@@ -46,6 +46,7 @@ class YandexMetrikaTests(unittest.TestCase):
             # Isolated, noindex design prototypes are not reader analytics.
             # Their separate regression test below enforces this boundary.
             if (ROOT / "lab" / "design" in page.parents
+                    or page == ROOT / "lab" / "favicon" / "index.html"
                     or page == ROOT / "lab" / "dzen-rss-test" / "index.html"):
                 continue
             # Campaign shortcuts are redirect-only and must not load the tracker.
@@ -74,6 +75,9 @@ class YandexMetrikaTests(unittest.TestCase):
         pilot = ROOT / "lab" / "dzen-rss-test" / "index.html"
         if pilot.is_file():
             pages.append(pilot)
+        favicon = ROOT / "lab" / "favicon" / "index.html"
+        if favicon.is_file():
+            pages.append(favicon)
         for page in pages:
             with self.subTest(page=str(page.relative_to(ROOT))):
                 html = page.read_text(encoding="utf-8")
