@@ -12687,5 +12687,28 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
+    "summary": "После киберинцидента на платформе Pipedream компания Perplexity отключила часть подключений своего агента Computer. Разработчики Pipedream подозревают использование ИИ-агентов при атаке.",
+    "published": "2026-12-09",
+    "source_url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "cover": "assets/editorial/perplexity-pipedream-cyberattack-20261204.webp",
+    "rubric": "skynet",
+    "vk_title": "🔐 Perplexity отключила часть функций ИИ-агента после ВЗЛОМА стороннего сервиса",
+    "vk_summary": "Злоумышленники похитили ключи доступа к приложениям пользователей платформы Pipedream. Разработчики подозревают, что при атаке использовались современные системы ИИ-агентов.",
+    "published_at_utc": "2026-12-09T02:01:13Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-04",
+    "id": "perplexity-pipedream-cyberattack-20261204",
+    "url": "articles/perplexity-pipedream-cyberattack-20261204/",
+    "topics": [
+      "cybersecurity",
+      "agents"
+    ],
+    "companies": [
+      "perplexity"
+    ],
+    "products": []
   }
 ]
