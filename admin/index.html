@@ -37,6 +37,7 @@ dialog{border:1px solid var(--line);border-radius:15px;padding:0;max-width:min(8
 .item-dzen .actions{gap:6px;justify-content:flex-end;align-items:center}
 .action-group{display:flex;align-items:center;gap:5px;padding-right:8px;border-right:1px solid var(--line)}
 .action-group:last-child{padding-right:0;border-right:0}
+.item-queue,.item-problem,.item-done{grid-template-columns:minmax(0,1fr);gap:8px}.item-queue .actions,.item-problem .actions,.item-done .actions{justify-content:flex-start;border-top:1px solid var(--line);padding-top:8px;gap:8px}.item-queue .action-urgent,.item-done .action-urgent{flex-wrap:wrap;max-width:100%;border-right:0;padding-right:0}.item-queue .actions button,.item-done .actions button{white-space:normal}.action-urgent .item-meta:empty{display:none}.action-urgent .item-meta:not(:empty){flex-basis:100%}
 .action-status button{height:29px;padding:4px 8px;font-size:11px;font-weight:600;color:#68757a;background:#f8f8f5;border-color:#e1e4e0;border-radius:7px}
 .action-primary button{height:30px;padding:5px 11px;font-size:12px;border-radius:7px}
 .action-assets button{height:29px;padding:4px 9px;font-size:11px;border-radius:7px;background:#f1f7f5;border-color:#d8e6e0;color:#315d53}
@@ -217,22 +218,23 @@ linkSave.addEventListener("click",async function(){
 });
 
 function urgentPublicationButton(target,id,title,action){
- var site=action==="site_now",btn=append(target,el("button",site?"small primary":"small",site?"Опубликовать сейчас":"Дзен без 12 ч"));
+ var both=action==="site_dzen_now",site=action==="site_now"||both,btn=append(target,el("button",both?"small primary":"small",both?"Сайт + Дзен сейчас":site?"Только сайт сейчас":"Дзен без 12 ч"));
  btn.type="button";
  var status=append(target,el("div","item-meta"));status.setAttribute("role","status");
  btn.addEventListener("click",async function(){
   if(btn.disabled||!window.HpiiAdminAuth)return;
-  var prompt=site?"Выпустить сейчас на сайт, вне очереди и без часового интервала?":"Разрешить досрочную передачу в RSS Дзена только этой статьи? Сначала статья должна выйти на сайте.";
+  var prompt=both?"Выпустить статью на сайте вне очереди и передать в RSS Дзена без 12 часов? Сам Дзен обработает RSS по своему расписанию.":site?"Выпустить сейчас на сайт, вне очереди и без двухчасового интервала?":"Разрешить досрочную передачу в RSS Дзена только этой статьи? Сначала статья должна выйти на сайте.";
   if(!window.confirm(prompt+"\n\n"+title))return;
   btn.disabled=true;status.textContent="Отправляю запрос…";
   try{
    var result=await window.HpiiAdminAuth.fetchApi("/api/urgent-publication",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:id,action:action})});
+   if(result.status==="dzen_requested_site_failed"){urgentDzenIds.add(id);status.textContent="Дзен без 12 ч разрешён, но запрос сайта не принят. Повтори «Только сайт сейчас».";return}
    if(!["requested","already_requested"].includes(result.status))throw Error("Ответ не подтверждён");
-   status.textContent=result.status==="already_requested"?"Запрос уже зарегистрирован.":"Запрос принят. Ожидает обработки GitHub Actions.";if(!site)urgentDzenIds.add(id);
+   status.textContent=result.status==="already_requested"?"Запрос уже зарегистрирован.":"Запрос принят. Ожидает обработки GitHub Actions.";if(!site||both)urgentDzenIds.add(id);
   }catch(e){var errors={urgent_request_active:"Другой срочный выпуск ещё не завершён.",article_already_published:"Статья уже вышла.",article_already_linked:"Дзен уже подтверждён.",story_not_approved:"Статья не утверждена.",cover_missing:"Нет обложки.",route_not_found:"Сервер ещё не обновлён."};status.textContent=errors[e.message]||("Запрос не подтверждён: "+e.message);btn.disabled=false}
  });
 }
-function item(target,o,type){var row=append(target,el("article","item"+(type==="dzen"?" item-dzen":"")));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
+function item(target,o,type){var row=append(target,el("article","item item-"+type));var info=append(row,el("div"));var heading=append(info,el("h3"));var title=href(o.url)||href(o.other);
 if(type==="dzen"){var check=el("input");check.type="checkbox";check.checked=selected.has(o.id);check.title="Включить обложку в ZIP";check.setAttribute("aria-label","Выбрать обложку: "+o.title);check.disabled=!o.cover;check.addEventListener("change",function(){if(check.checked)selected.add(o.id);else selected.delete(o.id)});heading.appendChild(check);heading.appendChild(document.createTextNode(" "))}
 if(type==="problem"&&o.coverPosition)heading.appendChild(el("span","cover-position","№ "+o.coverPosition+" · "));
 if(title){var a=append(heading,el("a",null,o.title));a.href=title;a.target="_blank";a.rel="noopener"}else heading.appendChild(document.createTextNode(o.title));
@@ -258,7 +260,7 @@ if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
 var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
 if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
 }}
-if(type==="queue"&&o.cover){var publishId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(publishId){var urgentOps=group("action-urgent");if(!urgentDzenIds.has(publishId))urgentPublicationButton(urgentOps,publishId,o.title,"dzen_now");urgentPublicationButton(urgentOps,publishId,o.title,"site_now")}}
+if(type==="queue"&&o.cover){var publishId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(publishId){var urgentOps=group("action-urgent");urgentPublicationButton(urgentOps,publishId,o.title,"site_dzen_now");urgentPublicationButton(urgentOps,publishId,o.title,"site_now");if(!urgentDzenIds.has(publishId))urgentPublicationButton(urgentOps,publishId,o.title,"dzen_now")}}
 if(type==="done"||type==="dzen"&&o.sitePublished&&!o.dzen){var urgentId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(urgentId&&!canonicalLinks.has(urgentId)&&!data.dd.some(function(r){return r.id===urgentId})&&!urgentDzenIds.has(urgentId))urgentPublicationButton(group("action-urgent"),urgentId,o.title,"dzen_now")}
 if(type==="queue"||type==="problem"){var inboxId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(inboxId){var editQueue=append(ops,el("a",null,"✎ Править статью"));editQueue.href="/admin/article-edit/?id="+encodeURIComponent(inboxId)}}
 if(type==="done"||type==="dzen"&&o.sitePublished){var editId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(editId&&/^[a-z0-9-]+$/.test(editId)){var edit=append(ops,el("a",null,"✎ Править статью"));edit.href="/admin/article-edit/?id="+encodeURIComponent(editId)}}

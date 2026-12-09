@@ -981,9 +981,9 @@ const URGENT_SITE_PATH="/contents/.github/site-first-urgent-request.json";
 const URGENT_DZEN_PATH="/contents/data/dzen_rss_urgent_requests.json";
 async function ownerUrgentPublication(env,body,headers){
   if(!body||typeof body!=="object"||Object.keys(body).sort().join(",")!=="action,article_id"||
-     !validManualId(body.article_id)||!["site_now","dzen_now"].includes(body.action))
+     !validManualId(body.article_id)||!["site_now","dzen_now","site_dzen_now"].includes(body.action))
     return fail(400,"invalid_publication_request",headers);
-  const id=body.article_id,site=body.action==="site_now";
+  const id=body.article_id,both=body.action==="site_dzen_now",site=body.action==="site_now"||both;
   try{
     const page=await githubJson("/contents/articles/"+id+"/index.html?ref=main",env);
     if(![200,404].includes(page.status))return fail(502,"publication_lookup_failed",headers);
@@ -1025,7 +1025,10 @@ async function ownerUrgentPublication(env,body,headers){
     if(site){
       const age=Date.now()-Date.parse(previous.requested_at);
       if(previous.urgent===true&&age>=-180000&&age<45*60000){
-        if(previous.story_id===id)return send({ok:true,status:"already_requested",article_id:id},200,headers);
+        if(previous.story_id===id){
+          if(both){const dzen=await ownerUrgentPublication(env,{article_id:id,action:"dzen_now"},headers);if(!dzen.ok)return dzen;}
+          return send({ok:true,status:"already_requested",article_id:id},200,headers);
+        }
         if(!validManualId(previous.story_id))return fail(409,"urgent_request_active",headers);
         const priorPage=await githubJson("/contents/articles/"+previous.story_id+"/index.html?ref=main",env);
         if(priorPage.status!==200)return fail(409,"urgent_request_active",headers);
@@ -1041,10 +1044,20 @@ async function ownerUrgentPublication(env,body,headers){
       next={schema_version:1,article_ids:[...previous.article_ids,id]};
       message="dzen: owner authorizes early RSS admission for "+id;
     }
-    const write=await githubJson(path,env,{method:"PUT",headers:{"content-type":"application/json"},
-      body:JSON.stringify({branch:"main",sha:old.data.sha,message,content:encodeGitHubContent(next)})});
-    if(![200,201].includes(write.status)||!SHA40.test(write.data?.commit?.sha))
+    if(both){
+      // Keep the urgent site push standalone, as required by its intent validator.
+      // Authorize early RSS first; never start the site request if that fails.
+      const dzen=await ownerUrgentPublication(env,{article_id:id,action:"dzen_now"},headers);
+      if(!dzen.ok)return dzen;
+    }
+    let write;
+    try{write=await githubJson(path,env,{method:"PUT",headers:{"content-type":"application/json"},
+      body:JSON.stringify({branch:"main",sha:old.data.sha,message,content:encodeGitHubContent(next)})});}
+    catch(e){if(both)return send({ok:true,status:"dzen_requested_site_failed",article_id:id},200,headers);throw e;}
+    if(![200,201].includes(write.status)||!SHA40.test(write.data?.commit?.sha)){
+      if(both)return send({ok:true,status:"dzen_requested_site_failed",article_id:id},200,headers);
       return fail([409,422].includes(write.status)?409:502,"publication_request_failed",headers);
+    }
     return send({ok:true,status:"requested",article_id:id,commit_sha:write.data.commit.sha},202,headers);
   }catch{return fail(502,"publication_request_unavailable",headers)}
 }

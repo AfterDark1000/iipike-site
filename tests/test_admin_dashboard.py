@@ -103,7 +103,11 @@ for (const heading of ['## Опубликованы через site-first — н
         self.assertIn("workflow_id: 'dzen-reading-queue.yml'", release)
 
     def test_owner_urgent_publication_controls(self):
-        self.assertIn("Опубликовать сейчас", self.html)
+        self.assertIn("Только сайт сейчас", self.html)
+        self.assertIn("Сайт + Дзен сейчас", self.html)
+        self.assertIn('"site_dzen_now"', self.html)
+        self.assertIn("dzen_requested_site_failed", self.html)
+        self.assertIn(".item-queue,.item-problem,.item-done{grid-template-columns:minmax(0,1fr)", self.html)
         self.assertIn("Дзен без 12 ч", self.html)
         self.assertIn('/api/urgent-publication', self.html)
         self.assertIn('window.confirm(prompt+', self.html)
