@@ -65,6 +65,26 @@ class DzenRssTests(unittest.TestCase):
         root = ET.fromstring(xml)
         return root.findall("./channel/item")
 
+    def test_dzen_cta_is_italic_in_both_rss_modes_only(self):
+        from PIL import Image
+        from scripts.site_rich_text import render_blocks
+        cta = "Подписывайтесь на «Хроники Пикирующего ИИ»."
+        self.source["dzen_cta"] = cta
+        self.approved_path.write_text(json.dumps(self.source), encoding="utf-8")
+        original = self.approved_path.read_bytes()
+        self.assertNotIn(cta, render_blocks(self.source["paragraphs"]))
+        for mode in ("standby", "draft"):
+            if mode == "draft":
+                Image.new("RGB", (960, 540), "blue").save(self.cover, "WEBP")
+                self.settings.update(mode="draft", cutover_at_utc=PUB)
+            item = self.items(render_bundle(self.root, [self.row], settings=self.settings)[0])[0]
+            body = item.findtext("{" + CONTENT_NS + "}encoded")
+            tag = "i" if mode == "draft" else "em"
+            self.assertIn("<p><" + tag + ">" + cta + "</" + tag + "></p>", body)
+            self.assertEqual(body.count(cta), 1)
+            self.assertNotIn(cta, item.findtext("description"))
+            self.assertEqual(self.approved_path.read_bytes(), original)
+
     def test_opt_out_dzen_links_only_keeps_original_and_internal_links(self):
         from PIL import Image
         from scripts.site_rich_text import markdown_to_blocks, render_blocks

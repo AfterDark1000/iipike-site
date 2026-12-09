@@ -165,7 +165,7 @@ jobs:
               if (!Array.isArray(news) || catalog.schema_version !== 1 ||
                   !Array.isArray(catalog.entries)) throw new Error('Invalid catalogs; leave dashboard unchanged');
 
-              const {createResolver, applyDzenLinkPolicy} = require(process.env.GITHUB_WORKSPACE +
+              const {createResolver, applyDzenLinkPolicy, appendDzenCta} = require(process.env.GITHUB_WORKSPACE +
                 '/scripts/dzen_crosslink_rewrite.cjs');
               const rewriteDzenLinks = createResolver(news, catalog.entries);
               const byId = new Map(news.map(r => [r.id, r]));
@@ -243,6 +243,7 @@ jobs:
                     throw new Error('Invalid owner article revision: '+id);
                   if ((canonical.dzen_external_links ?? true) !== (externalLinks ?? true))
                     throw new Error('Dzen link policy differs from approved story: '+id);
+                  if (canonical.dzen_cta !== story.dzen_cta) throw new Error('Dzen CTA differs from approved story: '+id);
                   articleBody=canonical.article_markdown;revision=marker.request_id;
                 }
                 if (!articleBody || !articleBody.trim()) throw new Error('Empty article body: ' + id);
@@ -257,7 +258,7 @@ jobs:
                 const prepared = rewriteDzenLinks(articleBody);
                 if (prepared.unresolved.length) core.warning('DZEN_CROSSLINK_REVIEW: ' + id +
                   ' -> ' + prepared.unresolved.join(', '));
-                desired.set(mdPath, '# ' + title + '\n\n' + (revision?'<!-- hpii-revision: '+revision+' -->\n\n':'') + applyDzenLinkPolicy(prepared.text, externalLinks) + '\n');
+                desired.set(mdPath, '# ' + title + '\n\n' + (revision?'<!-- hpii-revision: '+revision+' -->\n\n':'') + appendDzenCta(applyDzenLinkPolicy(prepared.text, externalLinks), story.dzen_cta) + '\n');
                 const siteRow = byId.get(id);
                 const same = byTitle.get(normalize(title)) || [];
                 let dzenUrl = null, dzenDate = null, ambiguous = false;

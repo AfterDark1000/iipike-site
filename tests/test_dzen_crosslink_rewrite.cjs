@@ -104,3 +104,12 @@ test('Dzen opt-out drops external-only paragraphs, never meaningful prose or int
   ].join('\n\n'));
   assert.equal(applyDzenLinkPolicy(original), original);
 });
+
+ test('optional Dzen CTA is a separate italic paragraph, not article text', () => {
+  const {appendDzenCta} = require('../scripts/dzen_crosslink_rewrite.cjs');
+  const body = 'Текст статьи.';
+  assert.equal(appendDzenCta(body), body);
+  assert.equal(appendDzenCta(body, 'Подписывайтесь!'), body + '\n\n*Подписывайтесь!*');
+  for (const bad of ['', null, 1, 'a\nb', '*Подписывайтесь*', 'https://example.org', 'x'.repeat(301)])
+    assert.throws(() => appendDzenCta(body, bad), /dzen_cta/);
+});

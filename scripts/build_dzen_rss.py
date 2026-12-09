@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset, dzen_external_links, dzen_link_blocks, dzen_link_text
+from scripts.site_rich_text import markdown_to_blocks, render_blocks, inline_html, image_asset, dzen_external_links, dzen_link_blocks, dzen_link_text, dzen_cta
 from scripts.dzen_table_images import table_images, table_links
 from scripts.social_release_delay import rss_watermark, dzen_admitted_ids
 from scripts.site_legal_notes import dzen_body, TextRuns
@@ -114,6 +114,9 @@ def approved_dzen_source(root, row, *, staged=None, keep_linked=False):
     blocks = markdown_to_blocks(data["article_markdown"])
     if data.get("paragraphs") != blocks:
         raise ValueError("RSS source differs from editor-approved Markdown: " + slug)
+    cta = dzen_cta(data)
+    if cta is not None:
+        blocks = [*blocks, {"type": "p", "text": "*" + cta + "*"}]
     title = row["title"]
     if not 1 <= len(title) <= 200 or not isinstance(row.get("summary"), str):
         return None

@@ -80,4 +80,13 @@ function applyDzenLinkPolicy(text, value = true) {
     .join('\n\n'));
 }
 
-module.exports = {createResolver, applyDzenLinkPolicy};
+function appendDzenCta(text, value) {
+  if (value === undefined) return text;
+  if (typeof value !== 'string' || !value.trim() || value !== value.trim()
+      || [...value].length > 300 || /[\x00-\x1f\x7f*_<>\[\]`\\|]/.test(value)
+      || /https?:\/\/|www\./i.test(value))
+    throw new TypeError('dzen_cta must be a single plain-text paragraph (1–300 characters)');
+  return text.trimEnd() + '\n\n*' + value + '*';
+}
+
+module.exports = {createResolver, applyDzenLinkPolicy, appendDzenCta};
