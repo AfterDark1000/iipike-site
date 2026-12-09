@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 24 · **Готовы:** 0 · **Ждут интервал:** 24 · **Срочная очередь:** 1 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 15 · **Заблокированы:** 0 · **Опубликованы через site-first:** 397
+**В очереди:** 24 · **Готовы:** 0 · **Ждут интервал:** 24 · **Срочная очередь:** 1 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 17 · **Заблокированы:** 0 · **Опубликованы через site-first:** 397
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -53,11 +53,13 @@
 | [GitHub обошёл Claude Code благодаря одной хитрости](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/github-copilot-fusion-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 14:28 · Срочно | Нет |
 | [Милый бухгалтер? 85 тысяч компаний доверили Claude свои финансы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-quickbooks-accounting-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 14:38 · Срочно | Нет |
 | [В ChatGPT появился видеоредактор CapCut. Теперь ролики можно монтировать текстовыми командами](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/capcut-chatgpt-video-editing-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:32 · Срочно | Нет |
+| [Составлен рейтинг самых подхалимских нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gray-swan-frontier-hazard-sycophancy-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:58 · Срочно | Нет |
 | [Claude нашел девятую планету Солнечной системы?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-dwarf-planet-tess-tno-2-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 10:44 | Нет |
 | [Маленький ИИ против большого: американцы придумали нового надзирателя для нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/reflection-iris-cyber-probe-20261130.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 15:07 | Нет |
 | [Глава Microsoft назвал условие, при котором капитализм может оказаться под угрозой](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/satya-nadella-capitalism-ai-tokens-20261117.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 15:12 | Нет |
 | [Создатель Black Myth: Wukong предложил платить каждому человеку дивиденды от работы нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/feng-ji-ai-civilization-dividends-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:13 | Нет |
 | [Китайцы представили робота, который сам меняет батареи, и рассказали, когда такие машины появятся в наших домах](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubtech-walker-s3-home-robots-20261129.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:25 | Нет |
+| [Steam завалили новыми играми, в которые практически никто не играет](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/steam-ai-games-discoverability-20261202.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:55 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
