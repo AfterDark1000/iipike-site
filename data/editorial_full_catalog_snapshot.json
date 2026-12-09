@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "365033072c6e23ebdae0fa46ffea24b59d53b0b7",
-  "source_blob_sha": "2e4c762b330c7b70ee72354a121d53669d4ef4a4",
+  "source_commit": "2145cae9f3cc7088edacbc53178fc5d6b5ece282",
+  "source_blob_sha": "1b049ec5dbdbfa639a2753d68659729e8e859b0f",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
       "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
+    {
+      "dzen_id": "6b189e57da40f44389dd0ea6",
+      "title": "Алиса научилась звонить по телефону вместо вас",
+      "dzen_url": "https://dzen.ru/a/axieV9pA9EOJ3Q6m",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За несколько недель закрытого тестирования девять тысяч пользователей поручили нейросети свыше 600 тысяч запросов. 2 декабря Яндекс открыл всем подписчикам опции «Алиса Плюс» доступ к персональному ИИ-агенту «Действуй!». Алиса самостоятельно изучает сайты, общается по телефону, заполняет формы и работает с документами. Для каждого пользователя выделяется отдельный удалённый сервер, поэтому выполнение поручения продол",
+      "published_at_utc": "2026-12-09T15:03:21+00:00"
     },
     {
       "dzen_id": "6b188f6fda40f44389dce21d",
