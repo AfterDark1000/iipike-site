@@ -577,6 +577,30 @@
           "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
         }
       ]
+    },
+    {
+      "key": "valve",
+      "name": "Valve",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "steam-ai-games-discoverability-20261202",
+          "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+        }
+      ]
+    },
+    {
+      "key": "alinea-analytics",
+      "name": "Alinea Analytics",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "steam-ai-games-discoverability-20261202",
+          "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+        }
+      ]
     }
   ],
   "products": [
@@ -1175,6 +1199,19 @@
         {
           "article_id": "ubtech-walker-s3-home-robots-20261129",
           "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
+        }
+      ]
+    },
+    {
+      "key": "steam",
+      "name": "Steam",
+      "company": "valve",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "steam-ai-games-discoverability-20261202",
+          "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
         }
       ]
     }
