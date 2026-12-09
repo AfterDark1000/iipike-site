@@ -6906,7 +6906,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Установить доказательства предполагаемой дистилляции Gemini.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -6935,7 +6935,29 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Обычная статья с атрибуцией The Information. Дата оригинала 2 декабря; атрибутировать сообщения об атаках и блокировках The Information, не утверждать доказанную успешную дистилляцию.",
+          "sources": [
+            {
+              "url": "https://www.theinformation.com/articles/googles-gemini-becomes-hottest-distillation-target-china-rivals-crack",
+              "finding": "Индексированный оригинал 2 декабря."
+            },
+            {
+              "url": "https://www.benzinga.com/content/63817896/google-s-gemini-becomes-hottest-distillation-target-china-after-rivals-crack-down",
+              "finding": "Пересказ в день оригинала."
+            },
+            {
+              "url": "https://www.techmeme.com/261202/p47",
+              "finding": "Индекс ссылки и сообщения о блокировках."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-1432183c789ee280": {
       "pool_id": "n-1432183c789ee280",
@@ -6996,7 +7018,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Установить дату разработки и реальные испытания ИИ-штурмана.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7021,7 +7043,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Короткая о российской системе поддержки регулирования движения судов. Описывать как систему планирования и поддержки регулирования движения, не как доказанный автономный судовой автопилот.",
+          "sources": [
+            {
+              "url": "https://www.vvsu.ru/news/211974/",
+              "finding": "Официальное сообщение 7 декабря, метод и регистрация."
+            },
+            {
+              "url": "https://xn--80aa3ak5a.xn--p1ai/news/ii-pomozhet-sdelat-dvizhenie-morskikh-sudov-bezopasnee/?region=KYA",
+              "finding": "Датированное сообщение 6 декабря."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-993244b4882702ec": {
       "pool_id": "n-993244b4882702ec",
@@ -7150,7 +7190,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальную демонстрацию робота и условия работы.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7175,7 +7215,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass05.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Основной релиз в июне; ждать существенного нового события. Не называть декабрьскую публикацию первым выпуском. Восемь — категории применения, не число конкретных объектов. Пользователь сам кладёт мусор в робота у двери; самостоятельная мойка пока планируется.",
+          "sources": [
+            {
+              "url": "https://app.xinhuanet.com/news/article.html?articleId=20260617afcadab7612a45beb7082b0455a93b17",
+              "finding": "Публикация 17 июня: выпуск и восемь категорий."
+            },
+            {
+              "url": "https://www.ithome.com/1/037/591.htm",
+              "finding": "Сообщение 6 декабря со ссылкой на Чэнду и описание функций."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-f06aa3bae82d333e": {
       "pool_id": "n-f06aa3bae82d333e",
@@ -7364,7 +7422,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить исследование, число банкротств и условия симуляции.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7389,7 +7447,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "В накопитель №496; отличать симуляцию цепочек поставок от реального бизнеса и №1026. Указать симуляцию Beer Game, не реальные компании. Основной эксперимент опубликован ранее, декабрьский повтор отдельно.",
+          "sources": [
+            {
+              "url": "https://ghollbeck.github.io/claude-coke-blog/",
+              "finding": "Первичная HTML-страница исследования и декабрьский повтор."
+            },
+            {
+              "url": "https://www.aib.vote/en/news/ai-agents-illicit-transactions-eth-zurich-study",
+              "finding": "Датированный пересказ 6 декабря."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-e25e3ad6d2abc68c": {
       "pool_id": "n-e25e3ad6d2abc68c",
@@ -7510,7 +7586,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти исходный проект устройства Dot и стоимость.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7535,7 +7611,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Ждать полноценной демонстрации. Это клиентское устройство для Dot, не локальный запуск модели на микроконтроллере и не коммерческий продукт за $30.",
+          "sources": [
+            {
+              "url": "https://www.nitter.cf/vigyso/status/2129084901173625239",
+              "finding": "Зеркало оригинала и ответов автора."
+            },
+            {
+              "url": "https://agihunt.info/en/daily/2026-12-06",
+              "finding": "Вторичный дайджест."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-c39a606a8f3fa215": {
       "pool_id": "n-c39a606a8f3fa215",
@@ -7544,7 +7638,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Найти оригинальный эксперимент с 3D-печатью и результат.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7569,7 +7663,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Ждать первичного подтверждения. 47 — число частей сборки, не число напечатанных деталей. Не утверждать успешную повторную печать и устранение дефекта без проверки результата.",
+          "sources": [
+            {
+              "url": "https://x.com/Ben_Reinhardt/status/2129265009461277147",
+              "finding": "Оригинал недоступен."
+            },
+            {
+              "url": "https://agihunt.info/en/p/1a2473c14a3b8ac9cebad678c2c",
+              "finding": "Описание снимка и эксперимента."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-2bb13ea7af8fac2e": {
       "pool_id": "n-2bb13ea7af8fac2e",
@@ -7578,7 +7690,7 @@
       "enrolled_at": "2026-12-07T04:11:44+00:00",
       "reason": "Первичный источник или существенные обстоятельства требуют подтверждения.",
       "task": "Проверить авторский рассказ о ремонте рольставней.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -7607,7 +7719,29 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass04.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Ждать оригинального рассказа. Не утверждать завершение физического ремонта; речь об организации визита по словам пользователя.",
+          "sources": [
+            {
+              "url": "https://x.com/VraserX/status/2129318699861438702",
+              "finding": "Оригинальный пост недоступен."
+            },
+            {
+              "url": "https://agihunt.info/en/p/1a247fe9f035ca873a04a1cd312",
+              "finding": "Пересказ авторского рассказа."
+            },
+            {
+              "url": "https://offmedian.com/kol/vraserx",
+              "finding": "Индекс авторского сообщения."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-5e8bed1a8d398b41": {
       "pool_id": "n-5e8bed1a8d398b41",
@@ -8278,7 +8412,7 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти работу MedLean, проверить границы формальной проверки.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -8299,7 +8433,21 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass02.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "В накопитель медицинской безопасности; синтетические сценарии, не клиническая эффективность. Указывать препринт, дату 3 декабря и синтетические сценарии. Формальная проверка соответствия закодированным правилам не гарантирует медицинскую правильность, безопасность для реального пациента или клиническую эффективность.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.06157",
+              "finding": "Первичный препринт в HTML, дата, методика, результаты и раздел ограничений."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-c91f168339e5f27f": {
       "pool_id": "n-c91f168339e5f27f",
@@ -8308,7 +8456,7 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный MiniMax Finance Last Exam и методику.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -8333,7 +8481,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass02.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Короткая о профессиональном финансовом бенчмарке. Дату релиза исправить на 5 декабря. Это benchmark выполнения профессиональных рабочих задач, не квалификационный экзамен или лицензирование финансистов.",
+          "sources": [
+            {
+              "url": "https://www.minimax.io/blog/finance-last-exam",
+              "finding": "Официальный анонс, методология, дата и ограничения."
+            },
+            {
+              "url": "https://github.com/MiniMax-AI/Finance-Last-Exam",
+              "finding": "Публичный репозиторий и рейтинг."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-df416fe8b6555b00": {
       "pool_id": "n-df416fe8b6555b00",
@@ -8413,7 +8579,7 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Проверить происхождение утечки Gemini Bots.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -8438,7 +8604,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass02.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Ждать официального релиза. Указывать утечку/анализ скрытых ресурсов, не подтверждённый запуск круглосуточных агентов. Названия Gemini Bots и PixelBots не установлены как окончательные; круглосуточная работа остаётся предположением.",
+          "sources": [
+            {
+              "url": "https://www.testingcatalog.com/google-is-working-on-pixelbots-new-ai-agents-for-antigravity/",
+              "finding": "Первичный разбор скрытых ресурсов и видео, ограничения."
+            },
+            {
+              "url": "https://pasqualepillitteri.it/en/news/40214/gemini-bots-antigravity-leak-google-always-on-agent",
+              "finding": "Хронология утечки и обновление 7 декабря."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-1b7e48529f6bdcca": {
       "pool_id": "n-1b7e48529f6bdcca",
@@ -8507,7 +8691,7 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный эксперимент проектирования коммуникаций, проверить автоматическую проверку и участие человека.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -8532,7 +8716,25 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-pass02.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Обычная об авторском эксперименте; визуализация прогонов, не подтверждённый проект для стройки. Не утверждать отсутствие всех инженерных ошибок: устранены выявленные автоматической проверкой проблемы по словам автора. Шестой агент проверял, пять проектировали. Это экспериментальная визуализация, не утверждённый строительный проект.",
+          "sources": [
+            {
+              "url": "https://teapawt.net/Solvaix",
+              "finding": "Зеркало датированного авторского поста с методикой и числами."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/six-agents-designed-a-full-mep-plan-for-an-8-story-offic-208514.html",
+              "finding": "Индексированная карточка эксперимента."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-caa4fe516e0b2ac1": {
       "pool_id": "n-caa4fe516e0b2ac1",
@@ -9149,7 +9351,7 @@
       "enrolled_at": "2026-12-08T05:49:22+00:00",
       "reason": "Требуется подтверждение первичного источника или существенных обстоятельств.",
       "task": "Найти оригинальный проект медицинского помощника, проверить локальность; не утверждать медицинскую эффективность.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -9178,7 +9380,29 @@
           "request": "data/editorial_triage/requests/20261208-verifier-result-1051.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Ждать подтверждения работоспособности, не заявлять медицинскую эффективность. Локальность и время разработки атрибутировать автору; не утверждать медицинскую эффективность или пригодность для диагностики.",
+          "sources": [
+            {
+              "url": "https://teapaw.org/ai_for_success?filter=posts",
+              "finding": "Индексированное зеркало заявления автора; полный пост не найден."
+            },
+            {
+              "url": "https://www.whatpeoplemade.com/i/offline-family-medical-assistant-built-with-medgemma-2-482211.html",
+              "finding": "Описание прототипа и инструментов."
+            },
+            {
+              "url": "https://ollama.com/library/medgemma2",
+              "finding": "Подтверждает доступность модели."
+            }
+          ],
+          "approved_at": "2026-12-09T05:04:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261209-verification-decisions.json"
+        }
+      ]
     },
     "n-7cde6255884543ff": {
       "pool_id": "n-7cde6255884543ff",
@@ -9351,6 +9575,102 @@
           "request": "data/editorial_triage/requests/20261208-verifier-approved-39.json"
         }
       ]
+    },
+    "n-4ae528bc89f58136": {
+      "pool_id": "n-4ae528bc89f58136",
+      "sequence": 1138,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти оригинальные заявления Тима Суини и претензии игроков Fortnite, отделить подтверждённое использование ИИ от подозрений.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-6f9b27812120e7d9": {
+      "pool_id": "n-6f9b27812120e7d9",
+      "sequence": 1139,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти оригинал Cofounder 3, проверить выручку, прибыль, сроки и участие человека.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-26eb5d1980c96a76": {
+      "pool_id": "n-26eb5d1980c96a76",
+      "sequence": 1142,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Проверить эксперимент Assistant Axis, методику и ограничения вывода.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-c82667bcc54d0621": {
+      "pool_id": "n-c82667bcc54d0621",
+      "sequence": 1156,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Подтвердить White Circle, роль основателя, финансирование и оценку.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-22ce18a90c4d5932": {
+      "pool_id": "n-22ce18a90c4d5932",
+      "sequence": 1158,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Проверить Agent Accepted, выборку, методику и знаменатель 57%.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-87f79c7de9d4e96c": {
+      "pool_id": "n-87f79c7de9d4e96c",
+      "sequence": 1160,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти официальный анонс Inco AI, подтверждение финансирования и конкретные результаты оптимизации.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-672ef8f2d1339b73": {
+      "pool_id": "n-672ef8f2d1339b73",
+      "sequence": 1162,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти научную работу Mayo Clinic, проверить результаты, статус и доступность модели; возможный кандидат в Нейросети дня.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-b18595fc92b2ae7d": {
+      "pool_id": "n-b18595fc92b2ae7d",
+      "sequence": 1163,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Установить фактическую дату запуска Generate Music в Premiere, доступность и условия использования.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
     }
   }
 }
