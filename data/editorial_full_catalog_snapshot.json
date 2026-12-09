@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a19866fdbcd11f3362de22c8fc6bbe8ef661f3c1",
-  "source_blob_sha": "8e7e88bc48a56f47170dacdd2b683bd9da60ba31",
+  "source_commit": "134846527e570c86807df79ec9efe7815fec9641",
+  "source_blob_sha": "fb55eb2778449359ee526ec2c1bf947e5315ce5b",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
       "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
+    {
+      "dzen_id": "6b186c95c77e7d324bfeeedc",
+      "title": "Девять техногигантов предупредили о новой угрозе для интернета",
+      "dzen_url": "https://dzen.ru/a/axhslcd-fTJL_u7c",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Cloudflare уже перенесла срок полного перехода на новые стандарты криптографии с 2029 на 2027 год. 2 декабря OpenAI, Anthropic, Google, Microsoft, Apple и ещё четыре технологические компании выступили...",
+      "published_at_utc": "2026-12-09T09:02:37+00:00"
     },
     {
       "dzen_id": "6b1853bcc77e7d324bfe644e",
