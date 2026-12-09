@@ -565,6 +565,18 @@
           "source_url": "https://www.waytoagi.com/kb/columns/o027wbnoiimebokqb86cichwnkc"
         }
       ]
+    },
+    {
+      "key": "ubtech",
+      "name": "UBTech",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "ubtech-walker-s3-home-robots-20261129",
+          "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1150,6 +1162,19 @@
         {
           "article_id": "reflection-iris-cyber-probe-20261130",
           "source_url": "https://reflection.ai/project-iris/blog/iris-cyber-probe"
+        }
+      ]
+    },
+    {
+      "key": "walker-s3",
+      "name": "Walker S3",
+      "company": "ubtech",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "ubtech-walker-s3-home-robots-20261129",
+          "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
         }
       ]
     }
