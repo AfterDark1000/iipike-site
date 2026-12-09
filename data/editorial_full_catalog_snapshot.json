@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "c95bb418181b432f9c9ca34b2944d98aaf7115b4",
-  "source_blob_sha": "0985c79054851443fa819b8e38e9eec1d0a6d03d",
+  "source_commit": "365033072c6e23ebdae0fa46ffea24b59d53b0b7",
+  "source_blob_sha": "2e4c762b330c7b70ee72354a121d53669d4ef4a4",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
       "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
+    {
+      "dzen_id": "6b188f6fda40f44389dce21d",
+      "title": "На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран",
+      "dzen_url": "https://dzen.ru/a/axiPb9pA9EOJ3OId",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Претензии к создателям ChatGPT уместились на 91 странице. 3 декабря международная экологическая организация ClientEarth и нидерландский аналитический центр Leitmotiv объявили об обращении к экспертам Совета ООН по правам человека. По их расчётам, с 2026 по 2030 год деятельность OpenAI может привести к выбросам 115,78 миллиона тонн парниковых газов в пересчёте на углекислый газ. Это больше, чем Норвегия и Ирландия вме",
+      "published_at_utc": "2026-12-09T13:03:35+00:00"
     },
     {
       "dzen_id": "6b187e53c77e7d324bff5c63",
