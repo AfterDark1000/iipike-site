@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-editor66-approve806.json",
+  "request_sha256": "6f7f2d314cc65b4870a71c63f9f5e9056f039ad4cc31228f6d6506ec38d99030",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-448162cc514381ae",
+  "pool_sequence": 806,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-09T06:16:19.464321+00:00",
+  "note": "Утверждено главредом с новым заголовком. Основной текст и соцпосты сохранены, источники отдельно. №807 включена в материал.",
+  "merged_members": [
+    {
+      "pool_id": "n-3244155f4cc7a8fa",
+      "pool_sequence": 807,
+      "article_id": "novo-amazon-autonomous-ai-labs-20261202"
+    }
+  ]
+}

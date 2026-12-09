@@ -12070,12 +12070,12 @@
       "summary": "2 декабря. Novo Nordisk запускает исследовательский комплекс в США.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": "2026-12-09T06:16:19.464321+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Группа ai_autonomous_labs_20261203: 806+807 (n-3244155f4cc7a8fa). Повторно проверены https://www.novonordisk-us.com/media/press-releases/novo-opens-state-of-the-art-ai-lab.html (02.12, комплекс $250 млн, 200 тыс. кв. футов, возможность 24/7), https://datapoints.ginkgo.bio/updates/novo-autonomous-lab-waltham (15.09), https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research (01.12, до $100 млн, четыре объявленные задачи, доступ AWS во второй половине 2027), https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem (25.09, 2942 материала, 17x скорость, >90% сокращение ручного труда, человеческий контроль безопасности и перемещение образцов). Перелинковка https://dzen.ru/a/aw2G4kwtxR7e4n97, каталог 6b0d86e24c2dc51edee27f7b; прямое открытие Дзена ранее недоступно. На утверждении."
+      "closed_at": "2026-12-09T06:34:16+00:00",
+      "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+      "note": "Утверждено главредом с новым заголовком. Основной текст и соцпосты сохранены, источники отдельно. №807 включена в материал."
     },
     {
       "id": "n-3244155f4cc7a8fa",
@@ -12085,12 +12085,12 @@
       "summary": "1 декабря. Discovery Labs: ИИ и роботизированные лабораторные эксперименты.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-09T06:34:16+00:00",
+      "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+      "note": "Объединено с №806, article_id=novo-amazon-autonomous-ai-labs-20261202"
     },
     {
       "id": "n-7092f5ca514269dc",
