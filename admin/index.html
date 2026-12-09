@@ -193,6 +193,7 @@ function stat(md,key){var m=new RegExp("\\*\\*"+key+":\\*\\*\\s*(\\d+)").exec(md
 function label(target,title){append(target,el("div","section-head",title))}
 function empty(target,text){append(target,el("div","empty",text))}
 var canonicalLinks=new Map();
+var urgentDzenIds=new Set();
 var linkDialog=document.getElementById("dzenLinkDialog"),linkInput=document.getElementById("dzenLinkUrl"),linkSave=document.getElementById("dzenLinkSave"),linkStatus=document.getElementById("dzenLinkStatus"),linkTarget=null,linkBusy=false;
 function openDzenLink(o){
  if(linkBusy||!o.id||!window.HpiiAdminAuth)return;
@@ -227,7 +228,7 @@ function urgentPublicationButton(target,id,title,action){
   try{
    var result=await window.HpiiAdminAuth.fetchApi("/api/urgent-publication",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:id,action:action})});
    if(!["requested","already_requested"].includes(result.status))throw Error("Ответ не подтверждён");
-   status.textContent=result.status==="already_requested"?"Запрос уже зарегистрирован.":"Запрос принят. Ожидает обработки GitHub Actions.";
+   status.textContent=result.status==="already_requested"?"Запрос уже зарегистрирован.":"Запрос принят. Ожидает обработки GitHub Actions.";if(!site)urgentDzenIds.add(id);
   }catch(e){var errors={urgent_request_active:"Другой срочный выпуск ещё не завершён.",article_already_published:"Статья уже вышла.",article_already_linked:"Дзен уже подтверждён.",story_not_approved:"Статья не утверждена.",cover_missing:"Нет обложки.",route_not_found:"Сервер ещё не обновлён."};status.textContent=errors[e.message]||("Запрос не подтверждён: "+e.message);btn.disabled=false}
  });
 }
@@ -257,8 +258,8 @@ if(type==="problem"&&!o.cover&&/ждёт обложку/i.test(o.status||"")){
 var sid=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];
 if(sid){var upload=append(ops,el("button","small primary","Загрузить обложку ↑"));upload.addEventListener("click",function(){window.HpiiManualCover.open(sid,o.title)})}
 }}
-if(type==="queue"&&o.cover){var publishId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(publishId){var urgentOps=group("action-urgent");urgentPublicationButton(urgentOps,publishId,o.title,"dzen_now");urgentPublicationButton(urgentOps,publishId,o.title,"site_now")}}
-if(type==="done"||type==="dzen"&&o.sitePublished&&!o.dzen){var urgentId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(urgentId&&!canonicalLinks.has(urgentId))urgentPublicationButton(group("action-urgent"),urgentId,o.title,"dzen_now")}
+if(type==="queue"&&o.cover){var publishId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(publishId){var urgentOps=group("action-urgent");if(!urgentDzenIds.has(publishId))urgentPublicationButton(urgentOps,publishId,o.title,"dzen_now");urgentPublicationButton(urgentOps,publishId,o.title,"site_now")}}
+if(type==="done"||type==="dzen"&&o.sitePublished&&!o.dzen){var urgentId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(urgentId&&!canonicalLinks.has(urgentId)&&!data.dd.some(function(r){return r.id===urgentId})&&!urgentDzenIds.has(urgentId))urgentPublicationButton(group("action-urgent"),urgentId,o.title,"dzen_now")}
 if(type==="queue"||type==="problem"){var inboxId=(/\/editorial_inbox\/stories\/([a-z0-9-]+)\.json$/.exec(o.url||"")||[])[1];if(inboxId){var editQueue=append(ops,el("a",null,"✎ Править статью"));editQueue.href="/admin/article-edit/?id="+encodeURIComponent(inboxId)}}
 if(type==="done"||type==="dzen"&&o.sitePublished){var editId=o.id||(/\/articles\/([a-z0-9-]+)\//.exec(o.url||"")||[])[1];if(editId&&/^[a-z0-9-]+$/.test(editId)){var edit=append(ops,el("a",null,"✎ Править статью"));edit.href="/admin/article-edit/?id="+encodeURIComponent(editId)}}
 return row}
@@ -309,6 +310,9 @@ canonicalLinks=new Map();
 try{var n=await fetch("https://raw.githubusercontent.com/AfterDark1000/iipike-site/main/news.json?v="+Date.now(),{cache:"no-store"});if(n.ok){(await n.json()).forEach(function(r){if(r.site_first_dzen_id&&/^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/.test(r.site_first_dzen_url||""))canonicalLinks.set(r.id,r.site_first_dzen_url)});
 data.dp=data.dp.filter(function(o){if(!canonicalLinks.has(o.id))return true;o.dzen=true;o.other=canonicalLinks.get(o.id);data.dd.unshift(o);return false});data.dd.forEach(function(o){if(canonicalLinks.has(o.id))o.other=canonicalLinks.get(o.id)})}}catch(_){}
 try{var catResult=await fetch("https://raw.githubusercontent.com/AfterDark1000/dzen-telegram-crosspost/main/editorial_full_catalog.json?v="+Date.now(),{cache:"no-store"});if(catResult.ok)reconcileDzenCatalog(await catResult.json())}catch(_){/* The GitHub queue is still usable when the catalog cannot be reached. */}
+urgentDzenIds=new Set();
+try{var urgentRes=await fetch("https://raw.githubusercontent.com/AfterDark1000/iipike-site/main/data/dzen_rss_urgent_requests.json?v="+Date.now(),{cache:"no-store"});if(urgentRes.ok){var urgentData=await urgentRes.json();if(Array.isArray(urgentData.article_ids))urgentDzenIds=new Set(urgentData.article_ids)}}catch(_){}
+try{var snapRes=await fetch("https://raw.githubusercontent.com/AfterDark1000/iipike-site/main/data/editorial_full_catalog_snapshot.json?v="+Date.now(),{cache:"no-store"});if(snapRes.ok){var snap=await snapRes.json();if(Array.isArray(snap.entries))reconcileDzenCatalog({entries:snap.entries.filter(function(e){return e.url_evidence==="recorded_in_editorial_archive"&&e.title_evidence==="recorded"}).map(function(e){return Object.assign({},e,{status:"published_observed_in_feed"})})})}}catch(_){}
 await astraRefresh;
 document.getElementById("updated").textContent="Прочитаны журналы GitHub · "+new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"})+" · время загрузки, не выпуска";
 render()}catch(err){data=null;panel.replaceChildren();notice(panel,"Не удалось прочитать живые отчёты: "+err.message+". Ни один статус не подменяется демонстрацией.","error");document.getElementById("updated").textContent="Данные недоступны · проверь ссылки на журналы";["kQueue","kProblem","kDone","kDzen"].forEach(function(id){document.getElementById(id).textContent="—"})}finally{refreshButton.disabled=false}}
