@@ -505,6 +505,42 @@
           "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
         }
       ]
+    },
+    {
+      "key": "novo-nordisk",
+      "name": "Novo Nordisk",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "source_url": "https://www.novonordisk-us.com/media/press-releases/novo-opens-state-of-the-art-ai-lab.html"
+        }
+      ]
+    },
+    {
+      "key": "ginkgo-bioworks",
+      "name": "Ginkgo Bioworks",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "source_url": "https://datapoints.ginkgo.bio/updates/novo-autonomous-lab-waltham"
+        }
+      ]
+    },
+    {
+      "key": "lila-sciences",
+      "name": "Lila Sciences",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
+        }
+      ]
     }
   ],
   "products": [
@@ -986,6 +1022,19 @@
         {
           "article_id": "line-agent-i-family-group-chats-20261207",
           "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+        }
+      ]
+    },
+    {
+      "key": "amazon-discovery-labs",
+      "name": "Amazon Discovery Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "company": "amazon",
+      "evidence": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
         }
       ]
     }
