@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9f98a0dcf48b601dcdc52fdf2de88f93c2ded18c",
-  "source_blob_sha": "84d0f4cb05cfadf2c9f420f1a8a5fa517fe8889b",
+  "source_commit": "a19866fdbcd11f3362de22c8fc6bbe8ef661f3c1",
+  "source_blob_sha": "8e7e88bc48a56f47170dacdd2b683bd9da60ba31",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В Лас-Вегасе пассажиры уже ездят на роботакси по цене обычного такси. 2 декабря подконтрольная Hyundai Motor Group компания Motional запустила коммерческие поездки на полностью беспилотных электрических кроссоверах IONIQ 5 через приложение Uber...",
       "published_at_utc": "2026-12-09T03:31:26+00:00"
+    },
+    {
+      "dzen_id": "6b18463b34e0bf79e4ba353f",
+      "title": "Запрет на виртуальное раздевание людей в Европе столкнулся с проблемой уже в первый день",
+      "dzen_url": "https://dzen.ru/a/axhGOzTgv3nkujU_",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "9 из 10 самых посещаемых сервисов такого рода оставались доступны жителям Германии и Италии. 2 декабря в Евросоюзе вступили в действие поправки к закону об искусственном интеллекте (AI Act). Под запрет...",
+      "published_at_utc": "2026-12-09T07:00:31+00:00"
     },
     {
       "dzen_id": "6b17b1eb2680b012bd834b81",
