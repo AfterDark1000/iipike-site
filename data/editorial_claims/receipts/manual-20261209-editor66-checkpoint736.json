@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-editor66-checkpoint736.json",
+  "request_sha256": "f5bc8b7a2b2624ea28c772ec650322d5f74cff5edb97443657cc334d00d755c8",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-7edc284c0ec6d711",
+  "pool_sequence": 736,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-09T09:49:17.389634+00:00",
+  "note": "Группа 736+668 (n-c494dbaa87d16d59). Проверены https://reflection.ai/project-iris/blog/iris-cyber-probe от 30.11 и https://huggingface.co/reflection/Iris-Cyber-Probe: 350 тыс. параметров, Beam 501B, 6282 сеанса, 93,1% опасных фрагментов против 72,7% лучшего большого классификатора при пороге, выбранном для не более 5% ложных тревог на валидации; 0,6% падение throughput при дополнительном GPU и 64 пользователях, Apache 2.0. Адаптивная устойчивость не установлена. https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading от 23.11: бывший монитор OpenAI на GPT-5.4, наблюдаемый агент Qwen 3.8 27B, 0,2–23% пропусков успешных синтетических атак в зависимости от методики, не реальные эксплуатационные показатели. Перелинковка по каталогу 6ae040ace9368d4a2d265e1d https://dzen.ru/a/auBArOk2jUotJl4d, прямое открытие не проверено. X @reflection_ai найден в зеркалах, прямое подтверждение ограничено. На утверждении."
+}
