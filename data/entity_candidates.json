@@ -541,6 +541,18 @@
           "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
         }
       ]
+    },
+    {
+      "key": "intuit",
+      "name": "Intuit",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "claude-quickbooks-accounting-20261208",
+          "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+        }
+      ]
     }
   ],
   "products": [
@@ -1087,6 +1099,19 @@
         {
           "article_id": "github-copilot-fusion-20261207",
           "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        }
+      ]
+    },
+    {
+      "key": "quickbooks",
+      "name": "QuickBooks",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "company": "intuit",
+      "evidence": [
+        {
+          "article_id": "claude-quickbooks-accounting-20261208",
+          "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
         }
       ]
     }
