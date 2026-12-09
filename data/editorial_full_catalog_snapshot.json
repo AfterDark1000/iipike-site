@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "0639cbf7411b02e337247e56ad07d09bf4a96af0",
-  "source_blob_sha": "14f0ddb9a21f78307df45285bacb6909aaa95684",
+  "source_commit": "ef0f9ae6857956ee126ea9137f932bae217d8bf0",
+  "source_blob_sha": "78f487ba58ba96083ffb6e596e90d9a3dcb94ebd",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться...",
       "published_at_utc": "2026-12-08T08:32:30+00:00"
+    },
+    {
+      "dzen_id": "6b17963bc77e7d324bf9d9a3",
+      "title": "Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель",
+      "dzen_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Новая нейросеть создаёт трёхмерную копию квартиры, в которой даже расстояние между стенами соответствует реальным размерам помещения. 1 декабря компания SpAItial выпустила модель Echo-3 Mesh. Ходите по квартире с айфоном, снимаете комнаты, заглядываете в углы и дверные проёмы. Приложение подсказывает, какие участки вы уже отсняли, а какие пропустили. Остальное сделает нейросеть. Генераторы изображений уже вполне непл",
+      "published_at_utc": "2026-12-09T05:01:54+00:00"
     },
     {
       "dzen_id": "6b178480da40f44389d9aed9",
