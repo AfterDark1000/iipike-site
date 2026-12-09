@@ -15265,12 +15265,12 @@
       "summary": "5 декабря: сообщение об ограничении доступа к криптографическим исследованиям и согласовании раскрытия информации с властями США; новое развитие прежней истории, проверить.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-06T03:14:58+00:00",
       "review_started_at": "2026-12-09T05:47:38.828390+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "№1019 + №1057: подтверждено совместным заявлением OpenAI/Anthropic 05.12 https://openai.com/index/joint-statement-recent-advances-cryptography/ : отдельные находки в неопубликованных моделях, слабости в математике действующих систем, не затрагивают NIST PQC и не связаны с работами Anthropic по решёткам; детали закрыты, миграция собственных систем до I полугодия 2027. Binance 05.12 https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a объявила смену адресов и фонд от $10 млн; CoinDesk https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings по публичным транзакциям 06.12 насчитал 248597 BTC, оценка $11,7 млрд, мера предосторожности. 08.12 Claude https://claude.com/changelog/cyber-safeguards-cryptanalysis запрет на разработку новых методов взлома распространённой криптографии, фильтры Opus 5.5/Fable 5.2/Mythos 5.2; это отдельная свободная горячая №1154, включена в текст как развитие, рекомендовать отдельно исключить повтор при согласии главреда; не закрывать её автоматически. Архив: №825 вышла 08.12, новый материал о действиях после заявления; ссылка https://dzen.ru/a/axH76SaAsBK9YJye. Группа legacy, включённый secondary №1057 n-58762f7b82183203. На утверждении."
+      "closed_at": "2026-12-09T06:00:33+00:00",
+      "article_id": "openai-anthropic-cryptography-binance-20261208",
+      "note": "Утверждено главредом. №1057 включена в статью. №1154 также освещена; отдельное закрытие по штатному протоколу."
     },
     {
       "id": "n-650adfef360907d5",
@@ -15835,12 +15835,12 @@
       "summary": "5 декабря: перевод активов на новые адреса и минимум 10 млн долларов на исследования постквантовой защиты; предупредительные меры, не свидетельство взлома.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-06T18:23:58+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-09T06:00:33+00:00",
+      "article_id": "openai-anthropic-cryptography-binance-20261208",
+      "note": "Объединено с №1019, article_id=openai-anthropic-cryptography-binance-20261208"
     },
     {
       "id": "n-49bafcd74f2a11b8",

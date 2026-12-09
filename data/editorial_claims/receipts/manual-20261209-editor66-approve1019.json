@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-editor66-approve1019.json",
+  "request_sha256": "687327e9973c751c7c3c9fac5730b8164bbbb6201638fe17f7fcfa2356d6ace8",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-b4e6e686902845da",
+  "pool_sequence": 1019,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-09T05:47:38.828390+00:00",
+  "note": "Утверждено главредом. №1057 включена в статью. №1154 также освещена; отдельное закрытие по штатному протоколу.",
+  "merged_members": [
+    {
+      "pool_id": "n-58762f7b82183203",
+      "pool_sequence": 1057,
+      "article_id": "openai-anthropic-cryptography-binance-20261208"
+    }
+  ]
+}
