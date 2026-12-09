@@ -17215,12 +17215,12 @@
       "summary": "8 декабря: редактируемые слои, отдельные объекты, надписи, точные цвета, удаление фона и масштабирование до 8K. Началось развёртывание в Gemini, Google Flow, Adobe и Figma. Срочный редакционный кандидат по указанию владельца.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-09T04:55:13+00:00",
       "review_started_at": "2026-12-09T05:18:57.228753+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "№1149: официальный релиз Google 08.12.2026 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ; редактирование отдельного объекта по выделению/описанию, разложение готовой картинки на слои с дорисовкой скрытых частей, прозрачность, HEX и шрифты, SVG с редактируемым текстом и эффектами через API и Flow Tools. Нативно 1K/2K, масштабирование до 4K/8K. Gemini 18+ включая бесплатный доступ, лимиты по подписке, новый редактор развёртывается https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/ ; Flow web/mobile, редактор и Tools только web https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/ ; Google Pics для указанных платных тарифов; интеграции Adobe/Figma Weave/Comfy/Unreal развёртываются. Google Cloud API 1K ~$0.034, цена как Nano Banana 2.1 https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3 . Архив: дубликат релиза не найден, смысловая ссылка на Seedream 5.5 https://dzen.ru/a/avaV5KbzK037e2wC . Самостоятельная статья по прямой команде главреда. На утверждении."
+      "closed_at": "2026-12-09T05:35:31+00:00",
+      "article_id": "google-nano-banana-3-layers-20261208",
+      "note": "№1149: официальный релиз Google 08.12.2026 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ ; редактирование отдельного объекта по выделению/описанию, разложение готовой картинки на слои с дорисовкой скрытых частей, прозрачность, HEX и шрифты, SVG с редактируемым текстом и эффектами через API и Flow Tools. Нативно 1K/2K, масштабирование до 4K/8K. Gemini 18+ включая бесплатный доступ, лимиты по подписке, новый редактор развёртывается https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/ ; Flow web/mobile, редактор и Tools только web https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/ ; Google Pics для указанных платных тарифов; интеграции Adobe/Figma Weave/Comfy/Unreal развёртываются. Google Cloud API 1K ~$0.034, цена как Nano Banana 2.1 https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3 . Архив: дубликат релиза не найден, смысловая ссылка на Seedream 5.5 https://dzen.ru/a/avaV5KbzK037e2wC . Самостоятельная статья по прямой команде главреда. На утверждении. Утверждено 09.12: заголовок главреда, удалено стоп-слово, статья и соцпосты сохранены, приоритетная очередь, кандидаты Nano Banana / Google Flow / Google Pics."
     },
     {
       "id": "n-0f2d1c782b0ce8d4",
