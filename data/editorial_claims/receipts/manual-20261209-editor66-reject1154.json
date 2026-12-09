@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261209-editor66-reject1154.json",
+  "request_sha256": "83282f006f3fdead0ee2f08ed1146f1b32142f977f54b5ac39ea7bff9c6c2082",
+  "worker": "hpii-manual-editor",
+  "status": "closed_rejected",
+  "pool_id": "n-bca5bf63b0e2abb5",
+  "pool_sequence": 1154,
+  "pool_status": "rejected",
+  "claimed_at": "2026-12-09T09:19:01.422561+00:00",
+  "note": "По решению главреда закрыто как полный дубль: событие 08.12 о запрете криптоанализа Claude уже подробно раскрыто в утверждённой статье №1019 + №1057, openai-anthropic-cryptography-binance-20261208."
+}
