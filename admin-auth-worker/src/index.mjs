@@ -1009,6 +1009,13 @@ async function ownerUrgentPublication(env,body,headers){
       const row=decodeGitHubContent(news.data).find(x=>x.id===id&&x.url==="articles/"+id+"/");
       if(!row||row.dzen_id||row.dzen_url)return fail(409,"not_site_first_article",headers);
       if(row.site_first_dzen_id||row.site_first_dzen_url)return fail(409,"article_already_linked",headers);
+      const catalog=await githubJson("/contents/data/editorial_full_catalog_snapshot.json?ref=main",env);
+      if(catalog.status!==200)return fail(502,"publication_lookup_failed",headers);
+      const entries=decodeGitHubContent(catalog.data).entries;
+      if(!Array.isArray(entries))return fail(502,"publication_lookup_failed",headers);
+      const norm=s=>String(s||"").normalize("NFKC").toLocaleLowerCase("ru-RU").replace(/\s+/g," ").trim();
+      const siteTime=Date.parse(row.published_at_utc);
+      if(row.title&&Number.isFinite(siteTime)&&entries.some(e=>e.url_evidence==="recorded_in_editorial_archive"&&e.title_evidence==="recorded"&&/^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/.test(e.dzen_url||"")&&norm(e.title)===norm(row.title)&&Date.parse(e.published_at_utc)+600000>=siteTime))return fail(409,"article_already_linked",headers);
     }
     const path=site?URGENT_SITE_PATH:URGENT_DZEN_PATH;
     const old=await githubJson(path+"?ref=main",env);

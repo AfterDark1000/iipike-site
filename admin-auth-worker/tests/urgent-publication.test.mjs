@@ -10,7 +10,7 @@ const post=(action,headers=auth(),article_id=id)=>gateway.fetch(new Request(env.
 test("owner-only exact urgent requests preserve gates and unrelated IDs",async t=>{
  const box=obj=>Response.json({type:"file",sha,content:Buffer.from(JSON.stringify(obj)).toString("base64")});
  const missing=()=>Response.json({}, {status:404});
- let approved=true,cover=true,published=false,linked=false,conflict=false;
+ let approved=true,cover=true,published=false,linked=false,observed=false,conflict=false;
  let site={story_id:"older",urgent:true,requested_at:"2020-01-01T00:00:00Z"},dzen={schema_version:1,article_ids:["older"]},writes=[];
  t.mock.method(globalThis,"fetch",async(input,opts={})=>{
    const p=new URL(input),path=p.pathname.replace("/repos/AfterDark1000/iipike-site","");
@@ -26,7 +26,8 @@ test("owner-only exact urgent requests preserve gates and unrelated IDs",async t
    if(path==="/contents/articles/"+id+"/index.html")return published?box({}):missing();
    if(path==="/contents/editorial_inbox/stories/"+id+".json")return box({id,status:approved?"editor_approved":"draft",approved_by:"human_editor"});
    if(path.startsWith("/contents/editorial_inbox/covers/"))return cover&&path.endsWith(".webp")?box({}):missing();
-   if(path==="/contents/news.json")return box([{id,url:"articles/"+id+"/",...(linked?{site_first_dzen_url:"https://dzen.ru/a/test"}:{})}]);
+   if(path==="/contents/data/editorial_full_catalog_snapshot.json")return box({entries:observed?[{title:"Test story",url_evidence:"recorded_in_editorial_archive",title_evidence:"recorded",dzen_url:"https://dzen.ru/a/abcdefghijklmnop",published_at_utc:"2026-12-09T06:17:22Z"}]:[]});
+   if(path==="/contents/news.json")return box([{id,title:"Test story",published_at_utc:"2026-12-09T05:49:52Z",url:"articles/"+id+"/",...(linked?{site_first_dzen_url:"https://dzen.ru/a/test"}:{})}]);
    if(path==="/contents/.github/site-first-urgent-request.json")return box(site);
    if(path==="/contents/data/dzen_rss_urgent_requests.json")return box(dzen);
    throw Error("unexpected "+path);
@@ -43,6 +44,7 @@ test("owner-only exact urgent requests preserve gates and unrelated IDs",async t
  assert.equal((await post("site_now")).status,202);assert.equal(site.story_id,id);assert.equal(site.urgent,true);
  assert.equal((await post("site_now")).status,200);
  published=true;assert.equal((await post("site_now")).status,409);
+ observed=true;assert.equal((await post("dzen_now")).status,409);observed=false;
  linked=true;assert.equal((await post("dzen_now")).status,409);
  assert.equal(writes.length,2);
 });
