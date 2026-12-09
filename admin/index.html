@@ -183,7 +183,7 @@ function unentity(s){var t=document.createElement("textarea");t.innerHTML=s||"";
 function clean(s){return unentity(String(s||"").replace(/\*\*/g,"").replace(/<[^>]*>/g,"")).trim()}
 function section(md,from){var a=md.indexOf(from);if(a<0)return "";var b=md.indexOf("\n## ",a+from.length);return md.slice(a,b<0?undefined:b)}
 function tableRows(text,cols){return text.split(/\r?\n/).filter(function(line){return line.startsWith("|")&&!/^\|[-: |]+\|$/.test(line)}).map(function(line){return line.slice(1,-1).split("|").map(function(x){return x.trim()})}).filter(function(c){return c.length===cols&&!/^(№|Материал)/.test(c[0])&&c[0]!=="—"&&c[1]!=="Готовых к выбору материалов нет"&&c[0]!=="|"});}
-function siteRows(md,mode){var seg=mode==="queue"?section(md,"## Следующие выпуски"):mode==="attention"?section(md,"## Требуют внимания"):section(md,"## Уже опубликованы");
+function siteRows(md,mode){var seg=mode==="queue"?section(md,"## Следующие выпуски"):mode==="attention"?section(md,"## Требуют внимания"):(section(md,"## Опубликованы через site-first")||section(md,"## Уже опубликованы"));
 var n=mode==="done"?3:5;
 if(mode==="attention"&&!seg.includes("| Поступление текста (Усть-Катав) |"))n=4;
 return tableRows(seg,n).map(function(c){var i=mode==="queue"?1:0;var l=linkFrom(c[i]);if(!l)return null;return {title:l.title,url:l.url,status:mode==="queue"?clean(c[2]):mode==="attention"?clean(c[1]):"Опубликована",time:mode==="queue"?clean(c[3]):mode==="done"?clean(c[1]):"",reason:mode==="attention"?clean(c[2]):"",arrival:mode==="attention"&&n===5?clean(c[3]):null,cover:linkFrom(c[n-1])?.url||null}}).filter(Boolean)}

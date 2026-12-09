@@ -11,6 +11,22 @@ class AdminOverviewTests(unittest.TestCase):
     def setUpClass(cls):
         cls.html = ADMIN.read_text(encoding="utf-8")
 
+    def test_published_queue_uses_current_journal_heading(self):
+        import subprocess
+        import re
+        script = re.search(r'function section\(md,from\).*?\n', self.html).group(0)
+        script += re.search(r'function siteRows\(md,mode\).*?\n', self.html).group(0)
+        # The first line of siteRows selects the journal section.
+        script += 'return seg;}\n'
+        script += """
+const assert = require('node:assert/strict');
+for (const heading of ['## Опубликованы через site-first — новые сверху', '## Уже опубликованы']) {
+  const md = '## Следующие выпуски\\nold\\n' + heading + '\\narticle\\n## Что означают статусы\\nend';
+  assert.equal(siteRows(md, 'done'), heading + '\\narticle');
+}
+"""
+        subprocess.run(['node', '-'], input=script, text=True, check=True)
+
     def test_dashboard_has_real_git_sources(self):
         self.assertIn("raw.githubusercontent.com/AfterDark1000/iipike-site/editorial-intake/editorial_inbox/", self.html)
         self.assertIn('QUEUE_STATUS.md', self.html)
