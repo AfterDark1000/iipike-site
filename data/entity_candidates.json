@@ -1114,6 +1114,32 @@
           "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
         }
       ]
+    },
+    {
+      "key": "iris-cyber-probe",
+      "name": "Iris Cyber Probe",
+      "company": "reflection-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "reflection-iris-cyber-probe-20261130",
+          "source_url": "https://reflection.ai/project-iris/blog/iris-cyber-probe"
+        }
+      ]
+    },
+    {
+      "key": "beam",
+      "name": "Beam",
+      "company": "reflection-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "reflection-iris-cyber-probe-20261130",
+          "source_url": "https://reflection.ai/project-iris/blog/iris-cyber-probe"
+        }
+      ]
     }
   ]
 }
