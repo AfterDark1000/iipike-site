@@ -457,6 +457,18 @@
           "source_url": "https://github.com/htsecurity/movil-abuelos"
         }
       ]
+    },
+    {
+      "key": "float",
+      "name": "Float",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "float-claude-code-insider-theft-20261203",
+          "source_url": "https://float.energy/news/a-statement-from-float"
+        }
+      ]
     }
   ],
   "products": [
