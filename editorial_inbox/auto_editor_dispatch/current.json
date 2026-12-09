@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-09T11:49:24.905062+00:00",
-  "valid_until": "2026-12-09T13:19:24.905062+00:00",
+  "prepared_at": "2026-12-09T16:29:55.759356+00:00",
+  "valid_until": "2026-12-09T17:59:55.759356+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -140,11 +140,11 @@
     "kind": "resume"
   },
   "main_guard": {
-    "data/site_news_pool.json": "07426f673826dbf54a63c93b1fb6b3a206956bc0",
+    "data/site_news_pool.json": "3e6f5a63c1f50c41d082c181d4c4be061dfe1da0",
     "data/editorial_routing.json": "c42137d1bafaf08f39f783c3b22260cc50859d1c",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
-    "news.json": "1da7cf2dda1c08b1f511e966655418b5844387bf"
+    "news.json": "f1a1d8967610a252fc71a931e6f8d3c8c883c1bb"
   },
   "intake_guard": {
     "editorial_inbox/auto_drafts": "79dda9ee5fa61f037759ce32f8da17c39534d59a",
@@ -153,9 +153,9 @@
     "editorial_inbox/auto_copyedit_responses": "9b75f7b90fa2f3d35c6135276b2febee3d3332af"
   },
   "rules": {
-    "docs/AUTO_EDITOR_INSTRUCTIONS.md": "553af9de7468091a0a988f387db592727351b359",
+    "docs/AUTO_EDITOR_INSTRUCTIONS.md": "8e2a41181e8580f2c7d4a94213281cbce22474ac",
     "docs/AUTO_EDITOR_STAGE2.md": "974245625b6671c909dac07d3d259de7161628ab",
     "docs/AUTO_COPYEDITOR_FEEDBACK.md": "8f4f0c49a0997f0309cd29becf22bda6fc0889b0",
-    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "4ce8ce866b1fbd257b5fcbf0f5928c1c3172e8b6"
+    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "e30f901f0ef40fe257e69c87e20fcdf10b9a76bd"
   }
 }
