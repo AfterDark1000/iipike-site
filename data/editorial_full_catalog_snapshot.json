@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "ef0f9ae6857956ee126ea9137f932bae217d8bf0",
-  "source_blob_sha": "78f487ba58ba96083ffb6e596e90d9a3dcb94ebd",
+  "source_commit": "9f98a0dcf48b601dcdc52fdf2de88f93c2ded18c",
+  "source_blob_sha": "84d0f4cb05cfadf2c9f420f1a8a5fa517fe8889b",
   "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b18f241c77e7d324b01f81a",
+      "title": "«Мы на пороге сингулярности»: Сэм Альтман предупредил, что человечество приближается к переломному моменту",
+      "dzen_url": "https://dzen.ru/a/axjyQcd-fTJLAfga",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
+      "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
     {
       "dzen_id": "6b1853bcc77e7d324bfe644e",
       "title": "Uber выпустил на дороги такси без водителей, но есть нюанс",
