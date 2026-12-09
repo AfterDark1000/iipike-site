@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261208_09",
+    "title": "Нейросети дня, 8–9 декабря 2026 г.",
+    "state": "collecting",
+    "primary_sequence": 1151,
+    "members": [
+      {
+        "sequence": 1151,
+        "pool_id": "n-b5c656f20056f3c1"
+      }
+    ],
+    "note": "Theta от Weight Space Labs https://weightspacelabs.ai/theta — проверить версии, доступность весов, условия экспериментов и число обучающих моделей. Nano Banana 3 №1149 — отдельно по решению главреда. Не открывать до утверждения следующего выпуска."
+  }
+}
