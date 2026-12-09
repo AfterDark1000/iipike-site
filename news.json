@@ -12852,5 +12852,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Gemini помогла найти доказательство математической гипотезы, над которой бились 42 года",
+    "summary": "Google DeepMind представила доказательство одного из предсказаний Коэна и Ленстры 1984 года, полученное при участии математических ИИ-агентов и Карло Пагано.",
+    "published": "2026-12-09",
+    "source_url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md",
+    "cover": "assets/editorial/gemini-cohen-lenstra-proof-20261203.webp",
+    "rubric": "news",
+    "vk_title": "🧮 Gemini помогла доказать математическую гипотезу 42-летней давности",
+    "vk_summary": "ИИ-агенты Google DeepMind нашли ключевую идею доказательства одного из предсказаний Коэна и Ленстры 1984 года. Исследованием руководил математик Карло Пагано. Авторы уже провели машинную проверку основных теорем и готовят её код к публикации.",
+    "published_at_utc": "2026-12-09T15:15:38Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-03",
+    "id": "gemini-cohen-lenstra-proof-20261203",
+    "url": "articles/gemini-cohen-lenstra-proof-20261203/",
+    "topics": [
+      "science",
+      "agents"
+    ],
+    "companies": [
+      "google"
+    ],
+    "products": [
+      "gemini"
+    ]
   }
 ]
