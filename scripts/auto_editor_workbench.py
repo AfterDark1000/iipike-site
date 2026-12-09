@@ -289,8 +289,10 @@ def validate_draft(doc, receipt):
     if utc_time(doc["updated_at"]) < utc_time(doc["created_at"]):
         raise ValueError("Draft updated before created")
     body = doc["content"]
-    if not isinstance(body, dict) or set(body) != set(draft_template(receipt)["content"]):
+    if not isinstance(body, dict) or set(body) - {"dzen_cta"} != set(draft_template(receipt)["content"]):
         raise ValueError("Draft content fields missing/extra")
+    from scripts.site_rich_text import dzen_cta
+    dzen_cta(body)
     for key in ("topics", "companies", "products", "related_dzen_ids"):
         if (not isinstance(body[key], list) or
                 not all(isinstance(s, str) for s in body[key])):

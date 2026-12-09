@@ -84,6 +84,22 @@ class SiteFirstInboxTests(unittest.TestCase):
         self.assertEqual(staged["paragraphs"], self.story["paragraphs"])
         self.assertIs(approved_article(self.root, ID)["dzen_external_links"], False)
 
+    def test_optional_dzen_cta_preserved_outside_article_blocks(self):
+        for bad in ("", None, 1, "a\nb", "*Подписывайтесь*", "https://example.org", "x" * 301):
+            self.story["dzen_cta"] = bad
+            self.save_story()
+            with self.assertRaisesRegex(ValueError, "dzen_cta"):
+                validate_story(self.root, ID, today=UTC.date())
+        self.story["dzen_cta"] = "Подписывайтесь на «Хроники Пикирующего ИИ»."
+        self.save_story()
+        self.save_cover()
+        staged = stage(self.root, ID, apply=True, now=UTC)
+        self.assertEqual(staged["dzen_cta"], self.story["dzen_cta"])
+        self.assertEqual(staged["paragraphs"], self.story["paragraphs"])
+        from scripts.site_rich_text import render_blocks
+        self.assertNotIn(staged["dzen_cta"], render_blocks(staged["paragraphs"]))
+        self.assertEqual(approved_article(self.root, ID)["dzen_cta"], staged["dzen_cta"])
+
     def test_optional_vk_copy_reaches_approved_source_without_changing_article(self):
         self.story["vk_title"] = "🧬 Google ищет ПРИЧИНЫ БОЛЕЗНЕЙ"
         self.story["vk_summary"] = "ИИ исследует влияние вариантов ДНК на гены."

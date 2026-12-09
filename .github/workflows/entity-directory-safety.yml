@@ -136,6 +136,24 @@ jobs:
           }
           if {'scripts/dzen_crosslink_rewrite.cjs', 'tests/test_dzen_crosslink_rewrite.cjs'} <= set(changed) <= dzen_link_policy_scope:
               exact.update(dzen_link_policy_scope)
+          # Dzen-only CTA: exact code/docs/tests scope, no content or publication
+          # changes. All offline tests and canonical RSS parity still apply.
+          dzen_cta_scope = {
+              '.github/workflows/entity-directory-safety.yml',
+              '.github/workflows/dzen-reading-queue.yml',
+              'scripts/site_rich_text.py', 'scripts/site_first_inbox.py',
+              'scripts/publish_approved_article.py', 'scripts/build_dzen_rss.py',
+              'scripts/dzen_crosslink_rewrite.cjs', 'scripts/auto_editor_workbench.py',
+              'tests/test_site_first_inbox.py', 'tests/test_dzen_rss.py',
+              'tests/test_dzen_crosslink_rewrite.cjs',
+              'editorial_inbox/README.md', 'docs/AUTO_EDITOR_INSTRUCTIONS.md',
+              'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md',
+              'tests/test_auto_editor_workbench.py',
+          }
+          if {'scripts/site_first_inbox.py', 'scripts/build_dzen_rss.py',
+              'scripts/dzen_crosslink_rewrite.cjs', 'scripts/auto_editor_workbench.py',
+              'tests/test_dzen_rss.py', 'tests/test_dzen_crosslink_rewrite.cjs'} <= set(changed) <= dzen_cta_scope:
+              exact.update(dzen_cta_scope)
           # Homepage thumbnails integration: strictly the reviewed code/config
           # scope, not article content, covers or publication metadata.
           home_image_scope = {

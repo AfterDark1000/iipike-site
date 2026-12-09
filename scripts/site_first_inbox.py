@@ -24,7 +24,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts.publish_approved_article import approved_article, publish, validated_vk_fields
 from scripts.site_rubrics import RUBRICS
-from scripts.site_rich_text import validate_blocks, markdown_to_blocks, IMAGE_SOURCE, IMAGE_LINE, image_asset, dzen_external_links
+from scripts.site_rich_text import validate_blocks, markdown_to_blocks, IMAGE_SOURCE, IMAGE_LINE, image_asset, dzen_external_links, dzen_cta
 from scripts.site_related import explicit_site_crosslinks
 from scripts.site_topics import validate_topics, infer_topics
 from scripts.site_entities import load_registry, validate_editor_entities
@@ -34,7 +34,7 @@ STORY_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 COVER_EXTENSIONS = {"webp": "WEBP", "png": "PNG", "jpg": "JPEG", "jpeg": "JPEG"}
 ALLOWED_FIELDS = {
     "schema_version", "id", "status", "approved_by", "approved_at", "title",
-    "dzen_title", "summary", "vk_title", "vk_summary", "dzen_external_links", "rubric", "section", "source_url", "source_title",
+    "dzen_title", "dzen_cta", "summary", "vk_title", "vk_summary", "dzen_external_links", "rubric", "section", "source_url", "source_title",
     "event_date", "related_dzen_ids", "site_crosslinks", "paragraphs", "article_markdown", "topics", "companies", "products", "site_publish_at", "site_queue", "threads_queue_id", "x_queue_id",
 }
 MAX_IMAGE_BYTES = 16 * 1024 * 1024
@@ -97,6 +97,7 @@ def validate_story(root, story_id, *, today=None, allow_published=False):
         raise ValueError("Dzen and site title must match for existing crosspost queue")
     validated_vk_fields(data)
     dzen_external_links(data)
+    dzen_cta(data)
     if required_text(data, "rubric", 80) not in RUBRICS:
         raise ValueError("Unknown HPII rubric")
     for name, limit in (("summary", 1500), ("section", 120), ("source_title", 500)):
@@ -164,6 +165,8 @@ def validate_story(root, story_id, *, today=None, allow_published=False):
                 load_registry(ROOT), data.get("companies"), data.get("products"))
             if (approved.get("companies", []), approved.get("products", [])) != selected:
                 raise ValueError("Published entity choices differ from editor-approved record")
+        if dzen_cta(approved) != dzen_cta(data):
+            raise ValueError("Published Dzen CTA differs from approved inbox source")
         if dzen_external_links(approved) != dzen_external_links(data):
             raise ValueError("Published Dzen link policy differs from approved inbox source")
         if validated_vk_fields(approved) != validated_vk_fields(data):
@@ -302,6 +305,8 @@ def stage(root, story_id, *, apply=False, now=None):
     approved.update(validated_vk_fields(data))
     if "dzen_external_links" in data:
         approved["dzen_external_links"] = dzen_external_links(data)
+    if "dzen_cta" in data:
+        approved["dzen_cta"] = dzen_cta(data)
     if "article_markdown" in data:
         # Keep the unmodified source next to generated blocks for provenance
         # and parity validation by the actual publisher.

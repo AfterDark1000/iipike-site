@@ -138,6 +138,18 @@ _DZEN_LINK_OR_URL = re.compile(
 )
 
 
+def dzen_cta(data):
+    """Optional plain-text Dzen-only subscription paragraph, never site body."""
+    if "dzen_cta" not in data:
+        return None
+    value = data["dzen_cta"]
+    if (not isinstance(value, str) or not value.strip() or value != value.strip()
+            or len(value) > 300 or re.search(r"[\x00-\x1f\x7f*_< >\[\]`\\|]", value.replace(" ", ""))
+            or re.search(r"https?://|www\.", value, re.I)):
+        raise ValueError("dzen_cta must be a single plain-text paragraph (1–300 characters)")
+    return value
+
+
 def dzen_external_links(data):
     value = data.get("dzen_external_links", True)
     if type(value) is not bool:
