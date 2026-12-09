@@ -430,11 +430,15 @@
           "pool_id": "n-32f27fad36cd0173"
         },
         {
+          "sequence": 845,
+          "pool_id": "n-20802d8324157c08"
+        },
+        {
           "sequence": 1082,
           "pool_id": "n-e99d8ff1b66f5f31"
         }
       ],
-      "note": "Утверждённый догоняющий обзор: AURA-5B, GPT-Live-1.1 API, Niji 8, SenseNova-RoboRSI, Kandinsky ImageSR, LingBot, Clipstral, Olmicro, DR Tulu 2, Xiaomi-Robotics-U1, T-Decision-1, Magenta RealTime 3. Проверить даты, веса, лицензии, доступность и дубли. Magenta: различать демонстрацию и релиз весов. GLM-5.4 №802/523 и Gemini 4 Live №853/831 — отдельные связанные группы; включать лишь при штатном совместном резервировании и закрытии, не дублировать."
+      "note": "Утверждённый догоняющий обзор: AURA-5B, GPT-Live-1.1 API, Niji 8, SenseNova-RoboRSI, Kandinsky ImageSR, LingBot, Clipstral, Olmicro, DR Tulu 2, Xiaomi-Robotics-U1, T-Decision-1, Magenta RealTime 3. Проверить даты, веса, лицензии, доступность и дубли. Magenta: различать демонстрацию и релиз весов. GLM-5.4 №802/523 и Gemini 4 Live №853/831 — отдельные связанные группы; включать лишь при штатном совместном резервировании и закрытии, не дублировать.\n09.12.2026: по решению главреда добавлена №845 Millie 2, отдельную статью не писать. Использовать сохранённый фактчекинг, перепроверить актуальную редакцию исследования, условия потоковой загрузки и измерения скорости."
     },
     {
       "group": "ai_models_day_20261207_08",
