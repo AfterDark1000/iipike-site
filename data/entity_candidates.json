@@ -493,6 +493,18 @@
           "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
         }
       ]
+    },
+    {
+      "key": "ly-corporation",
+      "name": "LY Corporation",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+        }
+      ]
     }
   ],
   "products": [
@@ -948,6 +960,32 @@
         {
           "article_id": "google-nano-banana-3-layers-20261208",
           "source_url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
+        }
+      ]
+    },
+    {
+      "key": "line",
+      "name": "LINE",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "company": "ly-corporation",
+      "evidence": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+        }
+      ]
+    },
+    {
+      "key": "agent-i",
+      "name": "Agent i",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "company": "ly-corporation",
+      "evidence": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
         }
       ]
     }
