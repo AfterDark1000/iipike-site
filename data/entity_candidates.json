@@ -899,6 +899,45 @@
           "source_url": "https://www.anything.com/docs/closure"
         }
       ]
+    },
+    {
+      "key": "nano-banana",
+      "name": "Nano Banana",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ]
+    },
+    {
+      "key": "google-flow",
+      "name": "Google Flow",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+        }
+      ]
+    },
+    {
+      "key": "google-pics",
+      "name": "Google Pics",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-09",
+      "evidence": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "source_url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
+        }
+      ]
     }
   ]
 }
