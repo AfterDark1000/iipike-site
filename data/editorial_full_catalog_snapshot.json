@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "2816bf8b3ac1b64250a95e733d97cb49360187ec",
-  "source_blob_sha": "830999a4100d163fea6001b554b1040f013de3db",
-  "snapshot_date": "2026-12-08",
+  "source_commit": "19c7154186516e11d349ba0b72d6eb6f62b104aa",
+  "source_blob_sha": "e3d90892f30ff7b22c76db768189619b03f9a732",
+  "snapshot_date": "2026-12-09",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться...",
       "published_at_utc": "2026-12-08T08:32:30+00:00"
+    },
+    {
+      "dzen_id": "6b178480da40f44389d9aed9",
+      "title": "Character.AI нашла покупателя, но остался один деликатный вопрос",
+      "dzen_url": "https://dzen.ru/a/axeEgNpA9EOJ2a7Z",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За обанкротившийся сервис общения с виртуальными персонажами предложили более 32 миллионов долларов. 2 декабря Character.AI объявила результаты аукциона по продаже своих активов. Победителем стала компания Smirks and Pangs Acquisition, за которой стоит нью-йоркская инвестиционная фирма Octave Advisors. За бренд, сайт, мобильные приложения, нейросети и другие активы покупатель предложил 24,7 миллиона долларов деньгами",
+      "published_at_utc": "2026-12-09T03:02:19+00:00"
     },
     {
       "dzen_id": "6b1772c32680b012bd81c508",
