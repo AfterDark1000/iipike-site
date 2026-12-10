@@ -3108,6 +3108,71 @@
       "source": "Berkeley AI Research",
       "source_url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
       "fact_check": "Блог авторов 5 декабря; число 45/48 подтверждено официальным leaderboard https://fantastic-ml.com/results/; препринт от 2 декабря."
+    },
+    {
+      "status": "pending_review",
+      "pool_sequence": 1081,
+      "pool_id": "n-9654f9cc185d26dd",
+      "slug": "google-interactive-earth-dream-20261207",
+      "headline": "Google превратила 12 природных чудес мира в интерактивные виртуальные пространства",
+      "body": "На конференции NeurIPS в *Сиднее* компания **Google** представила демонстрацию Interactive Earth Dream. Нейросеть **Genie** в реальном времени воссоздаёт природные ландшафты, по которым можно перемещаться, наблюдать за природными явлениями и слушать звуки окружающего мира. [О возможностях Genie 4](https://iipike.ru/articles/google-genie4-project-genie-access-20261118/) мы рассказывали в ноябре.",
+      "topic": "Технологии",
+      "event_date": "2026-12-07",
+      "source": "Google Research",
+      "source_url": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney/",
+      "fact_check": "Официальная программа стенда подтверждает демонстрацию 7 декабря и 12 природных чудес; постфактум отчёт не найден, ограничение сообщено главреду."
+    },
+    {
+      "status": "pending_review",
+      "pool_sequence": 1088,
+      "pool_id": "n-4f27d5513b542c33",
+      "slug": "yandex-ai-shopping-survey-20261207",
+      "headline": "Россиянам удобнее просить нейросеть найти товар подешевле, чем обращаться к продавцу",
+      "body": "72% участников совместного опроса **Яндекса** и портала «Выберу.ру» предпочли бы обратиться за поиском более дешёвого товара к искусственному интеллекту. 91% опрошенных среди преимуществ общения с нейросетью отметили возможность не объяснять причины своего желания сэкономить. В исследовании участвовали 2897 человек в возрасте от 18 до 65 лет.",
+      "topic": "Общество",
+      "event_date": "2026-12-07",
+      "source": "Первый технический",
+      "source_url": "https://www1.ru/news/2026/12/07/neiroset-ne-osudit-za-ekonomiiu-72-rossiian-predpocli-by-iskat-desevye-tovary-s-ii.html",
+      "fact_check": "Датированная публикация с результатами опроса, ссылается на ТАСС; числа совпадают."
+    },
+    {
+      "status": "pending_review",
+      "pool_sequence": 1090,
+      "pool_id": "n-6bbdbf3f13e64cef",
+      "slug": "openai-dots-seoul-popup-20261207",
+      "headline": "OpenAI откроет магазин, в котором предложит сдать невыполненные новогодние обещания",
+      "body": "С 17 по 20 декабря в *Сеуле* будет работать временная выставочная площадка **OpenAI Dots Life Headquarters**. Посетителям предложат пересмотреть свои новогодние обещания и вместе с ИИ составить план на 2027 год. Агенты смогут подбирать товары и услуги восьми корейских компаний-партнёров. [О возможностях помощников Dots](https://iipike.ru/articles/openai-dots-plus-global-rollout-20261202/) мы уже рассказывали.",
+      "topic": "Общество",
+      "event_date": "2026-12-07",
+      "source": "The Korea Times",
+      "source_url": "https://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
+      "fact_check": "Korea Times и Yonhap цитируют OpenAI 7 декабря, даты и 8 партнёров подтверждены; самостоятельный анонс OpenAI не найден. Заголовок образный, речь о пересмотре целей."
+    },
+    {
+      "status": "pending_review",
+      "pool_sequence": 1096,
+      "pool_id": "n-c91f168339e5f27f",
+      "slug": "minimax-finance-last-exam-20261205",
+      "headline": "Нейросетям устроили экзамен на профессионального финансиста",
+      "body": "Китайская **MiniMax** представила Finance Last Exam — испытание из 28 профессиональных финансовых задач, разработанных при участии около 40 отраслевых специалистов. Нейросетям предстоит анализировать документы, строить финансовые модели и готовить инвестиционные материалы. Среди восьми протестированных моделей лидировала **Claude Opus 5.5**: 38,3 балла из 100 при кратких заданиях и 50,2 балла в общем зачёте.",
+      "topic": "Технологии",
+      "event_date": "2026-12-05",
+      "source": "MiniMax Research",
+      "source_url": "https://www.minimax.io/blog/finance-last-exam",
+      "fact_check": "Официальная статья MiniMax от 5 декабря, таблица результатов: Brief Gated 38.3, Detailed Gated 62.1, Overall Gated 50.2. Уточнённая версия требует повторного согласования."
+    },
+    {
+      "status": "pending_review",
+      "pool_sequence": 1101,
+      "pool_id": "n-b56b407cab87341c",
+      "slug": "russia-university-ai-modules-20261207",
+      "headline": "Изучение искусственного интеллекта включат в образовательные программы российских вузов",
+      "body": "Председатель правительства *Михаил Мишустин* сообщил, что с 2027 года российские вузы начнут внедрять образовательные модули по искусственному интеллекту. Ранее глава Минобрнауки *Валерий Фальков* говорил о двух обязательных модулях — базовом и профессиональном, учитывающем специальность студента.",
+      "topic": "Общество",
+      "event_date": "2026-12-07",
+      "source": "Sputnik",
+      "source_url": "https://ru.sputnik.kz/20261207/v-vuzakh-rossii-s-2027-goda-nachnut-izuchat-tekhnologii-ii---premer-mishustin-69154658.html",
+      "fact_check": "Sputnik доступен в поисковом индексе; сообщение подтверждено Взглядом от 7 декабря и МПГУ от 8 декабря; два модуля подтверждает Интерфакс от 14 октября. Прямой доступ к Sputnik ограничен."
     }
   ]
 }
