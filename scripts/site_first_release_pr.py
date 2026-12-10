@@ -45,6 +45,7 @@ RETRY_BLOCKING_PATHS = (
     "news.json", "data/entity_registry.json",
     "data/dzen_rss_export.json", "data/dzen_rss_exclusions.json", "scripts/build_dzen_rss.py",
     "scripts/site_first_release_pr.py", "scripts/site_publication_queue.py",
+    "scripts/run_article_release_tests.py",
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
     "scripts/site_rich_text.py", "scripts/dzen_table_images.py",
@@ -491,8 +492,7 @@ def release_one(story_id, ref):
             ("scripts/build_sitemap.py", "--check"),
         ):
             run_checked(sys.executable, *cmd)
-        run_checked(sys.executable, "-m", "unittest", "discover",
-                    "-s", "tests", "-p", "test_*.py", "-q")
+        run_checked(sys.executable, "-m", "scripts.run_article_release_tests")
         files = proposed_changes()
         git("add", "--", *files)
         git("commit", "-m", f"site-first: prepare reviewed story and artwork {story_id}")

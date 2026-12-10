@@ -9,6 +9,8 @@ on:
       - 'tests/test_brief_release_schedule.py'
       - 'scripts/sync_briefs_pool.py'
       - 'tests/test_briefs.py'
+      - 'tests/test_editorial_routing.py'
+      - 'scripts/editorial_routing.py'
       - 'briefs/**'
       - 'admin/briefs/**'
       - 'index.html'
@@ -46,6 +48,7 @@ jobs:
           python3 scripts/build_briefs.py --check
           python3 -m unittest discover -s tests -p 'test_briefs.py' -v
           python3 -m unittest discover -s tests -p 'test_brief_release_schedule.py' -v
+          python3 -m unittest discover -s tests -p 'test_editorial_routing.py' -v
       - name: Prevent changes to the full article publisher
         run: |
           if git diff --name-only | grep -Ev '^(index.html|briefs/)'; then
