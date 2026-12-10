@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cf50bc784aec6835b857332864119b75d62fb77d",
-  "source_blob_sha": "376e5037b971c367402109ba6d03a8e4f4d34349",
+  "source_commit": "b7e1ab2f64a92af514ed645f46ae8001a0122afd",
+  "source_blob_sha": "7c0adf47b2a2362b99bc76b725150048a7507522",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
       "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
+    {
+      "dzen_id": "6b18eeb634e0bf79e4bc2873",
+      "title": "Amazon разогнала свою новую нейросеть в 5 раз",
+      "dzen_url": "https://dzen.ru/a/axjutjTgv3nkvChz",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для этого компании понадобился дополнительный процессор, специально разработанный для генерации ответов. На конференции AWS re:Invent 1 декабря Amazon представила Ergo, собственную нейросеть для программирования и работы ИИ-агентов. Модель насчитывает 1,1 триллиона параметров, из которых при генерации каждого токена задействуются 55 миллиардов. Контекстное окно в миллион токенов позволяет работать с крупными программ",
+      "published_at_utc": "2026-12-10T04:02:20+00:00"
     },
     {
       "dzen_id": "6b18d247c77e7d324b014178",
