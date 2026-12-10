@@ -613,6 +613,18 @@
           "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
         }
       ]
+    },
+    {
+      "key": "mcclatchy",
+      "name": "McClatchy",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "mcclatchy-journalists-mandatory-ai-20261208",
+          "source_url": "https://nitter.gq/IdahoNewsGuild/status/2129969802244751673"
+        }
+      ]
     }
   ],
   "products": [
@@ -1252,6 +1264,19 @@
           "source_url": "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=e5bbc812-9219-49f7-8752-47bbdddaf84e&regionID=33&type=NEWS"
         }
       ]
+    },
+    {
+      "key": "content-scaling-agent",
+      "name": "Content Scaling Agent",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "mcclatchy-journalists-mandatory-ai-20261208",
+          "source_url": "https://nitter.gq/IdahoNewsGuild/status/2129969802244751673"
+        }
+      ],
+      "company": "mcclatchy"
     }
   ]
 }
