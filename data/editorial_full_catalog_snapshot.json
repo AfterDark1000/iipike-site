@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "5b1726cf671a9ec1c7214aae58c9d146ab7385b3",
-  "source_blob_sha": "37b473ffdfba9398a83d765064420981aab9401e",
+  "source_commit": "59c52c3d820c4cc5fb6ddf43c7798389633efdd8",
+  "source_blob_sha": "3a6816963defe9ae0d4e43ba29d09cc9cdf0409e",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения",
       "published_at_utc": "2026-12-10T07:02:56+00:00"
+    },
+    {
+      "dzen_id": "6b197fb8c77e7d324b05749b",
+      "title": "Австралийцы придумали шрифт, который превращает обычный текст в абракадабру для ИИ",
+      "dzen_url": "https://dzen.ru/a/axl_uMd-fTJLBXSb",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Читатель не заметит подмены, пока не попробует скопировать написанное. 2 декабря австралийский университет RMIT, рекламное агентство TBWA и Гильдия австралийских писателей представили Sans AI, шрифт для защиты авторских произведений от автоматического сбора данных. Каждой букве присваивается случайный символьный код. Специальный шрифт отображает его на экране в виде нужной буквы. Внешне текст остаётся читаемым, но пр",
+      "published_at_utc": "2026-12-10T12:30:50+00:00"
     },
     {
       "dzen_id": "6b1974552680b012bd8df5d0",
