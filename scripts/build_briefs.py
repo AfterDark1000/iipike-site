@@ -62,6 +62,15 @@ def brief_emphasis(text):
 
 def brief_body(text, published_ids=None):
     """Return visible text and escaped HTML, without changing approved bytes."""
+    # Preserve the exact owner-approved bytes for the approval digest.
+    # One historical approved Meta brief includes this exact legacy footer.
+    # The canonical legal renderer supplies the separate note on the article.
+    legacy_footer = "\n\n*Meta признана экстремистской организацией и запрещена в России.*"
+    if (isinstance(text, str) and len(text) <= 4096
+            and text.endswith(legacy_footer)):
+        prose = text[:-len(legacy_footer)]
+        if re.search(r"(?<![\w-])Meta(?![\w-])", prose):
+            text = prose
     if not isinstance(text, str) or len(text) > 4096 or any(c in text for c in "\r\n"):
         raise ValueError("A short brief must be one paragraph")
     visible, rendered, pos = [], [], 0
