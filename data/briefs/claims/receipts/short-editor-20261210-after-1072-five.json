@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261210-after-1072-five.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-9654f9cc185d26dd",
+      "pool_sequence": 1081,
+      "title": "Google показала интерактивные путешествия по природным чудесам мира",
+      "source_url": "https://research.google/conferences-and-events/google-at-neurips-2026-sydney",
+      "claimed_at": "2026-12-10T10:51:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4f27d5513b542c33",
+      "pool_sequence": 1088,
+      "title": "72% россиян предпочли бы искать дешёвые товары с помощью нейросети",
+      "source_url": "https://www1.ru/news/2026/12/07/neiroset-ne-osudit-za-ekonomiiu-72-rossiian-predpocli-by-iskat-desevye-tovary-s-ii.html",
+      "claimed_at": "2026-12-10T10:51:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-6bbdbf3f13e64cef",
+      "pool_sequence": 1090,
+      "title": "OpenAI собирается открыть магазин для знакомства людей с персональными ИИ-агентами",
+      "source_url": "https://minutesofai.com/entity/openai",
+      "claimed_at": "2026-12-10T10:51:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-c91f168339e5f27f",
+      "pool_sequence": 1096,
+      "title": "ИИ предложили сдать экзамен на профессионального финансиста",
+      "source_url": "https://agihunt.info/en/daily/2026-12-07?f=dr",
+      "claimed_at": "2026-12-10T10:51:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-b56b407cab87341c",
+      "pool_sequence": 1101,
+      "title": "В российских вузах собираются расширить обучение искусственному интеллекту",
+      "source_url": "https://xn--80aapampemcchfmo7a3c9ehj.xn--p1ai/news/so-sleduyushchego-goda-studenty-vuzov-nachnut-izuchat-iskusstvennyy-intellekt",
+      "claimed_at": "2026-12-10T10:51:57+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
