@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a416b49781313b3b9df3431c193ecaf705fc0462",
-  "source_blob_sha": "51d0cff66295679906bac68c7b8fa295861e0ecb",
-  "snapshot_date": "2026-12-09",
+  "source_commit": "cf50bc784aec6835b857332864119b75d62fb77d",
+  "source_blob_sha": "376e5037b971c367402109ba6d03a8e4f4d34349",
+  "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность",
       "published_at_utc": "2026-12-09T06:17:22+00:00"
+    },
+    {
+      "dzen_id": "6b18d247c77e7d324b014178",
+      "title": "OpenAI передумала лишать компанию Маска своих нейросетей",
+      "dzen_url": "https://dzen.ru/a/axjSR8d-fTJLAUF4",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Программистам, работающим в бывшем редакторе Cursor, достанется даже флагманская модель Astra, которую OpenAI первоначально отказалась им предоставлять. В августе SpaceX завершила приобретение Cursor, одного из популярных инструментов программирования с искусственным интеллектом. Уже 28 августа OpenAI объявила о намерении прекратить сотрудничество с редактором. Компания объяснила своё решение прежними нарушениями дог",
+      "published_at_utc": "2026-12-10T02:03:06+00:00"
     },
     {
       "dzen_id": "6b18c07f2680b012bd899f06",
