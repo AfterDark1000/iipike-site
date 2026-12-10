@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a215524eebaf37a01e96cbc36e966c355918b2d4",
-  "source_blob_sha": "b10e58659de0be0d5bd9574a6d9e992ca8979711",
+  "source_commit": "4caf4dc8eeebb12c53f72e145bf864eaa7493e79",
+  "source_blob_sha": "44b1bb56d1609ef8ad4ba16382b2c751978fd6fc",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1a127ada40f44389e19c47",
+      "title": "Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни",
+      "dzen_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американские врачи решили проверить, сколько подозрительных образований в лёгких остаётся незамеченными при обычном рентгенологическом обследовании. 1 декабря на ежегодной конференции Радиологического общества Северной Америки (RSNA) исследователи медицинского центра University Hospitals в штате Огайо представили промежуточные результаты эксперимента с участием почти 50 тысяч пациентов. Пациентов случайным образом ра",
+      "published_at_utc": "2026-12-10T16:51:15+00:00"
+    },
     {
       "dzen_id": "6b19d6b2c77e7d324b077de7",
       "title": "The New York Times требует уничтожить нейросети Илона Маска",
