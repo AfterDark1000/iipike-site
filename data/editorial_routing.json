@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-10",
-  "source": "data/editorial_triage/requests/20261210-ai_toolkit_20261210-approved.json",
+  "source": "data/editorial_triage/requests/20261210-ai_models_day_20261208_09-metadata-retry.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Chief-approved collection transition; no publication.",
   "items": [
@@ -6656,8 +6656,10 @@
     {
       "sequence": 1171,
       "pool_id": "n-8be501fd8bca355b",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1172,
@@ -6670,8 +6672,10 @@
     {
       "sequence": 1173,
       "pool_id": "n-fa8309bb4723067f",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1174,
@@ -6688,8 +6692,10 @@
     {
       "sequence": 1176,
       "pool_id": "n-8707510fa1ed0dd4",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_biology_genetic_research_20261203",
+      "group_primary": 752
     },
     {
       "sequence": 1177,
@@ -6842,8 +6848,10 @@
     {
       "sequence": 1200,
       "pool_id": "n-3ec92f2a8e984b4f",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1201,
@@ -6924,8 +6932,10 @@
     {
       "sequence": 1213,
       "pool_id": "n-0e71152388553759",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1214,
@@ -6972,8 +6982,10 @@
     {
       "sequence": 1221,
       "pool_id": "n-95a90cf8482b0a94",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1222,
@@ -6984,20 +6996,26 @@
     {
       "sequence": 1223,
       "pool_id": "n-3d9c2ac0bceb0a41",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1224,
       "pool_id": "n-b8d35b07ab02eedf",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1225,
       "pool_id": "n-58a807e6b2944af1",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261208_09",
+      "group_primary": 1151
     },
     {
       "sequence": 1226,

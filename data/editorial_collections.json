@@ -20,7 +20,7 @@
     },
     {
       "group": "ai_biology_genetic_research_20261203",
-      "title": "От генетического кода до раковых клеток. Четыре научные разработки с ИИ",
+      "title": "От генетического кода до раковых клеток. Пять научных разработок с ИИ",
       "state": "ready_for_editor",
       "primary_sequence": 752,
       "members": [
@@ -39,9 +39,13 @@
         {
           "sequence": 867,
           "pool_id": "n-8e258907410711b0"
+        },
+        {
+          "sequence": 1176,
+          "pool_id": "n-8707510fa1ed0dd4"
         }
       ],
-      "note": "№752/835 CodonFM 5B: https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA: https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace: https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread ; работа 02.11. №867 HRD-Fuse: https://www.nature.com/articles/s41588-026-02861-y ; https://news.nus.edu.sg/harnessing-ai-to-decode-tumour-dna-and-predict-treatment-response/ ; прогноз HRD и ответа на платиновую терапию, без установленной проспективной клинической проверки. Не выдавать лабораторные результаты за лечение. Оригинальные графики и микрофото из источников; проверить права. №813 отдельно. Открыто по утверждению главреда."
+      "note": "№752/835 CodonFM 5B https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread (работа 02.11); №867 HRD-Fuse https://www.nature.com/articles/s41588-026-02861-y ; прогноз ответа на платину, без установленной проспективной проверки. №1176 CupOFMoCA https://phys.org/news/2026-12-ai-tool-conjugate-drugs-future.html — найти оригинал Penn/NeurIPS, уточнить дату и результаты. Не выдавать лабораторные результаты за лечение. Проверить права на графики и микрофото. №813 отдельно. Открыто по утверждению главреда."
     },
     {
       "group": "ai_brain_signal_decoding_20261204",
@@ -532,9 +536,41 @@
         {
           "sequence": 1151,
           "pool_id": "n-b5c656f20056f3c1"
+        },
+        {
+          "sequence": 1171,
+          "pool_id": "n-8be501fd8bca355b"
+        },
+        {
+          "sequence": 1173,
+          "pool_id": "n-fa8309bb4723067f"
+        },
+        {
+          "sequence": 1200,
+          "pool_id": "n-3ec92f2a8e984b4f"
+        },
+        {
+          "sequence": 1213,
+          "pool_id": "n-0e71152388553759"
+        },
+        {
+          "sequence": 1221,
+          "pool_id": "n-95a90cf8482b0a94"
+        },
+        {
+          "sequence": 1223,
+          "pool_id": "n-3d9c2ac0bceb0a41"
+        },
+        {
+          "sequence": 1224,
+          "pool_id": "n-b8d35b07ab02eedf"
+        },
+        {
+          "sequence": 1225,
+          "pool_id": "n-58a807e6b2944af1"
         }
       ],
-      "note": "Theta от Weight Space Labs https://weightspacelabs.ai/theta — проверить версии, доступность весов, условия экспериментов и число обучающих моделей. Nano Banana 3 №1149 — отдельно по решению главреда. Не открывать до утверждения следующего выпуска."
+      "note": "8–9.12. №1151 Theta https://weightspacelabs.ai/theta — версии, веса, число моделей и условия опытов. №1171 Vega https://www.nianticspatial.com/blog/vega — лист ожидания; №1173 Muse Ember 1.1 https://research.meta.ai/blog/muse-ember-1-1 — цены и бесплатный доступ. №1200 DreamLite2, №1213 Ideogram, №1221 FLUX 3.1 Video, №1223 Nanbeige4.3-3B: найти оригинальные датированные релизы. №1224 https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B ; №1225 https://huggingface.co/internlm/Sage-Evolve-35B . Сверить лицензии, параметры, доступность; отличать демо от выпуска. №1222 исключён до проверки даты. Nano Banana 3 №1149 отдельно по решению главреда. Не открывать до подтверждения состава."
     },
     {
       "group": "ai_models_general_20261201_04",
