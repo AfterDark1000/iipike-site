@@ -661,6 +661,66 @@
           "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
         }
       ]
+    },
+    {
+      "key": "weight-space-labs",
+      "name": "Weight Space Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://weightspacelabs.ai/theta/"
+        }
+      ]
+    },
+    {
+      "key": "niantic-spatial",
+      "name": "Niantic Spatial",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://www.nianticspatial.com/blog/vega"
+        }
+      ]
+    },
+    {
+      "key": "adventists-ai",
+      "name": "Adventists AI",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://github.com/adventists-ai/sophon-realtime"
+        }
+      ]
+    },
+    {
+      "key": "nanbeige",
+      "name": "Nanbeige",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        }
+      ]
+    },
+    {
+      "key": "shanghai-ai-laboratory",
+      "name": "Shanghai AI Laboratory",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+        }
+      ]
     }
   ],
   "products": [
@@ -1313,6 +1373,97 @@
         }
       ],
       "company": "mcclatchy"
+    },
+    {
+      "key": "dreamlite2",
+      "name": "DreamLite2",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "bytedance",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://huggingface.co/papers/2612.12225"
+        }
+      ]
+    },
+    {
+      "key": "theta",
+      "name": "Theta",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "weight-space-labs",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://weightspacelabs.ai/theta/"
+        }
+      ]
+    },
+    {
+      "key": "vega",
+      "name": "Vega",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "niantic-spatial",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://www.nianticspatial.com/blog/vega"
+        }
+      ]
+    },
+    {
+      "key": "hy3d-polygen",
+      "name": "Hy3D PolyGen",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "tencent",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://www.youtube.com/watch?v=Z3fNaHPbAlo"
+        }
+      ]
+    },
+    {
+      "key": "sophon-realtime",
+      "name": "Sophon-Realtime",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "adventists-ai",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://github.com/adventists-ai/sophon-realtime"
+        }
+      ]
+    },
+    {
+      "key": "nanbeige-4",
+      "name": "Nanbeige4",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "nanbeige",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+        }
+      ]
+    },
+    {
+      "key": "sage-evolve",
+      "name": "Sage-Evolve",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "company": "shanghai-ai-laboratory",
+      "evidence": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+        }
+      ]
     }
   ]
 }
