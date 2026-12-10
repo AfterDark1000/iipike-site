@@ -9667,8 +9667,11 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Установить фактическую дату запуска Generate Music в Premiere, доступность и условия использования.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9679,8 +9682,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Найти оригинальное заявление Гэвина Вайнберга, проверить знаменатель и даты доли исследований Claude.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9691,8 +9697,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Найти исходное сообщение Кион Музыки и установить знаменатель, период и способ выявления ИИ-релизов.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9703,8 +9712,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Проверить первоисточник ПГУ, дату, метод реконструкции и пределы точности изображения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9715,8 +9727,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Проверить первоисточник Microsoft, точную формулировку neuralese и контекст.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9727,8 +9742,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Найти оригинальные результаты Kimi и Claude; сверить версии, задачи, условия и сопоставимость.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9739,8 +9757,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Найти первоисточник Unit 42, дату и подтверждение числа доменов.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9751,8 +9772,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Найти сообщение NtechLab и проверить методику, географию, период и значение числа найденных людей.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9763,8 +9787,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Проверить оригинальный отчёт CSA, наличие четырёх уязвимостей и условия их проявления; без эксплуатационных деталей.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -9775,8 +9802,11 @@
       "enrolled_at": "2026-12-10T07:15:16+00:00",
       "reason": "Утверждённый разбор 10.12: ключевое утверждение требует проверки.",
       "task": "Сверить документацию Tencent от 27 ноября и установить, было ли самостоятельное новое событие 9 декабря.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier-next-1533.json",
+        "claimed_at": "2026-12-10T10:33:59+00:00"
+      },
       "history": [],
       "resolutions": []
     }
