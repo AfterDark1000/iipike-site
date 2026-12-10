@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "b7e1ab2f64a92af514ed645f46ae8001a0122afd",
-  "source_blob_sha": "7c0adf47b2a2362b99bc76b725150048a7507522",
+  "source_commit": "43258a90c3f270fdddf0a63e762066ff40afff22",
+  "source_blob_sha": "00621056e1903e3a47dd855ef51733d0f6fa0455",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Если убрать человека с фотографии, новая нейросеть Google дорисует даже то, что находилось у него за спиной. 8 декабря Google выпустила Nano Banana 3. На этот раз разработчики основательно взялись за редактирование уже готовых изображений. Знакомая проблема: просишь нейросеть поменять одну маленькую деталь на картинке, а она заодно переделывает половину композиции. В ноябре разработчики Seedream 5.5 даже устроили экс",
       "published_at_utc": "2026-12-09T16:33:15+00:00"
+    },
+    {
+      "dzen_id": "6b190a7634e0bf79e4bc7edc",
+      "title": "YouTube перестаёт платить за песни нейросетей",
+      "dzen_url": "https://dzen.ru/a/axkKdjTgv3nkvH7c",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Деньги подписчиков YouTube Music теперь будут распределяться без учёта композиций, целиком созданных искусственным интеллектом. 4 декабря YouTube объявил о постепенном внедрении новых правил монетизации музыки. При этом музыканты, использующие нейросети в качестве вспомогательного инструмента, сохранят право на выплаты. Доходы от рекламы никто не отменяет. Об этом рассказал руководитель направления музыкального бизне",
+      "published_at_utc": "2026-12-10T06:01:38+00:00"
     },
     {
       "dzen_id": "6b18f241c77e7d324b01f81a",
