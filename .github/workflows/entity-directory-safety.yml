@@ -121,6 +121,19 @@ jobs:
                    'data/article_edits/.gitkeep', '.github/workflows/dzen-reading-queue.yml',
                    'assets/social-footer.js', 'admin/article-edit/index.html', 'admin/article-edit/app.js',
                    'admin-auth-worker/tests/article-edit.test.mjs', 'docs/ARTICLE_EDITS.md', 'tests/article-edit-scroll-browser.mjs', 'tests/rubric-r2-production-browser.mjs'}
+          # Reviewed isolation of article-release tests: exact code/config scope.
+          # Full offline regressions above remain mandatory; no content/data changes.
+          article_release_test_scope = {
+              '.github/workflows/entity-directory-safety.yml',
+              '.github/workflows/full-publisher-test-safety.yml',
+              '.github/workflows/hpii-briefs.yml',
+              'scripts/run_article_release_tests.py',
+              'scripts/site_first_release_pr.py',
+              'tests/test_editorial_routing.py',
+          }
+          if {'scripts/run_article_release_tests.py',
+              '.github/workflows/full-publisher-test-safety.yml'} <= set(changed) <= article_release_test_scope:
+              exact.update(article_release_test_scope)
           # Reviewed Dzen-only link opt-out: permit the two JS files only
           # within this exact no-publication patch. RSS parity and all offline
           # tests still run; no permission to modify published articles/data.
