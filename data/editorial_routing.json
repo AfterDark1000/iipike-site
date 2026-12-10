@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-10",
-  "source": "data/editorial_triage/requests/20261210-ai_models_day_20261208_09-metadata-retry.json",
+  "source": "data/editorial_triage/requests/manual-editor68-20261210-short1055.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -5890,10 +5890,10 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-e25e3ad6d2abc68c",
       "sequence": 1055,
-      "decision": "hot",
-      "lane": "long"
+      "pool_id": "n-e25e3ad6d2abc68c",
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 1056,
