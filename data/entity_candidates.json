@@ -637,6 +637,18 @@
           "source_url": "https://www.silverfort.com/the-ai-attack-lab-report/"
         }
       ]
+    },
+    {
+      "key": "openrouter",
+      "name": "OpenRouter",
+      "status": "candidate",
+      "first_seen": "2026-12-10",
+      "evidence": [
+        {
+          "article_id": "openrouter-state-of-ai-agents-20261208",
+          "source_url": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ]
     }
   ],
   "products": [
