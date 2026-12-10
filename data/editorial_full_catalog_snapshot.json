@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "c4c744e274358aa2f4c76b2353b4e6f83079ba9a",
-  "source_blob_sha": "250a703a25f91f23dbf1efa36872e7f10754dce5",
+  "source_commit": "b8968762fa3c8369ea14aa2729e7b013cc194d86",
+  "source_blob_sha": "e96e028e03a109f8add55a01a1d86b2a1cfb8555",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения",
       "published_at_utc": "2026-12-10T07:02:56+00:00"
+    },
+    {
+      "dzen_id": "6b1962952680b012bd8d868d",
+      "title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
+      "dzen_url": "https://dzen.ru/a/axlilSaAsBK9jYaN",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Пользователям Perplexity Computer рекомендовали срочно заменить ключи доступа к некоторым подключённым приложениям. 3 декабря специалисты Perplexity обнаружили подозрительную активность с использованием ключей API, хранившихся на платформе Pipedream, и уведомили её разработчиков. Pipedream служит посредником между ИИ-агентом и сторонними сервисами. Благодаря таким подключениям нейросеть получает доступ к рабочим инст",
+      "published_at_utc": "2026-12-10T08:11:06+00:00"
     },
     {
       "dzen_id": "6b1949bc2680b012bd8cdf0f",
