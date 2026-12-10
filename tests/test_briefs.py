@@ -153,6 +153,21 @@ class BriefFeedTests(unittest.TestCase):
                 b.validated(root)
         finally:temp.cleanup()
 
+    def test_legacy_meta_footer_is_render_only_and_other_paragraphs_rejected(self):
+        prose = "Компания **Meta** представила сервис."
+        footer = "\n\n*Meta признана экстремистской организацией и запрещена в России.*"
+        row = self.publish_row(self.candidates()[0])
+        row["body"] = prose + footer
+        before = copy.deepcopy(row)
+        self.assertEqual(b.brief_body(row["body"]), b.brief_body(prose))
+        page = b.render_page(row)
+        self.assertEqual(page.count('class="article-legal-note"'), 1)
+        self.assertNotIn("Meta признана экстремистской организацией и запрещена в России.", page)
+        self.assertEqual(row, before)
+        for bad in ("Другой текст." + footer, prose + "\n\nДругой абзац", prose + "\nДругой абзац" + footer):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "one paragraph"):
+                b.brief_body(bad)
+
     def test_inline_links_escape_html_and_reject_unsafe_destinations(self):
         url=b.BASE+"/articles/published-story/"
         visible,html=b.brief_body('Обычный <script> & [<b> & текст]('+url+')')
