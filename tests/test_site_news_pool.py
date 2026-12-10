@@ -118,6 +118,25 @@ class SiteNewsPoolTests(unittest.TestCase):
         self.assertEqual(fourth["sequence"], 3)
         self.assertEqual([x["sequence"] for x in final_pool["items"]], [1, 2, 3, 4])
 
+    def test_newest_event_first_without_renumbering(self):
+        pool, _ = add(fresh(), [
+            record("Old event added later", "https://example.org/old", event_date="2026-11-01"),
+            record("Recent legacy event", "https://example.org/new", summary="11 ноября: announcement"),
+            record("Older legacy event", "https://example.org/legacy", summary="8 ноября: announcement"),
+            record("Newest explicit event", "https://example.org/latest", event_date="2026-11-12"),
+            record("Older high priority event", "https://example.org/hot", event_date="2026-11-02", priority="high"),
+        ], now=NOW)
+        order = []
+        for _ in range(5):
+            pool, item = next_item(pool, now=NOW, routing={})
+            order.append(item["sequence"])
+        self.assertEqual(order, [5, 4, 2, 3, 1])
+        self.assertEqual([x["sequence"] for x in pool["items"]], [1, 2, 3, 4, 5])
+
+    def test_invalid_event_date_is_rejected(self):
+        with self.assertRaises(ValueError):
+            add(fresh(), [record("Invalid event date", "https://example.org/date", event_date="2026-11-31")], now=NOW)
+
     def test_batch_preserves_explicit_selection_order_across_chat_batches(self):
         first, _ = add(fresh(), [
             record("First item in first chat", "https://example.org/a"),

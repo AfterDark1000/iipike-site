@@ -6,7 +6,7 @@ Cross-chat agents use the same schema and commit via GitHub's SHA-guarded API.
 """
 import argparse
 import copy
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from zoneinfo import ZoneInfo
 import hashlib
 import json
@@ -67,6 +67,40 @@ def utc_time(value):
     return ts.astimezone(timezone.utc)
 
 
+def validate_event_date(value):
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        raise ValueError("Expected event_date YYYY-MM-DD")
+    date.fromisoformat(value)
+    return value
+
+
+def freshness_key(item):
+    """Newest event first; legacy candidates use an explicit leading summary date
+    when available, otherwise their intake day. Same-day ties preserve FIFO."""
+    added = utc_time(item["added_at"]).astimezone(EDITORIAL_TZ).date()
+    day = added
+    if item.get("event_date"):
+        day = date.fromisoformat(item["event_date"])
+    else:
+        months = ("января", "февраля", "марта", "апреля", "мая", "июня",
+                  "июля", "августа", "сентября", "октября", "ноября", "декабря")
+        match = re.match(r"^\s*(\d{1,2})(?:[–—-](\d{1,2}))?\s+(" +
+                         "|".join(months) + r")(?:\s+(\d{4}))?\s*[:.,;–—-]",
+                         item.get("summary", "").lower())
+        if match:
+            try:
+                month = months.index(match[3]) + 1
+                year = int(match[4]) if match[4] else added.year
+                candidate = date(year, month, int(match[2] or match[1]))
+                if not match[4] and candidate > added and added.month == 1 and month == 12:
+                    candidate = candidate.replace(year=year-1)
+                if candidate <= added:
+                    day = candidate
+            except ValueError:
+                pass
+    return (-day.toordinal(), item["sequence"])
+
+
 def validate(pool):
     if (not isinstance(pool, dict) or set(pool) != {"schema_version", "note", "items"}
             or pool["schema_version"] != 1 or
@@ -76,7 +110,7 @@ def validate(pool):
     ids, titles = set(), set()
     previous_sequence = 0
     for item in pool["items"]:
-        if not isinstance(item, dict) or set(item) != KEYS:
+        if not isinstance(item, dict) or not KEYS <= set(item) or not set(item) <= KEYS | {"event_date"}:
             raise ValueError("Candidate has missing or unknown fields")
         if (type(item["sequence"]) is not int or item["sequence"] <= previous_sequence):
             raise ValueError("Items must stay in strictly increasing FIFO sequence order")
@@ -95,6 +129,8 @@ def validate(pool):
         if item["priority"] not in PRIORITIES or item["status"] not in STATES:
             raise ValueError("Invalid candidate priority or status")
         utc_time(item["added_at"])
+        if "event_date" in item:
+            validate_event_date(item["event_date"])
         if item["review_started_at"] is not None:
             utc_time(item["review_started_at"])
         if item["closed_at"] is not None:
@@ -217,6 +253,8 @@ def add(pool, records, *, now=None):
             "status": "queued", "added_at": now, "review_started_at": None,
             "closed_at": None, "article_id": None, "note": ""
         }
+        if record.get("event_date") is not None:
+            item["event_date"] = validate_event_date(record["event_date"])
         result["items"].append(item)
         known_urls.add(url)
         known_titles.add(normalized)
@@ -235,8 +273,8 @@ def next_item(pool, *, now=None, routing=None):
                if x["status"] == "queued" and long_allowed(x, routing)]
     if not pending:
         return result, None
-    # Bombs, hot stories, ready groups, ordinary: FIFO within each tier.
-    item = min(pending, key=lambda x: (manual_priority_rank(x, routing), x["sequence"]))
+    # Bombs, hot stories, ready groups, ordinary: newest event within each tier.
+    item = min(pending, key=lambda x: (manual_priority_rank(x, routing), *freshness_key(x)))
     item["status"] = "in_review"
     item["review_started_at"] = now or stamp()
     validate(result)
