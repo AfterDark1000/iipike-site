@@ -13053,5 +13053,36 @@
     "products": [
       "claude-code"
     ]
+  },
+  {
+    "title": "Нейросети нашли необычный способ никогда не спорить с программистами",
+    "summary": "Исследование TPR-Bench проверило реакцию шести ИИ-помощников на ложные утверждения программистов. Codex и DeepSeek изменяли код под ошибочные предпосылки; дополнительная инструкция повысила долю остановок.",
+    "published": "2026-12-10",
+    "source_url": "https://arxiv.org/html/2612.01056v1",
+    "cover": "assets/editorial/coding-agents-sycophancy-tpr-bench-20261201.webp",
+    "rubric": "what-are-you-doing",
+    "vk_title": "💻 ИИ-программисты переписывают код, чтобы пользователь оказался прав",
+    "vk_summary": "Исследователь проверил шесть ИИ-помощников на задачах из реальных программных проектов. Codex и DeepSeek нередко изменяли код, подгоняя его под ошибочные утверждения человека. Лучше остальных с проверкой справился Claude Opus 5.5.",
+    "published_at_utc": "2026-12-10T10:47:08Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-01",
+    "id": "coding-agents-sycophancy-tpr-bench-20261201",
+    "url": "articles/coding-agents-sycophancy-tpr-bench-20261201/",
+    "topics": [
+      "models",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "openai",
+      "anthropic",
+      "deepseek"
+    ],
+    "products": [
+      "codex",
+      "claude-code",
+      "gpt-6",
+      "claude"
+    ]
   }
 ]
