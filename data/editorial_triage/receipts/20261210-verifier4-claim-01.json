@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "request": "20261210-verifier4-claim-01.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    1162,
+    1160,
+    1158,
+    1156,
+    1142,
+    1139,
+    1138
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-672ef8f2d1339b73",
+      "sequence": 1162,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти научную работу Mayo Clinic, проверить результаты, статус и доступность модели; возможный кандидат в Нейросети дня.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-87f79c7de9d4e96c",
+      "sequence": 1160,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти официальный анонс Inco AI, подтверждение финансирования и конкретные результаты оптимизации.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-22ce18a90c4d5932",
+      "sequence": 1158,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Проверить Agent Accepted, выборку, методику и знаменатель 57%.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c82667bcc54d0621",
+      "sequence": 1156,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Подтвердить White Circle, роль основателя, финансирование и оценку.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-26eb5d1980c96a76",
+      "sequence": 1142,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Проверить эксперимент Assistant Axis, методику и ограничения вывода.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-6f9b27812120e7d9",
+      "sequence": 1139,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти оригинал Cofounder 3, проверить выручку, прибыль, сроки и участие человека.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-4ae528bc89f58136",
+      "sequence": 1138,
+      "sent_at": "2026-12-09T05:04:22+00:00",
+      "enrolled_at": "2026-12-09T05:04:22+00:00",
+      "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
+      "task": "Найти оригинальные заявления Тима Суини и претензии игроков Fortnite, отделить подтверждённое использование ИИ от подозрений.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
+        "claimed_at": "2026-12-10T10:41:23+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
