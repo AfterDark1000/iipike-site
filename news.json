@@ -13018,5 +13018,30 @@
       "amazon"
     ],
     "products": []
+  },
+  {
+    "title": "Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап",
+    "summary": "Датская Float сообщила о краже исходного кода с помощью ИИ-агента. Сохранившиеся журналы его работы позволили компании восстановить последовательность событий.",
+    "published": "2026-12-10",
+    "source_url": "https://float.energy/news/a-statement-from-float",
+    "cover": "assets/editorial/float-claude-code-insider-theft-20261203.webp",
+    "rubric": "skynet",
+    "vk_title": "🕵️ Технический директор использовал CLAUDE для кражи разработок своей компании",
+    "vk_summary": "Нейросеть помогала копировать исходный код и скрывать следы. Однако сохранившиеся журналы работы ИИ позволили восстановить историю произошедшего.",
+    "published_at_utc": "2026-12-10T08:31:07Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-03",
+    "id": "float-claude-code-insider-theft-20261203",
+    "url": "articles/float-claude-code-insider-theft-20261203/",
+    "topics": [
+      "cybersecurity",
+      "agents"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude-code"
+    ]
   }
 ]
