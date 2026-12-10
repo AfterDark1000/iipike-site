@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261210-after-1134-five.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-26eb5d1980c96a76",
+      "pool_sequence": 1142,
+      "title": "Исследователь усомнился в том, что учёные правильно измеряют личность искусственного интеллекта",
+      "source_url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis",
+      "claimed_at": "2026-12-10T11:45:53+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-63d06317381ccbf8",
+      "pool_sequence": 1143,
+      "title": "Британцам предложили доверить оплату коммунальных услуг ИИ-агенту",
+      "source_url": "https://ffnews.com/news/until-8th-december-8-00am-gmt-gocardless-integrates-fca-tested-agentic-9ab0e716",
+      "claimed_at": "2026-12-10T11:45:53+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a400611dd9ff4692",
+      "pool_sequence": 1144,
+      "title": "ИИ допустили к управлению расходами частной авиации",
+      "source_url": "https://www.corporatejetinvestor.com/news/mysky-wright-ai",
+      "claimed_at": "2026-12-10T11:45:53+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-38c3d23e09275581",
+      "pool_sequence": 1145,
+      "title": "Meta выпустила персонального ИИ-агента Muse в Евросоюзе",
+      "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "claimed_at": "2026-12-10T11:45:53+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-dfa165b22d6900e0",
+      "pool_sequence": 1146,
+      "title": "МТС поручила искусственному интеллекту следить за мобильной сетью по всей России",
+      "source_url": "https://www.ixbt.com/news/2026/12/08/importozameshhenie-v-telekome-mts-zapustila-sobstvennuiu-ii-sistemu-neo.html",
+      "claimed_at": "2026-12-10T11:45:53+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
