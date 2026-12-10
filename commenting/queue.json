@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T22:23:17.127188Z",
+  "updated_at": "2026-12-10T06:50:08.031613Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
       "fresh_matches": 5
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,78 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-09T22:23:17.127188Z",
-      "last_success_at": "2026-12-09T22:23:17.127188Z",
+      "checked_at": "2026-12-10T06:50:08.031613Z",
+      "last_success_at": "2026-12-10T06:50:08.031613Z",
       "error": null,
       "fresh_matches": 2
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Expecting property name enclosed in double quotes: line 5 column 1 (char 62)"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-10",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "7729ef7f6dcc18f4c02f96d7",
+      "title": "Российский бизнесмен стал фигурантом уголовного дела из-за переписки с ИИ",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/incident/2026/12/10/rossiyskiy-biznesmen-stal-figurantom-dela-o-moshennichestve-iz-za-perepiski-s-ii.html",
+      "published_at": "2026-12-10T06:27:19Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-10T06:50:08.031613Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Потрясающая наивность — использовать нейросеть как личного адвоката и тут же сливать ей все детали махинаций. Теперь защита ломается о собственные диалоги с ботом.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-10T06:50:08.031613Z",
+      "reason": "Забавно, что человек сам собрал на себя улики в чате с ботом.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-10T06:50:08.031613Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "1254b1b9aa84ff67dac4bcc7",
+      "title": "Один запрос к ChatGPT расходует 0,33 Вт·ч и каплю воды",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/10/odin-zapros-k-chatgpt-rasxoduet-033-vtc-i-kapliu-vody.html",
+      "published_at": "2026-12-10T02:50:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-10T06:50:08.031613Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "1720acff6713a8199b355a1e",
+      "title": "Эксперимент с 400 учёными показал: ИИ увеличил число начатых исследований, но не публикаций",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/10/eksperiment-s-400-ucenymi-pokazal-ii-uvelicil-cislo-nacatyx-issledovanii-no-ne-publikacii.html",
+      "published_at": "2026-12-09T22:32:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-10T06:50:08.031613Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "ca5439a06565d67ebeff3aec",
       "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
@@ -93,12 +148,14 @@
       "first_seen_at": "2026-12-09T22:23:17.127188Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-09T22:23:17.127188Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Главное, чтобы этот черный ящик не просто фиксировал ошибки, а заставлял разработчиков вовремя латать бреши в логике моделей.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-10T06:50:08.031613Z",
+      "reason": "Протокол для логирования медицинского ИИ помог найти скрытые сбои в реальной работе.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-10T06:50:08.031613Z"
     },
     {
       "id": "aef9d9253c44055688cc4e81",
@@ -167,12 +224,14 @@
       "first_seen_at": "2026-12-09T16:30:13.342083Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-09T16:30:13.342083Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Закинуть часть параметров на SSD — отличное решение для домашних сборок, но интересно, насколько сильно просядет скорость при длинных запросах с таким чтением с диска.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-10T06:50:08.031613Z",
+      "reason": "Новый способ запуска тяжелых моделей через SSD меняет требования к железу.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-10T06:50:08.031613Z"
     },
     {
       "id": "ea10bad3ce7e4437b70cdd65",
@@ -1955,44 +2014,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "752ba6f7977b6289252ba135",
-      "title": "OpenAI открыла доступ к ИИ-агентам Dots подписчикам ChatGPT Plus",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/162366-openai-otkryla-dostup-k-ii-agentam-dots-podpischikam-chatgpt-plus/",
-      "published_at": "2026-12-03T06:30:09Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-03T11:27:37.963689Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "593880dce97d373d582e5113",
-      "title": "ChatGPT масштабно обновился",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/chatgpt_masshtabno_obnovilsya/",
-      "published_at": "2026-12-03T05:30:00Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-03T11:27:37.963689Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что почтовые адреса ассистентам собираются выдать отдельно. Представляю, сколько спама они будут получать вместо нормальных задач.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-03T11:27:37.963689Z",
-      "reason": "Зацепка за план выдать ИИ личные почтовые адреса.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-03T11:27:37.963689Z",
       "link_status": "dzen_link_missing"
     }
   ]
