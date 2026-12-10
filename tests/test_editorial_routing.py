@@ -219,16 +219,31 @@ class RoutingTests(unittest.TestCase):
     def test_editor_can_start_next_batch_after_chat_approval_before_publication(self):
         from scripts.editorial_routing import short_work_in_progress, claim_short_batch
         import json
-        import shutil
-        repo = Path(__file__).resolve().parents[1]
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            for name in ("data/briefs/candidates.json", "data/briefs/approved.json", "news.json"):
-                dest = root / name
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(repo / name, dest)
-            approved = json.loads((root / "data/briefs/approved.json").read_text())["items"]
-            one = next(r for r in approved if r["pool_sequence"] == 59)
+            # Synthetic, valid reviewed brief: never depend on live short-news data.
+            from scripts.site_news_pool import add as add_fixture
+            sample, _ = add_fixture({"schema_version": 1, "note": "fixture", "items": []},
+                                    [{"title": "Approved short fixture", "source_url": "https://example.org/fixture"}], now=NOW)
+            one = {
+                "slug": "approved-short-fixture", "pool_id": sample["items"][0]["id"],
+                "pool_sequence": 59, "headline": "Approved short fixture",
+                "topic": "Технологии", "event_date": "2026-11-18",
+                "source": "Fixture", "source_url": "https://example.org/fixture",
+                "body": "Проверенный текст короткой новости. " * 7,
+                "status": "editor_approved", "approved_by": "human_editor",
+                "approval_ref": "https://github.com/AfterDark1000/iipike-site/issues/99999",
+                "approved_at_utc": "2026-11-18T06:00:00Z",
+                "published_at_utc": "2026-11-18T07:00:00Z",
+            }
+            candidate = {k: one[k] for k in ("slug", "pool_id", "pool_sequence", "headline",
+                         "topic", "event_date", "source", "source_url", "body")}
+            candidate.update(status="pending_review", fact_check="fixture")
+            (root / "data/briefs").mkdir(parents=True)
+            for name, value in (("candidates", candidate), ("approved", one)):
+                (root / "data/briefs" / (name + ".json")).write_text(
+                    json.dumps({"schema_version": 1, "items": [value]}), encoding="utf-8")
+            (root / "news.json").write_text("[]", encoding="utf-8")
             pool = {"schema_version":1, "note":"Test approved WIP", "items":[]}
             pool, _ = add(pool, [
                 {"title":"Already approved short story", "source_url":"https://example.org/a"},

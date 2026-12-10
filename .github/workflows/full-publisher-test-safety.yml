@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/site_first_release_pr.py'
+      - 'scripts/run_article_release_tests.py'
+      - 'tests/test_editorial_routing.py'
       - 'tests/test_homepage_focus.py'
       - 'tests/test_yandex_metrika.py'
       - 'lab/design/**'
@@ -13,6 +16,9 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - 'scripts/site_first_release_pr.py'
+      - 'scripts/run_article_release_tests.py'
+      - 'tests/test_editorial_routing.py'
       - 'tests/test_homepage_focus.py'
       - 'tests/test_yandex_metrika.py'
       - 'lab/design/**'
@@ -42,6 +48,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'test_homepage_focus.py' -v
       - name: Run complete publisher regression suite without releasing anything
         run: python3 -m unittest discover -s tests -p 'test_*.py' -q
+      - name: Run the actual article-only release gate
+        run: python3 -m scripts.run_article_release_tests
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
