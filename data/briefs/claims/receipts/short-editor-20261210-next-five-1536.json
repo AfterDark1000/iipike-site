@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261210-next-five-1536.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-45fb6e6efe6d9a42",
+      "pool_sequence": 705,
+      "title": "Министр экономического развития предложил холодильник, самостоятельно заказывающий продукты",
+      "source_url": "https://www.if24.ru/reshetnikov-predlozhil-holodilnik-sam-zakazyvayushhij-produkty",
+      "claimed_at": "2026-12-10T10:36:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-c072254706acbae4",
+      "pool_sequence": 1039,
+      "title": "В России разрабатывают собственную нейросеть для школьников",
+      "source_url": "https://www.interfax.ru/russia/1133683",
+      "claimed_at": "2026-12-10T10:36:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-7a9eb5e1e55c6fae",
+      "pool_sequence": 1041,
+      "title": "Во Владивостоке разработали ИИ-штурмана для морских судов",
+      "source_url": "https://www1.ru/news/2026/12/06/rossiiskie-ucenye-sozdali-ii-kotoryi-obezopasit-morskie-porty.html",
+      "claimed_at": "2026-12-10T10:36:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-e25e3ad6d2abc68c",
+      "pool_sequence": 1055,
+      "title": "Директор ЦРУ сравнил мощные нейросети с цифровой ядерной бомбой",
+      "source_url": "https://realtribune.ru/direktor-cru-sravnil-ii-s-yadernym-oruzhiem",
+      "claimed_at": "2026-12-10T10:36:57+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d2d724b1555b69f3",
+      "pool_sequence": 1072,
+      "title": "ИИ-агенты превзошли лучшие человеческие методы на большинстве задач FantasticML",
+      "source_url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+      "claimed_at": "2026-12-10T10:36:57+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
