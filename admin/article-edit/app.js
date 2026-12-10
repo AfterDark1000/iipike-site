@@ -212,8 +212,10 @@ $("addImage").addEventListener("click",()=>{
 async function prepareImage(file,alt,queued,story){
  let bitmap;
  try{
-  if(!/\.(png|jpe?g|webp)$/i.test(file.name)||file.size>20000000)throw Error("Выбери PNG, JPEG или WebP до 20 МБ.");
-  bitmap=await createImageBitmap(file);
+  if(!/\.(png|jpe?g|jfif|webp)$/i.test(file.name)||file.size>20000000)throw Error("Выбери PNG, JPEG, JFIF или WebP до 20 МБ.");
+  // JFIF is JPEG; some systems label it image/pjpeg or leave MIME empty.
+  const input=/\.jfif$/i.test(file.name)?file.slice(0,file.size,"image/jpeg"):file;
+  bitmap=await createImageBitmap(input);
   if(bitmap.width*bitmap.height>40000000||bitmap.width<100||bitmap.height<100)throw Error("Слишком маленькое или большое изображение.");
   const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));
   const w=Math.max(700,Math.round(bitmap.width*scale));
