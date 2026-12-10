@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4caf4dc8eeebb12c53f72e145bf864eaa7493e79",
-  "source_blob_sha": "44b1bb56d1609ef8ad4ba16382b2c751978fd6fc",
+  "source_commit": "a2cf84a9fd336b7696f3d316a8dcef4a7f0310ee",
+  "source_blob_sha": "cb60fa5627c77706a5a50df299debe620cd04c70",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1a390e2680b012bd9282e3",
+      "title": "Учёные проверили, насколько близко нейросети подобрались к чтению человеческих мыслей",
+      "dzen_url": "https://dzen.ru/a/axo5DiaAsBK9koLj",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для эксперимента даже не пришлось вживлять электроды в голову. 3 декабря нейротехнологический стартап Sabi представил BrainLLM — языковую модель, которая получает информацию об активности человеческого мозга и отвечает на вопросы о том, что воспринимал человек. На сайте проекта уже выложены записи электроэнцефалограмм (ЭЭГ) шести добровольцев. Можно выбрать одного из участников и расспросить нейросеть о содержании за",
+      "published_at_utc": "2026-12-10T18:40:25+00:00"
+    },
     {
       "dzen_id": "6b1a127ada40f44389e19c47",
       "title": "Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни",
