@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 17 · **Готовы:** 0 · **Ждут интервал:** 17 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 22 · **Заблокированы:** 0 · **Опубликованы через site-first:** 407
+**В очереди:** 17 · **Готовы:** 0 · **Ждут интервал:** 17 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 24 · **Заблокированы:** 0 · **Опубликованы через site-first:** 407
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -48,6 +48,7 @@
 | [Составлен рейтинг самых подхалимских нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gray-swan-frontier-hazard-sycophancy-20261201.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:58 · Срочно | Нет |
 | [Российские нейросети хотят обучать на научном наследии СССР](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/russia-soviet-science-ai-training-20261205.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 12:24 · Срочно | Нет |
 | [Анализ 209 миллиардов запросов показал, кто оказался самым прожорливым пользователем ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openrouter-state-of-ai-agents-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 15:54 · Срочно | Нет |
+| [OpenAI раздала персональным ИИ-агентам собственные почтовые адреса](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-dots-dotmail-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 16:10 · Срочно | Нет |
 | [Claude нашел девятую планету Солнечной системы?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-dwarf-planet-tess-tno-2-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 10:44 | Нет |
 | [Глава Microsoft назвал условие, при котором капитализм может оказаться под угрозой](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/satya-nadella-capitalism-ai-tokens-20261117.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 15:12 | Нет |
 | [Создатель Black Myth: Wukong предложил платить каждому человеку дивиденды от работы нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/feng-ji-ai-civilization-dividends-20261127.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:13 | Нет |
@@ -58,6 +59,7 @@
 | [Midjourney выпустила девятую версию с необычной способностью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/midjourney-v9-release-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 13:43 | Нет |
 | [Журналистам пригрозили увольнением за отказ пользоваться нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mcclatchy-journalists-mandatory-ai-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 15:35 | Нет |
 | [Исследователи выяснили, сколько минут нужно нейросети для захвата сети целой компании](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/silverfort-ai-attack-lab-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 15:36 | Нет |
+| [Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-ai-safety-cant-wait-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 16:06 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
