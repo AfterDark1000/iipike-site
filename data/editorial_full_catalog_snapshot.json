@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "43258a90c3f270fdddf0a63e762066ff40afff22",
-  "source_blob_sha": "00621056e1903e3a47dd855ef51733d0f6fa0455",
+  "source_commit": "c4c744e274358aa2f4c76b2353b4e6f83079ba9a",
+  "source_blob_sha": "250a703a25f91f23dbf1efa36872e7f10754dce5",
   "snapshot_date": "2026-12-10",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b19d6b2c77e7d324b077de7",
+      "title": "The New York Times требует уничтожить нейросети Илона Маска",
+      "dzen_url": "https://dzen.ru/a/axnWssd-fTJLB33n",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения",
+      "published_at_utc": "2026-12-10T07:02:56+00:00"
+    },
     {
       "dzen_id": "6b1949bc2680b012bd8cdf0f",
       "title": "Google выпустила Nano Banana 3, и теперь у неё появился необычный навык",
