@@ -2,63 +2,71 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/axLWtx6WsAeLBOQr",
-      "title": "Ноутбук для нейросетей: нужна ли мощная видеокарта, если используешь ИИ онлайн",
-      "published_at": "2026-12-09T07:03:50.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-12-09T17:42:33.901Z",
+      "url": "https://dzen.ru/a/axqTdgCfaUXlB-uk",
+      "title": "Как продавщица возомнила себя эйчаром, а ИП-шник лишился хорошего работника в виде меня",
+      "published_at": "2026-12-10T12:18:30.000Z",
+      "source_name": "Блог НЕгуры",
+      "first_seen_at": "2026-12-10T19:18:40.758Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axj3O0tyAkvGmhQk",
-      "title": "Тренды маркетинга 2027: 12 главных направлений продвижения бизнеса",
-      "published_at": "2026-12-09T06:59:55.000Z",
+      "url": "https://dzen.ru/a/axpW2cFbGybW1Xpd",
+      "title": "ИИ-агенты для бизнеса: 50 задач, которые можно автоматизировать с ChatGPT и Grok Bot",
+      "published_at": "2026-12-10T07:48:34.000Z",
       "source_name": "Наташа Нагорнова",
-      "first_seen_at": "2026-12-09T17:42:35.035Z",
+      "first_seen_at": "2026-12-10T19:18:41.060Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/aw1zuUYCYkmoEymp",
-      "title": "Нейросеть для визуализации данных: как превратить таблицу в понятный график",
-      "published_at": "2026-12-09T03:02:20.000Z",
+      "url": "https://dzen.ru/a/axO3r6UzDFREPpmp",
+      "title": "Нейросеть для создания мультфильмов: как сохранить внешность героя от сцены к сцене",
+      "published_at": "2026-12-10T07:03:08.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-09T17:42:33.901Z",
+      "first_seen_at": "2026-12-10T19:18:40.097Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/axMadO2cOXLvzA_C",
+      "title": "Попросили ChatGPT скрыть личные данные. Что осталось в письме?",
+      "published_at": "2026-12-10T05:01:33.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-10T19:18:40.097Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-09T17:42:32.550Z",
+      "attempted_at": "2026-12-10T19:18:39.228Z",
       "failures": 0,
-      "next_at": "2026-12-09T18:42:32.550Z"
+      "next_at": "2026-12-10T20:18:39.228Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-09T17:42:33.901Z",
+      "attempted_at": "2026-12-10T19:18:40.097Z",
       "failures": 0,
-      "next_at": "2026-12-09T18:42:33.901Z"
+      "next_at": "2026-12-10T20:18:40.097Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-09T17:42:34.291Z",
+      "attempted_at": "2026-12-10T19:18:40.419Z",
       "failures": 0,
-      "next_at": "2026-12-09T18:42:34.291Z"
+      "next_at": "2026-12-10T20:18:40.419Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-09T17:42:34.680Z",
+      "attempted_at": "2026-12-10T19:18:40.758Z",
       "failures": 0,
-      "next_at": "2026-12-09T18:42:34.680Z"
+      "next_at": "2026-12-10T20:18:40.758Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-09T17:42:35.035Z",
+      "attempted_at": "2026-12-10T19:18:41.060Z",
       "failures": 0,
-      "next_at": "2026-12-09T18:42:35.035Z"
+      "next_at": "2026-12-10T20:18:41.060Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 48364802563,
+    "id": 48626528574,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 3
+    "added": 4
   }
 }
