@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261210-editor67-checkpoint1206.json",
+  "request_sha256": "9473e973e758a3520bae9a6b9be2e21f5c0393356cef33199ecf1fc7fbc30496",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-81d9f3a00f722561",
+  "pool_sequence": 1206,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-10T07:25:01.869418+00:00",
+  "note": "№1206: дата официального отчёта 07.12.2026 https://www.anthropic.com/research/social-science-rct ; working paper Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf (проверены текст и страница 6). 1208 участников из США/Канады, 248 ранних пользователей, 960 случайно распределены: 400 бесплатный Claude Max на 2 месяца + обучение Claude Code, 560 контроль (по основной аналитической выборке). Наблюдение 6 месяцев. +14% начатых эмпирических проектов; завершённые/поданные/выложенные работы +3,5%, 95% ДИ −6,4…+14,5%, статистически значимого прироста нет. Качество оценивал Opus 5.5, различия не выявлены. 80% пользовались Claude Code в конце бесплатного периода, 31% впоследствии платили за Max. MIT Sloan финансировал исследование, Anthropic предоставила аккаунты и токены. Ранние пользователи — наблюдательное сравнение, не причинный эффект. Каталог Дзена: связь с экспериментом научного сообщества 936 ИИ 6b11aa782680b012bd5ec515 https://dzen.ru/a/axGqeCaAsBK9XsUV . Точного дубля не обнаружено. На утверждении."
+}
