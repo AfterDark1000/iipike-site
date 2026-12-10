@@ -95,3 +95,8 @@ test("bombs and ready reviews are separate, priority order is preserved", () => 
   assert.deepEqual(ids(selectRows(promoted,{view:"bomb"})),[1,58]);
   assert.equal(promoted[0].decision,"linked_primary");
 });
+
+ test("priority view uses event date rather than arrival sequence", () => {
+  const pool = {...sample,items:sample.items.map(x=>({...x,added_at:"2026-12-10T06:00:00Z",...(x.sequence===2?{event_date:"2026-12-01"}:x.sequence===58?{summary:"9 декабря: новость"}:{})}))};
+  assert.deepEqual(ids(selectRows(buildRows(pool,routes),{view:"hot"})),[58,2]);
+});

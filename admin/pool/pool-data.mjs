@@ -15,6 +15,23 @@ export const DECISION_LABELS = Object.freeze({
   reject_after_verification: "Закрыть после проверки"
 });
 
+function freshnessDay(item) {
+  const timestamp = Date.parse(item.added_at || "");
+  const added = Number.isFinite(timestamp) ? new Date(timestamp + 5*3600000).toISOString().slice(0,10) : "";
+  if (item.event_date) return item.event_date;
+  const months = ["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"];
+  const m = (item.summary || "").toLowerCase().match(new RegExp("^\\s*(\\d{1,2})(?:[–—-](\\d{1,2}))?\\s+("+months.join("|")+")(?:\\s+(\\d{4}))?\\s*[:.,;–—-]"));
+  if (m && added) {
+    const month = months.indexOf(m[3])+1;
+    let year = Number(m[4] || added.slice(0,4));
+    if (!m[4] && added.slice(5,7)==="01" && month===12) year--;
+    const day = [year,String(month).padStart(2,"0"),String(m[2]||m[1]).padStart(2,"0")].join("-");
+    const parsed = Date.parse(day+"T00:00:00Z");
+    if (Number.isFinite(parsed) && new Date(parsed).toISOString().slice(0,10)===day && day<=added) return day;
+  }
+  return added;
+}
+
 export function buildRows(pool, routing) {
   if (!pool || pool.schema_version !== 1 || !Array.isArray(pool.items)) {
     throw new Error("Неверный формат site_news_pool.json");
@@ -55,7 +72,7 @@ export function buildRows(pool, routing) {
       id: item.id, sequence: item.sequence, title: item.title,
       summary: item.summary || "", note: item.note || "",
       source_url: item.source_url || "", article_id: item.article_id || "",
-      origin: item.origin || "", added_at: item.added_at || "",
+      origin: item.origin || "", added_at: item.added_at || "", freshness_day: freshnessDay(item),
       priority: item.priority || "normal", status: item.status,
       lane, decision, category, group: route?.group || "", group_primary: route?.group_primary ?? null,
       active: activeStatuses.has(item.status),
@@ -96,6 +113,6 @@ export function selectRows(rows, {view = "active", search = "", sort = "priority
   else if (sort === "fifo") filtered.sort((a, b) => a.sequence - b.sequence);
   else filtered.sort((a, b) =>
     (laneWeights[a.category] ?? 9) - (laneWeights[b.category] ?? 9) ||
-    a.sequence - b.sequence);
+    b.freshness_day.localeCompare(a.freshness_day) || a.sequence - b.sequence);
   return filtered;
 }

@@ -171,6 +171,18 @@ jobs:
           }
           if {'scripts/home_images.py', 'scripts/site_home.py'} <= set(changed) <= home_image_scope:
               exact.update(home_image_scope)
+          # Reviewed freshness ordering: only pool selection, intake, view and tests.
+          # No changes to live pool data, article files or publication queues.
+          pool_freshness_scope = {
+              '.github/workflows/entity-directory-safety.yml',
+              'scripts/site_news_pool.py', 'scripts/site_news_intake.py',
+              'admin/pool/pool-data.mjs', 'admin/pool/index.html',
+              'tests/test_site_news_pool.py', 'tests/pool-view.test.mjs',
+              'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md', 'docs/SITE_NEWS_POOL.md',
+          }
+          if {'scripts/site_news_pool.py', 'scripts/site_news_intake.py',
+              'tests/test_site_news_pool.py', 'tests/pool-view.test.mjs'} <= set(changed) <= pool_freshness_scope:
+              exact.update(pool_freshness_scope)
           # Reviewed editorial priority change: only this exact no-publication
           # scope, after all offline site tests above. Never allow data/article writes.
           editorial_priority_scope = {

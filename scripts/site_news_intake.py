@@ -21,7 +21,7 @@ REQUESTS = Path("data/site_news_intake/requests")
 RECEIPTS = Path("data/site_news_intake/receipts")
 POOL = Path("data/site_news_pool.json")
 NAME = re.compile(r"[a-z0-9][a-z0-9._-]{4,100}\.json\Z")
-RECORD_FIELDS = frozenset({"title", "source_url", "summary", "origin", "priority"})
+RECORD_FIELDS = frozenset({"title", "source_url", "summary", "origin", "priority", "event_date"})
 
 
 def request_order(root=ROOT):
