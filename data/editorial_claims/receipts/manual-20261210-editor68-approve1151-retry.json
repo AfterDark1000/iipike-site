@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261210-editor68-approve1151-retry.json",
+  "request_sha256": "74c84de6da58215a2eceb06cdeb85a7a622a2c2e7d25c872b4f33afbe7036e47",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-b5c656f20056f3c1",
+  "pool_sequence": 1151,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-10T11:29:54.112372+00:00",
+  "note": "Фактчекинг: checkpoint manual-20261210-editor68-checkpoint1151.json. Главред утвердил все 10 новинок, статья и соцочереди проверены. Иллюстрации не загружены.",
+  "merged_members": [
+    {
+      "pool_id": "n-8be501fd8bca355b",
+      "pool_sequence": 1171,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-fa8309bb4723067f",
+      "pool_sequence": 1173,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-3ec92f2a8e984b4f",
+      "pool_sequence": 1200,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-0e71152388553759",
+      "pool_sequence": 1213,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-95a90cf8482b0a94",
+      "pool_sequence": 1221,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-f73d863e5d0a02d4",
+      "pool_sequence": 1222,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-3d9c2ac0bceb0a41",
+      "pool_sequence": 1223,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-b8d35b07ab02eedf",
+      "pool_sequence": 1224,
+      "article_id": "ai-models-of-day-20261208-09"
+    },
+    {
+      "pool_id": "n-58a807e6b2944af1",
+      "pool_sequence": 1225,
+      "article_id": "ai-models-of-day-20261208-09"
+    }
+  ]
+}

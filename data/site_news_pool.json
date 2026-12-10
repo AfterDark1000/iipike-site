@@ -17245,12 +17245,12 @@
       "summary": "8 декабря: Weight Space Labs представила Theta, обученную на весах примерно 50 тысяч открытых моделей; три версии от 200 млн до 3 млрд параметров, сжатие и восстановление параметров, в одном эксперименте сокращение числа шагов обучения в 2,8 раза.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-09T04:55:13+00:00",
       "review_started_at": "2026-12-10T11:29:54.112372+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Нейросети дня 8–9 декабря. Проверены 10 членов группы: Theta https://weightspacelabs.ai/theta/ (8.12, эксперимент с малой CNN, 2,8× меньше шагов, не ускорение времени); Vega https://www.nianticspatial.com/blog/vega (8.12, общая доступность январь 2027 https://nianticspatial.com/vega); Muse Ember 1.1 https://research.meta.ai/blog/muse-ember-1-1 (8.12, цены -30%, бесплатное предложение до 15.12); DreamLite2 https://huggingface.co/papers/2612.12225 (препринт 8.12, 1,93/2,78 с на iPhone 17 Pro, не приложение); Ideogram https://ideogram.ai/models/4.6-dev/ (9.12, веса, порог выручки менее $1 млн, отдельное разрешение на hosted/API); FLUX https://bfl.ai/blog/flux-3-1-video (9.12, API); Tencent https://www.youtube.com/watch?v=Z3fNaHPbAlo (официальная демонстрация 9.12, 15 с Flash); Nanbeige https://huggingface.co/Nanbeige/Nanbeige4.3-3B (512K, открытые веса, датировка 8–9.12 по вторичным сообщениям); Sophon https://github.com/adventists-ai/sophon-realtime/blob/main/CHANGELOG.md (8.12, 80/32/23 ГБ, Apache 2.0; не заявлять 0,25 с как универсальный результат); Sage https://huggingface.co/internlm/Sage-Evolve-35B (35B/3B, MIT, финальная загрузка весов 8.12 по вторичным трекерам, историю коммитов открыть не удалось). Каталог: предыдущий выпуск 6b17b1eb2680b012bd834b81, Ideogram 6b0e8df834e0bf79e49d2c22, Muse Ember 6af4161e4acd6179544e0be5. Midjourney V9 и Nano Banana 3 вне группы, уже отдельные статьи. На утверждении."
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Фактчекинг: checkpoint manual-20261210-editor68-checkpoint1151.json. Главред утвердил все 10 новинок, статья и соцочереди проверены. Иллюстрации не загружены."
     },
     {
       "id": "n-62eb2e04d351d2ae",
@@ -17545,12 +17545,12 @@
       "summary": "8 декабря: Niantic Spatial представила Vega для трёхмерной реконструкции мест по фото, видео и данным датчиков. Разработчики заявляют ускорение реконструкции городского масштаба более чем в 500 раз и навигацию без GPS.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-09T09:31:38+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-71e429480dd7da77",
@@ -17575,12 +17575,12 @@
       "summary": "8 декабря: контекст миллион токенов, цены $0,07 за миллион входных и $0,35 за миллион выходных токенов; заявлен бесплатный доступ через собственные сервисы до 15 декабря. Кандидат для «Нейросетей дня».",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-09T09:31:38+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-a8f5d302ca6c62ae",
@@ -17980,12 +17980,12 @@
       "summary": "DreamLite2, 390 млн параметров; зацепка от 9 декабря, проверить дату и оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-09T14:40:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-89a5092201e7d7f5",
@@ -18175,12 +18175,12 @@
       "summary": "9 декабря: локальный редактор; проверить лицензию и коммерческий порог в $1 млн. Кандидат для Нейросетей дня.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:30:09+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-88f5bc0a0d64a020",
@@ -18295,12 +18295,12 @@
       "summary": "9 декабря: FLUX 3.1 Video в календаре релизов; проверить оригинал, характеристики и доступ.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:49:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-f73d863e5d0a02d4",
@@ -18310,12 +18310,12 @@
       "summary": "9 декабря: Hy3D PolyGen 3.0, упрощение геометрии и управление полигонами; проверить оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:49:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-3d9c2ac0bceb0a41",
@@ -18325,12 +18325,12 @@
       "summary": "9 декабря: Nanbeige4.3-3B, открытые веса и повторное прохождение слоёв; проверить оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:49:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-b8d35b07ab02eedf",
@@ -18340,12 +18340,12 @@
       "summary": "8 декабря: 14 языков, прерывания речи и параллельное рассуждение; заявлена задержка от 0,25 секунды.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:49:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-58a807e6b2944af1",
@@ -18355,12 +18355,12 @@
       "summary": "8 декабря: 35 млрд параметров, около 3 млрд активных, лицензия MIT.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "low",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-10T03:49:32+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-10T11:46:12+00:00",
+      "article_id": "ai-models-of-day-20261208-09",
+      "note": "Объединено с №1151, article_id=ai-models-of-day-20261208-09"
     },
     {
       "id": "n-6751c5f195313c12",
