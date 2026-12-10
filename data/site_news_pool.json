@@ -18475,12 +18475,12 @@
       "summary": "9 декабря 2026 V9 стала версией Midjourney по умолчанию. По заявлению компании, модель точнее передаёт надписи и принимает запросы до четырёх раз длиннее, чем V8.2. Есть режим Thinking и апскейл готового изображения до 4096 пикселей. Редакторский угол: сравнить надписи и мелкие детали на одной обложке в V9 и Nano Banana 3.",
       "origin": "Астра — подстраховка добытчика ХПИИ",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-10T08:26:03+00:00",
       "review_started_at": "2026-12-10T08:33:49.071845+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "№1233. Официальная документация https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version подтверждает V9 по умолчанию с 09.12.2026, запросы до 4x длиннее V8.2, улучшенный текст и детали, Thinking в первой генерации, 4K upscaler SD x4/HD x2 до 4096px, редактор V8.2 с улучшенным сохранением персонажей; отредактированный результат остаётся V8.2. Официальный пост https://www.midjourney.com/updates/version-9/ не отдал читаемый текст; live preview подтверждается сообщениями о посте @midjourney от 9 декабря, https://aimodeltracker.com/article/midjourney-posts-version-9-update-f67f69ff/ и https://www.advanceintelligence.ai/2026-12-09/all. Собственных тестов и подтверждённого сравнения с Nano Banana 3 нет. Каталог Дзена: связанная статья Google Nano Banana 3, 6b1949bc2680b012bd8cdf0f https://dzen.ru/a/axlJvCaAsBK9jN8P ; точного дубля не найдено. На утверждении."
+      "closed_at": "2026-12-10T08:44:18+00:00",
+      "article_id": "midjourney-v9-release-20261209",
+      "note": "№1233. Официальная документация https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version подтверждает V9 по умолчанию с 09.12.2026, запросы до 4x длиннее V8.2, улучшенный текст и детали, Thinking в первой генерации, 4K upscaler SD x4/HD x2 до 4096px, редактор V8.2 с улучшенным сохранением персонажей; отредактированный результат остаётся V8.2. Официальный пост https://www.midjourney.com/updates/version-9/ не отдал читаемый текст; live preview подтверждается сообщениями о посте @midjourney от 9 декабря, https://aimodeltracker.com/article/midjourney-posts-version-9-update-f67f69ff/ и https://www.advanceintelligence.ai/2026-12-09/all. Собственных тестов и подтверждённого сравнения с Nano Banana 3 нет. Каталог Дзена: связанная статья Google Nano Banana 3, 6b1949bc2680b012bd8cdf0f https://dzen.ru/a/axlJvCaAsBK9jN8P ; точного дубля не найдено. На утверждении. Утверждено главным редактором 10.12.2026."
     }
   ]
 }
