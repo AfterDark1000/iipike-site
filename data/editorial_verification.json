@@ -9583,12 +9583,39 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Найти оригинальные заявления Тима Суини и претензии игроков Fortnite, отделить подтверждённое использование ИИ от подозрений.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "7 декабря Тим Суини в X подтвердил ориентацию Epic на применение ИИ для улучшения и ускорения работы. После запуска Fortnite Infinite 5 декабря игроки выразили подозрения в отношении изображений карты и костюмов. Несколько игровых изданий приводят одинаковое заявление и контекст.",
+          "conclusion": "confirmed",
+          "sources": [
+            {
+              "url": "https://x.com/TimSweeneyEpic/status/2129876054424887569",
+              "finding": "Прямой пост недоступен."
+            },
+            {
+              "url": "https://teapaw.org/TimSweeneyEpic/status/2129876054424887569",
+              "finding": "Зеркало заявления с датой 7 декабря."
+            },
+            {
+              "url": "https://www.invenglobal.com/articles/29672/tim-sweeney-says-epic-is-all-in-on-ai-after-fortnite-infinite-backlash",
+              "finding": "Контекст претензий игроков и отсутствие подтверждения происхождения ассетов."
+            },
+            {
+              "url": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/",
+              "finding": "Дополнительное независимое освещение."
+            }
+          ],
+          "corrections": "Нет; не представлять подозрения в отношении конкретных ассетов как доказанное применение генеративного ИИ.",
+          "questions": "Не установлено происхождение спорных элементов Fortnite.",
+          "limitations": "Прямой X и исходный Gameluster недоступны; изучены зеркало заявления и вторичные публикации. Ранее опубликованная новость ХПИИ от 7 ноября о перестройке Epic относится к другому событию. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-6f9b27812120e7d9": {
@@ -9598,12 +9625,35 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Найти оригинал Cofounder 3, проверить выручку, прибыль, сроки и участие человека.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "Анонс Andrew Pignanelli датирован 7 декабря 16:30 UTC. По заявлению автора, тест семи проектов длился две недели, 28% получили выручку. На сайте Cofounder указан итог $96 за 12 дней: Vacancy $48 и Patina $48; 9412 посетителей, 33301 просмотров в соцсетях, 19 активных пользователей. Сайт показывает задачи пользователя и операции, требующие одобрения человека.",
+          "conclusion": "correction_required",
+          "sources": [
+            {
+              "url": "https://x.com/ndrewpignanelli/status/2129976763845333222",
+              "finding": "Прямой URL недоступен."
+            },
+            {
+              "url": "https://nitter.cf/ndrewpignanelli/status/2129976763845333222",
+              "finding": "Зеркало авторского поста с датой и результатами."
+            },
+            {
+              "url": "https://cofounder.co/",
+              "finding": "Официальный сайт: выручка $96 за 12 дней, задачи пользователя и одобрения."
+            }
+          ],
+          "corrections": "Исправить дату на 7 декабря; две компании получили выручку, прибыль не подтверждена. Не утверждать полную автономность или регистрацию семи самостоятельных юрлиц.",
+          "questions": "Полный отчёт, расходы и вмешательства человека, юридический статус проектов.",
+          "limitations": "Цифры предоставлены разработчиком, независимый аудит отсутствует. Прямой X недоступен, прочитано зеркало авторского поста и официальный сайт. Расходы, прибыль и объём участия человека в эксперименте не установлены. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-26eb5d1980c96a76": {
@@ -9613,12 +9663,31 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Проверить эксперимент Assistant Axis, методику и ограничения вывода.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "8 декабря Nathan Delisle опубликовал эксперимент на Gemma 2 27B, Qwen 3 32B и Llama 3.3 70B. При сравнении литературной и простой прозы изменение стиля сдвигало показатель Assistant Axis в 2,5; 4,4; 3,8 раза сильнее смены заявленной идентичности на бухгалтера. В отдельном тесте Qwen судья предпочёл ответы без ограничения в 75 из 80 творческих пар.",
+          "conclusion": "confirmed",
+          "sources": [
+            {
+              "url": "https://www.lesswrong.com/posts/xyTDrFEjMsajvjf9D/the-assistant-axis-is-mostly-a-register-axis",
+              "finding": "Оригинальный эксперимент, методика, результаты и ограничения."
+            },
+            {
+              "url": "https://arxiv.org/abs/2601.10387",
+              "finding": "Исходная работа об Assistant Axis."
+            }
+          ],
+          "corrections": "Нет; вывод о преимущественном измерении регистра — интерпретация автора, не опровержение существования оси.",
+          "questions": "Воспроизводимость на других моделях и альтернативные объяснения влияния ролевого поведения.",
+          "limitations": "Пост LessWrong, независимая рецензия не установлена; три модели, ограниченный набор задач, оценка идентичности по ответам модели и LLM-судье. Сам автор признаёт полезность оси для контроля поведения. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-c82667bcc54d0621": {
@@ -9628,12 +9697,31 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Подтвердить White Circle, роль основателя, финансирование и оценку.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "8 декабря White Circle объявила Series A $60 млн при headline valuation $500 млн, лидер DST Global Partners. Денис Шилов — сооснователь и CEO, Елена Iumagulova — сооснователь. WIRED описывает Шилова как независимого исследователя, приглашённого Anthropic для тестирования безопасности в 2024. Платформа контролирует действия агентов в реальном времени, среди клиентов назван Lovable.",
+          "conclusion": "confirmed",
+          "sources": [
+            {
+              "url": "https://via.tt.se/pressmeddelande/4679766/white-circle-raises-dollar60-million-to-build-real-time-supervision-for-ai-agents?lang=en&publisherId=259167",
+              "finding": "Пресс-релиз компании 8 декабря через Business Wire, сумма, оценка и сооснователи."
+            },
+            {
+              "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+              "finding": "Интервью и обстоятельства сотрудничества с Anthropic."
+            }
+          ],
+          "corrections": "Уточнить роль Шилова: независимый исследователь безопасности, привлечённый Anthropic; штатное трудоустройство не установлено.",
+          "questions": "Независимые показатели пропусков опасных действий и ложных срабатываний.",
+          "limitations": "Оценка и возможности из пресс-релиза компании; независимой проверки эффективности контроля нет. Дата закрытия сделки отдельно не установлена. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-22ce18a90c4d5932": {
@@ -9643,12 +9731,31 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Проверить Agent Accepted, выборку, методику и знаменатель 57%.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "На момент проверки 10 декабря каталог отслеживает 282 компании; по 90 есть классифицированная политика: 51 blocked, 19 conditional, 8 selective, 12 allowed. 51/90 = 56,7%; 148 без найденной политики, 44 не удалось проверить. Методология v2 опубликована 3 ноября, изменение 8 ноября.",
+          "conclusion": "correction_required",
+          "sources": [
+            {
+              "url": "https://agentaccepted.com/",
+              "finding": "Текущие счётчики 282/90/51 и разбивка."
+            },
+            {
+              "url": "https://agentaccepted.com/methodology",
+              "finding": "Определения, источники, даты версии методики и пределы robots.txt."
+            }
+          ],
+          "corrections": "Не называть проект впервые запущенным 8–9 декабря: он существовал в ноябре. Указать актуальный знаменатель 90 компаний с результатом, не все 282 и не весь интернет. 88 — прежнее неподтверждённое состояние.",
+          "questions": "Не установлено отдельное новое событие 8–9 декабря и исторический снимок 88.",
+          "limitations": "Каталог исследует robots.txt, документы и сообщения СМИ, не проверяет фактический доступ каждого агента. Blocked относится к агентам с известными правилами; выборка не репрезентативна. Данные обновляются ежедневно. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-87f79c7de9d4e96c": {
@@ -9658,12 +9765,31 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Найти официальный анонс Inco AI, подтверждение финансирования и конкретные результаты оптимизации.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "8 декабря Inco AI объявила seed-раунд $45 млн во главе с B Capital, E14 и Tectonic. По словам компании, агенты оптимизируют инференс на разных уровнях, включая ядра вычислений, проверяя корректность и скорость изменений; система используется в production, обслуживая несколько триллионов токенов в сутки.",
+          "conclusion": "confirmed",
+          "sources": [
+            {
+              "url": "https://inco.ai/blog/introducing-inco-ai/",
+              "finding": "Датированный анонс основателей, финансирование, устройство системы и заявления о production."
+            },
+            {
+              "url": "https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-$45-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck",
+              "finding": "Официальный пресс-релиз о раунде."
+            }
+          ],
+          "corrections": "Нет; скорость достижения оптимизации за дни и объём трафика атрибутировать компании.",
+          "questions": "Независимые измерения ускорения, стоимость и условия доступа.",
+          "limitations": "Независимый сопоставимый бенчмарк ускорения собственной системы не найден. Пример 2,8 раза в блоге относится к NVIDIA TensorRT-LLM, не к Inco. Платформа обозначена как beta, Splash как preview. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-672ef8f2d1339b73": {
@@ -9673,12 +9799,35 @@
       "enrolled_at": "2026-12-09T05:04:22+00:00",
       "reason": "Нужно подтвердить существенные обстоятельства и первоисточник.",
       "task": "Найти научную работу Mayo Clinic, проверить результаты, статус и доступность модели; возможный кандидат в Нейросети дня.",
-      "revision": 2,
-      "reservation": {
-        "claim": "data/editorial_triage/requests/20261210-verifier4-claim-01.json",
-        "claimed_at": "2026-12-10T10:41:23+00:00"
-      },
-      "history": [],
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "duplicate": null,
+          "facts": "3 декабря опубликована работа Brain-state foundation modeling (DOI 10.1038/s44488-026-00036-6); 8 декабря Mayo Clinic выпустила сообщение. BFM обучена на внутримозговой ЭЭГ пациентов с лекарственно-устойчивой эпилепсией, позволяет переносить карту состояний между пациентами. Обнаружена область, связанная с четырьмя часами перед приступом; закономерность наблюдалась и в ранее не виденной группе с 99 приступами.",
+          "conclusion": "confirmed",
+          "sources": [
+            {
+              "url": "https://newsnetwork.mayoclinic.org/discussion/new-ai-model-creates-shared-map-of-brain-states-across-patients/",
+              "finding": "Официальное сообщение 8 декабря, описание результата и ограничений."
+            },
+            {
+              "url": "https://www.nature.com/articles/s44488-026-00036-6/peer-review",
+              "finding": "Дата публикации 3 декабря."
+            },
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43140496/",
+              "finding": "Библиографическая запись научной работы."
+            }
+          ],
+          "corrections": "Указать отдельно даты научной работы и пресс-релиза; не обещать прогнозирование каждого приступа за четыре часа.",
+          "questions": "Доступность модели, проспективная клиническая валидация.",
+          "limitations": "Это proof of concept, клиническая эффективность и профилактика приступов не доказаны; полный текст Nature непосредственно открыть не удалось, проверены библиографические сведения и сообщение авторов. Доступность весов и демо не установлена. Проверены весь пул по ключевым словам, news.json, снимок каталога Дзена, DZEN_QUEUE.md в обеих ветках, SITE_PUBLICATION_QUEUE.md в main, короткие candidates/approved/released в main и поиск GitHub по основной ветке; конкретный смысловой дубль не установлен. Полные тексты и список stories обеих веток недоступны для сплошной сверки; поиск не исчерпывающий.",
+          "checked_at": "2026-12-10T10:48:09+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261210-verifier4-results-01.json"
+        }
+      ],
       "resolutions": []
     },
     "n-b18595fc92b2ae7d": {
