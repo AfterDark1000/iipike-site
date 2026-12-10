@@ -3594,8 +3594,8 @@
     {
       "sequence": 705,
       "pool_id": "n-45fb6e6efe6d9a42",
-      "lane": "short",
-      "decision": "short"
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 706,
