@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a168e931db0daf959eaaee8c9c4eca9cc1756ba8",
-  "source_blob_sha": "be951b1a614278f4185811a307c394b55ff68177",
+  "source_commit": "96c2dbc007a6570074a4f457281ed8a8e3d21bc3",
+  "source_blob_sha": "e5f7e6c158fbe8a4edb7a854b17cebbc46931db1",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1b0fcdc77e7d324b0eb5e2",
+      "title": "Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап",
+      "dzen_url": "https://dzen.ru/a/axsPzcd-fTJLDrXi",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Журналисты изучили более 15 тысяч запросов к нейросети и её ответов, чтобы восстановить историю кражи. Датский стартап Float разрабатывает технологии для управления энергопотреблением частных домов. Компания активно использует искусственный интеллект в разработке, что позволяет небольшой команде обходиться без большого штата программистов. Однако один из сотрудников нашёл нейросети другое применение. Как выяснили жур",
+      "published_at_utc": "2026-12-11T10:56:16+00:00"
+    },
     {
       "dzen_id": "6b1affc1da40f44389e46814",
       "title": "Нейросети дня, 8–9 декабря 2026 г.: картинки за две секунды на iPhone, цифровые города и нейросеть, переписывающая другие нейросети",
