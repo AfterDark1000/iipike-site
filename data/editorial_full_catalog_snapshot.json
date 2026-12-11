@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a2cf84a9fd336b7696f3d316a8dcef4a7f0310ee",
-  "source_blob_sha": "cb60fa5627c77706a5a50df299debe620cd04c70",
-  "snapshot_date": "2026-12-10",
+  "source_commit": "d28acebe9cdb0eede3424d83a264d991d7ed8a4b",
+  "source_blob_sha": "24af2a2d033ad7501807486465fe36d1202ac64c",
+  "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1affc1da40f44389e46814",
+      "title": "Нейросети дня, 8–9 декабря 2026 г.: картинки за две секунды на iPhone, цифровые города и нейросеть, переписывающая другие нейросети",
+      "dzen_url": "https://dzen.ru/a/axr_wdpA9EOJ5GgU",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»...",
+      "published_at_utc": "2026-12-11T01:54:28+00:00"
+    },
+    {
+      "dzen_id": "6b1a54e82680b012bd9320f1",
+      "title": "Claude за четыре дня написал собственную операционную систему с графическим интерфейсом",
+      "dzen_url": "https://dzen.ru/a/axpU6CaAsBK9kyDx",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для работы её рабочего стола достаточно 11 мегабайт оперативной памяти. 4 декабря разработчик Димитри Фурни опубликовал на GitHub проект vibeOS — операционную систему, которую с нуля написали нейросети компании Anthropic. По утверждению автора, ни одной из 259 тысяч строк программного кода он не написал вручную. В ноябре сама Anthropic провела похожий эксперимент, в котором более тысячи ИИ-агентов создали операционну",
+      "published_at_utc": "2026-12-11T02:01:30+00:00"
+    },
     {
       "dzen_id": "6b1a390e2680b012bd9282e3",
       "title": "Учёные проверили, насколько близко нейросети подобрались к чтению человеческих мыслей",
