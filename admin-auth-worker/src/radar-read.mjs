@@ -2,15 +2,17 @@
 const URL = "https://api.github.com/repos/AfterDark1000/hpii-radar/contents/dashboard/index.html?ref=main";
 const LIMIT = 8 * 1024 * 1024;
 
-export async function readRadar(env, fetcher=fetch) {
+export async function readRadar(env, fetcher=(url,options)=>fetch(url,options)) {
   if (!env.RADAR_READ_TOKEN) return {status:503,error:"radar_not_configured"};
   let stage="radar_github_network";
   try {
     const response = await fetcher(URL, {
-      method:"GET", redirect:"error", signal:AbortSignal.timeout(15000),
+      method:"GET", redirect:"manual", signal:AbortSignal.timeout(15000),
       headers:{authorization:"Bearer "+env.RADAR_READ_TOKEN,accept:"application/vnd.github+json",
         "x-github-api-version":"2022-11-28","user-agent":"hpii-admin-radar","cache-control":"no-cache"}
     });
+    // Worker compatibility date predates redirect:error support. Never follow redirects.
+    if (response.status>=300 && response.status<400) return {status:502,error:"radar_github_redirect"};
     if (!response.ok) {
       const code=({401:"radar_github_401",403:"radar_github_403",404:"radar_github_404",429:"radar_github_429"})[response.status] || "radar_github_http";
       return {status:502,error:code};
