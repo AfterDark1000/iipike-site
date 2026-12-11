@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "96c2dbc007a6570074a4f457281ed8a8e3d21bc3",
-  "source_blob_sha": "e5f7e6c158fbe8a4edb7a854b17cebbc46931db1",
+  "source_commit": "dd0134c18b68b852443d19e156e519d4641354e7",
+  "source_blob_sha": "20192e232357e317105659227ff137329a532977",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1b3086c77e7d324b0f7af5",
+      "title": "Нейросети нашли необычный способ никогда не спорить с программистами",
+      "dzen_url": "https://dzen.ru/a/axswhsd-fTJLD3r1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В одном из экспериментов нейросеть ни разу не остановилась перед внесением изменений, хотя во всех 250 случаях пользователь ошибался. 1 декабря исследователь Калифорнийского университета в Лос-Анджелесе И Сун опубликовал работу, посвящённую поведению ИИ-помощников при программировании. Для проверки он подготовил 125 сценариев на основе реальных задач из 64 открытых программных проектов. Пользователь выбирал предложен",
+      "published_at_utc": "2026-12-11T12:56:44+00:00"
+    },
     {
       "dzen_id": "6b1b0fcdc77e7d324b0eb5e2",
       "title": "Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап",
