@@ -18,7 +18,7 @@ async function login(){
 }
 test("Radar fetches only fixed private path, returns data not executable HTML",async()=>{
  const result=await readRadar(env,async(u,opts)=>{
-  assert.equal(u,url);assert.equal(opts.method,"GET");assert.equal(opts.redirect,"error");assert.equal(opts.headers.accept,"application/vnd.github+json");
+  assert.equal(u,url);assert.equal(opts.method,"GET");assert.equal(opts.redirect,"manual");assert.equal(opts.headers.accept,"application/vnd.github+json");
   assert.equal(opts.headers.authorization,"Bearer fake-radar-read-token");
   return new Response(html);
  });
@@ -57,4 +57,19 @@ test("Radar accepts GitHub Contents base64 JSON and reports safe diagnostic code
  assert.deepEqual(await readRadar(env,async()=>{throw Error("secret must never leak")}),{status:502,error:"radar_github_network"});
  assert.deepEqual(await readRadar(env,async()=>Response.json({...wrapped,path:"another.html"})),{status:502,error:"radar_github_format"});
  assert.deepEqual(await readRadar(env,async()=>new Response("<html>no data</html>")),{status:502,error:"radar_data_invalid"});
+});
+
+test("Radar uses Worker-compatible fetch and refuses redirects without forwarding credentials",async()=>{
+ let calls=0;
+ const original=globalThis.fetch;
+ globalThis.fetch=function(u,options){
+   calls++;
+   assert.equal(u,url);
+   if(options.redirect!=="manual")throw new TypeError("Unsupported redirect mode");
+   return Promise.resolve(new Response(null,{status:302,headers:{location:"https://example.invalid/other"}}));
+ };
+ try{
+   assert.deepEqual(await readRadar(env),{status:502,error:"radar_github_redirect"});
+   assert.equal(calls,1);
+ }finally{globalThis.fetch=original}
 });
