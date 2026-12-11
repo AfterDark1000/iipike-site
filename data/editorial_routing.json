@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-11",
-  "source": "data/editorial_triage/requests/20261211-1350-approved-manual-8.json",
+  "source": "data/editorial_triage/requests/20261211-1350-approved-ordinary-22.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -7068,16 +7068,106 @@
       "group_primary": 1232
     },
     {
+      "sequence": 1234,
+      "pool_id": "n-08871aac599c4eaf",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1235,
+      "pool_id": "n-3d24c21fd81ac397",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1237,
+      "pool_id": "n-394475ebb23c8637",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
       "sequence": 1238,
       "pool_id": "n-03185413e9f51635",
       "lane": "hold",
       "decision": "manual"
     },
     {
+      "sequence": 1243,
+      "pool_id": "n-6de7923783aa69f2",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1244,
+      "pool_id": "n-315d848ea9c1e445",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
       "sequence": 1245,
       "pool_id": "n-898d5e3c36bc08df",
       "lane": "hold",
       "decision": "manual"
+    },
+    {
+      "sequence": 1246,
+      "pool_id": "n-48a325eb4407b4fa",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1247,
+      "pool_id": "n-99c978ae2b923236",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1248,
+      "pool_id": "n-8ee2c7a9922fe3ac",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1249,
+      "pool_id": "n-9c9f8b2a56fa0bb2",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1252,
+      "pool_id": "n-a1300bd540a5e168",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1254,
+      "pool_id": "n-2843d9389b3cf48d",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1255,
+      "pool_id": "n-3216db47d4e571fe",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1256,
+      "pool_id": "n-7cf799a293f9667b",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1257,
+      "pool_id": "n-f012d9ff435b0dde",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1259,
+      "pool_id": "n-e82aed7d62c6c111",
+      "lane": "long",
+      "decision": "bomb"
     },
     {
       "sequence": 1261,
@@ -7092,16 +7182,52 @@
       "decision": "manual"
     },
     {
+      "sequence": 1263,
+      "pool_id": "n-afe1e125f3ba3f14",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
       "sequence": 1264,
       "pool_id": "n-1e9974681ebb3038",
       "lane": "hold",
       "decision": "manual"
     },
     {
+      "sequence": 1265,
+      "pool_id": "n-f9abd0962c4d4a58",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1266,
+      "pool_id": "n-054868e34e5dcf5e",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
       "sequence": 1267,
       "pool_id": "n-44179336b10cdc40",
       "lane": "hold",
       "decision": "manual"
+    },
+    {
+      "sequence": 1268,
+      "pool_id": "n-d07834eb3d561c92",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1269,
+      "pool_id": "n-afce53640cc55b89",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1273,
+      "pool_id": "n-e3f1b9532d5eb847",
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 1274,
@@ -7114,6 +7240,12 @@
       "pool_id": "n-a283a3ed1ddbddd2",
       "lane": "hold",
       "decision": "manual"
+    },
+    {
+      "sequence": 1276,
+      "pool_id": "n-340544e65d6204be",
+      "lane": "long",
+      "decision": "full"
     }
   ]
 }
