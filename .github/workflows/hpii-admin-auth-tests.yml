@@ -30,5 +30,7 @@ jobs:
           node --check admin/auth/hpii-auth-client.js
           node --check admin/auth/gate.js
           node --check admin/radar/editorial.mjs
+          node --check admin/radar/advice.mjs
+          node --check admin/radar/build-report.mjs
       - name: Run mocked GitHub OAuth and action tests
         run: node --test admin-auth-worker/tests/*.test.mjs
