@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-10",
-  "source": "data/editorial_triage/requests/20261210-open-ai_models_day_20261208_09.json",
+  "approved_date": "2026-12-11",
+  "source": "data/editorial_triage/requests/20261211-1350-approved-manual-8.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -7066,6 +7066,54 @@
       "decision": "defer",
       "group": "ai_created_games_arcay_20261210",
       "group_primary": 1232
+    },
+    {
+      "sequence": 1238,
+      "pool_id": "n-03185413e9f51635",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1245,
+      "pool_id": "n-898d5e3c36bc08df",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1261,
+      "pool_id": "n-efc4734a28431e2e",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1262,
+      "pool_id": "n-c55b4fe2aa5402f7",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1264,
+      "pool_id": "n-1e9974681ebb3038",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1267,
+      "pool_id": "n-44179336b10cdc40",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1274,
+      "pool_id": "n-640fe98617a34573",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1275,
+      "pool_id": "n-a283a3ed1ddbddd2",
+      "lane": "hold",
+      "decision": "manual"
     }
   ]
 }
