@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "d28acebe9cdb0eede3424d83a264d991d7ed8a4b",
-  "source_blob_sha": "24af2a2d033ad7501807486465fe36d1202ac64c",
+  "source_commit": "fb554abca55357c34a115aec3424db61e1bfa000",
+  "source_blob_sha": "ab68e8401c6f10b161166b6d575bbcb3fb0ecac7",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»...",
       "published_at_utc": "2026-12-11T01:54:28+00:00"
+    },
+    {
+      "dzen_id": "6b1ab39ac77e7d324b0c9347",
+      "title": "Учёные выяснили, во сколько обойдётся слежка за вами с помощью нейросети",
+      "dzen_url": "https://dzen.ru/a/axqzmsd-fTJLDJNH",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Четверо из пяти участников эксперимента были потрясены хотя бы одним фактом, который искусственный интеллект сумел разыскать об их частной жизни. 1 декабря исследователи из ETH Zurich, Cedar Research и METR опубликовали работу, посвящённую возможностям ИИ в сборе персональных данных...",
+      "published_at_utc": "2026-12-11T04:05:40+00:00"
     },
     {
       "dzen_id": "6b1a54e82680b012bd9320f1",
