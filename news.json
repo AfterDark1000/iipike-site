@@ -13234,5 +13234,31 @@
       "amazon"
     ],
     "products": []
+  },
+  {
+    "title": "Милый бухгалтер? 85 тысяч компаний доверили Claude свои финансы",
+    "summary": "Anthropic и Intuit интегрировали бухгалтерскую книгу QuickBooks с Claude. Нейросеть классифицирует операции, сверяет счета и готовит изменения в финансовых записях. Сервис опробовали более 85 тысяч предприятий.",
+    "published": "2026-12-11",
+    "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "cover": "assets/editorial/claude-quickbooks-accounting-20261208.webp",
+    "rubric": "news",
+    "vk_title": "🧾 Claude устроился работать БУХГАЛТЕРОМ",
+    "vk_summary": "Anthropic и Intuit открыли американским предпринимателям доступ к QuickBooks прямо в чате с нейросетью. Claude сверяет банковские операции, распределяет расходы и готовит изменения в бухгалтерских записях. По умолчанию их утверждает человек.",
+    "published_at_utc": "2026-12-11T08:31:04Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-08",
+    "id": "claude-quickbooks-accounting-20261208",
+    "url": "articles/claude-quickbooks-accounting-20261208/",
+    "topics": [
+      "business",
+      "apps",
+      "finance"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
