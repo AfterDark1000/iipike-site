@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "adff4c4905a0bc0a108c5a301572e3e35dee41a4",
-  "source_blob_sha": "44def9cbb64d3723760a01b14f98fac5cf163052",
+  "source_commit": "a168e931db0daf959eaaee8c9c4eca9cc1756ba8",
+  "source_blob_sha": "be951b1a614278f4185811a307c394b55ff68177",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»...",
       "published_at_utc": "2026-12-11T01:54:28+00:00"
+    },
+    {
+      "dzen_id": "6b1af01a2680b012bd96c5b7",
+      "title": "«Матрица» наоборот: американцы привезли в Лас-Вегас 150 тысяч клеток крысиного мозга и нашли им необычное занятие",
+      "dzen_url": "https://dzen.ru/a/axrwGiaAsBK9lsW3",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американские разработчики привезли в Лас-Вегас живые клетки мозга, чтобы показать, как в будущем можно будет экономить электричество при работе нейросетей. 2 декабря на конференции AWS re:Invent стартап The Biological Computing Co...",
+      "published_at_utc": "2026-12-11T08:25:51+00:00"
     },
     {
       "dzen_id": "6b1ad17e2680b012bd961261",
