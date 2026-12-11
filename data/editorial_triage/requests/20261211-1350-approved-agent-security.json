@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_agent_security_20261211",
+    "title": "Как защитить компьютер от самовольных действий ИИ-агентов",
+    "state": "collecting",
+    "primary_sequence": 1241,
+    "members": [
+      {
+        "sequence": 961,
+        "pool_id": "n-4ab3443b86b01f17"
+      },
+      {
+        "sequence": 1241,
+        "pool_id": "n-a86a7a17168fb62c"
+      }
+    ],
+    "note": "№961 PrismGuard: найти первоисточник и проверить показатели, прежний defer. №1241 AaOS https://arxiv.org/abs/2612.14107 — препринт 9 декабря, экспериментальная архитектура контроля действий агента за его пределами. Сопоставить методы и ограничения, не смешивать результаты. До проверки не открывать редактору."
+  }
+}
