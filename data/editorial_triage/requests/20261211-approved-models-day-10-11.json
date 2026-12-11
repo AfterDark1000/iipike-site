@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261210_11",
+    "title": "Нейросети дня, 10–11 декабря 2026 г.",
+    "state": "ready_for_editor",
+    "primary_sequence": 1270,
+    "members": [
+      {
+        "sequence": 1236,
+        "pool_id": "n-5085980f99ddc5d7"
+      },
+      {
+        "sequence": 1239,
+        "pool_id": "n-436ea6f8e98e4316"
+      },
+      {
+        "sequence": 1240,
+        "pool_id": "n-2f3090a79df6b8bd"
+      },
+      {
+        "sequence": 1250,
+        "pool_id": "n-3ac70b86c0c6f108"
+      },
+      {
+        "sequence": 1251,
+        "pool_id": "n-dc9d43a53113cd5c"
+      },
+      {
+        "sequence": 1253,
+        "pool_id": "n-4d6e3d44f030aeca"
+      },
+      {
+        "sequence": 1258,
+        "pool_id": "n-d89ddece3d0c6908"
+      },
+      {
+        "sequence": 1270,
+        "pool_id": "n-d3c9f6b3b5361e8c"
+      }
+    ],
+    "note": "11.12.2026: главред явно утвердил выпуск из восьми записей, включая пропущенные №1240 и №1253 от 9 декабря: указать фактические даты и пояснить, что это дополнения к выпуску. №1236 Qwen-SVG https://github.com/QwenLM/Qwen-SVG — исследование/демонстрация, проверить веса и лицензию; №1239 QVAC TranscribePsy2 https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages — офлайн, русский, проверить размер и скорость; №1240 https://claude.com/changelog/async-tools-keep-claude-working — асинхронные инструменты API, 9 декабря; №1250/1251 Gemini Transcribe 1/Live 1 https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1 — разные модели, один анонс, проверить лимиты и цены; №1253 https://github.com/SkyworkAI/SkyAudio-V1 — 9 декабря, доступность API; №1258 https://research.callable.com.ai/lipsync — авторская демонстрация, проверить размер, дату и CPU; №1270 https://github.com/OpenSenseNova/SenseNova-Realita — код/LightX2V 10 декабря, веса 2 декабря, проверить фактические условия 24-часового видео. Сверить первоисточники, статус релиза, ограничения, прошлые публикации и оригинальные визуалы. При недостаточном подтверждении согласовать исключение. Главред разрешил включить пропущенные новинки без отдельного догоняющего выпуска."
+  }
+}
