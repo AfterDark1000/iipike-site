@@ -602,6 +602,47 @@
       "note": "8–9.12. №1151 Theta https://weightspacelabs.ai/theta — версии, веса, число моделей и условия опытов. №1171 Vega https://www.nianticspatial.com/blog/vega — лист ожидания; №1173 Muse Ember 1.1 https://research.meta.ai/blog/muse-ember-1-1 — цены и бесплатный доступ. №1200 DreamLite2, №1213 Ideogram, №1221 FLUX 3.1 Video, №1223 Nanbeige4.3-3B: найти оригинальные датированные релизы. №1224 https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B ; №1225 https://huggingface.co/internlm/Sage-Evolve-35B . Сверить лицензии, параметры, доступность; отличать демо от выпуска. №1222 исключён до проверки даты. Nano Banana 3 №1149 отдельно по решению главреда. Открыто по решению главреда 10.12.\n№1222 Tencent PolyGen: анонс 9.12, API ранее; 15 секунд — Flash. Редактор проверяет все релизы по оригиналам, даты, доступ и лицензии; неподтверждённые не публиковать, согласовать исключения."
     },
     {
+      "group": "ai_models_day_20261210_11",
+      "title": "Нейросети дня, 10–11 декабря 2026 г.",
+      "state": "ready_for_editor",
+      "primary_sequence": 1270,
+      "members": [
+        {
+          "sequence": 1236,
+          "pool_id": "n-5085980f99ddc5d7"
+        },
+        {
+          "sequence": 1239,
+          "pool_id": "n-436ea6f8e98e4316"
+        },
+        {
+          "sequence": 1240,
+          "pool_id": "n-2f3090a79df6b8bd"
+        },
+        {
+          "sequence": 1250,
+          "pool_id": "n-3ac70b86c0c6f108"
+        },
+        {
+          "sequence": 1251,
+          "pool_id": "n-dc9d43a53113cd5c"
+        },
+        {
+          "sequence": 1253,
+          "pool_id": "n-4d6e3d44f030aeca"
+        },
+        {
+          "sequence": 1258,
+          "pool_id": "n-d89ddece3d0c6908"
+        },
+        {
+          "sequence": 1270,
+          "pool_id": "n-d3c9f6b3b5361e8c"
+        }
+      ],
+      "note": "11.12: главред утвердил все 8 записей. №1240 Claude Async Tools (API) и №1253 SkyAudio-V1 от 9 декабря включить как пропущенные новинки, явно указать даты. №1236 Qwen-SVG — проверить веса, лицензию и статус демонстрации. №1239 QVAC TranscribePsy2 — офлайн, русский, размер, скорость. №1250/1251 Gemini Transcribe 1/Live 1 — две модели, один анонс, проверить лимиты и цены. №1258 Callable Lipsync — авторское демо, размер, CPU, дата. №1270 SenseNova-Realita — код/LightX2V 10 декабря, веса 2 декабря, проверить условия 24-часового видео. Проверить даты, доступность, оригинальные источники и визуалы, архив и ограничения. При существенном неподтверждении согласовать исключение. Отдельный догоняющий выпуск для №1240/1253 не нужен."
+    },
+    {
       "group": "ai_models_general_20261201_04",
       "title": "Нейросети дня, 1–4 декабря 2026 г.: от индийской нейросети до модели с 2,74 триллиона параметров",
       "state": "ready_for_editor",
