@@ -32,5 +32,7 @@ jobs:
           node --check admin/radar/editorial.mjs
           node --check admin/radar/advice.mjs
           node --check admin/radar/build-report.mjs
+          node --check admin/radar/yandex/panel.mjs
+          node --check admin-auth-worker/src/yandex-read.mjs
       - name: Run mocked GitHub OAuth and action tests
         run: node --test admin-auth-worker/tests/*.test.mjs
