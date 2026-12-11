@@ -18,7 +18,7 @@ async function login(){
 }
 test("Radar fetches only fixed private path, returns data not executable HTML",async()=>{
  const result=await readRadar(env,async(u,opts)=>{
-  assert.equal(u,url);assert.equal(opts.method,"GET");assert.equal(opts.redirect,"error");
+  assert.equal(u,url);assert.equal(opts.method,"GET");assert.equal(opts.redirect,"error");assert.equal(opts.headers.accept,"application/vnd.github+json");
   assert.equal(opts.headers.authorization,"Bearer fake-radar-read-token");
   return new Response(html);
  });
@@ -46,4 +46,15 @@ test("Radar endpoint requires owner session and fixed origin, no arbitrary paths
   assert.equal(result.status,200);assert.equal(result.headers.get("cache-control"),"no-store");
   assert.deepEqual(await result.json(),{ok:true,data});assert.equal(reads,1);
  }finally{globalThis.fetch=saved}
+});
+
+test("Radar accepts GitHub Contents base64 JSON and reports safe diagnostic codes",async()=>{
+ const wrapped={type:"file",path:"dashboard/index.html",encoding:"base64",content:Buffer.from(html).toString("base64")};
+ assert.deepEqual(await readRadar(env,async()=>Response.json(wrapped)),{status:200,data});
+ for(const code of [401,403,404,429]){
+   assert.deepEqual(await readRadar(env,async()=>new Response("private upstream body",{status:code})),{status:502,error:"radar_github_"+code});
+ }
+ assert.deepEqual(await readRadar(env,async()=>{throw Error("secret must never leak")}),{status:502,error:"radar_github_network"});
+ assert.deepEqual(await readRadar(env,async()=>Response.json({...wrapped,path:"another.html"})),{status:502,error:"radar_github_format"});
+ assert.deepEqual(await readRadar(env,async()=>new Response("<html>no data</html>")),{status:502,error:"radar_data_invalid"});
 });
