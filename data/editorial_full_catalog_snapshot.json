@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "dd0134c18b68b852443d19e156e519d4641354e7",
-  "source_blob_sha": "20192e232357e317105659227ff137329a532977",
+  "source_commit": "4cf08ec92e0e12f78d3b705116923d5cac13bbfb",
+  "source_blob_sha": "220968b5d5b5c021ab21510d2610c4c00104646f",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1b9c3b2680b012bd9ab07e",
+      "title": "Стартап за $100 000 000 закрывает свой ИИ-сервис и отдаёт клиентов конкуренту",
+      "dzen_url": "https://dzen.ru/a/axucOyaAsBK9mrB-",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Ещё год назад компания потратила два миллиона долларов только на покупку доменного имени. Американский стартап Anything разрабатывал сервис, в котором любой человек без знаний программирования мог создать собственное приложение, описав его обычными словами. Всё необходимое для запуска предоставляла сама платформа: от генерации программного кода до размещения приложения в интернете и приёма платежей. В 2025 году компа",
+      "published_at_utc": "2026-12-11T15:02:58+00:00"
+    },
     {
       "dzen_id": "6b1b3086c77e7d324b0f7af5",
       "title": "Нейросети нашли необычный способ никогда не спорить с программистами",
