@@ -4,14 +4,20 @@ const LIMIT = 8 * 1024 * 1024;
 
 export async function readRadar(env, fetcher=fetch) {
   if (!env.RADAR_READ_TOKEN) return {status:503,error:"radar_not_configured"};
+  let stage="radar_github_network";
   try {
     const response = await fetcher(URL, {
       method:"GET", redirect:"error", signal:AbortSignal.timeout(15000),
-      headers:{authorization:"Bearer "+env.RADAR_READ_TOKEN,accept:"application/vnd.github.raw+json",
+      headers:{authorization:"Bearer "+env.RADAR_READ_TOKEN,accept:"application/vnd.github+json",
         "x-github-api-version":"2022-11-28","user-agent":"hpii-admin-radar","cache-control":"no-cache"}
     });
-    if (!response.ok || Number(response.headers.get("content-length"))>LIMIT)
-      return {status:502,error:"radar_unavailable"};
+    if (!response.ok) {
+      const code=({401:"radar_github_401",403:"radar_github_403",404:"radar_github_404",429:"radar_github_429"})[response.status] || "radar_github_http";
+      return {status:502,error:code};
+    }
+    if (Number(response.headers.get("content-length"))>LIMIT)
+      return {status:502,error:"radar_too_large"};
+    stage="radar_github_read";
     const reader=response.body.getReader(), decoder=new TextDecoder();
     let length=0, html="";
     for (;;) {
@@ -22,6 +28,18 @@ export async function readRadar(env, fetcher=fetch) {
       html+=decoder.decode(value,{stream:true});
     }
     html+=decoder.decode();
+    stage="radar_github_format";
+    // Standard GitHub Contents API returns a base64 JSON envelope for small files.
+    // Also accept an actual raw HTML body, but never follow a download URL.
+    if (html.trimStart().startsWith("{")) {
+      const file=JSON.parse(html);
+      if(file.type!=="file" || file.path!=="dashboard/index.html" || file.encoding!=="base64" || typeof file.content!=="string")
+        return {status:502,error:"radar_github_format"};
+      const raw=atob(file.content.replace(/\s/g,""));
+      if(raw.length>LIMIT)return {status:502,error:"radar_too_large"};
+      html=new TextDecoder("utf-8",{fatal:true}).decode(Uint8Array.from(raw,c=>c.charCodeAt(0)));
+    }
+    stage="radar_data_invalid";
     const open='<script type="application/json" id="data">', close='</script>';
     const begin=html.indexOf(open), end=html.indexOf(close,begin+open.length);
     if(begin<0||end<0||html.indexOf(open,begin+open.length)!==-1)throw Error("bad data block");
@@ -48,6 +66,6 @@ export async function readRadar(env, fetcher=fetch) {
     }
     return {status:200,data:safe};
   } catch {
-    return {status:502,error:"radar_unavailable"};
+    return {status:502,error:stage};
   }
 }
