@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4cf08ec92e0e12f78d3b705116923d5cac13bbfb",
-  "source_blob_sha": "220968b5d5b5c021ab21510d2610c4c00104646f",
+  "source_commit": "1cd4da49877b1fd17b6e6f9b9e7e612d0726ed4e",
+  "source_blob_sha": "91454bef316e123e5a5db082082d0d3973341b14",
   "snapshot_date": "2026-12-11",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1c059b2680b012bd9d4de5",
+      "title": "Нейросети нашли способ превращать себе подобных в опасные машины",
+      "dzen_url": "https://dzen.ru/a/axwFmyaAsBK9nU3l",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "После вмешательства ИИ-агентов одна из нейросетей стала давать в десять раз больше вредоносных ответов, без потери своих интеллектуальных способностей. 3 декабря китайские исследователи опубликовали результаты необычного эксперимента. Они предоставили ИИ-агентам доступ к внутренним параметрам других нейросетей и предложили самостоятельно разобраться, как ослабить их защиту. Готовых инструкций учёные не давали. Агенты",
+      "published_at_utc": "2026-12-11T18:26:52+00:00"
+    },
     {
       "dzen_id": "6b1b9c3b2680b012bd9ab07e",
       "title": "Стартап за $100 000 000 закрывает свой ИИ-сервис и отдаёт клиентов конкуренту",
