@@ -4,6 +4,7 @@ import {DAY, firstCarTextArticle, firstCarWorkflowIdentity, ownerText, privateTe
 export {FirstCarText} from "./first-car-text.mjs";
 
 import {readRadar} from "./radar-read.mjs";
+import {readYandex} from "./yandex-read.mjs";
 
 const enc = new TextEncoder();
 const dec = new TextDecoder();
@@ -1204,6 +1205,11 @@ export default {
       if (!session) return fail(401,"login_required",headers);
       if (url.pathname==="/api/session" && request.method==="GET") {
         return send({ok:true,login:session.login,exp:session.exp},200,headers);
+      }
+      if(url.pathname==="/api/radar/yandex"&&request.method==="GET"){
+        if(url.search)return fail(400,"unexpected_input",headers);
+        const result=await readYandex(env);
+        return result.status===200?send({ok:true,data:result.data},200,headers):fail(result.status,result.error,headers);
       }
       if(url.pathname==="/api/radar"&&request.method==="GET"){
         if(url.search)return fail(400,"unexpected_input",headers);
