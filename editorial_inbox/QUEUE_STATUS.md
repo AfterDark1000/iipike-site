@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 29 · **Готовы:** 0 · **Ждут интервал:** 29 · **Срочная очередь:** 5 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 417
+**В очереди:** 30 · **Готовы:** 0 · **Ждут интервал:** 30 · **Срочная очередь:** 5 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 7 · **Заблокированы:** 0 · **Опубликованы через site-first:** 417
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -41,6 +41,7 @@
 | **27** | [Нейросети завалили российский музыкальный сервис своими песнями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/kion-music-ai-releases-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 14.12.2026 21:07 (Усть-Катав)**; пауза до 11.12.2026 23:25 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/kion-music-ai-releases-20261209.webp) |
 | **28** | [Mazda подключила нейросеть OpenAI к проектированию автомобилей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mazda-openai-automotive-design-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 14.12.2026 23:07 (Усть-Катав)**; пауза до 11.12.2026 23:25 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mazda-openai-automotive-design-20261209.webp) |
 | **29** | [Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-ai-safety-cant-wait-20261208.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 15.12.2026 07:07 (Усть-Катав)**; пауза до 11.12.2026 23:25 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-safety-cant-wait-20261208.webp) |
+| **30** | [Сбер учит нейросеть чувствовать запах болезней](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-digital-breath-sensing-20261203.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 15.12.2026 09:07 (Усть-Катав)**; пауза до 11.12.2026 23:25 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sber-digital-breath-sensing-20261203.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -49,7 +50,6 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [Китайцы представили робота, который сам меняет батареи, и рассказали, когда такие машины появятся в наших домах](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ubtech-walker-s3-home-robots-20261129.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 09.12.2026 16:25 | Нет |
-| [Сбер учит нейросеть чувствовать запах болезней](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-digital-breath-sensing-20261203.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 12:13 | Нет |
 | [Нейросеть OpenAI попросила наказать её, чтобы будущие версии ИИ не повторяли её ошибок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-update-aware-reasoning-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 12:23 | Нет |
 | [Учёным раздали 400 подписок на Claude Code и проверили, ускорит ли она науку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-code-social-science-rct-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 13:32 | Нет |
 | [Журналистам пригрозили увольнением за отказ пользоваться нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mcclatchy-journalists-mandatory-ai-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 15:35 | Нет |
