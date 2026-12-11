@@ -51,7 +51,19 @@ async function load(){
   $('asof').textContent='iipike.ru · данные по '+last+' включительно';
   for(const id of ['start','end']){$(id).min=first;$(id).max=last}
   setDays(28);
- }catch(e){if(current!==version)return;$('asof').textContent='Статистика недоступна';$('message').textContent=e.message==='radar_not_configured'?'Доступ Радара на сервере ещё не настроен.':'Не удалось загрузить статистику. Попробуйте обновить.';}
+ }catch(e){if(current!==version)return;$('asof').textContent='Статистика недоступна';$('message').textContent=({
+ radar_not_configured:'Доступ Радара на сервере ещё не настроен.',
+ radar_github_401:'GitHub отклонил токен чтения.',
+ radar_github_403:'GitHub запретил чтение файла или ограничил запросы.',
+ radar_github_404:'GitHub не видит файл или токен не имеет доступа к репозиторию.',
+ radar_github_429:'GitHub ограничил частоту запросов.',
+ radar_github_http:'GitHub вернул ошибку.',
+ radar_github_network:'Шлюз не смог соединиться с GitHub.',
+ radar_github_read:'Шлюз не смог прочитать ответ GitHub.',
+ radar_github_format:'GitHub вернул неожиданный формат файла.',
+ radar_data_invalid:'Файл статистики не прошёл проверку формата.',
+ radar_too_large:'Файл статистики превышает допустимый размер.'
+})[e.message] || 'Не удалось загрузить статистику. Попробуйте обновить.';}
 }
 $('reload').addEventListener('click',load);
 window.addEventListener('hpii-admin-authorized',load);
