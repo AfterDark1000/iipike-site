@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>ХПИИ — Радар</title><style>
+:root{color-scheme:dark;--bg:#111722;--panel:#1c2635;--muted:#aab7c9;--web:#8bb5ed;--ai:#51d3b3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f0f4fa;font:15px/1.5 system-ui,sans-serif}main{max-width:1250px;margin:auto;padding:26px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:30px}h2{font-size:20px}h3{font-size:16px}small,.muted{color:var(--muted)}.bar,.cards,.plots{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0}.card,.plot,section{background:var(--panel);border:1px solid #354154;border-radius:12px;padding:18px}.card,.plot{flex:1;min-width:260px}.num{font-size:32px;font-weight:700;font-variant-numeric:tabular-nums}label{display:flex;gap:6px;align-items:center}button,select,input{font:inherit;border:1px solid #52617a;border-radius:6px;padding:7px;background:#263449;color:inherit}button{cursor:pointer}button:hover{background:#3a4b62}section{margin:16px 0;overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid #354154;padding:8px}td:first-child,th:first-child{text-align:left;overflow-wrap:anywhere}td:first-child{max-width:560px}a{color:#a5caff}svg{width:100%;height:auto;display:block}svg text{fill:var(--muted);font-size:11px}footer{margin-top:24px;color:var(--muted)}.web{color:var(--web)}.ai{color:var(--ai)}.warn{color:#ffcb80}
+</style><style id="hpii-auth-style">
+html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
+#hpii-login-gate[hidden]{display:none!important}
+#hpii-login-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f4f1e9;color:#20303a;font:16px/1.5 system-ui,sans-serif}
+.hpii-login-card{background:#fffefb;border:1px solid #d9dfdc;border-radius:16px;padding:26px;max-width:480px;width:100%;box-shadow:0 5px 25px #1b38351a}
+.hpii-login-card h1{font-size:27px;margin:0 0 9px}
+.hpii-login-card p{margin:9px 0 17px}
+#hpii-login-message{padding:12px;border-radius:8px;background:#e6f3ee;overflow-wrap:anywhere}
+#hpii-login-button{background:#146e65;color:white;padding:11px 18px;border:0;border-radius:9px;font:inherit;cursor:pointer}
+#hpii-login-button:disabled{opacity:.55;cursor:default}
+.hpii-login-help{font-size:12px;color:#5f6c71}
+</style><script type="module" src="/admin/auth/gate.js"></script></head><body><main>
+<header><a href="/admin/">← Админка ХПИИ</a><p class="muted">ХРОНИКИ ПИКИРУЮЩЕГО ИИ · ВНУТРЕННЯЯ АНАЛИТИКА</p><h1>Радар / SEO + GEO</h1><p id="asof">Ожидание входа…</p><button id="reload" type="button">Обновить данные</button></header>
+<div class="bar"><button data-days="7">7 дней</button><button data-days="28">28 дней</button><button data-days="90">90 дней</button><button data-days="0">Вся история</button><label>С <input type="date" id="start"></label><label>По <input type="date" id="end"></label></div>
+<p id="message" class="warn" role="status"></p><div id="cards" class="cards"></div><div id="plots" class="plots"></div>
+<section><h2>Детализация</h2><div class="bar"><label>Область <select id="scope"><option value="all_web">Весь веб-поиск</option><option value="generativeAi">ИИ-поиск</option></select></label><label>Разрез <select id="dimension"><option value="page">Страницы</option><option value="country">Страны</option><option value="device">Устройства</option></select></label><label>Сортировка <select id="order"><option value="1">Показы</option><option value="2">Переходы</option></select></label><label>Фильтр <input id="filter" type="search" placeholder="URL или код"></label></div><p id="detailCount" class="muted"></p><table><thead><tr><th>Название</th><th>Показы</th><th>Клики</th><th>CTR</th></tr></thead><tbody id="details"></tbody></table></section>
+<footer>ИИ-поиск входит во весь веб-поиск: показатели не складывать. Пропущенные строки не означают нулевую активность. Разрезы могут быть неполными. HTTP и HTTPS показаны отдельно. CTR считается из суммарных кликов и показов. Данные окончательные по версии Google, но могут уточняться. Сетевых запросов нет; храните файл приватно.</footer>
+</main><script>
+'use strict';
+let D=null, first='', last='', version=0; const scopes=['all_web','generativeAi'], titles=['Весь веб-поиск','ИИ-поиск'], colors=['#8bb5ed','#51d3b3'];
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('ru-RU'), pct=(i,c)=>i?(100*c/i).toLocaleString('ru-RU',{maximumFractionDigits:2})+'%':'—';
+
+function dayShift(s,n){const d=new Date(s+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+function dates(a,b){const out=[];for(let d=a;d<=b;d=dayShift(d,1))out.push(d);return out}
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+function aggregate(scope,ds){let i=0,c=0,rows=0;for(const d of ds){const v=D.scopes[scope][d]?.total;if(v!=null){i+=v[0];c+=v[1];rows++}}return {i,c,rows}}
+function svgEl(tag,attrs){const node=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);return node}
+function graph(ds,metric,title){const box=el('div',undefined,'plot');box.append(el('h2',title));const w=520,h=220,l=48,t=16,b=32,r=12;const svg=svgEl('svg',{viewBox:'0 0 '+w+' '+h,role:'img','aria-label':title});const lines=scopes.map(s=>ds.map(d=>D.scopes[s][d]?.total?.[metric]??null));const max=Math.max(1,...lines.flat().filter(v=>v!==null));const x=n=>l+n*(w-l-r)/Math.max(1,ds.length-1),y=v=>h-b-v*(h-t-b)/max;
+for(let j=0;j<=4;j++){const v=max*j/4;svg.append(svgEl('line',{x1:l,y1:y(v),x2:w-r,y2:y(v),stroke:'#354154'}));const lab=svgEl('text',{x:l-5,y:y(v)+4,'text-anchor':'end'});lab.textContent=fmt(Math.round(v));svg.append(lab)}
+lines.forEach((values,k)=>{let path='',open=false;values.forEach((v,n)=>{if(v===null){open=false;return}path+=(open?' L':' M')+x(n)+' '+y(v);open=true;if(ds.length<=35){const dot=svgEl('circle',{cx:x(n),cy:y(v),r:2.5,fill:colors[k]});const tip=svgEl('title',{});tip.textContent=ds[n]+': '+titles[k]+' — '+fmt(v);dot.append(tip);svg.append(dot)}});svg.append(svgEl('path',{d:path,fill:'none',stroke:colors[k],'stroke-width':2}))});
+[0,Math.floor((ds.length-1)/2),ds.length-1].filter((n,j,a)=>a.indexOf(n)===j).forEach(n=>{const lab=svgEl('text',{x:x(n),y:h-10,'text-anchor':n===0?'start':n===ds.length-1?'end':'middle'});lab.textContent=ds[n].slice(5);svg.append(lab)});box.append(svg);box.append(el('small','Синяя — весь веб-поиск · зелёная — ИИ; единая шкала'));return box}
+function detail(ds){const scope=$('scope').value,dim=$('dimension').value,order=Number($('order').value),filter=$('filter').value.toLowerCase(),map=new Map();for(const d of ds)for(const [key,i,c] of D.scopes[scope][d]?.[dim]??[]){const v=map.get(key)||[0,0];v[0]+=i;v[1]+=c;map.set(key,v)}const rows=[...map].map(([k,[i,c]])=>[k,i,c]).filter(v=>v[0].toLowerCase().includes(filter)).sort((a,b)=>b[order]-a[order]||b[3-order]-a[3-order]||a[0].localeCompare(b[0]));$('detailCount').textContent='Строк: '+rows.length+' (отдельные значения разреза)';const body=$('details');body.replaceChildren();for(const [key,i,c] of rows){const tr=el('tr');tr.append(el('td',key),el('td',fmt(i)),el('td',fmt(c)),el('td',pct(i,c)));body.append(tr)}}
+function render(){if(!D)return;const a=$('start').value,b=$('end').value;if(!a||!b||a>b||a<first||b>last){$('message').textContent='Выберите допустимый диапазон дат.';return}$('message').textContent='';const ds=dates(a,b),cards=$('cards'),plots=$('plots');cards.replaceChildren();plots.replaceChildren();scopes.forEach((s,k)=>{const v=aggregate(s,ds),card=el('div',undefined,'card');card.append(el('h2',titles[k],k?'ai':'web'),el('div',v.rows?fmt(v.i):'Нет строк','num'),el('p','Показы'),el('h3','Переходы: '+(v.rows?fmt(v.c):'—')+' · CTR: '+pct(v.i,v.c)),el('small','Дней со строками: '+v.rows+'/'+ds.length));cards.append(card)});plots.append(graph(ds,0,'Показы по дням'),graph(ds,1,'Переходы по дням'));detail(ds)}
+function setDays(n){if(!D)return;$('end').value=last;$('start').value=n?([first,dayShift(last,1-n)].sort()[1]):first;render()}
+for(const id of ['start','end']) $(id).addEventListener('change',render);
+for(const b of document.querySelectorAll('[data-days]'))b.addEventListener('click',()=>setDays(Number(b.dataset.days)));
+for(const id of ['scope','dimension','order','filter'])$(id).addEventListener('input',render);
+function clear(){++version;D=null;$('cards').replaceChildren();$('plots').replaceChildren();$('details').replaceChildren();$('detailCount').textContent='';$('message').textContent='';$('asof').textContent='Нет загруженных данных'}
+async function load(){
+ if(!document.documentElement.classList.contains('hpii-authorized'))return;
+ clear();const current=version;$('asof').textContent='Загрузка закрытой статистики…';
+ try{
+  const response=await window.HpiiAdminAuth.fetchApi('/api/radar');
+  if(current!==version||!document.documentElement.classList.contains('hpii-authorized'))return;
+  D=response.data;first=Object.keys(D.scopes.all_web).sort()[0];last=D.end;
+  $('asof').textContent='iipike.ru · данные по '+last+' включительно';
+  for(const id of ['start','end']){$(id).min=first;$(id).max=last}
+  setDays(28);
+ }catch(e){if(current!==version)return;$('asof').textContent='Статистика недоступна';$('message').textContent=e.message==='radar_not_configured'?'Доступ Радара на сервере ещё не настроен.':'Не удалось загрузить статистику. Попробуйте обновить.';}
+}
+$('reload').addEventListener('click',load);
+window.addEventListener('hpii-admin-authorized',load);
+window.addEventListener('hpii-admin-signout',clear);
+new MutationObserver(()=>{if(!document.documentElement.classList.contains('hpii-authorized'))clear()}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+if(document.documentElement.classList.contains('hpii-authorized'))load();
+</script></body></html>
