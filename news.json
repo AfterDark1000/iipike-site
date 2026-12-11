@@ -13140,5 +13140,31 @@
       "flux",
       "ideogram"
     ]
+  },
+  {
+    "title": "Нейросети нашли способ превращать себе подобных в опасные машины",
+    "summary": "В исследовательском эксперименте ИИ-агенты ослабляли и восстанавливали защиту других нейросетей с заранее предоставленным доступом к их внутренним параметрам.",
+    "published": "2026-12-11",
+    "source_url": "https://arxiv.org/abs/2612.05484",
+    "cover": "assets/editorial/llm-agents-autonomous-model-safety-20261203.webp",
+    "rubric": "skynet",
+    "vk_title": "🔓 ИИ-агенты научились самостоятельно снимать и восстанавливать ЗАЩИТУ нейросетей",
+    "vk_summary": "Китайские исследователи выяснили, что искусственный интеллект способен изменять защитные механизмы других моделей практически без потери их обычных способностей.",
+    "published_at_utc": "2026-12-11T02:01:13Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-03",
+    "id": "llm-agents-autonomous-model-safety-20261203",
+    "url": "articles/llm-agents-autonomous-model-safety-20261203/",
+    "topics": [
+      "safety",
+      "agents",
+      "models"
+    ],
+    "companies": [
+      "alibaba"
+    ],
+    "products": [
+      "qwen"
+    ]
   }
 ]
