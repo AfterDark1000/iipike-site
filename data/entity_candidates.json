@@ -733,6 +733,18 @@
           "source_url": "https://pnzgu.ru/news/2026/12/7/13193956"
         }
       ]
+    },
+    {
+      "key": "ntechlab",
+      "name": "NtechLab",
+      "status": "candidate",
+      "first_seen": "2026-12-11",
+      "evidence": [
+        {
+          "article_id": "ntechlab-findface-missing-people-brics-20261209",
+          "source_url": "https://ntechlab.ru/iskusstvennyy-intellekt-ntechlab-pomog"
+        }
+      ]
     }
   ],
   "products": [
@@ -1500,6 +1512,19 @@
         {
           "article_id": "fortnite-epic-games-ai-backlash-20261207",
           "source_url": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning"
+        }
+      ]
+    },
+    {
+      "key": "findface",
+      "name": "FindFace",
+      "company": "ntechlab",
+      "status": "candidate",
+      "first_seen": "2026-12-11",
+      "evidence": [
+        {
+          "article_id": "ntechlab-findface-missing-people-brics-20261209",
+          "source_url": "https://ntechlab.ru/iskusstvennyy-intellekt-ntechlab-pomog"
         }
       ]
     }
