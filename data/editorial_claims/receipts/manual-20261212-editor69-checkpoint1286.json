@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261212-editor69-checkpoint1286.json",
+  "request_sha256": "22f9ae15a3a05e3b02d6334553b6e983efb7207344a758e1c4ee31027622c8b4",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-c530ccf1893932c2",
+  "pool_sequence": 1286,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-12T04:21:51.886427+00:00",
+  "note": "Официальный релиз 11.12 https://openai.com/index/introducing-gpt-6-3-astra/ подтверждён. Persistent mode в Codex и Responses API; API beta, deadline 24h (https://developers.openai.com/api/docs/guides/persistent-reasoning), анонс говорит иногда больше суток. Нативные аудио/видео в Work/Codex, rollout Plus/Pro/Business/Edu/Enterprise, 3x включённый объём для Plus/Pro/Business, API $8/$0.40/$40 за млн токенов. В опубликованных сравнениях Terminal-Bench 67.3% $4.40 против Fable 65.8% $49.98, AA Index Fable впереди. Help Center подтверждает раздельную доступность Work/Codex. Перелинковка dzen_id 6afd522e499f5e349075e078 (релиз 6.2) и 6b05386b872377540054ae1c (обычный чат). Реальный тест редакцией не проводился. Черновик ожидает главреда."
+}
