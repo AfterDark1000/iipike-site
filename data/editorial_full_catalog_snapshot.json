@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "130c33687bc7ec1b7c1669afe279b8aec0a8b005",
-  "source_blob_sha": "eb3e93e824d802033a12c944407d84b2dbf44884",
+  "source_commit": "4928df95cceff96cb65f7c03d40a255efa849f33",
+  "source_blob_sha": "9adca3f960056ee7e1316b96dc424135c56ab4ed",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов...",
       "published_at_utc": "2026-12-12T06:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b1c7d522680b012bd9ff46f",
+      "title": "В ChatGPT появился видеоредактор CapCut. Теперь ролики можно монтировать текстовыми командами",
+      "dzen_url": "https://dzen.ru/a/axx9UiaAsBK9n_Rv",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Загружаете несколько видео, объясняете, что из них нужно собрать, и получаете смонтированный ролик, который можно дальше редактировать. 30 ноября CapCut объявила о запуске своего плагина для ChatGPT. После...",
+      "published_at_utc": "2026-12-12T10:01:16+00:00"
     },
     {
       "dzen_id": "6b1c60d1c77e7d324b16a394",
