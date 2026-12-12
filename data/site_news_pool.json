@@ -19270,12 +19270,12 @@
       "summary": "11 декабря OpenAI начала развёртывать GPT‑6.3 Astra в ChatGPT и Codex на платных планах и выпустила модель в API. Новый режим persistent mode для Codex и Responses API даёт модели несколько часов на одно поручение, иногда больше суток, по заявлению OpenAI. Зацепка для редактора: проверить на реальной многошаговой задаче, сколько ручных «продолжай» исчезает. Не путать развёртывание самой модели с доступностью режима на конкретном аккаунте.",
       "origin": "Астра — подстраховка добытчика ХПИИ",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-12T04:09:09+00:00",
       "review_started_at": "2026-12-12T04:21:51.886427+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Официальный релиз 11.12 https://openai.com/index/introducing-gpt-6-3-astra/ подтверждён. Persistent mode в Codex и Responses API; API beta, deadline 24h (https://developers.openai.com/api/docs/guides/persistent-reasoning), анонс говорит иногда больше суток. Нативные аудио/видео в Work/Codex, rollout Plus/Pro/Business/Edu/Enterprise, 3x включённый объём для Plus/Pro/Business, API $8/$0.40/$40 за млн токенов. В опубликованных сравнениях Terminal-Bench 67.3% $4.40 против Fable 65.8% $49.98, AA Index Fable впереди. Help Center подтверждает раздельную доступность Work/Codex. Перелинковка dzen_id 6afd522e499f5e349075e078 (релиз 6.2) и 6b05386b872377540054ae1c (обычный чат). Реальный тест редакцией не проводился. Черновик ожидает главреда."
+      "closed_at": "2026-12-12T04:55:57+00:00",
+      "article_id": "openai-gpt-63-astra-20261211",
+      "note": "Главред утвердил статью с Markdown-таблицей сравнений и перелинковкой в разделе доступности. Story, Threads, X и ВК сохранены и проверены."
     },
     {
       "id": "n-5e36b597f9ce1500",
