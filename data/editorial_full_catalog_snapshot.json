@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "b25804f69aa1f4ae544c0a6a80435a00fb6d7380",
-  "source_blob_sha": "6db76b54f5afaddb5e5beb2cbca144239899582b",
+  "source_commit": "dfcd8eaccfa36efc76788b79791d2d59dfef6f8f",
+  "source_blob_sha": "737116d9eec267234202909c89e06c5dfcbe83cc",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ced8f7bff5b088d08902e",
+      "title": "Кто оказался самым прожорливым пользователем ИИ?",
+      "dzen_url": "https://dzen.ru/a/axztj3v_WwiNCJAu",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "На один запрос ИИ-агента расходуется в среднем в 24 раза больше токенов, чем на запрос обычного пользователя. 8 декабря OpenRouter, платформа для доступа к нейросетям разных разработчиков, опубликовала годовой отчёт...",
+      "published_at_utc": "2026-12-12T16:02:11+00:00"
+    },
     {
       "dzen_id": "6b1ce2e62680b012bda23a3f",
       "title": "OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки",
