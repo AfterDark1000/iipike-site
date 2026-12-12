@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1277,
+      "pool_id": "n-09527622a9832279",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1299,
+      "pool_id": "n-c929a7cce0c9ad7b",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1303,
+      "pool_id": "n-2b1b5eee10e1c7ea",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1283,
+      "pool_id": "n-c08fea613bc193b3",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1291,
+      "pool_id": "n-632c9efdc0cd86aa",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1290,
+      "pool_id": "n-5d49fb6c0774efdf",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1296,
+      "pool_id": "n-38933a5d29294780",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1281,
+      "pool_id": "n-1da7d8d014844a5c",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1289,
+      "pool_id": "n-a2d96c207c77abdf",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1298,
+      "pool_id": "n-91ae0ea2c2932b58",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1300,
+      "pool_id": "n-6dab4c1139df0bb1",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1301,
+      "pool_id": "n-bab0e18b2802152d",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1305,
+      "pool_id": "n-70ce631124eee384",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1313,
+      "pool_id": "n-4bc015d92e38832a",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1316,
+      "pool_id": "n-f0868eae51a6437d",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1324,
+      "pool_id": "n-7f1bf929fb415104",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1279,
+      "pool_id": "n-4009cd96dd729370",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1317,
+      "pool_id": "n-66415290ab7fec59",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1285,
+      "pool_id": "n-bf0be176bbdb2411",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1327,
+      "pool_id": "n-307acda1df6071a1",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1328,
+      "pool_id": "n-c155b2e8d786062e",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1321,
+      "pool_id": "n-b4d9fadf45b020fe",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1332,
+      "pool_id": "n-f5220dab8f55b741",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1271,
+      "pool_id": "n-31a055de7772237c",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти оригинальный код и конфигурацию смартфона, проверить воспроизводимость 20 токенов/с и размер модели."
+    },
+    {
+      "sequence": 1287,
+      "pool_id": "n-5e36b597f9ce1500",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти оригинальный отчет VK AI Red Team, методику и подтверждение экономического эффекта."
+    },
+    {
+      "sequence": 1292,
+      "pool_id": "n-46bdec8276a7df42",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти оригинальное заявление инженера Google об увольнении, дату, стаж и мотивы."
+    },
+    {
+      "sequence": 1295,
+      "pool_id": "n-aadd54951392e42a",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Проверить работоспособность OpenFace, код, демонстрацию и принцип децентрализованного хранения."
+    },
+    {
+      "sequence": 1302,
+      "pool_id": "n-13dfe6ecc32a169e",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти оригинальное свидетельство Джоша Сентерса и проверить, какие действия Claude выполнил и с какими разрешениями."
+    },
+    {
+      "sequence": 1309,
+      "pool_id": "n-2897b37b16cddc49",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Проверить оригинал фильма Astra, роль автора, время работы, заявленную стоимость."
+    },
+    {
+      "sequence": 1314,
+      "pool_id": "n-f6fe67bf7397c91d",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Сверить Infrawatch и CrowdStrike, даты, масштаб, роль ARTEX и новизну относительно №589 и №1329."
+    },
+    {
+      "sequence": 1318,
+      "pool_id": "n-10d291f4a48378d7",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти первоисточник Unitree RobotSkills, дату релиза, поддерживаемые роботы и реальные демонстрации."
+    },
+    {
+      "sequence": 1319,
+      "pool_id": "n-1349a0415224ea4c",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Найти оригинальное исследование спутниковых измерений загрязнения, связь с дата-центром и методику."
+    },
+    {
+      "sequence": 1320,
+      "pool_id": "n-86d36758da2551a3",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Установить дату олимпиады, организатора, командные и индивидуальные результаты."
+    },
+    {
+      "sequence": 1323,
+      "pool_id": "n-a559609309f41da0",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Открыть оригинальный отчет AMD MOAT https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html; сверить 127 переносов, 119 PR, 38 принятых, методику и дату. После подтверждения рекомендован bomb."
+    },
+    {
+      "sequence": 1329,
+      "pool_id": "n-b2b515ad297e5ac3",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Сверить отчет CrowdStrike с №1314 и прежними публикациями ARTEX; установить новую информацию и роль ИИ."
+    },
+    {
+      "sequence": 1330,
+      "pool_id": "n-d5827ccf0e7b05c3",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "verification_task": "Проверить исходный отчет, даты основной волны и раскрытия, число репозиториев и механизм."
+    }
+  ]
+}
