@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T07:41:03.914547Z",
+  "updated_at": "2026-12-12T11:28:47.805475Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-12T07:41:03.914547Z",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
       "error": null,
       "fresh_matches": 5
     },
@@ -19,22 +19,22 @@
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "mk",
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-12T07:41:03.914547Z",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 4
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-12T07:41:03.914547Z",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-12T07:41:03.914547Z",
-      "last_success_at": "2026-12-12T07:41:03.914547Z",
+      "checked_at": "2026-12-12T11:28:47.805475Z",
+      "last_success_at": "2026-12-12T11:28:47.805475Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 5
     }
   ],
   "generator": {
@@ -77,10 +77,69 @@
   },
   "usage": {
     "date": "2026-12-12",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "6c8a50ce01a35f23d4f50ccc",
+      "title": "OpenAI готовится к IPO в 2027 году, но отстаёт от плана корпоративных продаж на 42%",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/12/openai-gotovitsia-k-ipo-v-2027-godu-no-otstaet-ot-plana-korporativnyx-prodaz-na-42.html",
+      "published_at": "2026-12-12T10:31:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T11:28:47.805475Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Затраты клиентов на модель Astra оказались на 95% ниже, чем на прошлую версию. Цифра впечатляет, особенно перед планами на IPO.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-12T11:28:47.805475Z",
+      "reason": "Выделено резкое падение расходов конкретных клиентов на новую модель.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T11:28:47.805475Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "f860e9a28f255f3e08c19b7a",
+      "title": "Google начала продажи умных очков с Gemini, которые работают даже с iPhone",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/12/google-nacala-prodazi-umnyx-ockov-s-gemini-kotorye-rabotaiut-daze-s-iphone.html",
+      "published_at": "2026-12-12T08:43:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T11:28:47.805475Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "2c4f8aaa99e2140c7931a3de",
+      "title": "Просто нечто: вышла OpenAI GPT-6.3 Astra с поддержкой видео и звука. Модель может работать над сложными задачами больше суток",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/prosto_nechto_vyshla_openai_gpt_6_3_astra_s_podderzhkoy_video_i_zvuka_model_mozhet_rabotat_nad_slozh/",
+      "published_at": "2026-12-12T08:30:00Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T11:28:47.805475Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Стоимость одной задачи в $4,40 против почти пятидесяти у конкурента выглядит сильно. Любопытно, на каких именно тестах такая разница получалась.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-12T11:28:47.805475Z",
+      "reason": "Упоминается заметная разница в цене выполнения задачи по сравнению с аналогом.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T11:28:47.805475Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "b29d70a83d4f3b0e3615d4a6",
       "title": "Всего пять минут вместо нескольких часов. GPT-6.3 очень быстро создала целую игру, в отличие от Fable 5.2",
@@ -207,10 +266,14 @@
       "first_seen_at": "2026-12-11T21:22:11.946475Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, что на ICAIC не было единственно правильного решения. Студенты просто искали самый эффективный способ в жестких условиях.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-12T11:28:47.805475Z",
+      "reason": "Задета деталь про отсутствие единственно верного ответа на олимпиаде.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T11:28:47.805475Z"
     },
     {
       "id": "b828562cf39093bb69f85aeb",
