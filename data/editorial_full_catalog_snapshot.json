@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a3a31da67fcd4d93d3aaf7ad942f079542a70fa8",
-  "source_blob_sha": "c3415273436f0227b6392f00f8eafe6eb064663c",
+  "source_commit": "130c33687bc7ec1b7c1669afe279b8aec0a8b005",
+  "source_blob_sha": "eb3e93e824d802033a12c944407d84b2dbf44884",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов...",
       "published_at_utc": "2026-12-12T06:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b1c60d1c77e7d324b16a394",
+      "title": "Милый бухгалтер? 85 тысяч компаний доверили Claude свои финансы",
+      "dzen_url": "https://dzen.ru/a/axxg0cd-fTJLFqOU",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американские предприятия поручили нейросети работу со своей бухгалтерией. 8 декабря Anthropic и американская финансово-технологическая компания Intuit открыли общий доступ к бухгалтерскому сервису QuickBooks непосредственно внутри Claude...",
+      "published_at_utc": "2026-12-12T08:00:58+00:00"
     },
     {
       "dzen_id": "6b1c41762680b012bd9ea1f3",
