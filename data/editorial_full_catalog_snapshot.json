@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "dfcd8eaccfa36efc76788b79791d2d59dfef6f8f",
-  "source_blob_sha": "737116d9eec267234202909c89e06c5dfcbe83cc",
+  "source_commit": "3a1020a455863f73fc059742087846ab87c4ef33",
+  "source_blob_sha": "4fcf7f3a401f9bb266ee93ee29cbd3b8ae07971e",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1d56e6c869a865ec46fae4",
+      "title": "ElevenLabs нашла необычный способ подбирать голоса для героев фильмов и игр",
+      "dzen_url": "https://dzen.ru/a/ax1W5shpqGXsRvrk",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Чтобы придумать голос герою мультфильма, теперь достаточно загрузить его изображение. 7 декабря ElevenLabs обновила творческую платформу ElevenCreative Flows, объединив генерацию видео, озвучку и монтаж в одном рабочем пространстве...",
+      "published_at_utc": "2026-12-12T18:15:40+00:00"
+    },
     {
       "dzen_id": "6b1ced8f7bff5b088d08902e",
       "title": "Кто оказался самым прожорливым пользователем ИИ?",
