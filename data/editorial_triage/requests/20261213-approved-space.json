@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_russian_space_20261213",
+    "title": "ИИ на орбите: от отчётов космонавтов до проектирования станции",
+    "state": "collecting",
+    "primary_sequence": 1311,
+    "members": [
+      {
+        "sequence": 1282,
+        "pool_id": "n-dc7e180cff033da2"
+      },
+      {
+        "sequence": 1311,
+        "pool_id": "n-652ecccee7e98fa2"
+      },
+      {
+        "sequence": 1326,
+        "pool_id": "n-45e39547bc81fa29"
+      }
+    ],
+    "note": "Главред 13.12 утвердил группу. №1311 — GigaChat на МКС, найти заявление Роскосмоса, проверить сотни отчётов и экономию времени. №1282 — планы автоматизации РОС, №1326 — проектирование станции, проверить даты и конкретный результат. Сверить прежние №621 (закрыт маршрутом hold) и №688 (full), не включать без отдельного решения. До подтверждения и утверждения готовности не открывать."
+  }
+}
