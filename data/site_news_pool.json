@@ -19261,6 +19261,21 @@
       "closed_at": null,
       "article_id": null,
       "note": ""
+    },
+    {
+      "id": "n-c530ccf1893932c2",
+      "sequence": 1286,
+      "title": "OpenAI выпустила GPT‑6.3 Astra: в Codex одно задание теперь может идти больше суток",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "11 декабря OpenAI начала развёртывать GPT‑6.3 Astra в ChatGPT и Codex на платных планах и выпустила модель в API. Новый режим persistent mode для Codex и Responses API даёт модели несколько часов на одно поручение, иногда больше суток, по заявлению OpenAI. Зацепка для редактора: проверить на реальной многошаговой задаче, сколько ручных «продолжай» исчезает. Не путать развёртывание самой модели с доступностью режима на конкретном аккаунте.",
+      "origin": "Астра — подстраховка добытчика ХПИИ",
+      "priority": "high",
+      "status": "queued",
+      "added_at": "2026-12-12T04:09:09+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
     }
   ]
 }
