@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 27 · **Готовы:** 0 · **Ждут интервал:** 27 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 420
+**В очереди:** 28 · **Готовы:** 0 · **Ждут интервал:** 28 · **Срочная очередь:** 2 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 7 · **Заблокированы:** 0 · **Опубликованы через site-first:** 420
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -39,6 +39,7 @@
 | **25** | [Mazda подключила нейросеть OpenAI к проектированию автомобилей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mazda-openai-automotive-design-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 14.12.2026 23:07 (Усть-Катав)**; пауза до 12.12.2026 11:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mazda-openai-automotive-design-20261209.webp) |
 | **26** | [Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-ai-safety-cant-wait-20261208.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 15.12.2026 07:07 (Усть-Катав)**; пауза до 12.12.2026 11:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-safety-cant-wait-20261208.webp) |
 | **27** | [Сбер учит нейросеть чувствовать запах болезней](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sber-digital-breath-sensing-20261203.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 15.12.2026 09:07 (Усть-Катав)**; пауза до 12.12.2026 11:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sber-digital-breath-sensing-20261203.webp) |
+| **28** | [OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-63-astra-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 15.12.2026 11:07 (Усть-Катав)**; пауза до 12.12.2026 11:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-63-astra-20261211.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -53,7 +54,6 @@
 | [Исследователи выяснили, сколько минут нужно нейросети для захвата сети целой компании](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/silverfort-ai-attack-lab-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 15:36 | Нет |
 | [Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/fortnite-epic-games-ai-backlash-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 10.12.2026 22:13 | Нет |
 | [Российская нейросеть помогла найти тысячи людей, пропавших без вести](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ntechlab-findface-missing-people-brics-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 11.12.2026 12:10 | Нет |
-| [OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-63-astra-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 12.12.2026 09:54 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
