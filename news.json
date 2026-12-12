@@ -13487,5 +13487,33 @@
       "chatgpt",
       "dots"
     ]
+  },
+  {
+    "title": "GitHub обошёл Claude Code благодаря одной хитрости",
+    "summary": "Copilot Fusion распределяет работу между нейросетями и занял первое место в рейтинге Artificial Analysis при втрое меньших затратах на тестовое задание, чем Claude Code с Opus 5.5 Max.",
+    "published": "2026-12-12",
+    "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "cover": "assets/editorial/github-copilot-fusion-20261207.webp",
+    "rubric": "news",
+    "vk_title": "🧠 GitHub собрал КОМАНДУ из нейросетей для написания кода",
+    "vk_summary": "Copilot Fusion самостоятельно распределяет задачи между ИИ-моделями. В независимом рейтинге программирующих агентов система заняла первое место, потратив втрое меньше средств на задание, чем Claude Code с Opus 5.5 Max.",
+    "published_at_utc": "2026-12-12T10:01:18Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-07",
+    "id": "github-copilot-fusion-20261207",
+    "url": "articles/github-copilot-fusion-20261207/",
+    "topics": [
+      "agents",
+      "development"
+    ],
+    "companies": [
+      "github",
+      "microsoft",
+      "anthropic"
+    ],
+    "products": [
+      "copilot",
+      "claude-code"
+    ]
   }
 ]
