@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-11T18:42:34Z",
-  "status": "partial",
+  "generated_at_utc": "2026-12-12T17:23:01Z",
+  "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
@@ -15,135 +15,233 @@
       "channel": "Shivalex Lab Experiment ",
       "published_at": "2026-12-11T01:30:22Z",
       "duration_seconds": 43,
-      "views": 461951,
-      "likes": 2445,
-      "subscribers": 53600,
+      "views": 623677,
+      "likes": 3124,
+      "subscribers": 55100,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-11T18:42:34Z",
+      "statistics_checked_at": "2026-12-12T17:23:01Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": null,
-      "rank_score": 12.01,
+      "growth_views_per_hour": 7132.6,
+      "rank_score": 16.99,
       "viral_status": "candidate_verified_stats",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "JtvCN8Eg9fU",
-      "url": "https://www.youtube.com/shorts/JtvCN8Eg9fU",
-      "title": "elizabeth warren has some questions for jensen huang",
-      "channel": "Saturday Night Live",
-      "published_at": "2026-12-06T05:21:36Z",
-      "duration_seconds": 124,
-      "views": 824700,
-      "likes": 20504,
-      "subscribers": 17600000,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-11T18:42:34Z",
-      "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": null,
-      "rank_score": 8.77,
-      "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "Мужчина в костюме и галстуке за трибуной председателя обращается к аудитории, затем в кадре появляется женщина в синем пиджаке за столом с табличкой 'MS. WARREN', которая активно жестикулирует и говорит; далее чередуются планы выступающих и реакция зала.",
-        "observed_audio": "Мужской голос произносит вступительную речь, звучит смех и аплодисменты из зала, затем включается диалог двух спикеров с эмоциональными интонациями.",
-        "hook_0_3s": "Председатель в костюме говорит в микрофон на фоне зала с надписью 'MR. SCOTT CHAIRMAN'.",
+        "observed_visuals": "Мужчина в зеленом джемпере смешивает воду, зубную пасту, шампунь и лимон в стакане, после чего поджигает содержимое с помощью спички, вызывая яркое пламя.",
+        "observed_audio": "Динамичная фоновая музыка с индийскими мотивами и звуковыми эффектами смешивания и горения.",
+        "hook_0_3s": "Начало с демонстрации готового процесса горения смеси в стакане, привлекающее внимание зрителя резким действием.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Мужчина говорит за трибуной.",
-            "editing": "Статичный средний план.",
+            "visible_action": "Руки добавляют зубную пасту в стакан с водой.",
+            "editing": "Быстрая нарезка действий.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:01",
+            "visible_action": "Добавление содержимого пакетика в стакан.",
+            "editing": "Прямая склейка кадров процесса.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:02",
+            "visible_action": "Выжимание лимона в стакан.",
+            "editing": "Ускоренная смена кадров.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:04",
+            "visible_action": "Перемешивание жидкости ложкой.",
+            "editing": "Стандартная склейка ракурса.",
             "confidence": "seen"
           },
           {
             "time": "00:05",
-            "visible_action": "Женщина в синем пиджаке резко поворачивается и начинает говорить с активной жестикуляцией.",
-            "editing": "Монтажная склейка на другого спикера.",
+            "visible_action": "Поджог содержимого стакана, вспыхивает пламя.",
+            "editing": "Акцент на кульминации эксперимента.",
             "confidence": "seen"
           },
           {
-            "time": "01:28",
-            "visible_action": "Мужчина в очках за трибуной слушает и отвечает.",
-            "editing": "Смена кадра на спикера за трибуной.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Пародийное политическое шоу в формате парламентских слушаний с резкими диалогами, динамичной сменой планов и реакцией аудитории.",
-        "transfer_to_hpii": "Использовать формат 'пародийного допроса эксперта по ИИ' для обсуждения алгоритмических галлюцинаций в виде сатирического диалога между разработчиком и регулятором.",
-        "what_not_to_copy": "Копирование конкретных политических образов, костюмов и дословных реплик оригинального видео.",
-        "limitations": "Анализ базируется на визуальном и звуковом ряде фрагмента без учета полного контекста и сценария шоу.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-11T18:42:43Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "eJcEkganCwY",
-      "url": "https://www.youtube.com/shorts/eJcEkganCwY",
-      "title": "Science Magic Show 🧪✨ | Amazing Science Experiments That Look Like Magic! 😱 #scienceforkids",
-      "channel": "Suraj Bhardwaj",
-      "published_at": "2026-12-11T14:00:19Z",
-      "duration_seconds": 31,
-      "views": 689,
-      "likes": 6,
-      "subscribers": 19,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-11T18:42:34Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": null,
-      "rank_score": 5.41,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Мужчина в темной спортивной кофте стоит перед столом, на котором стоят два бумажных стаканчика и лежит помидор. За ним белая доска с формулами.",
-        "observed_audio": "Мужчина говорит на хинди, звучит закадровый фоновый голос или музыка",
-        "hook_0_3s": "Мужчина стоит у стола со стаканчиками и помидором, приветствуя зрителя разговорной речью",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Мужчина стоит перед столом со стаканчиками и помидором",
-            "editing": "Прямая склейка",
+            "time": "00:06",
+            "visible_action": "Мужчина показывает бутылку воды перед стаканом.",
+            "editing": "Переход к демонстрации процесса с ведущим в кадре.",
             "confidence": "seen"
           },
           {
             "time": "00:10",
-            "visible_action": "Мужчина накрывает стаканчиками помидор",
-            "editing": "Прямая склейка",
+            "visible_action": "Заливание воды в стакан.",
+            "editing": "Пошаговая демонстрация рецепта.",
             "confidence": "seen"
           },
           {
-            "time": "00:18",
-            "visible_action": "Мужчина показывает пустой стакан",
-            "editing": "Прямая склейка",
+            "time": "00:15",
+            "visible_action": "Добавление зубной пасты из тюбика в стакан.",
+            "editing": "Последовательный монтаж.",
             "confidence": "seen"
           },
           {
-            "time": "00:25",
-            "visible_action": "Демонстрация фокуса с помидором под стаканом",
-            "editing": "Прямая склейка",
+            "time": "00:22",
+            "visible_action": "Вливание зеленого шампуня из саше.",
+            "editing": "Ритмичная смена кадров под музыку.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:28",
+            "visible_action": "Выжимание половины лимона в стакан.",
+            "editing": "Крупный план процесса.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:34",
+            "visible_action": "Помешивание смеси ложкой.",
+            "editing": "Динамичное чередование планов.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:40",
+            "visible_action": "Поднесение горящей спички и появление огня со знаком гало.",
+            "editing": "Финальная точка с графическим подтверждением успеха.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Фокус с предметами на столе с демонстрацией ловкости рук и элементами вовлечения аудитории",
-        "transfer_to_hpii": "Использование формата интерактивного фокуса для демонстрации непредсказуемости генерации ИИ, где зритель угадывает, под каким стаканом скрывается результат работы нейросети",
-        "what_not_to_copy": "Копировать фокусы с помидорами и стаканами, а также дословные жесты и манипуляции",
-        "limitations": "Часть быстрых манипуляций со стаканчиками может быть не видна из-за низкого FPS или ракурса",
+        "format_mechanic": "Видео демонстрирует пошаговый химический или псевдонаучный лайфхак с быстрой сменой ингредиентов и визуально ярким финалом для удержания внимания.",
+        "transfer_to_hpii": "Использовать динамичный формат демонстрации 'сложного процесса за минуту' для подачи новостей об ИИ: например, быстрое смешивание разных нейросетей в одном интерфейсе с неожиданным финальным результатом.",
+        "what_not_to_copy": "Не стоит копировать химические эксперименты с бытовой химией, так как они могут быть небезопасны и не относятся к технологиям.",
+        "limitations": "Ролик носит развлекательный характер, реальная применимость показанной реакции не проверена.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-11T18:42:47Z",
+      "analyzed_at_utc": "2026-12-12T17:23:07Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "kwnDW0eVoes",
+      "url": "https://www.youtube.com/shorts/kwnDW0eVoes",
+      "title": "Relatable #ytshorts #shorts #funny #comedy #shortsfeed",
+      "channel": "Mudu_29 vlogs ",
+      "published_at": "2026-12-11T12:58:08Z",
+      "duration_seconds": 13,
+      "views": 13654,
+      "likes": 55,
+      "subscribers": 3400,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-12T17:23:01Z",
+      "is_confirmed_short": false,
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 433.6,
+      "rank_score": 11.11,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Мужчина в розовой кофте лежит на кровати с телефоном в руке, на экране меняется время от ночи к утру под звуки храпа и будильника.",
+        "observed_audio": "Звуки храпа, затем резкий звук будильника на отметке 8:30 утра.",
+        "hook_0_3s": "Мужчина лежит в постели с телефоном в руке под текстом о планах лечь пораньше.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:02",
+            "visible_action": "Мужчина лежит на кровати с телефоном в руке.",
+            "editing": "Статичный кадр с наложенным текстом.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:08",
+            "visible_action": "Смена времени на экране (7:00, 7:30, 8:15) пока человек спит.",
+            "editing": "Монтажные переходы с показом таймкодов на экране.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09 - 00:12",
+            "visible_action": "Наступление 8:30 утра, срабатывание будильника.",
+            "editing": "Резкая смена кадра/эффект будильника.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Демонстрация жизненной ситуации через таймлапс с нарастающим звуковым сопровождением и финальным триггером.",
+        "transfer_to_hpii": "Использование таймлапса ожидания для демонстрации бессмысленности рутинных действий при ожидании обновления ИИ-модели или генерации тяжелого запроса.",
+        "what_not_to_copy": "Бытовой сюжет со сном и храпом.",
+        "limitations": "Кадры сменяются дискретно, точные движения между часами не установлены.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-12T17:23:10Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "sSKzCjJ0Nxw",
+      "url": "https://www.youtube.com/shorts/sSKzCjJ0Nxw",
+      "title": "How Electricity Is Generated ⚡ | Amazing Generator & Hydroelectric Dam Explained!",
+      "channel": "TinyTime 3D ",
+      "published_at": "2026-12-12T11:11:48Z",
+      "duration_seconds": 148,
+      "views": 1154,
+      "likes": 31,
+      "subscribers": 10,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-12T17:23:01Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": null,
+      "rank_score": 5.85,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "Animated video showing a character in a dark room attempting to generate electricity with a spinning wooden wheel, progressing to a dam, transformers, switches, and a city grid.",
+        "observed_audio": "Voiceover narrating the process of generating, transmitting, and regulating electricity, accompanied by sound effects like flickering and buzzing.",
+        "hook_0_3s": "Animated character standing next to a spinning wooden wheel in a dark room with a hanging lightbulb.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:05",
+            "visible_action": "Character in a dark room trying to light a bulb by spinning a wooden wheel.",
+            "editing": "Continuous shot with subtle zoom.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:06 - 00:18",
+            "visible_action": "Adding magnets and copper coils to the wheel to show electricity generation.",
+            "editing": "Graphic overlays and close-up of the mechanism.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:19 - 00:35",
+            "visible_action": "Expanding the wheel mechanism with more magnets, showing the limitation of human stamina.",
+            "editing": "Zoom out and cuts to character getting tired.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:36 - 00:56",
+            "visible_action": "Transition to a mountain river and hydroelectric dam setup transmitting power over long distance.",
+            "editing": "Pan across landscape and power lines.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:57 - 01:23",
+            "visible_action": "Demonstrating a step-up booster and high voltage steel towers to prevent energy loss.",
+            "editing": "Close-up of iron ring coils and wider landscape shots.",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:24 - 01:48",
+            "visible_action": "Power reaches the house, blows a bulb, requires a transformer step-down and wall switch.",
+            "editing": "Cuts between indoor lighting and outdoor transformer box.",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:49 - 02:27",
+            "visible_action": "Overloading appliances causes a fire, introducing a breaker switch, and finally scaling up to power an entire town.",
+            "editing": "Fast sequence cuts and wide angle panning over the illuminated city.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Step-by-step explanatory animation using visual analogies and problem-solution loops to break down complex technical infrastructure.",
+        "transfer_to_hpii": "Use a clear, incremental animation breakdown of how an AI data center processes energy and distributes model outputs across a network, solving bottlenecks visually step by step.",
+        "what_not_to_copy": "Do not copy the exact topic of electricity generation, characters, or cartoon illustrations of water wheels and transformers.",
+        "limitations": "Analysis based on a low frame rate extraction; exact audio-visual sync for split-second sound cues may be inferred.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-12T17:23:18Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
-  "errors": [
-    {
-      "video_id": "VOq0ZwKgNrg",
-      "code": "analysis_failed"
-    }
-  ]
+  "errors": []
 }
