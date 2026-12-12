@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "c0d1d6d23b8d58f97a4a033bfeaf65f9b9c4ca48",
-  "source_blob_sha": "3c3134a149e9a5f9c00db902961de922864cce79",
+  "source_commit": "a3a31da67fcd4d93d3aaf7ad942f079542a70fa8",
+  "source_blob_sha": "c3415273436f0227b6392f00f8eafe6eb064663c",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ce2e62680b012bda23a3f",
+      "title": "OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки",
+      "dzen_url": "https://dzen.ru/a/axzi5iaAsBK9ojo_",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов...",
+      "published_at_utc": "2026-12-12T06:47:31+00:00"
+    },
     {
       "dzen_id": "6b1c41762680b012bd9ea1f3",
       "title": "Производитель «Оземпика» доверил разработку новых лекарств роботам и нейросетям. Они работают 24/7",
