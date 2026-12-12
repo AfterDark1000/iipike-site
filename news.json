@@ -13461,5 +13461,31 @@
       "codex",
       "chatgpt"
     ]
+  },
+  {
+    "title": "OpenAI раздала персональным ИИ-агентам собственные почтовые адреса",
+    "summary": "OpenAI начала выдавать персональным ИИ-агентам Dots собственные электронные адреса для получения поручений и участия в переписке.",
+    "published": "2026-12-12",
+    "source_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+    "cover": "assets/editorial/openai-dots-dotmail-20261208.webp",
+    "rubric": "news",
+    "vk_title": "📨 Персональным агентам ChatGPT выдали собственную ПОЧТУ",
+    "vk_summary": "Теперь искусственному интеллекту можно отправлять поручения обычным электронным письмом, пересылать документы и подключать его к деловой переписке. Функция развёртывается для подписчиков Pro и Business.",
+    "published_at_utc": "2026-12-12T08:01:16Z",
+    "site_release_mode": "priority",
+    "event_date": "2026-12-08",
+    "id": "openai-dots-dotmail-20261208",
+    "url": "articles/openai-dots-dotmail-20261208/",
+    "topics": [
+      "agents",
+      "apps"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "chatgpt",
+      "dots"
+    ]
   }
 ]
