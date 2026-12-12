@@ -159,6 +159,42 @@ class SiteFirstDzenLinkSyncTests(unittest.TestCase):
             "dzen_url": URL, "confirmed_by": "AfterDark1000"}))
         self.assertEqual(match(renamed), {})
 
+    def test_confirmed_alternative_title_waits_for_public_feed(self):
+        title = "Кто оказался самым прожорливым пользователем ИИ?"
+        p = self.root / "data/dzen_link_requests" / (SLUG + ".json")
+        p.parent.mkdir(parents=True)
+        p.write_text(json.dumps({"schema_version": 1, "article_id": SLUG,
+                                 "dzen_title": title, "confirmed_by": "AfterDark1000"}))
+        row = dict(self.catalog_row, title=title, status="published_observed_in_feed")
+        def match(*entries):
+            return sync.matches(self.root, self.records, {"schema_version": 1, "entries": list(entries)})
+        self.assertEqual(match(), {})
+        self.assertEqual(match(self.catalog_row), {})  # No fallback while explicit request pending.
+        self.assertEqual(match(dict(row, status="draft")), {})
+        self.assertEqual(match(dict(row, url_evidence="unverified")), {})
+        self.assertEqual(match(dict(row, published_at_utc="2026-11-04T00:00:00Z")), {})
+        self.assertEqual(match(dict(row, title=title.rstrip("?"))), {})
+        self.assertEqual(match(row, row), {})
+        self.assertEqual(match(row)[SLUG]["dzen_id"], ID)
+        self.assertEqual(match(dict(row, title="  " + title.upper() + "  "))[SLUG]["dzen_id"], ID)
+        self.records.append({"id": "other", "title": title})
+        self.assertEqual(match(row), {})
+        self.records.pop()
+        self.records.append({"id": "other", "dzen_id": ID, "dzen_url": URL})
+        self.assertEqual(match(row), {})
+        self.records.pop()
+        other = p.parent / "other.json"
+        other.write_text(json.dumps({"schema_version": 1, "article_id": "other",
+                                     "dzen_title": title, "confirmed_by": "AfterDark1000"}))
+        self.assertEqual(match(row), {})
+        other.write_text(json.dumps({"schema_version": 1, "article_id": "other",
+                                     "dzen_url": URL, "confirmed_by": "AfterDark1000"}))
+        self.assertEqual(match(row), {})
+        other.unlink()
+        p.write_text(json.dumps({"schema_version": 1, "article_id": SLUG,
+                                 "dzen_title": title, "confirmed_by": "unknown"}))
+        self.assertEqual(match(row), {})
+
     def test_invalid_catalog_rejected(self):
         for catalog in ({}, {"schema_version": 1, "entries": "bad"}):
             with self.assertRaisesRegex(ValueError, "Invalid published"):
