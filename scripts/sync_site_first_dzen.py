@@ -2,8 +2,8 @@
 """Register published Dzen counterparts of site-first HPII articles.
 
 Fetch catalog separately; this script never needs Dzen credentials. Read-only
-unless --apply is given. Only authoritative *public feed* entries with exact
-approved headline and publication after the site release are eligible.
+unless --apply is given. Automatic matching uses the exact approved headline. Owner-confirmed title
+or URL requests additionally require verified publication in our public feed.
 It alters news.json metadata and rendered HTML crosslinks, never the editor's
 approved Markdown, published date, or Dzen/social publishing queues.
 """
@@ -71,18 +71,33 @@ def site_first(root, record):
             and data.get("published_at_utc") == record.get("published_at_utc"))
 
 
-def manual_requests(root):
-    """Owner-confirmed correspondence, not evidence of publication by itself."""
+def manual_requests(root, *, field="dzen_url"):
+    """Owner-confirmed URL or exact title, never publication evidence itself."""
+    if field not in {"dzen_url", "dzen_title"}:
+        raise ValueError("Unknown Dzen request field")
     result = {}
     for path in sorted((root / "data/dzen_link_requests").glob("*.json")):
         try:
             req = json.loads(path.read_text(encoding="utf-8"))
-            if (set(req) != {"schema_version", "article_id", "dzen_url", "confirmed_by"}
-                    or req["schema_version"] != 1 or req["article_id"] != path.stem
-                    or not SLUG.fullmatch(path.stem) or req["confirmed_by"] != "AfterDark1000"
-                    or not re.fullmatch(r"https://dzen\.ru/a/[A-Za-z0-9_-]{16}", req["dzen_url"])):
+            if not isinstance(req, dict):
                 raise ValueError("Invalid request")
-            result[path.stem] = req["dzen_url"]
+            common = {"schema_version", "article_id", "confirmed_by"}
+            if set(req) == common | ({"dzen_title"} if field == "dzen_url" else {"dzen_url"}):
+                continue  # Other supported request type, handled separately.
+            if (set(req) != common | {field}
+                    or req["schema_version"] != 1 or req["article_id"] != path.stem
+                    or not SLUG.fullmatch(path.stem) or req["confirmed_by"] != "AfterDark1000"):
+                raise ValueError("Invalid request")
+            value = req[field]
+            if field == "dzen_url":
+                if not isinstance(value, str) or not re.fullmatch(r"https://dzen\.ru/a/[A-Za-z0-9_-]{16}", value):
+                    raise ValueError("Invalid Dzen URL")
+            else:
+                if (not isinstance(value, str) or not 1 <= len(value.strip()) <= 300
+                        or any(unicodedata.category(c).startswith("C") for c in value)):
+                    raise ValueError("Invalid Dzen title")
+                value = clean_title(value)
+            result[path.stem] = value
         except (ValueError, TypeError, OSError, KeyError):
             print("DZEN_MANUAL_INVALID: " + path.stem)
     return result
@@ -108,6 +123,12 @@ def matches(root, current, catalog):
             claimed_ids[ident] = r["id"]
     matched = {}
     requests = manual_requests(root)
+    title_requests = manual_requests(root, field="dzen_title")
+    requested_titles = set(title_requests.values())
+    canonical_owners = {}
+    for record in current:
+        if isinstance(record.get("title"), str):
+            canonical_owners.setdefault(clean_title(record["title"]), set()).add(record["id"])
     # Explicit requests take priority. Two requests for the same URL are
     # ambiguous; neither is applied until the owner corrects the requests.
     requested_urls = set(requests.values())
@@ -139,10 +160,41 @@ def matches(root, current, catalog):
         matched[sid] = entry
         claimed_ids[entry["dzen_id"]] = sid
         claimed_urls[url] = sid
+    # Exact owner-confirmed alternative headline. Never guess from similarity.
+    # Reserve requested titles against ordinary fallback, even while pending.
     for record in current:
-        if record["id"] in requests:
+        sid = record["id"]
+        if sid not in title_requests or sid in requests or not site_first(root, record):
+            continue
+        title = title_requests[sid]
+        if (list(title_requests.values()).count(title) != 1
+                or canonical_owners.get(title, set()) - {sid}):
+            print("DZEN_TITLE_REQUEST_CONFLICT: " + sid)
+            continue
+        options = [entry for entry in trusted.get(title, [])
+                   if entry.get("status") == "published_observed_in_feed"]
+        if len(options) != 1:
+            print("DZEN_TITLE_REQUEST_PENDING_OR_AMBIGUOUS: " + sid)
+            continue
+        entry = options[0]
+        url, ident = entry["dzen_url"], entry["dzen_id"]
+        try:
+            eligible = utc(entry["published_at_utc"]) >= utc(record["published_at_utc"]) - dt.timedelta(minutes=10)
+        except (ValueError, TypeError):
+            eligible = False
+        if (not eligible or url in requested_urls
+                or claimed_urls.get(url, sid) != sid or claimed_ids.get(ident, sid) != sid):
+            print("DZEN_TITLE_REQUEST_REJECTED: " + sid)
+            continue
+        matched[sid] = entry
+        claimed_ids[ident] = sid
+        claimed_urls[url] = sid
+    for record in current:
+        if record["id"] in requests or record["id"] in title_requests:
             continue
         if not site_first(root, record):
+            continue
+        if clean_title(record["title"]) in requested_titles:
             continue
         published = utc(record["published_at_utc"])
         options = []
