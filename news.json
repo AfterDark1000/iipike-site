@@ -13434,5 +13434,32 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки",
+    "summary": "GPT-6.3 Astra получила нативное понимание аудио и видео, режим многочасовой самостоятельной работы в Codex и увеличенный объём использования на платных тарифах.",
+    "published": "2026-12-12",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "cover": "assets/editorial/openai-gpt-63-astra-20261211.webp",
+    "rubric": "news",
+    "vk_title": "🚀 GPT-6.3 Astra готова работать над заданием ЦЕЛЫЕ СУТКИ",
+    "vk_summary": "OpenAI представила новую флагманскую нейросеть. Она воспринимает звук и движение в видеозаписях, самостоятельно проверяет и исправляет результаты длительной работы. Для подписчиков Plus, Pro и Business объём использования Astra увеличен втрое.",
+    "published_at_utc": "2026-12-12T05:46:43Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-11",
+    "id": "openai-gpt-63-astra-20261211",
+    "url": "articles/openai-gpt-63-astra-20261211/",
+    "topics": [
+      "models",
+      "development"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "gpt-6",
+      "codex",
+      "chatgpt"
+    ]
   }
 ]
