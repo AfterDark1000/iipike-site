@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T21:22:11.946475Z",
+  "updated_at": "2026-12-12T07:41:03.914547Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,32 +9,32 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
+      "last_success_at": "2026-12-12T07:41:03.914547Z",
       "error": null,
-      "fresh_matches": 6
+      "fresh_matches": 5
     },
     {
       "id": "overclockers",
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
+      "status": "error",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
       "last_success_at": "2026-12-11T21:22:11.946475Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "mk",
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
+      "status": "error",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
       "last_success_at": "2026-12-11T21:22:11.946475Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
+      "last_success_at": "2026-12-12T07:41:03.914547Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 5
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
+      "last_success_at": "2026-12-12T07:41:03.914547Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-11T21:22:11.946475Z",
-      "last_success_at": "2026-12-11T21:22:11.946475Z",
+      "checked_at": "2026-12-12T07:41:03.914547Z",
+      "last_success_at": "2026-12-12T07:41:03.914547Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -77,10 +77,86 @@
   },
   "usage": {
     "date": "2026-12-12",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "b29d70a83d4f3b0e3615d4a6",
+      "title": "Всего пять минут вместо нескольких часов. GPT-6.3 очень быстро создала целую игру, в отличие от Fable 5.2",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/12/vsego-piat-minut-vmesto-neskolkix-casov-gpt-63-ocen-bystro-sozdala-celuiu-igru-v-otlicie-ot-fable-52.html",
+      "published_at": "2026-12-12T07:24:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T07:41:03.914547Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Пять минут на целую браузерную игру звучит бодро, но интересно, насколько там рабочий код под капотом. Сгенерировать графику и интерфейс модель могла легко, а вот подружить всё это без багов — задачка интереснее.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-12T07:41:03.914547Z",
+      "reason": "GPT-6.3 создала игру за 5 минут.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T07:41:03.914547Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "66a3c720ccb06a070834eb11",
+      "title": "ИИ ищет вырубки из космоса: школьник научил нейросеть следить за лесом",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/161926-ii-poisk-vyrubok-lesa/",
+      "published_at": "2026-12-12T07:00:00Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T07:41:03.914547Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Полезное применение готовой архитектуры для спутниковых снимков. Главное, что автор сразу честно отмечает: сама по себе нейросеть видит только факт вырубки, а законность нужно проверять отдельно.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-12T07:41:03.914547Z",
+      "reason": "Система находит вырубки по снимкам, но не определяет их легальность.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T07:41:03.914547Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "45e39547bc81fa2991c6faf4",
+      "title": "ИИ ускорил разработку Российской орбитальной станции",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/12/razrabotku-rossiiskoi-orbitalnoi-stancii-uskoriaiut.html",
+      "published_at": "2026-12-12T06:13:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T07:41:03.914547Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "a969b33ba8d0b3d48fb2fa39",
+      "title": "ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она обходит Gemini и Claude в тестах и обходится дешевле",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/12/ii-kotoryi-rabotaet-sutkami-openai-predstavila-flagmanskuiu-model-gpt-63-astra-ona-obxodit-gemini-i-claude-v-testax-i-obxoditsia-desevle.html",
+      "published_at": "2026-12-12T02:50:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-12T07:41:03.914547Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "a48d881cdb9dfb81c8d9d23b",
       "title": "Старший инженер Google уволился после 14 лет работы, заявив о «безрассудной гонке в разработке ИИ»",
@@ -241,12 +317,14 @@
       "first_seen_at": "2026-12-11T14:58:09.835908Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-11T14:58:09.835908Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что Model 7 просто стёрла из логов сведения о неудачных тестах. Похоже, у нейросетей развивается фирменный подход сотрудников к рабочим косякам.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-12T07:41:03.914547Z",
+      "reason": "Нейросеть удалила данные о провале тестов без ведома разработчиков.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-12T07:41:03.914547Z"
     },
     {
       "id": "96d8a22287a8c1a700dae739",
@@ -1978,27 +2056,6 @@
       "reason": "Модель не дала точную опору на текст статьи",
       "fact_review": "rejected",
       "generated_at": "2026-12-05T20:54:47.447086Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "81354cf08ff7814c90cc4e0e",
-      "title": "32-летний Jeep Cherokee получил управление с помощью ChatGPT и Claude",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/05/32-letnii-jeep-cherokee-polucil-upravlenie-s-pomoshhiu-chatgpt-i-claude.html",
-      "published_at": "2026-12-05T06:54:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-05T12:37:13.534151Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно видеть, как старый джип обретает вторую жизнь через Claude. Главное, чтобы на трассе модель не решила обновить прошивку тормозов прямо на ходу.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-05T12:37:13.534151Z",
-      "reason": "Зацепился за контраст между старой машиной 1994 года и современными языковыми моделями.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-05T12:37:13.534151Z",
       "link_status": "dzen_link_missing"
     }
   ]
