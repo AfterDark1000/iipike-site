@@ -131,8 +131,8 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <div class="modal-head"><div><div class="eyebrow" style="color:#59726c">РУЧНАЯ ПРИВЯЗКА ДЗЕНА</div><h2 id="dzenLinkHeading">Связать публикации</h2></div><div class="modal-controls"><button id="dzenLinkClose" type="button" class="small">Закрыть ×</button></div></div>
 <div style="padding:18px;max-width:680px;margin:auto">
 <p id="dzenLinkTitle" style="font-weight:650"></p>
-<p class="hint">Вставь ссылку именно на опубликованную копию этой статьи в Дзене. Заголовки могут различаться. Система сверит ссылку с каталогом нашего канала; публикации и заголовки не изменятся.</p>
-<label for="dzenLinkUrl">Ссылка на публикацию</label>
+<p class="hint" id="dzenLinkHint">Вставь ссылку именно на опубликованную копию этой статьи в Дзене. Заголовки могут различаться. Система сверит ссылку с каталогом нашего канала; публикации и заголовки не изменятся.</p>
+<label id="dzenLinkLabel" for="dzenLinkUrl">Ссылка на публикацию</label>
 <input id="dzenLinkUrl" type="url" placeholder="https://dzen.ru/a/…" style="display:block;width:100%;font:inherit;padding:10px;margin:10px 0">
 <p id="dzenLinkStatus" role="status" aria-live="polite"></p>
 <button id="dzenLinkSave" class="primary" type="button">Подтвердить соответствие</button>
@@ -196,21 +196,36 @@ function label(target,title){append(target,el("div","section-head",title))}
 function empty(target,text){append(target,el("div","empty",text))}
 var canonicalLinks=new Map();
 var urgentDzenIds=new Set();
-var linkDialog=document.getElementById("dzenLinkDialog"),linkInput=document.getElementById("dzenLinkUrl"),linkSave=document.getElementById("dzenLinkSave"),linkStatus=document.getElementById("dzenLinkStatus"),linkTarget=null,linkBusy=false;
-function openDzenLink(o){
+var linkDialog=document.getElementById("dzenLinkDialog"),linkInput=document.getElementById("dzenLinkUrl"),linkSave=document.getElementById("dzenLinkSave"),linkStatus=document.getElementById("dzenLinkStatus"),linkTarget=null,linkBusy=false,linkMode="url";
+function openDzenLink(o,mode="url"){
  if(linkBusy||!o.id||!window.HpiiAdminAuth)return;
- linkTarget=o;document.getElementById("dzenLinkTitle").textContent=o.title;
- linkInput.value=o.dzen&&/^https:\/\/dzen\.ru\/a\//.test(o.other||"")?o.other:"";
+ linkTarget=o;linkMode=mode;document.getElementById("dzenLinkTitle").textContent=o.title;
+ var titleMode=mode==="title";
+ document.getElementById("dzenLinkHeading").textContent=titleMode?"Изменить заголовок Дзена":"Связать публикации";
+ document.getElementById("dzenLinkHint").textContent=titleMode?"Введи точный заголовок, который уже установил в Дзене. Система зарегистрирует его для сопоставления и обновит утверждённые очереди Threads и X. Сам черновик Дзена, статья сайта и RSS не изменятся.":"Вставь ссылку именно на опубликованную копию этой статьи в Дзене. Заголовки могут различаться. Система сверит ссылку с каталогом нашего канала; публикации и заголовки не изменятся.";
+ document.getElementById("dzenLinkLabel").textContent=titleMode?"Новый заголовок в Дзене":"Ссылка на публикацию";
+ linkInput.type=titleMode?"text":"url";linkInput.maxLength=titleMode?300:2048;linkInput.placeholder=titleMode?"Точный заголовок в Дзене":"https://dzen.ru/a/…";
+ linkSave.textContent=titleMode?"Сохранить заголовок":"Подтвердить соответствие";
+ linkInput.value=titleMode?o.title:(o.dzen&&/^https:\/\/dzen\.ru\/a\//.test(o.other||"")?o.other:"");
  linkStatus.textContent="";linkSave.disabled=false;linkInput.disabled=false;linkDialog.showModal();
 }
 document.getElementById("dzenLinkClose").addEventListener("click",function(){if(!linkBusy)linkDialog.close()});
 linkDialog.addEventListener("cancel",function(e){if(linkBusy)e.preventDefault()});
 linkSave.addEventListener("click",async function(){
  if(linkBusy||!linkTarget)return;
- var url;try{var u=new URL(linkInput.value.trim());if(u.origin!=="https://dzen.ru"||!/^\/a\/[A-Za-z0-9_-]{16}\/?$/.test(u.pathname)||u.username||u.password)throw Error();url=u.origin+u.pathname.replace(/\/$/,"")}catch(_){linkStatus.textContent="Нужна прямая ссылка на опубликованную статью Дзена.";return}
+ var payload={article_id:linkTarget.id};
+ if(linkMode==="title"){var title=linkInput.value.trim();if(!title||title.length>300||/\p{C}/u.test(title)){linkStatus.textContent="Нужен точный заголовок длиной до 300 символов.";return}payload.dzen_title=title}
+ else{try{var u=new URL(linkInput.value.trim());if(u.origin!=="https://dzen.ru"||!/^\/a\/[A-Za-z0-9_-]{16}\/?$/.test(u.pathname)||u.username||u.password)throw Error();payload.dzen_url=u.origin+u.pathname.replace(/\/$/,"")}catch(_){linkStatus.textContent="Нужна прямая ссылка на опубликованную статью Дзена.";return}}
  linkBusy=true;linkSave.disabled=true;linkInput.disabled=true;linkStatus.textContent="Сохраняю подтверждение…";
  try{
-  var res=await window.HpiiAdminAuth.fetchApi("/api/dzen-link",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:linkTarget.id,dzen_url:url})});
+  var res=await window.HpiiAdminAuth.fetchApi("/api/dzen-link",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(payload)});
+  if(linkMode==="title"){
+   if(!["queued","partial"].includes(res.status)||res.site!=="queued"||!res.social)throw Error("Подтверждение не получено");
+   var labels={updated:"обновлено",unchanged:"уже актуально",absent:"нет записи",protected:"запись защищена",conflict:"конфликт",not_checked:"не подтверждено"};
+   linkStatus.textContent="Заявка сайта сохранена. Threads: "+(labels[res.social.threads]||"не подтверждено")+"; X: "+(labels[res.social.x]||"не подтверждено")+". "+(res.status==="partial"?"Соцочереди обновлены не полностью. Повтори сохранение после проверки доступа/конфликта.":"Связь с Дзеном появится после проверки реальной публикации.");
+   if(res.status==="partial"){linkSave.disabled=false;linkInput.disabled=false}
+   return;
+  }
   if(res.status!=="queued"&&res.status!=="linked")throw Error("Подтверждение не получено");
   linkStatus.textContent=res.status==="linked"?"Связь уже зарегистрирована.":"Заявка сохранена. Связь появится после проверки каталога Дзена и очередной синхронизации. Если публикация ещё не попала в каталог, заявка останется на проверке.";
   if(res.status==="linked")void refresh();
@@ -248,7 +263,7 @@ var ops=append(row,el("div","actions"));
 function group(name){return append(ops,el("div","action-group "+name))}
 function anchor(target,text,url){if(!href(url))return;var a=append(target,el("a",null,text));a.href=url;a.target="_blank";a.rel="noopener"}
 if(type==="dzen"){
-if(o.sitePublished&&o.id&&!canonicalLinks.has(o.id)){var bind=append(group("action-link"),el("button","small","Привязать Дзен"));bind.addEventListener("click",function(){openDzenLink(o)})}
+if(o.sitePublished&&o.id&&!canonicalLinks.has(o.id)){var bindGroup=group("action-link");var bind=append(bindGroup,el("button","small","Привязать Дзен"));bind.addEventListener("click",function(){openDzenLink(o)});if(!o.dzen){var rename=append(bindGroup,el("button","small","Заголовок Дзена"));rename.addEventListener("click",function(){openDzenLink(o,"title")})}}
 if(!o.dzen){var statusOps=group("action-status");if(marks[o.id]){var revert=append(statusOps,el("button","small","Вернуть в список"));revert.addEventListener("click",function(){setMark(o.id,null)})}else{
 var schedule=append(statusOps,el("button","small","В отложенных"));schedule.addEventListener("click",function(){setMark(o.id,"scheduled")});
 var manual=append(statusOps,el("button","small","Уже опубликована"));manual.addEventListener("click",function(){setMark(o.id,"published_manual")})}}

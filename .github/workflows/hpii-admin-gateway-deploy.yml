@@ -78,6 +78,7 @@ jobs:
                           and payload.get("article_illustration_upload") is True
                           and payload.get("manual_cover_upload") is True
                           and payload.get("manual_dzen_link") is True
+                          and payload.get("dzen_title_edit") is True
                           and payload.get("pool_cleanup") is True
                           and payload.get("pool_route_transfer") is True
                           and payload.get("pool_verification") is True

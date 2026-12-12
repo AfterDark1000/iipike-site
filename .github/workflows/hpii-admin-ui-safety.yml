@@ -51,6 +51,7 @@ jobs:
           node --check admin/dossier/app.js
           node --check admin/article-edit/app.js
           node --test admin-auth-worker/tests/article-edit.test.mjs
+          node --test admin-auth-worker/tests/dzen-link.test.mjs
           node --check admin/pool/pool-data.mjs
           node --check admin/dzen-tables.js
           node --check admin/manual-cover.js

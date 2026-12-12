@@ -948,7 +948,91 @@ async function articleEditAction(env,body,headers){
 // Owner-only request; link-sync independently checks publication evidence.
 const LINK_REQUESTS="/contents/data/dzen_link_requests/";
 const validDzenLink=url=>typeof url==="string"&&/^https:\/\/dzen\.ru\/a\/[A-Za-z0-9_-]{16}$/.test(url);
+// The two repositories cannot be updated in one transaction. Save the
+// site request first; update both social queues in one non-forced commit,
+// and return explicit partial success if social synchronization is blocked.
+const DZEN_SOCIAL_QUEUES = {threads:"threads_editorial_queue.json",x:"x_editorial_queue.json"};
+const validDzenTitle=value=>typeof value==="string"&&value.trim().length>=1&&value.trim().length<=300&&!/\p{C}/u.test(value);
+const normalizedDzenTitle=value=>value.normalize("NFKC").toLowerCase().replace(/\s+/g," ").trim();
+async function dzenSocialJson(path,env,opts={}){
+  const response=await fetch("https://api.github.com/repos/AfterDark1000/dzen-telegram-crosspost"+path,{
+    ...opts,headers:{...githubHeaders(env.CROSSPOST_REPO_TOKEN||env.GITHUB_REPO_TOKEN),...(opts.headers||{})}
+  });
+  return {status:response.status,data:await response.json().catch(()=>({}))};
+}
+async function syncDzenSocialTitles(env,id,title){
+  const status={threads:"not_checked",x:"not_checked"};
+  try{
+    const head=await dzenSocialJson("/git/ref/heads/main",env),base=head.data?.object?.sha;
+    if(head.status!==200||!SHA40.test(base))return {status,error:"social_access_unavailable"};
+    const parent=await dzenSocialJson("/git/commits/"+base,env);
+    if(parent.status!==200||!SHA40.test(parent.data?.tree?.sha))return {status,error:"social_tree_unavailable"};
+    const entries=[],pending=[];
+    for(const [channel,path] of Object.entries(DZEN_SOCIAL_QUEUES)){
+      const file=await dzenSocialJson("/contents/"+path+"?ref="+base,env);
+      if(file.status!==200)return {status,error:"social_queue_unavailable"};
+      const queue=decodeGitHubContent(file.data);
+      if(queue.schema_version!==1||!Array.isArray(queue.items))return {status,error:"social_queue_invalid"};
+      const rows=queue.items.filter(row=>row.id===id);
+      if(rows.length>1)return {status,error:"social_queue_conflict"};
+      if(!rows.length){status[channel]="absent";continue}
+      const row=rows[0];
+      if(row.dzen_title===title){status[channel]="unchanged";continue}
+      // Never alter completed posts or records already bound to a Dzen ID.
+      if(row.status!=="approved"||row.dzen_id||row.dzen_url){status[channel]="protected";continue}
+      if(queue.items.some(other=>other.id!==id&&typeof other.dzen_title==="string"&&normalizedDzenTitle(other.dzen_title)===normalizedDzenTitle(title))){
+        status[channel]="conflict";continue;
+      }
+      row.dzen_title=title;
+      pending.push(channel);
+      entries.push({path,mode:"100644",type:"blob",content:JSON.stringify(queue,null,2)+"\n"});
+    }
+    if(Object.values(status).some(s=>s==="conflict"||s==="protected"))return {status,error:"social_queue_protected_or_conflicting"};
+    if(!entries.length)return {status};
+    const post=(path,body)=>dzenSocialJson(path,env,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});
+    const tree=await post("/git/trees",{base_tree:parent.data.tree.sha,tree:entries});
+    if(tree.status!==201||!SHA40.test(tree.data?.sha))return {status,error:"social_write_unavailable"};
+    const commit=await post("/git/commits",{message:"editorial: update confirmed Dzen title "+id,tree:tree.data.sha,parents:[base]});
+    if(commit.status!==201||!SHA40.test(commit.data?.sha))return {status,error:"social_commit_failed"};
+    const ref=await dzenSocialJson("/git/refs/heads/main",env,{method:"PATCH",headers:{"content-type":"application/json"},body:JSON.stringify({sha:commit.data.sha,force:false})});
+    if(ref.status!==200||ref.data?.object?.sha!==commit.data.sha)return {status,error:"social_ref_conflict_or_write_failed"};
+    for(const channel of pending)status[channel]="updated";
+    return {status,commit_sha:commit.data.sha};
+  }catch{return {status,error:"social_sync_unavailable"}}
+}
+async function dzenTitleRequest(env,body,headers){
+  if(!body||Object.keys(body).sort().join(",")!=="article_id,dzen_title"||
+     !validDossierId(body.article_id)||!validDzenTitle(body.dzen_title))return fail(400,"invalid_dzen_title",headers);
+  const id=body.article_id,title=body.dzen_title.trim(),path=LINK_REQUESTS+id+".json";
+  try{
+    const [news,source,old]=await Promise.all([
+      githubJson("/contents/news.json?ref=main",env),
+      githubJson("/contents/content/approved/"+id+".json?ref=main",env),
+      githubJson(path+"?ref=main",env)]);
+    if(news.status!==200||![200,404].includes(old.status))return fail(502,"dzen_link_lookup_failed",headers);
+    const records=decodeGitHubContent(news.data),row=records.find(r=>r.id===id&&r.url==="articles/"+id+"/");
+    if(!row||source.status===404)return fail(404,"article_not_found",headers);
+    if(source.status!==200)return fail(502,"article_lookup_failed",headers);
+    const doc=decodeGitHubContent(source.data);
+    if(doc.slug!==id||doc.status!=="approved"||row.dzen_id||row.dzen_url)return fail(409,"not_site_first_article",headers);
+    if(row.site_first_dzen_id||row.site_first_dzen_url)return fail(409,"article_already_linked",headers);
+    if(records.some(r=>r.id!==id&&typeof r.title==="string"&&normalizedDzenTitle(r.title)===normalizedDzenTitle(title)))return fail(409,"dzen_title_conflict",headers);
+    const previous=old.status===200?decodeGitHubContent(old.data):null;
+    if(previous&&(!validDzenTitle(previous.dzen_title)||previous.article_id!==id||previous.confirmed_by!=="AfterDark1000"||previous.schema_version!==1||Object.keys(previous).sort().join(",")!=="article_id,confirmed_by,dzen_title,schema_version"))
+      return fail(409,"existing_dzen_url_request",headers);
+    if(previous?.dzen_title!==title){
+      const payload={schema_version:1,article_id:id,dzen_title:title,confirmed_by:"AfterDark1000"};
+      const write=await githubJson(path,env,{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify({
+        branch:"main",...(previous?{sha:old.data.sha}:{}),message:"editorial: confirm Dzen headline "+id,content:encodeGitHubContent(payload)})});
+      if(![200,201].includes(write.status)||!SHA40.test(write.data?.commit?.sha))return fail([409,422].includes(write.status)?409:502,"dzen_title_request_failed",headers);
+    }
+    const social=await syncDzenSocialTitles(env,id,title);
+    return send({ok:true,status:social.error?"partial":"queued",dzen_title:title,site:"queued",social:social.status,...(social.error?{social_error:social.error}:{})},202,headers);
+  }catch{return fail(502,"dzen_title_unavailable",headers)}
+}
+
 async function dzenLinkRequest(env,body,headers){
+  if(body&&Object.prototype.hasOwnProperty.call(body,"dzen_title"))return dzenTitleRequest(env,body,headers);
   if(!body||typeof body!=="object"||Object.keys(body).sort().join(",")!=="article_id,dzen_url"||
      !validDossierId(body.article_id)||!validDzenLink(body.dzen_url))return fail(400,"invalid_dzen_link",headers);
   const id=body.article_id,url=body.dzen_url;
@@ -1180,7 +1264,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
