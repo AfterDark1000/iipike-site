@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4928df95cceff96cb65f7c03d40a255efa849f33",
-  "source_blob_sha": "9adca3f960056ee7e1316b96dc424135c56ab4ed",
+  "source_commit": "c1bb82988b6ed04f61f82e298af25f7c151a14fa",
+  "source_blob_sha": "8a87127b662eec9f7da14dcd71fb3143713ff6bb",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов...",
       "published_at_utc": "2026-12-12T06:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b1c98fcc77e7d324b17f7c0",
+      "title": "Составлен рейтинг самых подхалимских нейросетей",
+      "dzen_url": "https://dzen.ru/a/axyY_Md-fTJLF_fA",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Даже если нейросеть знает правильный ответ, порой достаточно немного на неё надавить, чтобы она согласилась с заведомо неверным утверждением. 1 декабря американская компания Gray Swan, специализирующаяся на безопасности искусственного интеллекта, запустила открытый сервис Frontier Hazard Tracker...",
+      "published_at_utc": "2026-12-12T12:00:56+00:00"
     },
     {
       "dzen_id": "6b1c7d522680b012bd9ff46f",
