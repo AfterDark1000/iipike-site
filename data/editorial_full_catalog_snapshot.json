@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "16859a739348adab175a30ed8063684512a973fd",
-  "source_blob_sha": "79c51597c8aac3b901624e57659173b21e269c90",
+  "source_commit": "c0d1d6d23b8d58f97a4a033bfeaf65f9b9c4ca48",
+  "source_blob_sha": "3c3134a149e9a5f9c00db902961de922864cce79",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1c41762680b012bd9ea1f3",
+      "title": "Производитель «Оземпика» доверил разработку новых лекарств роботам и нейросетям. Они работают 24/7",
+      "dzen_url": "https://dzen.ru/a/axxBdiaAsBK9nqHz",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Фармацевтическая компания Novo Nordisk вложила 250 миллионов долларов в исследовательский комплекс, где часть лабораторной работы возьмут на себя искусственный интеллект и роботы. О его открытии компания объявила 2 декабря...",
+      "published_at_utc": "2026-12-12T06:01:20+00:00"
+    },
     {
       "dzen_id": "6b1c41762680b012bd9ea1f2",
       "title": "Midjourney выпустила девятую версию с необычной способностью",
