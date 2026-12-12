@@ -1,5 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Хроники Пикирующего ИИ</title><link>https://iipike.ru/</link><description>Полные утверждённые статьи ХПИИ для RSS-трансляции в Дзен</description><language>ru</language><item><title>Midjourney выпустила девятую версию с необычной способностью</title><link>https://iipike.ru/articles/midjourney-v9-release-20261209/</link><guid isPermaLink="true">https://iipike.ru/articles/midjourney-v9-release-20261209/</guid><pubDate>Fri, 11 Dec 2026 16:25:50 GMT</pubDate><description>Нейросеть начинает рисовать картинку ещё до того, как вы закончили описывать её.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/midjourney-v9-release-20261209/cover.jpg" length="345298" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/midjourney-v9-release-20261209/cover.jpg" alt="Midjourney выпустила девятую версию с необычной способностью"></p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Хроники Пикирующего ИИ</title><link>https://iipike.ru/</link><description>Полные утверждённые статьи ХПИИ для RSS-трансляции в Дзен</description><language>ru</language><item><title>OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки</title><link>https://iipike.ru/articles/openai-gpt-63-astra-20261211/</link><guid isPermaLink="true">https://iipike.ru/articles/openai-gpt-63-astra-20261211/</guid><pubDate>Sat, 12 Dec 2026 05:46:43 GMT</pubDate><description>GPT-6.3 Astra получила нативное понимание аудио и видео, режим многочасовой самостоятельной работы в Codex и увеличенный объём использования на платных тарифах.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/openai-gpt-63-astra-20261211/cover.jpg" length="539531" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/openai-gpt-63-astra-20261211/cover.jpg" alt="OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки"></p>
+<p><b>В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза.</b></p>
+<p>11 декабря <b>OpenAI</b> представила GPT-6.3 Astra.</p>
+<h2>Больше не надо писать «продолжай»?</h2>
+<p>В <b>Codex</b> появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов.</p>
+<p>Например, при разработке игры Astra способна симулировать тысячи прохождений, выявлять слишком сложные участки и корректировать игровой баланс.</p>
+<p>В экспериментальном режиме API на выполнение задания отводится до 24 часов. Нейросеть сама распределяет это время между поиском решения, проверками и исправлением обнаруженных ошибок.</p>
+<p>На внутренних тестах OpenAI дополнительное время повысило результат решения сложных математических задач с 67,3% до 78,5%.</p>
+<h2>Нейросеть научилась слышать и видеть движение</h2>
+<p>Раньше модели OpenAI при анализе видеозаписей работали с отдельными кадрами и текстовой расшифровкой речи.</p>
+<p>GPT-6.3 Astra воспринимает непосредственно звук и движение. Она различает интонации, фоновые шумы и сопоставляет их с происходящим на экране.</p>
+<p>В демонстрационном эксперименте нейросети показали видеозапись теннисного матча, созданную ИИ. По движению игроков, мяча и звукам ударов ракеток Astra реконструировала трёхмерную траекторию полёта мяча.</p>
+<p>В ChatGPT Work и Codex уже начали внедрять возможность анализа загруженных видео в форматах MP4 и WebM размером до 512 МБ.</p>
+<h2>Обогнала ли Astra конкурентов?</h2>
+<p>OpenAI опубликовала результаты теста Terminal-Bench 4.1, оценивающего способность нейросетей выполнять сложные задачи программирования.</p>
+<figure><img src="https://iipike.ru/assets/dzen/openai-gpt-63-astra-20261211/table-01-0147aec67a9a45581af6fc69-part-001-of-001.jpg" alt="Таблица 1"><figcaption>Таблица 1</figcaption></figure>
+<p>При небольшом преимуществе в результатах Astra обходится более чем в десять раз дешевле Fable.</p>
+<p>Однако в комплексном тесте Artificial Analysis Intelligence Index флагман Anthropic пока впереди: 64,8 балла против 64 у новой Astra.</p>
+<h2>Кто получит доступ</h2>
+<p>Развёртывание GPT-6.3 Astra началось среди пользователей Plus, Pro, Business, Enterprise и Edu.</p>
+<p>С момента <a class="editorial-inline-link" href="https://dzen.ru/a/av1SLkmfXjSQdeB4">выхода GPT-6.2 Astra и Sol</a> прошло всего 24 дня.</p>
+<p>Искать новую модель следует в ChatGPT Work и Codex. Режим длительной самостоятельной работы включается в настройках Codex и доступен разработчикам через Responses API.</p>
+<p>Стоимость миллиона токенов в API осталась прежней: $8 за входящие данные и $40 за генерируемые ответы.</p>
+<p>GPT-6.3 Sol компания пока не представила.</p>
+<p><i>А вы уже успели проверить, появилась ли новая Astra на вашем аккаунте? Делитесь впечатлениями и подписывайтесь!</i></p>]]></content:encoded></item><item><title>Midjourney выпустила девятую версию с необычной способностью</title><link>https://iipike.ru/articles/midjourney-v9-release-20261209/</link><guid isPermaLink="true">https://iipike.ru/articles/midjourney-v9-release-20261209/</guid><pubDate>Fri, 11 Dec 2026 16:25:50 GMT</pubDate><description>Нейросеть начинает рисовать картинку ещё до того, как вы закончили описывать её.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/midjourney-v9-release-20261209/cover.jpg" length="345298" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/midjourney-v9-release-20261209/cover.jpg" alt="Midjourney выпустила девятую версию с необычной способностью"></p>
 <p><b>Нейросеть начинает рисовать картинку ещё до того, как вы закончили описывать её.</b></p>
 <p>9 декабря <b>Midjourney V9</b> стала основной моделью популярного генератора изображений.</p>
 <p>Разработчики улучшили отрисовку мелких деталей, текстур и надписей. А сами текстовые запросы теперь могут быть в четыре раза длиннее, чем в предыдущей версии.</p>
@@ -708,18 +732,4 @@
 <h3>Суд отложил продажу</h3>
 <p>3 декабря представители 40 американских штатов, округа Колумбия и специалист по защите персональных данных попросили суд предоставить им дополнительное время для изучения условий сделки.</p>
 <p>Character.AI и Disney выступили против переноса слушаний, однако 4 декабря их всё-таки перенесли на 14 и 15 декабря.</p>
-<p>До решения суда ни одна из двух сделок не утверждена. Сама Character.AI рассчитывает завершить продажу к концу года.</p>]]></content:encoded></item><item><title>Apple обвинила OpenAI в краже 481 коммерческого секрета</title><link>https://iipike.ru/articles/apple-openai-481-trade-secrets-20261201/</link><guid isPermaLink="true">https://iipike.ru/articles/apple-openai-481-trade-secrets-20261201/</guid><pubDate>Mon, 07 Dec 2026 14:45:51 GMT</pubDate><description>Apple расширила иск против OpenAI и бывших сотрудников: число предположительно похищенных коммерческих секретов выросло со 104 до 481. OpenAI оспаривает обвинения.</description><category>native-draft</category><category>format-article</category><enclosure url="https://iipike.ru/assets/dzen/apple-openai-481-trade-secrets-20261201/cover.jpg" length="478659" type="image/jpeg"/><content:encoded><![CDATA[<p><img src="https://iipike.ru/assets/dzen/apple-openai-481-trade-secrets-20261201/cover.jpg" alt="Apple обвинила OpenAI в краже 481 коммерческого секрета"></p>
-<p><b>Бывший руководитель разработки iPhone и Apple Watch, по утверждению Apple, перед увольнением скопировал на личный ноутбук десятки тысяч конфиденциальных файлов и всю рабочую переписку.</b></p>
-<p>1 декабря <b>Apple</b> подала обновлённый иск против <b>OpenAI</b>, её подразделения <b>io Products</b> и двух бывших сотрудников.</p>
-<p>В августе компания насчитала 104 похищенных, по её версии, коммерческих секрета. После изучения дополнительных доказательств их количество выросло до <b>481</b>.</p>
-<h2>Уволился, но документы оставил себе</h2>
-<p>В центре новых обвинений оказался <i>Танг Тан</i>, нынешний руководитель аппаратного направления OpenAI, проработавший в Apple 24 года.</p>
-<p>Как утверждают юристы Apple, в январе 2024 года, незадолго до увольнения, Тан перенёс содержимое рабочего компьютера на личный MacBook Air.</p>
-<p>Среди скопированных материалов оказались макеты ещё не выпущенных устройств, сведения о себестоимости комплектующих и зарплатах сотрудников.</p>
-<p>В октябре того же года Тан, согласно иску, обращался к документам о себестоимости производства Apple Watch. Впоследствии он якобы использовал конфиденциальные данные Apple в презентациях, посвящённых разработке собственных устройств.</p>
-<p>К тому моменту Тан уже работал над стартапом io, который OpenAI приобрела в 2025 году за <b>$6,5 млрд</b>.</p>
-<h2>А кто у кого украл?</h2>
-<p>Всего за четыре дня до подачи обновлённого иска OpenAI сама <a class="editorial-inline-link" href="https://dzen.ru/a/aw6p3yaAsBK9S9Y1">обвинила Apple в краже секретов своего будущего гаджета</a> и давлении на поставщиков комплектующих.</p>
-<p>OpenAI отрицает обвинения Apple, а её бывший сотрудник Тан ранее заявил под присягой, что предпринял необходимые меры для удаления корпоративной информации со своих личных устройств.</p>
-<p>Теперь Apple оспаривает и это заявление.</p>
-<p>Суд пока не установил факт кражи коммерческих секретов ни одной из сторон. Начало судебного разбирательства запланировано на 19 июля 2027 года.</p>]]></content:encoded></item></channel></rss>
+<p>До решения суда ни одна из двух сделок не утверждена. Сама Character.AI рассчитывает завершить продажу к концу года.</p>]]></content:encoded></item></channel></rss>
