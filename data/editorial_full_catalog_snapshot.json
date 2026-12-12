@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "c1bb82988b6ed04f61f82e298af25f7c151a14fa",
-  "source_blob_sha": "8a87127b662eec9f7da14dcd71fb3143713ff6bb",
+  "source_commit": "b25804f69aa1f4ae544c0a6a80435a00fb6d7380",
+  "source_blob_sha": "6db76b54f5afaddb5e5beb2cbca144239899582b",
   "snapshot_date": "2026-12-12",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов...",
       "published_at_utc": "2026-12-12T06:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b1cb8ff2680b012bda14ae7",
+      "title": "Российские нейросети хотят обучать на научном наследии СССР",
+      "dzen_url": "https://dzen.ru/a/axy4_yaAsBK9oUrn",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Диссертации, чертежи и научные отчёты советских учёных станут основой для обучения отечественных моделей искусственного интеллекта. На VI Конгрессе молодых учёных, проходившем 2–4 декабря в Санкт-Петербурге,...",
+      "published_at_utc": "2026-12-12T14:00:31+00:00"
     },
     {
       "dzen_id": "6b1c98fcc77e7d324b17f7c0",
