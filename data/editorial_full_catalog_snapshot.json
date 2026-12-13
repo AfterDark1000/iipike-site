@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e52e25abff33329e609f59166d4a5a3f218fa98b",
-  "source_blob_sha": "d449afa301978af385df975c299b2dd6561bb583",
+  "source_commit": "03c027501131534e3fa220ac5ac6c98d439ee6f0",
+  "source_blob_sha": "03ad3337a3fbbc3bf5b46ef85c19224323bac52d",
   "snapshot_date": "2026-12-13",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1e03b07bff5b088d0b68a5",
+      "title": "Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями",
+      "dzen_url": "https://dzen.ru/a/ax4DsHv_WwiNC2il",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросеть для управления роботами удалось запустить даже на миниатюрном компьютере Raspberry Pi 5. 4 декабря испанская компания Multiverse Computing представила Ash, компактную модель искусственного интеллекта,...",
+      "published_at_utc": "2026-12-13T11:01:16+00:00"
+    },
     {
       "dzen_id": "6b1de3b9c869a865ec49c19e",
       "title": "ИИ нашел новый коронавирус?",
