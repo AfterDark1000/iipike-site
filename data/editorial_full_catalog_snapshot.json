@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "03c027501131534e3fa220ac5ac6c98d439ee6f0",
-  "source_blob_sha": "03ad3337a3fbbc3bf5b46ef85c19224323bac52d",
+  "source_commit": "d6555fd36d2147c65302b1405b7478296b1da55f",
+  "source_blob_sha": "e4616d2cdca6c31dcccb2316972e3380bdd511a3",
   "snapshot_date": "2026-12-13",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1e3f60c77e7d324b212acb",
+      "title": "Сбер придумал, как помочь глухим людям общаться с теми, кто не знает языка жестов",
+      "dzen_url": "https://dzen.ru/a/ax4_YMd-fTJLISrL",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для разговора глухого человека со слышащим собеседником достаточно одного смартфона. 4 декабря на конференции «Сделано в Сбере» Сбер представил мобильное приложение «Мира». Оно распознаёт целые высказывания на русском жестовом языке и переводит их в текст...",
+      "published_at_utc": "2026-12-13T14:00:24+00:00"
+    },
     {
       "dzen_id": "6b1e03b07bff5b088d0b68a5",
       "title": "Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями",
