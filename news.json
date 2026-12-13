@@ -13818,5 +13818,36 @@
       "claude",
       "kimi"
     ]
+  },
+  {
+    "title": "Microsoft предложила запускать огромные нейросети на нескольких компьютерах, соединённых USB-кабелями",
+    "summary": "Несколько ПК смогут совместно запускать большие языковые модели. В испытаниях Microsoft три мини-компьютера справились с нейросетью на 235 миллиардов параметров. Технология уже доступна разработчикам.",
+    "published": "2026-12-13",
+    "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602",
+    "cover": "assets/editorial/microsoft-usb4-rdma-local-ai-20261204.webp",
+    "rubric": "news",
+    "vk_title": "🔌 Microsoft предложила объединять компьютеры через USB для запуска НЕЙРОСЕТЕЙ",
+    "vk_summary": "Несколько ПК смогут совместно запускать большие языковые модели. В испытаниях Microsoft три мини-компьютера справились с нейросетью на 235 миллиардов параметров. Технология уже доступна разработчикам.",
+    "published_at_utc": "2026-12-13T17:01:16Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-04",
+    "id": "microsoft-usb4-rdma-local-ai-20261204",
+    "url": "articles/microsoft-usb4-rdma-local-ai-20261204/",
+    "topics": [
+      "infrastructure",
+      "engineering",
+      "models"
+    ],
+    "companies": [
+      "microsoft",
+      "amd",
+      "alibaba",
+      "openai",
+      "ggml-org"
+    ],
+    "products": [
+      "qwen",
+      "llama-cpp"
+    ]
   }
 ]
