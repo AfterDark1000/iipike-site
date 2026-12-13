@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4fa3ff804c0a73f0390fb862554bbc556f8ad67f",
-  "source_blob_sha": "2718f198f7fd1e474b372064dcac883e41c9b1fc",
+  "source_commit": "e52e25abff33329e609f59166d4a5a3f218fa98b",
+  "source_blob_sha": "d449afa301978af385df975c299b2dd6561bb583",
   "snapshot_date": "2026-12-13",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1de3b9c869a865ec49c19e",
+      "title": "ИИ нашел новый коронавирус?",
+      "dzen_url": "https://dzen.ru/a/ax3juchpqGXsScGe",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Генетические следы одного из них обнаружили в образце, полученном ещё до начала пандемии COVID-19. В морозильных камерах Филдовского музея естественной истории в Чикаго годами хранятся образцы тканей животных, собранные во время научных экспедиций...",
+      "published_at_utc": "2026-12-13T09:01:13+00:00"
+    },
     {
       "dzen_id": "6b1dc746c77e7d324b1e769a",
       "title": "GitHub обошёл Claude Code благодаря одной хитрости",
