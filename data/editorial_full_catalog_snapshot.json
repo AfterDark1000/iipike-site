@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "3a1020a455863f73fc059742087846ab87c4ef33",
-  "source_blob_sha": "4fcf7f3a401f9bb266ee93ee29cbd3b8ae07971e",
-  "snapshot_date": "2026-12-12",
+  "source_commit": "180b1f06c15dd7bc2c2c21a3e328d43a4be4cf0b",
+  "source_blob_sha": "1bb877346dae95f4aa26722962e465129f3604c1",
+  "snapshot_date": "2026-12-13",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1d76e8c77e7d324b1cd4c4",
+      "title": "Нейросети добрались до семейных чатов: японцы придумали им новую роль",
+      "dzen_url": "https://dzen.ru/a/ax126Md-fTJLHNTE",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Теперь, чтобы подключить искусственный интеллект к разговору, достаточно обратиться к нему по имени прямо в переписке. 7 декабря японская компания LY Corporation запустила в мессенджере LINE новую функцию. В личных и групповых чатах появился общий ИИ-помощник Agent i. Достаточно написать @Agent i и задать вопрос. Нейросеть учитывает содержание последних 300 текстовых сообщений, а её ответ видят все участники разговор",
+      "published_at_utc": "2026-12-13T03:01:46+00:00"
+    },
     {
       "dzen_id": "6b1d56e6c869a865ec46fae4",
       "title": "ElevenLabs нашла необычный способ подбирать голоса для героев фильмов и игр",
