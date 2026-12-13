@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "54d5dddc5a13606a3b1218a1f144ff9a8e52adc1",
-  "source_blob_sha": "5f1a18d83214dfa5d23b9c82e0d9fa5d4ddea6d6",
+  "source_commit": "4fa3ff804c0a73f0390fb862554bbc556f8ad67f",
+  "source_blob_sha": "2718f198f7fd1e474b372064dcac883e41c9b1fc",
   "snapshot_date": "2026-12-13",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1dc746c77e7d324b1e769a",
+      "title": "GitHub обошёл Claude Code благодаря одной хитрости",
+      "dzen_url": "https://dzen.ru/a/ax3HRsd-fTJLHnaa",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Пока разработчики соревнуются в том, чья нейросеть лучше пишет код, GitHub придумал, как заставить несколько моделей работать сообща. 7 декабря компания выпустила Copilot Fusion. Система прямо во время работы переключается между нейросетями в зависимости от сложности задачи...",
+      "published_at_utc": "2026-12-13T07:02:00+00:00"
+    },
     {
       "dzen_id": "6b1daf16c77e7d324b1deb2e",
       "title": "OpenAI раздала персональным ИИ-агентам собственные почтовые адреса",
