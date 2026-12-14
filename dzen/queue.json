@@ -2,63 +2,71 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/ax5wigCfaUXlZbu9",
-      "title": "«Сотрудник IT-организации» звучит гордо. А может ты просто чей-то бонус?",
-      "published_at": "2026-12-13T10:32:30.000Z",
-      "source_name": "Блог НЕгуры",
-      "first_seen_at": "2026-12-13T18:52:50.194Z",
+      "url": "https://dzen.ru/a/ax-5ZjY5PkPjHutF",
+      "title": "Запрет рекламы в Телеграм и YouTube с 1 января 2027 года: как продвигать свои услуги и не получить штраф",
+      "published_at": "2026-12-14T09:52:17.000Z",
+      "source_name": "Наташа Нагорнова",
+      "first_seen_at": "2026-12-14T20:30:11.299Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axLXurO1eEdyr-H8",
-      "title": "Как попросить нейросеть дать длинный ответ и не получить обрыв на полпути",
-      "published_at": "2026-12-13T07:02:08.000Z",
+      "url": "https://dzen.ru/a/axfZP3ZhFSCb-ocC",
+      "title": "Нейросеть для английского языка: как потренировать разговор перед поездкой",
+      "published_at": "2026-12-14T07:01:19.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-13T18:52:49.459Z",
+      "first_seen_at": "2026-12-14T20:30:10.234Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axLW3dTG7nUhFkap",
-      "title": "Курсы нейросетей для начинающих: чему учиться и как проверить программу",
-      "published_at": "2026-12-13T05:01:17.000Z",
+      "url": "https://dzen.ru/a/ax-LiD-SLmL-mtG8",
+      "title": "Как подвести итоги года в соцсетях с помощью ChatGPT: большой анализ контента + промпт для создания карусели",
+      "published_at": "2026-12-14T06:39:30.000Z",
+      "source_name": "Наташа Нагорнова",
+      "first_seen_at": "2026-12-14T20:30:11.299Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/axfc8jAedkP8HilW",
+      "title": "Нейросеть для переписки: как вежливо напомнить о сообщении без ответа",
+      "published_at": "2026-12-14T05:01:52.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-13T18:52:49.459Z",
+      "first_seen_at": "2026-12-14T20:30:10.234Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-13T18:52:48.367Z",
+      "attempted_at": "2026-12-14T20:30:08.768Z",
       "failures": 0,
-      "next_at": "2026-12-13T19:52:48.367Z"
+      "next_at": "2026-12-14T21:30:08.768Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-13T18:52:49.459Z",
+      "attempted_at": "2026-12-14T20:30:10.234Z",
       "failures": 0,
-      "next_at": "2026-12-13T19:52:49.459Z"
+      "next_at": "2026-12-14T21:30:10.234Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-13T18:52:49.841Z",
+      "attempted_at": "2026-12-14T20:30:10.597Z",
       "failures": 0,
-      "next_at": "2026-12-13T19:52:49.841Z"
+      "next_at": "2026-12-14T21:30:10.597Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-13T18:52:50.194Z",
+      "attempted_at": "2026-12-14T20:30:10.950Z",
       "failures": 0,
-      "next_at": "2026-12-13T19:52:50.194Z"
+      "next_at": "2026-12-14T21:30:10.950Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-13T18:52:50.517Z",
+      "attempted_at": "2026-12-14T20:30:11.299Z",
       "failures": 0,
-      "next_at": "2026-12-13T19:52:50.517Z"
+      "next_at": "2026-12-14T21:30:11.299Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 49149559423,
+    "id": 49385440593,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 3
+    "added": 4
   }
 }
