@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "request": "20261214-approved-verification-1339-1354.json",
+  "request_sha256": "745859e2f4ccb493e575c5e78abf48e750caccb32a6525450afeb58099d3ba2e",
+  "status": "applied",
+  "applied": [
+    1339,
+    1340,
+    1341,
+    1343,
+    1344,
+    1345,
+    1347,
+    1350,
+    1352,
+    1354
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-021a3645c6340886",
+      "sequence": 1339,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти первичное исследование зависимостей поставщиков данных ИИ, дату, числа и установить реальные риски.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Препринт Shared roots, national divides от 9 декабря (Haolang Zhao, Yunbo Long, Alexandra Brintrup) реконструирует 1950 типизированных связей между 1386 узлами цепочек поставок данных, разметки и моделей. OpenAI, Google и Anthropic имеют общих прямых поставщиков чаще ожидаемого при учете числа партнеров. Ошибки или манипуляции на общем поставщике могут затронуть несколько моделей.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.15301",
+              "finding": "Оригинальная работа, дата, методика и результаты."
+            }
+          ],
+          "conclusion": "confirmed",
+          "limitations": "Препринт на публичных источниках, полнота карты ограничена публичностью связей; причиненный ущерб не установлен. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Независимое рецензирование и фактические инциденты.",
+          "duplicate": null,
+          "corrections": "Дата исследования 9 декабря, 12 декабря вторичное сообщение. Риск общей зависимости, не обнаруженная техническая уязвимость или состоявшаяся атака.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом. Самостоятельная статья о системном риске общих поставщиков. Препринт 9 декабря; общая зависимость, не обнаруженная техническая уязвимость и не атака.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.15301",
+              "finding": "Оригинальная работа, дата, методика и результаты."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-734ebe79ddca2569",
+      "sequence": 1340,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти первичный российский опрос о выборе новогодних подарков, методику, выборку, даты.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Исходная публикация недоступна. Найдены отдельные российские опросы: FAVES Communications 9 декабря сообщила CNews, что 53% опрошенных учитывали советы ИИ при выборе подарков; Анкетолог опубликовал другой опрос 4 декабря. Тождество исходному опросу 12 декабря не установлено.",
+          "sources": [
+            {
+              "url": "https://infopro54.ru/news/rossiyane-stali-doveryat-vybor-novogodnih-podarkov-nejrosetyam",
+              "finding": "Исходный URL недоступен."
+            },
+            {
+              "url": "https://www.cnews.ru/news/line/2026-12-09_chetvert_oproshennyh_rossiyan",
+              "finding": "Отдельный опрос FAVES, прямой комментарий организатора."
+            },
+            {
+              "url": "https://iom.anketolog.ru/2026/12/04/novogodnie-podarki-na-marketplejsah",
+              "finding": "Другой первичный опрос."
+            }
+          ],
+          "conclusion": "unconfirmed",
+          "limitations": "Не установлены первичный опрос, выборка и методология именно исходного сообщения; найденные исследования нельзя подменять им. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Название организатора исходного опроса, вопросы о родственниках, выборка.",
+          "duplicate": null,
+          "corrections": "Не утверждать вытеснение советов родственников: найденные сведения этого не доказывают.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "reject",
+          "reason": "Утверждено главредом. Не подтверждено вытеснение советов родственников; исходный опрос недоступен, другие опросы не подменяют его.",
+          "sources": [
+            {
+              "url": "https://infopro54.ru/news/rossiyane-stali-doveryat-vybor-novogodnih-podarkov-nejrosetyam",
+              "finding": "Исходный URL недоступен."
+            },
+            {
+              "url": "https://www.cnews.ru/news/line/2026-12-09_chetvert_oproshennyh_rossiyan",
+              "finding": "Отдельный опрос FAVES, прямой комментарий организатора."
+            },
+            {
+              "url": "https://iom.anketolog.ru/2026/12/04/novogodnie-podarki-na-marketplejsah",
+              "finding": "Другой первичный опрос."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-f9ba7e8008eba964",
+      "sequence": 1341,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти оригинальное свидетельство владельца дома об оспаривании налоговой оценки с Claude и проверить заявленную экономию $1400, даты и роль ИИ.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Найден оригинальный пост Reddit от 12 декабря: автор сообщает об успешном оспаривании оценки недвижимости с помощью Claude, снижении оценки почти на $100 тыс. и ожидаемой экономии около $1400 налога. Решение пришло через несколько месяцев.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjg2qa/i_used_claude_to_lower_my_property_taxes_by_1400/",
+              "finding": "Оригинальное свидетельство."
+            },
+            {
+              "url": "https://thebenchmarque.com/articles/2026-12-13-property-tax-appeal-claude-1400-contingency-fee-audit",
+              "finding": "Вторичная публикация с датой оригинала."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "limitations": "Анонимное свидетельство, документы налогового органа и точная дата решения не проверены. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Юрисдикция, решение органа, фактический налог.",
+          "duplicate": null,
+          "corrections": "Дата публикации 12 декабря, не 13; экономия ожидаемая, со слов автора.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Анонимный авторский рассказ от 12 декабря; ожидаемая экономия $1400, снижение оценки почти на $100 тыс., документы не проверены.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjg2qa/i_used_claude_to_lower_my_property_taxes_by_1400/",
+              "finding": "Оригинальное свидетельство."
+            },
+            {
+              "url": "https://thebenchmarque.com/articles/2026-12-13-property-tax-appeal-claude-1400-contingency-fee-audit",
+              "finding": "Вторичная публикация с датой оригинала."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-e2bbe310b2770e8c",
+      "sequence": 1343,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти демонстрацию Фу Шэна, проверить заявленные пять минут, модель, полноту прототипа и дату.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Фу Шэн 12 декабря сообщил о браузерном прототипе Honor of Kings на GPT-6.3 с пятью героями, матчами 5 на 5 против ботов и базовой боевой механикой. Первоначальные пять минут он исправил в комментарии Weibo на примерно 20 минут, включая размышление и генерацию.",
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes",
+              "finding": "Цитирует исправление автора и описывает демонстрацию."
+            },
+            {
+              "url": "https://www.sina.cn/news/detail/5375822678459466.html",
+              "finding": "Подтверждает исправление на 20 минут."
+            },
+            {
+              "url": "https://m.ithome.com/html/1041165.htm",
+              "finding": "Первоначальная версия сообщения."
+            }
+          ],
+          "conclusion": "correction_required",
+          "limitations": "Оригинальная публикация непосредственно не проверена, исправление цитируют несколько СМИ. Самостоятельный запуск прототипа не выполнен. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Ссылка на доступный прототип, журнал генерации.",
+          "duplicate": null,
+          "corrections": "Заменить пять минут на около 20 минут; демонстрационный прототип, не оригинальная коммерческая игра.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом. Защищенный промежуточный маршрут для утвержденной группы 1347+1343; примерно 20 минут по исправлению автора, браузерный прототип, первичный пост непосредственно не проверен.",
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes",
+              "finding": "Цитирует исправление автора и описывает демонстрацию."
+            },
+            {
+              "url": "https://www.sina.cn/news/detail/5375822678459466.html",
+              "finding": "Подтверждает исправление на 20 минут."
+            },
+            {
+              "url": "https://m.ithome.com/html/1041165.htm",
+              "finding": "Первоначальная версия сообщения."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-350abbddcde8a785",
+      "sequence": 1344,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти оригинальное видео Фэн Цзи, проверить 53 минуты, инструменты, роль человека и степень автономности.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "12 декабря Фэн Цзи опубликовал в Weibo короткометражку 差一点; по его описанию Astra Ultra за 53 минуты написала код управления Blender, создала процедурную 3D-анимацию и музыку, без внешнего text-to-video API и последующих правок.",
+          "sources": [
+            {
+              "url": "https://www.v2ex.com/t/1264153",
+              "finding": "Обсуждение с цитатой автора и ссылкой на Weibo."
+            },
+            {
+              "url": "https://www.sina.cn/news/detail/5375681858373922.html",
+              "finding": "Датированное освещение, детали инструментов."
+            },
+            {
+              "url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes",
+              "finding": "Подтверждает отдельное событие 12 декабря."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "limitations": "Оригинальный пост найден по ссылке в обсуждении, но непосредственно не просмотрен; доступны пересказы и цитирование. Журналы и видео не проверены полностью. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Точное исходное задание и журналы исполнения.",
+          "duplicate": null,
+          "corrections": "Атрибутировать время и отсутствие вмешательства автору; не путать с экспериментом №1309 или Фу Шэном.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "merge",
+          "reason": "Утверждено главредом. Дополнить бомбический сюжет 1309 независимым авторским экспериментом программной анимации Blender. 53 минуты и отсутствие правок — со слов Фэн Цзи; первичный пост напрямую не просмотрен.",
+          "sources": [
+            {
+              "url": "https://www.v2ex.com/t/1264153",
+              "finding": "Обсуждение с цитатой автора и ссылкой на Weibo."
+            },
+            {
+              "url": "https://www.sina.cn/news/detail/5375681858373922.html",
+              "finding": "Датированное освещение, детали инструментов."
+            },
+            {
+              "url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes",
+              "finding": "Подтверждает отдельное событие 12 декабря."
+            }
+          ],
+          "target": {
+            "pool_id": "n-2897b37b16cddc49",
+            "sequence": 1309
+          },
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-ed2f78d6d55b9a38",
+      "sequence": 1345,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти оригинальное выступление Huawei, точную формулировку планов обучения 10-триллионных моделей, сроки и статус.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Несколько СМИ сообщают, что 12 декабря на Ascend Open Source Software Conference вице-президент Huawei Чжан Сивэй прогнозировал переход китайских моделей от триллионного к десятитриллионному масштабу в 2027 году, с использованием Ascend.",
+          "sources": [
+            {
+              "url": "https://www.ixbt.com/news/2026/12/13/oboidemsia-bez-nvidia-vice-prezident-huawei-zaiavil-cto-uze-v-2027-godu-kitaiskie-kompanii-nacnut-obucenie-ogromnyx-ii-modeli-na-10-trln-parametrov-na-uskoriteliax-huawei-ascend.html",
+              "finding": "Пересказ заявления."
+            },
+            {
+              "url": "https://www.huaweicentral.com/huawei-expects-china-to-cut-reliance-on-nvidia-gpus/",
+              "finding": "Подтверждает спикера и конференцию."
+            },
+            {
+              "url": "https://www.trendforce.com/news/2026/12/14/news-huawei-sees-ascend-shipments-growing-10x-in-five-years-chinas-ai-models-reaching-10t-parameters-in-2027/",
+              "finding": "Ссылается на Jiemian News."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "limitations": "Оригинальная запись выступления либо стенограмма Huawei не найдена. Независимое подтверждение технической осуществимости отсутствует. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Точная формулировка оригинала, реальные проекты и сроки.",
+          "duplicate": null,
+          "corrections": "Представлять как прогноз руководителя Huawei, не обязательство всех китайских компаний или готовую модель.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Прогноз руководителя Huawei о моделях 10 трлн параметров и Ascend в 2027 году, не состоявшийся релиз; первичная стенограмма не найдена.",
+          "sources": [
+            {
+              "url": "https://www.ixbt.com/news/2026/12/13/oboidemsia-bez-nvidia-vice-prezident-huawei-zaiavil-cto-uze-v-2027-godu-kitaiskie-kompanii-nacnut-obucenie-ogromnyx-ii-modeli-na-10-trln-parametrov-na-uskoriteliax-huawei-ascend.html",
+              "finding": "Пересказ заявления."
+            },
+            {
+              "url": "https://www.huaweicentral.com/huawei-expects-china-to-cut-reliance-on-nvidia-gpus/",
+              "finding": "Подтверждает спикера и конференцию."
+            },
+            {
+              "url": "https://www.trendforce.com/news/2026/12/14/news-huawei-sees-ascend-shipments-growing-10x-in-five-years-chinas-ai-models-reaching-10t-parameters-in-2027/",
+              "finding": "Ссылается на Jiemian News."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-844da7c32849a7b9",
+      "sequence": 1347,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти оригинальную демонстрацию xikhar, проверить GPT-6.3 Astra, Unreal Engine 5, 12 часов, дату и роль автора.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Автор Shikhar (@xikhar) 12 декабря опубликовал демонстрацию прототипа города в стилистике Cyberpunk с заявленными 12 часами работы GPT-6.3 Astra, Unreal, fal и Blender. Поздние публикации автора описывают уже 18 часов дальнейшей работы.",
+          "sources": [
+            {
+              "url": "https://nitter.cf/xikhar?filter=posts",
+              "finding": "Зеркало авторских публикаций, включая последующие итерации."
+            },
+            {
+              "url": "https://nitter.cf/xikhar/reposts",
+              "finding": "Авторская формулировка 12 часов и инструменты."
+            },
+            {
+              "url": "https://shazoo.ru/2026/12/13/195564/za-12-casov-raboty-ii-gpt-63-astra-sobral-celoe-demo-v-stile-cyberpunk-2077-na-unreal-engine-5",
+              "finding": "Датированная вторичная публикация."
+            }
+          ],
+          "conclusion": "confirmed",
+          "limitations": "Свидетельство автора, зеркало X и вторичные публикации; исходный проект и журналы не проверены, объем ручной работы неизвестен. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Распределение работы между автором и агентом, доступность проекта.",
+          "duplicate": null,
+          "corrections": "Прототип, не полноценная Cyberpunk 2077. Дата оригинала 12 декабря; 13 декабря перепечатки.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом. Защищенный промежуточный маршрут для утвержденной бомбической группы 1347+1343 с ведущим 1347. Авторский прототип города в стиле Cyberpunk, 12 часов по словам автора, не полноценная игра; объем ручной работы неизвестен.",
+          "sources": [
+            {
+              "url": "https://nitter.cf/xikhar?filter=posts",
+              "finding": "Зеркало авторских публикаций, включая последующие итерации."
+            },
+            {
+              "url": "https://nitter.cf/xikhar/reposts",
+              "finding": "Авторская формулировка 12 часов и инструменты."
+            },
+            {
+              "url": "https://shazoo.ru/2026/12/13/195564/za-12-casov-raboty-ii-gpt-63-astra-sobral-celoe-demo-v-stile-cyberpunk-2077-na-unreal-engine-5",
+              "finding": "Датированная вторичная публикация."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-0e5d51fc8f87a430",
+      "sequence": 1350,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Сверить препринт PyRUA-Coder https://arxiv.org/abs/2612.17172, дату доступа, результаты на незнакомых роботах и ограничения.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Препринт PyRUA-Coder 1.0 подан 10 декабря. Авторы описывают 27B агента, обученного в симуляции; 57,1% успеха на RoboTwin 2.0 с незнакомой платформой и физическим движком, в 3,8 раза выше лучшего сравниваемого VLA/world action model. Отдельно показана работа на незнакомом физическом двуруком роботе без дополнительного обучения. Инференс около секунды за ход.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.17172",
+              "finding": "Оригинальная работа, дата и результаты."
+            },
+            {
+              "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+              "finding": "Авторская страница проекта."
+            }
+          ],
+          "conclusion": "confirmed",
+          "limitations": "Препринт, результаты авторские; дата отдельного открытия исследовательского доступа 12 декабря не установлена. Веса и код не тестировались. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Дата доступа, лицензия и воспроизводимость на других платформах.",
+          "duplicate": null,
+          "corrections": "57,1% относится к симуляции, не физическому роботу. Не обещать управление произвольными роботами.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "merge",
+          "reason": "Утверждено главредом. Дополнить бомбический сюжет 1318 исследованием программного управления незнакомыми роботами. 57,1% и 3,8 раза в симуляции; отдельно демонстрация физического робота; препринт 10 декабря, дата доступа не установлена.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.17172",
+              "finding": "Оригинальная работа, дата и результаты."
+            },
+            {
+              "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+              "finding": "Авторская страница проекта."
+            }
+          ],
+          "target": {
+            "pool_id": "n-10d291f4a48378d7",
+            "sequence": 1318
+          },
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-91848700a591e805",
+      "sequence": 1352,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти официальный анонс MiniMax M Plan, DeepSeek V4.1 Flash, тарифы, дата и доступность.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Официальная документация M Plan прямо перечисляет DeepSeek V4.1 Flash во всех четырех тарифах Go, Explore, Build, Scale. Модель расходует недельную квоту без пятичасового ограничения. Доступ через MiniMax Code и совместимые внешние инструменты. Вторичная публикация датирует обновление документации 13 декабря.",
+          "sources": [
+            {
+              "url": "https://platform.minimax.io/docs/m-plan/intro.md",
+              "finding": "Официальная таблица моделей, тарифов и лимитов."
+            },
+            {
+              "url": "https://siliciumrose.com/articles/minimax-m-plan-deepseek-v4-1-flash-advisor-mode.html",
+              "finding": "Датированное сообщение об изменении документации 13 декабря."
+            }
+          ],
+          "conclusion": "confirmed",
+          "limitations": "Официальный отдельный датированный анонс не найден; фактический запуск с подпиской не тестировался. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Дата начала доступности для всех регионов.",
+          "duplicate": null,
+          "corrections": "Дата обновления 13 декабря по вторичному источнику; не обещать безлимитное использование.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Документация M Plan перечисляет DeepSeek V4.1 Flash во всех четырех тарифах; недельная квота, отдельный датированный анонс не найден.",
+          "sources": [
+            {
+              "url": "https://platform.minimax.io/docs/m-plan/intro.md",
+              "finding": "Официальная таблица моделей, тарифов и лимитов."
+            },
+            {
+              "url": "https://siliciumrose.com/articles/minimax-m-plan-deepseek-v4-1-flash-advisor-mode.html",
+              "finding": "Датированное сообщение об изменении документации 13 декабря."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    },
+    {
+      "pool_id": "n-5ad6ec2f485a3031",
+      "sequence": 1354,
+      "sent_at": "2026-12-14T09:10:17+00:00",
+      "enrolled_at": "2026-12-14T09:10:17+00:00",
+      "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "task": "Найти авторский репозиторий/демонстрацию suave-art.com, дату запуска, модель и степень автономности.",
+      "revision": 4,
+      "reservation": null,
+      "history": [
+        {
+          "facts": "Вторичные каталоги фиксируют проект Suave Art и название Show HN Autonomous AI Artist with GPT Astra 6.3; описаны трансляции процесса рисования, смешивания цветов и комментарии. SaaSOutpost указывает 13 декабря как дату запуска.",
+          "sources": [
+            {
+              "url": "https://suave-art.com/",
+              "finding": "Исходный сайт недоступен."
+            },
+            {
+              "url": "https://siagentnews.com/articles/suave-art-streams-an-autonomous-ai-painter-built-with-gpt-astra-6-3-c49dde.html",
+              "finding": "Описание трансляций и названия Show HN."
+            },
+            {
+              "url": "https://saasoutpost.com/p/suave-art-com",
+              "finding": "Каталог указывает запуск 13 декабря."
+            }
+          ],
+          "conclusion": "partly_confirmed",
+          "limitations": "Сайт напрямую недоступен, оригинальный пост Show HN и код не найдены; вторичные описания не доказывают модель или отсутствие вмешательства. Проверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей; конкретный дубль не установлен. Полные stories обеих веток не проверены, поиск не исчерпывающий.",
+          "questions": "Архитектура, дата первичного поста, степень автономности.",
+          "duplicate": null,
+          "corrections": "Не утверждать независимое подтверждение автономности и дату 14 декабря как запуск.",
+          "checked_at": "2026-12-14T10:48:50+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-04.json"
+        }
+      ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом. Вернуться при появлении доступной первичной демонстрации, оригинального поста и подтверждения принципа работы и автономности Suave Art. Дата запуска и модель независимо не установлены.",
+          "sources": [
+            {
+              "url": "https://suave-art.com/",
+              "finding": "Исходный сайт недоступен."
+            },
+            {
+              "url": "https://siagentnews.com/articles/suave-art-streams-an-autonomous-ai-painter-built-with-gpt-astra-6-3-c49dde.html",
+              "finding": "Описание трансляций и названия Show HN."
+            },
+            {
+              "url": "https://saasoutpost.com/p/suave-art-com",
+              "finding": "Каталог указывает запуск 13 декабря."
+            }
+          ],
+          "approved_at": "2026-12-14T19:27:25+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261214-approved-verification-1339-1354.json"
+        }
+      ]
+    }
+  ]
+}
