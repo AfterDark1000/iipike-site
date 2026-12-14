@@ -234,7 +234,7 @@
   try{token=window.localStorage.getItem("hpii-admin-session-v2")}catch(_){return}
   if(!token||!/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(token))return;
   import("/admin/auth/hpii-auth-client.js").then(async function(m){
-    var auth=new m.HpiiAdminAuth("https://hpii-admin-gateway.svuktablet.workers.dev");
+    var auth=new m.HpiiAdminAuth("https://auth.iipike.ru");
     var session=await auth.session();
     if(session.login!=="AfterDark1000")return;
     var host=document.querySelector(".article-title");if(!host)return;

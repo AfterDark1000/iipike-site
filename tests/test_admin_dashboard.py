@@ -57,6 +57,14 @@ for (const heading of ['## Опубликованы через site-first — н
         self.assertIn("https://raw.githubusercontent.com/AfterDark1000/iipike-site/editorial-intake/", self.html)
         self.assertNotIn('url.replace(/^https:', self.html)
 
+    def test_browser_clients_use_custom_gateway(self):
+        gate = (ROOT / "admin/auth/gate.js").read_text(encoding="utf-8")
+        footer = (ROOT / "assets/social-footer.js").read_text(encoding="utf-8")
+        self.assertIn('new HpiiAdminAuth("https://auth.iipike.ru")', gate)
+        self.assertIn('new m.HpiiAdminAuth("https://auth.iipike.ru")', footer)
+        for script in (gate, footer):
+            self.assertNotIn("https://hpii-admin-gateway.svuktablet.workers.dev", script)
+
     def test_manual_cover_is_owner_only_and_uses_exact_waiting_story(self):
         self.assertIn('type==="problem"&&!o.cover', self.html)
         self.assertIn('window.HpiiManualCover.open(sid,o.title)', self.html)
