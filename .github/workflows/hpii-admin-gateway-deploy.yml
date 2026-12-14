@@ -90,4 +90,29 @@ jobs:
               if attempt==4: raise SystemExit("Gateway was not verified as deployed; do not mark v2 API ready")
               time.sleep(3)
           PY
-          echo 'DEPLOYED AND VERIFIED: live /health confirms cover v5 and the First Car binding. Owner testing is separate.' >> "$GITHUB_STEP_SUMMARY"
+          python3 - <<'PY'
+          import urllib.request, urllib.error, json, time
+          from urllib.parse import urlsplit, parse_qs
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          host='https://auth.iipike.ru'
+          for attempt in range(5):
+              try:
+                  with opener.open(host+'/health',timeout=10) as res:
+                      data=json.load(res)
+                      assert res.status==200 and data.get('ok') is True and data.get('service')=='hpii-auth-gateway'
+                  try:
+                      opener.open(host+'/auth/start',timeout=10)
+                  except urllib.error.HTTPError as error:
+                      location=urlsplit(error.headers.get('Location',''))
+                      assert error.code==302 and location.hostname=='github.com' and parse_qs(location.query).get('redirect_uri')==[host+'/auth/callback']
+                  else: raise AssertionError('Expected OAuth redirect')
+                  print('CUSTOM_DOMAIN_HEALTH_AND_OAUTH_REDIRECT_READY')
+                  break
+              except Exception as exc:
+                  print('Custom domain check:',type(exc).__name__)
+                  if attempt==4: raise SystemExit('Custom domain not verified; do not switch browser clients')
+                  time.sleep(3)
+          PY
+          echo 'DEPLOYED AND VERIFIED: both gateway addresses respond; owner OAuth testing is separate.' >> "$GITHUB_STEP_SUMMARY"
