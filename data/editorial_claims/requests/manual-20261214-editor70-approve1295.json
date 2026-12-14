@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261214-editor70-next04.json",
+  "pool_id": "n-aadd54951392e42a",
+  "pool_sequence": 1295,
+  "claimed_at": "2026-12-14T14:39:40.221430+00:00",
+  "expected_note": "Проверено 14.12: публикация HN 11.12 https://news.ycombinator.com/item?id=50850418; официальный репозиторий https://github.com/openface-ai/openface подтверждает BitTorrent, лимит диска, cross-seed, Windows/Linux/macOS. API https://openface.co/api/v1/stats: 1675 репозиториев, 1527 моделей, 148 датасетов, 136296549650516 проверенных байт, 1574 endangered, 20 immortal. Независимый тест https://computingforgeeks.com/openface-ai-model-weights-archive/ подтвердил скачивание и хеши, но без Hugging Face загрузка Qwen не удалась. Нельзя гарантировать независимость/вечное сохранение. Перелинковка: 6b1f4010c77e7d324b269462, эксперимент с 12 локальными моделями. Позитивный заголовок, эксперимент №2; ожидает решения главреда.",
+  "note": "Проверено 14.12: публикация HN 11.12 https://news.ycombinator.com/item?id=50850418; официальный репозиторий https://github.com/openface-ai/openface подтверждает BitTorrent, лимит диска, cross-seed, Windows/Linux/macOS. API https://openface.co/api/v1/stats: 1675 репозиториев, 1527 моделей, 148 датасетов, 136296549650516 проверенных байт, 1574 endangered, 20 immortal. Независимый тест https://computingforgeeks.com/openface-ai-model-weights-archive/ подтвердил скачивание и хеши, но без Hugging Face загрузка Qwen не удалась. Нельзя гарантировать независимость/вечное сохранение. Перелинковка: 6b1f4010c77e7d324b269462, эксперимент с 12 локальными моделями. Главред утвердил собственный заголовок и первую строку; статья, перелинковка и соцпосты сохранены. Эксперимент №2.",
+  "human_authorized": true,
+  "article_id": "openface-torrent-ai-archive-20261211",
+  "story_sha": "cd205c50956523dd29bac1f2d313af6383d9beff"
+}
