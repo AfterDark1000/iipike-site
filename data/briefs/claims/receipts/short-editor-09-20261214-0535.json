@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-09-20261214-0535.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-62eb2e04d351d2ae",
+      "pool_sequence": 1152,
+      "title": "Американский стартап предложил нанимать нейросеть на должность, а не поручать ей отдельные задачи",
+      "source_url": "https://concept.dev/blog/introducing-operator",
+      "claimed_at": "2026-12-14T05:35:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-c82667bcc54d0621",
+      "pool_sequence": 1156,
+      "title": "Бывший исследователь Anthropic создаёт искусственный интеллект для надзора за другими нейросетями",
+      "source_url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "claimed_at": "2026-12-14T05:35:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-87f79c7de9d4e96c",
+      "pool_sequence": 1160,
+      "title": "Нейросети поручили искать способы ускорения других нейросетей",
+      "source_url": "https://inco.ai/blog/introducing-inco-ai",
+      "claimed_at": "2026-12-14T05:35:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d725ffaed7575c7c",
+      "pool_sequence": 1164,
+      "title": "Создатели генератора трёхмерных миров Atlas пообещали открыть веса нейросети",
+      "source_url": "https://worldlabs.ai/blog/atlas-paper",
+      "claimed_at": "2026-12-14T05:35:56+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-1a05320b74ea4cc5",
+      "pool_sequence": 1167,
+      "title": "Участники движения за ядерное разоружение призвали разработчиков ИИ определить черту, за которую они не готовы переступить",
+      "source_url": "https://ipb.org/press-release-leaders-of-four-nobel-peace-prize-winning-nuclear-groups-to-ai-lab-employees-decide-now-what-you-wont-build",
+      "claimed_at": "2026-12-14T05:35:56+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
