@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "verification_approve",
+  "items": [
+    {
+      "sequence": 1238,
+      "pool_id": "n-03185413e9f51635",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Оценка $10 млрд, не сумма инвестиций; сокращения атрибутировать интервью CEO; не утверждать создание некоммерческой структуры.",
+      "sources": [
+        {
+          "url": "https://www.ericsteinberger.org/alignment-pivot",
+          "finding": "Датированное первичное заявление 9 декабря, оценка $10 млрд, причины смены стратегии, сокращения, компенсации и монетизация."
+        },
+        {
+          "url": "https://magic.dev/",
+          "finding": "Официальное подтверждение перехода к alignment и инфраструктурных услуг."
+        },
+        {
+          "url": "https://longrun.com/",
+          "finding": "Описание новой исследовательской организации и целей."
+        },
+        {
+          "url": "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12",
+          "finding": "Интервью CEO, поисковое извлечение подтверждает сокращение примерно трети штата; полный текст недоступен."
+        },
+        {
+          "url": "https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger",
+          "finding": "Датированное освещение 10 декабря с атрибуцией доли сокращений интервью Business Insider."
+        }
+      ]
+    },
+    {
+      "sequence": 1245,
+      "pool_id": "n-898d5e3c36bc08df",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Работа августа, декабрьское сообщение без новых результатов. Сохранить для будущей научной подборки об имитации нервной системы с №1262.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2604.11780",
+          "finding": "Первичный препринт 13 апреля."
+        },
+        {
+          "url": "https://globalresearchspace.com/space?star=W7154307704",
+          "finding": "Библиографическая дата 17 августа и DOI."
+        },
+        {
+          "url": "https://zanauku.ru/2026/12/10/uchenye-mfti-sozdali-iskusstvennyy-neyron-generiruyushhiy-impul-sy-podobno-zhivym-kletkam/",
+          "finding": "Сообщение МФТИ 10 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1261,
+      "pool_id": "n-efc4734a28431e2e",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "История пациента: ChatGPT заметил нарушение речи и рекомендовал помощь, ТИА диагностировали врачи; не заявлять о доказанной диагностике инсульта, дата случая неизвестна.",
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+          "finding": "Оригинальный URL недоступен напрямую."
+        },
+        {
+          "url": "https://web.mswott.net/p?__src=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Fworld%2Fmiddle_east&__type=xmlhttprequest&url=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fckpdw3zzvg26o",
+          "finding": "Зеркало интервью BBC."
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/438220",
+          "finding": "Более ранняя публикация 9 декабря с комментариями врачей."
+        }
+      ]
+    },
+    {
+      "sequence": 1262,
+      "pool_id": "n-c55b4fe2aa5402f7",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Работа 26 ноября, лабораторный прототип. Сохранить для будущей подборки с №1245.",
+      "sources": [
+        {
+          "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aelm.70663",
+          "finding": "Научная работа, дата и материал."
+        },
+        {
+          "url": "https://sfedu.ru/press-center/news/81818",
+          "finding": "Индекс официального сообщения ЮФУ."
+        },
+        {
+          "url": "https://scientica.ru/news/uchyonye-yufu-sozdali-memristor-zapominayushchiy-svet-2026-12-10",
+          "finding": "Декабрьское освещение и демонстрация."
+        }
+      ]
+    },
+    {
+      "sequence": 1264,
+      "pool_id": "n-1e9974681ebb3038",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Сохранить для возможного присоединения к №1303 после установления связи инцидентов; числа и роль ИИ атрибутировать AP.",
+      "sources": [
+        {
+          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+          "finding": "Материал AP, числа и источник."
+        },
+        {
+          "url": "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0?lang=zh-hans",
+          "finding": "Официальное заявление 11 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1267,
+      "pool_id": "n-44179336b10cdc40",
+      "revision": 3,
+      "decision": "short",
+      "reason": "Исходящие звонки Dots тестируются на небольшой группе, не общедоступный запуск.",
+      "sources": [
+        {
+          "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+          "finding": "Датированное встроенное заявление."
+        },
+        {
+          "url": "https://x.com/_samirism/status/2130763442319765925",
+          "finding": "Прямая ссылка на заявление, недоступна."
+        }
+      ]
+    },
+    {
+      "sequence": 1271,
+      "pool_id": "n-31a055de7772237c",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Авторское заявление; ждать воспроизводимого кода или демонстрации 35B на смартфоне и скорости 20 токенов/с.",
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50820622",
+          "finding": "Авторская заявка и комментарии."
+        },
+        {
+          "url": "https://twitter.com/redp314/status/2130027338125721705",
+          "finding": "Оригинальный пост недоступен."
+        }
+      ]
+    },
+    {
+      "sequence": 1274,
+      "pool_id": "n-640fe98617a34573",
+      "revision": 3,
+      "decision": "short",
+      "reason": "Регистрация 1 декабря, 2 ТБ на узел, до восьми GPU; не утверждать происхождение компонентов или равную B200 производительность.",
+      "sources": [
+        {
+          "url": "https://www.cnews.ru/news/top/2026-12-10_yandekstaksi_zanyalsya_tyazhelym",
+          "finding": "Номер записи, дата и характеристики."
+        }
+      ]
+    },
+    {
+      "sequence": 1275,
+      "pool_id": "n-a283a3ed1ddbddd2",
+      "revision": 3,
+      "decision": "short",
+      "reason": "Участие ИИ предположительно; атаки июля, раскрытие декабря.",
+      "sources": [
+        {
+          "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+          "finding": "Первичный отчет, даты и масштаб."
+        },
+        {
+          "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+          "finding": "Сообщение о вероятном участии ИИ."
+        },
+        {
+          "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+          "finding": "Дополнительное исследование 11 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1287,
+      "pool_id": "n-5e36b597f9ce1500",
+      "revision": 3,
+      "decision": "full",
+      "reason": "Экономия по заявлению VK, пополнение базы знаний не обязательно означает изменение весов.",
+      "sources": [
+        {
+          "url": "https://www.kommersant.ru/doc/9182513",
+          "finding": "Прямой комментарий VK и описание."
+        },
+        {
+          "url": "https://www.cnews.ru/news/line/2026-12-11_vk_sozdala_samoobuchayushchuyusya",
+          "finding": "Сообщение компании в СМИ."
+        }
+      ]
+    },
+    {
+      "sequence": 1292,
+      "pool_id": "n-46bdec8276a7df42",
+      "revision": 3,
+      "decision": "short",
+      "reason": "14 лет в Google, мотивы по личному письму; не выдавать его оценку рисков за доказанный факт.",
+      "sources": [
+        {
+          "url": "https://whyileftgoogle.ai/",
+          "finding": "Оригинальное письмо."
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "finding": "Дата публичного объявления."
+        }
+      ]
+    },
+    {
+      "sequence": 1295,
+      "pool_id": "n-aadd54951392e42a",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Рабочий открытый проект; не обещать вечную доступность моделей и не переносить лицензию кода на модели.",
+      "sources": [
+        {
+          "url": "https://openface.co/",
+          "finding": "Официальный сайт и каталог."
+        },
+        {
+          "url": "https://github.com/openface-ai/openface",
+          "finding": "Исходники, архитектура и лицензия MIT."
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50850418",
+          "finding": "Обсуждение запуска проекта."
+        }
+      ]
+    },
+    {
+      "sequence": 1302,
+      "pool_id": "n-13dfe6ecc32a169e",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Только свидетельство пользователя; независимого подтверждения действий и обхода разрешений нет.",
+      "sources": [
+        {
+          "url": "https://x.com/jcenters/status/2131159012800626885",
+          "finding": "Оригинальный URL, прямой доступ недоступен."
+        },
+        {
+          "url": "https://www.xitter.gq/jcenters/status/2131159012800626885",
+          "finding": "Зеркало оригинального заявления с датой."
+        },
+        {
+          "url": "https://code.claude.com/docs/en/permissions",
+          "finding": "Официальная документация о системе разрешений."
+        }
+      ]
+    },
+    {
+      "sequence": 1309,
+      "pool_id": "n-2897b37b16cddc49",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Авторский эксперимент, 38:09, $10,12 расход OpenRouter, сторонняя озвучка; не утверждать полную стоимость.",
+      "sources": [
+        {
+          "url": "https://www.signalandnoise.email/projects/geb-astra/",
+          "finding": "Оригинальная страница автора, результат, исходное задание и телеметрия."
+        }
+      ]
+    },
+    {
+      "sequence": 1314,
+      "pool_id": "n-f6fe67bf7397c91d",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Промежуточный hold для утвержденной общей статьи ARTEX с №1329, ведущая №1314; не смешивать показатели и не утверждать общего оператора.",
+      "sources": [
+        {
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "finding": "Оригинальное расследование 11 декабря, даты, числа, степень уверенности."
+        },
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+          "finding": "Глобальный отчёт 10 декабря для сопоставления."
+        },
+        {
+          "url": "https://dzen.ru/a/awngoY7drAxNzvAE",
+          "finding": "Предыдущая статья ХПИИ №589, сопоставлена с сохранённым текстом."
+        }
+      ]
+    },
+    {
+      "sequence": 1318,
+      "pool_id": "n-10d291f4a48378d7",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Официальные инструменты Unitree, ограниченный перечень роботов, не все навыки испытаны; не выдавать демо за полную готовность.",
+      "sources": [
+        {
+          "url": "https://github.com/unitreerobotics/unitree_robotskills",
+          "finding": "Официальный код, модели, лицензия, демонстрации и ограничения."
+        },
+        {
+          "url": "https://robottoday.com/industry-briefing/unitree-releases-open-source-robotskills-framework-for-agent-driven-robot-tasks/20408",
+          "finding": "Дата официального видео 11 декабря, вторичный источник."
+        }
+      ]
+    },
+    {
+      "sequence": 1319,
+      "pool_id": "n-1349a0415224ea4c",
+      "revision": 3,
+      "decision": "full",
+      "reason": "Исследование от 8 декабря, электростанция в Миссисипи снабжает центр в Теннесси; не приравнивать расчётные выбросы к юридически установленному нарушению.",
+      "sources": [
+        {
+          "url": "https://cs3.mit.edu/publication/119034",
+          "finding": "Первичная аннотация исследования MIT с методикой и числовыми результатами."
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123",
+          "finding": "Страница публикации, доступ к полному тексту не получен."
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+          "finding": "Вторичное освещение 11 декабря."
+        }
+      ]
+    },
+    {
+      "sequence": 1320,
+      "pool_id": "n-86d36758da2551a3",
+      "revision": 3,
+      "decision": "short",
+      "reason": "Командное золото Центрального университета, индивидуальное золото и два серебра; командное серебро МФТИ отдельно, общий зачёт неофициальный.",
+      "sources": [
+        {
+          "url": "https://cu.ru/tpost/5hup45s5r1-rossiiskaya-komanda-iz-tsentralnogo-univ",
+          "finding": "Первичное сообщение университета, медали и имена."
+        },
+        {
+          "url": "https://www.icaic.sg/programme.php",
+          "finding": "Официальные даты соревнований."
+        },
+        {
+          "url": "https://ir.yandex.ru/press-releases?id=11-12-2026-04&year=2026",
+          "finding": "Командное серебро МФТИ."
+        }
+      ]
+    },
+    {
+      "sequence": 1323,
+      "pool_id": "n-a559609309f41da0",
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "127 переносов, 119 upstream PR, 38 приняты/интегрированы на 30 ноября, человеческое одобрение каждого PR; данные AMD.",
+      "sources": [
+        {
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+          "finding": "Оригинальный отчёт AMD, дата, показатели и методика."
+        }
+      ]
+    },
+    {
+      "sequence": 1329,
+      "pool_id": "n-b2b515ad297e5ac3",
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Промежуточный hold для утвержденной группы с ведущей №1314: около 290 целей, не успешных взломов; один оператор — оценка.",
+      "sources": [
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+          "finding": "Оригинальный отчёт 10 декабря, масштаб и вероятный одиночный оператор."
+        },
+        {
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "finding": "Отдельный отчёт 11 декабря."
+        },
+        {
+          "url": "https://dzen.ru/a/awngoY7drAxNzvAE",
+          "finding": "Предыдущая статья ХПИИ №589, сопоставлена с сохранённым текстом в GitHub."
+        }
+      ]
+    },
+    {
+      "sequence": 1330,
+      "pool_id": "n-d5827ccf0e7b05c3",
+      "revision": 3,
+      "decision": "full",
+      "reason": "385 репозиториев, не число зараженных компьютеров; основная волна 7 декабря, отчет 10 декабря.",
+      "sources": [
+        {
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "finding": "Оригинальный датированный отчёт, масштабы и характер кампании."
+        }
+      ]
+    }
+  ]
+}
