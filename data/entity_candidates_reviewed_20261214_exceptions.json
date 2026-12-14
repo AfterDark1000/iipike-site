@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-14",
+  "description": "Заключительный разбор подтверждённых исключений. Доказательства сохранены, новые сведения могут стать основанием для повторного рассмотрения.",
+  "registry_commit": "2654e603c25f0da18c133202afc21067030a37e5",
+  "reason_labels": {
+    "organization": "Организация вне текущего тематического справочника; доказательства сохранены.",
+    "merged_family": "Материал уже связан с карточкой семейства или основного продукта.",
+    "not_standalone_product": "Концепция, внутренняя разработка или программа, а не отдельный продукт."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "australian-writers-guild",
+        "name": "Australian Writers' Guild",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sans-ai-font-anti-scraping-20261202",
+            "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "decision": "organization",
+          "note": "Профессиональная гильдия писателей — участник совместного проекта Sans AI. Самостоятельная карточка ИИ-разработчика не требуется; проект уже представлен в справочнике."
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "amazon-discovery-labs",
+        "name": "Amazon Discovery Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "company": "amazon",
+        "evidence": [
+          {
+            "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+            "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "decision": "not_standalone_product",
+          "note": "В статье прямо названа программой финансирования и развития исследовательских лабораторий Amazon, а не самостоятельным продуктом."
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "flows-agent",
+        "name": "Flows Agent",
+        "company": "elevenlabs",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "elevenlabs-flows-voice-design-20261207",
+            "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "elevenlabs-flows-voice-design-20261207",
+          "decision": "merged_family",
+          "registry_key": "elevencreative-flows",
+          "note": "Встроенный агент монтажа в ElevenCreative Flows."
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "elevenlabs-voice-design",
+        "name": "Voice Design",
+        "company": "elevenlabs",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "elevenlabs-flows-voice-design-20261207",
+            "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "elevenlabs-flows-voice-design-20261207",
+          "decision": "merged_family",
+          "registry_key": "elevencreative-flows",
+          "note": "Функция подбора голоса в обновлённой платформе Flows; отдельная карточка по этой статье не нужна."
+        }
+      ]
+    }
+  ]
+}
