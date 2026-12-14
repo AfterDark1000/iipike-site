@@ -7,7 +7,7 @@ globalThis.crypto ||= webcrypto;
 const env={ADMIN_ORIGIN:"https://iipike.ru",BACKEND_ORIGIN:"https://hpii-auth.example.workers.dev",GITHUB_CLIENT_ID:"fake-client",GITHUB_CLIENT_SECRET:"fake-secret",SESSION_SIGNING_KEY:"testing-only-secret-which-is-much-longer-than-32",GITHUB_REPO_TOKEN:"fake-write-token",RADAR_READ_TOKEN:"fake-radar-token",YANDEX_ANALYTICS_READ_TOKEN:"fake-yandex-read-token",ALLOWED_GITHUB_USER_ID:"284211090"};
 const url="https://api.github.com/repos/AfterDark1000/iipike-analytics/contents/reports/latest.json?ref=main";
 const totals={sampled:false,totals:[47,13,131]},rows={sampled:false,truncated:false,rows:[{value:"/",metrics:[10]}]};
-const data={schema_version:1,site:"iipike.ru",timezone:"Asia/Yekaterinburg",generated_at_utc:"2026-12-11T09:36:09Z",through_complete_day:"2026-12-10",last_7_days_from:"2026-12-04",last_30_days_from:"2026-11-11",metrika:{status:"ok",last_7_days:totals,last_30_days:totals,visits_by_day:{sampled:false,truncated:false,rows:[{value:"2026-12-10",metrics:[9,4,32]}]},traffic_sources:rows,top_entry_pages:rows,top_viewed_pages:rows},webmaster:{status:"error",reason:"Webmaster: HTTP 404 (HOST_NOT_LOADED)"}};
+const data={schema_version:1,site:"iipike.ru",timezone:"Asia/Yekaterinburg",generated_at_utc:"2026-12-11T09:36:09Z",through_complete_day:"2026-12-10",last_7_days_from:"2026-12-04",last_30_days_from:"2026-11-11",metrika:{status:"ok",owner_filter:"unknown",last_7_days:totals,last_30_days:totals,visits_by_day:{sampled:false,truncated:false,rows:[{value:"2026-12-10",metrics:[9,4,32]}]},traffic_sources:rows,top_entry_pages:rows,top_viewed_pages:rows},webmaster:{status:"error",reason:"Webmaster: HTTP 404 (HOST_NOT_LOADED)"}};
 const envelope=x=>({type:"file",path:"reports/latest.json",encoding:"base64",content:Buffer.from(JSON.stringify(x)).toString("base64")});
 test("Yandex reads only fixed private snapshot with dedicated read credential",async()=>{
  const x={...data,token:"not returned",metrika:{...data.metrika,counter_id:"private-counter"}};
@@ -49,4 +49,15 @@ test("Yandex gateway needs owner authorization, GET only and no parameters",asyn
   assert.equal(reads,0);
   const result=await call("/api/radar/yandex",{headers});assert.equal(result.status,200);assert.equal(result.headers.get("cache-control"),"no-store");assert.deepEqual(await result.json(),{ok:true,data});assert.equal(reads,1);
  }finally{globalThis.fetch=saved}
+});
+
+test("Yandex archive and optional reports stay independent of core data",()=>{
+ const archive={method:"latest_observed_daily_row",start:"2026-11-01",end:"2026-12-10",rows:[{value:"2026-12-08",metrics:[2,1,3],sampled:false}]};
+ const enriched={...data,metrika:{...data.metrika,owner_filter:"active",daily_archive:archive,search_engines:{status:"ok",...rows}}};
+ const v=validateYandex(enriched);
+ assert.deepEqual(v.metrika.daily_archive,archive);
+ assert.equal(v.metrika.owner_filter,"active");
+ assert.equal(v.metrika.search_engines.status,"ok");
+ const broken=validateYandex({...enriched,metrika:{...enriched.metrika,daily_archive:{...archive,rows:[...archive.rows,...archive.rows]},search_engines:{status:"ok",rows:"invalid"}}});
+ assert.equal(broken.metrika.status,"ok");assert.equal(broken.metrika.daily_archive,undefined);assert.equal(broken.metrika.search_engines.status,"error");
 });
