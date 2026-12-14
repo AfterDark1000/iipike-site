@@ -1,0 +1,88 @@
+name: HPII one-time reviewed entity generation (branch only)
+on:
+  push:
+    branches: [hpii/entity-review-20261214-pass2]
+    paths: ['.github/workflows/one-time-entity-review-20261214-pass2.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/hpii/entity-review-20261214-pass2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate reviewed catalog only
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy,json,hashlib
+          from pathlib import Path
+          from scripts.site_entities import validate_public_registry,load_entity_lookup,render_all_entities
+          from scripts.backfill_article_entities import update_header
+          from scripts.build_sitemap import render
+          root=Path('.')
+          rp=root/'data/entity_registry.json'
+          registry=json.loads(rp.read_text(encoding='utf-8'))
+          old=copy.deepcopy(registry)
+          candidates=json.loads((root/'data/entity_candidates.json').read_text(encoding='utf-8'))
+          records=json.loads((root/'news.json').read_text(encoding='utf-8'))
+          published={x['id'] for x in records}
+          choices=json.loads(r'''{"companies":{"rmit":{"name":"RMIT University","description":"Австралийский университет RMIT; участник разработки инструмента защиты текстов от автоматического сбора данных.","article_ids":["sans-ai-font-anti-scraping-20261202"]},"tbwa":{"name":"TBWA","description":"Рекламная сеть, участвовавшая в создании проекта Sans AI.","article_ids":["sans-ai-font-anti-scraping-20261202"]},"the-biological-computing-co":{"name":"The Biological Computing Co.","description":"Разработчик биологических вычислительных систем и алгоритмов, вдохновлённых активностью нейронов.","article_ids":["tbc-rat-neurons-blackjack-20261202"]},"university-hospitals":{"name":"University Hospitals","description":"Медицинский центр в Огайо; исследует применение ИИ для выявления заболеваний на рентгеновских снимках.","article_ids":["qure-ai-lung-cancer-missed-xray-20261202"]},"eth-zurich":{"name":"ETH Zurich","description":"Швейцарский технический университет; исследования возможностей и рисков ИИ.","article_ids":["ai-agents-mass-profiling-detectives-20261201"]},"cedar-research":{"name":"Cedar Research","description":"Исследовательская организация, участвующая в изучении возможностей ИИ-агентов.","article_ids":["ai-agents-mass-profiling-detectives-20261201"]},"icecat":{"name":"Icecat","description":"Поставщик структурированных данных о товарах; участник спора об использовании данных для обучения ИИ.","article_ids":["icecat-openai-lawsuit-155m-20261202"]},"university-of-cambridge":{"name":"University of Cambridge","description":"Кембриджский университет; научные исследования с применением машинного обучения.","article_ids":["ai-museum-bat-coronavirus-20261204"]},"field-museum":{"name":"Field Museum","description":"Филдовский музей естественной истории; его коллекции используются в исследованиях с помощью машинного обучения.","article_ids":["ai-museum-bat-coronavirus-20261204"]},"youtube":{"name":"YouTube","description":"Видеоплатформа, развивающая инструменты и правила для контента, созданного с помощью ИИ.","article_ids":["youtube-ai-music-payouts-20261204"]},"intel":{"name":"Intel","description":"Производитель процессоров и вычислительных платформ для искусственного интеллекта.","article_ids":["microsoft-usb4-rdma-local-ai-20261204"]},"tufa-labs":{"name":"Tufa Labs","description":"Команда, победившая в соревновании ARC-AGI-3 в 2026 году.","article_ids":["arc-prize-2026-fields-model-20261204"]},"pipedream":{"name":"Pipedream","description":"Платформа интеграции приложений и сервисов, используемая ИИ-агентами.","article_ids":["perplexity-pipedream-cyberattack-20261204"]},"float":{"name":"Float","description":"Датский стартап в области управления энергопотреблением, использующий ИИ в разработке.","article_ids":["float-claude-code-insider-theft-20261203"]},"novo-nordisk":{"name":"Novo Nordisk","description":"Фармацевтическая компания, внедряющая автоматизированные лаборатории с ИИ.","article_ids":["novo-amazon-autonomous-ai-labs-20261202"]},"ginkgo-bioworks":{"name":"Ginkgo Bioworks","description":"Биотехнологическая компания, разрабатывающая автоматизированные исследовательские лаборатории.","article_ids":["novo-amazon-autonomous-ai-labs-20261202"]},"lila-sciences":{"name":"Lila Sciences","description":"Разработчик автоматизированных научных лабораторий.","article_ids":["novo-amazon-autonomous-ai-labs-20261202"]},"niantic-spatial":{"name":"Niantic Spatial","description":"Разработчик технологий пространственного искусственного интеллекта.","article_ids":["ai-models-of-day-20261208-09"]}},"products":{"sans-ai":{"name":"Sans AI","description":"Расширение и шрифт для затруднения автоматического копирования авторских текстов.","article_ids":["sans-ai-font-anti-scraping-20261202"],"company":"rmit"},"mischief-1":{"name":"Mischief 1","description":"Видеогенератор с алгоритмами, созданными на основе исследований активности биологических нейронов.","article_ids":["tbc-rat-neurons-blackjack-20261202"],"company":"the-biological-computing-co"},"nvidia-rtx-3060-ti":{"name":"GeForce RTX 3060 Ti","description":"Видеокарта NVIDIA, применяемая для локального запуска моделей.","article_ids":["lyra-326m-rtx3060ti-20261202"],"company":"nvidia"},"youtube-music":{"name":"YouTube Music","description":"Музыкальный сервис YouTube; внедряет правила монетизации ИИ-контента.","article_ids":["youtube-ai-music-payouts-20261204"],"company":"youtube"},"amazon-ergo":{"name":"Amazon Ergo","description":"Языковая модель Amazon для программирования и работы ИИ-агентов.","article_ids":["amazon-ergo-trainium3sr-20261201"],"company":"amazon"},"alice-ai":{"name":"Алиса AI","description":"ИИ-ассистент Яндекса, включая функции самостоятельного выполнения поручений.","article_ids":["yandex-alice-action-pin-20261202"],"company":"yandex"},"nvidia-gtx-1080-ti":{"name":"GeForce GTX 1080 Ti","description":"Видеокарта NVIDIA, используемая в экспериментах с локальными нейросетями.","article_ids":["gtx-1080-ti-local-ai-benchmark-20261205"],"company":"nvidia"},"windows":{"name":"Windows","description":"Операционная система Microsoft, включая технологии распределённого запуска локальных моделей.","article_ids":["microsoft-usb4-rdma-local-ai-20261204"],"company":"microsoft"},"ryzen-ai-max":{"name":"AMD Ryzen AI Max","description":"Семейство процессоров AMD для ПК с локальными вычислениями ИИ.","article_ids":["microsoft-usb4-rdma-local-ai-20261204"],"company":"amd"},"gpt-oss":{"name":"GPT-OSS","description":"Семейство открытых языковых моделей OpenAI.","article_ids":["microsoft-usb4-rdma-local-ai-20261204"],"company":"openai"},"perplexity-computer":{"name":"Perplexity Computer","description":"ИИ-агент Perplexity, работающий с подключёнными приложениями.","article_ids":["perplexity-pipedream-cyberattack-20261204"],"company":"perplexity"},"google-pics":{"name":"Google Pics","description":"Инструмент Google для редактирования изображений, в том числе с использованием Nano Banana.","article_ids":["google-nano-banana-3-layers-20261208"],"company":"google"},"agent-i":{"name":"Agent i","description":"ИИ-помощник для личных и групповых чатов LINE.","article_ids":["line-agent-i-family-group-chats-20261207"],"company":"ly-corporation"},"copilot-fusion":{"name":"Copilot Fusion","description":"Система GitHub для выбора и совместной работы моделей в задачах программирования.","article_ids":["github-copilot-fusion-20261207"],"company":"github"}}}''')
+          links=json.loads(r'''[]''')
+          lookup=load_entity_lookup(root,old)
+          affected=set()
+          new_keys=set()
+          for kind in ('companies','products'):
+              bykey={e['key']:e for e in registry[kind]}
+              source={e['key']:e for e in candidates[kind]}
+              for key,data in choices[kind].items():
+                  assert key not in bykey and key in source,key
+                  row=source[key]
+                  assert row['status']=='candidate' and row['name']==data['name'],key
+                  assert set(data['article_ids']) <= published & {e['article_id'] for e in row['evidence']},key
+                  if kind=='products':
+                      assert row['company']==data['company'],key
+                  registry[kind].append({'key':key,**data})
+                  new_keys.add(key)
+                  affected.update(data['article_ids'])
+          for kind,key,sid in links:
+              entry=next(x for x in registry[kind] if x['key']==key)
+              assert sid in published and any(x['key']==key and any(e['article_id']==sid for e in x['evidence']) for x in candidates[kind])
+              if sid not in entry['article_ids']:
+                  entry['article_ids'].append(sid)
+                  affected.add(sid)
+          validate_public_registry(registry,records)
+          load_entity_lookup(root,registry)
+          rp.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          for key in sorted(new_keys):
+              p=root/'assets/entity-icons'/f'{key}.svg'
+              assert not p.exists(),key
+              initials=''.join(x[0] for x in key.split('-')[:2]).upper() if '-' in key else key[:2].upper()
+              color=['#30465b','#65517e','#276b65','#876334','#385c83','#864f62'][int(hashlib.sha256(key.encode()).hexdigest(),16)%6]
+              p.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{color}"/><text x="32" y="34" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">{initials}</text></svg>\n',encoding='utf-8')
+          for sid in sorted(affected):
+              p=root/'articles'/sid/'index.html'
+              before=p.read_text(encoding='utf-8')
+              after=update_header(before,sid,registry,old)
+              assert before.split('<figure class="cover">',1)[1]==after.split('<figure class="cover">',1)[1],sid
+              p.write_text(after,encoding='utf-8')
+          for p,body in render_all_entities(records,root,registry).items():
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if not p.exists() or p.read_text(encoding='utf-8')!=body:
+                  p.write_text(body,encoding='utf-8')
+          (root/'sitemap.xml').write_text(render(),encoding='utf-8')
+          print('Reviewed new entries:',sum(map(len,choices.values())),'existing relations:',len(links),'articles:',len(affected))
+          PY
+          python3 -m scripts.site_entities --check
+          python3 scripts/build_sitemap.py --check
+          git add -- data/entity_registry.json entities/ assets/entity-icons/ articles/ sitemap.xml
+          python3 - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+          assert paths and all(p in {'data/entity_registry.json','sitemap.xml'} or p.startswith(('entities/','assets/entity-icons/')) or (p.startswith('articles/') and p.endswith('/index.html')) for p in paths),paths
+          print('Taxonomy paths:',len(paths))
+          PY
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'site: generate reviewed December 14 entity batch 2'
+          git push origin HEAD:hpii/entity-review-20261214-pass2
