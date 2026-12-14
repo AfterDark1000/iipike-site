@@ -14,6 +14,7 @@ invocation_logs = false
 [vars]
 ADMIN_ORIGIN = "https://iipike.ru"
 BACKEND_ORIGIN = "https://hpii-admin-gateway.svuktablet.workers.dev"
+SECONDARY_BACKEND_ORIGIN = "https://auth.iipike.ru"
 ALLOWED_GITHUB_USER_ID = "284211090"
 GITHUB_CLIENT_ID = "Ov23litFepGCBhLtRCdx"
 
