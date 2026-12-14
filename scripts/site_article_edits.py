@@ -156,7 +156,9 @@ def request_valid(req, slug):
             and ("target" not in req or req["target"] == "inbox")
             and set(req)-{"target"} in ({"schema_version","article_id","request_id","base_sha","article_markdown"},
                              {"schema_version","article_id","request_id","base_sha","article_markdown","illustration"},
-                             {"schema_version","article_id","request_id","base_sha","article_markdown","illustrations"})
+                             {"schema_version","article_id","request_id","base_sha","article_markdown","illustrations"},
+                             {"schema_version","article_id","request_id","base_sha","article_markdown","cover_replacement"})
+            and ("cover_replacement" not in req or ("target" not in req and upload_valid(req["cover_replacement"])))
             and valid_uploads(req)
             and req["schema_version"] == 1 and req["article_id"] == slug
             and isinstance(req["request_id"], str) and RID.fullmatch(req["request_id"])
@@ -185,6 +187,8 @@ def apply_request(root, slug, req):
     data = approved_article(root, slug)
     if not isinstance(data.get("article_markdown"), str) or data.get("dzen_id"):
         raise ValueError("Only native site-first Markdown articles are supported")
+    if "cover_replacement" in req:
+        return apply_cover_replacement(root, slug, req, data, records, row, path, page)
     original = original_markdown(root, data)
     body = req["article_markdown"].strip()
     blocks = markdown_to_blocks(body)
@@ -229,6 +233,90 @@ def apply_request(root, slug, req):
             asset.unlink()
     outputs.update({path:json_text(updated), page:html, root/"dzen-rss.xml":rss,
                     root/DIR/"applied"/(slug+".json"):json_text(marker)})
+    return outputs
+
+
+def apply_cover_replacement(root, slug, req, data, records, row, path, page):
+    """Change one published cover, keeping both old artwork and identity."""
+    from PIL import Image
+    from scripts.publish_approved_article import render_article
+    from scripts.site_related import catalog_entries
+    from scripts.site_entities import load_registry
+    from scripts.site_dossier import load_ids
+    from scripts.site_home import plan_home
+    from scripts.build_dzen_rss import render_bundle
+    if req["article_markdown"].strip() != data["article_markdown"]:
+        raise ValueError("Save text changes separately before replacing the cover")
+    old = data["cover"]
+    if row.get("cover") != old or any(r is not row and r.get("cover") == old for r in records):
+        raise ValueError("Shared or inconsistent old cover")
+    upload = req["cover_replacement"]
+    staged = root / DIR / "uploads" / slug / upload["name"]
+    new = "assets/editorial/" + slug + "-" + upload["name"]
+    asset = root / new
+    if asset.exists() or asset.is_symlink() or not staged.is_file() or staged.is_symlink():
+        raise ValueError("Replacement cover missing or already exists")
+    if not 1024 <= staged.stat().st_size <= MAX_UPLOAD or git_blob(staged) != upload["sha"]:
+        raise ValueError("Cover upload hash or size mismatch")
+    raw = staged.read_bytes()
+    try:
+        with Image.open(io.BytesIO(raw)) as pic:
+            w, h = pic.size
+            if (pic.format != "WEBP" or w < 640 or h < 360 or w > 4096 or h > 2304
+                    or abs(w / h - 16 / 9) > .02 or getattr(pic, "is_animated", False)):
+                raise ValueError("Cover must be a still 16:9 WebP")
+            pic.verify()
+        with Image.open(io.BytesIO(raw)) as pic:
+            pic.load()
+    except (OSError, Image.DecompressionBombError) as exc:
+        raise ValueError("Invalid cover image") from exc
+    updated = dict(data, cover=new)
+    next_records = [dict(r, cover=new) if r is row else r for r in records]
+    outputs = {asset: raw, path: json_text(updated), root / "news.json": json_text(next_records)}
+    for folder in ("articles", "rubrics", "topics", "entities", "dossier"):
+        for dest in (root / folder).rglob("index.html"):
+            if dest == page or dest.is_symlink():
+                continue
+            previous = dest.read_text(encoding="utf-8")
+            if old in previous:
+                outputs[dest] = previous.replace(old, new)
+    feed = root / "feed.xml"
+    if feed.is_file():
+        previous = feed.read_text(encoding="utf-8")
+        if old in previous:
+            outputs[feed] = previous.replace(old, new)
+    asset.parent.mkdir(parents=True, exist_ok=True)
+    with asset.open("xb") as stream:
+        stream.write(raw)
+    try:
+        catalog = catalog_entries(root) if data.get("related_dzen_ids") else {}
+        outputs[page] = render_article(updated, next_records, catalog, registry=load_registry(root),
+                                       dossier_ids=load_ids(root))
+        rss, derivatives = render_bundle(root, next_records, staged=updated)
+        outputs[root / "dzen-rss.xml"] = rss
+        expected = root / "assets/dzen" / slug / ("cover-" + upload["name"][:-5] + ".jpg")
+        for dest, value in derivatives.items():
+            if dest.is_symlink():
+                raise ValueError("Unexpected Dzen image symlink")
+            if dest.is_file():
+                if dest.read_bytes() != value:
+                    raise ValueError("Unrelated Dzen derivative is stale")
+            elif dest == expected:
+                outputs[dest] = value
+            else:
+                raise ValueError("Unrelated Dzen JPEG missing or stale")
+        home = root / "index.html"
+        if home.is_file():
+            html, variants = plan_home(home.read_text(encoding="utf-8"), next_records,
+                                       root=root, generate=True)
+            fingerprint = hashlib.sha256(raw).hexdigest() + "-"
+            for dest, value in variants.items():
+                if dest.exists() or not dest.name.startswith(fingerprint):
+                    raise ValueError("Unexpected unrelated homepage derivative")
+                outputs[dest] = value
+            outputs[home] = html
+    finally:
+        asset.unlink()
     return outputs
 
 
@@ -374,7 +462,7 @@ def process(root=ROOT):
             else:
                 dest.write_text(value, encoding="utf-8")
         retained = []
-        for upload in uploads(req):
+        for upload in uploads(req) + ([req["cover_replacement"]] if "cover_replacement" in req else []):
             staged = root / DIR / "uploads" / slug / upload["name"]
             if staged.is_file() and not staged.is_symlink():
                 if result["status"] == "rejected":
