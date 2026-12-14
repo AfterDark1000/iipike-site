@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-09-20261214-1045.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-a4c35fab6bd01039",
+      "pool_sequence": 1207,
+      "title": "Google разрешила своему корпоративному ИИ-агенту пользоваться нейросетями конкурентов",
+      "source_url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "claimed_at": "2026-12-14T10:46:11+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a80311ecbcb56c90",
+      "pool_sequence": 1208,
+      "title": "Исследователи обнаружили четыре уязвимости в системе изоляции ИИ-агентов",
+      "source_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-gvisor-sandbox-escape-agent-isolation-2026",
+      "claimed_at": "2026-12-14T10:46:11+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4555e79c3aa64afb",
+      "pool_sequence": 1211,
+      "title": "Разработчики создали игровую лабораторию для изучения совместной работы человека и нейросети",
+      "source_url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/skillprint-signal-lab-launches-to-train-ai-for-improved-human-ai-teamwo-1550862",
+      "claimed_at": "2026-12-14T10:46:11+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d5e965bf13b9c0c6",
+      "pool_sequence": 1212,
+      "title": "LangChain предложила создавать постоянно работающих ИИ-агентов обычными текстовыми командами",
+      "source_url": "https://www.unite.ai/langchain-launches-langsmith-managed-agents-for-persistent-ai-agents",
+      "claimed_at": "2026-12-14T10:46:11+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-88f5bc0a0d64a020",
+      "pool_sequence": 1214,
+      "title": "IBM и Amazon начали совместную разработку системы сертификации корпоративных ИИ-агентов",
+      "source_url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "claimed_at": "2026-12-14T10:46:11+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
