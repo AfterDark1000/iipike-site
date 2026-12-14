@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9d5b8bbfb5448b98a2a22b29b1568e1afe6595b9",
-  "source_blob_sha": "0f81db15a929b690ece2e7223a1f05191e8bef16",
+  "source_commit": "d537467bb6f0eb30ad2d2da8eda31a81be53bf77",
+  "source_blob_sha": "e7dee6c4247813d1f1b9f0c5da6228a9e9cd2058",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ff317c77e7d324b2b1662",
+      "title": "Нейросети дня, 10–14 декабря 2026 г.: говорящие фотографии на целые сутки, десятиминутные песни и ещё 20 новинок",
+      "dzen_url": "https://dzen.ru/a/ax_zF8d-fTJLKxZi",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для создания полноценной песни продолжительностью до десяти минут теперь достаточно видеокарты с восемью гигабайтами памяти. За несколько дней накопилось столько новинок, что впору открывать отдельный магазин нейросетей. А некоторые из них можно забрать домой совершенно бесплатно. 10 декабря китайская SenseTime открыла код запуска модели SenseNova Realita. Нейросеть создаёт потоковое видео с цифровым персонажем на ос",
+      "published_at_utc": "2026-12-14T14:19:48+00:00"
+    },
+    {
+      "dzen_id": "6b1f5f4fc77e7d324b275377",
+      "title": "Нейросетям выдали 16 видеокарт и сутки на создание собственного искусственного интеллекта",
+      "dzen_url": "https://dzen.ru/a/ax9fT8d-fTJLJ1N3",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Восемь ИИ-агентов получили одинаковое оборудование, доступ в интернет и полную свободу в выборе архитектуры будущей нейросети. 4 декабря международная группа исследователей представила результаты эксперимента PreTrainBench, призванного выяснить, насколько успешно современные нейросети способны самостоятельно создавать другие нейросети. Каждому участнику выделили два сервера с восемью ускорителями NVIDIA H100 на каждо",
+      "published_at_utc": "2026-12-14T14:32:36+00:00"
+    },
     {
       "dzen_id": "6b1f4010c77e7d324b269462",
       "title": "Программист устроил соревнование 12 нейросетей на девятилетней видеокарте",
