@@ -120,18 +120,20 @@ def metrika_stats(token, date30, date7, yesterday, expected_id=None):
                             {"search_string": SITE, "per_page": 1000})
     counter = pick_metrika_counter(counters, expected_id=expected_id)
 
-    def report(start, metrics, *, dimensions=None, limit=100):
+    def report(start, metrics, *, dimensions=None, limit=100, filters=None):
         params = {
             "id": counter, "date1": start, "date2": yesterday,
             "metrics": metrics, "accuracy": "full", "lang": "ru", "limit": limit,
         }
+        if filters:
+            params["filters"] = filters
         if dimensions:
             params["dimensions"] = dimensions
             params["sort"] = "-" + metrics.split(",")[0]
         return request_json(METRIKA_API, "/stat/v1/data", token, params)
 
     metrics = "ym:s:visits,ym:s:users,ym:s:pageviews"
-    return {
+    result = {
         "status": "ok", "counter_id": counter,
         "last_7_days": parse_metrika_report(report(date7, metrics), 0),
         "last_30_days": parse_metrika_report(report(date30, metrics), 0),
@@ -147,6 +149,118 @@ def metrika_stats(token, date30, date7, yesterday, expected_id=None):
             report(date30, "ym:pv:pageviews", dimensions="ym:pv:URLPath", limit=30),
             30, has_dimensions=True),
     }
+    # Optional reports must not stop the previously working core collector.
+    try:
+        result["search_engines"] = {"status": "ok", **parse_metrika_report(
+            report(date30, "ym:s:visits", dimensions="ym:s:searchEngineRoot",
+                   filters="ym:s:trafficSource=='organic'", limit=30), 30, has_dimensions=True)}
+    except AnalyticsError:
+        result["search_engines"] = {"status": "error"}
+    try:
+        filters = request_json(METRIKA_API, f"/management/v1/counter/{counter}/filters", token).get("filters")
+        result["owner_filter"] = owner_filter_status(filters)
+    except AnalyticsError:
+        result["owner_filter"] = "unknown"
+    return result
+
+
+def owner_filter_status(filters):
+    if not isinstance(filters, list) or not all(isinstance(f, dict) for f in filters):
+        return "unknown"
+    return "active" if any(f.get("attr") == "uniq_id" and f.get("type") == "me"
+                           and f.get("action") == "exclude" and f.get("status") == "active"
+                           for f in filters) else "inactive"
+
+
+def build_daily_archive(snapshots, end):
+    """Use latest observed row for each day, never sum overlapping windows.
+    Missing rows remain absent; archive contains aggregate daily metrics only.
+    """
+    end_date = dt.date.fromisoformat(end)
+    minimum = (end_date - dt.timedelta(days=729)).isoformat()
+    records = {}
+    starts = []
+    for snap in sorted(snapshots, key=lambda x: x.get("generated_at_utc", "")):
+        if snap.get("site") != SITE or snap.get("timezone") != "Asia/Yekaterinburg":
+            continue
+        m = snap.get("metrika", {})
+        if m.get("status") != "ok":
+            continue
+        # Previous cumulative archive plus most recent rolling window.
+        for start, finish, report in (
+            (m.get("daily_archive", {}).get("start"), m.get("daily_archive", {}).get("end"), m.get("daily_archive", {})),
+            (snap.get("last_30_days_from"), snap.get("through_complete_day"), m.get("visits_by_day", {})),
+        ):
+            if not isinstance(start, str) or not isinstance(finish, str):
+                continue
+            try:
+                dt.date.fromisoformat(start)
+                dt.date.fromisoformat(finish)
+            except ValueError:
+                continue
+            if start > finish or finish < minimum or start > end or not isinstance(report.get("rows"), list):
+                continue
+            starts.append(max(minimum, start))
+            for row in report["rows"]:
+                if not isinstance(row, dict):
+                    continue
+                day, values = row.get("value"), row.get("metrics")
+                if not isinstance(day, str) or not max(minimum, start) <= day <= min(end, finish):
+                    continue
+                try:
+                    dt.date.fromisoformat(day)
+                except ValueError:
+                    continue
+                if not isinstance(values, list) or len(values) != 3 or not all(
+                    type(v) in (int, float) and 0 <= v < float("inf") for v in values
+                ):
+                    continue
+                records[day] = {"value": day, "metrics": values, "sampled": bool(row.get("sampled", report.get("sampled", False)))}
+    return {"start": min(starts) if starts else end, "end": end,
+            "rows": [records[d] for d in sorted(records)], "method": "latest_observed_daily_row"}
+
+
+def read_private_snapshot(token, path):
+    if not re.fullmatch(r"reports/(?:latest|[0-9]{4}-[0-9]{2}-[0-9]{2})\.json", path):
+        raise AnalyticsError("Unexpected archive path")
+    response = request_json(GITHUB_API, f"/repos/{PRIVATE_REPO}/contents/{path}", token)
+    try:
+        if response.get("type") != "file" or response.get("path") != path or response.get("encoding") != "base64":
+            raise ValueError("unexpected file")
+        data = json.loads(base64.b64decode(response["content"]).decode("utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("unexpected snapshot")
+        return data
+    except (ValueError, TypeError, KeyError, UnicodeError):
+        raise AnalyticsError("Invalid private archive snapshot") from None
+
+
+def extend_daily_archive(token, snapshot):
+    if snapshot["metrika"]["status"] != "ok":
+        return
+    try:
+        previous = read_private_snapshot(token, "reports/latest.json")
+    except AnalyticsError as exc:
+        if "HTTP 404" not in str(exc):
+            raise
+        previous = None
+    sources = [snapshot]
+    if previous:
+        sources.append(previous)
+    if not previous or not previous.get("metrika", {}).get("daily_archive"):
+        # Bootstrap old overlapping snapshots only once. Do not execute archive content.
+        listing = request_json(GITHUB_API, f"/repos/{PRIVATE_REPO}/contents/reports", token)
+        if not isinstance(listing, list):
+            raise AnalyticsError("Invalid private archive listing")
+        paths = sorted({r.get("path") for r in listing if isinstance(r, dict)
+                        and r.get("type") == "file" and isinstance(r.get("path"), str)
+                        and re.fullmatch(r"reports/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json", r["path"])})
+        # Existing archive has about one month of snapshots. Bound requests on bootstrap.
+        if len(paths) > 100:
+            raise AnalyticsError("Archive bootstrap exceeds safe request bound")
+        for path in paths:
+            sources.append(read_private_snapshot(token, path))
+    snapshot["metrika"]["daily_archive"] = build_daily_archive(sources, snapshot["through_complete_day"])
 
 
 def choose_webmaster_host(data):
@@ -272,6 +386,12 @@ def main():
                        counter_id=os.getenv("YANDEX_METRIKA_COUNTER_ID") or None)
     if not any(snapshot[x]["status"] == "ok" for x in ("metrika", "webmaster")):
         raise AnalyticsError("Neither Yandex API returned valid data; no snapshot written")
+    if snapshot["metrika"]["status"] == "ok":
+        try:
+            extend_daily_archive(private_token, snapshot)
+        except AnalyticsError:
+            # Core report still persists; UI will label the missing extended archive.
+            print("METRIKA_DAILY_ARCHIVE_UNAVAILABLE")
     day = snapshot["through_complete_day"]
     save_private_json(private_token, f"reports/{day}.json", snapshot)
     save_private_json(private_token, "reports/latest.json", snapshot)

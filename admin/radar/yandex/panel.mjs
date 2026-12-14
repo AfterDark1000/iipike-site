@@ -1,4 +1,6 @@
-import {axisTicks} from "../editorial.mjs";
+import {axisTicks,makeCatalog} from "../editorial.mjs";
+import {pageLabel,rangeSummary} from "./history.mjs";
+let catalog=null;
 const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString("ru-RU",{maximumFractionDigits:2});
 let version=0;
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
@@ -20,10 +22,30 @@ function dates(a,b){const out=[];for(let t=Date.parse(a);t<=Date.parse(b);t+=864
 function table(parent,title,rows,labels,note){
  parent.append(el("h3",title));if(note)parent.append(el("p",note,"muted"));
  if(!rows.length){parent.append(el("p","Нет строк","muted"));return}
- const tab=el("table"),thead=el("thead"),h=el("tr");for(const label of labels)h.append(el("th",label));thead.append(h);tab.append(thead);const tbody=el("tbody");for(const row of rows){const tr=el("tr");for(const v of row)tr.append(el("td",typeof v==="number"?fmt(v):v));tbody.append(tr)}tab.append(tbody);parent.append(tab)
+ const tab=el("table"),thead=el("thead"),h=el("tr");for(const label of labels)h.append(el("th",label));thead.append(h);tab.append(thead);const tbody=el("tbody");for(const row of rows){const tr=el("tr");for(const [i,v] of row.entries()){const td=el("td");if(i===0&&labels[0]==="Путь"){const label=pageLabel(v,catalog);if(label.title){const title=el(label.href?"a":"strong",label.title);if(label.href){title.href=label.href;title.target="_blank";title.rel="noopener noreferrer"}td.append(title,el("div",v,"muted"))}else td.textContent=v}else td.textContent=typeof v==="number"?fmt(v):v;tr.append(td)}tbody.append(tr)}tab.append(tbody);parent.append(tab)
 }
 function sourceStatus(r){return r.status==="ok"?"API вернул данные":r.status==="missing_credentials"?"Нет учётных данных":"Недоступен: "+(r.reason||"ошибка источника")}
 function reportNote(r){return [r.sampled?"Семплирование: да":"Без семплирования",r.truncated?"Список ограничен":""] .filter(Boolean).join(" · ")}
+function archivePanel(m,d){
+ const sectionNode=section("История посещаемости · произвольный период");
+ const a=m.daily_archive||{start:d.last_30_days_from,end:d.through_complete_day,rows:m.visits_by_day.rows.map(r=>({...r,sampled:m.visits_by_day.sampled}))};
+ sectionNode.append(el("p",m.daily_archive?"Архив: "+a.start+" — "+a.end+" · до 730 дней. Используется последняя наблюдавшаяся строка каждого дня.":"Расширенный архив пока недоступен; доступны последние 30 дней.","muted"));
+ const controls=el("div",undefined,"bar"),start=el("input"),end=el("input"),body=el("div");
+ for(const input of [start,end]){input.type="date";input.min=a.start;input.max=a.end}
+ start.value=d.last_30_days_from>=a.start?d.last_30_days_from:a.start;end.value=a.end;
+ for(const [text,input] of [["С",start],["По",end]]){const label=el("label",text);label.append(input);controls.append(label)}
+ const all=el("button","Весь архив");all.type="button";all.addEventListener("click",()=>{start.value=a.start;end.value=a.end;draw()});controls.append(all);sectionNode.append(controls,body);
+ function draw(){
+  body.replaceChildren();const v=rangeSummary(a,start.value,end.value);
+  if(!v){body.append(el("p","Выберите допустимый период.","warn"));return}
+  body.append(el("p","Дней со строками: "+v.observed+" из "+v.days.length+(v.sampled?" · есть семплированные данные":""),"muted"));
+  const cards=el("div",undefined,"cards");
+  for(const [name,value] of [["Визиты по доступным дням",v.visits],["Просмотры по доступным дням",v.views],["Уникальные посетители за период",null]]){const card=el("div",undefined,"card");card.append(el("p",name),el("div",value===null?"—":fmt(value),"num"));cards.append(card)}
+  body.append(cards,el("p","Уникальных посетителей за произвольный период нельзя вычислить сложением дневных значений. Источники и топы ниже относятся только к последним 30 дням.","muted"));
+  const plots=el("div",undefined,"plots");["Визиты","Посетители за день","Просмотры"].forEach((name,i)=>plots.append(graph(name,v.days,v.series[i])));body.append(plots)
+ }
+ start.addEventListener("change",draw);end.addEventListener("change",draw);draw();return sectionNode
+}
 function render(d){
  const out=$("results");out.replaceChildren();const age=Date.now()-Date.parse(d.generated_at_utc),stale=age>12*3600000||age< -300000;
  $("asof").textContent="Отчёт: "+new Date(d.generated_at_utc).toLocaleString("ru-RU",{timeZone:"Asia/Yekaterinburg"})+" (Усть-Катав) · период запрошен по "+d.through_complete_day;
@@ -37,10 +59,12 @@ function render(d){
   }
   const days=dates(d.last_30_days_from,d.through_complete_day),daily=new Map(m.visits_by_day.rows.map(r=>[r.value,r.metrics])),plots=el("div",undefined,"plots");
   ["Визиты по дням","Посетители по дням","Просмотры по дням"].forEach((label,i)=>plots.append(graph(label,days,days.map(day=>daily.get(day)?.[i]??null))));s.append(plots,el("p",reportNote(m.visits_by_day)+" · отсутствующие дни не заменены нулями.","muted"));
+  s.append(el("h3","Собственные визиты"),el("p",({active:"Фильтр «Не учитывать мои визиты» активен. Только распознаваемые браузеры и данные после включения.",inactive:"Фильтр собственных визитов не включён. Старые посещения отделить достоверно нельзя.",unknown:"Состояние фильтра собственных визитов неизвестно."})[m.owner_filter]||"Состояние фильтра неизвестно.","muted"));
   s.append(el("h3","Источники визитов · 30 дней"),el("p",reportNote(m.traffic_sources),"muted"));
   const total=m.last_30_days.totals[0];for(const r of m.traffic_sources.rows){const row=el("div",undefined,"traffic-row"),label=el("div",undefined,"traffic-label"),track=el("div",undefined,"traffic-track"),fill=el("div",undefined,"traffic-fill");label.append(el("span",r.value),el("strong",fmt(r.metrics[0])));fill.style.width=(total?Math.min(100,100*r.metrics[0]/total):0)+"%";track.append(fill);row.append(label,track);s.append(row)}
+  if(m.search_engines?.status==="ok")table(s,"Поисковые системы · 30 дней",m.search_engines.rows.map(r=>[r.value,r.metrics[0]]),["Поисковая система","Визиты"],reportNote(m.search_engines));else s.append(el("p","Разбивка по поисковым системам пока недоступна.","muted"));
   table(s,"Страницы входа · топ-30",m.top_entry_pages.rows.map(r=>[r.value,r.metrics[0]]),["Путь","Визиты"],reportNote(m.top_entry_pages));
-  table(s,"Просматриваемые страницы · топ-30",m.top_viewed_pages.rows.map(r=>[r.value,r.metrics[0]]),["Путь","Просмотры"],reportNote(m.top_viewed_pages));out.append(s)
+  table(s,"Просматриваемые страницы · топ-30",m.top_viewed_pages.rows.map(r=>[r.value,r.metrics[0]]),["Путь","Просмотры"],reportNote(m.top_viewed_pages));out.append(archivePanel(m,d),s)
  }
  const ws=section("Яндекс Вебмастер · поисковая статистика");
  if(w.status!=="ok")ws.append(el("p",sourceStatus(w),"warn"),el("p","Показы, клики и индексация не подтверждены. Ошибка не означает ноль.","muted"));
@@ -50,11 +74,13 @@ function render(d){
  }
  out.append(ws)
 }
-function clear(){++version;$("results").replaceChildren();$("asof").textContent="Нет загруженных данных"}
+function clear(){++version;catalog=null;$("results").replaceChildren();$("asof").textContent="Нет загруженных данных"}
 async function load(){
  if(!document.documentElement.classList.contains("hpii-authorized"))return;
  clear();const v=version;$("asof").textContent="Загрузка закрытой статистики…";
- try{const r=await window.HpiiAdminAuth.fetchApi("/api/radar/yandex");if(v!==version||!document.documentElement.classList.contains("hpii-authorized"))return;render(r.data)}
+ try{const r=await window.HpiiAdminAuth.fetchApi("/api/radar/yandex");if(v!==version||!document.documentElement.classList.contains("hpii-authorized"))return;render(r.data);
+  try{const paths=["/news.json","/data/entity_registry.json","/data/briefs/approved.json","/data/briefs/released.json"];const inputs=await Promise.all(paths.map(async path=>{const response=await fetch(path,{cache:"no-cache"});if(!response.ok)throw Error("catalog");return response.json()}));if(v!==version||!document.documentElement.classList.contains("hpii-authorized"))return;catalog=makeCatalog(...inputs);render(r.data)}catch{/* keep raw paths and core data */}
+ }
  catch(e){if(v!==version)return;$("asof").textContent="Статистика недоступна";$("results").append(el("p",({yandex_not_configured:"Не настроен отдельный токен чтения архива Метрики.",yandex_github_401:"GitHub отклонил токен чтения.",yandex_github_403:"GitHub запретил чтение.",yandex_github_404:"Архив не найден или нет доступа.",yandex_data_invalid:"Неожиданный формат отчёта."})[e.message]||"Не удалось загрузить данные. Проверьте шлюз.","warn"))}
 }
 $("reload").addEventListener("click",load);

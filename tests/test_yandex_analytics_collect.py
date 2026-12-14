@@ -8,7 +8,7 @@ from scripts.yandex_analytics_collect import (
     AnalyticsError, GITHUB_API, PRIVATE_REPO, SITE,
     canonical_host, collect, date_window, ensure_private_repo,
     main, parse_metrika_report, pick_metrika_counter, request_json,
-    save_private_json, choose_webmaster_host,
+    save_private_json, choose_webmaster_host, build_daily_archive, owner_filter_status, metrika_stats, extend_daily_archive, read_private_snapshot,
 )
 
 
@@ -120,6 +120,75 @@ class YandexCollectorSafetyTests(unittest.TestCase):
             self.assertEqual(main(), 0)
         checker.assert_not_called()
         writer.assert_not_called()
+
+    def test_owner_filter_reports_only_active_exclusion(self):
+        active = {"attr": "uniq_id", "type": "me", "action": "exclude", "status": "active", "value": "private"}
+        self.assertEqual(owner_filter_status([active]), "active")
+        self.assertEqual(owner_filter_status([{**active, "status": "disabled"}]), "inactive")
+        self.assertEqual(owner_filter_status([]), "inactive")
+        self.assertEqual(owner_filter_status(None), "unknown")
+
+    def test_archive_overlapping_windows_choose_latest_observed_row(self):
+        def snap(generated, start, end, rows):
+            return {"site": SITE, "timezone": "Asia/Yekaterinburg", "generated_at_utc": generated,
+                    "last_30_days_from": start, "through_complete_day": end,
+                    "metrika": {"status": "ok", "visits_by_day": {"sampled": False, "rows": rows}}}
+        old = snap("2026-12-10", "2026-11-10", "2026-12-09",
+                   [{"value": "2026-12-08", "metrics": [4, 2, 6]}])
+        new = snap("2026-12-11", "2026-11-11", "2026-12-10",
+                   [{"value": "2026-12-08", "metrics": [5, 3, 8]}, {"value": "2026-12-10", "metrics": [1, 1, 1]}])
+        archive = build_daily_archive([new, old], "2026-12-10")
+        self.assertEqual(archive["start"], "2026-11-10")
+        self.assertEqual([r["value"] for r in archive["rows"]], ["2026-12-08", "2026-12-10"])
+        self.assertEqual(archive["rows"][0]["metrics"], [5, 3, 8])
+        current = {**new, "metrika": {**new["metrika"], "daily_archive": archive}}
+        self.assertEqual(build_daily_archive([current], "2026-12-10"), archive)
+
+    @patch("scripts.yandex_analytics_collect.request_json")
+    def test_optional_api_failures_do_not_break_core(self, getter):
+        def response(base, path, token, params=None):
+            if path == "/management/v1/counters":
+                return {"counters": [{"id": 13, "site": SITE, "status": "Active"}]}
+            if path.endswith("/filters") or params.get("dimensions") == "ym:s:searchEngineRoot":
+                raise AnalyticsError("optional endpoint unavailable")
+            return {"totals": [1, 1, 1], "data": []}
+        getter.side_effect = response
+        v = metrika_stats("opaque", "2026-11-11", "2026-12-04", "2026-12-10")
+        self.assertEqual(v["status"], "ok")
+        self.assertEqual(v["search_engines"], {"status": "error"})
+        self.assertEqual(v["owner_filter"], "unknown")
+        search = [call.args[3] for call in getter.call_args_list if len(call.args) == 4 and call.args[3].get("dimensions") == "ym:s:searchEngineRoot"]
+        self.assertEqual(search[0]["filters"], "ym:s:trafficSource=='organic'")
+
+    @patch("scripts.yandex_analytics_collect.request_json")
+    def test_archive_reader_rejects_wrong_path_and_loads_fixed_snapshot(self, getter):
+        import base64, json
+        path = "reports/2026-12-10.json"
+        getter.return_value = {"type": "file", "path": path, "encoding": "base64",
+                               "content": base64.b64encode(json.dumps({"site": SITE}).encode()).decode()}
+        self.assertEqual(read_private_snapshot("opaque", path), {"site": SITE})
+        with self.assertRaises(AnalyticsError):
+            read_private_snapshot("opaque", "other.json")
+
+    @patch("scripts.yandex_analytics_collect.read_private_snapshot")
+    @patch("scripts.yandex_analytics_collect.request_json")
+    def test_daily_archive_bootstraps_private_snapshots_then_reuses_latest(self, getter, reader):
+        def snap(day):
+            return {"site": SITE, "timezone": "Asia/Yekaterinburg", "generated_at_utc": day+"T00:00:00Z",
+                    "through_complete_day": day, "last_30_days_from": "2026-11-10",
+                    "metrika": {"status": "ok", "visits_by_day": {"sampled": False, "rows": [{"value": day, "metrics": [1,1,1]}]}}}
+        old, latest, fresh = snap("2026-11-30"), snap("2026-12-09"), snap("2026-12-10")
+        getter.return_value = [{"type": "file", "path": "reports/2026-11-30.json"}]
+        reader.side_effect = [latest, old]
+        extend_daily_archive("opaque", fresh)
+        self.assertEqual(len(fresh["metrika"]["daily_archive"]["rows"]), 3)
+        getter.reset_mock()
+        reader.side_effect = None
+        reader.return_value = fresh
+        next_snapshot = snap("2026-12-11")
+        extend_daily_archive("opaque", next_snapshot)
+        getter.assert_not_called()
+        self.assertEqual(len(next_snapshot["metrika"]["daily_archive"]["rows"]), 4)
 
 
 if __name__ == "__main__":
