@@ -2890,6 +2890,14 @@
       "article_ids": [
         "ai-models-of-day-20261208-09"
       ]
+    },
+    {
+      "key": "arc-prize",
+      "name": "ARC Prize",
+      "description": "Организатор соревнований по оценке способности искусственного интеллекта решать новые задачи.",
+      "article_ids": [
+        "arc-prize-2026-fields-model-20261204"
+      ]
     }
   ],
   "products": [
@@ -5272,6 +5280,15 @@
         "github-copilot-fusion-20261207"
       ],
       "company": "github"
+    },
+    {
+      "key": "arc-agi",
+      "name": "ARC-AGI",
+      "description": "Семейство тестов способности искусственного интеллекта решать незнакомые задачи и осваивать новые правила.",
+      "article_ids": [
+        "arc-prize-2026-fields-model-20261204"
+      ],
+      "company": "arc-prize"
     }
   ]
 }
