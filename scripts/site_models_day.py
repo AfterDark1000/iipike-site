@@ -59,7 +59,7 @@ def render_archive(records):
             + cards(model_rows(records), archive=True)
             + '''</div></section></main>
 <footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
-<script defer src="/assets/social-footer.js"></script></body></html>
+<script defer src="../assets/social-footer.js"></script></body></html>
 ''')
 
 
