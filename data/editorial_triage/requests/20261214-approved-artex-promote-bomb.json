@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "decision": "bomb",
+  "items": [
+    {
+      "sequence": 1314,
+      "pool_id": "n-f6fe67bf7397c91d",
+      "group": "ai_artex_investigations_20261214"
+    }
+  ]
+}
