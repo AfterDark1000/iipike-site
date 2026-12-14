@@ -1,0 +1,88 @@
+name: HPII one-time reviewed entity generation (branch only)
+on:
+  push:
+    branches: [hpii/entity-review-20261214-pass1]
+    paths: ['.github/workflows/one-time-entity-review-20261214-pass1.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/hpii/entity-review-20261214-pass1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate reviewed catalog only
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy,json,hashlib
+          from pathlib import Path
+          from scripts.site_entities import validate_public_registry,load_entity_lookup,render_all_entities
+          from scripts.backfill_article_entities import update_header
+          from scripts.build_sitemap import render
+          root=Path('.')
+          rp=root/'data/entity_registry.json'
+          registry=json.loads(rp.read_text(encoding='utf-8'))
+          old=copy.deepcopy(registry)
+          candidates=json.loads((root/'data/entity_candidates.json').read_text(encoding='utf-8'))
+          records=json.loads((root/'news.json').read_text(encoding='utf-8'))
+          published={x['id'] for x in records}
+          choices=json.loads(r'''{"companies":{"positive-technologies":{"name":"Positive Technologies","description":"Компания в области информационной безопасности; исследования применения ИИ в кибербезопасности.","article_ids":["pt-itmo-fake-hacker-ai-20261201"]},"itmo":{"name":"Университет ИТМО","description":"Университет ИТМО; исследования искусственного интеллекта и кибербезопасности.","article_ids":["pt-itmo-fake-hacker-ai-20261201"]},"tacit":{"name":"Tacit","description":"Разработчик технологии распознавания беззвучной речи.","article_ids":["tacit-silent-speech-headphones-20261201"]},"sabi":{"name":"Sabi","description":"Нейротехнологический стартап, исследующий декодирование сигналов мозга с помощью ИИ.","article_ids":["sabi-brainllm-glance-brain-decoding-20261203"]},"qure-ai":{"name":"Qure.ai","description":"Разработчик систем искусственного интеллекта для анализа медицинских изображений.","article_ids":["qure-ai-lung-cancer-missed-xray-20261202"]},"multiverse-computing":{"name":"Multiverse Computing","description":"Разработчик методов сжатия нейросетей и компактных моделей ИИ.","article_ids":["multiverse-ash-compact-robot-model-20261204"]},"physical-intelligence":{"name":"Physical Intelligence","description":"Разработчик моделей искусственного интеллекта для управления роботами.","article_ids":["multiverse-ash-compact-robot-model-20261204"]},"andon-labs":{"name":"Andon Labs","description":"Исследовательская компания, изучающая возможности автономных ИИ-агентов.","article_ids":["andon-labs-ai-business-mmm-bench-20261205"]},"openrouter":{"name":"OpenRouter","description":"Платформа доступа к языковым моделям разных разработчиков.","article_ids":["openrouter-state-of-ai-agents-20261208"]},"intuit":{"name":"Intuit","description":"Разработчик финансовых и бухгалтерских сервисов, интегрированных с ИИ.","article_ids":["claude-quickbooks-accounting-20261208"]},"agibot":{"name":"AGIBOT","description":"Разработчик и производитель роботов.","article_ids":["agibot-chimelong-500-robots-20261204"]},"chimelong-group":{"name":"Chimelong Group","description":"Оператор парков развлечений и участник проекта внедрения роботов AGIBOT.","article_ids":["agibot-chimelong-500-robots-20261204"]},"gray-swan":{"name":"Gray Swan","description":"Компания, исследующая безопасность и поведение систем искусственного интеллекта.","article_ids":["gray-swan-frontier-hazard-sycophancy-20261201"]},"ly-corporation":{"name":"LY Corporation","description":"Японская технологическая компания, развивающая мессенджер LINE и его ИИ-функции.","article_ids":["line-agent-i-family-group-chats-20261207"]},"discovery-loop":{"name":"Discovery Loop","description":"Исследовательский стартап, разрабатывающий системы автоматизации научных экспериментов.","article_ids":["discovery-loop-rsi-bench-20261202"]},"scale-ai":{"name":"Scale AI","description":"Разработчик решений для данных и оценки моделей искусственного интеллекта.","article_ids":["discovery-loop-rsi-bench-20261202"]},"weight-space-labs":{"name":"Weight Space Labs","description":"Разработчик моделей, работающих с параметрами других нейросетей.","article_ids":["ai-models-of-day-20261208-09"]},"adventists-ai":{"name":"Adventists AI","description":"Команда разработчиков открытых голосовых нейросетей.","article_ids":["ai-models-of-day-20261208-09"]},"nanbeige":{"name":"Nanbeige","description":"Команда разработчиков открытых языковых моделей Nanbeige.","article_ids":["ai-models-of-day-20261208-09"]},"shanghai-ai-laboratory":{"name":"Shanghai AI Laboratory","description":"Шанхайская лаборатория искусственного интеллекта; исследования обучения и самоулучшения моделей.","article_ids":["ai-models-of-day-20261208-09"]},"ustwo-studios":{"name":"ustwo studios","description":"Игровая студия, участвовавшая в подготовке демонстрационных игр Google Pillowfort.","article_ids":["google-pillowfort-game-creation-20261203"]},"plai":{"name":"plai","description":"Студия, участвовавшая в разработке демонстрационных игр Google Pillowfort.","article_ids":["google-pillowfort-game-creation-20261203"]},"anything":{"name":"Anything","description":"Разработчик платформ создания приложений и ИИ-агентов; объявил о закрытии сервисов.","article_ids":["anything-ai-app-builder-shutdown-20261206"]}},"products":{"tacit-founder-edition":{"name":"Tacit Founder Edition","description":"Наушники с технологией распознавания беззвучной речи; представлены до начала поставок.","article_ids":["tacit-silent-speech-headphones-20261201"],"company":"tacit"},"brainllm":{"name":"BrainLLM","description":"Исследовательская языковая модель для анализа записей активности мозга.","article_ids":["sabi-brainllm-glance-brain-decoding-20261203"],"company":"sabi"},"qxr-ln":{"name":"qXR-LN","description":"Система анализа рентгеновских снимков для выявления лёгочных узелков.","article_ids":["qure-ai-lung-cancer-missed-xray-20261202"],"company":"qure-ai"},"ash":{"name":"Ash","description":"Компактная модель управления роботами на основе визуальных данных и текстовых команд.","article_ids":["multiverse-ash-compact-robot-model-20261204"],"company":"multiverse-computing"},"pi0-5":{"name":"π0.5","description":"Модель искусственного интеллекта для управления роботами, использованная при разработке Ash.","article_ids":["multiverse-ash-compact-robot-model-20261204"],"company":"physical-intelligence"},"pillowfort":{"name":"Pillowfort","description":"Экспериментальный браузерный сервис создания игр по описаниям и рисункам.","article_ids":["google-pillowfort-game-creation-20261203"],"company":"google"},"nano-banana":{"name":"Nano Banana","description":"Семейство моделей Google для генерации и редактирования изображений.","article_ids":["google-nano-banana-3-layers-20261208"],"company":"google"},"google-flow":{"name":"Google Flow","description":"Творческий веб-сервис Google для работы с генеративными моделями и визуальным контентом.","article_ids":["google-nano-banana-3-layers-20261208"],"company":"google"},"quickbooks":{"name":"QuickBooks","description":"Бухгалтерский сервис Intuit, интегрированный с Claude.","article_ids":["claude-quickbooks-accounting-20261208"],"company":"intuit"},"sber-mira":{"name":"Мира","description":"Приложение перевода русского жестового языка в текст и речь.","article_ids":["sber-mira-sign-language-20261204"],"company":"sber"},"elevencreative-flows":{"name":"ElevenCreative Flows","description":"Творческая платформа генерации, озвучивания и монтажа видео.","article_ids":["elevenlabs-flows-voice-design-20261207"],"company":"elevenlabs"},"frontier-hazard-tracker":{"name":"Frontier Hazard Tracker","description":"Открытый сервис оценки опасных и нежелательных свойств нейросетей.","article_ids":["gray-swan-frontier-hazard-sycophancy-20261201"],"company":"gray-swan"},"line":{"name":"LINE","description":"Мессенджер с интегрированными функциями искусственного интеллекта.","article_ids":["line-agent-i-family-group-chats-20261207"],"company":"ly-corporation"},"rsi-bench":{"name":"RSI Bench","description":"Набор исследовательских задач для оценки способности ИИ улучшать нейросети.","article_ids":["discovery-loop-rsi-bench-20261202"],"company":"scale-ai"},"dreamlite2":{"name":"DreamLite2","description":"Исследовательская компактная модель генерации и редактирования изображений на смартфоне.","article_ids":["ai-models-of-day-20261208-09"],"company":"bytedance"},"theta":{"name":"Theta","description":"Модель для работы с параметрами других нейросетей.","article_ids":["ai-models-of-day-20261208-09"],"company":"weight-space-labs"},"hy3d-polygen":{"name":"Hy3D PolyGen","description":"Модель генерации и упрощения полигональной геометрии трёхмерных объектов.","article_ids":["ai-models-of-day-20261208-09"],"company":"tencent"},"sophon-realtime":{"name":"Sophon-Realtime","description":"Открытая голосовая модель, совмещающая формирование ответа и размышление.","article_ids":["ai-models-of-day-20261208-09"],"company":"adventists-ai"},"nanbeige-4":{"name":"Nanbeige4","description":"Семейство открытых языковых моделей Nanbeige 4.","article_ids":["ai-models-of-day-20261208-09"],"company":"nanbeige"},"sage-evolve":{"name":"Sage-Evolve","description":"Открытая языковая модель, совершенствовавшаяся с помощью автономных ИИ-агентов.","article_ids":["ai-models-of-day-20261208-09"],"company":"shanghai-ai-laboratory"},"skydive":{"name":"Skydive","description":"Платформа создания ИИ-агентов компании Anything, объявленная к закрытию.","article_ids":["anything-ai-app-builder-shutdown-20261206"],"company":"anything"},"anything":{"name":"Anything","description":"Платформа создания приложений по текстовым описаниям, объявленная к закрытию.","article_ids":["anything-ai-app-builder-shutdown-20261206"],"company":"anything"}}}''')
+          links=json.loads(r'''[["companies","mit","openai-claude-poincare-four-sphere-20261208"],["products","google-search","google-gemini-school-parents-lawsuit-20261201"],["products","glm","pretrainbench-ai-trains-ai-20261204"]]''')
+          lookup=load_entity_lookup(root,old)
+          affected=set()
+          new_keys=set()
+          for kind in ('companies','products'):
+              bykey={e['key']:e for e in registry[kind]}
+              source={e['key']:e for e in candidates[kind]}
+              for key,data in choices[kind].items():
+                  assert key not in bykey and key in source,key
+                  row=source[key]
+                  assert row['status']=='candidate' and row['name']==data['name'],key
+                  assert set(data['article_ids']) <= published & {e['article_id'] for e in row['evidence']},key
+                  if kind=='products':
+                      assert row['company']==data['company'],key
+                  registry[kind].append({'key':key,**data})
+                  new_keys.add(key)
+                  affected.update(data['article_ids'])
+          for kind,key,sid in links:
+              entry=next(x for x in registry[kind] if x['key']==key)
+              assert sid in published and any(x['key']==key and any(e['article_id']==sid for e in x['evidence']) for x in candidates[kind])
+              if sid not in entry['article_ids']:
+                  entry['article_ids'].append(sid)
+                  affected.add(sid)
+          validate_public_registry(registry,records)
+          load_entity_lookup(root,registry)
+          rp.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          for key in sorted(new_keys):
+              p=root/'assets/entity-icons'/f'{key}.svg'
+              assert not p.exists(),key
+              initials=''.join(x[0] for x in key.split('-')[:2]).upper() if '-' in key else key[:2].upper()
+              color=['#30465b','#65517e','#276b65','#876334','#385c83','#864f62'][int(hashlib.sha256(key.encode()).hexdigest(),16)%6]
+              p.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{color}"/><text x="32" y="34" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">{initials}</text></svg>\n',encoding='utf-8')
+          for sid in sorted(affected):
+              p=root/'articles'/sid/'index.html'
+              before=p.read_text(encoding='utf-8')
+              after=update_header(before,sid,registry,old)
+              assert before.split('<figure class="cover">',1)[1]==after.split('<figure class="cover">',1)[1],sid
+              p.write_text(after,encoding='utf-8')
+          for p,body in render_all_entities(records,root,registry).items():
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if not p.exists() or p.read_text(encoding='utf-8')!=body:
+                  p.write_text(body,encoding='utf-8')
+          (root/'sitemap.xml').write_text(render(),encoding='utf-8')
+          print('Reviewed new entries:',sum(map(len,choices.values())),'existing relations:',len(links),'articles:',len(affected))
+          PY
+          python3 -m scripts.site_entities --check
+          python3 scripts/build_sitemap.py --check
+          git add -- data/entity_registry.json entities/ assets/entity-icons/ articles/ sitemap.xml
+          python3 - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+          assert paths and all(p in {'data/entity_registry.json','sitemap.xml'} or p.startswith(('entities/','assets/entity-icons/')) or (p.startswith('articles/') and p.endswith('/index.html')) for p in paths),paths
+          print('Taxonomy paths:',len(paths))
+          PY
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'site: generate reviewed December 14 entity batch 1'
+          git push origin HEAD:hpii/entity-review-20261214-pass1
