@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-14",
+  "description": "Сверка после слияния PR №785. Исходные доказательства сохранены; архивируются только зарегистрированные опубликованные связи.",
+  "registry_commit": "2654e603c25f0da18c133202afc21067030a37e5",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "rmit",
+        "name": "RMIT University",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sans-ai-font-anti-scraping-20261202",
+            "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "decision": "registered",
+          "registry_key": "rmit"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "tbwa",
+        "name": "TBWA",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sans-ai-font-anti-scraping-20261202",
+            "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "decision": "registered",
+          "registry_key": "tbwa"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "the-biological-computing-co",
+        "name": "The Biological Computing Co.",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "tbc-rat-neurons-blackjack-20261202",
+            "source_url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "tbc-rat-neurons-blackjack-20261202",
+          "decision": "registered",
+          "registry_key": "the-biological-computing-co"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "university-hospitals",
+        "name": "University Hospitals",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+            "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "decision": "registered",
+          "registry_key": "university-hospitals"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "eth-zurich",
+        "name": "ETH Zurich",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-agents-mass-profiling-detectives-20261201",
+            "source_url": "https://arxiv.org/abs/2612.02638"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-agents-mass-profiling-detectives-20261201",
+          "decision": "registered",
+          "registry_key": "eth-zurich"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "cedar-research",
+        "name": "Cedar Research",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-agents-mass-profiling-detectives-20261201",
+            "source_url": "https://arxiv.org/abs/2612.02638"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-agents-mass-profiling-detectives-20261201",
+          "decision": "registered",
+          "registry_key": "cedar-research"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "icecat",
+        "name": "Icecat",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "icecat-openai-lawsuit-155m-20261202",
+            "source_url": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "icecat-openai-lawsuit-155m-20261202",
+          "decision": "registered",
+          "registry_key": "icecat"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "university-of-cambridge",
+        "name": "University of Cambridge",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-museum-bat-coronavirus-20261204",
+            "source_url": "https://www.nature.com/articles/s41467-026-78789-y"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-museum-bat-coronavirus-20261204",
+          "decision": "registered",
+          "registry_key": "university-of-cambridge"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "field-museum",
+        "name": "Field Museum",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "ai-museum-bat-coronavirus-20261204",
+            "source_url": "https://www.nature.com/articles/s41467-026-78789-y"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-museum-bat-coronavirus-20261204",
+          "decision": "registered",
+          "registry_key": "field-museum"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "youtube",
+        "name": "YouTube",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "youtube-ai-music-payouts-20261204",
+            "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "youtube-ai-music-payouts-20261204",
+          "decision": "registered",
+          "registry_key": "youtube"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "intel",
+        "name": "Intel",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+            "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "decision": "registered",
+          "registry_key": "intel"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "tufa-labs",
+        "name": "Tufa Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "arc-prize-2026-fields-model-20261204",
+            "source_url": "https://arcprize.org/competitions/2026"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "arc-prize-2026-fields-model-20261204",
+          "decision": "registered",
+          "registry_key": "tufa-labs"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "pipedream",
+        "name": "Pipedream",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "perplexity-pipedream-cyberattack-20261204",
+            "source_url": "https://status.pipedream.com/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "perplexity-pipedream-cyberattack-20261204",
+          "decision": "registered",
+          "registry_key": "pipedream"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "float",
+        "name": "Float",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "float-claude-code-insider-theft-20261203",
+            "source_url": "https://float.energy/news/a-statement-from-float"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "float-claude-code-insider-theft-20261203",
+          "decision": "registered",
+          "registry_key": "float"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "novo-nordisk",
+        "name": "Novo Nordisk",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+            "source_url": "https://www.novonordisk-us.com/media/press-releases/novo-opens-state-of-the-art-ai-lab.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "decision": "registered",
+          "registry_key": "novo-nordisk"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ginkgo-bioworks",
+        "name": "Ginkgo Bioworks",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+            "source_url": "https://datapoints.ginkgo.bio/updates/novo-autonomous-lab-waltham"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "decision": "registered",
+          "registry_key": "ginkgo-bioworks"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "lila-sciences",
+        "name": "Lila Sciences",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+            "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
+          "decision": "registered",
+          "registry_key": "lila-sciences"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "niantic-spatial",
+        "name": "Niantic Spatial",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://www.nianticspatial.com/blog/vega"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "niantic-spatial"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "sans-ai",
+        "name": "Sans AI",
+        "company": "rmit",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sans-ai-font-anti-scraping-20261202",
+            "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sans-ai-font-anti-scraping-20261202",
+          "decision": "registered",
+          "registry_key": "sans-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "mischief-1",
+        "name": "Mischief 1",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "tbc-rat-neurons-blackjack-20261202",
+            "source_url": "https://www.tbc.co/press-releases/aws-reinvent-2026-energy-efficient-ai"
+          }
+        ],
+        "company": "the-biological-computing-co"
+      },
+      "decisions": [
+        {
+          "article_id": "tbc-rat-neurons-blackjack-20261202",
+          "decision": "registered",
+          "registry_key": "mischief-1"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nvidia-rtx-3060-ti",
+        "name": "GeForce RTX 3060 Ti",
+        "company": "nvidia",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "lyra-326m-rtx3060ti-20261202",
+            "source_url": "https://github.com/luka0x12/Lyra"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "lyra-326m-rtx3060ti-20261202",
+          "decision": "registered",
+          "registry_key": "nvidia-rtx-3060-ti"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "youtube-music",
+        "name": "YouTube Music",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "youtube-ai-music-payouts-20261204",
+            "source_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+          }
+        ],
+        "company": "youtube"
+      },
+      "decisions": [
+        {
+          "article_id": "youtube-ai-music-payouts-20261204",
+          "decision": "registered",
+          "registry_key": "youtube-music"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "amazon-ergo",
+        "name": "Amazon Ergo",
+        "company": "amazon",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "amazon-ergo-trainium3sr-20261201",
+            "source_url": "https://huggingface.co/Amazon-FMR/Ergo"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "amazon-ergo-trainium3sr-20261201",
+          "decision": "registered",
+          "registry_key": "amazon-ergo"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "alice-ai",
+        "name": "Алиса AI",
+        "company": "yandex",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "yandex-alice-action-pin-20261202",
+            "source_url": "https://yandex.ru/company/news/02-12-2026-01"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "yandex-alice-action-pin-20261202",
+          "decision": "registered",
+          "registry_key": "alice-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nvidia-gtx-1080-ti",
+        "name": "GeForce GTX 1080 Ti",
+        "company": "nvidia",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "gtx-1080-ti-local-ai-benchmark-20261205",
+            "source_url": "https://habr.com/ru/articles/1116306/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "gtx-1080-ti-local-ai-benchmark-20261205",
+          "decision": "registered",
+          "registry_key": "nvidia-gtx-1080-ti"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "windows",
+        "name": "Windows",
+        "company": "microsoft",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+            "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "decision": "registered",
+          "registry_key": "windows"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ryzen-ai-max",
+        "name": "AMD Ryzen AI Max",
+        "company": "amd",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+            "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "decision": "registered",
+          "registry_key": "ryzen-ai-max"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "gpt-oss",
+        "name": "GPT-OSS",
+        "company": "openai",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+            "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "microsoft-usb4-rdma-local-ai-20261204",
+          "decision": "registered",
+          "registry_key": "gpt-oss"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "perplexity-computer",
+        "name": "Perplexity Computer",
+        "company": "perplexity",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "perplexity-pipedream-cyberattack-20261204",
+            "source_url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "perplexity-pipedream-cyberattack-20261204",
+          "decision": "registered",
+          "registry_key": "perplexity-computer"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "google-pics",
+        "name": "Google Pics",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "google-nano-banana-3-layers-20261208",
+            "source_url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "decision": "registered",
+          "registry_key": "google-pics"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "agent-i",
+        "name": "Agent i",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "company": "ly-corporation",
+        "evidence": [
+          {
+            "article_id": "line-agent-i-family-group-chats-20261207",
+            "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "decision": "registered",
+          "registry_key": "agent-i"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "copilot-fusion",
+        "name": "Copilot Fusion",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "company": "github",
+        "evidence": [
+          {
+            "article_id": "github-copilot-fusion-20261207",
+            "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "github-copilot-fusion-20261207",
+          "decision": "registered",
+          "registry_key": "copilot-fusion"
+        }
+      ]
+    }
+  ]
+}
