@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "request": "20261214-verifier4-results-02.json",
+  "request_sha256": "005a807ee5821d264e12e00d70b0ea871400618f294f08880a4b2c49baa83fb3",
+  "status": "applied",
+  "applied": [
+    1292,
+    1287,
+    1275,
+    1274,
+    1271,
+    1267,
+    1264,
+    1262,
+    1261,
+    1245
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-46bdec8276a7df42",
+      "sequence": 1292,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальное заявление инженера Google об увольнении, дату, стаж и мотивы.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Письмо датировано месяцем; точная дата прекращения трудового договора неизвестна. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://whyileftgoogle.ai/",
+              "finding": "Оригинальное письмо."
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+              "finding": "Дата публичного объявления."
+            }
+          ],
+          "facts": "Клингнер в собственном письме подтверждает уход после 14 лет в Google, преимущественно Google Translate; причины — политика в отношении автономного оружия и опасения по поводу темпа ИИ-разработки. TechCrunch датирует публичный уход 10 декабря.",
+          "duplicate": null,
+          "corrections": "Различать личные оценки автора и доказанные возможности моделей.",
+          "questions": "Дата прекращения договора.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-5e36b597f9ce1500",
+      "sequence": 1287,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальный отчет VK AI Red Team, методику и подтверждение экономического эффекта.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Оригинальный отдельный отчет VK не найден; есть прямой комментарий руководителя направления в Коммерсанте. Методика экономии не раскрыта. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://www.kommersant.ru/doc/9182513",
+              "finding": "Прямой комментарий VK и описание."
+            },
+            {
+              "url": "https://www.cnews.ru/news/line/2026-12-11_vk_sozdala_samoobuchayushchuyusya",
+              "finding": "Сообщение компании в СМИ."
+            }
+          ],
+          "facts": "11 декабря VK сообщила журналистам о AI Red Team: внутренняя модель анализирует код, система пополняет базу знаний по находкам и обратной связи. Компания заявляет экономию десятков миллионов рублей за четыре месяца.",
+          "duplicate": null,
+          "corrections": "Атрибутировать экономию VK; самообучение не обязательно означает изменение весов модели.",
+          "questions": "Количество находок, расчет экономии, механизм обучения.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-a283a3ed1ddbddd2",
+      "sequence": 1275,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "По отчету Dragos установить факты атаки и основания предположения об ИИ при разработке TURNTAG.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Открытый отчет Dragos не содержит доказательства применения ИИ; атрибуция конкретному государству в нем отсутствует. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+              "finding": "Первичный отчет, даты и масштаб."
+            },
+            {
+              "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+              "finding": "Сообщение о вероятном участии ИИ."
+            },
+            {
+              "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+              "finding": "Дополнительное исследование 11 декабря."
+            }
+          ],
+          "facts": "Dragos раскрыла TURNTAG 9 декабря; атаки на промышленную инфраструктуру происходили в конце июля. WIRED сообщает о вероятном частичном написании программы с ИИ.",
+          "duplicate": null,
+          "corrections": "Участие ИИ обозначать предположением; не переносить июльские атаки на декабрь.",
+          "questions": "Основания гипотезы об ИИ в полном отчете.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-640fe98617a34573",
+      "sequence": 1274,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить дату регистрации сервера, подтвержденные характеристики и происхождение компонентов; не домысливать сравнение с B200.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Прямую карточку реестра не удалось проверить; характеристики по пересказу CNews. Сервер не в реестре Минпромторга по данным издания. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://www.cnews.ru/news/top/2026-12-10_yandekstaksi_zanyalsya_tyazhelym",
+              "finding": "Номер записи, дата и характеристики."
+            }
+          ],
+          "facts": "CNews 10 декабря сообщает о записи №36409 от 1 декабря для ПАК Яндекс ДатаХаб Д.2.2-3ВВ: минимум 2 ТБ RAM на узел, до восьми GPU, заявленные 65 PFLOPS FP4.",
+          "duplicate": null,
+          "corrections": "Не утверждать российское происхождение аппаратных компонентов или равную B200 реальную производительность. Дата регистрации 1 декабря.",
+          "questions": "Происхождение компонентов, первичная карточка, условия измерения FP4.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-31a055de7772237c",
+      "sequence": 1271,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальный код и конфигурацию смартфона, проверить воспроизводимость 20 токенов/с и размер модели.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Прямой пост X недоступен; код, конфигурация, измерения не подтверждены. Комментарии запрашивают демонстрацию. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50820622",
+              "finding": "Авторская заявка и комментарии."
+            },
+            {
+              "url": "https://twitter.com/redp314/status/2130027338125721705",
+              "finding": "Оригинальный пост недоступен."
+            }
+          ],
+          "facts": "На Hacker News опубликовано авторское заявление redp314 о запуске Qwen4-35B на NPU смартфона при 20 токенах/с с собственным движком C.",
+          "duplicate": null,
+          "corrections": "Скорость и размер модели подавать только как заявление автора.",
+          "questions": "Модель телефона, квантизация, код, независимое воспроизведение, точная дата оригинального поста.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-44179336b10cdc40",
+      "sequence": 1267,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Подтвердить тест исходящих звонков Dots, доступность и дату по официальному источнику.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Прямой X недоступен; текст сообщения сохранен в публикации. Тарифы, регионы и сроки расширения неизвестны. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+              "finding": "Датированное встроенное заявление."
+            },
+            {
+              "url": "https://x.com/_samirism/status/2130763442319765925",
+              "finding": "Прямая ссылка на заявление, недоступна."
+            }
+          ],
+          "facts": "9 декабря Samir Ahmed сообщил о тестировании исходящих звонков Dots на небольшой группе. Агент должен представляться ИИ. 9to5Mac приводит встроенное оригинальное заявление.",
+          "duplicate": null,
+          "corrections": "Не называть общедоступным запуском.",
+          "questions": "Условия доступа, цена, допустимые задачи.",
+          "conclusion": "confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1e9974681ebb3038",
+      "sequence": 1264,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить роль ИИ в инциденте по официальным сообщениям, масштабы и даты атак.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Минтруд не подтверждает число штатов или техническую роль ИИ. Исходный URL AP недоступен, найден другой адрес той же темы. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+              "finding": "Материал AP, числа и источник."
+            },
+            {
+              "url": "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0?lang=zh-hans",
+              "finding": "Официальное заявление 11 декабря."
+            }
+          ],
+          "facts": "AP 9–10 декабря сообщила со ссылкой на неназванного чиновника о минимум 17 штатах и семи отключенных порталах; начало 4 декабря. Минтруд США 11 декабря официально подтвердил расследование атак на системы штатов и отсутствие компрометации федеральной инфраструктуры.",
+          "duplicate": null,
+          "corrections": "Числа и роль ИИ атрибутировать AP, не официальному Минтруду.",
+          "questions": "Технические доказательства участия ИИ, полный масштаб, ущерб.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c55b4fe2aa5402f7",
+      "sequence": 1262,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Найти оригинальную научную работу ЮФУ, дату, параметры фоточувствительного мемристора и дельту новизны.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Официальная страница ЮФУ доступна в поисковом индексе, прямое открытие не удалось. Нет подтверждения новой разработки в декабре. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aelm.70663",
+              "finding": "Научная работа, дата и материал."
+            },
+            {
+              "url": "https://sfedu.ru/press-center/news/81818",
+              "finding": "Индекс официального сообщения ЮФУ."
+            },
+            {
+              "url": "https://scientica.ru/news/uchyonye-yufu-sozdali-memristor-zapominayushchiy-svet-2026-12-10",
+              "finding": "Декабрьское освещение и демонстрация."
+            }
+          ],
+          "facts": "Статья Optoelectronic Memristive Structures Based on Copper Oxide Nanocrystalline Thin Films for Retinomorphic Vision Systems опубликована 26 ноября, DOI 10.1002/aelm.70663. Сообщение 10 декабря описывает 16 ячеек, сохранение состояния не менее трех часов.",
+          "duplicate": null,
+          "corrections": "Указать ноябрьскую дату научной работы; лабораторный прототип, не готовая сетчатка робота.",
+          "questions": "Дата отдельного пресс-релиза ЮФУ и новые результаты после статьи.",
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-efc4734a28431e2e",
+      "sequence": 1261,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить дату происшествия, проверить свидетельства BBC и границы роли ChatGPT в выявлении признаков инсульта.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "BBC доступна через зеркало; оригинальное сообщение больницы непосредственно не найдено. Дата самого случая неизвестна. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+              "finding": "Оригинальный URL недоступен напрямую."
+            },
+            {
+              "url": "https://web.mswott.net/p?__src=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Fworld%2Fmiddle_east&__type=xmlhttprequest&url=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fckpdw3zzvg26o",
+              "finding": "Зеркало интервью BBC."
+            },
+            {
+              "url": "https://www.israelnationalnews.com/news/438220",
+              "finding": "Более ранняя публикация 9 декабря с комментариями врачей."
+            }
+          ],
+          "facts": "BBC 10 декабря цитирует пациента и врачей Shaare Zedek: ChatGPT заметил нарушения письменной речи в техническом разговоре и рекомендовал срочную помощь; врачи диагностировали ТИА. Израильское издание сообщило о случае уже 9 декабря.",
+          "duplicate": null,
+          "corrections": "Диагноз поставили врачи; не утверждать доказанную способность ChatGPT диагностировать инсульт или дату происшествия 10 декабря.",
+          "questions": "Дата госпитализации, полный диалог.",
+          "conclusion": "partly_confirmed",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-898d5e3c36bc08df",
+      "sequence": 1245,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Найти оригинальную научную работу МФТИ, дату и характеристики искусственного нейрона.",
+      "revision": 3,
+      "reservation": null,
+      "history": [
+        {
+          "limitations": "Страница DOI напрямую недоступна; дата журнала по библиографической записи, препринт первичный. Экономия энергии целых нейросетей не измерена. Сверены ключевые слова в полном пуле, news.json, снимке каталога Дзена, DZEN_QUEUE обеих веток, SITE_PUBLICATION_QUEUE main и трех реестрах коротких новостей. Конкретный дубль не установлен. Полные stories не проверены, поиск не исчерпывающий.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2604.11780",
+              "finding": "Первичный препринт 13 апреля."
+            },
+            {
+              "url": "https://globalresearchspace.com/space?star=W7154307704",
+              "finding": "Библиографическая дата 17 августа и DOI."
+            },
+            {
+              "url": "https://zanauku.ru/2026/12/10/uchenye-mfti-sozdali-iskusstvennyy-neyron-generiruyushhiy-impul-sy-podobno-zhivym-kletkam/",
+              "finding": "Сообщение МФТИ 10 декабря."
+            }
+          ],
+          "facts": "Препринт Multiple spiking functionalities in annealing-optimized Ag/HZO-based memristive neurons вышел 13 апреля; библиографическая запись указывает публикацию Applied Physics Letters 17 августа 2026, DOI 10.1063/5.0338595. МФТИ 10 декабря сообщила о трех режимах кодирования и энергии около 0,7 нДж на спайк.",
+          "duplicate": null,
+          "corrections": "Не представлять исследование как декабрьское открытие; декабрьский повод — сообщение МФТИ.",
+          "questions": "Новые результаты после августа не установлены.",
+          "conclusion": "correction_required",
+          "checked_at": "2026-12-14T06:19:17+00:00",
+          "revision": 3,
+          "request": "data/editorial_triage/requests/20261214-verifier4-results-02.json"
+        }
+      ],
+      "resolutions": []
+    }
+  ]
+}
