@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_toolkit_20261210",
+    "title": "ИИ-инструментарий: двенадцать новых инструментов",
+    "state": "collecting",
+    "primary_sequence": 1186,
+    "members": [
+      {
+        "sequence": 1183,
+        "pool_id": "n-b0c1a2e096e43258"
+      },
+      {
+        "sequence": 1186,
+        "pool_id": "n-0223611cdc1d390c"
+      },
+      {
+        "sequence": 1187,
+        "pool_id": "n-c57742535d440936"
+      },
+      {
+        "sequence": 1209,
+        "pool_id": "n-b590213aecbb6f6d"
+      },
+      {
+        "sequence": 1210,
+        "pool_id": "n-10f57f2f89578a95"
+      },
+      {
+        "sequence": 1242,
+        "pool_id": "n-8b0eaafedc559312"
+      },
+      {
+        "sequence": 1272,
+        "pool_id": "n-968b5a3a033ef423"
+      },
+      {
+        "sequence": 1294,
+        "pool_id": "n-a22074bb76ffca67"
+      },
+      {
+        "sequence": 1310,
+        "pool_id": "n-4a8b06c93eb7908f"
+      },
+      {
+        "sequence": 1315,
+        "pool_id": "n-5232e4b68b587092"
+      },
+      {
+        "sequence": 1325,
+        "pool_id": "n-a31a550b7fe080ec"
+      },
+      {
+        "sequence": 1349,
+        "pool_id": "n-3e84cf06cb56e8f2"
+      }
+    ],
+    "note": "10–13.12, состав утвержден главредом. №1183 Gemini Notebook — оригинал/доступность; №1186 RawTrail — macOS/лицензия; №1187 Heimdal — код, 25 языков, синтетические тесты; №1209 Spell — прототип; при сильном эксперименте согласовать отдельную статью; №1210 Aipager — релиз и ограничения; №1242 Datasette/llama.cpp — авторский блог; №1272 Engram — репозиторий, лицензия; №1294 Radius — маршрутизация и платность; №1310 Relecture — локально, проверить RAM/LibreOffice/OnlyOffice; №1315 hf-s3ream — 1 ПБ, условия теста; №1325 Infire — Rust, открытый код, лицензия. Проверить источники, даты и дубли; не открывать до отдельного согласования.\n14.12: №1349 No Slop UI — набор инструкций для ИИ-агентов; оригинальный сайт не удалось открыть, проверить код, лицензию, демонстрации, дату."
+  }
+}
