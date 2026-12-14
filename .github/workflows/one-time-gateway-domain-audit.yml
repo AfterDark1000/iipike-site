@@ -1,0 +1,43 @@
+name: HPII gateway connectivity diagnostics (read only)
+on:
+  push:
+    branches: [audit/auth-domain-20261214]
+    paths: ['.github/workflows/one-time-gateway-domain-audit.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check both hosts and exact routes, without credentials
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, json
+          from urllib.parse import urlsplit,parse_qs
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          opener=urllib.request.build_opener(NoRedirect())
+          for host in ['https://auth.iipike.ru','https://hpii-admin-gateway.svuktablet.workers.dev']:
+              for path in ['/health','/','/auth/start']:
+                  try:
+                      response=opener.open(urllib.request.Request(host+path,headers={'User-Agent':'HPII connectivity audit','Cache-Control':'no-cache'}),timeout=10)
+                  except urllib.error.HTTPError as e:
+                      response=e
+                  except Exception as e:
+                      print(host,path,type(e).__name__)
+                      continue
+                  with response:
+                      result={'host':host,'path':path,'status':response.code}
+                      if response.headers.get('Location'):
+                          loc=urlsplit(response.headers['Location'])
+                          result['redirect_host']=loc.hostname
+                          result['redirect_uri']=parse_qs(loc.query).get('redirect_uri')
+                      else:
+                          try:
+                              data=json.loads(response.read(4096))
+                              result.update({k:data[k] for k in ['ok','service','error'] if k in data})
+                          except Exception:
+                              result['body']='non_json'
+                      print(json.dumps(result))
+          PY
