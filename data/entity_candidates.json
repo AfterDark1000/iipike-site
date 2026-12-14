@@ -385,6 +385,18 @@
           "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
         }
       ]
+    },
+    {
+      "key": "openface",
+      "name": "OpenFace",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "openface-torrent-ai-archive-20261211",
+          "source_url": "https://openface.co/"
+        }
+      ]
     }
   ],
   "products": [
