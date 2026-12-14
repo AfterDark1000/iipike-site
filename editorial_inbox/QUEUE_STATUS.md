@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 14 · **Готовы:** 0 · **Ждут интервал:** 14 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 444
+**В очереди:** 15 · **Готовы:** 0 · **Ждут интервал:** 15 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 444
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -26,6 +26,7 @@
 | **12** | [Исследователи выяснили, сколько минут нужно нейросети для захвата сети целой компании](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/silverfort-ai-attack-lab-20261207.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 09:07 (Усть-Катав)**; пауза до 15.12.2026 00:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/silverfort-ai-attack-lab-20261207.webp) |
 | **13** | [Умеют ли нейросети радоваться вместе с нами? Учёные провели необычный эксперимент](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cekura-voice-ai-emotional-intelligence-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 11:07 (Усть-Катав)**; пауза до 15.12.2026 00:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cekura-voice-ai-emotional-intelligence-20261211.webp) |
 | **14** | [Не выбрасывайте старый жёсткий диск: он ещё может пригодиться для спасения искусственного интеллекта](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openface-torrent-ai-archive-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 13:07 (Усть-Катав)**; пауза до 15.12.2026 00:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openface-torrent-ai-archive-20261211.webp) |
+| **15** | [Добрые нейросети объединились и перевоспитали своих непослушных сородичей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ibm-ai-peer-pressure-20261210.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 15:07 (Усть-Катав)**; пауза до 15.12.2026 00:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ibm-ai-peer-pressure-20261210.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -36,7 +37,6 @@
 | [Нейросетям предложили необычный способ сочинять музыку без звука](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/monochord-ai-music-python-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 13.12.2026 01:03 | Нет |
 | [GitLab с июля подсовывал нейросетям инструкции, невидимые для программистов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gitlab-hidden-ai-instructions-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 16:28 | Нет |
 | [Учёные восстановили фрагменты фильма по активности мозга зрителей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-brain-perception-decoder-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 18:59 | Нет |
-| [Добрые нейросети объединились и перевоспитали своих непослушных сородичей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ibm-ai-peer-pressure-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 22:07 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
