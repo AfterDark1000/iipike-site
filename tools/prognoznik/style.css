@@ -28,3 +28,16 @@
 .visual-panel .feature-icon{margin:0 auto 14px}.visual-panel h3{text-align:center}
 @media(max-width:850px){.browser-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.browser-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Shared site analytics consent on the standalone tool pages. */
+.hpi-consent-panel{position:fixed;right:16px;bottom:16px;z-index:2000;width:min(510px,calc(100vw - 32px));background:#fffcf5;color:#191c1c;border:1px solid #c9c5bd;border-left:4px solid #e54731;border-radius:5px;padding:18px 20px;box-shadow:0 10px 35px rgba(0,0,0,.24);font:14px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+.hpi-consent-title{display:block;font:800 16px/1.25 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+.hpi-consent-text p{margin:7px 0 5px;font-size:13px;line-height:1.5}
+.hpi-consent-text a{font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.hpi-consent-actions{display:flex;gap:9px;justify-content:flex-end;align-items:center;margin-top:13px}
+.hpi-consent-actions button{font:750 13px/1.25 system-ui,-apple-system,Segoe UI,Arial,sans-serif;cursor:pointer;border-radius:3px;padding:11px 14px;min-height:43px}
+.hpi-consent-reject{background:#fffcf5;color:#191c1c;border:1px solid #787a77}
+.hpi-consent-accept{background:#191c1c;color:#fff;border:1px solid #191c1c}
+.hpi-consent-actions button:focus-visible{outline:3px solid #e54731;outline-offset:3px}
+@media(max-width:600px){.hpi-consent-panel{bottom:10px;right:10px;width:calc(100vw - 20px);padding:14px 15px}.hpi-consent-actions{justify-content:stretch}.hpi-consent-actions button{flex:1}}
+.prognoznik-analytics-settings{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}

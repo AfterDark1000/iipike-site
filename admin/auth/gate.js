@@ -7,7 +7,7 @@ const holder=document.createElement("section");
 holder.id="hpii-login-gate";
 holder.setAttribute("role","region");
 holder.setAttribute("aria-label","Вход в админку");
-holder.innerHTML='<div class="hpii-login-card"><h1>Админка ХПИИ</h1><p>Вход через GitHub. Доступ к управлению — только для владельца проекта.</p><p id="hpii-login-message" role="status" aria-live="polite">Проверяю сессию…</p><button id="hpii-login-button" type="button" disabled>Войти через GitHub</button><p class="hpii-login-help">Один вход для всех разделов и вкладок этого браузера на 7 дней. Нажми «Выйти из админки» на любом разделе, если компьютер общий. Исходники сайта публичны; действия проверяет защищённый сервер.</p></div>';
+holder.innerHTML='<div class="hpii-login-card"><h1>Админка ХПИИ</h1><p>Вход через GitHub. Доступ к управлению — только для владельца проекта.</p><p id="hpii-login-message" role="status" aria-live="polite">Проверяю сессию…</p><button id="hpii-login-button" type="button" disabled>Войти через GitHub</button></div>';
 document.body.append(holder);
 const button=document.getElementById("hpii-login-button");
 const notice=document.getElementById("hpii-login-message");
