@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1333,
+      "pool_id": "n-3718693f6560b3a4",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1351,
+      "pool_id": "n-1dd0f765fb44e312",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1342,
+      "pool_id": "n-8d24f06fc34ecbb6",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1336,
+      "pool_id": "n-be99943c1491b8e8",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1346,
+      "pool_id": "n-cbb044ab50205705",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1353,
+      "pool_id": "n-6fe3314969490e45",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1335,
+      "pool_id": "n-0fe024c3ab50a80b",
+      "lane": "hold",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1339,
+      "pool_id": "n-021a3645c6340886",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти первичное исследование зависимостей поставщиков данных ИИ, дату, числа и установить реальные риски."
+    },
+    {
+      "sequence": 1340,
+      "pool_id": "n-734ebe79ddca2569",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти первичный российский опрос о выборе новогодних подарков, методику, выборку, даты."
+    },
+    {
+      "sequence": 1341,
+      "pool_id": "n-f9ba7e8008eba964",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти оригинальное свидетельство владельца дома об оспаривании налоговой оценки с Claude и проверить заявленную экономию $1400, даты и роль ИИ."
+    },
+    {
+      "sequence": 1343,
+      "pool_id": "n-e2bbe310b2770e8c",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти демонстрацию Фу Шэна, проверить заявленные пять минут, модель, полноту прототипа и дату."
+    },
+    {
+      "sequence": 1344,
+      "pool_id": "n-350abbddcde8a785",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти оригинальное видео Фэн Цзи, проверить 53 минуты, инструменты, роль человека и степень автономности."
+    },
+    {
+      "sequence": 1345,
+      "pool_id": "n-ed2f78d6d55b9a38",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти оригинальное выступление Huawei, точную формулировку планов обучения 10-триллионных моделей, сроки и статус."
+    },
+    {
+      "sequence": 1347,
+      "pool_id": "n-844da7c32849a7b9",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти оригинальную демонстрацию xikhar, проверить GPT-6.3 Astra, Unreal Engine 5, 12 часов, дату и роль автора."
+    },
+    {
+      "sequence": 1350,
+      "pool_id": "n-0e5d51fc8f87a430",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Сверить препринт PyRUA-Coder https://arxiv.org/abs/2612.17172, дату доступа, результаты на незнакомых роботах и ограничения."
+    },
+    {
+      "sequence": 1352,
+      "pool_id": "n-91848700a591e805",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти официальный анонс MiniMax M Plan, DeepSeek V4.1 Flash, тарифы, дата и доступность."
+    },
+    {
+      "sequence": 1354,
+      "pool_id": "n-5ad6ec2f485a3031",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
+      "verification_task": "Найти авторский репозиторий/демонстрацию suave-art.com, дату запуска, модель и степень автономности."
+    }
+  ]
+}
