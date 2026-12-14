@@ -229,6 +229,126 @@
           "source_url": "https://ntechlab.ru/iskusstvennyy-intellekt-ntechlab-pomog"
         }
       ]
+    },
+    {
+      "key": "sensetime",
+      "name": "SenseTime",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        }
+      ]
+    },
+    {
+      "key": "tether",
+      "name": "Tether",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages"
+        }
+      ]
+    },
+    {
+      "key": "skywork-ai",
+      "name": "Skywork AI",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://github.com/SkyworkAI/SkyAudio-V1"
+        }
+      ]
+    },
+    {
+      "key": "callable",
+      "name": "Callable",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://research.callable.com.ai/lipsync"
+        }
+      ]
+    },
+    {
+      "key": "grafana-labs",
+      "name": "Grafana Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://grafana.com/blog/introducing-gavel-1"
+        }
+      ]
+    },
+    {
+      "key": "techno-speech",
+      "name": "Techno-Speech",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://voisona.com/song/news_detail/197"
+        }
+      ]
+    },
+    {
+      "key": "kakao",
+      "name": "Kakao",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+        }
+      ]
+    },
+    {
+      "key": "cerebras",
+      "name": "Cerebras",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://www.cerebras.ai/blog/inkling-2"
+        }
+      ]
+    },
+    {
+      "key": "aleph-alpha",
+      "name": "Aleph Alpha",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
+        }
+      ]
+    },
+    {
+      "key": "latent-labs",
+      "name": "Latent Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://www.latentlabs.com/latent-x3"
+        }
+      ]
     }
   ],
   "products": [
@@ -476,6 +596,227 @@
         {
           "article_id": "ntechlab-findface-missing-people-brics-20261209",
           "source_url": "https://ntechlab.ru/iskusstvennyy-intellekt-ntechlab-pomog"
+        }
+      ]
+    },
+    {
+      "key": "sensenova-realita",
+      "name": "SenseNova Realita",
+      "company": "sensetime",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        }
+      ]
+    },
+    {
+      "key": "qwen-svg",
+      "name": "Qwen-SVG",
+      "company": "alibaba",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://github.com/QwenLM/Qwen-SVG"
+        }
+      ]
+    },
+    {
+      "key": "qvac-transcribepsy2",
+      "name": "QVAC TranscribePsy2",
+      "company": "tether",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages"
+        }
+      ]
+    },
+    {
+      "key": "skyaudio-v1",
+      "name": "SkyAudio-V1",
+      "company": "skywork-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://github.com/SkyworkAI/SkyAudio-V1"
+        }
+      ]
+    },
+    {
+      "key": "callable-lipsync",
+      "name": "callable-lipsync",
+      "company": "callable",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://research.callable.com.ai/lipsync"
+        }
+      ]
+    },
+    {
+      "key": "gemini-transcribe",
+      "name": "Gemini Transcribe",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+        }
+      ]
+    },
+    {
+      "key": "gemini-transcribe-live",
+      "name": "Gemini Transcribe Live",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+        }
+      ]
+    },
+    {
+      "key": "claude-duet",
+      "name": "Claude Duet",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://claude.com/changelog?account=individual"
+        }
+      ]
+    },
+    {
+      "key": "gavel-1",
+      "name": "Gavel-1",
+      "company": "grafana-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://grafana.com/blog/introducing-gavel-1"
+        }
+      ]
+    },
+    {
+      "key": "zaya1-5-8b-diffusion",
+      "name": "ZAYA1.5-8B-Diffusion",
+      "company": "zyphra",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+        }
+      ]
+    },
+    {
+      "key": "voisona",
+      "name": "VoiSona",
+      "company": "techno-speech",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://voisona.com/song/news_detail/197"
+        }
+      ]
+    },
+    {
+      "key": "inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "company": "thinking-machines",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base"
+        }
+      ]
+    },
+    {
+      "key": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "company": "thinking-machines",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://www.cerebras.ai/blog/inkling-2"
+        }
+      ]
+    },
+    {
+      "key": "kanana-2-o",
+      "name": "Kanana-2-o",
+      "company": "kakao",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+        }
+      ]
+    },
+    {
+      "key": "bienenelfe-mini",
+      "name": "Bienenelfe-Mini",
+      "company": "aleph-alpha",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
+        }
+      ]
+    },
+    {
+      "key": "alphafold-kinome",
+      "name": "AlphaFold Kinome",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+        }
+      ]
+    },
+    {
+      "key": "latent-x3",
+      "name": "Latent-X3",
+      "company": "latent-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261210-14",
+          "source_url": "https://www.latentlabs.com/latent-x3"
         }
       ]
     }
