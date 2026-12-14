@@ -11695,8 +11695,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти первичное исследование зависимостей поставщиков данных ИИ, дату, числа и установить реальные риски.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11707,8 +11710,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти первичный российский опрос о выборе новогодних подарков, методику, выборку, даты.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11719,8 +11725,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти оригинальное свидетельство владельца дома об оспаривании налоговой оценки с Claude и проверить заявленную экономию $1400, даты и роль ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11731,8 +11740,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти демонстрацию Фу Шэна, проверить заявленные пять минут, модель, полноту прототипа и дату.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11743,8 +11755,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти оригинальное видео Фэн Цзи, проверить 53 минуты, инструменты, роль человека и степень автономности.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11755,8 +11770,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти оригинальное выступление Huawei, точную формулировку планов обучения 10-триллионных моделей, сроки и статус.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11767,8 +11785,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти оригинальную демонстрацию xikhar, проверить GPT-6.3 Astra, Unreal Engine 5, 12 часов, дату и роль автора.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11779,8 +11800,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Сверить препринт PyRUA-Coder https://arxiv.org/abs/2612.17172, дату доступа, результаты на незнакомых роботах и ограничения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11791,8 +11815,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти официальный анонс MiniMax M Plan, DeepSeek V4.1 Flash, тарифы, дата и доступность.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -11803,8 +11830,11 @@
       "enrolled_at": "2026-12-14T09:10:17+00:00",
       "reason": "Главред согласовал 14.12; требуется установить первичный факт и дату.",
       "task": "Найти авторский репозиторий/демонстрацию suave-art.com, дату запуска, модель и степень автономности.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-04.json",
+        "claimed_at": "2026-12-14T10:02:10+00:00"
+      },
       "history": [],
       "resolutions": []
     }
