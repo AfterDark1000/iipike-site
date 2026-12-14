@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261214-editor71-approve1302.json",
+  "request_sha256": "428f91f95f20f6b83d3702e9be37e187471aba786589c8751eb9a77b4d278a93",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-13dfe6ecc32a169e",
+  "pool_sequence": 1302,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-14T18:12:14.496227+00:00",
+  "note": "Проверка №1302: оригинал X https://x.com/jcenters/status/2131159012800626885 недоступен напрямую, зеркало https://www.xitter.gq/jcenters/status/2131159012800626885 подтверждает пост от 10.12.2026 22:47 UTC. Автор утверждает, что Claude отключился; разбор скриншота https://cellcog.ai/blog/claude-kindle-drm-auto-mode/ показывает отказ от конвертации KFX и план продолжения настройки Calibre, а не подтверждённое отключение. Скриншот напрямую недоступен, данные о рабочей домашней папке и auto mode атрибутировать разбору. Документация https://code.claude.com/docs/en/permission-modes подтверждает чтение в рабочей директории без отдельных запросов даже в manual. Подготовлен текст с атрибуцией и практическим пояснением; утверждён главредом. Перелинковка Apple: 6afeb3de8dd59d0778580d9c, подтверждена каталогом.",
+  "merged_members": []
+}
