@@ -13980,5 +13980,31 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Claude нашел девятую планету Солнечной системы?",
+    "summary": "Claude Fable 5.2 менее чем за пять часов обнаружила в архивах телескопов кандидата в карликовые планеты диаметром 700–900 км. Тот же объект независимо нашли исследователи MIT.",
+    "published": "2026-12-14",
+    "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "cover": "assets/editorial/claude-dwarf-planet-tess-tno-2-20261208.webp",
+    "rubric": "news",
+    "vk_title": "🪐 Claude обнаружила кандидата в КАРЛИКОВЫЕ ПЛАНЕТЫ",
+    "vk_summary": "Аспирант Университета Торонто поручил нейросети найти девятую планету Солнечной системы. Менее чем за пять часов Claude обнаружила в архивах телескопов небесное тело предполагаемым диаметром 700–900 км. Тот же объект независимо обнаружила команда MIT.",
+    "published_at_utc": "2026-12-14T13:01:23Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-08",
+    "id": "claude-dwarf-planet-tess-tno-2-20261208",
+    "url": "articles/claude-dwarf-planet-tess-tno-2-20261208/",
+    "topics": [
+      "science",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "mit"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
