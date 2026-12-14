@@ -1,0 +1,1045 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-14",
+  "description": "Сверка после слияния PR №783. Исходные доказательства сохраняются; архивируются только зарегистрированные опубликованные связи.",
+  "registry_commit": "80b36cc904e61760c8a2fe94c9a9104f0d729cc9",
+  "reason_labels": {
+    "registered": "Связь подтверждена публичным реестром."
+  },
+  "companies": [
+    {
+      "candidate": {
+        "key": "mit",
+        "name": "Massachusetts Institute of Technology",
+        "status": "candidate",
+        "first_seen": "2026-12-01",
+        "evidence": [
+          {
+            "article_id": "openai-claude-poincare-four-sphere-20261208",
+            "source_url": "https://math.mit.edu/~drew/exotic4sphere/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "openai-claude-poincare-four-sphere-20261208",
+          "decision": "registered",
+          "registry_key": "mit"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "positive-technologies",
+        "name": "Positive Technologies",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "pt-itmo-fake-hacker-ai-20261201",
+            "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "pt-itmo-fake-hacker-ai-20261201",
+          "decision": "registered",
+          "registry_key": "positive-technologies"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "itmo",
+        "name": "Университет ИТМО",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "pt-itmo-fake-hacker-ai-20261201",
+            "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "pt-itmo-fake-hacker-ai-20261201",
+          "decision": "registered",
+          "registry_key": "itmo"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ustwo-studios",
+        "name": "ustwo studios",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "google-pillowfort-game-creation-20261203",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "decision": "registered",
+          "registry_key": "ustwo-studios"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "plai",
+        "name": "plai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "google-pillowfort-game-creation-20261203",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "decision": "registered",
+          "registry_key": "plai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "tacit",
+        "name": "Tacit",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "tacit-silent-speech-headphones-20261201",
+            "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "tacit-silent-speech-headphones-20261201",
+          "decision": "registered",
+          "registry_key": "tacit"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sabi",
+        "name": "Sabi",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+            "source_url": "https://mind.sabi.com/about"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+          "decision": "registered",
+          "registry_key": "sabi"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "qure-ai",
+        "name": "Qure.ai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+            "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "decision": "registered",
+          "registry_key": "qure-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "multiverse-computing",
+        "name": "Multiverse Computing",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "multiverse-ash-compact-robot-model-20261204",
+            "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "decision": "registered",
+          "registry_key": "multiverse-computing"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "physical-intelligence",
+        "name": "Physical Intelligence",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "multiverse-ash-compact-robot-model-20261204",
+            "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "decision": "registered",
+          "registry_key": "physical-intelligence"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "andon-labs",
+        "name": "Andon Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "andon-labs-ai-business-mmm-bench-20261205",
+            "source_url": "https://andonlabs.com/evals/mmm-bench"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "andon-labs-ai-business-mmm-bench-20261205",
+          "decision": "registered",
+          "registry_key": "andon-labs"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "discovery-loop",
+        "name": "Discovery Loop",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "discovery-loop-rsi-bench-20261202",
+            "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "decision": "registered",
+          "registry_key": "discovery-loop"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "scale-ai",
+        "name": "Scale AI",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "discovery-loop-rsi-bench-20261202",
+            "source_url": "https://labs.scale.com/blog/rsi-bench"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "decision": "registered",
+          "registry_key": "scale-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "agibot",
+        "name": "AGIBOT",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "agibot-chimelong-500-robots-20261204",
+            "source_url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "agibot-chimelong-500-robots-20261204",
+          "decision": "registered",
+          "registry_key": "agibot"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "chimelong-group",
+        "name": "Chimelong Group",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "agibot-chimelong-500-robots-20261204",
+            "source_url": "https://agibot.com/news/newsroom/post-123"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "agibot-chimelong-500-robots-20261204",
+          "decision": "registered",
+          "registry_key": "chimelong-group"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "anything",
+        "name": "Anything",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "anything-ai-app-builder-shutdown-20261206",
+            "source_url": "https://www.anything.com/docs/closure"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "decision": "registered",
+          "registry_key": "anything"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ly-corporation",
+        "name": "LY Corporation",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "line-agent-i-family-group-chats-20261207",
+            "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "decision": "registered",
+          "registry_key": "ly-corporation"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "intuit",
+        "name": "Intuit",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "claude-quickbooks-accounting-20261208",
+            "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "claude-quickbooks-accounting-20261208",
+          "decision": "registered",
+          "registry_key": "intuit"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "gray-swan",
+        "name": "Gray Swan",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+          "decision": "registered",
+          "registry_key": "gray-swan"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "openrouter",
+        "name": "OpenRouter",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "openrouter-state-of-ai-agents-20261208",
+            "source_url": "https://openrouter.ai/state-of-ai/2026"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "openrouter-state-of-ai-agents-20261208",
+          "decision": "registered",
+          "registry_key": "openrouter"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "weight-space-labs",
+        "name": "Weight Space Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://weightspacelabs.ai/theta/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "weight-space-labs"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "adventists-ai",
+        "name": "Adventists AI",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://github.com/adventists-ai/sophon-realtime"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "adventists-ai"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nanbeige",
+        "name": "Nanbeige",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "nanbeige"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "shanghai-ai-laboratory",
+        "name": "Shanghai AI Laboratory",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "shanghai-ai-laboratory"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "candidate": {
+        "key": "google-search",
+        "name": "Google Search",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-03",
+        "evidence": [
+          {
+            "article_id": "google-gemini-school-parents-lawsuit-20261201",
+            "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-gemini-school-parents-lawsuit-20261201",
+          "decision": "registered",
+          "registry_key": "google-search"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "glm",
+        "name": "GLM",
+        "company": "z-ai",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "pretrainbench-ai-trains-ai-20261204",
+            "source_url": "https://github.com/PreTrainBench/PreTrainBench"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "pretrainbench-ai-trains-ai-20261204",
+          "decision": "registered",
+          "registry_key": "glm"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "pillowfort",
+        "name": "Pillowfort",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "google-pillowfort-game-creation-20261203",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-pillowfort-game-creation-20261203",
+          "decision": "registered",
+          "registry_key": "pillowfort"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "tacit-founder-edition",
+        "name": "Tacit Founder Edition",
+        "company": "tacit",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "tacit-silent-speech-headphones-20261201",
+            "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "tacit-silent-speech-headphones-20261201",
+          "decision": "registered",
+          "registry_key": "tacit-founder-edition"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "brainllm",
+        "name": "BrainLLM",
+        "company": "sabi",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+            "source_url": "https://mind.sabi.com/about"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
+          "decision": "registered",
+          "registry_key": "brainllm"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "qxr-ln",
+        "name": "qXR-LN",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+            "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
+          }
+        ],
+        "company": "qure-ai"
+      },
+      "decisions": [
+        {
+          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
+          "decision": "registered",
+          "registry_key": "qxr-ln"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sber-mira",
+        "name": "Мира",
+        "company": "sber",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "sber-mira-sign-language-20261204",
+            "source_url": "https://www.sberbank.ru/ru/person/inclusivetech/mira"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "sber-mira-sign-language-20261204",
+          "decision": "registered",
+          "registry_key": "sber-mira"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "ash",
+        "name": "Ash",
+        "company": "multiverse-computing",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "multiverse-ash-compact-robot-model-20261204",
+            "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "decision": "registered",
+          "registry_key": "ash"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "pi0-5",
+        "name": "π0.5",
+        "company": "physical-intelligence",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "multiverse-ash-compact-robot-model-20261204",
+            "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "multiverse-ash-compact-robot-model-20261204",
+          "decision": "registered",
+          "registry_key": "pi0-5"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "rsi-bench",
+        "name": "RSI Bench",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "discovery-loop-rsi-bench-20261202",
+            "source_url": "https://labs.scale.com/blog/rsi-bench"
+          }
+        ],
+        "company": "scale-ai"
+      },
+      "decisions": [
+        {
+          "article_id": "discovery-loop-rsi-bench-20261202",
+          "decision": "registered",
+          "registry_key": "rsi-bench"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "skydive",
+        "name": "Skydive",
+        "company": "anything",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "anything-ai-app-builder-shutdown-20261206",
+            "source_url": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "decision": "registered",
+          "registry_key": "skydive"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "anything",
+        "name": "Anything",
+        "company": "anything",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "anything-ai-app-builder-shutdown-20261206",
+            "source_url": "https://www.anything.com/docs/closure"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "anything-ai-app-builder-shutdown-20261206",
+          "decision": "registered",
+          "registry_key": "anything"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nano-banana",
+        "name": "Nano Banana",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "google-nano-banana-3-layers-20261208",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "decision": "registered",
+          "registry_key": "nano-banana"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "google-flow",
+        "name": "Google Flow",
+        "company": "google",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "google-nano-banana-3-layers-20261208",
+            "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "google-nano-banana-3-layers-20261208",
+          "decision": "registered",
+          "registry_key": "google-flow"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "line",
+        "name": "LINE",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "company": "ly-corporation",
+        "evidence": [
+          {
+            "article_id": "line-agent-i-family-group-chats-20261207",
+            "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "line-agent-i-family-group-chats-20261207",
+          "decision": "registered",
+          "registry_key": "line"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "elevencreative-flows",
+        "name": "ElevenCreative Flows",
+        "company": "elevenlabs",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "elevenlabs-flows-voice-design-20261207",
+            "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "elevenlabs-flows-voice-design-20261207",
+          "decision": "registered",
+          "registry_key": "elevencreative-flows"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "quickbooks",
+        "name": "QuickBooks",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "company": "intuit",
+        "evidence": [
+          {
+            "article_id": "claude-quickbooks-accounting-20261208",
+            "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "claude-quickbooks-accounting-20261208",
+          "decision": "registered",
+          "registry_key": "quickbooks"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "frontier-hazard-tracker",
+        "name": "Frontier Hazard Tracker",
+        "company": "gray-swan",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
+          "decision": "registered",
+          "registry_key": "frontier-hazard-tracker"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "dreamlite2",
+        "name": "DreamLite2",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "bytedance",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://huggingface.co/papers/2612.12225"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "dreamlite2"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "theta",
+        "name": "Theta",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "weight-space-labs",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://weightspacelabs.ai/theta/"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "theta"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "hy3d-polygen",
+        "name": "Hy3D PolyGen",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "tencent",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://www.youtube.com/watch?v=Z3fNaHPbAlo"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "hy3d-polygen"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sophon-realtime",
+        "name": "Sophon-Realtime",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "adventists-ai",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://github.com/adventists-ai/sophon-realtime"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "sophon-realtime"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "nanbeige-4",
+        "name": "Nanbeige4",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "nanbeige",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "nanbeige-4"
+        }
+      ]
+    },
+    {
+      "candidate": {
+        "key": "sage-evolve",
+        "name": "Sage-Evolve",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "company": "shanghai-ai-laboratory",
+        "evidence": [
+          {
+            "article_id": "ai-models-of-day-20261208-09",
+            "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+          }
+        ]
+      },
+      "decisions": [
+        {
+          "article_id": "ai-models-of-day-20261208-09",
+          "decision": "registered",
+          "registry_key": "sage-evolve"
+        }
+      ]
+    }
+  ]
+}
