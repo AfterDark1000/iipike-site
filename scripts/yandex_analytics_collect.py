@@ -202,6 +202,8 @@ def build_daily_archive(snapshots, end):
                 continue
             starts.append(max(minimum, start))
             for row in report["rows"]:
+                if not isinstance(row, dict):
+                    continue
                 day, values = row.get("value"), row.get("metrics")
                 if not isinstance(day, str) or not max(minimum, start) <= day <= min(end, finish):
                     continue
@@ -219,7 +221,7 @@ def build_daily_archive(snapshots, end):
 
 
 def read_private_snapshot(token, path):
-    if not re.fullmatch(r"reports/(?:latest|[0-9]{4}-[0-9]{2}-[0-9]{2})\\.json", path):
+    if not re.fullmatch(r"reports/(?:latest|[0-9]{4}-[0-9]{2}-[0-9]{2})\.json", path):
         raise AnalyticsError("Unexpected archive path")
     response = request_json(GITHUB_API, f"/repos/{PRIVATE_REPO}/contents/{path}", token)
     try:
@@ -238,7 +240,9 @@ def extend_daily_archive(token, snapshot):
         return
     try:
         previous = read_private_snapshot(token, "reports/latest.json")
-    except AnalyticsError:
+    except AnalyticsError as exc:
+        if "HTTP 404" not in str(exc):
+            raise
         previous = None
     sources = [snapshot]
     if previous:
@@ -250,7 +254,7 @@ def extend_daily_archive(token, snapshot):
             raise AnalyticsError("Invalid private archive listing")
         paths = sorted({r.get("path") for r in listing if isinstance(r, dict)
                         and r.get("type") == "file" and isinstance(r.get("path"), str)
-                        and re.fullmatch(r"reports/[0-9]{4}-[0-9]{2}-[0-9]{2}\\.json", r["path"])})
+                        and re.fullmatch(r"reports/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json", r["path"])})
         # Existing archive has about one month of snapshots. Bound requests on bootstrap.
         if len(paths) > 100:
             raise AnalyticsError("Archive bootstrap exceeds safe request bound")
