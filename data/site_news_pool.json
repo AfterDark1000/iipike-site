@@ -19410,7 +19410,7 @@
       "review_started_at": "2026-12-14T14:39:40.221430+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "Проверено 14.12: публикация HN 11.12 https://news.ycombinator.com/item?id=50850418; официальный репозиторий https://github.com/openface-ai/openface подтверждает BitTorrent, лимит диска, cross-seed, Windows/Linux/macOS. API https://openface.co/api/v1/stats: 1675 репозиториев, 1527 моделей, 148 датасетов, 136296549650516 проверенных байт, 1574 endangered, 20 immortal. Независимый тест https://computingforgeeks.com/openface-ai-model-weights-archive/ подтвердил скачивание и хеши, но без Hugging Face загрузка Qwen не удалась. Нельзя гарантировать независимость/вечное сохранение. Перелинковка: 6b1f4010c77e7d324b269462, эксперимент с 12 локальными моделями. Позитивный заголовок, эксперимент №2; ожидает решения главреда."
     },
     {
       "id": "n-38933a5d29294780",
