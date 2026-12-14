@@ -15,42 +15,6 @@
       ]
     },
     {
-      "key": "mit",
-      "name": "Massachusetts Institute of Technology",
-      "status": "candidate",
-      "first_seen": "2026-12-01",
-      "evidence": [
-        {
-          "article_id": "openai-claude-poincare-four-sphere-20261208",
-          "source_url": "https://math.mit.edu/~drew/exotic4sphere/"
-        }
-      ]
-    },
-    {
-      "key": "positive-technologies",
-      "name": "Positive Technologies",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "pt-itmo-fake-hacker-ai-20261201",
-          "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
-        }
-      ]
-    },
-    {
-      "key": "itmo",
-      "name": "Университет ИТМО",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "pt-itmo-fake-hacker-ai-20261201",
-          "source_url": "https://ptsecurity.com/about/news/pt-itmo-darknet-llm-sold-as-hacker-ai/"
-        }
-      ]
-    },
-    {
       "key": "glory-wave",
       "name": "Glory Wave",
       "status": "candidate",
@@ -59,54 +23,6 @@
         {
           "article_id": "meomuru-inkigayo-ai-song-20261129",
           "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869703"
-        }
-      ]
-    },
-    {
-      "key": "ustwo-studios",
-      "name": "ustwo studios",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "google-pillowfort-game-creation-20261203",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-        }
-      ]
-    },
-    {
-      "key": "plai",
-      "name": "plai",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "google-pillowfort-game-creation-20261203",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-        }
-      ]
-    },
-    {
-      "key": "tacit",
-      "name": "Tacit",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "tacit-silent-speech-headphones-20261201",
-          "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
-        }
-      ]
-    },
-    {
-      "key": "sabi",
-      "name": "Sabi",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
-          "source_url": "https://mind.sabi.com/about"
         }
       ]
     },
@@ -167,18 +83,6 @@
         {
           "article_id": "google-gemini-school-parents-lawsuit-20261201",
           "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
-        }
-      ]
-    },
-    {
-      "key": "qure-ai",
-      "name": "Qure.ai",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
-          "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
         }
       ]
     },
@@ -255,30 +159,6 @@
       ]
     },
     {
-      "key": "multiverse-computing",
-      "name": "Multiverse Computing",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "multiverse-ash-compact-robot-model-20261204",
-          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-        }
-      ]
-    },
-    {
-      "key": "physical-intelligence",
-      "name": "Physical Intelligence",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "multiverse-ash-compact-robot-model-20261204",
-          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-        }
-      ]
-    },
-    {
       "key": "university-of-cambridge",
       "name": "University of Cambridge",
       "status": "candidate",
@@ -299,18 +179,6 @@
         {
           "article_id": "ai-museum-bat-coronavirus-20261204",
           "source_url": "https://www.nature.com/articles/s41467-026-78789-y"
-        }
-      ]
-    },
-    {
-      "key": "andon-labs",
-      "name": "Andon Labs",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "andon-labs-ai-business-mmm-bench-20261205",
-          "source_url": "https://andonlabs.com/evals/mmm-bench"
         }
       ]
     },
@@ -339,30 +207,6 @@
       ]
     },
     {
-      "key": "discovery-loop",
-      "name": "Discovery Loop",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "discovery-loop-rsi-bench-20261202",
-          "source_url": "https://www.discoveryloop.com/blog/our-seed-round/"
-        }
-      ]
-    },
-    {
-      "key": "scale-ai",
-      "name": "Scale AI",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "discovery-loop-rsi-bench-20261202",
-          "source_url": "https://labs.scale.com/blog/rsi-bench"
-        }
-      ]
-    },
-    {
       "key": "intel",
       "name": "Intel",
       "status": "candidate",
@@ -371,30 +215,6 @@
         {
           "article_id": "microsoft-usb4-rdma-local-ai-20261204",
           "source_url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
-        }
-      ]
-    },
-    {
-      "key": "agibot",
-      "name": "AGIBOT",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "agibot-chimelong-500-robots-20261204",
-          "source_url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43"
-        }
-      ]
-    },
-    {
-      "key": "chimelong-group",
-      "name": "Chimelong Group",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "agibot-chimelong-500-robots-20261204",
-          "source_url": "https://agibot.com/news/newsroom/post-123"
         }
       ]
     },
@@ -471,18 +291,6 @@
       ]
     },
     {
-      "key": "anything",
-      "name": "Anything",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "anything-ai-app-builder-shutdown-20261206",
-          "source_url": "https://www.anything.com/docs/closure"
-        }
-      ]
-    },
-    {
       "key": "university-of-toronto",
       "name": "University of Toronto",
       "status": "candidate",
@@ -491,18 +299,6 @@
         {
           "article_id": "claude-dwarf-planet-tess-tno-2-20261208",
           "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-        }
-      ]
-    },
-    {
-      "key": "ly-corporation",
-      "name": "LY Corporation",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "line-agent-i-family-group-chats-20261207",
-          "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
         }
       ]
     },
@@ -539,18 +335,6 @@
         {
           "article_id": "novo-amazon-autonomous-ai-labs-20261202",
           "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
-        }
-      ]
-    },
-    {
-      "key": "intuit",
-      "name": "Intuit",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "claude-quickbooks-accounting-20261208",
-          "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
         }
       ]
     },
@@ -603,18 +387,6 @@
       ]
     },
     {
-      "key": "gray-swan",
-      "name": "Gray Swan",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
-          "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
-        }
-      ]
-    },
-    {
       "key": "mcclatchy",
       "name": "McClatchy",
       "status": "candidate",
@@ -639,18 +411,6 @@
       ]
     },
     {
-      "key": "openrouter",
-      "name": "OpenRouter",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "evidence": [
-        {
-          "article_id": "openrouter-state-of-ai-agents-20261208",
-          "source_url": "https://openrouter.ai/state-of-ai/2026"
-        }
-      ]
-    },
-    {
       "key": "mazda",
       "name": "Mazda",
       "status": "candidate",
@@ -663,18 +423,6 @@
       ]
     },
     {
-      "key": "weight-space-labs",
-      "name": "Weight Space Labs",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://weightspacelabs.ai/theta/"
-        }
-      ]
-    },
-    {
       "key": "niantic-spatial",
       "name": "Niantic Spatial",
       "status": "candidate",
@@ -683,42 +431,6 @@
         {
           "article_id": "ai-models-of-day-20261208-09",
           "source_url": "https://www.nianticspatial.com/blog/vega"
-        }
-      ]
-    },
-    {
-      "key": "adventists-ai",
-      "name": "Adventists AI",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://github.com/adventists-ai/sophon-realtime"
-        }
-      ]
-    },
-    {
-      "key": "nanbeige",
-      "name": "Nanbeige",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-        }
-      ]
-    },
-    {
-      "key": "shanghai-ai-laboratory",
-      "name": "Shanghai AI Laboratory",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
         }
       ]
     },
@@ -814,32 +526,6 @@
       ]
     },
     {
-      "key": "google-search",
-      "name": "Google Search",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-03",
-      "evidence": [
-        {
-          "article_id": "google-gemini-school-parents-lawsuit-20261201",
-          "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
-        }
-      ]
-    },
-    {
-      "key": "glm",
-      "name": "GLM",
-      "company": "z-ai",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "pretrainbench-ai-trains-ai-20261204",
-          "source_url": "https://github.com/PreTrainBench/PreTrainBench"
-        }
-      ]
-    },
-    {
       "key": "cogentic",
       "name": "Cogentic",
       "company": "google",
@@ -849,45 +535,6 @@
         {
           "article_id": "gemini-cohen-lenstra-proof-20261203",
           "source_url": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md"
-        }
-      ]
-    },
-    {
-      "key": "pillowfort",
-      "name": "Pillowfort",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "google-pillowfort-game-creation-20261203",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
-        }
-      ]
-    },
-    {
-      "key": "tacit-founder-edition",
-      "name": "Tacit Founder Edition",
-      "company": "tacit",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "tacit-silent-speech-headphones-20261201",
-          "source_url": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html"
-        }
-      ]
-    },
-    {
-      "key": "brainllm",
-      "name": "BrainLLM",
-      "company": "sabi",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "sabi-brainllm-glance-brain-decoding-20261203",
-          "source_url": "https://mind.sabi.com/about"
         }
       ]
     },
@@ -927,58 +574,6 @@
         {
           "article_id": "lyra-326m-rtx3060ti-20261202",
           "source_url": "https://github.com/luka0x12/Lyra"
-        }
-      ]
-    },
-    {
-      "key": "qxr-ln",
-      "name": "qXR-LN",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "qure-ai-lung-cancer-missed-xray-20261202",
-          "source_url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"
-        }
-      ],
-      "company": "qure-ai"
-    },
-    {
-      "key": "sber-mira",
-      "name": "Мира",
-      "company": "sber",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "sber-mira-sign-language-20261204",
-          "source_url": "https://www.sberbank.ru/ru/person/inclusivetech/mira"
-        }
-      ]
-    },
-    {
-      "key": "ash",
-      "name": "Ash",
-      "company": "multiverse-computing",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "multiverse-ash-compact-robot-model-20261204",
-          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-        }
-      ]
-    },
-    {
-      "key": "pi0-5",
-      "name": "π0.5",
-      "company": "physical-intelligence",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "multiverse-ash-compact-robot-model-20261204",
-          "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ]
     },
@@ -1033,19 +628,6 @@
           "source_url": "https://www.matsprogram.org/research/pretrainbench"
         }
       ]
-    },
-    {
-      "key": "rsi-bench",
-      "name": "RSI Bench",
-      "status": "candidate",
-      "first_seen": "2026-12-08",
-      "evidence": [
-        {
-          "article_id": "discovery-loop-rsi-bench-20261202",
-          "source_url": "https://labs.scale.com/blog/rsi-bench"
-        }
-      ],
-      "company": "scale-ai"
     },
     {
       "key": "nvidia-gtx-1080-ti",
@@ -1139,58 +721,6 @@
       ]
     },
     {
-      "key": "skydive",
-      "name": "Skydive",
-      "company": "anything",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "anything-ai-app-builder-shutdown-20261206",
-          "source_url": "https://www.skydive.com/blog/a-change-in-direction-for-skydive/"
-        }
-      ]
-    },
-    {
-      "key": "anything",
-      "name": "Anything",
-      "company": "anything",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "anything-ai-app-builder-shutdown-20261206",
-          "source_url": "https://www.anything.com/docs/closure"
-        }
-      ]
-    },
-    {
-      "key": "nano-banana",
-      "name": "Nano Banana",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "google-nano-banana-3-layers-20261208",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-        }
-      ]
-    },
-    {
-      "key": "google-flow",
-      "name": "Google Flow",
-      "company": "google",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "google-nano-banana-3-layers-20261208",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
-        }
-      ]
-    },
-    {
       "key": "google-pics",
       "name": "Google Pics",
       "company": "google",
@@ -1200,19 +730,6 @@
         {
           "article_id": "google-nano-banana-3-layers-20261208",
           "source_url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
-        }
-      ]
-    },
-    {
-      "key": "line",
-      "name": "LINE",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "company": "ly-corporation",
-      "evidence": [
-        {
-          "article_id": "line-agent-i-family-group-chats-20261207",
-          "source_url": "https://www.lycorp.co.jp/ja/news/release/021041"
         }
       ]
     },
@@ -1239,19 +756,6 @@
         {
           "article_id": "novo-amazon-autonomous-ai-labs-20261202",
           "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
-        }
-      ]
-    },
-    {
-      "key": "elevencreative-flows",
-      "name": "ElevenCreative Flows",
-      "company": "elevenlabs",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "elevenlabs-flows-voice-design-20261207",
-          "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
         }
       ]
     },
@@ -1291,19 +795,6 @@
         {
           "article_id": "github-copilot-fusion-20261207",
           "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
-        }
-      ]
-    },
-    {
-      "key": "quickbooks",
-      "name": "QuickBooks",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "company": "intuit",
-      "evidence": [
-        {
-          "article_id": "claude-quickbooks-accounting-20261208",
-          "source_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
         }
       ]
     },
@@ -1360,19 +851,6 @@
       ]
     },
     {
-      "key": "frontier-hazard-tracker",
-      "name": "Frontier Hazard Tracker",
-      "company": "gray-swan",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "gray-swan-frontier-hazard-sycophancy-20261201",
-          "source_url": "https://www.globenewswire.com/news-release/2026/12/01/3413365/0/en/gray-swan-launches-frontier-hazard-tracker-to-advance-independent-ai-safety-measurement.html"
-        }
-      ]
-    },
-    {
       "key": "sber-digital-breath",
       "name": "Цифровое дыхание",
       "company": "sber",
@@ -1399,32 +877,6 @@
       "company": "mcclatchy"
     },
     {
-      "key": "dreamlite2",
-      "name": "DreamLite2",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "bytedance",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://huggingface.co/papers/2612.12225"
-        }
-      ]
-    },
-    {
-      "key": "theta",
-      "name": "Theta",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "weight-space-labs",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://weightspacelabs.ai/theta/"
-        }
-      ]
-    },
-    {
       "key": "vega",
       "name": "Vega",
       "status": "candidate",
@@ -1434,58 +886,6 @@
         {
           "article_id": "ai-models-of-day-20261208-09",
           "source_url": "https://www.nianticspatial.com/blog/vega"
-        }
-      ]
-    },
-    {
-      "key": "hy3d-polygen",
-      "name": "Hy3D PolyGen",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "tencent",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://www.youtube.com/watch?v=Z3fNaHPbAlo"
-        }
-      ]
-    },
-    {
-      "key": "sophon-realtime",
-      "name": "Sophon-Realtime",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "adventists-ai",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://github.com/adventists-ai/sophon-realtime"
-        }
-      ]
-    },
-    {
-      "key": "nanbeige-4",
-      "name": "Nanbeige4",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "nanbeige",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-        }
-      ]
-    },
-    {
-      "key": "sage-evolve",
-      "name": "Sage-Evolve",
-      "status": "candidate",
-      "first_seen": "2026-12-10",
-      "company": "shanghai-ai-laboratory",
-      "evidence": [
-        {
-          "article_id": "ai-models-of-day-20261208-09",
-          "source_url": "https://huggingface.co/internlm/Sage-Evolve-35B"
         }
       ]
     },
