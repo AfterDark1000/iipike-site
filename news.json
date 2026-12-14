@@ -13905,5 +13905,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Нейросеть помогла внуку решить извечную проблему пожилых владельцев смартфонов",
+    "summary": "Автор проекта AbueloOS с помощью Claude упростил Android-смартфон для пожилых родственников и открыл код приложения с крупными кнопками, напоминаниями и дистанционной настройкой.",
+    "published": "2026-12-14",
+    "source_url": "https://github.com/htsecurity/movil-abuelos",
+    "cover": "assets/editorial/claude-abueloos-grandparents-smartphone-20261206.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "📱 Внук с помощью ИИ превратил Xiaomi в БАБУШКОФОН",
+    "vk_summary": "Семейный эксперимент перерос в бесплатный проект с открытым исходным кодом. Родственники смогут даже дистанционно менять настройки смартфона.",
+    "published_at_utc": "2026-12-14T04:15:50Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-06",
+    "id": "claude-abueloos-grandparents-smartphone-20261206",
+    "url": "articles/claude-abueloos-grandparents-smartphone-20261206/",
+    "topics": [
+      "apps",
+      "development"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
