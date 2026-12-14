@@ -10663,8 +10663,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Проверить работоспособность OpenFace, код, демонстрацию и принцип децентрализованного хранения.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10675,8 +10678,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Найти оригинальное свидетельство Джоша Сентерса и проверить, какие действия Claude выполнил и с какими разрешениями.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10687,8 +10693,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Проверить оригинал фильма Astra, роль автора, время работы, заявленную стоимость.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10699,8 +10708,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Сверить Infrawatch и CrowdStrike, даты, масштаб, роль ARTEX и новизну относительно №589 и №1329.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10711,8 +10723,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Найти первоисточник Unitree RobotSkills, дату релиза, поддерживаемые роботы и реальные демонстрации.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10723,8 +10738,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Найти оригинальное исследование спутниковых измерений загрязнения, связь с дата-центром и методику.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10735,8 +10753,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Установить дату олимпиады, организатора, командные и индивидуальные результаты.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10747,8 +10768,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Открыть оригинальный отчет AMD MOAT https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html; сверить 127 переносов, 119 PR, 38 принятых, методику и дату. После подтверждения рекомендован bomb.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10759,8 +10783,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Сверить отчет CrowdStrike с №1314 и прежними публикациями ARTEX; установить новую информацию и роль ИИ.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     },
@@ -10771,8 +10798,11 @@
       "enrolled_at": "2026-12-12T20:14:33+00:00",
       "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
       "task": "Проверить исходный отчет, даты основной волны и раскрытия, число репозиториев и механизм.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-01.json",
+        "claimed_at": "2026-12-14T05:34:58+00:00"
+      },
       "history": [],
       "resolutions": []
     }
