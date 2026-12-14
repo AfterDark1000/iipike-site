@@ -13930,5 +13930,34 @@
     "products": [
       "claude"
     ]
+  },
+  {
+    "title": "Маленький ИИ против большого: американцы придумали нового надзирателя для нейросетей",
+    "summary": "Reflection AI выпустила компактную модель Iris Cyber Probe для контроля внутренних вычислений Beam. Британский AISI выявил зависимость эффективности наблюдателя от методики испытаний.",
+    "published": "2026-12-14",
+    "source_url": "https://reflection.ai/project-iris/blog/iris-cyber-probe",
+    "cover": "assets/editorial/reflection-iris-cyber-probe-20261130.webp",
+    "rubric": "skynet",
+    "vk_title": "👁 Нейросетям приставили цифрового НАДЗИРАТЕЛЯ",
+    "vk_summary": "Reflection AI выпустила Iris Cyber Probe. Маленькая модель на 350 тысяч параметров следит за внутренними вычислениями большого ИИ и сигнализирует об опасной деятельности. В испытаниях разработчиков она обнаружила 93,1% вредоносных фрагментов.",
+    "published_at_utc": "2026-12-14T06:15:56Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-30",
+    "id": "reflection-iris-cyber-probe-20261130",
+    "url": "articles/reflection-iris-cyber-probe-20261130/",
+    "topics": [
+      "safety",
+      "agents",
+      "models"
+    ],
+    "companies": [
+      "reflection-ai",
+      "ai-security-institute",
+      "openai",
+      "alibaba"
+    ],
+    "products": [
+      "qwen"
+    ]
   }
 ]
