@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/site_article_edits.py'
+      - 'scripts/build_dzen_rss.py'
       - 'tests/test_site_article_edits.py'
       - '.github/workflows/article-edits.yml'
 permissions:
@@ -47,13 +48,14 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python3 scripts/site_article_edits.py
-            git add -- content/approved/ articles/ dzen-rss.xml data/article_edits/ assets/editorial/inline/ assets/dzen/
-            if git diff --cached --name-only | grep -Ev '^(content/approved/[a-z0-9-]+\.json|articles/[a-z0-9-]+/index\.html|dzen-rss\.xml|data/article_edits/(receipts|applied)/[a-z0-9-]+\.json|data/article_edits/uploads/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/editorial/inline/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/dzen/[a-z0-9-]+/inline-owner-[a-f0-9]{32}\.webp\.jpg|assets/dzen/[a-z0-9-]+/table-[0-9]{2,3}-[a-f0-9]{24}-part-[0-9]{3}-of-[0-9]{3}\.jpg)$'; then
+            git add -- content/approved/ articles/ dzen-rss.xml data/article_edits/ assets/editorial/ assets/dzen/ news.json index.html feed.xml rubrics/ topics/ entities/ dossier/ assets/thumbs/
+            if git diff --cached --name-only | grep -Ev '^(content/approved/[a-z0-9-]+\.json|articles/([a-z0-9-]+/)*index\.html|(rubrics|topics|entities|dossier)/([a-zA-Z0-9_-]+/)*index\.html|news\.json|index\.html|feed\.xml|assets/editorial/[a-z0-9-]+-owner-[a-f0-9]{32}\.webp|assets/thumbs/home-v1/[a-f0-9]{64}-[0-9]+x[0-9]+\.webp|assets/dzen/[a-z0-9-]+/cover-owner-[a-f0-9]{32}\.jpg|dzen-rss\.xml|data/article_edits/(receipts|applied)/[a-z0-9-]+\.json|data/article_edits/uploads/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/editorial/inline/[a-z0-9-]+/owner-[a-f0-9]{32}\.webp|assets/dzen/[a-z0-9-]+/inline-owner-[a-f0-9]{32}\.webp\.jpg|assets/dzen/[a-z0-9-]+/table-[0-9]{2,3}-[a-f0-9]{24}-part-[0-9]{3}-of-[0-9]{3}\.jpg)$'; then
               echo 'Unexpected edit output'; exit 1
             fi
             if git diff --cached --quiet; then echo 'No pending correction'; exit 0; fi
             git diff --cached --check
             python3 scripts/build_dzen_rss.py --check
+            python3 scripts/home_images.py --verify-staged
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'editorial: apply validated owner article correction [skip ci]'
             if git push origin HEAD:main; then
               gh api -X POST repos/AfterDark1000/iipike-site/pages/builds
