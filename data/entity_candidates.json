@@ -349,6 +349,18 @@
           "source_url": "https://www.latentlabs.com/latent-x3"
         }
       ]
+    },
+    {
+      "key": "gitlab",
+      "name": "GitLab",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "gitlab-hidden-ai-instructions-20261210",
+          "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
+        }
+      ]
     }
   ],
   "products": [
@@ -817,6 +829,19 @@
         {
           "article_id": "ai-models-day-20261210-14",
           "source_url": "https://www.latentlabs.com/latent-x3"
+        }
+      ]
+    },
+    {
+      "key": "gitlab-cli",
+      "name": "GitLab CLI",
+      "company": "gitlab",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "gitlab-hidden-ai-instructions-20261210",
+          "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
         }
       ]
     }

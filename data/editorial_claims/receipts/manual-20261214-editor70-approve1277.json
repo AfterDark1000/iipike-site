@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261214-editor70-approve1277.json",
+  "request_sha256": "116ff9da9f9db608a73275332b7e29c30b4d3fddc9af5a0133d400a2f732ee77",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-09527622a9832279",
+  "pool_sequence": 1277,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-14T10:46:07.903016+00:00",
+  "note": "Главред утвердил исправленный заголовок и текст с проверенной перелинковкой Cisco/Claude. Статья и Threads/X сохранены и сверены. Предложенное исправление GitLab не выдаётся за развёрнутое обновление.",
+  "merged_members": []
+}

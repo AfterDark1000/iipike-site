@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cec9d4047b33d282056c201097203fa93eb4255c",
-  "source_blob_sha": "fa4649e3b7acd9ab3e8c81bc068ba81f2d5db7e2",
+  "source_commit": "6d09c63f57f81931e9fcd84e8f454411ca645692",
+  "source_blob_sha": "78e9ecd6a8d6520b151e37da53480ec40a7dbc71",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1f200e7bff5b088d0e327f",
+      "title": "Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования",
+      "dzen_url": "https://dzen.ru/a/ax8gDnv_WwiNDjJ_",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Теперь, чтобы объяснить нейросети, как должен выглядеть игровой уровень, достаточно нарисовать его от руки. 3 декабря Google Labs запустила экспериментальный сервис Pillowfort на базе Gemini 4 для создания двухмерных и трёхмерных компьютерных игр прямо в браузере. Начать разработку можно с текстового описания, собственного рисунка или чужой игры, автор которой разрешил её переделывать. Нейросеть пишет код, создаёт пе",
+      "published_at_utc": "2026-12-14T10:31:29+00:00"
+    },
     {
       "dzen_id": "6b1f0451c77e7d324b253192",
       "title": "Автомобилист проверил, способна ли нейросеть заменить автомеханика",
