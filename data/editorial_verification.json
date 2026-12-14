@@ -10531,8 +10531,11 @@
       "enrolled_at": "2026-12-11T08:52:15+00:00",
       "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
       "task": "Проверить оценку $10 млрд, сокращение штата, дату и причины изменения стратегии Magic; найти заявление компании.",
-      "revision": 1,
-      "reservation": null,
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-03.json",
+        "claimed_at": "2026-12-14T06:28:48+00:00"
+      },
       "history": [],
       "resolutions": []
     },

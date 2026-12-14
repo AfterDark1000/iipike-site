@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "request": "20261214-verifier4-claim-03.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    1238
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-03185413e9f51635",
+      "sequence": 1238,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Проверить оценку $10 млрд, сокращение штата, дату и причины изменения стратегии Magic; найти заявление компании.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-03.json",
+        "claimed_at": "2026-12-14T06:28:48+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
