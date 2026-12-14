@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "3abe91fd076c62ad5715b675af7dd6abfae410b4",
-  "source_blob_sha": "f5fd2618d49af3d5a7870111d82d394eca4ad95e",
-  "snapshot_date": "2026-12-13",
+  "source_commit": "8698d0dc7cee46835c50ee0e215eb210b058202e",
+  "source_blob_sha": "c4aaa3d78626040e73c86423b82dca6eb2c4a60d",
+  "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ea843c869a865ec4dca9e",
+      "title": "Нейросетям доверили бизнес и выяснили, какие из них лучше обращаются с деньгами",
+      "dzen_url": "https://dzen.ru/a/ax6oQ8hpqGXsTcqe",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За 77 часов ни одно из пятнадцати предприятий под управлением искусственного интеллекта не вышло в плюс. 30 ноября исследовательская компания Andon Labs запустила эксперимент Make Me a Million-Bench, чтобы выяснить, насколько успешными предпринимателями могут стать современные нейросети...",
+      "published_at_utc": "2026-12-14T02:02:32+00:00"
+    },
     {
       "dzen_id": "6b1e3f60c77e7d324b212acb",
       "title": "Сбер придумал, как помочь глухим людям общаться с теми, кто не знает языка жестов",
