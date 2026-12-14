@@ -69,6 +69,7 @@ function configurationProblems(env) {
   if(!missing.includes("BACKEND_ORIGIN") && !/^https:\/\//.test(env.BACKEND_ORIGIN)) invalid.push("BACKEND_ORIGIN_must_be_https");
   if(!missing.includes("SESSION_SIGNING_KEY") && env.SESSION_SIGNING_KEY.length < 32) invalid.push("SESSION_SIGNING_KEY_too_short");
   if(!missing.includes("ADMIN_ORIGIN") && !missing.includes("BACKEND_ORIGIN") && env.ADMIN_ORIGIN===env.BACKEND_ORIGIN) invalid.push("origins_must_differ");
+  if (env.SECONDARY_BACKEND_ORIGIN !== undefined && (env.SECONDARY_BACKEND_ORIGIN !== "https://auth.iipike.ru" || env.SECONDARY_BACKEND_ORIGIN === env.ADMIN_ORIGIN || env.SECONDARY_BACKEND_ORIGIN === env.BACKEND_ORIGIN)) invalid.push("SECONDARY_BACKEND_ORIGIN_invalid");
   return {missing,invalid};
 }
 function configured(env) {
@@ -679,7 +680,7 @@ async function receiveManualCover(env,request){
 
 async function login(env) {
   const state=random(), verifier=random(), challenge=await digest(verifier);
-  const signed=await ticket(env.SESSION_SIGNING_KEY,{kind:"oauth",state,verifier,exp:Math.floor(Date.now()/1000)+STATE_SECONDS});
+  const signed=await ticket(env.SESSION_SIGNING_KEY,{kind:"oauth",state,verifier,backend:env.BACKEND_ORIGIN,exp:Math.floor(Date.now()/1000)+STATE_SECONDS});
   const url=new URL("https://github.com/login/oauth/authorize");
   url.searchParams.set("client_id",env.GITHUB_CLIENT_ID);
   url.searchParams.set("redirect_uri",env.BACKEND_ORIGIN+"/auth/callback");
@@ -731,7 +732,7 @@ function oauthExchangeFailure(env,reason) {
 async function callback(request,env) {
   const u=new URL(request.url), code=u.searchParams.get("code"), state=u.searchParams.get("state");
   const saved=await verify(env.SESSION_SIGNING_KEY,getCookie(request),"oauth");
-  if (!code || !state || !saved || state!==saved.state) return fail(401,"login_expired",{"set-cookie":dropCookie});
+  if (!code || !state || !saved || state!==saved.state || (saved.backend ? saved.backend!==env.BACKEND_ORIGIN : env.BACKEND_ORIGIN!=="https://hpii-admin-gateway.svuktablet.workers.dev")) return fail(401,"login_expired",{"set-cookie":dropCookie});
   const exchange=await fetch("https://github.com/login/oauth/access_token",{
     method:"POST",headers:{"accept":"application/json","content-type":"application/json"},
     body:JSON.stringify({client_id:env.GITHUB_CLIENT_ID,client_secret:env.GITHUB_CLIENT_SECRET,
@@ -1260,9 +1261,12 @@ export default {
       const problems=configurationProblems(env);
       return send({ok:false,error:"gateway_not_configured",missing:problems.missing,invalid:problems.invalid},503);
     }
-    if (url.origin!==env.BACKEND_ORIGIN) return fail(403,"unexpected_host");
-    if (url.pathname==="/auth/start" && request.method==="GET") return login(env);
-    if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,env);
+    if (url.origin!==env.BACKEND_ORIGIN && url.origin!==env.SECONDARY_BACKEND_ORIGIN) return fail(403,"unexpected_host");
+    // The request origin was checked against two explicit configured origins.
+    // Bind OAuth redirect and popup messages to that exact origin.
+    const oauthEnv=url.origin===env.BACKEND_ORIGIN?env:{...env,BACKEND_ORIGIN:url.origin};
+    if (url.pathname==="/auth/start" && request.method==="GET") return login(oauthEnv);
+    if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,oauthEnv);
     if (url.pathname==="/health" && request.method==="GET") return send({
       ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
