@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "649590d3125bb9b7d318e11d41474f6a8c3423e9",
-  "source_blob_sha": "a8a74bf0e623d270fb57ba2762aad0faf225d32b",
+  "source_commit": "70ea074cddf68480ec056276b59d71bf9921b12c",
+  "source_blob_sha": "2c4480e4bba278e9febaa6656f3d9836d2c1b587",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ee3ffc77e7d324b248311",
+      "title": "Для голосового общения с нейросетями больше не обязательно подавать голос",
+      "dzen_url": "https://dzen.ru/a/ax7j_8d-fTJLJIMR",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Достаточно беззвучно шевелить губами. 1 декабря американский стартап Tacit представил беспроводные наушники Founder Edition, способные распознавать речь, даже если человек не произносит ни звука. Секрет кроется в начинке наушников. В обеих чашках спрятаны миниатюрные радиодатчики, улавливающие движения губ, языка и челюсти. Нейросеть расшифровывает полученные сигналы и преобразует их в слова. Пока одни разработчики у",
+      "published_at_utc": "2026-12-14T06:31:38+00:00"
+    },
     {
       "dzen_id": "6b1ec4bbc869a865ec4e4df3",
       "title": "Нейросеть обошла звёзд корейской эстрады, но за наградой так никто и не вышел",
