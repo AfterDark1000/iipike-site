@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "70ea074cddf68480ec056276b59d71bf9921b12c",
-  "source_blob_sha": "2c4480e4bba278e9febaa6656f3d9836d2c1b587",
+  "source_commit": "cec9d4047b33d282056c201097203fa93eb4255c",
+  "source_blob_sha": "fa4649e3b7acd9ab3e8c81bc068ba81f2d5db7e2",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1f0451c77e7d324b253192",
+      "title": "Автомобилист проверил, способна ли нейросеть заменить автомеханика",
+      "dzen_url": "https://dzen.ru/a/ax8EUcd-fTJLJTGS",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для поиска неисправности искусственному интеллекту хватило двухминутной аудиозаписи и информации о скорости движения автомобиля. В начале декабря пользователь Reddit под ником poetry_in_shm рассказал необычную историю. По дороге домой его машина начала издавать странный пульсирующий гул, напоминающий звук работающего поблизости мотоцикла. В автомобилях мужчина, по собственному признанию, не разбирается. Поэтому он ре",
+      "published_at_utc": "2026-12-14T08:32:41+00:00"
+    },
     {
       "dzen_id": "6b1ee3ffc77e7d324b248311",
       "title": "Для голосового общения с нейросетями больше не обязательно подавать голос",
