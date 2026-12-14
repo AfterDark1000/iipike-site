@@ -1,7 +1,7 @@
 // UX gate for static GitHub Pages. Security boundary is the Worker API, not these public files.
 import {HpiiAdminAuth} from "/admin/auth/hpii-auth-client.js";
 
-const auth = new HpiiAdminAuth("https://hpii-admin-gateway.svuktablet.workers.dev");
+const auth = new HpiiAdminAuth("https://auth.iipike.ru");
 window.HpiiAdminAuth = auth;
 const holder=document.createElement("section");
 holder.id="hpii-login-gate";
