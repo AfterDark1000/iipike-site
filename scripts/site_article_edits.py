@@ -244,6 +244,7 @@ def apply_cover_replacement(root, slug, req, data, records, row, path, page):
     from scripts.site_entities import load_registry
     from scripts.site_dossier import load_ids
     from scripts.site_home import plan_home
+    from scripts.site_models_day import archive_outputs as models_archive_outputs
     from scripts.build_dzen_rss import render_bundle
     if req["article_markdown"].strip() != data["article_markdown"]:
         raise ValueError("Save text changes separately before replacing the cover")
@@ -273,6 +274,7 @@ def apply_cover_replacement(root, slug, req, data, records, row, path, page):
     updated = dict(data, cover=new)
     next_records = [dict(r, cover=new) if r is row else r for r in records]
     outputs = {asset: raw, path: json_text(updated), root / "news.json": json_text(next_records)}
+    outputs.update(models_archive_outputs(root, next_records))
     for folder in ("articles", "rubrics", "topics", "entities", "dossier"):
         for dest in (root / folder).rglob("index.html"):
             if dest == page or dest.is_symlink():

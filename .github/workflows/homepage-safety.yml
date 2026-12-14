@@ -24,6 +24,10 @@ on:
       - 'scripts/site_related.py'
       - 'scripts/site_rubrics.py'
       - 'scripts/site_home.py'
+      - 'scripts/site_models_day.py'
+      - 'models-of-day/index.html'
+      - 'assets/models-day.css'
+      - 'tests/test_models_day.py'
       - 'data/home_focus.json'
       - 'tests/test_homepage_focus.py'
       - 'scripts/build_home_published.py'
@@ -87,6 +91,7 @@ jobs:
           node --check /tmp/hpii-admin-inline.js
           python3 -m unittest discover -s tests -p 'test_homepage.py' -v
           python3 -m unittest discover -s tests -p 'test_homepage_focus.py' -v
+          python3 -m unittest discover -s tests -p 'test_models_day.py' -v
           python3 -m unittest discover -s tests -p 'test_social_footer.py' -v
           python3 -m unittest discover -s tests -p 'test_yandex_metrika.py' -v
           python3 -m unittest discover -s tests -p 'test_privacy_page.py' -v

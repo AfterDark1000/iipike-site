@@ -6,6 +6,9 @@ on:
       - 'data/home_focus.json'
       - 'data/HOME_FOCUS_GUIDE.md'
       - 'scripts/site_home.py'
+      - 'scripts/site_models_day.py'
+      - 'assets/models-day.css'
+      - 'tests/test_models_day.py'
       - 'scripts/home_images.py'
       - 'data/home_images.json'
       - 'assets/site.css'
@@ -36,6 +39,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p 'test_homepage_focus.py' -v
           python3 -m unittest discover -s tests -p 'test_homepage.py' -v
+          if [ -f models-of-day/index.html ]; then python3 -m unittest discover -s tests -p 'test_models_day.py' -v; fi
           python3 scripts/build_home_published.py --check
           git diff --check
       - name: Commit homepage-only and explicitly rebuild Pages
@@ -44,9 +48,10 @@ jobs:
         run: |
           set -eu
           git add -- index.html
+          if [ -f models-of-day/index.html ]; then git add -- models-of-day/index.html; fi
           if [ -d assets/thumbs/home-v1 ]; then git add -- assets/thumbs/home-v1; fi
           python3 -m scripts.home_images --verify-staged
-          if git diff --cached --name-only | grep -Ev '^(index\.html|assets/thumbs/home-v1/[a-f0-9]{64}-[0-9]+x[0-9]+\.webp)$'; then
+          if git diff --cached --name-only | grep -Ev '^(index\.html|models-of-day/index\.html|assets/thumbs/home-v1/[a-f0-9]{64}-[0-9]+x[0-9]+\.webp)$'; then
             echo 'Unexpected path'; exit 1
           fi
           if ! git diff --cached --quiet; then

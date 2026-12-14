@@ -175,10 +175,7 @@ def plan_home(existing_html, records, *, root=None, generate=False, regenerate=f
     if models_enabled:
         if existing_html.count(MODELS_START) != 1 or existing_html.count(MODELS_END) != 1:
             raise ValueError('Models-of-day section boundaries must be unique')
-        # The N1 section has its own lazy-loaded cover markup.
-        before, rest = existing_html.split(MODELS_START, 1)
-        _, after = rest.split(MODELS_END, 1)
-        updated = before + MODELS_START + '\n' + models_section(records, active_focus_ids(records, focus_items)) + '\n' + MODELS_END + after
+        sections.append((MODELS_START, MODELS_END, models_section(records, active_focus_ids(records, focus_items))))
     for first, last, section in sections:
         projected, images = plan_home_images(root, section, records, generate=generate,
                                             regenerate=regenerate)
