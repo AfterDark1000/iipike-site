@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "d537467bb6f0eb30ad2d2da8eda31a81be53bf77",
-  "source_blob_sha": "e7dee6c4247813d1f1b9f0c5da6228a9e9cd2058",
+  "source_commit": "2541aa58d26e6018ffa921f647b6e8f0c817a17b",
+  "source_blob_sha": "9e581ce273ed66d48015336e0fef8e52bb7f0482",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Для создания полноценной песни продолжительностью до десяти минут теперь достаточно видеокарты с восемью гигабайтами памяти. За несколько дней накопилось столько новинок, что впору открывать отдельный магазин нейросетей. А некоторые из них можно забрать домой совершенно бесплатно. 10 декабря китайская SenseTime открыла код запуска модели SenseNova Realita. Нейросеть создаёт потоковое видео с цифровым персонажем на ос",
       "published_at_utc": "2026-12-14T14:19:48+00:00"
+    },
+    {
+      "dzen_id": "6b1f7bb7da40f44389f11875",
+      "title": "Microsoft предложила запускать огромные нейросети на нескольких компьютерах, соединённых USB-кабелями",
+      "dzen_url": "https://dzen.ru/a/ax97t9pA9EOJ8Rh1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Три мини-ПК смогли совместными усилиями запустить языковую модель на 235 миллиардов параметров. 4 декабря Microsoft открыла разработчикам доступ к технологии RDMA over USB4. Компьютеры соединяются напрямую кабелями USB4, а части одной нейросети распределяются между ними. Технология RDMA позволяет машинам быстро обмениваться данными, минуя значительную часть обычных сетевых операций. Покупать специальные сетевые карты",
+      "published_at_utc": "2026-12-14T16:33:44+00:00"
     },
     {
       "dzen_id": "6b1f5f4fc77e7d324b275377",
