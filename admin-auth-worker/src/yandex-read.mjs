@@ -30,6 +30,14 @@ function history(a){
  check(Array.isArray(a)&&a.length<=1000);
  return a.map(x=>{check(x&&typeof x.date==="string"&&day(x.date.slice(0,10))&&metric(x.value));return {date:x.date.slice(0,10),value:x.value}});
 }
+function dailyArchive(r,end){
+ check(r&&r.method==="latest_observed_daily_row"&&day(r.start)&&r.end===end&&r.start<=r.end&&Date.parse(r.end)-Date.parse(r.start)<=729*86400000&&Array.isArray(r.rows)&&r.rows.length<=730);
+ const seen=new Set();
+ return {method:r.method,start:r.start,end:r.end,rows:r.rows.map(x=>{
+  check(x&&day(x.value)&&x.value>=r.start&&x.value<=r.end&&!seen.has(x.value)&&vector(x.metrics,3)&&typeof x.sampled==="boolean");seen.add(x.value);
+  return {value:x.value,metrics:x.metrics,sampled:x.sampled};
+ })};
+}
 export function validateYandex(x){
  check(x?.schema_version===1&&x.site==="iipike.ru"&&x.timezone==="Asia/Yekaterinburg"&&typeof x.generated_at_utc==="string"&&Number.isFinite(Date.parse(x.generated_at_utc)));
  check(day(x.through_complete_day)&&day(x.last_7_days_from)&&day(x.last_30_days_from));
@@ -39,6 +47,10 @@ export function validateYandex(x){
  if(metrika.status==="ok"){
   const m=x.metrika;
   Object.assign(metrika,{last_7_days:totals(m.last_7_days),last_30_days:totals(m.last_30_days),visits_by_day:rows(m.visits_by_day,3,"day"),traffic_sources:rows(m.traffic_sources,1),top_entry_pages:rows(m.top_entry_pages,1),top_viewed_pages:rows(m.top_viewed_pages,1)});
+  // Older snapshots remain valid. An optional report must not hide core statistics.
+  metrika.owner_filter=["active","inactive","unknown"].includes(m.owner_filter)?m.owner_filter:"unknown";
+  try{if(m.search_engines?.status==="ok")metrika.search_engines={status:"ok",...rows(m.search_engines,1)};else if(m.search_engines?.status==="error")metrika.search_engines={status:"error"}}catch{metrika.search_engines={status:"error"}}
+  try{if(m.daily_archive)metrika.daily_archive=dailyArchive(m.daily_archive,x.through_complete_day)}catch{/* keep core data */}
  }
  if(webmaster.status==="ok"){
   const w=x.webmaster;
