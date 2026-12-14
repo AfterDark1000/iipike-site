@@ -1,199 +1,137 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-13T16:42:28Z",
-  "status": "ok",
+  "generated_at_utc": "2026-12-14T18:00:27Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "SWeDwYNG6NE",
-      "url": "https://www.youtube.com/shorts/SWeDwYNG6NE",
-      "title": "👻 A Ghost Story Turned Into Tech Comedy",
-      "channel": "@Lavanya",
-      "published_at": "2026-12-11T12:49:39Z",
-      "duration_seconds": 11,
-      "views": 36976,
-      "likes": 143,
-      "subscribers": 65,
+      "id": "VOq0ZwKgNrg",
+      "url": "https://www.youtube.com/shorts/VOq0ZwKgNrg",
+      "title": "Crazy Fire Experiment With Colgate – Real or Fake? 🔥😱 #shorts #experiment #science #viral",
+      "channel": "Shivalex Lab Experiment ",
+      "published_at": "2026-12-11T01:30:22Z",
+      "duration_seconds": 43,
+      "views": 679629,
+      "likes": 3314,
+      "subscribers": 58400,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-13T16:42:28Z",
-      "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": 241.6,
-      "rank_score": 12.77,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Двое мужчин стоят на улице на фоне деревенских домиков и пальм. Мужчина слева в желтой рубашке и белом лунги активно жестикулирует, мужчина справа в зеленой клетчатой рубашке слушает и реагирует мимикой.",
-        "observed_audio": "Диалог на другом языке с эмоциональными интонациями двух мужчин.",
-        "hook_0_3s": "Мужчина слева с удивленным лицом обращается к собеседнику, привлекая внимание.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:02",
-            "visible_action": "Мужчина в желтой рубашке говорит, жестикулируя, второй мужчина смотрит на него.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:03 - 00:06",
-            "visible_action": "Мужчины продолжают разговор, меняется ракурс или крупность плана, собеседник в зеленой рубашке отвечает.",
-            "editing": "Смена кадра",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:07 - 00:10",
-            "visible_action": "Оба мужчины смеются в конце диалога.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Диалоговая сцена с юмористическим сюжетным поворотом в финале.",
-        "transfer_to_hpii": "Использовать механику бытовой беседы двух персонажей, где простое обсуждение слухов о мифическом существе или явлении в финале неожиданно переносится на абсурдную технологическую проблему (например, сбой нейросети).",
-        "what_not_to_copy": "Не копировать визуальный ряд, костюмы, локации и конкретный текст оригинала.",
-        "limitations": "Перевод реплик не производился детально, оценивалась только общая динамика разговора.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-13T16:42:31Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "SO_OqQIrWeM",
-      "url": "https://www.youtube.com/shorts/SO_OqQIrWeM",
-      "title": "Amazing Science Experiments That Look Impossible! 🤯⚛️",
-      "channel": "AlbertPhy",
-      "published_at": "2026-12-07T12:15:06Z",
-      "duration_seconds": 31,
-      "views": 28677,
-      "likes": null,
-      "subscribers": 126,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-13T16:42:28Z",
+      "statistics_checked_at": "2026-12-14T18:00:27Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": null,
-      "rank_score": 7.98,
+      "growth_views_per_hour": 455.5,
+      "rank_score": 14.65,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Верхняя половина видео показывает человека с яйцом и металлическими спицами, затем сменяется на другие кадры с физическими экспериментами и демонстрациями. В нижней половине статичное черно-белое изображение Эйнштейна. На экране присутствуют меняющиеся текстовые титры.",
-        "observed_audio": "Звучит музыкальная композиция в качестве фонового трека.",
-        "hook_0_3s": "Человек держит яйцо, в которое воткнуты спицы, сверху надпись POWER OF PHYSICS и Wait for End.",
+        "observed_visuals": "Man in green sweater demonstrating a chemical/burning trick in a metal glass using water, toothpaste, shampoo, lemon, and a match; in the bottom right corner, a reaction inset of another person holding a phone is visible.",
+        "observed_audio": "Upbeat background music with sound effects for pouring, squeezing, mixing, and striking a match, culminating in a burning effect.",
+        "hook_0_3s": "Fast-paced assembly sequence showing various ingredients being added to a glass filled with liquid and then ignited.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Человек держит в руках куриное яйцо с металлическими спицами.",
-            "editing": "Быстрая смена кадров с титрами поверх видео.",
+            "time": "00:00 - 00:05",
+            "visible_action": "Rapid montage of adding ingredients into a metal glass and setting it on fire, accompanied by an inset of a reacting observer.",
+            "editing": "Fast cuts, jump cuts",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:07",
-            "visible_action": "Демонстрация эксперимента с жидкостью в стеклянном сосуде.",
-            "editing": "Склейка с переходом к новому физическому фокусу.",
+            "time": "00:06 - 00:15",
+            "visible_action": "A man in a green sweater pours water from a bottle into a small metal glass on a wooden table.",
+            "editing": "Direct shot with rhythmic cuts",
             "confidence": "seen"
           },
           {
-            "time": "00:07 - 00:12",
-            "visible_action": "Человек в вязаной маске дует через трубочки в банку.",
-            "editing": "Склейка между демонстрациями.",
+            "time": "00:15 - 00:33",
+            "visible_action": "The man adds red toothpaste, green shampoo/liquid, and squeezes a lemon into the glass.",
+            "editing": "Sequential jump cuts per ingredient",
             "confidence": "seen"
           },
           {
-            "time": "00:12 - 00:16",
-            "visible_action": "Человек надувает желтый воздушный шар.",
-            "editing": "Смена кадра.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:16 - 00:20",
-            "visible_action": "Демонстрация с трубой на фоне открытого пространства и воды.",
-            "editing": "Смена кадра.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:26",
-            "visible_action": "Женщина держит кота, перед ними горит бумажный цилиндр.",
-            "editing": "Смена кадра.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26 - 00:30",
-            "visible_action": "Деревянная качелька-рычаг, на которой скатываются предметы.",
-            "editing": "Финальная склейка ролика.",
+            "time": "00:34 - 00:42",
+            "visible_action": "He stirs the mixture with a spoon and ignites it with a match, showing a flame at the end.",
+            "editing": "Match cut to the final burning result with a checkmark overlay",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Компиляция коротких визуальных фокусов и физических экспериментов с интригующими надписями и неизменным портретом известного ученого внизу для удержания внимания.",
-        "transfer_to_hpii": "Использовать динамичную нарезку быстрых визуальных парадоксов или удивительных результатов работы нейросетей с интригующим хуком в первые секунды и постоянным экспертным комментатором внизу для демонстрации возможностей ИИ.",
-        "what_not_to_copy": "Бессмысленное копирование чужих физических опытов, использование случайных картинок исторических личностей без смысловой связи с контентом.",
-        "limitations": "Быстрая смена сцен затрудняет подробный анализ деталей каждого отдельного эксперимента при низкой частоте кадров.",
+        "format_mechanic": "DIY recipe compilation building up to a dramatic visual payoff (ignition) with parallel reaction inserts to maintain engagement.",
+        "transfer_to_hpii": "Demonstrating an AI workflow or multi-tool integration step-by-step (e.g., combining text prompt, image generation, and audio synthesis) before hitting 'generate' for a dramatic final result.",
+        "what_not_to_copy": "Do not copy dangerous chemical or fire-based life-hacks or low-quality visual clickbait.",
+        "limitations": "The exact components inside the chemical mixture and their proportions are not scientifically detailed.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-13T16:42:36Z",
+      "analyzed_at_utc": "2026-12-14T18:00:34Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "80Tkh7GKi3g",
-      "url": "https://www.youtube.com/shorts/80Tkh7GKi3g",
-      "title": "Can Quicksand Really Swallow You Whole? 😱 | Science Explained #animation #science #ai #3danimation",
-      "channel": "Explained in 3D | Science ",
-      "published_at": "2026-12-13T12:00:08Z",
-      "duration_seconds": 40,
-      "views": 3078,
-      "likes": 41,
-      "subscribers": 67,
+      "id": "0KCsGRcC3LE",
+      "url": "https://www.youtube.com/shorts/0KCsGRcC3LE",
+      "title": "Neighbor’s High-Tech Cameras Backfire Hilariously ​😆#shorts #jokes #funny #comedy #fyp  #relatable",
+      "channel": "Iron Chuckle\n\n",
+      "published_at": "2026-12-13T01:40:55Z",
+      "duration_seconds": 14,
+      "views": 8179,
+      "likes": 45,
+      "subscribers": 2650,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-13T16:42:28Z",
+      "statistics_checked_at": "2026-12-14T18:00:27Z",
       "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": null,
-      "rank_score": 7.61,
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 122.3,
+      "rank_score": 9.33,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "3D animated video showing a human figure sinking into quicksand, transitioning to a physics simulation of particles and water, and demonstrating survival techniques.",
-        "observed_audio": "Voiceover explaining the science of quicksand and survival tips with ambient effects.",
-        "hook_0_3s": "A 3D character standing waist-deep in quicksand with dynamic subtitles matching the narration.",
+        "observed_visuals": "На фоне статичного видео с людьми на улице наложен большой блок текста желтого цвета во весь экран, содержащий историю о соседе.",
+        "observed_audio": "Звучит фоновая инструментальная музыка.",
+        "hook_0_3s": "Крупный текстовый блок перекрывает экран с первых секунд, заставляя зрителя читать историю.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "A 3D character stands in a circle of quicksand on a beach.",
-            "editing": "Direct shot start",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:06",
-            "visible_action": "Cut to a 3D cutaway particle simulation showing density and water levels.",
-            "editing": "Jump cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:26",
-            "visible_action": "Animation showing a red car representing force compared to pulling a foot.",
-            "editing": "Jump cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:32",
-            "visible_action": "Character demonstrates leaning back and sliding out of the sand.",
-            "editing": "Jump cut",
+            "time": "00:00 - 00:13",
+            "visible_action": "Статичный видеоряд с идущими людьми на улице, поверх которого наложен длинный текст истории.",
+            "editing": "Монтаж отсутствует, статичный кадр с наложением текста.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Educational breakdown using 3D simulations and clear visual analogies to demystify a common myth.",
-        "transfer_to_hpii": "Break down a complex AI myth (e.g., 'AGI will instantly destroy humanity') using a simple physics or logic simulation analog.",
-        "what_not_to_copy": "The specific topic of quicksand or the exact character model animations.",
-        "limitations": "Audio text is summarized, and rapid internal cuts in 3D animations are generalized.",
+        "format_mechanic": "Формат истории с текстом поверх фонового видео для удержания внимания за счет чтения.",
+        "transfer_to_hpii": "Использовать механику непрерывного чтения текста на фоне новостного видео об ИИ для подачи курьезного кейса о ложном срабатывании нейросетей.",
+        "what_not_to_copy": "Не стоит копировать сам текст истории про соседа и статичный фон без смены кадров.",
+        "limitations": "Видео состоит из одного статичного плана с текстом, смена кадров или динамика отсутствуют.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-13T16:42:40Z",
+      "analyzed_at_utc": "2026-12-14T18:00:40Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
+    },
+    {
+      "id": "Um5JxMrSxwE",
+      "url": "https://www.youtube.com/shorts/Um5JxMrSxwE",
+      "title": "What Happens When a Honeybee Stings You? 😱🐝 | Shocking Science Facts #Shorts",
+      "channel": "WIX FACT ZONE",
+      "published_at": "2026-12-13T10:57:54Z",
+      "duration_seconds": 21,
+      "views": 1639,
+      "likes": null,
+      "subscribers": 104,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-14T18:00:27Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 55.9,
+      "rank_score": 7.19,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "Um5JxMrSxwE",
+      "code": "analysis_failed"
+    }
+  ]
 }
