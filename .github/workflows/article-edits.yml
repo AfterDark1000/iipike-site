@@ -55,7 +55,7 @@ jobs:
             if git diff --cached --quiet; then echo 'No pending correction'; exit 0; fi
             git diff --cached --check
             python3 scripts/build_dzen_rss.py --check
-            python3 scripts/home_images.py --verify-staged
+            python3 -m scripts.home_images --verify-staged
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'editorial: apply validated owner article correction [skip ci]'
             if git push origin HEAD:main; then
               gh api -X POST repos/AfterDark1000/iipike-site/pages/builds
