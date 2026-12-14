@@ -27,18 +27,6 @@
       ]
     },
     {
-      "key": "australian-writers-guild",
-      "name": "Australian Writers' Guild",
-      "status": "candidate",
-      "first_seen": "2026-12-07",
-      "evidence": [
-        {
-          "article_id": "sans-ai-font-anti-scraping-20261202",
-          "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
-        }
-      ]
-    },
-    {
       "key": "alphabet",
       "name": "Alphabet",
       "status": "candidate",
@@ -358,45 +346,6 @@
         {
           "article_id": "claude-abueloos-grandparents-smartphone-20261206",
           "source_url": "https://github.com/htsecurity/movil-abuelos"
-        }
-      ]
-    },
-    {
-      "key": "amazon-discovery-labs",
-      "name": "Amazon Discovery Labs",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "company": "amazon",
-      "evidence": [
-        {
-          "article_id": "novo-amazon-autonomous-ai-labs-20261202",
-          "source_url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
-        }
-      ]
-    },
-    {
-      "key": "flows-agent",
-      "name": "Flows Agent",
-      "company": "elevenlabs",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "elevenlabs-flows-voice-design-20261207",
-          "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
-        }
-      ]
-    },
-    {
-      "key": "elevenlabs-voice-design",
-      "name": "Voice Design",
-      "company": "elevenlabs",
-      "status": "candidate",
-      "first_seen": "2026-12-09",
-      "evidence": [
-        {
-          "article_id": "elevenlabs-flows-voice-design-20261207",
-          "source_url": "https://elevenlabs.io/blog/whats-new-in-flows"
         }
       ]
     },
