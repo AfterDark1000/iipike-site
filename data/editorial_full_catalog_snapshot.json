@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "6d09c63f57f81931e9fcd84e8f454411ca645692",
-  "source_blob_sha": "78e9ecd6a8d6520b151e37da53480ec40a7dbc71",
+  "source_commit": "9d5b8bbfb5448b98a2a22b29b1568e1afe6595b9",
+  "source_blob_sha": "0f81db15a929b690ece2e7223a1f05191e8bef16",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1f4010c77e7d324b269462",
+      "title": "Программист устроил соревнование 12 нейросетей на девятилетней видеокарте",
+      "dzen_url": "https://dzen.ru/a/ax9AEMd-fTJLJpRi",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Российская GigaChat4 уступила китайской Qwen4 в общем зачёте, но получила должность автора текстов. 5 декабря разработчик под псевдонимом SkalolazOther опубликовал на Хабре результаты необычного эксперимента. Он решил собрать команду ИИ-помощников, которые будут распределять между собой работу над программными проектами. Все нейросети запускались локально на GeForce GTX 1080 Ti с 11 ГБ видеопамяти, выпущенной ещё в 2",
+      "published_at_utc": "2026-12-14T12:32:26+00:00"
+    },
     {
       "dzen_id": "6b1f200e7bff5b088d0e327f",
       "title": "Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования",
