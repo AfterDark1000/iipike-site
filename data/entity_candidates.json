@@ -361,6 +361,30 @@
           "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
         }
       ]
+    },
+    {
+      "key": "cekura",
+      "name": "Cekura",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "phonic",
+      "name": "Phonic",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
     }
   ],
   "products": [
@@ -855,6 +879,71 @@
         {
           "article_id": "meta-brain-perception-decoder-20261210",
           "source_url": "https://github.com/facebookresearch/brain-perception-decoder"
+        }
+      ]
+    },
+    {
+      "key": "ck-eq",
+      "name": "CK-EQ",
+      "company": "cekura",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "eleven-realtime",
+      "name": "Eleven Realtime",
+      "company": "elevenlabs",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "gpt-realtime",
+      "name": "GPT Realtime",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "grok-voice",
+      "name": "Grok Voice",
+      "company": "xai",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "phonic-1-1",
+      "name": "Phonic 1.1",
+      "company": "phonic",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+          "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
         }
       ]
     }
