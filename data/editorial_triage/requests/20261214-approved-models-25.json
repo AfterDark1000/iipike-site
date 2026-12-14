@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261210_11",
+    "title": "Нейросети дня, 10–14 декабря 2026 г.",
+    "state": "ready_for_editor",
+    "primary_sequence": 1270,
+    "members": [
+      {
+        "sequence": 1236,
+        "pool_id": "n-5085980f99ddc5d7"
+      },
+      {
+        "sequence": 1239,
+        "pool_id": "n-436ea6f8e98e4316"
+      },
+      {
+        "sequence": 1240,
+        "pool_id": "n-2f3090a79df6b8bd"
+      },
+      {
+        "sequence": 1250,
+        "pool_id": "n-3ac70b86c0c6f108"
+      },
+      {
+        "sequence": 1251,
+        "pool_id": "n-dc9d43a53113cd5c"
+      },
+      {
+        "sequence": 1253,
+        "pool_id": "n-4d6e3d44f030aeca"
+      },
+      {
+        "sequence": 1258,
+        "pool_id": "n-d89ddece3d0c6908"
+      },
+      {
+        "sequence": 1270,
+        "pool_id": "n-d3c9f6b3b5361e8c"
+      },
+      {
+        "sequence": 1278,
+        "pool_id": "n-f3b98ebd5cc3efb0"
+      },
+      {
+        "sequence": 1280,
+        "pool_id": "n-78fa5e1c8ba022ca"
+      },
+      {
+        "sequence": 1284,
+        "pool_id": "n-5d6de8edd834dbc5"
+      },
+      {
+        "sequence": 1288,
+        "pool_id": "n-f47a716b85caa7ba"
+      },
+      {
+        "sequence": 1293,
+        "pool_id": "n-cdb1d2b9de8d9be1"
+      },
+      {
+        "sequence": 1297,
+        "pool_id": "n-598f26f17df313d7"
+      },
+      {
+        "sequence": 1304,
+        "pool_id": "n-20ff28c31060fbe0"
+      },
+      {
+        "sequence": 1306,
+        "pool_id": "n-febfe2ed726bcbe5"
+      },
+      {
+        "sequence": 1307,
+        "pool_id": "n-074778c90e95f178"
+      },
+      {
+        "sequence": 1308,
+        "pool_id": "n-ab773f91ed74e1b1"
+      },
+      {
+        "sequence": 1312,
+        "pool_id": "n-00cba9822e0f9572"
+      },
+      {
+        "sequence": 1322,
+        "pool_id": "n-04293fffd82df8a2"
+      },
+      {
+        "sequence": 1331,
+        "pool_id": "n-1d90a99ba11b1bfd"
+      },
+      {
+        "sequence": 1334,
+        "pool_id": "n-8f8dcefb306c4433"
+      },
+      {
+        "sequence": 1337,
+        "pool_id": "n-163ae8a2b08261fc"
+      },
+      {
+        "sequence": 1338,
+        "pool_id": "n-9607fb56e09ada3b"
+      },
+      {
+        "sequence": 1348,
+        "pool_id": "n-7a14dc0a2b240794"
+      }
+    ],
+    "note": "Главред 14.12: объединить 10–14 декабря, 25 кандидатов; 1240/1253 от 9.12, указать даты. 1236 SVG: демо/веса; 1239 QVAC: языки/офлайн; 1250/1251 Transcribe: лимиты; 1258 Lipsync: авторское демо; 1270 Realita: код 10.12, веса 2.12, условия 24ч. 1278 Kinome; 1280 ZAYA: скорость/железо; 1284 Gavel; 1288 Duet: расширение доступа; 1293 Chrome Skills; 1297 Latent-X3: лабораторные результаты; 1304 VoiSona; 1306 Inkling Base: лицензия; 1307 Kanana; 1308 Pochi: IMO; 1312 Inkling Small: ограниченный доступ; 1322 DONK: исследование; 1331 Gemini plugins. 1334 ACE Music: версии, требования; 1337 Gemini Live: текст/голос; 1338 Duet CarPlay: проверить оригинал и объединить с 1288 при необходимости; 1348 Bienenelfe: параметры/лицензия. Проверить даты, источники, доступность, дубли (1293/1331), тесты, визуалы. Исключения согласовать."
+  }
+}
