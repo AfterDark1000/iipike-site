@@ -1,0 +1,88 @@
+name: HPII one-time reviewed entity generation (branch only)
+on:
+  push:
+    branches: [hpii/entity-review-20261214-final]
+    paths: ['.github/workflows/one-time-entity-review-20261214-final.yml']
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/hpii/entity-review-20261214-final'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate reviewed catalog only
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy,json,hashlib
+          from pathlib import Path
+          from scripts.site_entities import validate_public_registry,load_entity_lookup,render_all_entities
+          from scripts.backfill_article_entities import update_header
+          from scripts.build_sitemap import render
+          root=Path('.')
+          rp=root/'data/entity_registry.json'
+          registry=json.loads(rp.read_text(encoding='utf-8'))
+          old=copy.deepcopy(registry)
+          candidates=json.loads((root/'data/entity_candidates.json').read_text(encoding='utf-8'))
+          records=json.loads((root/'news.json').read_text(encoding='utf-8'))
+          published={x['id'] for x in records}
+          choices=json.loads(r'''{"companies":{"arc-prize":{"name":"ARC Prize","description":"Организатор соревнований по оценке способности искусственного интеллекта решать новые задачи.","article_ids":["arc-prize-2026-fields-model-20261204"]}},"products":{"arc-agi":{"name":"ARC-AGI","description":"Семейство тестов способности искусственного интеллекта решать незнакомые задачи и осваивать новые правила.","article_ids":["arc-prize-2026-fields-model-20261204"],"company":"arc-prize"}}}''')
+          links=json.loads(r'''[]''')
+          lookup=load_entity_lookup(root,old)
+          affected=set()
+          new_keys=set()
+          for kind in ('companies','products'):
+              bykey={e['key']:e for e in registry[kind]}
+              source={e['key']:e for e in candidates[kind]}
+              for key,data in choices[kind].items():
+                  assert key not in bykey and key in source,key
+                  row=source[key]
+                  assert row['status']=='candidate' and row['name']==data['name'],key
+                  assert set(data['article_ids']) <= published & {e['article_id'] for e in row['evidence']},key
+                  if kind=='products':
+                      assert row['company']==data['company'],key
+                  registry[kind].append({'key':key,**data})
+                  new_keys.add(key)
+                  affected.update(data['article_ids'])
+          for kind,key,sid in links:
+              entry=next(x for x in registry[kind] if x['key']==key)
+              assert sid in published and any(x['key']==key and any(e['article_id']==sid for e in x['evidence']) for x in candidates[kind])
+              if sid not in entry['article_ids']:
+                  entry['article_ids'].append(sid)
+                  affected.add(sid)
+          validate_public_registry(registry,records)
+          load_entity_lookup(root,registry)
+          rp.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          for key in sorted(new_keys):
+              p=root/'assets/entity-icons'/f'{key}.svg'
+              assert not p.exists(),key
+              initials=''.join(x[0] for x in key.split('-')[:2]).upper() if '-' in key else key[:2].upper()
+              color=['#30465b','#65517e','#276b65','#876334','#385c83','#864f62'][int(hashlib.sha256(key.encode()).hexdigest(),16)%6]
+              p.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{color}"/><text x="32" y="34" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">{initials}</text></svg>\n',encoding='utf-8')
+          for sid in sorted(affected):
+              p=root/'articles'/sid/'index.html'
+              before=p.read_text(encoding='utf-8')
+              after=update_header(before,sid,registry,old)
+              assert before.split('<figure class="cover">',1)[1]==after.split('<figure class="cover">',1)[1],sid
+              p.write_text(after,encoding='utf-8')
+          for p,body in render_all_entities(records,root,registry).items():
+              p.parent.mkdir(parents=True,exist_ok=True)
+              if not p.exists() or p.read_text(encoding='utf-8')!=body:
+                  p.write_text(body,encoding='utf-8')
+          (root/'sitemap.xml').write_text(render(),encoding='utf-8')
+          print('Reviewed new entries:',sum(map(len,choices.values())),'existing relations:',len(links),'articles:',len(affected))
+          PY
+          python3 -m scripts.site_entities --check
+          python3 scripts/build_sitemap.py --check
+          git add -- data/entity_registry.json entities/ assets/entity-icons/ articles/ sitemap.xml
+          python3 - <<'PY'
+          import subprocess
+          paths=subprocess.check_output(['git','diff','--cached','--name-only'],text=True).splitlines()
+          assert paths and all(p in {'data/entity_registry.json','sitemap.xml'} or p.startswith(('entities/','assets/entity-icons/')) or (p.startswith('articles/') and p.endswith('/index.html')) for p in paths),paths
+          print('Taxonomy paths:',len(paths))
+          PY
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'site: generate reviewed December 14 final reviewed entity batch'
+          git push origin HEAD:hpii/entity-review-20261214-final
