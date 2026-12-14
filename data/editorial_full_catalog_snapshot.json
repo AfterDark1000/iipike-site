@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "2541aa58d26e6018ffa921f647b6e8f0c817a17b",
-  "source_blob_sha": "9e581ce273ed66d48015336e0fef8e52bb7f0482",
+  "source_commit": "fc83eed6748e63df3a4e0b24c22ef93291aee9b2",
+  "source_blob_sha": "5205c04367107fb3a15c3b0259f477324ced35ee",
   "snapshot_date": "2026-12-14",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Для создания полноценной песни продолжительностью до десяти минут теперь достаточно видеокарты с восемью гигабайтами памяти. За несколько дней накопилось столько новинок, что впору открывать отдельный магазин нейросетей. А некоторые из них можно забрать домой совершенно бесплатно. 10 декабря китайская SenseTime открыла код запуска модели SenseNova Realita. Нейросеть создаёт потоковое видео с цифровым персонажем на ос",
       "published_at_utc": "2026-12-14T14:19:48+00:00"
+    },
+    {
+      "dzen_id": "6b1f9af2c77e7d324b28cff4",
+      "title": "Разработчик выиграл $427 500 на конкурсе интеллекта, заставив ИИ-агентов работать в команде",
+      "dzen_url": "https://dzen.ru/a/ax-a8sd-fTJLKM_0",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Год назад победитель конкурса ARC Prize набрал всего 24,03% в тесте на способность искусственного интеллекта решать незнакомые задачи. 4 декабря организаторы ARC Prize 2026 объявили результаты нового соревнования. Разработчик И-Цзя Чэнь из проекта Fields Model набрал 91,25% и впервые за историю конкурса завоевал главный приз в размере 275 тысяч долларов. Общая сумма его наград, согласно официальной таблице результато",
+      "published_at_utc": "2026-12-14T18:32:30+00:00"
     },
     {
       "dzen_id": "6b1f7bb7da40f44389f11875",
