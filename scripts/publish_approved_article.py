@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:
 from scripts.site_rubrics import RUBRICS, render_all, populated, navigation, publication_date, publication_label
 from scripts.site_related import catalog_entries, validate_reference, validate_links, render_links, explicit_site_crosslinks, canonical_dzen_url
 from scripts.site_home import plan_home, sorted_published
+from scripts.site_models_day import archive_outputs as models_archive_outputs, ARCHIVE as MODELS_ARCHIVE
 from scripts.site_rich_text import validate_blocks, render_blocks, markdown_to_blocks, safe_href, image_asset, IMAGE_SOURCE, strip_chatgpt_utm, dzen_external_links, dzen_cta
 from scripts.site_legal_notes import article_body
 from scripts.site_dossier import article_marker, load_ids
@@ -474,6 +475,7 @@ def render_feed(records, old_feed):
 def render_sitemap(records, *, root=ROOT):
     from xml.sax.saxutils import escape as xml_escape
     urls = ([BASE + "/", BASE + "/articles/"] + ([BASE + "/dossier/"] if (root / "dossier/index.html").is_file() else [])
+            + ([BASE + "/models-of-day/"] if (root / MODELS_ARCHIVE).is_file() else [])
             + [BASE + "/rubrics/" + key + "/" for key in populated(records)]
             + [BASE + "/topics/"]
             + [BASE + "/topics/" + key + "/" for key in active_topics(records)]
@@ -538,6 +540,7 @@ def publish(root, slug, apply=False):
     outputs = {
         **dzen_images,
         **home_images,
+        **models_archive_outputs(root, updated),
         dest: render_article(data, updated, catalog, registry=next_registry, dossier_ids=dossier_ids),
         entries_path: json.dumps(updated, ensure_ascii=False, indent=2) + "\n",
         **render_catalog_pages(updated, root),
