@@ -35,7 +35,16 @@ for (const heading of ['## Опубликованы через site-first — н
 
     def test_read_only_and_not_indexed(self):
         self.assertIn('name="robots" content="noindex,nofollow,noarchive"', self.html)
-        self.assertIn("GitHub Pages нет авторизации", self.html)
+        self.assertIn('src="/admin/auth/gate.js"', self.html)
+        self.assertIn("html:not(.hpii-authorized)", self.html)
+        self.assertNotIn("GitHub Pages нет авторизации", self.html)
+        self.assertNotIn("публичная страница по прямой ссылке", self.html)
+        gate = (ROOT / "admin/auth/gate.js").read_text(encoding="utf-8")
+        self.assertNotIn("Исходники сайта публичны", gate)
+        self.assertNotIn("Один вход для всех разделов", gate)
+        archive = (ROOT / "registry/index.html").read_text(encoding="utf-8")
+        self.assertNotIn("открытая страница GitHub Pages", archive)
+        self.assertNotIn('href="https://github.com/AfterDark1000/dzen-telegram-crosspost/blob/main/editorial_archive.json"', archive)
         self.assertNotIn("github_pat_", self.html)
         self.assertNotIn("api.github.com/repos/", self.html)
         self.assertNotIn('method="post"', self.html.lower())
