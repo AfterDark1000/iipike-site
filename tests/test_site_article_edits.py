@@ -52,6 +52,31 @@ class ArticleEditTests(unittest.TestCase):
                 dest.write_bytes(value)
             path=root/"content/approved"/(SID+".json")
             body=original["article_markdown"]
+            from PIL import Image
+            replacement_name="owner-"+"d"*32+".webp"
+            replacement_upload=root/DIR/"uploads"/SID/replacement_name
+            replacement_upload.parent.mkdir(parents=True,exist_ok=True)
+            Image.effect_noise((800,450),30).convert("RGB").save(replacement_upload,"WEBP",quality=70)
+            replacement_req={"schema_version":1,"article_id":SID,"request_id":"d"*32,
+                             "base_sha":git_blob(path),"article_markdown":body,
+                             "cover_replacement":{"name":replacement_name,"sha":git_blob(replacement_upload)}}
+            replacement_outputs=apply_request(root,SID,replacement_req)
+            replacement_source=json.loads(replacement_outputs[path])
+            self.assertEqual(replacement_source,dict(approved_article(root,SID),cover=replacement_source["cover"]))
+            self.assertNotEqual(replacement_source["cover"],original["cover"])
+            self.assertEqual(replacement_outputs[root/replacement_source["cover"]],replacement_upload.read_bytes())
+            self.assertFalse((root/replacement_source["cover"]).exists())
+            self.assertEqual(json.loads(replacement_outputs[root/"news.json"]),
+                             [dict(r,cover=replacement_source["cover"]) if r["id"]==SID else r for r in records])
+            new_items=ET.fromstring(replacement_outputs[root/"dzen-rss.xml"]).findall("./channel/item")
+            self.assertEqual(new_items[0].findtext("guid"),before_items[0].findtext("guid"))
+            self.assertEqual(new_items[0].findtext("pubDate"),before_items[0].findtext("pubDate"))
+            self.assertIn("cover-owner-"+"d"*32+".jpg",new_items[0].find("enclosure").get("url"))
+            self.assertEqual(replacement_outputs[root/"assets/dzen"/SID/("cover-owner-"+"d"*32+".jpg")][:2],b"\xff\xd8")
+            with self.assertRaisesRegex(ValueError,"hash"):
+                apply_request(root,SID,dict(replacement_req,cover_replacement=dict(replacement_req["cover_replacement"],sha="0"*40)))
+            replacement_upload.unlink()
+
             source_original=original.get("original_article_markdown",body)
             req={"schema_version":1,"article_id":SID,"request_id":"a"*32,
                  "base_sha":git_blob(path),"article_markdown":body+"\n\n**Контрольная тестовая правка.**"}

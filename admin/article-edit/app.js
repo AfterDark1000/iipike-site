@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id);
 const id=new URLSearchParams(location.search).get("id");
 const validId=x=>typeof x==="string"&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(x)&&x.length<=72;
-let state=null,busy=false,dirty=false,rows=[],version=0,uploads=[],imagePosition=0;
+let state=null,busy=false,dirty=false,rows=[],version=0,uploads=[],imagePosition=0,coverUpload=null;
 const RAW="https://raw.githubusercontent.com/AfterDark1000/iipike-site/";
 function inboxAsset(path){return RAW+state.inbox_ref+"/editorial_inbox/"+path}
 function imageURL(name){
@@ -11,7 +11,8 @@ function imageURL(name){
  if(state.pending_illustration===name||state.pending_illustrations?.includes(name))return RAW+"main/data/article_edits/uploads/"+state.id+"/"+name;
  return state.target==="inbox"?inboxAsset("illustrations/"+state.id+"/"+name):"/assets/editorial/inline/"+state.id+"/"+name;
 }
-function clearUpload(){for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value="";$("imageStatus").hidden=true;$("imageStatus").textContent=""}
+function clearCover(){if(coverUpload)URL.revokeObjectURL(coverUpload.url);coverUpload=null;$("coverPreview").hidden=true;$("cancelCover").hidden=true;$("coverFile").value="";}
+function clearUpload(){clearCover();for(const upload of uploads)URL.revokeObjectURL(upload.url);uploads=[];$("imageFile").value="";$("imageStatus").hidden=true;$("imageStatus").textContent=""}
 // A cut or undo can temporarily remove a Markdown line. Keep the bytes and
 // object URL until the editing session ends; only referenced files count or save.
 function activeUploads(){
@@ -25,13 +26,17 @@ function status(value,error=false){$("status").textContent=value;$("status").cla
 function imageStatus(value,error=false){const e=$("imageStatus");e.textContent=value;e.classList.toggle("error",error);e.hidden=false;status(value,error)}
 function setDirty(){dirty=!!state&&$("body").value!==state.markdown;controls()}
 function controls(){
- $("body").disabled=!state||busy||state.pending;
- $("save").disabled=!state||busy||state.pending||!dirty;
+ $("replaceCover").hidden=!state||state.target==="inbox";
+ $("replaceCover").disabled=!state||busy||state.pending||dirty||!!coverUpload;
+ $("saveCover").disabled=!coverUpload||busy||state?.pending||dirty;
+ $("cancelCover").disabled=busy||state?.pending;
+ $("body").disabled=!state||busy||state.pending||!!coverUpload;
+ $("save").disabled=!state||busy||state.pending||!dirty||!!coverUpload;
  $("reload").disabled=busy;
- $("restore").disabled=!state||busy||state.pending||(state&&JSON.stringify(imageLines(state.markdown))!==JSON.stringify(imageLines(state.original)));
+ $("restore").disabled=!state||busy||state.pending||!!coverUpload||(state&&JSON.stringify(imageLines(state.markdown))!==JSON.stringify(imageLines(state.original)));
  $("restore").title=$("restore").disabled&&state&&!busy&&!state.pending?"Первоначальный текст не содержит добавленных иллюстраций. Их нельзя удалить при восстановлении.":"";
  const count=activeUploads().length;
- $("addImage").disabled=!state||busy||state.pending||count>=8||imageLines(left.value).length>=24;
+ $("addImage").disabled=!state||busy||state.pending||!!coverUpload||count>=8||imageLines(left.value).length>=24;
  $("addImage").textContent="＋ Картинки"+(count?" ("+count+"/8)":"");
  for(const b of document.querySelectorAll("[data-wrap],#paragraph,#heading"))b.disabled=$("body").disabled;
  $("saveHint").textContent=state?.pending?"Правка в обработке. Старая статья пока сохранена.":dirty?"Есть несохранённые изменения":"";
@@ -209,7 +214,7 @@ $("addImage").addEventListener("click",()=>{
  if(imagePosition<0)imagePosition=t.value.length;
  $("imageFile").click();
 });
-async function prepareImage(file,alt,queued,story){
+async function prepareImage(file,alt,queued,story,asCover=false){
  let bitmap;
  try{
   if(!/\.(png|jpe?g|jfif|webp)$/i.test(file.name)||file.size>20000000)throw Error("Выбери PNG, JPEG, JFIF или WebP до 20 МБ.");
@@ -217,6 +222,7 @@ async function prepareImage(file,alt,queued,story){
   const input=/\.jfif$/i.test(file.name)?file.slice(0,file.size,"image/jpeg"):file;
   bitmap=await createImageBitmap(input);
   if(bitmap.width*bitmap.height>40000000||bitmap.width<100||bitmap.height<100)throw Error("Слишком маленькое или большое изображение.");
+  if(asCover&&(bitmap.width<640||bitmap.height<360||Math.abs(bitmap.width/bitmap.height-16/9)>.02))throw Error("Нужна обложка 16:9, минимум 640×360.");
   const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));
   const w=Math.max(700,Math.round(bitmap.width*scale));
   const h=Math.round(w*bitmap.height/bitmap.width);
@@ -231,6 +237,7 @@ async function prepareImage(file,alt,queued,story){
    if(blob.size<=450000){result=blob;break}
   }
   if(!result)throw Error("Не удалось сжать изображение до 450 КБ.");
+  if(asCover&&result.size<1024)throw Error("Некорректная обложка: файл слишком маленький.");
   if(queued&&result.size<5000)throw Error("Для очереди требуется изображение от 5 КБ. Выбери более подробную картинку.");
   const bytes=new Uint8Array(await result.arrayBuffer());let binary="";
   for(let n=0;n<bytes.length;n+=8192)binary+=String.fromCharCode(...bytes.subarray(n,n+8192));
@@ -239,6 +246,31 @@ async function prepareImage(file,alt,queued,story){
   return {name,base64:btoa(binary),url:URL.createObjectURL(result),line:"!["+alt+"](illustrations/"+story+"/"+name+")"};
  }finally{bitmap?.close()}
 }
+$("replaceCover").addEventListener("click",()=>$("coverFile").click());
+$("cancelCover").addEventListener("click",()=>{clearCover();controls();status("Замена обложки отменена.")});
+$("coverFile").addEventListener("change",async()=>{
+ const file=$("coverFile").files?.[0];$("coverFile").value="";
+ if(!file||!state||state.target==="inbox"||busy||state.pending||dirty)return;
+ busy=true;controls();const rev=version;
+ try{
+  const prepared=await prepareImage(file,"",false,state.id,true);
+  if(rev!==version||!state){URL.revokeObjectURL(prepared.url);return}
+  clearCover();coverUpload=prepared;$("newCover").src=prepared.url;
+  $("coverPreview").hidden=false;$("cancelCover").hidden=false;
+  status("Проверь новую обложку и нажми «Сохранить новую обложку».");
+ }catch(e){status(e.message,true)}finally{busy=false;controls()}
+});
+$("saveCover").addEventListener("click",async()=>{
+ if(!state||state.target==="inbox"||!coverUpload||busy||dirty||state.pending)return;
+ if(!confirm("Заменить обложку на сайте и в источнике для Дзена? Уже импортированная в Дзен статья не изменится автоматически."))return;
+ busy=true;controls();
+ try{
+  const {name,base64}=coverUpload;
+  const r=await window.HpiiAdminAuth.fetchApi("/api/article-edit",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({article_id:state.id,base_sha:state.base_sha,article_markdown:state.markdown,cover_replacement:{name,base64}})});
+  if(r.status!=="queued")throw Error("Заявка не подтверждена");
+  clearCover();state.pending=true;status("Замена принята. После обработки нажми «Проверить статус / обновить».");
+ }catch(e){status("Замена не подтверждена: "+e.message,true)}finally{busy=false;controls()}
+});
 $("imageFile").addEventListener("change",async()=>{
  const files=Array.from($("imageFile").files||[]);$("imageFile").value="";
  if(!files.length)return;
@@ -275,7 +307,7 @@ for(const b of document.querySelectorAll("[data-wrap]"))b.addEventListener("clic
 $("paragraph").addEventListener("click",()=>{const t=$("body");insert("\n\n",t.selectionStart,t.selectionStart)});
 $("heading").addEventListener("click",()=>{const t=$("body"),a=t.value.lastIndexOf("\n",Math.max(0,t.selectionStart-1))+1;insert("## ",a,a)});
 $("restore").addEventListener("click",()=>{if(state&&confirm("Вернуть первоначальный текст в редактор? Публичная статья изменится только после сохранения.")){clearUpload();$("body").value=state.original;setDirty();render()}});
-$("reload").addEventListener("click",()=>{if(!dirty||confirm("Отменить несохранённые изменения и прочитать текущую редакцию?"))void load()});
+$("reload").addEventListener("click",()=>{if((!dirty&&!coverUpload)||confirm("Отменить несохранённые изменения и прочитать текущую редакцию?"))void load()});
 $("search").addEventListener("input",findRows);
 $("save").addEventListener("click",async()=>{
  if(!state||busy||state.pending||!dirty)return;
@@ -290,7 +322,7 @@ $("save").addEventListener("click",async()=>{
  }catch(e){status("Сохранение не подтверждено: "+e.message+". Текст и выбранная картинка остались в редакторе. При конфликте попробуй сохранить ещё раз; перед обновлением вкладки сохрани картинку из предпросмотра.",true)}
  finally{busy=false;controls()}
 });
-window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+window.addEventListener("beforeunload",e=>{if(dirty||coverUpload){e.preventDefault();e.returnValue=""}});
 window.addEventListener("hpii-admin-authorized",load);
 window.addEventListener("hpii-admin-signout",()=>{version++;clearUpload();state=null;dirty=false;$("body").value="";$("editor").hidden=true;$("picker").hidden=true;controls()});
 if(document.documentElement.classList.contains("hpii-authorized"))void load();

@@ -812,7 +812,8 @@ async function dossierAction(env,body,headers){
 const ARTICLE_EDIT_DIR="/contents/data/article_edits/";
 function validArticleEdit(body){
   const keys=body&&Object.keys(body).filter(k=>k!=="target").sort().join(",");
-  return body&&(!("target" in body)||body.target==="inbox")&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration","article_id,article_markdown,base_sha,illustrations"].includes(keys)&&
+  return body&&(!("target" in body)||body.target==="inbox")&&["article_id,article_markdown,base_sha","article_id,article_markdown,base_sha,illustration","article_id,article_markdown,base_sha,illustrations","article_id,article_markdown,base_sha,cover_replacement"].includes(keys)&&
+    (!("cover_replacement" in body)||(!("target" in body)&&validArticleIllustration(body.cover_replacement)))&&
     (!("illustration" in body)||validArticleIllustration(body.illustration))&&
     (!("illustrations" in body)||(Array.isArray(body.illustrations)&&body.illustrations.length>=1&&body.illustrations.length<=8&&body.illustrations.every(validArticleIllustration)&&new Set(body.illustrations.map(x=>x.name)).size===body.illustrations.length))&&
     validDossierId(body.article_id)&&typeof body.base_sha==="string"&&SHA40.test(body.base_sha)&&
@@ -897,7 +898,9 @@ async function articleEditAction(env,body,headers){
       if(source.status!==200||source.data.sha!==body.base_sha||decodeGitHubContent(source.data).article_markdown!==state.markdown)
         return fail(409,"article_changed_reload",headers);
     }else if(state.base_sha!==body.base_sha)return fail(409,"article_changed_reload",headers);
-    const files=body.illustrations??(body.illustration?[body.illustration]:[]);
+    const replacement=body.cover_replacement;
+    if(replacement&&(target==="inbox"||state.target==="inbox"||state.markdown!==body.article_markdown.trim()))return fail(400,"cover_only_published_article",headers);
+    const files=replacement?[replacement]:(body.illustrations??(body.illustration?[body.illustration]:[]));
     if(!files.length&&state.markdown===body.article_markdown.trim())return send({ok:true,status:"unchanged"},200,headers);
     const request_id=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
     const payload={schema_version:1,article_id:body.article_id,request_id,base_sha:body.base_sha,article_markdown:body.article_markdown.trim(),...(target==="inbox"?{target:"inbox"}:{})};
@@ -908,11 +911,11 @@ async function articleEditAction(env,body,headers){
       if(parent.status!==200||!SHA40.test(parent.data?.tree?.sha))return fail(502,"article_edit_tree_unavailable",headers);
       for(const file of files){
         const name=file.name,raw=Uint8Array.from(atob(file.base64),c=>c.charCodeAt(0));
-        try{inlineIllustrationDimensions(raw,target)}catch{return fail(400,"invalid_article_illustration",headers)}
+        try{if(replacement)webpDimensions(raw);else inlineIllustrationDimensions(raw,target)}catch{return fail(400,replacement?"invalid_article_cover":"invalid_article_illustration",headers)}
         const source="illustrations/"+body.article_id+"/"+name;
-        if(payload.article_markdown.split("]("+source+")").length!==2)return fail(400,"illustration_not_in_text",headers);
+        if(!replacement&&payload.article_markdown.split("]("+source+")").length!==2)return fail(400,"illustration_not_in_text",headers);
         const imagePath="data/article_edits/uploads/"+body.article_id+"/"+name;
-        const publishedPath="assets/editorial/inline/"+body.article_id+"/"+name;
+        const publishedPath=replacement?"assets/editorial/"+body.article_id+"-"+name:"assets/editorial/inline/"+body.article_id+"/"+name;
         for(const p of [imagePath,publishedPath]){
           const found=await githubJson("/contents/"+p+"?ref="+state.head_sha,env);
           if(found.status!==404)return fail(found.status===200?409:502,"illustration_path_unavailable",headers);
@@ -926,7 +929,8 @@ async function articleEditAction(env,body,headers){
         metadata.push({name:file.name,sha:hash});
         entries.push({path:imagePath,mode:"100644",type:"blob",sha:hash});
       }
-      if(body.illustration)payload.illustration=metadata[0];
+      if(replacement)payload.cover_replacement=metadata[0];
+      else if(body.illustration)payload.illustration=metadata[0];
       else payload.illustrations=metadata;
       entries.push({path:"data/article_edits/requests/"+body.article_id+".json",mode:"100644",type:"blob",content:JSON.stringify(payload,null,2)+"\n"});
       const tree=await post("/git/trees",{base_tree:parent.data.tree.sha,tree:entries});
@@ -1268,7 +1272,7 @@ export default {
     if (url.pathname==="/auth/start" && request.method==="GET") return login(oauthEnv);
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,oauthEnv);
     if (url.pathname==="/health" && request.method==="GET") return send({
-      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
+      ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,published_cover_replacement:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });

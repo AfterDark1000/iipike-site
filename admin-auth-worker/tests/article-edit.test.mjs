@@ -56,6 +56,10 @@ test("article illustration payload accepts only the bounded owner WebP shape",()
  const body={article_id:"one",base_sha:sha,article_markdown:"Текст"};
  const image={name:"owner-"+"a".repeat(32)+".webp",base64:"AAAA"};
  assert.ok(__test.validArticleEdit({...body,illustration:image}));
+ assert.ok(__test.validArticleEdit({...body,cover_replacement:image}));
+ assert.ok(!__test.validArticleEdit({...body,target:"inbox",cover_replacement:image}));
+ assert.ok(!__test.validArticleEdit({...body,cover_replacement:image,illustration:image}));
+ assert.ok(!__test.validArticleEdit({...body,cover_replacement:{...image,name:"../cover.webp"}}));
  const second={...image,name:"owner-"+"b".repeat(32)+".webp"};
  assert.ok(__test.validArticleEdit({...body,illustrations:[image,second]}));
  for(const bad of [[],[image,image],Array.from({length:9},(_,i)=>({...image,name:"owner-"+String(i).repeat(32)+".webp"}))])assert.ok(!__test.validArticleEdit({...body,illustrations:bad}));
