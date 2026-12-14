@@ -298,7 +298,8 @@ def render_bundle(root, records, *, staged=None, settings=None):
         categories = ""
         if draft:
             # Derivatives are staged together with the feed and article.
-            relative = "assets/dzen/" + sid + "/cover.jpg"
+            suffix = re.search(r"-(owner-[a-f0-9]{32})\.webp$", row["cover"])
+            relative = "assets/dzen/" + sid + "/cover" + ("-" + suffix.group(1) if suffix else "") + ".jpg"
             try:
                 target, contents = jpeg_copy(root, cover_path, relative)
                 item_images = {target: contents}
