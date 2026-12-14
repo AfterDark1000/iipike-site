@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-14",
-  "source": "data/editorial_triage/requests/20261214-approved-verification-21.json",
+  "source": "data/editorial_triage/requests/20261214-approved-artex-group.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -7598,10 +7598,12 @@
       "decision": "short"
     },
     {
-      "pool_id": "n-f6fe67bf7397c91d",
       "sequence": 1314,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-f6fe67bf7397c91d",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_artex_investigations_20261214",
+      "group_primary": 1314
     },
     {
       "sequence": 1315,
@@ -7696,10 +7698,12 @@
       "decision": "reject_after_verification"
     },
     {
-      "pool_id": "n-b2b515ad297e5ac3",
       "sequence": 1329,
-      "decision": "defer",
-      "lane": "hold"
+      "pool_id": "n-b2b515ad297e5ac3",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_artex_investigations_20261214",
+      "group_primary": 1314
     },
     {
       "pool_id": "n-d5827ccf0e7b05c3",
