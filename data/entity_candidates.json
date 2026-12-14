@@ -844,6 +844,19 @@
           "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
         }
       ]
+    },
+    {
+      "key": "brain-perception-decoder",
+      "name": "Brain Perception Decoder",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-14",
+      "evidence": [
+        {
+          "article_id": "meta-brain-perception-decoder-20261210",
+          "source_url": "https://github.com/facebookresearch/brain-perception-decoder"
+        }
+      ]
     }
   ]
 }
