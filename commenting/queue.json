@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T18:23:43.029519Z",
+  "updated_at": "2026-12-14T05:01:07.359314Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
-      "fresh_matches": 13
+      "fresh_matches": 11
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-13T18:23:43.029519Z",
-      "last_success_at": "2026-12-13T18:23:43.029519Z",
+      "checked_at": "2026-12-14T05:01:07.359314Z",
+      "last_success_at": "2026-12-14T05:01:07.359314Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -76,11 +76,87 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-13",
-    "attempted": 12
+    "date": "2026-12-14",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "74fbf8dd1a497a0ac504d82d",
+      "title": "Зеленского заподозрили в использовании искусственного интеллекта для интервью",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/politics/2026/12/14/zelenskogo-zapodozrili-v-ispolzovanii-iskusstvennogo-intellekta-dlya-intervyu.html",
+      "published_at": "2026-12-14T04:04:18Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-14T05:01:07.359314Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Журналист никогда не слышал, что люди на родном языке говорят увереннее, чем на иностранном? Сразу приплетать нейросети звучит как паранойя.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T05:01:07.359314Z",
+      "reason": "Комментарий к новости о подозрениях в использовании ИИ для интервью.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-14T05:01:07.359314Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "f020eef3ba4d70937a22ae8d",
+      "title": "Российские студенты победили на первой Международной студенческой олимпиаде по искусственному интеллекту (ICAIC) в Сингапуре",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/13/rossiiskie-studenty-pobedili-na-pervoi-mezdunarodnoi-studenceskoi-olimpiade-po-iskusstvennomu-intellektu-icaic-v-singapure.html",
+      "published_at": "2026-12-13T19:43:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-14T05:01:07.359314Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Приятно видеть, что первокурсники обыграли Оксфорд и MIT. Два месяца подготовки и гранмастера Kaggle в тренерах дают отличный результат.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-14T05:01:07.359314Z",
+      "reason": "Комментарий о победе российских студентов на олимпиаде по ИИ.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-14T05:01:07.359314Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "6770a0e0d67cf09fddae73e7",
+      "title": "Калифорния готовит механизм экстренного отключения опасных ИИ-систем",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/13/kaliforniia-gotovit-mexanizm-ekstrennogo-otkliuceniia-opasnyx-ii-sistem.html",
+      "published_at": "2026-12-13T19:13:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-14T05:01:07.359314Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "fe12cafa2e1d99161966dbc9",
+      "title": "Великобритания предлагает международные стандарты контроля сильнейших ИИ",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/13/velikobritaniia-predlagaet-mezdunarodnye-standarty-kontrolia-silneisix-ii.html",
+      "published_at": "2026-12-13T19:03:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-14T05:01:07.359314Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "c61fa39c27bca7d4fc57df64",
       "title": "Математики запустили реестр обвинений OpenAI и Anthropic в присвоении научных результатов",
@@ -461,12 +537,14 @@
       "first_seen_at": "2026-12-13T03:16:14.153085Z",
       "views": null,
       "comments": null,
-      "status": "read_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Интересно, как они измеряют этот рост влияния. Опять звучит как дежурная страшилка про нейросети, хотя мошенники годами пользуются обычными скриптами и обманом.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-13T13:19:02.954642Z",
-      "reason": "Не удалось прочитать статью целиком (TimeoutError)"
+      "last_attempt_at": "2026-12-14T05:01:07.359314Z",
+      "reason": "Комментарий к статье про использование ИИ мошенниками.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-14T05:01:07.359314Z"
     },
     {
       "id": "21af489bc078265e51a7c595",
@@ -2477,27 +2555,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "22e134af45a14063d2d1e0a6",
-      "title": "Google, OpenAI, Anthropic приостановили часть исследований по просьбе АНБ",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/science/2026/12/07/google-openai-anthropic-priostanovili-chast-issledovaniy-po-prosbe-anb.html",
-      "published_at": "2026-12-07T00:05:19Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-07T01:28:59.918831Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "В Anthropic работы заморожены аж с октября. Интересно, как они будут проверять остальных, если код открытый и крутится где угодно?",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-07T01:28:59.918831Z",
-      "reason": "Зацепился за конкретные сроки заморозки исследований и сомнительность контроля за остальными игроками.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-07T01:28:59.918831Z",
       "link_status": "dzen_link_missing"
     }
   ]
