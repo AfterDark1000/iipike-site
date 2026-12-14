@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request": "20261214-verifier4-claim-02.json",
+  "request_sha256": "d36711b6002e0a3a818663d2667c2e6503066d06c8f1fec5629719e58fc11508",
+  "status": "applied",
+  "applied": [
+    1292,
+    1287,
+    1275,
+    1274,
+    1271,
+    1267,
+    1264,
+    1262,
+    1261,
+    1245
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "items": [
+    {
+      "pool_id": "n-46bdec8276a7df42",
+      "sequence": 1292,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальное заявление инженера Google об увольнении, дату, стаж и мотивы.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-5e36b597f9ce1500",
+      "sequence": 1287,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальный отчет VK AI Red Team, методику и подтверждение экономического эффекта.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-a283a3ed1ddbddd2",
+      "sequence": 1275,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "По отчету Dragos установить факты атаки и основания предположения об ИИ при разработке TURNTAG.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-640fe98617a34573",
+      "sequence": 1274,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить дату регистрации сервера, подтвержденные характеристики и происхождение компонентов; не домысливать сравнение с B200.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-31a055de7772237c",
+      "sequence": 1271,
+      "sent_at": "2026-12-12T20:14:33+00:00",
+      "enrolled_at": "2026-12-12T20:14:33+00:00",
+      "reason": "Главред утвердил сортировку 13.12; ключевой факт требует проверки.",
+      "task": "Найти оригинальный код и конфигурацию смартфона, проверить воспроизводимость 20 токенов/с и размер модели.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-44179336b10cdc40",
+      "sequence": 1267,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Подтвердить тест исходящих звонков Dots, доступность и дату по официальному источнику.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-1e9974681ebb3038",
+      "sequence": 1264,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить роль ИИ в инциденте по официальным сообщениям, масштабы и даты атак.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-c55b4fe2aa5402f7",
+      "sequence": 1262,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Найти оригинальную научную работу ЮФУ, дату, параметры фоточувствительного мемристора и дельту новизны.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-efc4734a28431e2e",
+      "sequence": 1261,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Установить дату происшествия, проверить свидетельства BBC и границы роли ChatGPT в выявлении признаков инсульта.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    },
+    {
+      "pool_id": "n-898d5e3c36bc08df",
+      "sequence": 1245,
+      "sent_at": "2026-12-11T08:52:15+00:00",
+      "enrolled_at": "2026-12-11T08:52:15+00:00",
+      "reason": "Утверждено главредом 11.12.2026: ключевой факт или дата требуют проверки.",
+      "task": "Найти оригинальную научную работу МФТИ, дату и характеристики искусственного нейрона.",
+      "revision": 2,
+      "reservation": {
+        "claim": "data/editorial_triage/requests/20261214-verifier4-claim-02.json",
+        "claimed_at": "2026-12-14T05:51:18+00:00"
+      },
+      "history": [],
+      "resolutions": []
+    }
+  ]
+}
