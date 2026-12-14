@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261214-editor70-checkpoint1299.json",
+  "request_sha256": "55c99dcdbc4afeb394388bf89b2ca3eca7ff1ff15c3ca5ec16b8717a37168ebe",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-c929a7cce0c9ad7b",
+  "pool_sequence": 1299,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-14T17:00:19.163730+00:00",
+  "note": "IBM Research 10.12.2026 https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior подтверждает: сеть 12 агентов, 80 раундов игры, целевая Llama 3.3 70B, три системные установки. При максимальной плотности доброжелательных соседей mild достиг 100%, committed в среднем 91% к концу воздействия, ideological без изменений. После удаления истории mild сохранил сотрудничество, committed утратил улучшение игровой стратегии. Игровая симуляция, не доказательство безопасности реальных систем. Работа принята на AAAI-27. Перелинковка: 6ae41cddde14fa0c62a7a4cb (контроль ИИ-агентов OpenAI). Позитивный заголовок, ожидает решения главреда."
+}
