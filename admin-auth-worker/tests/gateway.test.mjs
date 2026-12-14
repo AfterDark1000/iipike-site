@@ -562,3 +562,52 @@ test("editorial record fallback is path-limited, owner-only and distinguishes mi
   assert.equal((await request("/api/editorial-record?path="+encodeURIComponent(path))).status,502);
   assert.equal(github.mock.callCount(),3);
 });
+
+test("explicit custom domain preserves legacy OAuth, rejects other hosts and binds callback to initiating origin",async t=>{
+ const dual={...env,SECONDARY_BACKEND_ORIGIN:"https://auth.iipike.ru"};
+ const both=[dual.BACKEND_ORIGIN,dual.SECONDARY_BACKEND_ORIGIN];
+ const at=(host,path,opts={})=>gateway.fetch(new Request(host+path,opts),dual);
+ let expected,exchanges=0;
+ t.mock.method(globalThis,"fetch",async(url,opts)=>{
+   if(String(url)==="https://github.com/login/oauth/access_token"){
+     const body=JSON.parse(opts.body);
+     assert.equal(body.redirect_uri,expected+"/auth/callback");
+     assert.ok(body.code_verifier);exchanges++;
+     return Response.json({access_token:"mock-user-token"});
+   }
+   assert.equal(String(url),"https://api.github.com/user");
+   return Response.json({login:"AfterDark1000",id:284211090});
+ });
+ assert.equal((await at("https://evil.example","/health")).status,403);
+ assert.equal((await gateway.fetch(new Request(both[1]+"/health"),env)).status,403);
+ assert.equal((await gateway.fetch(new Request(both[0]+"/health"),{...dual,SECONDARY_BACKEND_ORIGIN:"https://evil.example"})).status,503);
+ for(const host of both){
+   expected=host;
+   assert.equal((await at(host,"/health")).status,200);
+   assert.equal((await at(host,"/api/session",{headers:{Origin:dual.ADMIN_ORIGIN}})).status,401);
+   assert.equal((await at(host,"/api/session",{headers:{Origin:"https://evil.example"}})).status,403);
+   const start=await at(host,"/auth/start");
+   assert.equal(start.status,302);
+   const redirect=new URL(start.headers.get("location"));
+   assert.equal(redirect.searchParams.get("redirect_uri"),host+"/auth/callback");
+   const cookie=start.headers.get("set-cookie");
+   assert.match(cookie,/__Host-hpii_oauth=/);
+   assert.match(cookie,/Secure; HttpOnly; SameSite=Lax/);
+   assert.doesNotMatch(cookie,/Domain=/i);
+   const path="/auth/callback?code=mock&state="+encodeURIComponent(redirect.searchParams.get("state"));
+   const opts={headers:{Cookie:cookie.split(";")[0]}};
+   const wrong=await at(both.find(x=>x!==host),path,opts);
+   assert.equal(wrong.status,401);
+   const cb=await at(host,path,opts);
+   assert.equal(cb.status,200);
+   const html=await cb.text();
+   assert.ok(html.includes('"backend":"'+host+'"'));
+   const token=html.match(/"token":"([^"]+)"/)[1];
+   for(const backend of both){
+     const session=await at(backend,"/api/session",{headers:{Origin:dual.ADMIN_ORIGIN,Authorization:"Bearer "+token}});
+     assert.equal(session.status,200);
+     assert.equal(session.headers.get("access-control-allow-origin"),dual.ADMIN_ORIGIN);
+   }
+ }
+ assert.equal(exchanges,2);
+});
