@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-14",
-  "source": "data/editorial_triage/requests/20261214-approved-astra-games-group.json",
+  "approved_date": "2026-12-15",
+  "source": "data/editorial_triage/requests/20261215-approved-morning-triage-1355-1397.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -7476,8 +7476,10 @@
     {
       "sequence": 1296,
       "pool_id": "n-38933a5d29294780",
+      "decision": "linked_primary",
       "lane": "long",
-      "decision": "hot"
+      "group": "cryptography_open_letter_20261214",
+      "group_primary": 1296
     },
     {
       "sequence": 1297,
@@ -7877,6 +7879,292 @@
       "pool_id": "n-5ad6ec2f485a3031",
       "sequence": 1354,
       "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1355,
+      "pool_id": "n-50ca93128fe3ee03",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "south_korea_ai_for_all_20261214",
+      "group_primary": 1365
+    },
+    {
+      "sequence": 1356,
+      "pool_id": "n-936a63113e4bb0ba",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1357,
+      "pool_id": "n-e2e16a55a8a57fe0",
+      "decision": "reject_after_verification",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1358,
+      "pool_id": "n-90e3ce864188d666",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1359,
+      "pool_id": "n-3f81f896820fabc3",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1360,
+      "pool_id": "n-fe7ed7eec89cb757",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1361,
+      "pool_id": "n-df0c5255a4413944",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1362,
+      "pool_id": "n-3ad3d30a9efd6c3b",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1363,
+      "pool_id": "n-675a3ea0f1e06969",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1364,
+      "pool_id": "n-1b04b086a90b8732",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1365,
+      "pool_id": "n-4851d643be94f179",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "south_korea_ai_for_all_20261214",
+      "group_primary": 1365
+    },
+    {
+      "sequence": 1366,
+      "pool_id": "n-7b042c80a4b8c1f1",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1367,
+      "pool_id": "n-990f80c4197f703c",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1368,
+      "pool_id": "n-018ed1b6ea54daa7",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1369,
+      "pool_id": "n-dc3d34a17c0b6ac0",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "ai_research_human_control_20261214",
+      "group_primary": 1386
+    },
+    {
+      "sequence": 1370,
+      "pool_id": "n-3e8316e1b0ec6237",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "cryptography_open_letter_20261214",
+      "group_primary": 1296
+    },
+    {
+      "sequence": 1371,
+      "pool_id": "n-4c7b61f39c17cd5c",
+      "decision": "reject_after_verification",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1373,
+      "pool_id": "n-c9fc1593810f38c3",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1374,
+      "pool_id": "n-db0dc8bb8f489155",
+      "lane": "hold",
+      "decision": "defer",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1375,
+      "pool_id": "n-016b890a6914cff8",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1376,
+      "pool_id": "n-f6243db8f5221e9f",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1377,
+      "pool_id": "n-9705a3d9df85fc57",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1378,
+      "pool_id": "n-0a342d609a9e0f1e",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1379,
+      "pool_id": "n-19553f10d2c5555b",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1380,
+      "pool_id": "n-d6208c5a69cfef1f",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1381,
+      "pool_id": "n-02f5b25d105574f2",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1382,
+      "pool_id": "n-76f64132a81d68b5",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1383,
+      "pool_id": "n-cb1661e09dd7ecb6",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1384,
+      "pool_id": "n-2901b4b219835810",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261214",
+      "group_primary": 1374
+    },
+    {
+      "sequence": 1385,
+      "pool_id": "n-c9a6d2ed2a6eb64e",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1386,
+      "pool_id": "n-062ab09e0119b326",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "ai_research_human_control_20261214",
+      "group_primary": 1386
+    },
+    {
+      "sequence": 1387,
+      "pool_id": "n-fa0d3ef09ce9df11",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1388,
+      "pool_id": "n-ecf974ce2821765b",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1389,
+      "pool_id": "n-07658956d3a44794",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1390,
+      "pool_id": "n-ecbf16dcb0363c29",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1391,
+      "pool_id": "n-b1b240a403b09436",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_everyday_assistants_20261210",
+      "group_primary": 1184
+    },
+    {
+      "sequence": 1392,
+      "pool_id": "n-c3b2406112b651a9",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1393,
+      "pool_id": "n-7f75cb0400bd1b0c",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1394,
+      "pool_id": "n-872431f849f63fc2",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1395,
+      "pool_id": "n-fdc46657c8273a1b",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1396,
+      "pool_id": "n-a173295988763233",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1397,
+      "pool_id": "n-1dd66371f07e1424",
+      "decision": "manual",
       "lane": "hold"
     }
   ]
