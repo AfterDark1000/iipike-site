@@ -1,137 +1,199 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-14T18:00:27Z",
-  "status": "partial",
+  "generated_at_utc": "2026-12-15T22:11:11Z",
+  "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "VOq0ZwKgNrg",
-      "url": "https://www.youtube.com/shorts/VOq0ZwKgNrg",
-      "title": "Crazy Fire Experiment With Colgate – Real or Fake? 🔥😱 #shorts #experiment #science #viral",
-      "channel": "Shivalex Lab Experiment ",
-      "published_at": "2026-12-11T01:30:22Z",
-      "duration_seconds": 43,
-      "views": 679629,
-      "likes": 3314,
-      "subscribers": 58400,
+      "id": "PLY3U3qfwC4",
+      "url": "https://www.youtube.com/shorts/PLY3U3qfwC4",
+      "title": "Ai Vs Humans #funny #comedy",
+      "channel": "Mark Angel Comedian",
+      "published_at": "2026-12-10T15:00:05Z",
+      "duration_seconds": 112,
+      "views": 96010,
+      "likes": 2817,
+      "subscribers": 9330,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-14T18:00:27Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 455.5,
-      "rank_score": 14.65,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Man in green sweater demonstrating a chemical/burning trick in a metal glass using water, toothpaste, shampoo, lemon, and a match; in the bottom right corner, a reaction inset of another person holding a phone is visible.",
-        "observed_audio": "Upbeat background music with sound effects for pouring, squeezing, mixing, and striking a match, culminating in a burning effect.",
-        "hook_0_3s": "Fast-paced assembly sequence showing various ingredients being added to a glass filled with liquid and then ignited.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:05",
-            "visible_action": "Rapid montage of adding ingredients into a metal glass and setting it on fire, accompanied by an inset of a reacting observer.",
-            "editing": "Fast cuts, jump cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:06 - 00:15",
-            "visible_action": "A man in a green sweater pours water from a bottle into a small metal glass on a wooden table.",
-            "editing": "Direct shot with rhythmic cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:15 - 00:33",
-            "visible_action": "The man adds red toothpaste, green shampoo/liquid, and squeezes a lemon into the glass.",
-            "editing": "Sequential jump cuts per ingredient",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:34 - 00:42",
-            "visible_action": "He stirs the mixture with a spoon and ignites it with a match, showing a flame at the end.",
-            "editing": "Match cut to the final burning result with a checkmark overlay",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "DIY recipe compilation building up to a dramatic visual payoff (ignition) with parallel reaction inserts to maintain engagement.",
-        "transfer_to_hpii": "Demonstrating an AI workflow or multi-tool integration step-by-step (e.g., combining text prompt, image generation, and audio synthesis) before hitting 'generate' for a dramatic final result.",
-        "what_not_to_copy": "Do not copy dangerous chemical or fire-based life-hacks or low-quality visual clickbait.",
-        "limitations": "The exact components inside the chemical mixture and their proportions are not scientifically detailed.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-14T18:00:34Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "0KCsGRcC3LE",
-      "url": "https://www.youtube.com/shorts/0KCsGRcC3LE",
-      "title": "Neighbor’s High-Tech Cameras Backfire Hilariously ​😆#shorts #jokes #funny #comedy #fyp  #relatable",
-      "channel": "Iron Chuckle\n\n",
-      "published_at": "2026-12-13T01:40:55Z",
-      "duration_seconds": 14,
-      "views": 8179,
-      "likes": 45,
-      "subscribers": 2650,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-14T18:00:27Z",
+      "statistics_checked_at": "2026-12-15T22:11:11Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 122.3,
-      "rank_score": 9.33,
-      "viral_status": "unconfirmed",
+      "growth_views_per_hour": 367.8,
+      "rank_score": 12.11,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "На фоне статичного видео с людьми на улице наложен большой блок текста желтого цвета во весь экран, содержащий историю о соседе.",
-        "observed_audio": "Звучит фоновая инструментальная музыка.",
-        "hook_0_3s": "Крупный текстовый блок перекрывает экран с первых секунд, заставляя зрителя читать историю.",
+        "observed_visuals": "Двое мужчин стоят у белой стены, один держит тетрадь и ручку, рядом появляется надпись 'Ai'. Затем мужчина в серой футболке подходит к девочке в комнате, передает ей тетрадь. Сцены сменяются, показывая взаимодействие персонажей с тетрадью и иронию вокруг использования ИИ школьницей.",
+        "observed_audio": "Диалоги на английском языке с обсуждением помощи от ИИ, щелкающие звуки, комичные звуковые эффекты ошибки или загрузки ближе к концу.",
+        "hook_0_3s": "Мужчина передает тетрадь другому мужчине, на экране появляется крупная плашка 'Ai', привлекающая внимание к теме искусственного интеллекта.",
         "timeline": [
           {
-            "time": "00:00 - 00:13",
-            "visible_action": "Статичный видеоряд с идущими людьми на улице, поверх которого наложен длинный текст истории.",
-            "editing": "Монтаж отсутствует, статичный кадр с наложением текста.",
+            "time": "00:00",
+            "visible_action": "Двое мужчин у стены, один дает тетрадь другому",
+            "editing": "Прямая склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03",
+            "visible_action": "Мужчина в черном берет ручку и пишет в тетради",
+            "editing": "Монтажная склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:10",
+            "visible_action": "Мужчина в серой футболке подходит к девочке дома",
+            "editing": "Смена локации",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:33",
+            "visible_action": "Возврат к сцене с мужчиной и 'ИИ'",
+            "editing": "Смена локации",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:37",
+            "visible_action": "Появление иконки загрузки над персонажами и комичный звук",
+            "editing": "Наложение графики",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Формат истории с текстом поверх фонового видео для удержания внимания за счет чтения.",
-        "transfer_to_hpii": "Использовать механику непрерывного чтения текста на фоне новостного видео об ИИ для подачи курьезного кейса о ложном срабатывании нейросетей.",
-        "what_not_to_copy": "Не стоит копировать сам текст истории про соседа и статичный фон без смены кадров.",
-        "limitations": "Видео состоит из одного статичного плана с текстом, смена кадров или динамика отсутствуют.",
+        "format_mechanic": "Скетч с повторяющейся структурой недоверия и проверки, где персонаж пытается выдать чужую или сгенерированную работу за свою.",
+        "transfer_to_hpii": "Использовать механику скетча с проверкой подлинности домашних или рабочих задач для демонстрации новости о том, как работодатели или преподаватели учатся распознавать тексты и код, написанные нейросетями.",
+        "what_not_to_copy": "Не повторять сюжет с домашним заданием ребенка и конкретные реплики про дядю-ИИ.",
+        "limitations": "Скетч юмористический, поэтому для серьезных новостей об ИИ потребуется адаптация тональности.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-14T18:00:40Z",
+      "analyzed_at_utc": "2026-12-15T22:11:19Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "Um5JxMrSxwE",
-      "url": "https://www.youtube.com/shorts/Um5JxMrSxwE",
-      "title": "What Happens When a Honeybee Stings You? 😱🐝 | Shocking Science Facts #Shorts",
-      "channel": "WIX FACT ZONE",
-      "published_at": "2026-12-13T10:57:54Z",
-      "duration_seconds": 21,
-      "views": 1639,
-      "likes": null,
-      "subscribers": 104,
+      "id": "80Tkh7GKi3g",
+      "url": "https://www.youtube.com/shorts/80Tkh7GKi3g",
+      "title": "Can Quicksand Really Swallow You Whole? 😱 | Science Explained #animation #science #ai #3danimation",
+      "channel": "Explained in 3D | Science ",
+      "published_at": "2026-12-13T12:00:08Z",
+      "duration_seconds": 40,
+      "views": 21395,
+      "likes": 208,
+      "subscribers": 82,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-14T18:00:27Z",
+      "statistics_checked_at": "2026-12-15T22:11:11Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 55.9,
-      "rank_score": 7.19,
+      "growth_views_per_hour": 25.1,
+      "rank_score": 10.35,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "3D animated video demonstrating human physics and mechanics in quicksand, featuring a digital human character sinking, microscopic sphere simulations representing sand particles and water, graphic overlays with arrows and a red car illustration, and a final scene showing incoming tide water.",
+        "observed_audio": "Voiceover narrator explaining physics principles of quicksand, accompanied by subtle ambient and dynamic sound effects matching on-screen actions.",
+        "hook_0_3s": "A 3D character standing in quicksand with dynamic text captions appearing instantly to challenge movie myths.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:03",
+            "visible_action": "3D human figure standing in a patch of quicksand with sinking motion.",
+            "editing": "Direct camera angle with dynamic text pop-ups.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:12",
+            "visible_action": "Close-up on brown surface textures and transition to a cross-section of liquid and spherical particles.",
+            "editing": "Fast visual transition and cut.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:12 - 00:25",
+            "visible_action": "Cross-section animation showing legs trapped, sand grains packing tight, and red arrow indicators.",
+            "editing": "Animated infographics and text overlays.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:25 - 00:39",
+            "visible_action": "Red car graphic floating/lifting representation, character wiggling legs, leaning back, and water tide flooding the area.",
+            "editing": "Rapid cut-scenes and final fade to dark.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Visual breakdown of counter-intuitive physical phenomena through 3D particle simulation and infographics, paired with rapid narrative pacing and synchronized bold text.",
+        "transfer_to_hpii": "Explain an abstract or counter-intuitive AI breakthrough (e.g., why scaling parameters does not always increase reasoning capability) using microscopic-style particle or node simulations to visualize internal network collapse.",
+        "what_not_to_copy": "Literal quicksand themes, specific dialogue lines, and amateur 3D cartoon models.",
+        "limitations": "Video relies heavily on simplified 3D graphics that might oversimplify complex real-world physics.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-15T22:11:27Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "gtkkhpi33CE",
+      "url": "https://www.youtube.com/shorts/gtkkhpi33CE",
+      "title": "Scientists Made Cats Think Their Owner Could Teleport. Their Reaction Says a Lot.",
+      "channel": "CurioSnag",
+      "published_at": "2026-12-14T16:58:31Z",
+      "duration_seconds": 26,
+      "views": 5624,
+      "likes": 86,
+      "subscribers": 227,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-15T22:11:11Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 191.0,
+      "rank_score": 9.93,
       "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
+      "analysis": {
+        "observed_visuals": "Animated graphics featuring a cat sitting in a room, a woman near a doorway, portals, a stopwatch timer, split screens comparing owner vs stranger reactions, and a mental map schema with speech bubbles.",
+        "observed_audio": "Voiceover narration explaining an experiment about cats tracking their owners' voices, accompanied by background music and sound effects.",
+        "hook_0_3s": "A cat sits in a room with animated portals appearing on either side while text reads 'MADE' and 'THINK'.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "A cat sits on a rug in a room while a woman waves from a doorway.",
+            "editing": "Direct cut with animated text overlay.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:02",
+            "visible_action": "Portals appear beside the cat, showing the woman inside them.",
+            "editing": "Fast transition with text elements.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09",
+            "visible_action": "A stopwatch graphic counts down seconds next to speaker icons.",
+            "editing": "Animated vector graphics sequence.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:15",
+            "visible_action": "Cat face animation changes expression from calm to surprised with question marks.",
+            "editing": "Color background transition with zoom effect.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:20",
+            "visible_action": "An overhead floor plan bubble appears above the cat's head illustrating a mental map.",
+            "editing": "Graphic overlay zoom-in.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Explanatory animation with rapid cuts, visual comparisons, and step-by-step experiment breakdown to maintain high viewer retention.",
+        "transfer_to_hpii": "Use the split-screen comparison and mental map graphic style to explain how AI models build contextual awareness or track data sources across different environments.",
+        "what_not_to_copy": "Do not replicate the exact cat cartoon animation or the specific audio testing setup about feline behavior.",
+        "limitations": "Some fast-paced text transitions might be slightly generalized due to rapid visual switching.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-15T22:11:35Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
     }
   ],
-  "errors": [
-    {
-      "video_id": "Um5JxMrSxwE",
-      "code": "analysis_failed"
-    }
-  ]
+  "errors": []
 }
