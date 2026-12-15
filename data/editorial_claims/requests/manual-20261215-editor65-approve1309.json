@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261215-editor65-next01.json",
+  "pool_id": "n-2897b37b16cddc49",
+  "pool_sequence": 1309,
+  "claimed_at": "2026-12-15T04:48:05.311665+00:00",
+  "expected_note": "",
+  "note": "Утверждено главредом 15.12.2026. Объединены №1309 и №1344; статья, перелинковка, отдельный dzen_cta и соцпосты сохранены.",
+  "human_authorized": true,
+  "article_id": "gpt-63-astra-autonomous-films-20261212",
+  "story_sha": "698059c5bde06d78a012fa695a1dd52a4b906b5c",
+  "included_pool_ids": [
+    "n-350abbddcde8a785"
+  ]
+}
