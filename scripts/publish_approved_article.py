@@ -476,7 +476,7 @@ def render_sitemap(records, *, root=ROOT):
     from xml.sax.saxutils import escape as xml_escape
     urls = ([BASE + "/", BASE + "/articles/"] + ([BASE + "/dossier/"] if (root / "dossier/index.html").is_file() else [])
             + ([BASE + "/models-of-day/"] if (root / MODELS_ARCHIVE).is_file() else [])
-            + [BASE + "/" + rel for rel in ("tools/prognoznik/", "tools/prognoznik/android/")
+            + [BASE + "/" + rel for rel in ("tools/", "tools/prognoznik/", "tools/prognoznik/android/")
                if (root / rel / "index.html").is_file()]
             + [BASE + "/rubrics/" + key + "/" for key in populated(records)]
             + [BASE + "/topics/"]
