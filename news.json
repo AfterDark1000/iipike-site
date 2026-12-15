@@ -14145,5 +14145,29 @@
       "mts"
     ],
     "products": []
+  },
+  {
+    "title": "Mazda подключила нейросеть OpenAI к проектированию автомобилей",
+    "summary": "В компьютерной симуляции искусственному интеллекту удалось снизить аэродинамическое сопротивление Mazda CX-5 на 9,3%.",
+    "published": "2026-12-15",
+    "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "cover": "assets/editorial/mazda-openai-automotive-design-20261209.webp",
+    "rubric": "news",
+    "vk_title": "🚘 Mazda доверила нейросети работу над КУЗОВОМ автомобиля",
+    "vk_summary": "ИИ самостоятельно менял конструкцию Mazda CX-5 и проверял результаты в компьютерных симуляциях. Аэродинамическое сопротивление удалось снизить на 9,3%. До испытаний настоящего автомобиля дело пока не дошло.",
+    "published_at_utc": "2026-12-15T06:31:08Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-09",
+    "id": "mazda-openai-automotive-design-20261209",
+    "url": "articles/mazda-openai-automotive-design-20261209/",
+    "topics": [
+      "engineering"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "gpt-6"
+    ]
   }
 ]
