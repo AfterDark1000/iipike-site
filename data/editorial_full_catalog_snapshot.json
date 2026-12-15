@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "c529db6880a4afec4a1a454feb7992ab234bdd5c",
-  "source_blob_sha": "4bfc2c38940055ac897a35f3ed825beb8b1f7bdc",
+  "source_commit": "cb4d50900a83784629c279d0de5a7d257eefa72d",
+  "source_blob_sha": "56414b72877918c198c7046c3916f149fd835618",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Теперь ChatGPT можно попросить поработать в графическом редакторе, наблюдая за результатом прямо на экране своего компьютера. За один день разработчики представили сразу несколько способов передать нейросетям управление компьютерами, смартфонами и приложениями. Не остались без обновлений и любители генеративного творчества. OpenAI представила новый способ взаимодействия с компьютером. Skydive непрерывно видит содержи",
       "published_at_utc": "2026-12-15T11:25:50+00:00"
+    },
+    {
+      "dzen_id": "6b20b7edc869a865ec5a07e7",
+      "title": "Глава Microsoft назвал условие, при котором капитализм может оказаться под угрозой",
+      "dzen_url": "https://dzen.ru/a/ayC37chpqGXsWgfn",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Что останется от независимых компаний, если одна нейросеть научится всему, что умеют их сотрудники? 17 ноября на конференции Microsoft Ignite глава Microsoft Сатья Наделла затронул проблему концентрации экономической власти в руках разработчиков искусственного интеллекта...",
+      "published_at_utc": "2026-12-15T13:32:04+00:00"
     },
     {
       "dzen_id": "6b20946fc869a865ec5928b6",
