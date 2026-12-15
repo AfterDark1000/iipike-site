@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-09-20261215-next-after-1237.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-6de7923783aa69f2",
+      "pool_sequence": 1243,
+      "title": "300 тысяч писателей получили инструменты для превращения книг в аудиосериалы с помощью ИИ",
+      "source_url": "https://elevenlabs.io/blog/pocket-fm",
+      "claimed_at": "2026-12-15T07:00:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-315d848ea9c1e445",
+      "pool_sequence": 1244,
+      "title": "Южнокорейские издательства объединяются, чтобы продавать книги создателям нейросетей в десятки раз дороже обычной цены",
+      "source_url": "https://www.reuters.com/legal/litigation/worried-by-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-2026-12-10",
+      "claimed_at": "2026-12-15T07:00:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-48a325eb4407b4fa",
+      "pool_sequence": 1246,
+      "title": "Российская нейросеть взялась за заполнение таможенных документов",
+      "source_url": "https://www1.ru/news/2026/12/10/s-tocnostiu-do-98-ii-servis-dlia-podgotovki-tamozennyx-dokumentov-sozdali-v-rossii.html",
+      "claimed_at": "2026-12-15T07:00:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-99c978ae2b923236",
+      "pool_sequence": 1247,
+      "title": "Яндекс объединяет корпоративные нейросети в новое направление AI2B",
+      "source_url": "https://www1.ru/news/2026/12/10/iandeks-sobral-ii-servisy-dlia-kompanii-pod-odnim-nazvaniem-ai2b.html",
+      "claimed_at": "2026-12-15T07:00:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-44179336b10cdc40",
+      "pool_sequence": 1267,
+      "title": "OpenAI начала испытывать телефонные звонки от имени пользователей ChatGPT",
+      "source_url": "https://www.unite.ai/openai-tests-outbound-phone-calls-by-dots-agents-in-small-group-trial",
+      "claimed_at": "2026-12-15T07:00:35+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
