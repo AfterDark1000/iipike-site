@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "92c800a61d8f01376db215076dd674994b8c4d82",
-  "source_blob_sha": "2481c6cc449596eabd33ab1a5f00ebd787536da1",
+  "source_commit": "c529db6880a4afec4a1a454feb7992ab234bdd5c",
+  "source_blob_sha": "4bfc2c38940055ac897a35f3ed825beb8b1f7bdc",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2121d27bff5b088d149728",
+      "title": "Нейросети дня, 14 декабря 2026 г.: управление компьютером голосом, виджеты на заказ и ещё 9 новинок",
+      "dzen_url": "https://dzen.ru/a/ayEh0nv_WwiNFJco",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Теперь ChatGPT можно попросить поработать в графическом редакторе, наблюдая за результатом прямо на экране своего компьютера. За один день разработчики представили сразу несколько способов передать нейросетям управление компьютерами, смартфонами и приложениями. Не остались без обновлений и любители генеративного творчества. OpenAI представила новый способ взаимодействия с компьютером. Skydive непрерывно видит содержи",
+      "published_at_utc": "2026-12-15T11:25:50+00:00"
+    },
     {
       "dzen_id": "6b20946fc869a865ec5928b6",
       "title": "Claude нашел девятую планету Солнечной системы?",
