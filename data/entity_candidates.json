@@ -425,6 +425,18 @@
           "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
         }
       ]
+    },
+    {
+      "key": "wikimedia-foundation",
+      "name": "Wikimedia Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "wikimedia-ai-hardware-costs-20261211",
+          "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1010,6 +1022,19 @@
         {
           "article_id": "unitree-robotskills-claude-sandwich-20261211",
           "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+        }
+      ]
+    },
+    {
+      "key": "wikipedia",
+      "name": "Wikipedia",
+      "company": "wikimedia-foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "wikimedia-ai-hardware-costs-20261211",
+          "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
         }
       ]
     }
