@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "124c03eaf85e3a87694098321b1b2b7b1ab939b9",
-  "source_blob_sha": "30771c610f494ffa88d77f92f62239a35f0a1b87",
+  "source_commit": "92c800a61d8f01376db215076dd674994b8c4d82",
+  "source_blob_sha": "2481c6cc449596eabd33ab1a5f00ebd787536da1",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b20946fc869a865ec5928b6",
+      "title": "Claude нашел девятую планету Солнечной системы?",
+      "dzen_url": "https://dzen.ru/a/ayCUb8hpqGXsWSi2",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Диаметр обнаруженного нейросетью небесного тела оценивается в 700–900 километров. В 2006 году Плутон лишился статуса полноценной планеты, а десять лет спустя астрономы выдвинули гипотезу о существовании ещё одной большой планеты далеко за орбитой Нептуна...",
+      "published_at_utc": "2026-12-15T10:01:19+00:00"
+    },
     {
       "dzen_id": "6b205536c869a865ec579d57",
       "title": "Steam завалили новыми играми, в которые практически никто не играет",
