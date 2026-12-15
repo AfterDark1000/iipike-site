@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cb4d50900a83784629c279d0de5a7d257eefa72d",
-  "source_blob_sha": "56414b72877918c198c7046c3916f149fd835618",
+  "source_commit": "e88431a2358e809bf5bee4c0e509766667f414f8",
+  "source_blob_sha": "e9b4738ae12505c2dc4a80e00a35964091418bf0",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2124adc869a865ec5cd16e",
+      "title": "GitHub под угрозой блокировки, зарубежный интернет хотят сделать платным. Как в России теперь работать с ИИ?",
+      "dzen_url": "https://dzen.ru/a/ayEkrchpqGXsXNFu",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В один день появились сразу две новости, способные серьёзно осложнить жизнь российским разработчикам и пользователям искусственного интеллекта. 14 декабря «Коммерсантъ» сообщил о предстоящем судебном разбирательстве...",
+      "published_at_utc": "2026-12-15T14:47:09+00:00"
+    },
     {
       "dzen_id": "6b2121d27bff5b088d149728",
       "title": "Нейросети дня, 14 декабря 2026 г.: управление компьютером голосом, виджеты на заказ и ещё 9 новинок",
