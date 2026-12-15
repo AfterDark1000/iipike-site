@@ -35,6 +35,8 @@ class SearchIndexingTests(unittest.TestCase):
         expected = ([BASE + "/", BASE + "/articles/"] +
                     ([BASE + "/dossier/"] if (ROOT / "dossier/index.html").is_file() else []) +
                     ([BASE + "/models-of-day/"] if (ROOT / "models-of-day/index.html").is_file() else []) +
+                    [BASE + "/" + rel for rel in ("tools/prognoznik/", "tools/prognoznik/android/")
+                     if (ROOT / rel / "index.html").is_file()] +
                     [BASE + "/rubrics/" + key + "/" for key in populated(self.records)] +
                     ([BASE + "/topics/"] +
                      [BASE + "/topics/" + key + "/" for key in active_topics(self.records)]
@@ -119,6 +121,23 @@ class SearchIndexingTests(unittest.TestCase):
         self.assertIn("<link>https://iipike.ru/articles/google-search-ai-links/</link>", self.feed)
         # An existing RSS item's GUID must not change when changing hosting domains.
         self.assertIn('<guid isPermaLink="true">https://afterdark1000.github.io/iipike-site/articles/google-search-ai-links/</guid>', self.feed)
+
+    def test_prognoznik_discovery_and_metadata(self):
+        from scripts.publish_approved_article import render_sitemap
+        self.assertIn('href="tools/prognoznik/"', self.home)
+        for rel in ("tools/prognoznik/", "tools/prognoznik/android/"):
+            url = BASE + "/" + rel
+            page = (ROOT / rel / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'rel="canonical" href="{url}"', page)
+            self.assertIn(f'property="og:url" content="{url}"', page)
+            self.assertNotRegex(page.lower(), r"<meta[^>]*name=.robots.[^>]*noindex")
+            graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)[1])["@graph"]
+            app = next(node for node in graph if node["@type"] == "SoftwareApplication")
+            self.assertEqual(app["url"], BASE + "/tools/prognoznik/")
+            self.assertEqual(app["offers"]["price"], 0)
+            self.assertNotIn("aggregateRating", app)
+            self.assertTrue((ROOT / app["downloadUrl"].removeprefix(BASE + "/")).is_file())
+            self.assertIn(f"<loc>{url}</loc>", render_sitemap(self.records, root=ROOT))
 
     def test_sitemap_generation_is_up_to_date(self):
         proc = subprocess.run(
