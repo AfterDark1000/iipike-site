@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261215-editor66-checkpoint1361.json",
+  "request_sha256": "b7eff40be844fdb3db57c0c49f0698a649af8a11a06afb6032e29f10dbfaeab5",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-df0c5255a4413944",
+  "pool_sequence": 1361,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-15T06:20:11.789931+00:00",
+  "note": "Фактчекинг №1361: оригинальная демонстрация Мэтта Шумера 11.12 (https://x.com/mattshumer_/status/2131474253505573013, X напрямую недоступен, доступна копия https://www.teapawt.org/mattshumer_/status/2131474253505573013). Автор заявил о создании исходной версии одним запросом к GPT-6.3 Astra; прежние эксперименты с аналогичной идеей около месяца по Gizmodo 13.12 (https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178). После релиза постоянные обновления агентами, 15.12 официальная страница https://www.spawn.co/@mattshumer/aftershock показывает 603681 plays (не уникальные игроки), 541 обновление, 64 миссии, 83% положительных из 24 голосов; мобильный запуск заявлен автором. Шумер уточнил, что лишь малая часть общего тестового расхода токенов относится к игре, точную стоимость не установили; не приравнивать все тестовые токены к игре. Автор инвестор Spawn, ранний доступ к Astra. Архив: https://dzen.ru/a/axzi5iaAsBK9ojo_ (релиз Astra и Persistent Mode, прямое открытие недоступно); иных дублей Aftershock в пуле не найдено. Черновик к утверждению."
+}
