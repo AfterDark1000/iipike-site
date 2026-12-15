@@ -243,6 +243,10 @@
         {
           "article_id": "ai-models-day-20261210-14",
           "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        },
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
         }
       ]
     },
@@ -471,6 +475,18 @@
         {
           "article_id": "brox-ai-doctor-clones-20261214",
           "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ]
+    },
+    {
+      "key": "cognition",
+      "name": "Cognition",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://devin.ai/blog/outcomes-and-budgets"
         }
       ]
     }
@@ -1084,6 +1100,97 @@
         {
           "article_id": "brox-ai-doctor-clones-20261214",
           "source_url": "https://reports.brox.ai/insights/physicians-rely-on-an-ai-trial-summary-only-when-every-number-links-to-the-paper"
+        }
+      ]
+    },
+    {
+      "key": "openai-skydive",
+      "name": "ChatGPT Skydive",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    {
+      "key": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "company": "deepseek",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://api-docs.deepseek.com/news/news261214/"
+        }
+      ]
+    },
+    {
+      "key": "seed3d",
+      "name": "Seed3D",
+      "company": "bytedance",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control"
+        }
+      ]
+    },
+    {
+      "key": "sensenova-6-9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "company": "sensetime",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+        }
+      ]
+    },
+    {
+      "key": "fish-audio-realtime1-mini",
+      "name": "Fish Audio Realtime1-Mini",
+      "company": "fish-audio",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://fish.audio/blog/fish-audio-realtime1-mini"
+        }
+      ]
+    },
+    {
+      "key": "grok-bot",
+      "name": "Grok Bot",
+      "company": "xai",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://grok.com/product/bot/changelog"
+        }
+      ]
+    },
+    {
+      "key": "devin",
+      "name": "Devin",
+      "company": "cognition",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://devin.ai/blog/outcomes-and-budgets"
         }
       ]
     }
