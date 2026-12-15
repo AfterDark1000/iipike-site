@@ -38,7 +38,7 @@ def get_urls():
             raise ValueError("Invalid models-of-day canonical")
         urls.append(BASE + "/models-of-day/")
     # Public product documentation is not an article but is indexable.
-    for rel in ("tools/prognoznik/", "tools/prognoznik/android/"):
+    for rel in ("tools/", "tools/prognoznik/", "tools/prognoznik/android/"):
         page = ROOT / rel / "index.html"
         if page.is_file():
             contents = page.read_text(encoding="utf-8")
