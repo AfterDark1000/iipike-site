@@ -19,6 +19,7 @@ html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
 <header><a href="/admin/">← Админка ХПИИ</a><p class="muted">ХРОНИКИ ПИКИРУЮЩЕГО ИИ · ВНУТРЕННЯЯ АНАЛИТИКА</p><h1>Радар / SEO + GEO</h1><nav class="bar" aria-label="Источники Радара"><strong>Google · SEO + GEO</strong><a href="/admin/radar/yandex/">Яндекс · Посещаемость и поиск</a></nav><p id="asof">Ожидание входа…</p><button id="reload" type="button">Обновить данные</button></header>
 <div class="bar"><button data-days="7">7 дней</button><button data-days="28">28 дней</button><button data-days="90">90 дней</button><button data-days="0">Вся история</button><label>С <input type="date" id="start"></label><label>По <input type="date" id="end"></label></div>
 <p id="message" class="warn" role="status"></p><div id="cards" class="cards"></div><div id="plots" class="plots"></div>
+<section><h2>Прогнозник · SEO + GEO</h2><p class="muted">Отдельный мониторинг трёх страниц проекта за выбранный период. ИИ-поиск входит во весь веб-поиск, показатели не складываются. HTTP и HTTPS учитываются отдельно; отсутствующая строка не подтверждает нулевые показы или переходы.</p><div id="prognoznikMetrics"></div><button id="prognoznikFilter" type="button">Показать URL Прогнозника в детализации</button></section>
 <section><h2>Детализация</h2><div class="bar"><label>Область <select id="scope"><option value="all_web">Весь веб-поиск</option><option value="generativeAi">ИИ-поиск</option></select></label><label>Разрез <select id="dimension"><option value="page">Страницы</option><option value="country">Страны</option><option value="device">Устройства</option></select></label><label>Сортировка <select id="order"><option value="1">Показы</option><option value="2">Переходы</option></select></label><label>Фильтр <input id="filter" type="search" placeholder="Название, URL или код"></label></div><p id="detailCount" class="muted"></p><table><thead><tr><th>Название</th><th>Показы</th><th>Клики</th><th>CTR</th></tr></thead><tbody id="details"></tbody></table></section>
 <section><h2>Редакционная разведка</h2><p id="catalogStatus" class="muted">Каталог ещё не загружен.</p><div id="editorialResults"></div></section>
 <footer>ИИ-поиск входит во весь веб-поиск: показатели не складывать. Пропущенные строки не означают нулевую активность. Разрезы могут быть неполными. HTTP и HTTPS показаны отдельно; редакционные метки сопоставляются по пути публикации. CTR считается из суммарных кликов и показов. Данные окончательные по версии Google, но могут уточняться. Данные загружаются через защищённый шлюз ХПИИ; без авторизованной сессии статистика недоступна.</footer>
@@ -40,7 +41,31 @@ for(const v of ticks){svg.append(svgEl('line',{x1:l,y1:y(v),x2:w-r,y2:y(v),strok
 lines.forEach((values,index)=>{const k=scopes.indexOf(series[index]);let path='',open=false;values.forEach((v,n)=>{if(v===null){open=false;return}path+=(open?' L':' M')+x(n)+' '+y(v);open=true;if(ds.length<=35){const dot=svgEl('circle',{cx:x(n),cy:y(v),r:2.5,fill:colors[k]});const tip=svgEl('title',{});tip.textContent=ds[n]+': '+titles[k]+' — '+fmt(v);dot.append(tip);svg.append(dot)}});svg.append(svgEl('path',{d:path,fill:'none',stroke:colors[k],'stroke-width':2}))});
 [0,Math.floor((ds.length-1)/2),ds.length-1].filter((n,j,a)=>a.indexOf(n)===j).forEach(n=>{const lab=svgEl('text',{x:x(n),y:h-10,'text-anchor':n===0?'start':n===ds.length-1?'end':'middle'});lab.textContent=ds[n].slice(5);svg.append(lab)});box.append(svg);box.append(el('small',series.length===1?'Отдельная шкала ИИ-поиска':'Синяя — весь веб-поиск · зелёная — ИИ; единая шкала'));return box}
 function detail(ds){const scope=$('scope').value,dim=$('dimension').value,order=Number($('order').value),filter=$('filter').value.toLowerCase(),map=new Map();for(const d of ds)for(const [key,i,c] of D.scopes[scope][d]?.[dim]??[]){const v=map.get(key)||[0,0];v[0]+=i;v[1]+=c;map.set(key,v)}const rows=[...map].map(([k,[i,c]])=>[k,i,c]).filter(v=>(v[0]+' '+(dim==='page'?pageInfo(catalog,v[0])?.title||'':'')).toLowerCase().includes(filter)).sort((a,b)=>b[order]-a[order]||b[3-order]-a[3-order]||a[0].localeCompare(b[0]));$('detailCount').textContent='Строк: '+rows.length+' (отдельные значения разреза)';const body=$('details');body.replaceChildren();for(const [key,i,c] of rows){const tr=el('tr');const cell=el('td'),info=dim==='page'?pageInfo(catalog,key):null;if(info){const link=el('a',info.title);link.href=publicationLink(key,catalog);link.target='_blank';link.rel='noopener noreferrer';cell.append(link,el('div',key,'muted'))}else cell.textContent=key;tr.append(cell,el('td',fmt(i)),el('td',fmt(c)),el('td',pct(i,c)));body.append(tr)}}
-function render(){if(!D)return;const a=$('start').value,b=$('end').value;if(!a||!b||a>b||a<first||b>last){$('message').textContent='Выберите допустимый диапазон дат.';return}$('message').textContent='';const ds=dates(a,b),cards=$('cards'),plots=$('plots');cards.replaceChildren();plots.replaceChildren();scopes.forEach((s,k)=>{const v=aggregate(s,ds),card=el('div',undefined,'card');card.append(el('h2',titles[k],k?'ai':'web'),el('div',v.rows?fmt(v.i):'Нет строк','num'),el('p','Показы'),el('h3','Переходы: '+(v.rows?fmt(v.c):'—')+' · CTR: '+pct(v.i,v.c)),el('small','Дней со строками: '+v.rows+'/'+ds.length));cards.append(card)});plots.append(graph(ds,0,'Показы по дням'),graph(ds,1,'Переходы по дням'),graph(ds,0,'ИИ-поиск: показы', ['generativeAi']),graph(ds,1,'ИИ-поиск: переходы',['generativeAi']));detail(ds);renderEditorial(ds)}
+function trackedPageMetrics(data,scope,days,url){let impressions=0,clicks=0,observed=0,covered=0;for(const day of days){const rows=data?.scopes?.[scope]?.[day]?.page;if(!Array.isArray(rows))continue;covered++;let found=false;for(const [key,i,c] of rows){if(key!==url)continue;impressions+=i;clicks+=c;found=true}if(found)observed++}return {impressions,clicks,observed,covered}}
+const prognoznikPages=[['Страница расширения','/tools/prognoznik/'],['Инструкция Android','/tools/prognoznik/android/'],['Презентационная статья','/articles/prognoznik-release-20261215/']];
+function renderPrognoznik(ds){
+ const out=$('prognoznikMetrics');out.replaceChildren();
+ const table=el('table'),head=el('tr'),thead=el('thead'),body=el('tbody');
+ for(const x of ['Страница','Веб: показы','Веб: клики','ИИ: показы','ИИ: клики'])head.append(el('th',x));
+ thead.append(head);table.append(thead);
+ for(const [label,path] of prognoznikPages){
+  for(const protocol of ['https:','http:']){
+   const url=protocol+'//iipike.ru'+path,vals=scopes.map(scope=>trackedPageMetrics(D,scope,ds,url));
+   if(protocol==='http:'&&!vals.some(v=>v.observed))continue;
+   const tr=el('tr'),cell=el('td'),a=el('a',label+(protocol==='http:'?' (HTTP)':''));
+   a.href=url;a.target='_blank';a.rel='noopener noreferrer';cell.append(a,el('div',url,'muted'));tr.append(cell);
+   for(const v of vals)for(const key of ['impressions','clicks']){
+    const td=el('td',v.observed?fmt(v[key]):'—');
+    td.title='Дней со строкой URL: '+v.observed+'; дней с доступным разрезом: '+v.covered+'/'+ds.length;
+    tr.append(td);
+   }
+   body.append(tr);
+  }
+ }
+ table.append(body);out.append(table,el('p','Прочерк — Google не вернул строку URL в доступных данных. Данные с задержкой; это не проверка индексации и не счётчик всех цитирований ИИ.','muted'));
+}
+
+function render(){if(!D)return;const a=$('start').value,b=$('end').value;if(!a||!b||a>b||a<first||b>last){$('message').textContent='Выберите допустимый диапазон дат.';return}$('message').textContent='';const ds=dates(a,b),cards=$('cards'),plots=$('plots');cards.replaceChildren();plots.replaceChildren();scopes.forEach((s,k)=>{const v=aggregate(s,ds),card=el('div',undefined,'card');card.append(el('h2',titles[k],k?'ai':'web'),el('div',v.rows?fmt(v.i):'Нет строк','num'),el('p','Показы'),el('h3','Переходы: '+(v.rows?fmt(v.c):'—')+' · CTR: '+pct(v.i,v.c)),el('small','Дней со строками: '+v.rows+'/'+ds.length));cards.append(card)});plots.append(graph(ds,0,'Показы по дням'),graph(ds,1,'Переходы по дням'),graph(ds,0,'ИИ-поиск: показы', ['generativeAi']),graph(ds,1,'ИИ-поиск: переходы',['generativeAi']));detail(ds);renderPrognoznik(ds);renderEditorial(ds)}
 function renderEditorial(ds){
  const out=$('editorialResults');out.replaceChildren();if(!D)return;
  const scope=$('scope').value,v=editorial(D,scope,ds,catalog);
@@ -81,7 +106,8 @@ function setDays(n){if(!D)return;$('end').value=last;$('start').value=n?([first,
 for(const id of ['start','end']) $(id).addEventListener('change',render);
 for(const b of document.querySelectorAll('[data-days]'))b.addEventListener('click',()=>setDays(Number(b.dataset.days)));
 for(const id of ['scope','dimension','order','filter'])$(id).addEventListener('input',render);
-function clear(){++version;D=null;catalog=null;$('editorialResults').replaceChildren();$('catalogStatus').textContent='Каталог ещё не загружен.';$('cards').replaceChildren();$('plots').replaceChildren();$('details').replaceChildren();$('detailCount').textContent='';$('message').textContent='';$('asof').textContent='Нет загруженных данных'}
+$('prognoznikFilter').addEventListener('click',()=>{$('dimension').value='page';$('filter').value='prognoznik';render();$('details').closest('section').scrollIntoView({block:'start'});});
+function clear(){++version;D=null;catalog=null;$('prognoznikMetrics').replaceChildren();$('editorialResults').replaceChildren();$('catalogStatus').textContent='Каталог ещё не загружен.';$('cards').replaceChildren();$('plots').replaceChildren();$('details').replaceChildren();$('detailCount').textContent='';$('message').textContent='';$('asof').textContent='Нет загруженных данных'}
 async function load(){
  if(!document.documentElement.classList.contains('hpii-authorized'))return;
  clear();const current=version;$('asof').textContent='Загрузка закрытой статистики…';
