@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-09-20261215-next-after-1214.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-4e9d055a4dc6f813",
+      "pool_sequence": 1215,
+      "title": "Яндекс приглашает молодых учёных обучать Алису AI",
+      "source_url": "https://xn--80aa3ak5a.xn--p1ai/news/yandeks-priglashaet-uchenykh-prinyat-uchastie-v-obuchenii-natsionalnoy-modeli-alisa-ai",
+      "claimed_at": "2026-12-15T04:15:05+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d85d750f3924f08e",
+      "pool_sequence": 1217,
+      "title": "Великобритания начала расследование против Meta из-за блокировки конкурирующих нейросетей в WhatsApp",
+      "source_url": "https://aienews.org/digest/2026-12-10",
+      "claimed_at": "2026-12-15T04:15:05+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a1f3f8ba370912de",
+      "pool_sequence": 1218,
+      "title": "Водителям электромобилей Rivian дадут одновременно Claude и голосовую нейросеть OpenAI",
+      "source_url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "claimed_at": "2026-12-15T04:15:05+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-9229a8cbdff18454",
+      "pool_sequence": 1220,
+      "title": "Стартап придумал размещать оборудование для нейросетей прямо в обычных коммерческих зданиях",
+      "source_url": "https://aienews.org/digest/2026-12-10",
+      "claimed_at": "2026-12-15T04:15:05+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-4b55523ab59285fe",
+      "pool_sequence": 1227,
+      "title": "Anthropic открыла каталог программ, созданных пользователями Claude",
+      "source_url": "https://zlio.com/daily/2026-12-09.html",
+      "claimed_at": "2026-12-15T04:15:05+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
