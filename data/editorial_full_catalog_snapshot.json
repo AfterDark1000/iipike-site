@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "fc83eed6748e63df3a4e0b24c22ef93291aee9b2",
-  "source_blob_sha": "5205c04367107fb3a15c3b0259f477324ced35ee",
-  "snapshot_date": "2026-12-14",
+  "source_commit": "4acf07fd861f447014b4fa1d27a7f444489cc5cd",
+  "source_blob_sha": "4d4be80cf394093b013432fd2f26680d914624df",
+  "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b1ffdc17bff5b088d10e622",
+      "title": "В китайском парке развлечений уже работают 500 роботов, а теперь их хотят выпустить в город",
+      "dzen_url": "https://dzen.ru/a/ax_9wXv_WwiNEOYi",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "С роботами здесь можно сыграть в настольный теннис, позаниматься гимнастикой и даже пообщаться во время заселения в гостиницу. 24 сентября китайский производитель роботов AGIBOT совместно с Chimelong Group запустил масштабный проект в парке развлечений Chimelong Spaceship Park на острове Хэнцинь. Начинали с трёхсот машин. К декабрю, по данным производителя, их количество приблизилось к пятистам. Одни выступают на сце",
+      "published_at_utc": "2026-12-15T02:02:15+00:00"
+    },
     {
       "dzen_id": "6b1ff317c77e7d324b2b1662",
       "title": "Нейросети дня, 10–14 декабря 2026 г.: говорящие фотографии на целые сутки, десятиминутные песни и ещё 20 новинок",
