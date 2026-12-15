@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e88431a2358e809bf5bee4c0e509766667f414f8",
-  "source_blob_sha": "e9b4738ae12505c2dc4a80e00a35964091418bf0",
+  "source_commit": "1510a1428732282adea7fa0d6c4cfb62f79cad6e",
+  "source_blob_sha": "57ba43b7799f6c8fc63bf7c2323ff7164cdb61cf",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Теперь ChatGPT можно попросить поработать в графическом редакторе, наблюдая за результатом прямо на экране своего компьютера. За один день разработчики представили сразу несколько способов передать нейросетям управление компьютерами, смартфонами и приложениями. Не остались без обновлений и любители генеративного творчества. OpenAI представила новый способ взаимодействия с компьютером. Skydive непрерывно видит содержи",
       "published_at_utc": "2026-12-15T11:25:50+00:00"
+    },
+    {
+      "dzen_id": "6b20db76c77e7d324b30bb1e",
+      "title": "Создатель Black Myth: Wukong предложил платить каждому человеку дивиденды от работы нейросетей",
+      "dzen_url": "https://dzen.ru/a/ayDbdsd-fTJLMLse",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Китайский разработчик игр считает, что искусственный интеллект способен разрушить общественный договор, существовавший несколько столетий. 27 ноября основатель студии Game Science и создатель Black Myth: Wukong Фэн Цзи опубликовал эссе «Самый важный вопрос эпохи после ИИ»...",
+      "published_at_utc": "2026-12-15T17:01:51+00:00"
     },
     {
       "dzen_id": "6b20b7edc869a865ec5a07e7",
