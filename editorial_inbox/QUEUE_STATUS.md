@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 13 · **Готовы:** 0 · **Ждут интервал:** 13 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 5 · **Заблокированы:** 0 · **Опубликованы через site-first:** 446
+**В очереди:** 14 · **Готовы:** 0 · **Ждут интервал:** 14 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 446
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -25,6 +25,7 @@
 | **11** | [Умеют ли нейросети радоваться вместе с нами? Учёные провели необычный эксперимент](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cekura-voice-ai-emotional-intelligence-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 13:07 (Усть-Катав)**; пауза до 15.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cekura-voice-ai-emotional-intelligence-20261211.webp) |
 | **12** | [Не выбрасывайте старый жёсткий диск: он ещё может пригодиться для спасения искусственного интеллекта](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openface-torrent-ai-archive-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 15:07 (Усть-Катав)**; пауза до 15.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openface-torrent-ai-archive-20261211.webp) |
 | **13** | [Добрые нейросети объединились и перевоспитали своих непослушных сородичей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ibm-ai-peer-pressure-20261210.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 17:07 (Усть-Катав)**; пауза до 15.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ibm-ai-peer-pressure-20261210.webp) |
+| **14** | [Кибератаки с применением ИИ затронули 17 американских штатов. В Мэриленде объявили чрезвычайное положение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/maryland-ai-cyberattacks-emergency-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 19:07 (Усть-Катав)**; пауза до 15.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/maryland-ai-cyberattacks-emergency-20261211.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -36,7 +37,8 @@
 | [GitLab с июля подсовывал нейросетям инструкции, невидимые для программистов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gitlab-hidden-ai-instructions-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 16:28 | Нет |
 | [Учёные восстановили фрагменты фильма по активности мозга зрителей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-brain-perception-decoder-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 18:59 | Нет |
 | [Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-kindle-drm-files-20261210.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 14.12.2026 23:53 | Нет |
-| [Кибератаки с применением ИИ затронули 17 американских штатов. В Мэриленде объявили чрезвычайное положение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/maryland-ai-cyberattacks-emergency-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 09:28 | Нет |
+| [Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-autonomous-films-20261212.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 09:58 | Нет |
+| [Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-cyberpunk-honor-of-kings-20261212.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 09:59 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
