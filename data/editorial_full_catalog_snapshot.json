@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "870d588b40a6ec6c6bea07ead3b8be7323d67e38",
-  "source_blob_sha": "56deaf44277173260779809db007fe5ae76edbaa",
+  "source_commit": "124c03eaf85e3a87694098321b1b2b7b1ab939b9",
+  "source_blob_sha": "30771c610f494ffa88d77f92f62239a35f0a1b87",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b205536c869a865ec579d57",
+      "title": "Steam завалили новыми играми, в которые практически никто не играет",
+      "dzen_url": "https://dzen.ru/a/ayBVNshpqGXsV51X",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Более девяти тысяч ноябрьских новинок Steam так и не смогли собрать больше десяти игроков одновременно. 1 декабря аналитическая компания Alinea Analytics опубликовала любопытную статистику. Ещё в 2021 году в Steam ежемесячно выходило около 1900 игр, демоверсий и дополнений...",
+      "published_at_utc": "2026-12-15T08:02:27+00:00"
+    },
     {
       "dzen_id": "6b2035f0c77e7d324b2cc0b2",
       "title": "Маленький ИИ против большого: американцы придумали нового надзирателя для нейросетей",
