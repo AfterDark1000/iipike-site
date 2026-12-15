@@ -20977,6 +20977,21 @@
       "article_id": null,
       "note": "Главред утвердил точный рабочий заголовок и бомбический приоритет. Объединить обе новости в один аналитический материал. Дополнительное подтверждение позиции Минцифры: https://amp.rbc.ru/rbcnews/technology_and_media/14/12/2026/6b1fb2eb514011a35229b852 .",
       "event_date": "2026-12-14"
+    },
+    {
+      "id": "n-505ef314b8036f54",
+      "sequence": 1399,
+      "title": "OpenAI убирает вкладку Work: обложки и код теперь расходуют общий лимит ChatGPT и Codex",
+      "source_url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "summary": "14 декабря OpenAI объявила поэтапное объединение Chat и Work для Plus, Pro и Business. Инструменты Work доступны в обычной беседе при Medium и выше. Продвинутое рассуждение, генерация изображений и задачи Codex расходуют общий лимит. Текстовый Instant, в том числе с поиском, анализом файлов и Python, лимит не расходует, пока режим не повысится; автоматическое повышение можно отключить в Settings → General → Higher Intelligence. Codex остаётся отдельным интерфейсом в десктопном приложении.",
+      "origin": "Астра",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-15T08:40:28+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
     }
   ]
 }
