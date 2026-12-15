@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1361,
+      "pool_id": "n-df0c5255a4413944",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1373,
+      "pool_id": "n-c9fc1593810f38c3",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1387,
+      "pool_id": "n-fa0d3ef09ce9df11",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1359,
+      "pool_id": "n-3f81f896820fabc3",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1366,
+      "pool_id": "n-7b042c80a4b8c1f1",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1392,
+      "pool_id": "n-c3b2406112b651a9",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1393,
+      "pool_id": "n-7f75cb0400bd1b0c",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1358,
+      "pool_id": "n-90e3ce864188d666",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1367,
+      "pool_id": "n-990f80c4197f703c",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1385,
+      "pool_id": "n-c9a6d2ed2a6eb64e",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1389,
+      "pool_id": "n-07658956d3a44794",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1390,
+      "pool_id": "n-ecbf16dcb0363c29",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1394,
+      "pool_id": "n-872431f849f63fc2",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1396,
+      "pool_id": "n-a173295988763233",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1395,
+      "pool_id": "n-fdc46657c8273a1b",
+      "decision": "defer",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1357,
+      "pool_id": "n-e2e16a55a8a57fe0",
+      "decision": "reject_after_verification",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1371,
+      "pool_id": "n-4c7b61f39c17cd5c",
+      "decision": "reject_after_verification",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1356,
+      "pool_id": "n-936a63113e4bb0ba",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Авторский эксперимент требует установления оригинала и результатов.",
+      "verification_task": "Найти оригинал эксперимента с умным домом, проверить 15 моделей, 23 устройства, методику и результаты русскоязычных команд."
+    },
+    {
+      "sequence": 1360,
+      "pool_id": "n-fe7ed7eec89cb757",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Возможна перепечатка ранее известного исследования Cheap Talk, Real Stakes.",
+      "verification_task": "Установить первичную работу, дату, авторов, методику и новую информацию декабрьского сообщения; сверить смысловые дубли."
+    },
+    {
+      "sequence": 1362,
+      "pool_id": "n-3ad3d30a9efd6c3b",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Достижение AGI — авторская оценка, не установленный научный факт.",
+      "verification_task": "Найти оригинальное заявление Алана Томпсона, дату, методику индикатора 100%, основания 97% и ограничения."
+    },
+    {
+      "sequence": 1363,
+      "pool_id": "n-675a3ea0f1e06969",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужно установить самостоятельную новизну относительно утвержденной статьи №1309+1344.",
+      "verification_task": "Найти оригинальный эксперимент Саймона Уиллисона, демонстрацию, инструменты, время и степень самостоятельности Astra; сопоставить №1309."
+    },
+    {
+      "sequence": 1364,
+      "pool_id": "n-1b04b086a90b8732",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Возможное продолжение уже утвержденного расследования ARTEX №1314+1329; связь кампаний не установлена.",
+      "verification_task": "Проверить Reuters от 14 декабря, список учреждений, даты раскрытия, число целей и успешных атак, роль ИИ и отличие от №1314+1329; не утверждать ущерб без доказательств."
+    },
+    {
+      "sequence": 1368,
+      "pool_id": "n-018ed1b6ea54daa7",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Авторское заявление о бесплатной локальной видеостудии требует проверки.",
+      "verification_task": "Найти исходный репозиторий, лицензии, требования к железу, внешние платные зависимости, степень локальности и доступность."
+    },
+    {
+      "sequence": 1388,
+      "pool_id": "n-ecf974ce2821765b",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нерецензированный эксперимент ReverseBench требует проверки методики.",
+      "verification_task": "Изучить оригинальный репозиторий, выборку моделей, контрольные тесты, методику воспроизведения ответов и ограничения; не утверждать намеренное мошенничество."
+    },
+    {
+      "sequence": 1397,
+      "pool_id": "n-1dd66371f07e1424",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "92% — заявление компании, не установленная клиническая эффективность; возможное дополнение накопителя №1161.",
+      "verification_task": "Найти первоисточник, методику оценки 92%, выборку и независимость проверки, период внедрения, число запросов и границы медицинского применения."
+    },
+    {
+      "sequence": 1365,
+      "pool_id": "n-4851d643be94f179",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "south_korea_ai_for_all_20261214",
+      "group_primary": 1365
+    },
+    {
+      "sequence": 1355,
+      "pool_id": "n-50ca93128fe3ee03",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "south_korea_ai_for_all_20261214",
+      "group_primary": 1365
+    },
+    {
+      "sequence": 1386,
+      "pool_id": "n-062ab09e0119b326",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "ai_research_human_control_20261214",
+      "group_primary": 1386
+    },
+    {
+      "sequence": 1369,
+      "pool_id": "n-dc3d34a17c0b6ac0",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "ai_research_human_control_20261214",
+      "group_primary": 1386
+    },
+    {
+      "sequence": 1296,
+      "pool_id": "n-38933a5d29294780",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "cryptography_open_letter_20261214",
+      "group_primary": 1296
+    },
+    {
+      "sequence": 1370,
+      "pool_id": "n-3e8316e1b0ec6237",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "cryptography_open_letter_20261214",
+      "group_primary": 1296
+    }
+  ]
+}
