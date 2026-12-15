@@ -401,6 +401,30 @@
           "source_url": "https://openface.co/"
         }
       ]
+    },
+    {
+      "key": "unitree",
+      "name": "Unitree Robotics",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+        }
+      ]
+    },
+    {
+      "key": "peking-university",
+      "name": "Peking University",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+        }
+      ]
     }
   ],
   "products": [
@@ -960,6 +984,32 @@
         {
           "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
           "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "unitree-robotskills",
+      "name": "RobotSkills",
+      "company": "unitree",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+        }
+      ]
+    },
+    {
+      "key": "pyrua-coder",
+      "name": "PyRUA-Coder",
+      "company": "peking-university",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
         }
       ]
     }
