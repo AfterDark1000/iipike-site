@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T22:27:15.442246Z",
+  "updated_at": "2026-12-15T05:38:13.245848Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
-      "last_success_at": "2026-12-14T22:27:15.442246Z",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
+      "last_success_at": "2026-12-15T05:38:13.245848Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 9
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
-      "last_success_at": "2026-12-14T22:27:15.442246Z",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
+      "last_success_at": "2026-12-15T05:38:13.245848Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
+      "status": "error",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
       "last_success_at": "2026-12-14T22:27:15.442246Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
-      "last_success_at": "2026-12-14T22:27:15.442246Z",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
+      "last_success_at": "2026-12-15T05:38:13.245848Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 7
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
-      "last_success_at": "2026-12-14T22:27:15.442246Z",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
+      "last_success_at": "2026-12-15T05:38:13.245848Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-14T22:27:15.442246Z",
-      "last_success_at": "2026-12-14T22:27:15.442246Z",
+      "checked_at": "2026-12-15T05:38:13.245848Z",
+      "last_success_at": "2026-12-15T05:38:13.245848Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -77,10 +77,48 @@
   },
   "usage": {
     "date": "2026-12-15",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "76c9a2c408d487228fdc4b0e",
+      "title": "Поручил — и забыл: Gemini Live научилась выполнять несколько поручений сразу и работать при заблокированном экране",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/15/porucil-i-zabyl-gemini-live-naucilas-vypolniat-neskolko-porucenii-srazu-i-rabotat-pri-zablokirovannom-ekrane.html",
+      "published_at": "2026-12-15T05:18:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-15T05:38:13.245848Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Главное, чтобы менеджер активности реально помогал отслеживать, что именно бот натворил в фоновом режиме, пока телефон лежал в кармане с заблокированным экраном.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-15T05:38:13.245848Z",
+      "reason": "Обсудили фоновую работу ассистента и контроль за его действиями через менеджер активности.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-15T05:38:13.245848Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "05f74c3ed17a6f3ec6fdbea6",
+      "title": "Почта, звонки и покупки: Google запустила нового ИИ-агента Gemini",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/15/pocta-zvonki-i-pokupki-google-zapustila-novogo-ii-agenta-gemini.html",
+      "published_at": "2026-12-15T04:58:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-15T05:38:13.245848Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "179d66f14d99bc0c901fbd56",
       "title": "OpenAI представила Skydive — ИИ-агента, который управляет компьютером в 26 раз быстрее прежней версии",
@@ -152,10 +190,14 @@
       "first_seen_at": "2026-12-14T22:27:15.442246Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как они настраивают этот момент с паузами в шумном зале. Если вокруг гул, система будет постоянно принимать фоновый шум за конец фразы и перебивать.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-15T05:38:13.245848Z",
+      "reason": "Зацепились за проблему работы голосовых аватаров в шумных помещениях и ложных срабатываний на паузы.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-15T05:38:13.245848Z"
     },
     {
       "id": "0eb1496f5d99d0c9051f7a6f",
@@ -377,10 +419,14 @@
       "first_seen_at": "2026-12-14T22:27:15.442246Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавная цифра: почти полмиллиона опрошенных, но выборка только среди тех, кто добровольно согласился болтать с ботом. Предсказуемо, что отшельников среди них не оказалось.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-15T05:38:13.245848Z",
+      "reason": "Ирония над методологией опроса пользователей через саму нейросеть.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-15T05:38:13.245848Z"
     },
     {
       "id": "8e2cdbc5f9ef61fada417b74",
@@ -2591,42 +2637,6 @@
       "source_url": "https://hi-tech.mail.ru/news/162757-rezhisser-slova-pacana-ii-smozhet-zamenit-scenaristov/",
       "published_at": "2026-12-08T07:10:26Z",
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-08T10:51:02.926055Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "70bde1c5f0e4b7f9a57db0d2",
-      "title": "Apple пустила ChatGPT, Claude и Gemini на свое самое странное устройство и оно станет гораздо полезнее",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/apple_pustila_chatgpt_claude_i_gemini_na_svoe_samoe_strannoe_ustroystvo_i_ono_stanet_gorazdo_polezne/",
-      "published_at": "2026-12-08T05:30:00Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-08T10:51:02.926055Z",
-      "views": null,
-      "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-09T02:33:49.003806Z",
-      "reason": "Не удалось подготовить комментарий"
-    },
-    {
-      "id": "dafc8800986eead72755d7ac",
-      "title": "«Мы находимся на пороге сингулярности». Сэм Альтман заявил, что ИИ сможет создать космические лифты и нанороботов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/08/my-naxodimsia-na-poroge-singuliarnosti-sem-altman-zaiavil-cto-ii-smozet-sozdat-kosmiceskie-lifty-i-nanorobotov.html",
-      "published_at": "2026-12-08T04:44:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-08T10:51:02.926055Z",
       "views": null,
