@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261215-editor66-reject1372.json",
+  "request_sha256": "70a3eae5e9387fb092b88f720f1183298da6c33163370a526735b509bf410ff9",
+  "worker": "hpii-manual-editor",
+  "status": "closed_rejected",
+  "pool_id": "n-8fdb962b6a49acb6",
+  "pool_sequence": 1372,
+  "pool_status": "rejected",
+  "claimed_at": "2026-12-15T05:48:35.830913+00:00",
+  "note": "Объединено с №1333, article_id=openai-12-math-papers-20261212. №1372 — подтверждённый дубль выпуска OpenAI от 12.12.2026 (те же 12 математических работ, включая расширенную гипотезу Римана и abc-гипотезу). Закрытие дубля разрешено главредом 15.12.2026; отдельный материал не создаётся."
+}
