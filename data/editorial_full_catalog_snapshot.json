@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4acf07fd861f447014b4fa1d27a7f444489cc5cd",
-  "source_blob_sha": "4d4be80cf394093b013432fd2f26680d914624df",
+  "source_commit": "87ae6434fe8e063ae56be1bc67fb372c6736ea4c",
+  "source_blob_sha": "f60ab2d2c7de809fd299267b8457cc382e0c95ce",
   "snapshot_date": "2026-12-15",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b201a3a7bff5b088d1146c1",
+      "title": "Нейросеть помогла внуку решить извечную проблему пожилых владельцев смартфонов",
+      "dzen_url": "https://dzen.ru/a/ayAaOnv_WwiNEUbB",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Теперь пожилым родственникам можно менять настройки телефона, даже находясь в другом городе. 6 декабря пользователь X под псевдонимом Car Salesman рассказал, как с помощью нейросети Claude переделал смартфон Xiaomi для своих бабушки и дедушки. Он избавился от лишних приложений, заменил стандартный домашний экран крупными кнопками и заблокировал возможность случайно убавить громкость звонка или отключить интернет. Пуб",
+      "published_at_utc": "2026-12-15T04:00:47+00:00"
+    },
     {
       "dzen_id": "6b1ffdc17bff5b088d10e622",
       "title": "В китайском парке развлечений уже работают 500 роботов, а теперь их хотят выпустить в город",
