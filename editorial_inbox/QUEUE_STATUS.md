@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 11 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 13 · **Заблокированы:** 0 · **Опубликованы через site-first:** 451
+**В очереди:** 12 · **Готовы:** 0 · **Ждут интервал:** 12 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 12 · **Заблокированы:** 0 · **Опубликованы через site-first:** 451
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -23,6 +23,7 @@
 | **9** | [Не выбрасывайте старый жёсткий диск: он ещё может пригодиться для спасения искусственного интеллекта](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openface-torrent-ai-archive-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 15:07 (Усть-Катав)**; пауза до 15.12.2026 18:22 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openface-torrent-ai-archive-20261211.webp) |
 | **10** | [Добрые нейросети объединились и перевоспитали своих непослушных сородичей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ibm-ai-peer-pressure-20261210.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 17:07 (Усть-Катав)**; пауза до 15.12.2026 18:22 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ibm-ai-peer-pressure-20261210.webp) |
 | **11** | [Кибератаки с применением ИИ затронули 17 американских штатов. В Мэриленде объявили чрезвычайное положение](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/maryland-ai-cyberattacks-emergency-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 19:07 (Усть-Катав)**; пауза до 15.12.2026 18:22 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/maryland-ai-cyberattacks-emergency-20261211.webp) |
+| **12** | [Нейросеть OpenAI создала игру с разрушаемым городом и продолжает обновлять её, пока автор спит](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-aftershock-game-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 16.12.2026 21:07 (Усть-Катав)**; пауза до 15.12.2026 18:22 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/gpt-63-astra-aftershock-game-20261211.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -41,7 +42,6 @@
 | [Нейросеть отправили взламывать компьютер, а она засела за игру](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tracebit-ai-hackers-game-decoys-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 11:01 | Нет |
 | [Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/unitree-robotskills-claude-sandwich-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 11:02 | Нет |
 | [Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wikimedia-ai-hardware-costs-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 11:43 | Нет |
-| [Нейросеть OpenAI создала игру с разрушаемым городом и продолжает обновлять её, пока автор спит](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-aftershock-game-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 12:00 | Нет |
 | [Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/brox-ai-doctor-clones-20261214.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 12:18 | Нет |
 
 ## Опубликованы через site-first — новые сверху
