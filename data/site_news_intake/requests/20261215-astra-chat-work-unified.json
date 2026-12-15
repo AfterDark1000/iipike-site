@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "OpenAI убирает вкладку Work: обложки и код теперь расходуют общий лимит ChatGPT и Codex",
+      "source_url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+      "summary": "14 декабря OpenAI объявила поэтапное объединение Chat и Work для Plus, Pro и Business. Инструменты Work доступны в обычной беседе при Medium и выше. Продвинутое рассуждение, генерация изображений и задачи Codex расходуют общий лимит. Текстовый Instant, в том числе с поиском, анализом файлов и Python, лимит не расходует, пока режим не повысится; автоматическое повышение можно отключить в Settings → General → Higher Intelligence. Codex остаётся отдельным интерфейсом в десктопном приложении.",
+      "origin": "Астра",
+      "priority": "normal"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "pool_id": "n-4851d643be94f179",
+      "sequence": 1365,
+      "group": "south_korea_ai_for_all_20261214"
+    }
+  ]
+}

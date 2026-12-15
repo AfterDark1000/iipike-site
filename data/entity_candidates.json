@@ -131,6 +131,10 @@
         {
           "article_id": "feng-ji-ai-civilization-dividends-20261127",
           "source_url": "https://www.waytoagi.com/kb/columns/o027wbnoiimebokqb86cichwnkc"
+        },
+        {
+          "article_id": "gpt-63-astra-autonomous-films-20261212",
+          "source_url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes"
         }
       ]
     },
@@ -239,6 +243,10 @@
         {
           "article_id": "ai-models-day-20261210-14",
           "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+        },
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
         }
       ]
     },
@@ -395,6 +403,102 @@
         {
           "article_id": "openface-torrent-ai-archive-20261211",
           "source_url": "https://openface.co/"
+        }
+      ]
+    },
+    {
+      "key": "unitree",
+      "name": "Unitree Robotics",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+        }
+      ]
+    },
+    {
+      "key": "peking-university",
+      "name": "Peking University",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+        }
+      ]
+    },
+    {
+      "key": "wikimedia-foundation",
+      "name": "Wikimedia Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "wikimedia-ai-hardware-costs-20261211",
+          "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+        }
+      ]
+    },
+    {
+      "key": "spawn",
+      "name": "Spawn",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "gpt-63-astra-aftershock-game-20261211",
+          "source_url": "https://www.spawn.co/@mattshumer/aftershock"
+        }
+      ]
+    },
+    {
+      "key": "brox",
+      "name": "Brox",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://brox.ai/pharma/"
+        }
+      ]
+    },
+    {
+      "key": "pfizer",
+      "name": "Pfizer",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ]
+    },
+    {
+      "key": "cognition",
+      "name": "Cognition",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://devin.ai/blog/outcomes-and-budgets"
+        }
+      ]
+    },
+    {
+      "key": "infowatch",
+      "name": "InfoWatch",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "github-russia-international-traffic-20261214",
+          "source_url": "https://www.bfm.ru/news/626618"
         }
       ]
     }
@@ -956,6 +1060,149 @@
         {
           "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
           "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+        }
+      ]
+    },
+    {
+      "key": "unitree-robotskills",
+      "name": "RobotSkills",
+      "company": "unitree",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+        }
+      ]
+    },
+    {
+      "key": "pyrua-coder",
+      "name": "PyRUA-Coder",
+      "company": "peking-university",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "unitree-robotskills-claude-sandwich-20261211",
+          "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+        }
+      ]
+    },
+    {
+      "key": "wikipedia",
+      "name": "Wikipedia",
+      "company": "wikimedia-foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "wikimedia-ai-hardware-costs-20261211",
+          "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+        }
+      ]
+    },
+    {
+      "key": "brox-lilith",
+      "name": "Lilith",
+      "company": "brox",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://reports.brox.ai/insights/physicians-rely-on-an-ai-trial-summary-only-when-every-number-links-to-the-paper"
+        }
+      ]
+    },
+    {
+      "key": "openai-skydive",
+      "name": "ChatGPT Skydive",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://openai.com/index/meet-skydive/"
+        }
+      ]
+    },
+    {
+      "key": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "company": "deepseek",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://api-docs.deepseek.com/news/news261214/"
+        }
+      ]
+    },
+    {
+      "key": "seed3d",
+      "name": "Seed3D",
+      "company": "bytedance",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control"
+        }
+      ]
+    },
+    {
+      "key": "sensenova-6-9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "company": "sensetime",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+        }
+      ]
+    },
+    {
+      "key": "fish-audio-realtime1-mini",
+      "name": "Fish Audio Realtime1-Mini",
+      "company": "fish-audio",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://fish.audio/blog/fish-audio-realtime1-mini"
+        }
+      ]
+    },
+    {
+      "key": "grok-bot",
+      "name": "Grok Bot",
+      "company": "xai",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://grok.com/product/bot/changelog"
+        }
+      ]
+    },
+    {
+      "key": "devin",
+      "name": "Devin",
+      "company": "cognition",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261214",
+          "source_url": "https://devin.ai/blog/outcomes-and-budgets"
         }
       ]
     }

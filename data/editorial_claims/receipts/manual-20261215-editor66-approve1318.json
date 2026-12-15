@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261215-editor66-approve1318.json",
+  "request_sha256": "00624ea1a85fcf8320e29486fbb680a57c07dbc82982da9fa06ca5a4538b511f",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-10d291f4a48378d7",
+  "pool_sequence": 1318,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-15T05:57:03.414331+00:00",
+  "note": "Утверждено главредом 15.12.2026. Объединены №1318 и №1350. Перелинковка заменена на согласованную статью о четырёх физических экспериментах с ИИ, соцпосты сохранены без изменений.",
+  "merged_members": [
+    {
+      "pool_id": "n-0e5d51fc8f87a430",
+      "pool_sequence": 1350,
+      "article_id": "unitree-robotskills-claude-sandwich-20261211"
+    }
+  ]
+}

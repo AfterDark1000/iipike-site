@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1347,
+      "pool_id": "n-844da7c32849a7b9",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "astra_game_prototypes_20261214",
+      "group_primary": 1347
+    },
+    {
+      "sequence": 1343,
+      "pool_id": "n-e2bbe310b2770e8c",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "astra_game_prototypes_20261214",
+      "group_primary": 1347
+    }
+  ]
+}

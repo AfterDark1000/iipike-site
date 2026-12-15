@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "request": "manual-editor72-models-20261214-approve01.json",
+  "request_sha256": "93103872ea4e373f474ba7de1fac7ab0ffc2894d11282821205cf7d99a738609",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-db0dc8bb8f489155",
+  "pool_sequence": 1374,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-15T07:01:09.197147+00:00",
+  "note": "Проверены 11 релизов 14.12: Skydive macOS Pro вне ЕЭЗ/UK/CH, Business Premium, OSWorld 2.1 ~2 против 11 мин; Gemini Agent 4 страны, Live глобально 70+ языков, фон; DeepSeek V4.1 Flash web/app/API, веса HF, ПК через оболочку; Fish 35B/3B, отдельный синтез, Community 1.1 <$500k и hosted отдельная лицензия; Kling 4.5 Preview 45с, черновик 480p/финал 1080p, подписчики; Seed3D 3.0 8K PBR, API BytePlus запланирован; SenseNova 6.9 Flash Blender/Code2Video, API 1/4 юаня за млн; Claude Widgets beta Pro/Max/Ultra, 15–60 мин, расход лимита; Siri 27.3 beta, дневные лимиты, русский не указан; Grok Bot 1.11.3 официальный changelog 14.12, docs индексируется, открытие не удалось; Devin Outcomes/Budgets, $8млн потенциально, CI 13→4 мин по данным Cognition. Каталог: пред. выпуск 10–14.12, Fish Live 3, Kling 4.0, DeepSeek 1017 — предыстория, не дубли. Все 11 в группе, оригиналы доступны или подтверждены официальным журналом. Права иллюстраций не подтверждены. Главред утвердил полный выпуск из 11 новинок; статья и социальные очереди сохранены.",
+  "merged_members": [
+    {
+      "pool_id": "n-016b890a6914cff8",
+      "pool_sequence": 1375,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-f6243db8f5221e9f",
+      "pool_sequence": 1376,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-9705a3d9df85fc57",
+      "pool_sequence": 1377,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-0a342d609a9e0f1e",
+      "pool_sequence": 1378,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-19553f10d2c5555b",
+      "pool_sequence": 1379,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-d6208c5a69cfef1f",
+      "pool_sequence": 1380,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-02f5b25d105574f2",
+      "pool_sequence": 1381,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-76f64132a81d68b5",
+      "pool_sequence": 1382,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-cb1661e09dd7ecb6",
+      "pool_sequence": 1383,
+      "article_id": "ai-models-day-20261214"
+    },
+    {
+      "pool_id": "n-2901b4b219835810",
+      "pool_sequence": 1384,
+      "article_id": "ai-models-day-20261214"
+    }
+  ]
+}
