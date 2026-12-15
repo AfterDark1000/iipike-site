@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-09-20261215-next-after-1227.json",
+  "request_sha256": "1b1b7cad6a1f10189fc5d0806f12a7a2cde4ba4537d06af5ee7df42f4ec23789",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-b3b6365ca4a66d91",
+      "pool_sequence": 1228,
+      "title": "Perplexity разрешила людям и нескольким ИИ-агентам одновременно работать над одним проектом",
+      "source_url": "https://aienews.org/digest/2026-12-10",
+      "claimed_at": "2026-12-15T06:06:00+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a35f89e0d301f3d5",
+      "pool_sequence": 1229,
+      "title": "Claude сможет отправлять рабочие письма и сообщения в Microsoft Teams",
+      "source_url": "https://aienews.org/digest/2026-12-10",
+      "claimed_at": "2026-12-15T06:06:00+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5b173235eb5d919c",
+      "pool_sequence": 1230,
+      "title": "Google начала раскрывать владельцам сайтов статистику взаимодействия с ИИ-поиском через API",
+      "source_url": "https://www.seroundtable.com/recap-12-09-2026-42725.html",
+      "claimed_at": "2026-12-15T06:06:00+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-fa765d2f5d6bce2f",
+      "pool_sequence": 1231,
+      "title": "Министр науки предложил полностью перестроить российские вузы из-за нейросетей",
+      "source_url": "https://www.interfax.ru/amp/1134342",
+      "claimed_at": "2026-12-15T06:06:00+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-394475ebb23c8637",
+      "pool_sequence": 1237,
+      "title": "Meta создала универсальную нейросеть для изучения человеческого мозга",
+      "source_url": "https://github.com/facebookresearch/universal-brain",
+      "claimed_at": "2026-12-15T06:06:00+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
