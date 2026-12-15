@@ -35,7 +35,7 @@ class SearchIndexingTests(unittest.TestCase):
         expected = ([BASE + "/", BASE + "/articles/"] +
                     ([BASE + "/dossier/"] if (ROOT / "dossier/index.html").is_file() else []) +
                     ([BASE + "/models-of-day/"] if (ROOT / "models-of-day/index.html").is_file() else []) +
-                    [BASE + "/" + rel for rel in ("tools/prognoznik/", "tools/prognoznik/android/")
+                    [BASE + "/" + rel for rel in ("tools/", "tools/prognoznik/", "tools/prognoznik/android/")
                      if (ROOT / rel / "index.html").is_file()] +
                     [BASE + "/rubrics/" + key + "/" for key in populated(self.records)] +
                     ([BASE + "/topics/"] +
@@ -121,6 +121,15 @@ class SearchIndexingTests(unittest.TestCase):
         self.assertIn("<link>https://iipike.ru/articles/google-search-ai-links/</link>", self.feed)
         # An existing RSS item's GUID must not change when changing hosting domains.
         self.assertIn('<guid isPermaLink="true">https://afterdark1000.github.io/iipike-site/articles/google-search-ai-links/</guid>', self.feed)
+
+    def test_tools_directory_navigation(self):
+        menu = re.search(r'<nav class="menu home-menu"[^>]*>(.*?)</nav>', self.home, re.S)[1]
+        self.assertIn('href="tools/">Инструменты</a>', menu)
+        self.assertIn('Справочник</a>', menu)
+        page = (ROOT / "tools/index.html").read_text(encoding="utf-8")
+        self.assertIn('rel="canonical" href="https://iipike.ru/tools/"', page)
+        self.assertIn('href="prognoznik/"', page)
+        self.assertIn("<loc>https://iipike.ru/tools/</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
 
     def test_prognoznik_discovery_and_metadata(self):
         from scripts.publish_approved_article import render_sitemap
