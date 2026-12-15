@@ -19750,12 +19750,12 @@
       "summary": "11 декабря: библиотека Unitree RobotSkills; вторичный источник, проверить оригинал.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-12T19:35:04+00:00",
       "review_started_at": "2026-12-15T05:57:03.414331+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Проверено: №1318 + №1350, группа verified_1318_1350. Unitree 11.12 показала RobotSkills для R1-D/G1-D/R1-7a: SKILL.md и код, без дополнительного обучения модели; демо ускорено, комплексная уборка спальни ещё не валидирована. Первичные логи бутерброда: пять завершённых запусков 26,9–69 мин, $8,07–32,02 за модель; fastest 26,9 min $10,11, отдельные неудачные захваты исключены из таблицы; https://github.com/unitreerobotics/unitree_robotskills/blob/main/skills/r1d-sandwich/references/RESULTS.md ; https://github.com/unitreerobotics/unitree_robotskills ; https://www.youtube.com/watch?v=-fgTYV2K5ZQ . PyRUA-Coder 1.0: препринт 10.12, API и код оболочки объявлены 12.12 https://github.com/DAGroup-PKU/PyRUA-Lean ; https://arxiv.org/abs/2612.17172 ; https://dagroup-pku.github.io/PyRUA-Lean/coder/ ; исследовательская модель обучалась только в симуляции, ~1 с на цикл вывода, 7/10 укладка кубиков и 8/10 поиск игрушки на ранее незнакомом Franka, 99,6 и 108,8 с среднее успешных попыток. Не сравнивать скорость разных заданий напрямую. Архив: https://dzen.ru/a/ax4DsHv_WwiNC2il (прямая страница недоступна); связь через миниатюрную модель управления роботами. Готовится к утверждению, обе записи охвачены."
+      "closed_at": "2026-12-15T06:03:50+00:00",
+      "article_id": "unitree-robotskills-claude-sandwich-20261211",
+      "note": "Утверждено главредом 15.12.2026. Объединены №1318 и №1350. Перелинковка заменена на согласованную статью о четырёх физических экспериментах с ИИ, соцпосты сохранены без изменений."
     },
     {
       "id": "n-1349a0415224ea4c",
@@ -20230,12 +20230,12 @@
       "summary": "Сообщение 12 декабря об исследовательском доступе к PyRUA-Coder 1.0; препринт старше, требуется подтвердить дату открытия доступа и результаты.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-13T14:14:47+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-15T06:03:51+00:00",
+      "article_id": "unitree-robotskills-claude-sandwich-20261211",
+      "note": "Объединено с №1318, article_id=unitree-robotskills-claude-sandwich-20261211"
     },
     {
       "id": "n-1dd0f765fb44e312",
