@@ -449,6 +449,30 @@
           "source_url": "https://www.spawn.co/@mattshumer/aftershock"
         }
       ]
+    },
+    {
+      "key": "brox",
+      "name": "Brox",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://brox.ai/pharma/"
+        }
+      ]
+    },
+    {
+      "key": "pfizer",
+      "name": "Pfizer",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1047,6 +1071,19 @@
         {
           "article_id": "wikimedia-ai-hardware-costs-20261211",
           "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+        }
+      ]
+    },
+    {
+      "key": "brox-lilith",
+      "name": "Lilith",
+      "company": "brox",
+      "status": "candidate",
+      "first_seen": "2026-12-15",
+      "evidence": [
+        {
+          "article_id": "brox-ai-doctor-clones-20261214",
+          "source_url": "https://reports.brox.ai/insights/physicians-rely-on-an-ai-trial-summary-only-when-every-number-links-to-the-paper"
         }
       ]
     }
