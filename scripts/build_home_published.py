@@ -10,6 +10,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.site_home import plan_home
+from scripts.site_models_day import archive_outputs
 
 
 def main():
@@ -20,7 +21,10 @@ def main():
     records = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))
     before = html.read_text(encoding="utf-8")
     after, images = plan_home(before, records, root=ROOT, generate=not args.check)
+    archives = archive_outputs(ROOT, records)
     if args.check:
+        if any(path.read_text(encoding='utf-8') != body for path, body in archives.items()):
+            parser.exit(1, 'Models-of-day archive needs regeneration\n')
         if before != after:
             parser.exit(1, "Homepage site articles need regeneration: python3 scripts/build_home_published.py\n")
         print("Homepage article list is current")
@@ -29,6 +33,8 @@ def main():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(contents)
         html.write_text(after, encoding="utf-8")
+        for path, body in archives.items():
+            path.write_text(body, encoding='utf-8')
         print("Homepage first-party articles updated")
 
 

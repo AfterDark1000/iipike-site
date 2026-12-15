@@ -184,6 +184,36 @@ jobs:
           }
           if {'scripts/home_images.py', 'scripts/site_home.py'} <= set(changed) <= home_image_scope:
               exact.update(home_image_scope)
+          # N1: only the reviewed production series scope; full canonical checks above remain mandatory.
+          models_day_scope = {
+              '.github/workflows/article-edits.yml',
+              '.github/workflows/homepage-focus-refresh.yml',
+              '.github/workflows/homepage-safety.yml',
+              'assets/models-day.css',
+              'data/home_focus.json',
+              'index.html',
+              'models-of-day/index.html',
+              'scripts/build_home_published.py',
+              'scripts/build_sitemap.py',
+              'scripts/home_images.py',
+              'scripts/publish_approved_article.py',
+              'scripts/site_article_edits.py',
+              'scripts/site_first_release_pr.py',
+              'scripts/site_home.py',
+              'scripts/site_models_day.py',
+              'sitemap.xml',
+              'tests/test_homepage.py',
+              'tests/test_models_day.py',
+              'tests/test_search_indexing.py',
+              '.github/workflows/entity-directory-safety.yml',
+          }
+          if {'scripts/site_models_day.py', 'tests/test_models_day.py',
+              'models-of-day/index.html'} <= set(changed) <= models_day_scope:
+              from pathlib import Path
+              from scripts.site_models_day import render_archive
+              records = json.load(open('news.json', encoding='utf-8'))
+              assert Path('models-of-day/index.html').read_text(encoding='utf-8') == render_archive(records)
+              exact.update(models_day_scope)
           # Reviewed freshness ordering: only pool selection, intake, view and tests.
           # No changes to live pool data, article files or publication queues.
           pool_freshness_scope = {

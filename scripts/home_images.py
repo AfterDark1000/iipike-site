@@ -13,6 +13,7 @@ QUALITY = 78
 ROLES = {
     "feature": ((480, 768, 1200), "(max-width: 700px) calc(100vw - 32px), (max-width: 1000px) calc((100vw - 66px)*0.615), (max-width: 1320px) calc((100vw - 98px)*0.39), 470px"),
     "small": ((160, 320, 640), "(max-width: 700px) 110px, (max-width: 1000px) calc((100vw - 66px)*0.307 - 7px), (max-width: 1320px) calc((100vw - 98px)*0.175 - 11px), 205px"),
+    "models": ((320, 480, 800), "(max-width: 700px) calc((100vw - 32px)*0.4), (max-width: 1320px) calc((100vw - 100px)/3), 407px"),
     "focus": ((240, 480, 640), "(max-width: 700px) calc((100vw - 44px)/2), (max-width: 1000px) calc((100vw - 62px)/2), (max-width: 1320px) calc((100vw - 118px)/4), 301px"),
     "dossier": ((480, 768, 1200), "(max-width: 760px) calc(100vw - 76px), 360px"),
     "switch": ((160, 240), "(max-width: 760px) 70px, 86px"),
@@ -23,9 +24,9 @@ NAME = re.compile(r"[a-f0-9]{64}-[1-9][0-9]{0,3}x[1-9][0-9]{0,4}\.webp\Z")
 IMAGE = re.compile(r'<img\b[^>]*>')
 SRC = re.compile(r'\bsrc="([^"]+)"')
 ATTR = re.compile(r'\s(?:src|srcset|sizes|width|height|loading|fetchpriority|decoding)="[^"]*"')
-ROLE = re.compile(r'class="(home-feature-image|home-site-post|home-focus-image|dossier-card-art|dossier-thumb)(?:\s|")')
-ROLE_MAP = dict(zip(("home-feature-image","home-site-post","home-focus-image","dossier-card-art","dossier-thumb"),
-                    ("feature","small","focus","dossier","switch")))
+ROLE = re.compile(r'class="(home-feature-image|home-site-post|home-focus-image|models-day-card|dossier-card-art|dossier-thumb)(?:\s|")')
+ROLE_MAP = dict(zip(("home-feature-image","home-site-post","home-focus-image","models-day-card","dossier-card-art","dossier-thumb"),
+                    ("feature","small","focus","models","dossier","switch")))
 
 def enabled(root):
     """Missing config means OFF; malformed config fails safe, never blocks release."""

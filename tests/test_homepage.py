@@ -77,7 +77,9 @@ class HomepageTests(unittest.TestCase):
         self.assertTrue(visible_date in self.html or visible_date.upper() in self.html)
         self.assertNotIn("ПИЛОТНЫЙ ВЫПУСК", self.html)
         self.assertNotIn("Полная новостная лента ХПИИ сейчас выходит в Дзене", self.html)
-        for item in sorted_published(records)[:5]:
+        from scripts.site_models_day import model_rows
+        series = {r['id'] for r in model_rows(records)}
+        for item in [r for r in sorted_published(records) if r['id'] not in series][:5]:
             self.assertIn('href="' + item["url"] + '"', self.html)
 
     def test_v1_menu_and_no_legacy_sections(self):

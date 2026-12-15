@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 from scripts.site_dossier import plan_home_dossier
 from scripts.home_images import plan_home_images
+from scripts.site_models_day import START as MODELS_START, END as MODELS_END, model_rows, home_section as models_section
 from scripts.site_rubrics import RUBRICS, publication_date, publication_date_caps, publication_sort_key, publication_label
 
 START = "<!-- HPII_PUBLISHED_SECTION_START -->"
@@ -96,9 +97,9 @@ def render_focus_section(records, focus_items):
   </section>'''
 
 
-def render_home_section(records, focus_items=()):
+def render_home_section(records, focus_items=(), excluded=()):
     """Return current first-party stories, avoiding duplication of pinned items."""
-    pinned = set(active_focus_ids(records, focus_items))
+    pinned = set(active_focus_ids(records, focus_items)) | set(excluded)
     ordered = [row for row in sorted_published(records) if row["id"] not in pinned]
     if not ordered:
         ordered = sorted_published(records)
@@ -167,10 +168,15 @@ def plan_home(existing_html, records, *, root=None, generate=False, regenerate=f
             raise ValueError("Homepage section boundaries must be unique: " + first)
     outputs = {}
     updated = existing_html
-    for first, last, section in (
-        (START, END, render_home_section(records, focus_items)),
-        (FOCUS_START, FOCUS_END, render_focus_section(records, focus_items)),
-    ):
+    models_enabled = MODELS_START in existing_html or MODELS_END in existing_html
+    excluded = {r['id'] for r in model_rows(records)} if models_enabled else set()
+    sections = [(START, END, render_home_section(records, focus_items, excluded)),
+                (FOCUS_START, FOCUS_END, render_focus_section(records, focus_items))]
+    if models_enabled:
+        if existing_html.count(MODELS_START) != 1 or existing_html.count(MODELS_END) != 1:
+            raise ValueError('Models-of-day section boundaries must be unique')
+        sections.append((MODELS_START, MODELS_END, models_section(records, active_focus_ids(records, focus_items))))
+    for first, last, section in sections:
         projected, images = plan_home_images(root, section, records, generate=generate,
                                             regenerate=regenerate)
         outputs.update(images)

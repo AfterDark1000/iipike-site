@@ -48,6 +48,7 @@ RETRY_BLOCKING_PATHS = (
     "scripts/run_article_release_tests.py",
     "scripts/site_first_inbox.py", "scripts/publish_approved_article.py",
     "scripts/site_entities.py", "scripts/site_release_quarantine.py",
+    "scripts/site_home.py", "scripts/site_models_day.py", "scripts/home_images.py",
     "scripts/site_rich_text.py", "scripts/dzen_table_images.py",
     "scripts/social_release_delay.py", "scripts/refresh_delayed_rss.py",
     "data/social_release_delays.json", "data/rss_release_watermarks.json",
@@ -224,7 +225,7 @@ def proposed_changes():
                "assets/editorial/", "assets/vk/", "assets/dzen/", "content/approved/", "articles/",
                "rubrics/", "topics/", "entities/")
     exact = {"news.json", "feed.xml", "dzen-rss.xml", "vk-rss.xml", "sitemap.xml", "index.html",
-             "data/entity_registry.json"}
+             "data/entity_registry.json", "models-of-day/index.html"}
     from scripts.home_images import is_home_derivative
     changed = []
     for row in output:
@@ -328,6 +329,13 @@ def auto_publish_site(story_id, base_sha, source_paths):
     # Allow regeneration but never require an unrelated site release to
     # change an otherwise valid Dzen export.
     optional_files = {"dzen-rss.xml", "vk-rss.xml", f"assets/vk/{story_id}.jpg"}
+    from scripts.site_models_day import ARCHIVE, render_archive
+    if ARCHIVE.as_posix() in changed:
+        records = json.loads(Path("news.json").read_text(encoding="utf-8"))
+        if (not git("ls-tree", base_sha, "--", ARCHIVE.as_posix()).stdout.strip()
+                or ARCHIVE.read_text(encoding="utf-8") != render_archive(records)):
+            raise ValueError("Refusing invalid models-of-day archive update")
+        optional_files.add(ARCHIVE.as_posix())
     # JPEG derivatives are allowed only for the newly approved cover and
     # exact compiler-approved inline illustration names.
     optional_files.add(f"assets/dzen/{story_id}/cover.jpg")

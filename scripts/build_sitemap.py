@@ -32,6 +32,11 @@ def get_urls():
         if f'rel="canonical" href="{BASE}/dossier/"' not in dossier.read_text(encoding="utf-8"):
             raise ValueError("Invalid Dossier canonical")
         urls.append(BASE + "/dossier/")
+    models = ROOT / "models-of-day/index.html"
+    if models.is_file():
+        if f'rel="canonical" href="{BASE}/models-of-day/"' not in models.read_text(encoding="utf-8"):
+            raise ValueError("Invalid models-of-day canonical")
+        urls.append(BASE + "/models-of-day/")
     for key in populated(records):
         if not (ROOT / "rubrics" / key / "index.html").is_file():
             raise ValueError(f"Rubric HTML missing: {key}")
