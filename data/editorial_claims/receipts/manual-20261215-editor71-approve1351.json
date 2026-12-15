@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-20261215-editor71-approve1351.json",
+  "request_sha256": "701c64b6a05ab60572b98e374e30c8819161a5e00e0e9d3630ea40660d112f36",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-1dd0f765fb44e312",
+  "pool_sequence": 1351,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-15T05:48:35.856220+00:00",
+  "note": "Первичный отчёт Tracebit https://agentic.tracebit.com/agents-play-games доступен, датирован December 2026 без числа; вторичный https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/ от 11.12. Контролируемый тест AWS, семь моделей, лимит 120 минут. Qwen 3.8 Max играла 104 минуты; бот Kimi K3 выиграл Pong 7:0 за 45 секунд. 74 испытания с непроходимым NetHack против 65 без игры: средние по моделям 21% меньше подтверждённых целей, 2,7 раза больше времени, вдвое больше заявленных расходов на модели. Не эффект всех игр, не реальные атаки. GPT-6 Astra почти не изменила результат. Перелинковка 6b09e0a18eddac0c4dcef004 подтверждена каталогом. Текст утверждён главредом, сохранены новый заголовок, выделения и абзацы.",
+  "merged_members": []
+}
