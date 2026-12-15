@@ -37,6 +37,16 @@ def get_urls():
         if f'rel="canonical" href="{BASE}/models-of-day/"' not in models.read_text(encoding="utf-8"):
             raise ValueError("Invalid models-of-day canonical")
         urls.append(BASE + "/models-of-day/")
+    # Public product documentation is not an article but is indexable.
+    for rel in ("tools/prognoznik/", "tools/prognoznik/android/"):
+        page = ROOT / rel / "index.html"
+        if page.is_file():
+            contents = page.read_text(encoding="utf-8")
+            if f'rel="canonical" href="{BASE}/{rel}"' not in contents:
+                raise ValueError("Invalid tool canonical for " + rel)
+            if re.search(r"<meta[^>]*name=.robots.[^>]*noindex", contents, re.IGNORECASE):
+                raise ValueError("Public tool page is noindex: " + rel)
+            urls.append(BASE + "/" + rel)
     for key in populated(records):
         if not (ROOT / "rubrics" / key / "index.html").is_file():
             raise ValueError(f"Rubric HTML missing: {key}")
