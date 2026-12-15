@@ -41,3 +41,22 @@
 .hpi-consent-actions button:focus-visible{outline:3px solid #e54731;outline-offset:3px}
 @media(max-width:600px){.hpi-consent-panel{bottom:10px;right:10px;width:calc(100vw - 20px);padding:14px 15px}.hpi-consent-actions{justify-content:stretch}.hpi-consent-actions button{flex:1}}
 .prognoznik-analytics-settings{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+
+/* Public release and illustrated manual installation */
+.primary-download{display:inline-block;background:#ffc17e;color:#252525;font-weight:800;text-decoration:none;border-radius:12px;padding:13px 20px;margin-top:19px;box-shadow:0 4px 14px #0002}
+.primary-download:hover{background:#ffd19f}
+.section-kicker{font-size:.72rem;font-weight:800;letter-spacing:.14em;color:var(--accent);margin-bottom:6px}
+.install-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.install-steps .panel{position:relative;padding:22px 22px 22px 68px;min-width:0}
+.guide-number{position:absolute;left:18px;top:20px;display:grid;place-items:center;width:36px;height:36px;background:#fce9d8;color:#9a4115;font-weight:800;border-radius:50%}
+.guide-download{display:inline-block;margin-top:14px;font-weight:750}.browser-address{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid var(--line);font-size:.86rem}
+.browser-address:last-child{border:0}code{font-size:.88em;background:#f2f0ed;padding:2px 5px;border-radius:5px;overflow-wrap:anywhere}
+.guide-ui{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:10px;margin:15px 0 5px;padding:12px;background:#f7f7f7;font-size:.82rem}
+.guide-ui>span{display:flex;justify-content:space-between;align-items:center}.guide-switch{background:#2259aa;color:white;border-radius:20px;padding:0 5px 0 14px}.guide-ui strong{display:block;border:1px solid #9cb4d9;color:#1d4a8d;border-radius:6px;padding:6px 10px;text-align:center;background:#fff}
+.manual-notice{background:#f8f6ef}.checksum{margin:14px 0 0;background:transparent;padding:10px 12px}.checksum code{display:block;margin-top:10px;overflow-wrap:anywhere}
+.dashboard-demo{max-width:760px;margin:20px auto;background:#fff;padding:18px;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 25px #2326290b}
+.dashboard-demo-head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.dashboard-demo-head small{color:var(--muted)}
+.dashboard-demo-net{background:#232629;color:#b4f1cd;border-radius:12px;padding:18px;display:grid;gap:3px}.dashboard-demo-net strong{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.2}.dashboard-demo-net small{color:#ddd}.dashboard-demo-net span{font-size:.85rem}
+.dashboard-demo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}.dashboard-demo-grid>div{background:#edf1f4;border-radius:10px;padding:10px;min-width:0;display:flex;flex-direction:column;gap:4px}.dashboard-demo-grid>div:nth-child(2){background:#eaf5ed;color:#185c3d}.dashboard-demo-grid>div:nth-child(3){background:#eaf1fb}.dashboard-demo-grid>div:nth-child(4){background:#fff4d9;color:#765012}.dashboard-demo-grid small{font-size:.72rem;line-height:1.35}.dashboard-demo-grid strong{font-size:clamp(1.15rem,3vw,1.65rem);line-height:1.2}
+.dashboard-features .panel:nth-child(2){background:#eef6f1}.dashboard-features .panel:nth-child(3){background:#f2eff9}
+@media(max-width:700px){.install-steps{grid-template-columns:1fr}.dashboard-demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.install-steps .panel{padding:18px 18px 18px 61px}.guide-number{left:14px;top:17px}}
