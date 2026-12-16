@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "889d0c6ef552bb6502383fe697673df21a1275a6",
-  "source_blob_sha": "8ffcec40c43c8ebd90fb994746d73759bc8481ef",
+  "source_commit": "ace29021b363c7fd0fe575457d998106f7ebdb7f",
+  "source_blob_sha": "1ace30ad0f2669aa02f0d24a2884313cbde2a129",
   "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
       "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
+    {
+      "dzen_id": "6b21aa6bc869a865ec601be6",
+      "title": "Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля",
+      "dzen_url": "https://dzen.ru/a/ayGqa8hpqGXsYBvm",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В компании считают, что разработчики искусственного интеллекта уже не справляются с контролем над собственными технологиями. 8 декабря президент Microsoft Брэд Смит представил план регулирования искусственного...",
+      "published_at_utc": "2026-12-16T13:31:31+00:00"
     },
     {
       "dzen_id": "6b218b0cc77e7d324b350b3d",
