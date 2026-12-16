@@ -1,0 +1,21 @@
+name = "hpii-prognoznik-downloads"
+main = "src/index.mjs"
+compatibility_date = "2026-11-17"
+workers_dev = true
+preview_urls = false
+keep_vars = true
+
+[observability]
+enabled = false
+
+[vars]
+PUBLIC_COUNT = "false"
+
+[[durable_objects.bindings]]
+name = "DOWNLOADS"
+class_name = "DownloadAggregate"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DownloadAggregate"]
+# Set STATS_TOKEN as a Worker secret, never commit its value.
