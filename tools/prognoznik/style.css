@@ -81,3 +81,41 @@
 .prognoznik-landing .hero .demo-note{margin-top:5px}.prognoznik-landing .hero .demo-action{margin-bottom:8px}
 @media(max-width:700px){.section-accent{margin-top:20px;padding:16px;border-radius:14px}.section-accent .panel{padding:16px}.section-accent .install-steps .panel{padding:18px 16px 18px 61px}.section-accent .android-step{padding:14px}.section-accent .browser-list{gap:8px}.section-accent .browser-row{padding:12px 6px}.section-accent .dashboard-demo{padding:12px}.prognoznik-landing .hero .primary-download{width:100%;text-align:center}}
 @media(max-width:370px){.section-accent{padding:12px}.section-accent .safety-panel{flex-direction:column}.section-accent .browser-list{grid-template-columns:1fr}}
+
+/* Download CTA: the counted download is primary; recovery remains secondary. */
+.guide-download,.android-inline-download,.android-hero .primary-download{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;max-width:360px;min-height:60px;margin:18px 0 8px;
+  padding:15px 18px;border:1px solid #943c0d;border-radius:13px;
+  background:linear-gradient(160deg,#be561a,#96370c);color:#fff;
+  box-shadow:0 5px 0 #74300e,0 9px 20px #9b41152b;
+  font-size:clamp(1rem,2vw,1.18rem);font-weight:800;line-height:1.3;
+  text-align:center;text-decoration:none;white-space:normal;
+  transition:background .15s,box-shadow .15s,transform .15s;
+}
+.guide-download::before,.android-inline-download::before{
+  content:"↓";font-size:1.45em;line-height:1;flex:none;
+}
+.guide-download:hover,.android-inline-download:hover,.android-hero .primary-download:hover{
+  background:linear-gradient(160deg,#aa4711,#87300a);color:#fff;
+  box-shadow:0 5px 0 #69290b,0 11px 24px #9b411540;transform:translateY(-1px);
+}
+.guide-download:active,.android-inline-download:active,.android-hero .primary-download:active{
+  transform:translateY(3px);box-shadow:0 2px 0 #74300e;
+}
+.guide-download:focus-visible,.android-inline-download:focus-visible,.android-hero .primary-download:focus-visible{
+  outline:3px solid #e78941;outline-offset:5px;
+}
+.guide-download+p.small,.android-inline-download+p.small,.android-hero .primary-download+p.small{
+  margin:14px 0 0;font-size:.8rem;color:var(--muted);line-height:1.5;
+}
+.guide-download+p.small a,.android-inline-download+p.small a{
+  color:inherit;text-decoration-color:#a5a19b;
+}
+.android-hero .primary-download+p.small{color:#d0c8c0}
+.android-hero .primary-download+p.small a{color:inherit}
+@media(prefers-reduced-motion:reduce){
+  .guide-download,.android-inline-download,.android-hero .primary-download{transition:none}
+  .guide-download:hover,.android-inline-download:hover,.android-hero .primary-download:hover,
+  .guide-download:active,.android-inline-download:active,.android-hero .primary-download:active{transform:none}
+}
