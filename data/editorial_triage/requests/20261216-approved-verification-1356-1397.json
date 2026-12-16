@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "verification_approve",
+  "items": [
+    {
+      "pool_id": "n-936a63113e4bb0ba",
+      "sequence": 1356,
+      "revision": 3,
+      "decision": "bomb",
+      "reason": "Утверждено главредом. Самостоятельная практическая история: сравнение 15 моделей на 23 устройствах с русскими командами; четыре модели выполнили все 36 зачётных попыток в конкретной конфигурации. Авторский тест от 14 декабря, малое число повторов, не универсальный рейтинг.",
+      "sources": [
+        {
+          "url": "https://forpes.ru/post/255046",
+          "finding": "Копия авторской статьи с датой, методикой и результатами."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-fe7ed7eec89cb757",
+      "sequence": 1360,
+      "revision": 3,
+      "decision": "short",
+      "reason": "Утверждено главредом. Подтверждено сообщение ИТМО и Сбера от 14 декабря об исследовании стратегического взаимодействия; не называть пресс-релиз первой публикацией работы, новая экспериментальная дельта не установлена.",
+      "sources": [
+        {
+          "url": "https://news.itmo.ru/ru/science/it/news/15156/",
+          "finding": "Официальное сообщение ИТМО."
+        },
+        {
+          "url": "https://digital.sber.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=2ad431e8-3df6-4211-a304-1302327ae36e&regionID=77&type=NEWS",
+          "finding": "Сообщение соавтора."
+        },
+        {
+          "url": "https://neurips.cc/Downloads/2026",
+          "finding": "Название работы в каталоге конференции."
+        },
+        {
+          "url": "https://jalammar.github.io/neurips_2026/p/148921/",
+          "finding": "Авторы и описание работы."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-3ad3d30a9efd6c3b",
+      "sequence": 1362,
+      "revision": 3,
+      "decision": "short",
+      "reason": "Утверждено главредом. Подтверждено авторское заявление Томпсона от 13 декабря о 100% собственной шкалы AGI, не научный консенсус; не смешивать с отдельной оценкой 94–97% моделей.",
+      "sources": [
+        {
+          "url": "https://lifearchitect.ai/agi/",
+          "finding": "Авторская шкала и дата объявления."
+        },
+        {
+          "url": "https://lifearchitect.substack.com/p/agi-100",
+          "finding": "Авторское объяснение двух оценок."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-675a3ea0f1e06969",
+      "sequence": 1363,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждено главредом. Отдельный подтвержденный эксперимент Уиллисона, но тематически близок к недавно утвержденной статье №1309+1344. Вернуться при существенном новом развитии или сравнительном обзоре программной анимации; использовались генератор изображений и код, время и стоимость не установлены.",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "finding": "Оригинальная публикация и описание процесса."
+        },
+        {
+          "url": "https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-autonomous-films-20261212.json",
+          "finding": "Прочитан утвержденный текст №1309+1344; эксперимент Уиллисона отсутствует."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1b04b086a90b8732",
+      "sequence": 1364,
+      "revision": 3,
+      "decision": "short",
+      "reason": "Утверждено главредом. Продолжение №1314+1329: Reuters 14 декабря назвал NASA, Минэнерго и патентное ведомство; не утверждать отдельную волну, не складывать выборки, не заявлять установленный ущерб.",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+          "finding": "Расследование 14 декабря."
+        },
+        {
+          "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889",
+          "finding": "Перепечатка Reuters."
+        },
+        {
+          "url": "https://apnews.com/article/328dbee8ec8a46c53768edc0348f1936",
+          "finding": "Дополнительное освещение и связь с Infrawatch."
+        },
+        {
+          "url": "https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/artex-government-servers-vapor-panda-20261211.json",
+          "finding": "Прочитан утвержденный текст №1314+1329."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-018ed1b6ea54daa7",
+      "sequence": 1368,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом. Практический самостоятельный материал об открытом локальном редакторе Open VFX Studio; пока Windows/NVIDIA, опубликован установщик, но не тестировался. Проверить аппаратные требования, лицензии моделей и платность внешнего агента; бесплатный редактор не означает бесплатные вычисления.",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/generativeAI/comments/1yjxhde/i_created_a_free_ai_video_generator_and_editor/",
+          "finding": "Авторское сообщение в поисковом индексе; прямое открытие не удалось."
+        },
+        {
+          "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
+          "finding": "Репозиторий проекта."
+        },
+        {
+          "url": "https://fervorcreativeai.com/articles/open-vfx-studio-free-ai-video-editor-your-own-agent-local-models-no-credits/",
+          "finding": "Описание установщика и зависимости от внешнего агента."
+        },
+        {
+          "url": "https://agentrank-ai.com/tool/OpenVFXStudio--Open-VFX-Studio/",
+          "finding": "Вторичное указание лицензии AGPL-3.0."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-ecf974ce2821765b",
+      "sequence": 1388,
+      "revision": 3,
+      "decision": "full",
+      "reason": "Утверждено главредом. Самостоятельное исследование признаков воспроизведения тестовых ответов ReverseBench, не доказательство намеренного мошенничества. Уточнить расхождение 13/14 моделей, разграничить строгую оценку и аудит агентами; малый объем выборки и отсутствие репликации.",
+      "sources": [
+        {
+          "url": "https://github.com/nagisanzenin/ReverseBench",
+          "finding": "Методика, контрольные ID, ограничения и результаты."
+        },
+        {
+          "url": "https://www.aib.vote/en/news/reversebench-benchmark-contamination-14-models",
+          "finding": "Сообщение о 336 испытаниях и 8 из 14."
+        }
+      ]
+    },
+    {
+      "pool_id": "n-1dd66371f07e1424",
+      "sequence": 1397,
+      "revision": 3,
+      "decision": "defer",
+      "reason": "Утверждено главредом. 92% — показатель из пресс-релиза Ингосстраха, методика, знаменатель и независимая валидация не раскрыты. Вернуться при появлении методики и независимых данных либо в обоснованном сравнительном медицинском обзоре; не включать в №1161 без согласования.",
+      "sources": [
+        {
+          "url": "https://www.vedomosti.ru/press_releases/2026/12/14/tochnost-rekomendatsii-sistemi-podderzhki-vrachebnih-reshenii-ot-ingosstraha-dostigla-92",
+          "finding": "Пресс-релиз компании."
+        },
+        {
+          "url": "https://www.cnews.ru/news/line/2026-12-14_tochnost_rekomendatsij_sistemy",
+          "finding": "Дата, описание применения."
+        }
+      ]
+    }
+  ]
+}
