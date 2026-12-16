@@ -21247,6 +21247,36 @@
       "article_id": null,
       "note": "",
       "event_date": "2026-12-08"
+    },
+    {
+      "id": "n-4301242bde4fbe09",
+      "sequence": 1416,
+      "title": "Google научила музыкальную нейросеть переделывать один куплет, не трогая всю песню",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+      "summary": "15 декабря Google выпустила Lyria 4. Модель может собрать песню до пяти минут на основе напетого мотива или инструментальной записи. В Flow Music уже можно переделывать отдельные фрагменты и менять инструменты; в приложении Gemini стартовал ранний доступ для подходящих подписчиков Ultra, пока без редактирования.",
+      "origin": "Астра",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-16T03:09:19+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
+    },
+    {
+      "id": "n-28977ac08ecdaddd",
+      "sequence": 1417,
+      "title": "Sakana выпустила открытого конкурента Codex, который распределяет работу между нейросетями",
+      "source_url": "https://sakana.ai/sakana-code-release",
+      "summary": "15 декабря Sakana AI выпустила Sakana Code: открытые движок и CLI под Apache 2.0, приложение для macOS, командная строка для macOS и Linux. По умолчанию используется Fugu Max v2, которая распределяет работу между моделями; доступна и отдельно через платный API. Открыт код агента, не веса Fugu. Сравнения цены и качества пока по тестам компании.",
+      "origin": "Астра",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-16T03:09:19+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": ""
     }
   ]
 }
