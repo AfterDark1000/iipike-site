@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261216-next-after-1267.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-afce53640cc55b89",
+      "pool_sequence": 1269,
+      "title": "Amazon подключила ИИ-агентов к Stripe, PayPal и Amazon Pay",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+      "claimed_at": "2026-12-16T07:00:42+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-e3f1b9532d5eb847",
+      "pool_sequence": 1273,
+      "title": "Музыкантам предложили по 10 долларов за каждую песню, предоставленную для обучения нейросетей",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419407/0/en/landr-opens-its-fair-trade-ai-program-to-artists-across-all-distributors-offering-10-advances-per-eligible-track.html",
+      "claimed_at": "2026-12-16T07:00:42+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-640fe98617a34573",
+      "pool_sequence": 1274,
+      "title": "«Яндекс Такси» зарегистрировало российский ИИ-сервер с двумя терабайтами оперативной памяти",
+      "source_url": "https://www.cnews.ru/news/top/2026-12-10_yandekstaksi_zanyalsya_tyazhelym",
+      "claimed_at": "2026-12-16T07:00:42+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a283a3ed1ddbddd2",
+      "pool_sequence": 1275,
+      "title": "Вредоносную программу для атак на американские водоканалы предположительно написали с помощью ИИ",
+      "source_url": "https://www.dragos.com/blog/turntag-ics-malware-struvite",
+      "claimed_at": "2026-12-16T07:00:42+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-a2d96c207c77abdf",
+      "pool_sequence": 1289,
+      "title": "На Урале школьные дневники хотят заменить Алисой, а проверку работ поручить ИИ",
+      "source_url": "https://newsroom24.ru/ekaterinburg/news/zhizn/2026/news_390657",
+      "claimed_at": "2026-12-16T07:00:42+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
