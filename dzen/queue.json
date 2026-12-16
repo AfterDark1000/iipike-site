@@ -2,79 +2,63 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/ayEcuv_J7GSuQ2kP",
-      "title": "Примерочная без очередей: как нейросети примеряют одежду и меняют причёску",
-      "published_at": "2026-12-15T13:12:38.000Z",
-      "source_name": "У Марии. Приручаем нейросети",
-      "first_seen_at": "2026-12-16T00:05:00.025Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/ayEbsYk96mzNDNt6",
-      "title": "«Под моей крышей». Как ChatGPT попросил отменить подписку",
-      "published_at": "2026-12-15T11:02:01.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-12-16T00:04:59.686Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/axLXQk1jHjJC8ZWx",
-      "title": "Нейросеть для превью: как подготовить обложку для статьи или ролика",
-      "published_at": "2026-12-15T07:02:15.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-12-16T00:04:59.686Z",
-      "source": "dzen_launcher_more"
-    },
-    {
-      "url": "https://dzen.ru/a/ayDRm8ajm3zIdgc5",
-      "title": "Как посчитать, сколько денег и времени вам экономит ChatGPT: мой результат – 6 млн рублей за год + промпт",
-      "published_at": "2026-12-15T05:45:53.000Z",
+      "url": "https://dzen.ru/a/ayIxK-px9B3N8wen",
+      "title": "Персональный гороскоп на 2027 год от ChatGPT: что вас ждет в новом году + промпт",
+      "published_at": "2026-12-16T07:14:55.000Z",
       "source_name": "Наташа Нагорнова",
-      "first_seen_at": "2026-12-16T00:05:00.702Z",
+      "first_seen_at": "2026-12-16T15:08:20.794Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axLXGU_DUwws07gh",
-      "title": "Нейросеть для моды: как собрать образы из фото гардероба",
-      "published_at": "2026-12-15T05:03:06.000Z",
+      "url": "https://dzen.ru/a/axfaoJIsuFIjQLDF",
+      "title": "Нейросеть для подбора причёски: как примерить стрижку на своём фото",
+      "published_at": "2026-12-16T07:02:03.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-16T00:04:59.686Z",
+      "first_seen_at": "2026-12-16T15:08:19.661Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/axLXaf3Nz25qbV4s",
+      "title": "Нейросеть для Roblox: как помочь ребёнку собрать простую игру и проверить код",
+      "published_at": "2026-12-16T05:01:20.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-16T15:08:19.661Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-16T00:04:58.248Z",
+      "attempted_at": "2026-12-16T15:08:18.721Z",
       "failures": 0,
-      "next_at": "2026-12-16T01:04:58.248Z"
+      "next_at": "2026-12-16T16:08:18.721Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-16T00:04:59.686Z",
+      "attempted_at": "2026-12-16T15:08:19.661Z",
       "failures": 0,
-      "next_at": "2026-12-16T01:04:59.686Z"
+      "next_at": "2026-12-16T16:08:19.661Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-16T00:05:00.026Z",
+      "attempted_at": "2026-12-16T15:08:20.032Z",
       "failures": 0,
-      "next_at": "2026-12-16T01:05:00.026Z"
+      "next_at": "2026-12-16T16:08:20.032Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-16T00:05:00.357Z",
+      "attempted_at": "2026-12-16T15:08:20.375Z",
       "failures": 0,
-      "next_at": "2026-12-16T01:05:00.357Z"
+      "next_at": "2026-12-16T16:08:20.375Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-16T00:05:00.702Z",
+      "attempted_at": "2026-12-16T15:08:20.794Z",
       "failures": 0,
-      "next_at": "2026-12-16T01:05:00.702Z"
+      "next_at": "2026-12-16T16:08:20.794Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 49679909156,
+    "id": 49828461588,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 5
+    "added": 3
   }
 }
