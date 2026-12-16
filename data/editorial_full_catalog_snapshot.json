@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e0b7b325732abcf1c58c170d41f97e2342552b58",
-  "source_blob_sha": "ed8ecd2eec367725955c2eec6be2f56e69bdd6c1",
+  "source_commit": "889d0c6ef552bb6502383fe697673df21a1275a6",
+  "source_blob_sha": "8ffcec40c43c8ebd90fb994746d73759bc8481ef",
   "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2272dbc77e7d324b3a7ed3",
+      "title": "Нейросети дня, 15 декабря 2026 г.: минута кино за один запрос, редактирование песен и ещё 10 новинок",
+      "dzen_url": "https://dzen.ru/a/ayJy28d-fTJLOn7T",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Новая видеонейросеть способна за одну генерацию создать минутный ролик с 40 сменами плана, диалогами и музыкой. Музыкальные нейросети тем временем осваивают профессию звукорежиссёра, а российские разработчики добрались до инженерных чертежей. PixVerse выпустила видеомодель с возможностью генерации роликов продолжительностью до 60 секунд со звуком и разрешением до 2K. В одном запросе автор может расписать целую сцену,",
+      "published_at_utc": "2026-12-16T11:20:05+00:00"
+    },
     {
       "dzen_id": "6b21fb59c869a865ec6208c7",
       "title": "Как выиграть в «Прогнозах» Дзена с помощью нейросетей? Мы создали бесплатного помощника",
@@ -15,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
       "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
+    {
+      "dzen_id": "6b218b0cc77e7d324b350b3d",
+      "title": "Mazda подключила нейросеть OpenAI к проектированию автомобилей",
+      "dzen_url": "https://dzen.ru/a/ayGLDMd-fTJLNQs9",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В компьютерной симуляции искусственному интеллекту удалось снизить аэродинамическое сопротивление Mazda CX-5 на 9,3%. 9 декабря OpenAI рассказала о результатах совместной работы с инженерами японского автопроизводителя Mazda...",
+      "published_at_utc": "2026-12-16T11:30:40+00:00"
     },
     {
       "dzen_id": "6b216b12c77e7d324b34495c",
