@@ -1,0 +1,85 @@
+name: HPII — deploy Prognoznik counter STAGING only
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: prognoznik-counter-staging
+  cancel-in-progress: false
+jobs:
+  staging:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test prognoznik-download-worker/tests/*.test.mjs
+      - name: Require dedicated credentials
+        env:
+          DEPLOY_TOKEN: ${{ secrets.CLOUDFLARE_PROGNOZNIK_DEPLOY_TOKEN }}
+          ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_STAGING_STATS_TOKEN }}
+        run: |
+          test -n "$DEPLOY_TOKEN" && test -n "$ACCOUNT_ID" && test -n "$STATS_TOKEN" || { echo "Missing dedicated staging credentials"; exit 1; }
+      - name: Deploy staging only
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PROGNOZNIK_DEPLOY_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: prognoznik-download-worker
+          wranglerVersion: '4.165.0'
+          command: deploy --name hpii-prognoznik-downloads-staging
+      - name: Configure staging-only statistics secret
+        working-directory: prognoznik-download-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PROGNOZNIK_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_STAGING_STATS_TOKEN }}
+        run: printf '%s' "$STATS_TOKEN" | npx --yes wrangler@4.165.0 secret put STATS_TOKEN --name hpii-prognoznik-downloads-staging
+      - name: Verify staging redirect, access and real SQLite increments
+        env:
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_STAGING_STATS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.error
+          base = 'https://hpii-prognoznik-downloads-staging.svuktablet.workers.dev'
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs): return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def request(path, headers=None, method='GET'):
+              req=urllib.request.Request(base+path, headers=headers or {}, method=method)
+              try:
+                  with opener.open(req,timeout=15) as r: return r.status,r.headers,r.read()
+              except urllib.error.HTTPError as r: return r.code,r.headers,r.read()
+          def stats():
+              status,_,body=request('/stats',{'Authorization':'Bearer '+os.environ['STATS_TOKEN']})
+              assert status==200
+              return json.loads(body)['total']
+          for attempt in range(6):
+              try:
+                  status,_,body=request('/health')
+                  assert status==200 and json.loads(body)['service']=='prognoznik-download-counter'
+                  before=stats()
+                  break
+              except Exception:
+                  if attempt==5: raise
+                  time.sleep(3)
+          assert request('/stats')[0]==404
+          assert json.loads(request('/count')[2])=={'visible':False}
+          p='/download/chromium/0.4.12'
+          status,headers,_=request(p,method='HEAD')
+          assert status==302 and headers['Location']=='https://iipike.ru/tools/prognoznik/prognoznik-hpii-0.4.12-release.zip'
+          assert request(p,{'User-Agent':'Googlebot'})[0]==302
+          assert request(p,{'User-Agent':'Mozilla/5.0'})[0]==302
+          for attempt in range(6):
+              if stats()==before+1: break
+              if attempt==5: raise AssertionError('Unexpected staging count')
+              time.sleep(2)
+          print('STAGING_VERIFIED; production links remain unchanged')
+          PY
