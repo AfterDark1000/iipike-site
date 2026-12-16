@@ -1,0 +1,22 @@
+name: HPII — Prognoznik download counter (NO DEPLOY)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'prognoznik-download-worker/**'
+      - '.github/workflows/prognoznik-counter-safety.yml'
+permissions:
+  contents: read
+jobs:
+  counter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check prognoznik-download-worker/src/index.mjs
+      - run: node --test prognoznik-download-worker/tests/*.test.mjs
