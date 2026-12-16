@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261215",
+    "title": "Нейросети дня: минутное видео, редактирование песен и новые ИИ-программисты",
+    "state": "collecting",
+    "primary_sequence": 1400,
+    "members": [
+      {
+        "sequence": 1400,
+        "pool_id": "n-7e451a31f3ff0629"
+      },
+      {
+        "sequence": 1410,
+        "pool_id": "n-6420d278557bbd10"
+      },
+      {
+        "sequence": 1411,
+        "pool_id": "n-fdf2fd6ed1fe3a90"
+      },
+      {
+        "sequence": 1416,
+        "pool_id": "n-4301242bde4fbe09"
+      },
+      {
+        "sequence": 1417,
+        "pool_id": "n-28977ac08ecdaddd"
+      },
+      {
+        "sequence": 1421,
+        "pool_id": "n-b6c45a6f2cd336bb"
+      },
+      {
+        "sequence": 1424,
+        "pool_id": "n-aaad0062b6c5af23"
+      },
+      {
+        "sequence": 1425,
+        "pool_id": "n-13a300782abb47d8"
+      },
+      {
+        "sequence": 1427,
+        "pool_id": "n-c90d0178942cd566"
+      },
+      {
+        "sequence": 1428,
+        "pool_id": "n-8b46455bbf20d22f"
+      },
+      {
+        "sequence": 1430,
+        "pool_id": "n-1540f79ab5c4b8e7"
+      },
+      {
+        "sequence": 1435,
+        "pool_id": "n-9a15d0343332065f"
+      }
+    ],
+    "note": "Утверждено главредом 16.12.2026. Новинки преимущественно 15 декабря; №1428 Suno — уточнить дату первоначального релиза 14 декабря, не повторять предыдущий выпуск. №1400 PixVerse V7 — бета, до 60 секунд, звук, разрешение и таймкоды; №1410 Яндекс Почта — платформы, тарифы; №1411 nanoCAD — ИИ-чат/MCP, доступность; №1416 Lyria 4 — различать Flow Music и ранний доступ Gemini Ultra; №1417 Sakana Code — открыт агент, не веса Fugu, платный API; №1421 Noodles — техническая предварительная версия, лист ожидания; №1424 Nemotron Decision — лицензия и тесты; №1425 Nibbling — методика экономии токенов; №1427 Canva Dream Lab — число моделей, тарифы, доступность; №1428 Suno — дата и доступность обеих версий; №1430 VK Видео — условия поиска; №1435 Kimi K3.1 Pro — тарифы и режимы Copilot. Проверить датированные первоисточники, доступность, дубли и права иллюстраций; открытие отдельным решением."
+  }
+}
