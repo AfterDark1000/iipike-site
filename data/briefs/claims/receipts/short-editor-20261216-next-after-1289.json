@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261216-next-after-1289.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-46bdec8276a7df42",
+      "pool_sequence": 1292,
+      "title": "Инженер Google уволился после 14 лет работы из-за опасной гонки нейросетей",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "claimed_at": "2026-12-16T07:13:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-91ae0ea2c2932b58",
+      "pool_sequence": 1298,
+      "title": "DeepSeek может выйти на биржу с оценкой в 250 миллиардов долларов",
+      "source_url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
+      "claimed_at": "2026-12-16T07:13:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-6dab4c1139df0bb1",
+      "pool_sequence": 1300,
+      "title": "Китайцы превратили смартфон в карманного ИИ-астронома",
+      "source_url": "https://www.bjp.org.cn/xwzx/gndt/4028c136a261940001a263a267bd0016.shtml",
+      "claimed_at": "2026-12-16T07:13:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-bab0e18b2802152d",
+      "pool_sequence": 1301,
+      "title": "OpenAI отправляет на пенсию GPT-5 и семейство o3",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "claimed_at": "2026-12-16T07:13:35+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-70ce631124eee384",
+      "pool_sequence": 1305,
+      "title": "Micron начала поставлять образцы памяти нового поколения для автомобилей и роботов с ИИ",
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx",
+      "claimed_at": "2026-12-16T07:13:35+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
