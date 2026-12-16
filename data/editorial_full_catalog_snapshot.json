@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "1510a1428732282adea7fa0d6c4cfb62f79cad6e",
-  "source_blob_sha": "57ba43b7799f6c8fc63bf7c2323ff7164cdb61cf",
-  "snapshot_date": "2026-12-15",
+  "source_commit": "38c98d623f3b0e8da8a6069002151bad5287524b",
+  "source_blob_sha": "8c44e5d6352bb3c7c0a578e73a5defdb35449e01",
+  "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b21fb59c869a865ec6208c7",
+      "title": "Как выиграть в «Прогнозах» Дзена с помощью нейросетей? Мы создали бесплатного помощника",
+      "dzen_url": "https://dzen.ru/a/ayH7WchpqGXsYgjH",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
+      "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
     {
       "dzen_id": "6b2124adc869a865ec5cd16e",
       "title": "GitHub под угрозой блокировки, зарубежный интернет хотят сделать платным. Как в России теперь работать с ИИ?",
