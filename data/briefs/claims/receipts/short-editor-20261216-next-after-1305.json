@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-editor-20261216-next-after-1305.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-4bc015d92e38832a",
+      "pool_sequence": 1313,
+      "title": "Неудачные научные эксперименты превратят в учебники для нейросетей",
+      "source_url": "https://www.webwire.com/ViewPressRel.asp?aId=365421",
+      "claimed_at": "2026-12-16T10:11:15+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-f0868eae51a6437d",
+      "pool_sequence": 1316,
+      "title": "Ракетные технологии приспособят для охлаждения нейросетей без воды",
+      "source_url": "https://finance.yahoo.com/technology/articles/spacex-inspired-heat-pump-startup-161027879.html",
+      "claimed_at": "2026-12-16T10:11:15+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-86d36758da2551a3",
+      "pool_sequence": 1320,
+      "title": "Российские студенты выиграли командный зачёт международной олимпиады по ИИ",
+      "source_url": "https://snob.ru/news/rossiiskie-studenty-pobedili-na-mezhdunarodnoi-olimpiade-po-iskusstvennomu-intellektu",
+      "claimed_at": "2026-12-16T10:11:15+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-7f1bf929fb415104",
+      "pool_sequence": 1324,
+      "title": "Яндекс научил нейросети говорить по-бурятски",
+      "source_url": "https://ir.yandex.ru/press-releases?id=11-12-2026-02&year=2026",
+      "claimed_at": "2026-12-16T10:11:15+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-be99943c1491b8e8",
+      "pool_sequence": 1336,
+      "title": "Роботов отправили соревноваться на пересечённой местности в Гонконге",
+      "source_url": "https://www.jumpstartmag.com/ant-group-backs-hong-kongs-ai-ambitions-as-atec2026-takes-robotics-into-the-wild",
+      "claimed_at": "2026-12-16T10:11:15+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
