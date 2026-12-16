@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-16",
-  "source": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json",
+  "source": "data/editorial_triage/requests/models-day-20261215-open-editor72.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -8176,8 +8176,8 @@
     {
       "sequence": 1400,
       "pool_id": "n-7e451a31f3ff0629",
-      "lane": "hold",
-      "decision": "defer",
+      "lane": "long",
+      "decision": "linked_primary",
       "group": "ai_models_day_20261215",
       "group_primary": 1400
     },
