@@ -133,7 +133,7 @@ class PublicEntityCatalogTests(unittest.TestCase):
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         archive = (ROOT / "articles/index.html").read_text(encoding="utf-8")
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn('href="entities/">Компании', home)
+        self.assertIn('href="entities/" aria-label="Справочник компаний и продуктов">Справочник</a>', home)
         self.assertIn('href="../entities/">Компании и продукты', archive)
         for url in entity_urls(self.registry):
             self.assertEqual(sitemap.count("<loc>" + url + "</loc>"), 1)
