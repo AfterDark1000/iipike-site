@@ -85,7 +85,7 @@ class HomepageTests(unittest.TestCase):
     def test_v1_menu_and_no_legacy_sections(self):
         menu = re.search(r'<nav class="menu home-menu"[^>]*>(.*?)</nav>', self.html, re.S).group(1)
         self.assertEqual(re.findall(r'href="([^"]+)"', menu),
-                         ["articles/", "briefs/", "dossier/", "entities/"])
+                         ["articles/", "briefs/", "dossier/", "entities/", "tools/"])
         for removed in ("home-workshop", "home-latest", "home-endnote",
                         "home-draft-live", "home-dzen-list", "latestPublished", "newestDraft"):
             self.assertNotIn(removed, self.html)
