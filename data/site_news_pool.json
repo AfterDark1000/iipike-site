@@ -20986,9 +20986,9 @@
       "summary": "14 декабря OpenAI объявила поэтапное объединение Chat и Work для Plus, Pro и Business. Инструменты Work доступны в обычной беседе при Medium и выше. Продвинутое рассуждение, генерация изображений и задачи Codex расходуют общий лимит. Текстовый Instant, в том числе с поиском, анализом файлов и Python, лимит не расходует, пока режим не повысится; автоматическое повышение можно отключить в Settings → General → Higher Intelligence. Codex остаётся отдельным интерфейсом в десктопном приложении.",
       "origin": "Астра",
       "priority": "bomb",
-      "status": "queued",
+      "status": "in_review",
       "added_at": "2026-12-15T08:40:28+00:00",
-      "review_started_at": null,
+      "review_started_at": "2026-12-16T07:03:20.125632+00:00",
       "closed_at": null,
       "article_id": null,
       "note": ""
@@ -21006,7 +21006,7 @@
       "review_started_at": "2026-12-16T07:02:31.279924+00:00",
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "Фактчекинг 12 новинок: PixVerse V7 15.12, бета 60с/40 планов/2K, шаг таймкодов 0,1с, web/app/API; Lyria 4 45с–5мин, Flow Music/API с редактированием, Gemini Ultra ранний доступ без редактирования; Suno v6.1/wild анонс 14.12, пропущенный релиз; Sakana Code Apache 2.0 CLI macOS/Linux, GUI Mac, Fugu Max v2 платный API $1/$4,5 за млн; Noodles technical preview waitlist, AI Credits; Nemotron Decision 8B выдаёт вероятности, веса HF; Nibbling Base Labs 6 тестов, high ~половина токенов исходной xhigh при чуть выше балле (не универсальные 35%); Canva Dream Lab 15+ моделей Free/Pro/Business, видео 15.12, индекс newsroom 16.12; Яндекс Почта iOS/Android 7 команд, CNews со слов компании, тариф не установлен; nanoCAD BIM АСУ 26 официальный релиз 15.12, 30 дней проба, от 78690 руб + лицензия платформы; VK Видео Discovery AI Android, 1 млн по VK; Kimi K3.1 Pro rollout Copilot платные usage-based, годовые premium requests исключены. Архив: предыдущий выпуск https://dzen.ru/a/ayEh0nv_WwiNFJco ; Kimi ранее как модель, здесь новая интеграция. Права иллюстраций не проверены. Все 12 сохранены в группе; материал для согласования."
     },
     {
       "id": "n-0bd92d5ec1998d78",
