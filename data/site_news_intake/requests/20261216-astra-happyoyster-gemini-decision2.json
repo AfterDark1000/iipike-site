@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "Alibaba научила нейросеть менять персонажей прямо внутри генерируемого мира",
+      "source_url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+      "summary": "15 декабря Alibaba выпустила HappyOyster 1.5. Помимо управления камерой и движением, теперь можно на ходу вводить текстовые команды: менять персонажей, задавать им действия или перестраивать сцену. Компания заявляет о непрерывном интерактивном сеансе от трёх минут. Сюжет только про HappyOyster; Qwen-Audio-3.1-Live уже в пуле под №821.",
+      "origin": "Астра",
+      "priority": "normal"
+    },
+    {
+      "title": "Gemini Decision 2 проверяет десятки условий по видео или PDF без текстового ответа",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "15 декабря Google выпустила специализированную Gemini Decision 2: по тексту, изображению, видео, аудио или PDF она возвращает вероятности для заранее заданных вариантов вместо генерации текста. Уже доступна через Decisions API в Google AI Studio; заявленная цена $0,10 за миллион входных токенов без платы за выход. Сопоставимый релиз NVIDIA Nemotron 3.5 Decision 8B уже в пуле под №1424.",
+      "origin": "Астра",
+      "priority": "normal"
+    }
+  ]
+}
