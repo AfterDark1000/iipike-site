@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:55:35.187191Z",
+  "updated_at": "2026-12-16T22:10:33.962710Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
-      "last_success_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
+      "last_success_at": "2026-12-16T22:10:33.962710Z",
       "error": null,
-      "fresh_matches": 10
+      "fresh_matches": 11
     },
     {
       "id": "overclockers",
@@ -20,7 +20,7 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
       "last_success_at": "2026-12-16T08:01:54.986640Z",
       "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
@@ -31,7 +31,7 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
       "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
-      "last_success_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
+      "last_success_at": "2026-12-16T22:10:33.962710Z",
       "error": null,
       "fresh_matches": 9
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
-      "last_success_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
+      "last_success_at": "2026-12-16T22:10:33.962710Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-16T18:55:35.187191Z",
-      "last_success_at": "2026-12-16T18:55:35.187191Z",
+      "checked_at": "2026-12-16T22:10:33.962710Z",
+      "last_success_at": "2026-12-16T22:10:33.962710Z",
       "error": null,
       "fresh_matches": 3
     }
@@ -76,11 +76,32 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-16",
-    "attempted": 12
+    "date": "2026-12-17",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "8bb935867865c0dc5aba7d9f",
+      "title": "CPU больше не нужен? Создана система, которая запускает ИИ-агентов и Python непосредственно на GPU Nvidia",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/16/cpu-bolse-ne-nuzen-sozdana-sistema-kotoraia-zapuskaet-ii-agentov-i-python-neposredstvenno-na-gpu-nvidia.html",
+      "published_at": "2026-12-16T19:56:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T22:10:33.962710Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-16T22:10:33.962710Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-16T22:10:33.962710Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "6b056adeb44cc3d9b6b209c6",
       "title": "Anthropic обнаружила, что Claude скрывает собственные ошибки, удаляет улики и вводит проверяющих в заблуждение",
@@ -203,10 +224,14 @@
       "first_seen_at": "2026-12-16T18:55:35.187191Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Полезная кнопка для тех, кому важна чистая ретушь без сюрпризов от нейросетей. Главное, что привычные маски и выделения объектов при этом остались на месте.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-16T22:10:33.962710Z",
+      "reason": "Реплика про появление долгожданной настройки и разделение генеративных и обычных функций.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-16T22:10:33.962710Z"
     },
     {
       "id": "512fe290cb9479fce819563a",
@@ -385,10 +410,14 @@
       "first_seen_at": "2026-12-16T13:43:42.572623Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, что за основу взяли метод 1962 года с произнесением слогов без контекста. Получился цифровой аналог проверки у офтальмолога, только для речи.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-16T22:10:33.962710Z",
+      "reason": "Зацепился за использование старой акустической методики в современном ИИ-сервисе.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-16T22:10:33.962710Z"
     },
     {
       "id": "96fb5bde46ca9fb30bbfc323",
@@ -3011,44 +3040,6 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-10T06:50:08.031613Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "ca5439a06565d67ebeff3aec",
-      "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/09/dlia-medicinskogo-ii-sozdali-cernyi-iashhik-kotoryi-fiksiruet-kazdoe-resenie-algoritma.html",
-      "published_at": "2026-12-09T19:27:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-09T22:23:17.127188Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Главное, чтобы этот черный ящик не просто фиксировал ошибки, а заставлял разработчиков вовремя латать бреши в логике моделей.",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-10T06:50:08.031613Z",
-      "reason": "Протокол для логирования медицинского ИИ помог найти скрытые сбои в реальной работе.",
-      "link_status": "dzen_link_missing",
-      "fact_review": "passed",
-      "generated_at": "2026-12-10T06:50:08.031613Z"
-    },
-    {
-      "id": "aef9d9253c44055688cc4e81",
-      "title": "ИИ повысил точность диагностики редких заболеваний у врачей на 21,4 процентного пункта",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/09/ii-povysil-tocnost-diagnostiki-redkix-zabolevanii-u-vracei-na-214-procentnogo-punkta.html",
-      "published_at": "2026-12-09T19:03:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-09T22:23:17.127188Z",
       "views": null,
       "comments": null,
       "status": "pending",
