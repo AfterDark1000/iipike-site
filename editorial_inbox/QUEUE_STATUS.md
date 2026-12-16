@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 15 · **Готовы:** 0 · **Ждут интервал:** 15 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 459
+**В очереди:** 16 · **Готовы:** 0 · **Ждут интервал:** 16 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 459
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -27,6 +27,7 @@
 | **13** | [Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/unitree-robotskills-claude-sandwich-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 17.12.2026 21:07 (Усть-Катав)**; пауза до 16.12.2026 15:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/unitree-robotskills-claude-sandwich-20261211.webp) |
 | **14** | [Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/brox-ai-doctor-clones-20261214.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 17.12.2026 23:07 (Усть-Катав)**; пауза до 16.12.2026 15:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/brox-ai-doctor-clones-20261214.webp) |
 | **15** | [Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-kindle-drm-files-20261210.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 07:07 (Усть-Катав)**; пауза до 16.12.2026 15:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-kindle-drm-files-20261210.webp) |
+| **16** | [Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wikimedia-ai-hardware-costs-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 09:07 (Усть-Катав)**; пауза до 16.12.2026 15:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wikimedia-ai-hardware-costs-20261211.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -35,7 +36,7 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-12-math-papers-20261212.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 10:49 | Нет |
-| [Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wikimedia-ai-hardware-costs-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 15.12.2026 11:43 | Нет |
+| [В Anthropic ИИ-агентов стало в восемь раз больше, чем людей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-scaling-agents-20261215.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 16.12.2026 14:42 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
