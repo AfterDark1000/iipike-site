@@ -14468,5 +14468,34 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Умеют ли нейросети радоваться вместе с нами? Учёные провели необычный эксперимент",
+    "summary": "В эксперименте CK-EQ семь голосовых систем реагировали на эмоции, выраженные словами, в 99% случаев, а только интонацией — в 2%.",
+    "published": "2026-12-16",
+    "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq",
+    "cover": "assets/editorial/cekura-voice-ai-emotional-intelligence-20261211.webp",
+    "rubric": "news",
+    "vk_title": "🎙️ Голосовые нейросети провалили проверку на ЧУТКОСТЬ",
+    "vk_summary": "Исследователи проверили семь голосовых ИИ-помощников в 282 телефонных разговорах. Когда собеседники выражали эмоции исключительно интонацией, нейросети реагировали на них лишь в 2% случаев. Люди замечали их в 99% случаев.",
+    "published_at_utc": "2026-12-16T11:01:19Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-11",
+    "id": "cekura-voice-ai-emotional-intelligence-20261211",
+    "url": "articles/cekura-voice-ai-emotional-intelligence-20261211/",
+    "topics": [
+      "models",
+      "audio"
+    ],
+    "companies": [
+      "openai",
+      "google",
+      "xai",
+      "elevenlabs"
+    ],
+    "products": [
+      "gpt-live",
+      "elevenagents"
+    ]
   }
 ]
