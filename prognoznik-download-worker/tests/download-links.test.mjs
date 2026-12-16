@@ -11,7 +11,7 @@ for (const [page,platforms] of [
 ]) {
   test(page+" uses valid counted routes with visible direct ZIP fallback",async()=>{
     const url=new URL(page,root), html=readFileSync(url,"utf8");
-    const pairs=[...html.matchAll(/<a class="(?:guide-download|primary-download|android-inline-download)" href="([^"]+)" rel="noreferrer">[^<]+<\/a><p class="small">[^<]+<a href="([^"]+)" download>прямая ZIP-ссылка<\/a>\.<\/p>/g)];
+    const pairs=[...html.matchAll(/<a class="(?:guide-download|primary-download|android-inline-download)" href="([^"]+)" rel="noreferrer">[^<]+<\/a><p class="small">[^<]+<a href="([^"]+)" download>Повторить загрузку<\/a>\.<\/p>/g)];
     assert.equal(pairs.length,platforms.length);
     for (const [i,pair] of pairs.entries()) {
       const counted=new URL(pair[1]);
