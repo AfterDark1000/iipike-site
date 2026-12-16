@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "2bdea075d1e36933b423f7c43a7c272ca5191503",
-  "source_blob_sha": "1e6952046f86869766a1166470615e40f0c73c05",
+  "source_commit": "f151a28a4344370296aac1f9c449a0b5be64c324",
+  "source_blob_sha": "54c2f9c181aa1bd5614337f334df8bc436ac2400",
   "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
       "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
+    {
+      "dzen_id": "6b21ed267bff5b088d170516",
+      "title": "Учёным раздали 400 подписок на Claude Code и проверили, ускорит ли она науку",
+      "dzen_url": "https://dzen.ru/a/ayHtJnv_WwiNFwUW",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За полгода учёные с доступом к нейросети начали на 14% больше исследований, но до завершения дополнительных научных работ дело пока не дошло. 7 декабря Anthropic опубликовала результаты эксперимента, который начался ещё весной...",
+      "published_at_utc": "2026-12-16T17:32:34+00:00"
     },
     {
       "dzen_id": "6b21c6d1c869a865ec60c7e7",
