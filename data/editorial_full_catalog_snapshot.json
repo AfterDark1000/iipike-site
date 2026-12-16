@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "ace29021b363c7fd0fe575457d998106f7ebdb7f",
-  "source_blob_sha": "1ace30ad0f2669aa02f0d24a2884313cbde2a129",
+  "source_commit": "2bdea075d1e36933b423f7c43a7c272ca5191503",
+  "source_blob_sha": "1e6952046f86869766a1166470615e40f0c73c05",
   "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
       "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
+    {
+      "dzen_id": "6b21c6d1c869a865ec60c7e7",
+      "title": "Сбер учит нейросеть чувствовать запах болезней",
+      "dzen_url": "https://dzen.ru/a/ayHG0chpqGXsYMfn",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Чтобы узнать, есть ли у человека проблемы со здоровьем, в будущем может оказаться достаточно одного выдоха. 3 декабря Сбер объявил об открытии Центра сенсорики и цифрового восприятия. Здесь искусственный интеллект будут учить воспринимать окружающий мир с помощью датчиков...",
+      "published_at_utc": "2026-12-16T15:32:14+00:00"
     },
     {
       "dzen_id": "6b21aa6bc869a865ec601be6",
