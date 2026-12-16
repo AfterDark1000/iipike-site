@@ -12263,7 +12263,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Авторский эксперимент требует установления оригинала и результатов.",
       "task": "Найти оригинал эксперимента с умным домом, проверить 15 моделей, 23 устройства, методику и результаты русскоязычных команд.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12284,7 +12284,21 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "bomb",
+          "reason": "Утверждено главредом. Самостоятельная практическая история: сравнение 15 моделей на 23 устройствах с русскими командами; четыре модели выполнили все 36 зачётных попыток в конкретной конфигурации. Авторский тест от 14 декабря, малое число повторов, не универсальный рейтинг.",
+          "sources": [
+            {
+              "url": "https://forpes.ru/post/255046",
+              "finding": "Копия авторской статьи с датой, методикой и результатами."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-fe7ed7eec89cb757": {
       "pool_id": "n-fe7ed7eec89cb757",
@@ -12293,7 +12307,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Возможна перепечатка ранее известного исследования Cheap Talk, Real Stakes.",
       "task": "Установить первичную работу, дату, авторов, методику и новую информацию декабрьского сообщения; сверить смысловые дубли.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12326,7 +12340,33 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Подтверждено сообщение ИТМО и Сбера от 14 декабря об исследовании стратегического взаимодействия; не называть пресс-релиз первой публикацией работы, новая экспериментальная дельта не установлена.",
+          "sources": [
+            {
+              "url": "https://news.itmo.ru/ru/science/it/news/15156/",
+              "finding": "Официальное сообщение ИТМО."
+            },
+            {
+              "url": "https://digital.sber.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=2ad431e8-3df6-4211-a304-1302327ae36e&regionID=77&type=NEWS",
+              "finding": "Сообщение соавтора."
+            },
+            {
+              "url": "https://neurips.cc/Downloads/2026",
+              "finding": "Название работы в каталоге конференции."
+            },
+            {
+              "url": "https://jalammar.github.io/neurips_2026/p/148921/",
+              "finding": "Авторы и описание работы."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-3ad3d30a9efd6c3b": {
       "pool_id": "n-3ad3d30a9efd6c3b",
@@ -12335,7 +12375,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Достижение AGI — авторская оценка, не установленный научный факт.",
       "task": "Найти оригинальное заявление Алана Томпсона, дату, методику индикатора 100%, основания 97% и ограничения.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12360,7 +12400,25 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Подтверждено авторское заявление Томпсона от 13 декабря о 100% собственной шкалы AGI, не научный консенсус; не смешивать с отдельной оценкой 94–97% моделей.",
+          "sources": [
+            {
+              "url": "https://lifearchitect.ai/agi/",
+              "finding": "Авторская шкала и дата объявления."
+            },
+            {
+              "url": "https://lifearchitect.substack.com/p/agi-100",
+              "finding": "Авторское объяснение двух оценок."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-675a3ea0f1e06969": {
       "pool_id": "n-675a3ea0f1e06969",
@@ -12369,7 +12427,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Нужно установить самостоятельную новизну относительно утвержденной статьи №1309+1344.",
       "task": "Найти оригинальный эксперимент Саймона Уиллисона, демонстрацию, инструменты, время и степень самостоятельности Astra; сопоставить №1309.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12394,7 +12452,25 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом. Отдельный подтвержденный эксперимент Уиллисона, но тематически близок к недавно утвержденной статье №1309+1344. Вернуться при существенном новом развитии или сравнительном обзоре программной анимации; использовались генератор изображений и код, время и стоимость не установлены.",
+          "sources": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+              "finding": "Оригинальная публикация и описание процесса."
+            },
+            {
+              "url": "https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/gpt-63-astra-autonomous-films-20261212.json",
+              "finding": "Прочитан утвержденный текст №1309+1344; эксперимент Уиллисона отсутствует."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-1b04b086a90b8732": {
       "pool_id": "n-1b04b086a90b8732",
@@ -12403,7 +12479,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Возможное продолжение уже утвержденного расследования ARTEX №1314+1329; связь кампаний не установлена.",
       "task": "Проверить Reuters от 14 декабря, список учреждений, даты раскрытия, число целей и успешных атак, роль ИИ и отличие от №1314+1329; не утверждать ущерб без доказательств.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12436,7 +12512,33 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Утверждено главредом. Продолжение №1314+1329: Reuters 14 декабря назвал NASA, Минэнерго и патентное ведомство; не утверждать отдельную волну, не складывать выборки, не заявлять установленный ущерб.",
+          "sources": [
+            {
+              "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+              "finding": "Расследование 14 декабря."
+            },
+            {
+              "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889",
+              "finding": "Перепечатка Reuters."
+            },
+            {
+              "url": "https://apnews.com/article/328dbee8ec8a46c53768edc0348f1936",
+              "finding": "Дополнительное освещение и связь с Infrawatch."
+            },
+            {
+              "url": "https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/artex-government-servers-vapor-panda-20261211.json",
+              "finding": "Прочитан утвержденный текст №1314+1329."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-018ed1b6ea54daa7": {
       "pool_id": "n-018ed1b6ea54daa7",
@@ -12445,7 +12547,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Авторское заявление о бесплатной локальной видеостудии требует проверки.",
       "task": "Найти исходный репозиторий, лицензии, требования к железу, внешние платные зависимости, степень локальности и доступность.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12478,7 +12580,33 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом. Практический самостоятельный материал об открытом локальном редакторе Open VFX Studio; пока Windows/NVIDIA, опубликован установщик, но не тестировался. Проверить аппаратные требования, лицензии моделей и платность внешнего агента; бесплатный редактор не означает бесплатные вычисления.",
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/generativeAI/comments/1yjxhde/i_created_a_free_ai_video_generator_and_editor/",
+              "finding": "Авторское сообщение в поисковом индексе; прямое открытие не удалось."
+            },
+            {
+              "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
+              "finding": "Репозиторий проекта."
+            },
+            {
+              "url": "https://fervorcreativeai.com/articles/open-vfx-studio-free-ai-video-editor-your-own-agent-local-models-no-credits/",
+              "finding": "Описание установщика и зависимости от внешнего агента."
+            },
+            {
+              "url": "https://agentrank-ai.com/tool/OpenVFXStudio--Open-VFX-Studio/",
+              "finding": "Вторичное указание лицензии AGPL-3.0."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-ecf974ce2821765b": {
       "pool_id": "n-ecf974ce2821765b",
@@ -12487,7 +12615,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "Нерецензированный эксперимент ReverseBench требует проверки методики.",
       "task": "Изучить оригинальный репозиторий, выборку моделей, контрольные тесты, методику воспроизведения ответов и ограничения; не утверждать намеренное мошенничество.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12512,7 +12640,25 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Утверждено главредом. Самостоятельное исследование признаков воспроизведения тестовых ответов ReverseBench, не доказательство намеренного мошенничества. Уточнить расхождение 13/14 моделей, разграничить строгую оценку и аудит агентами; малый объем выборки и отсутствие репликации.",
+          "sources": [
+            {
+              "url": "https://github.com/nagisanzenin/ReverseBench",
+              "finding": "Методика, контрольные ID, ограничения и результаты."
+            },
+            {
+              "url": "https://www.aib.vote/en/news/reversebench-benchmark-contamination-14-models",
+              "finding": "Сообщение о 336 испытаниях и 8 из 14."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
     },
     "n-1dd66371f07e1424": {
       "pool_id": "n-1dd66371f07e1424",
@@ -12521,7 +12667,7 @@
       "enrolled_at": "2026-12-15T06:06:45+00:00",
       "reason": "92% — заявление компании, не установленная клиническая эффективность; возможное дополнение накопителя №1161.",
       "task": "Найти первоисточник, методику оценки 92%, выборку и независимость проверки, период внедрения, число запросов и границы медицинского применения.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12546,6 +12692,60 @@
           "request": "data/editorial_triage/requests/20261215-verifier4-results-01.json"
         }
       ],
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Утверждено главредом. 92% — показатель из пресс-релиза Ингосстраха, методика, знаменатель и независимая валидация не раскрыты. Вернуться при появлении методики и независимых данных либо в обоснованном сравнительном медицинском обзоре; не включать в №1161 без согласования.",
+          "sources": [
+            {
+              "url": "https://www.vedomosti.ru/press_releases/2026/12/14/tochnost-rekomendatsii-sistemi-podderzhki-vrachebnih-reshenii-ot-ingosstraha-dostigla-92",
+              "finding": "Пресс-релиз компании."
+            },
+            {
+              "url": "https://www.cnews.ru/news/line/2026-12-14_tochnost_rekomendatsij_sistemy",
+              "finding": "Дата, описание применения."
+            }
+          ],
+          "approved_at": "2026-12-16T06:36:54+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261216-approved-verification-1356-1397.json"
+        }
+      ]
+    },
+    "n-3e51b552710317c7": {
+      "pool_id": "n-3e51b552710317c7",
+      "sequence": 1408,
+      "sent_at": "2026-12-16T06:36:54+00:00",
+      "enrolled_at": "2026-12-16T06:36:54+00:00",
+      "reason": "Нужна первичная проверка разработки МАИ и сравнения стоимости с промышленными установками.",
+      "task": "Найти оригинал МАИ, дату, стадию прототипа, диапазон стоимости 300–500 тыс. рублей, сопоставимость установок, роль ИИ и методику измерения уменьшения деформации на 15%.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-0a34781ae8f17707": {
+      "pool_id": "n-0a34781ae8f17707",
+      "sequence": 1413,
+      "sent_at": "2026-12-16T06:36:54+00:00",
+      "enrolled_at": "2026-12-16T06:36:54+00:00",
+      "reason": "Наличие 41 открытой задачи в OpenPhysics-Bench не означает решения этих задач.",
+      "task": "Изучить оригинальный препринт, дату, состав 50 задач, определение открытых задач, какие результаты реально получены, насколько проверены решения и есть ли смысловой дубль.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
+      "resolutions": []
+    },
+    "n-4c42f96c94d4b338": {
+      "pool_id": "n-4c42f96c94d4b338",
+      "sequence": 1415,
+      "sent_at": "2026-12-16T06:36:54+00:00",
+      "enrolled_at": "2026-12-16T06:36:54+00:00",
+      "reason": "Декабрьский номер PNAS может повторять первоначальную публикацию 8 декабря; нужны методика и выводы.",
+      "task": "Найти оригинал статьи, даты, численность людей и агентов, условия передачи и изменения историй, метрики коллективной креативности, выводы и ограничения; проверить новизну и смысловые дубли.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
       "resolutions": []
     }
   }
