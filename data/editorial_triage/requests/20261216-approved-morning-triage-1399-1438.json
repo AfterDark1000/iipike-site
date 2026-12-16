@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1399,
+      "pool_id": "n-505ef314b8036f54",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1401,
+      "pool_id": "n-0bd92d5ec1998d78",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1402,
+      "pool_id": "n-f49e2f3a0f279f22",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1422,
+      "pool_id": "n-7bca24bf11e830c3",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1404,
+      "pool_id": "n-59e40aadf7917a6a",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1405,
+      "pool_id": "n-aa3f083048a4981c",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1409,
+      "pool_id": "n-e48f576f62cdace9",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1418,
+      "pool_id": "n-e06c34739e0138a8",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1419,
+      "pool_id": "n-501779953880397b",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1420,
+      "pool_id": "n-bf51e6d4d5f520ff",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1431,
+      "pool_id": "n-ba504d58a542c105",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1403,
+      "pool_id": "n-1d4501dafae2520d",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1406,
+      "pool_id": "n-974ad9b2839a5e5f",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1423,
+      "pool_id": "n-b0322f4778df8572",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1426,
+      "pool_id": "n-7cad49f0b1505f53",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1432,
+      "pool_id": "n-ac9f67670f467317",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1433,
+      "pool_id": "n-e03cf0783fbbd11c",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1434,
+      "pool_id": "n-707240a5a9b956ca",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1436,
+      "pool_id": "n-e77b64fd43265927",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1407,
+      "pool_id": "n-f97bb9a39a21dec1",
+      "decision": "defer",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1414,
+      "pool_id": "n-c433c5faf4e99857",
+      "decision": "defer",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1429,
+      "pool_id": "n-f41dfa485c49154c",
+      "decision": "defer",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1438,
+      "pool_id": "n-07d07f240f7cad6a",
+      "decision": "defer",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1412,
+      "pool_id": "n-e87952a3d820bc88",
+      "decision": "reject_after_verification",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1437,
+      "pool_id": "n-ff8a1166a6216ed8",
+      "decision": "reject_after_verification",
+      "lane": "hold",
+      "priority": "low"
+    },
+    {
+      "sequence": 1408,
+      "pool_id": "n-3e51b552710317c7",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Нужна первичная проверка разработки МАИ и сравнения стоимости с промышленными установками.",
+      "verification_task": "Найти оригинал МАИ, дату, стадию прототипа, диапазон стоимости 300–500 тыс. рублей, сопоставимость установок, роль ИИ и методику измерения уменьшения деформации на 15%."
+    },
+    {
+      "sequence": 1413,
+      "pool_id": "n-0a34781ae8f17707",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Наличие 41 открытой задачи в OpenPhysics-Bench не означает решения этих задач.",
+      "verification_task": "Изучить оригинальный препринт, дату, состав 50 задач, определение открытых задач, какие результаты реально получены, насколько проверены решения и есть ли смысловой дубль."
+    },
+    {
+      "sequence": 1415,
+      "pool_id": "n-4c42f96c94d4b338",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Декабрьский номер PNAS может повторять первоначальную публикацию 8 декабря; нужны методика и выводы.",
+      "verification_task": "Найти оригинал статьи, даты, численность людей и агентов, условия передачи и изменения историй, метрики коллективной креативности, выводы и ограничения; проверить новизну и смысловые дубли."
+    }
+  ]
+}
