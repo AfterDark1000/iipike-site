@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>ХПИИ — Прогнозник · скачивания</title>
+<style>
+:root{color-scheme:dark;--bg:#111722;--panel:#1c2635;--muted:#aab7c9;--line:#354154}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f0f4fa;font:15px/1.5 system-ui,sans-serif}main{max-width:1060px;margin:auto;padding:26px 26px 80px}h1{font-size:30px;margin:12px 0}h2{font-size:20px}a{color:#a5caff}.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}.card,section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.num{font-size:32px;font-weight:700;font-variant-numeric:tabular-nums;display:block}section{margin:16px 0;overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}th:last-child,td:last-child{text-align:right}button{font:inherit;padding:8px 14px;border:1px solid #52617a;border-radius:6px;color:inherit;background:#263449;cursor:pointer}button:disabled{opacity:.55;cursor:default}.warn{color:#ffcb80}#status{min-height:24px}@media(max-width:600px){main{padding:14px 14px 80px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:12px}}
+</style><style id="hpii-auth-style">
+html:not(.hpii-authorized) body > :not(#hpii-login-gate){display:none!important}
+#hpii-login-gate[hidden]{display:none!important}
+#hpii-login-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f4f1e9;color:#20303a;font:16px/1.5 system-ui,sans-serif}
+.hpii-login-card{background:#fffefb;border:1px solid #d9dfdc;border-radius:16px;padding:26px;max-width:480px;width:100%;box-shadow:0 5px 25px #1b38351a}
+.hpii-login-card h1{font-size:27px;margin:0 0 9px}
+.hpii-login-card p{margin:9px 0 17px}
+#hpii-login-message{padding:12px;border-radius:8px;background:#e6f3ee;overflow-wrap:anywhere}
+#hpii-login-button{background:#146e65;color:white;padding:11px 18px;border:0;border-radius:9px;font:inherit;cursor:pointer}
+#hpii-login-button:disabled{opacity:.55;cursor:default}
+.hpii-login-help{font-size:12px;color:#5f6c71}
+</style><script type="module" src="/admin/auth/gate.js"></script></head>
+<body><main><header><a href="/admin/">← Админка ХПИИ</a><h1>Прогнозник · скачивания</h1><p class="muted">Запросы на скачивание через боевой счётчик. Не установки и не уникальные пользователи. Прямые резервные ссылки и магазины не учитываются.</p><button id="reload" type="button">Обновить</button><p id="status" role="status" aria-live="polite">Ожидание входа…</p></header>
+<div class="cards" id="cards"></div>
+<section><h2>По дням</h2><p class="muted">Дни по времени Усть-Катава (UTC+05:00). Последние 30 дней.</p><table><thead><tr><th>Дата</th><th>Chromium / Android</th><th>Firefox</th><th>Всего</th></tr></thead><tbody id="days"></tbody></table></section>
+<section><h2>По версиям</h2><table><thead><tr><th>Версия</th><th>Chromium / Android</th><th>Firefox</th><th>Всего</th></tr></thead><tbody id="versions"></tbody></table></section>
+<p class="muted">Chromium и Android используют один архив, поэтому в счётчике не разделяются. Повторные запросы возможны. Нулевой результат не означает отсутствие установок до подключения счётчика.</p></main>
+<script type="module">
+const $=id=>document.getElementById(id);
+let sequence=0;
+const authorized=()=>document.documentElement.classList.contains("hpii-authorized");
+const fmt=n=>n.toLocaleString("ru-RU");
+const today=()=>new Date(Date.now()+5*3600000).toISOString().slice(0,10);
+const shift=(day,n)=>new Date(Date.parse(day+"T00:00:00Z")+n*86400000).toISOString().slice(0,10);
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
+function clear(){sequence++;for(const id of ["cards","days","versions"])$(id).replaceChildren();$("status").textContent="Нет загруженных данных";$("reload").disabled=false}
+function addRow(target,label,counts){const tr=el("tr");for(const value of [label,fmt(counts.chromium),fmt(counts.firefox),fmt(counts.chromium+counts.firefox)])tr.append(el("td",value));target.append(tr)}
+function render(data){
+ const end=today(),start=shift(end,-6),daily=new Map(),versions=new Map();
+ let day=0,week=0,chromium=0,firefox=0;
+ for(const r of data.rows){
+   if(r.day===end)day+=r.requests;
+   if(r.day>=start&&r.day<=end)week+=r.requests;
+   if(r.platform==="chromium")chromium+=r.requests;else firefox+=r.requests;
+   for(const [map,key] of [[daily,r.day],[versions,r.version]]){const c=map.get(key)||{chromium:0,firefox:0};c[r.platform]+=r.requests;map.set(key,c)}
+ }
+ for(const [label,value] of [["Всего",data.total],["Сегодня",day],["За 7 дней",week],["Chromium / Android",chromium],["Firefox",firefox]]){
+   const card=el("div",undefined,"card");card.append(el("span",label,"muted"),el("strong",fmt(value),"num"));$("cards").append(card);
+ }
+ for(let i=0;i<30;i++){const d=shift(end,-i);addRow($("days"),d,daily.get(d)||{chromium:0,firefox:0})}
+ for(const [version,counts] of [...versions].sort(([a],[b])=>b.localeCompare(a,undefined,{numeric:true})))addRow($("versions"),version,counts);
+ if(!versions.size){const tr=el("tr"),td=el("td","Пока нет учтённых запросов.");td.colSpan=4;tr.append(td);$("versions").append(tr)}
+}
+async function load(){
+ if(!authorized())return;
+ clear();const current=sequence;$("reload").disabled=true;$("status").className="";$("status").textContent="Загружаю статистику…";
+ try{
+   const response=await window.HpiiAdminAuth.fetchApi("/api/prognoznik/downloads");
+   if(current!==sequence||!authorized())return;
+   render(response.data);$("status").textContent="Обновлено: "+new Date().toLocaleString("ru-RU",{timeZone:"Asia/Yekaterinburg"})+" (Усть-Катав)";
+ }catch(e){if(current!==sequence||!authorized())return;for(const id of ["cards","days","versions"])$(id).replaceChildren();$("status").className="warn";$("status").textContent=({prognoznik_not_configured:"Секрет статистики на сервере ещё не настроен.",route_not_found:"Шлюз ещё не обновлён.",prognoznik_upstream:"Счётчик вернул ошибку.",prognoznik_invalid:"Некорректный формат статистики."})[e.message]||"Статистика недоступна. Попробуйте обновить."}
+ finally{if(current===sequence)$("reload").disabled=false}
+}
+$("reload").addEventListener("click",load);window.addEventListener("hpii-admin-authorized",load);window.addEventListener("hpii-admin-signout",clear);
+new MutationObserver(()=>{if(!authorized())clear()}).observe(document.documentElement,{attributes:true,attributeFilter:["class"]});
+if(authorized())load();
+</script></body></html>

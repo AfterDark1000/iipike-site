@@ -611,3 +611,36 @@ test("explicit custom domain preserves legacy OAuth, rejects other hosts and bin
  }
  assert.equal(exchanges,2);
 });
+
+test("Prognoznik stats require owner session, never expose secret or follow redirects",async t=>{
+  const route="/api/prognoznik/downloads";
+  const token="fixture-counter-secret";
+  const {request}=firstCarSession({PROGNOZNIK_PROD_STATS_TOKEN:token});
+  let status=200;
+  let data={metric:"download_requests",timezone:"UTC+05:00",total:2,rows:[{day:"2026-12-16",platform:"chromium",version:"0.4.12",requests:2,private:token}],secret:token};
+  const upstream=t.mock.method(globalThis,"fetch",async(url,opts)=>{
+    assert.equal(String(url),"https://hpii-prognoznik-downloads.svuktablet.workers.dev/stats");
+    assert.equal(opts.method,"GET");assert.equal(opts.redirect,"manual");
+    assert.equal(opts.headers.Authorization,"Bearer "+token);
+    return Response.json(data,{status});
+  });
+  assert.equal((await call(route,{headers:{Origin:env.ADMIN_ORIGIN}})).status,401);
+  assert.equal((await request(route,{headers:{Origin:"https://evil.example"}})).status,403);
+  assert.equal((await request(route+"?url=https://evil.example")).status,400);
+  assert.equal((await request(route,{method:"POST"})).status,404);
+  assert.equal((await firstCarSession().request(route)).status,503);
+  assert.equal(upstream.mock.callCount(),0);
+  const res=await request(route);
+  assert.equal(res.status,200);
+  assert.equal(res.headers.get("cache-control"),"no-store");
+  const body=await res.text();
+  assert.ok(!body.includes(token));
+  assert.deepEqual(JSON.parse(body),{ok:true,data:{metric:"download_requests",timezone:"UTC+05:00",total:2,rows:[{day:"2026-12-16",platform:"chromium",version:"0.4.12",requests:2}]}});
+  data={metric:"download_requests",timezone:"UTC+05:00",total:0,rows:[]};
+  assert.equal((await request(route)).status,200);
+  data.total=1;
+  assert.equal((await request(route)).status,502);
+  status=302;
+  assert.equal((await request(route)).status,502);
+  assert.equal(upstream.mock.callCount(),4);
+});
