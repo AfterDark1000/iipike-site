@@ -561,6 +561,18 @@
           "source_url": "https://vk.company.ru/ru/press/releases/12584"
         }
       ]
+    },
+    {
+      "key": "superheat",
+      "name": "Superheat",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "superheat-i2c-rtx4090-water-heater-20261215",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
+        }
+      ]
     }
   ],
   "products": [
@@ -1419,6 +1431,32 @@
         {
           "article_id": "ai-models-day-20261215",
           "source_url": "https://vk.company.ru/ru/press/releases/12584"
+        }
+      ]
+    },
+    {
+      "key": "superheat-i2c",
+      "name": "I2C",
+      "company": "superheat",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "superheat-i2c-rtx4090-water-heater-20261215",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
+        }
+      ]
+    },
+    {
+      "key": "nvidia-rtx-4090",
+      "name": "GeForce RTX 4090",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "superheat-i2c-rtx4090-water-heater-20261215",
+          "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
         }
       ]
     }
