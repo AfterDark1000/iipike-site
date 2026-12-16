@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:45:30.641633Z",
+  "updated_at": "2026-12-16T02:13:35.577795Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 9
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,108 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-15T16:45:30.641633Z",
-      "last_success_at": "2026-12-15T16:45:30.641633Z",
+      "checked_at": "2026-12-16T02:13:35.577795Z",
+      "last_success_at": "2026-12-16T02:13:35.577795Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 2
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-15",
-    "attempted": 9
+    "date": "2026-12-16",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "52a38d5472761fda3c3d8047",
+      "title": "OpenAI предлагает создать федеральное агентство США по контролю за ИИ",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/16/openai-predlagaet-sozdat-federalnoe-agentstvo-ssa-po-kontroliu-za-ii.html",
+      "published_at": "2026-12-15T22:44:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T02:13:35.577795Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "008755466834fda96251e35a",
+      "title": "Нейросеть из пружин и магнитов: инновационный механический компьютер работает на волнах",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/163529-inzheneryi-razrabotali-mehanicheskij-kompyuter-kotoryij-ispolzuet-volnyi-dlya-myishleniya/",
+      "published_at": "2026-12-15T20:32:07Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T02:13:35.577795Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "fcdb9d0c3d6d621e6ecea997",
+      "title": "GPT-6.3 Astra создала хоррор в духе Dead Space за 45 минут и два промпта",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/15/gpt-63-astra-sozdala-xorror-v-duxe-dead-space-za-45-minut-i-dva-prompta.html",
+      "published_at": "2026-12-15T20:03:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T02:13:35.577795Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "5fe54d5a5d3bcba32005fb80",
+      "title": "43 тысячи ИИ-агентов на 5300 сотрудников: в Anthropic искусственный интеллект выполняет 41% сложных задач",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/15/43-tysiaci-ii-agentov-na-5300-sotrudnikov-v-anthropic-iskusstvennyi-intellekt-vypolniaet-41-sloznyx-zadac.html",
+      "published_at": "2026-12-15T19:59:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T02:13:35.577795Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "4337ce8353109eafc96537a4",
+      "title": "Китай бросил вызов Nvidia: Hygon представила ИИ-ускоритель с алмазным охлаждением и энергопотреблением до 3 кВт",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/15/kitai-brosil-vyzov-nvidia-hygon-iavila-ii-uskoritel-s-almaznym-oxlazdeniem-i-energopotrebleniem-do-3-kvt.html",
+      "published_at": "2026-12-15T16:21:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-16T02:13:35.577795Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "59ca34c5b56230ef545e3997",
       "title": "Российская «Радиостанция Судного дня» больше не такая загадочная: ИИ научился предсказывать сообщения УВБ-76 — семь из восьми совпали",
@@ -93,12 +178,14 @@
       "first_seen_at": "2026-12-15T16:45:30.641633Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-15T16:45:30.641633Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Семь точных попаданий из восьми звучит круто, но радиостанция десятилетиями гоняет однотипные учебные прогоны. По сути, нейросеть просто вычислила расписание репетиций, а не секретные приказы.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T02:13:35.577795Z",
+      "reason": "Комментарий про совпадение семи из восьми учебных сеансов УВБ-76.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-16T02:13:35.577795Z"
     },
     {
       "id": "c6098e93c5934454f5b81956",
@@ -129,12 +216,14 @@
       "first_seen_at": "2026-12-15T16:45:30.641633Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-15T16:45:30.641633Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Хинтон любит нагнать жути, но атаки на репозитории моделей происходят уже сейчас. Банкам действительно пора привыкать, что алгоритмы взлома пишут не люди.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-16T02:13:35.577795Z",
+      "reason": "Обсуждение прогноза Хинтона про уязвимость банков и пример с атакой на Hugging Face.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-16T02:13:35.577795Z"
     },
     {
       "id": "72b69b7b7cfce0a4ef7fd0f4",
@@ -233,10 +322,14 @@
       "first_seen_at": "2026-12-15T16:45:30.641633Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что для запуска модели на компьютере с 64 ГБ памяти сам файл на диске весит больше двухсот гигабайт. Интересно, сколько при этом реально уходит времени на подкачку данных с SSD прямо во время ответа.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-16T02:13:35.577795Z",
+      "reason": "Зацепился за размер файлов на диске и реальную скорость работы с SSD.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-16T02:13:35.577795Z"
     },
     {
       "id": "a1c7c655633dd2553adb8de9",
@@ -2626,48 +2719,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "4e6f3b7464825dd613c01550",
-      "title": "Исторический рубеж для кибербезопасности: Anthropic запретила применять Claude для взлома шифрования",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/08/istoriceskii-rubez-dlia-kiberbezopasnosti-anthropic-zapretila-primeniat-claude-dlia-vzloma-sifrovaniia.html",
-      "published_at": "2026-12-08T20:24:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-08T22:20:17.759127Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-08T22:20:17.759127Z",
-      "reason": "Модель не дала точную опору на текст статьи",
-      "fact_review": "rejected",
-      "generated_at": "2026-12-08T22:20:17.759127Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9027cde5d95332584a92f726",
-      "title": "Дожили: Nothing встроила ИИ-диктофон в наушники за $199. Они ещё и на подписку вас подсадят",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/dozhili_nothing_vstroila_ii_diktofon_v_naushniki_za_199_oni_eshchye_i_na_podpisku_vas_podsadyat/",
-      "published_at": "2026-12-08T19:02:39Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-08T22:20:17.759127Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как долго проживет встроенная память на 512 мегабайт при записи лекций в высоком качестве. Всего пара десятков часов — и придется постоянно сливать файлы наружу.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-08T22:20:17.759127Z",
-      "reason": "Вопрос к реальному объему памяти устройства при долгой записи.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-08T22:20:17.759127Z",
       "link_status": "dzen_link_missing"
     }
   ]
