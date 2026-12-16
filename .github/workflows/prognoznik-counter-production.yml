@@ -1,0 +1,109 @@
+name: HPII — deploy Prognoznik counter PRODUCTION only
+on:
+  workflow_dispatch:
+    inputs:
+      redeploy:
+        description: 'Deploy production before verification (uncheck for read-only verification)'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: prognoznik-counter-production
+  cancel-in-progress: false
+jobs:
+  production:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test prognoznik-download-worker/tests/*.test.mjs
+      - name: Require dedicated credentials
+        if: inputs.redeploy
+        env:
+          DEPLOY_TOKEN: ${{ secrets.CLOUDFLARE_PROGNOZNIK_PROD_DEPLOY_TOKEN }}
+          ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_PROD_STATS_TOKEN }}
+        run: |
+          test -n "$DEPLOY_TOKEN" && test -n "$ACCOUNT_ID" && test -n "$STATS_TOKEN" || { echo "Missing dedicated production credentials"; exit 1; }
+      - name: Deploy production only
+        if: inputs.redeploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_PROGNOZNIK_PROD_DEPLOY_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: prognoznik-download-worker
+          wranglerVersion: '4.165.0'
+          command: deploy --name hpii-prognoznik-downloads
+      - name: Configure production-only statistics secret
+        if: inputs.redeploy
+        working-directory: prognoznik-download-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_PROGNOZNIK_PROD_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_PROD_STATS_TOKEN }}
+        run: printf '%s' "$STATS_TOKEN" | npx --yes wrangler@4.165.0 secret put STATS_TOKEN --name hpii-prognoznik-downloads
+      - name: Verify production access and redirects without counting test downloads
+        env:
+          STATS_TOKEN: ${{ secrets.PROGNOZNIK_PROD_STATS_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.error
+          base = 'https://hpii-prognoznik-downloads.svuktablet.workers.dev'
+          token = os.environ.get('STATS_TOKEN', '')
+          if not token:
+              raise SystemExit('Missing production statistics secret')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs): return None
+          opener = urllib.request.build_opener(NoRedirect())
+          def request(path, headers=None, method='GET'):
+              h={'User-Agent':'Mozilla/5.0 HPII-Production-Smoke/1.0', 'Accept':'application/json', 'Cache-Control':'no-cache'}
+              h.update(headers or {})
+              req=urllib.request.Request(base+path, headers=h, method=method)
+              try:
+                  with opener.open(req,timeout=15) as r: result=r.status,r.headers,r.read()
+              except urllib.error.HTTPError as r: result=r.code,r.headers,r.read()
+              status, response_headers, body=result
+              print(f'{method} {path}: HTTP {status}; content-type={response_headers.get("Content-Type")}; cf-ray={response_headers.get("CF-Ray")}', flush=True)
+              return result
+          def require(condition, message):
+              if not condition: raise AssertionError(message)
+          def stats():
+              status,_,body=request('/stats',{'Authorization':'Bearer '+token})
+              require(status==200, f'Authenticated /stats HTTP {status}')
+              data=json.loads(body)
+              require(data.get('metric')=='download_requests' and isinstance(data.get('total'),int), 'Unexpected stats schema')
+              return data['total']
+          for attempt in range(12):
+              try:
+                  status,_,body=request('/health')
+                  require(status==200, f'/health HTTP {status}')
+                  health=json.loads(body)
+                  require(health.get('ok') is True and health.get('service')=='prognoznik-download-counter', 'Wrong /health service')
+                  before=stats()
+                  break
+              except Exception as exc:
+                  # Do not print response bodies, request headers or secret values.
+                  print(f'Readiness attempt {attempt+1}/12: {type(exc).__name__}; {str(exc) if isinstance(exc,AssertionError) else "see HTTP status above"}', flush=True)
+                  if attempt==11: raise SystemExit('Production readiness failed; see diagnostic status lines')
+                  time.sleep(5)
+          require(request('/stats')[0]==404, 'Unauthenticated /stats must return 404')
+          status,_,body=request('/count')
+          require(status==200 and json.loads(body)=={'visible':False}, 'Public counter must remain hidden')
+          for platform, filename in (
+              ('chromium','prognoznik-hpii-0.4.12-release.zip'),
+              ('firefox','prognoznik-hpii-0.4.12-firefox-release.zip')):
+              p='/download/'+platform+'/0.4.12'
+              status,headers,_=request(p,method='HEAD')
+              require(status==302 and headers.get('Location')=='https://iipike.ru/tools/prognoznik/'+filename, 'Incorrect HEAD redirect for '+platform)
+          # HEAD is ineligible for counting. No eligible GETs or stats values in public logs.
+          require(stats()==before, 'Unexpected concurrent production increment; investigate before switching links')
+          print('PRODUCTION_VERIFIED; no counted test downloads; production links remain unchanged')
+          PY
