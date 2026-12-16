@@ -56,6 +56,19 @@ jobs:
           workingDirectory: admin-auth-worker
           wranglerVersion: '4.165.0'
           command: deploy --keep-vars
+      - name: Configure optional read-only counter credential on admin gateway
+        if: steps.credentials.outputs.ready == 'true'
+        working-directory: admin-auth-worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_ADMIN_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          COUNTER_STATS: ${{ secrets.PROGNOZNIK_PROD_STATS_TOKEN }}
+        run: |
+          if [ -z "$COUNTER_STATS" ]; then
+            echo '::warning::Counter statistics not configured; existing gateway routes remain available'
+          else
+            printf '%s' "$COUNTER_STATS" | npx --yes wrangler@4.165.0 secret put PROGNOZNIK_PROD_STATS_TOKEN --name hpii-admin-gateway
+          fi
       - name: Confirm live gateway API supports cover versions up to v5 and the First Car binding
         if: steps.credentials.outputs.ready == 'true'
         shell: bash
