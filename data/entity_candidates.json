@@ -501,6 +501,66 @@
           "source_url": "https://www.bfm.ru/news/626618"
         }
       ]
+    },
+    {
+      "key": "pixverse",
+      "name": "PixVerse",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://pixverse.ai/ru/blog/pixverse-unveils-v7"
+        }
+      ]
+    },
+    {
+      "key": "sakana-ai",
+      "name": "Sakana AI",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://sakana.ai/sakana-code-release"
+        }
+      ]
+    },
+    {
+      "key": "base-labs",
+      "name": "Base Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small"
+        }
+      ]
+    },
+    {
+      "key": "nanosoft",
+      "name": "Нанософт",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.nanocad.ru/press/article/nanocad-bim-asu-stal-pervym-inzhenernym-produktom-nanosoft-v-kotorom-ii-chat-rabotaet-s-proektom"
+        }
+      ]
+    },
+    {
+      "key": "vk",
+      "name": "VK",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://vk.company.ru/ru/press/releases/12584"
+        }
+      ]
     }
   ],
   "products": [
@@ -1203,6 +1263,162 @@
         {
           "article_id": "ai-models-day-20261214",
           "source_url": "https://devin.ai/blog/outcomes-and-budgets"
+        }
+      ]
+    },
+    {
+      "key": "pixverse",
+      "name": "PixVerse",
+      "company": "pixverse",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://pixverse.ai/ru/blog/pixverse-unveils-v7"
+        }
+      ]
+    },
+    {
+      "key": "lyria",
+      "name": "Lyria",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+        }
+      ]
+    },
+    {
+      "key": "suno-music",
+      "name": "Suno v6.1",
+      "company": "suno",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"
+        }
+      ]
+    },
+    {
+      "key": "canva-dream-lab",
+      "name": "Canva Dream Lab",
+      "company": "canva",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.canva.com/newsroom/news/dream-lab-video-generation"
+        }
+      ]
+    },
+    {
+      "key": "sakana-code",
+      "name": "Sakana Code",
+      "company": "sakana-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://sakana.ai/sakana-code-release"
+        }
+      ]
+    },
+    {
+      "key": "fugu-max",
+      "name": "Fugu Max",
+      "company": "sakana-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://sakana.ai/sakana-code-release"
+        }
+      ]
+    },
+    {
+      "key": "github-noodles",
+      "name": "GitHub Noodles",
+      "company": "github",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview"
+        }
+      ]
+    },
+    {
+      "key": "nibbling",
+      "name": "Nibbling",
+      "company": "base-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small"
+        }
+      ]
+    },
+    {
+      "key": "yandex-mail",
+      "name": "Яндекс Почта",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.ixbt.com/news/2026/12/15/ot-cernovika-do-delovogo-pisma-iandeks-pocta-naucilas-pisat-i-redaktirovat-pisma-za-polzovatelia.html"
+        }
+      ]
+    },
+    {
+      "key": "nanocad-bim-asu",
+      "name": "nanoCAD BIM АСУ",
+      "company": "nanosoft",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://www.nanocad.ru/press/article/nanocad-bim-asu-stal-pervym-inzhenernym-produktom-nanosoft-v-kotorom-ii-chat-rabotaet-s-proektom"
+        }
+      ]
+    },
+    {
+      "key": "vk-video",
+      "name": "VK Видео",
+      "company": "vk",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://vk.company.ru/ru/press/releases/12584"
+        }
+      ]
+    },
+    {
+      "key": "discovery-ai",
+      "name": "Discovery AI",
+      "company": "vk",
+      "status": "candidate",
+      "first_seen": "2026-12-16",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261215",
+          "source_url": "https://vk.company.ru/ru/press/releases/12584"
         }
       ]
     }
