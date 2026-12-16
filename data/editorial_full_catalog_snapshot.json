@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "38c98d623f3b0e8da8a6069002151bad5287524b",
-  "source_blob_sha": "8c44e5d6352bb3c7c0a578e73a5defdb35449e01",
+  "source_commit": "526ef7fa2c97020e7f00b6b7dc0215bb3f420718",
+  "source_blob_sha": "bcf45276a1fb14f1cd89d1a645ae611a3e84d85a",
   "snapshot_date": "2026-12-16",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник...",
       "published_at_utc": "2026-12-16T03:06:01+00:00"
+    },
+    {
+      "dzen_id": "6b214bbfc869a865ec5dc7be",
+      "title": "Российские учёные с помощью ChatGPT воссоздали лицо женщины, жившей 1800 лет назад",
+      "dzen_url": "https://dzen.ru/a/ayFLv8hpqGXsXce-",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для создания портрета нейросети предоставили фотографии черепа и результаты анатомических измерений. Эксперимент провели учёные Пензенского государственного университета Владимир Ставицкий и Дмитрий Иконников...",
+      "published_at_utc": "2026-12-16T07:12:11+00:00"
     },
     {
       "dzen_id": "6b2124adc869a865ec5cd16e",
