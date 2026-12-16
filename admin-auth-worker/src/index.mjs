@@ -5,6 +5,7 @@ export {FirstCarText} from "./first-car-text.mjs";
 
 import {readRadar} from "./radar-read.mjs";
 import {readYandex} from "./yandex-read.mjs";
+import {readPrognoznik} from "./prognoznik-read.mjs";
 
 const enc = new TextEncoder();
 const dec = new TextDecoder();
@@ -1273,6 +1274,7 @@ export default {
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,oauthEnv);
     if (url.pathname==="/health" && request.method==="GET") return send({
       ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,published_cover_replacement:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
+      prognoznik_download_stats:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });
@@ -1297,6 +1299,11 @@ export default {
       if (!session) return fail(401,"login_required",headers);
       if (url.pathname==="/api/session" && request.method==="GET") {
         return send({ok:true,login:session.login,exp:session.exp},200,headers);
+      }
+      if(url.pathname==="/api/prognoznik/downloads"&&request.method==="GET"){
+        if(url.search)return fail(400,"unexpected_input",headers);
+        const result=await readPrognoznik(env);
+        return result.status===200?send({ok:true,data:result.data},200,headers):fail(result.status,result.error,headers);
       }
       if(url.pathname==="/api/radar/yandex"&&request.method==="GET"){
         if(url.search)return fail(400,"unexpected_input",headers);
