@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-17",
-  "source": "data/editorial_triage/requests/20261217-astra-shift-models-prepare-1652.json",
+  "source": "data/editorial_triage/requests/20261217-astra-shift-models-1216-1653.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -8436,6 +8436,22 @@
       "lane": "hold"
     },
     {
+      "sequence": 1439,
+      "pool_id": "n-43b0ac47f07d2285",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
+    },
+    {
+      "sequence": 1440,
+      "pool_id": "n-c876e3b0ceac1fe4",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
+    },
+    {
       "sequence": 1441,
       "pool_id": "n-ebb26629c5ca3647",
       "decision": "hot",
@@ -8444,14 +8460,18 @@
     {
       "sequence": 1442,
       "pool_id": "n-9d4a7b03c9b0f4c7",
-      "lane": "hold",
-      "decision": "defer"
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
     },
     {
       "sequence": 1443,
       "pool_id": "n-82c8d8f2db35d5a0",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
     },
     {
       "sequence": 1444,
@@ -8481,7 +8501,17 @@
       "sequence": 1448,
       "pool_id": "n-2d3789acac50136e",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
+    },
+    {
+      "sequence": 1449,
+      "pool_id": "n-4696394105df5f35",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261216",
+      "group_primary": 1442
     },
     {
       "sequence": 1450,
