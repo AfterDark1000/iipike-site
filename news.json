@@ -14821,5 +14821,34 @@
       "kimi",
       "gpt-6"
     ]
+  },
+  {
+    "title": "Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд",
+    "summary": "Unitree представила RobotSkills для управления роботами через ИИ-агентов. В пяти завершённых испытаниях приготовление бутерброда занимало 27–69 минут, расходы на модель составили $8–32.",
+    "published": "2026-12-17",
+    "source_url": "https://github.com/unitreerobotics/unitree_robotskills",
+    "cover": "assets/editorial/unitree-robotskills-claude-sandwich-20261211.webp",
+    "rubric": "news",
+    "vk_title": "🥪 Китайцы подсчитали стоимость БУТЕРБРОДА, приготовленного роботом с помощью Claude",
+    "vk_summary": "Unitree открыла библиотеку для управления роботами через обычных ИИ-агентов. В испытаниях приготовление бутерброда занимало от 27 до 69 минут, а расходы на нейросеть достигали 32 долларов.",
+    "published_at_utc": "2026-12-17T17:15:52Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-11",
+    "id": "unitree-robotskills-claude-sandwich-20261211",
+    "url": "articles/unitree-robotskills-claude-sandwich-20261211/",
+    "topics": [
+      "engineering",
+      "agents",
+      "models"
+    ],
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "claude-code",
+      "codex"
+    ]
   }
 ]
