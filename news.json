@@ -14632,5 +14632,26 @@
       "gpt-6",
       "codex"
     ]
+  },
+  {
+    "title": "Нейросетям предложили необычный способ сочинять музыку без звука",
+    "summary": "Автор открытой музыкальной студии Monochord предложил языковым моделям сочинять музыку на Python и дорабатывать композиции по техническому отчёту.",
+    "published": "2026-12-17",
+    "source_url": "https://github.com/partially-human/monochord-daw",
+    "cover": "assets/editorial/monochord-ai-music-python-20261210.webp",
+    "rubric": "news",
+    "vk_title": "🎹 Нейросети научили сочинять музыку БЕЗ СЛУХА",
+    "vk_summary": "В бесплатной студии Monochord языковые модели записывают музыку в виде Python-кода. Программа преобразует его в аудио, а технический отчёт позволяет ИИ дорабатывать композицию. Автор уже представил два музыкальных произведения.",
+    "published_at_utc": "2026-12-17T02:01:52Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-10",
+    "id": "monochord-ai-music-python-20261210",
+    "url": "articles/monochord-ai-music-python-20261210/",
+    "topics": [
+      "audio",
+      "agents"
+    ],
+    "companies": [],
+    "products": []
   }
 ]
