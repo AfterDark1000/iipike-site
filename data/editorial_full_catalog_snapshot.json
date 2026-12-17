@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "785963d6584fd0e7202c1acfd4ff4d5d4515555a",
-  "source_blob_sha": "044f4c9712a302c7c79ff170a198d362b1116c6a",
+  "source_commit": "a8143880f5d256f5c6538d0b1e9dc7ead48d5c1e",
+  "source_blob_sha": "043789351d8d5e4e8f3b798678e0c5eecda67d92",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс",
       "published_at_utc": "2026-12-17T09:41:19+00:00"
+    },
+    {
+      "dzen_id": "6b22dc83c77e7d324b3d0772",
+      "title": "Китайцы представили робота, который сам меняет батареи, и рассказали, когда такие машины появятся в наших домах",
+      "dzen_url": "https://dzen.ru/a/ayLcg8d-fTJLPQdy",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Новый человекоподобный робот китайской компании UBTech может заменить аккумулятор за 30 секунд, не выключаясь, по заявленным производителем характеристикам. 29 ноября компания представила Walker S3, разработанного для работы на заводах и складах. Роботу поручат сортировку деталей, перемещение грузов, погрузку и проверку качества продукции. При росте 174 сантиметра машина весит 59,3 килограмма. Девять камер помогают е",
+      "published_at_utc": "2026-12-17T10:49:37+00:00"
     },
     {
       "dzen_id": "6b22bcac7bff5b088d198cd8",
