@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:43:36.440212Z",
+  "updated_at": "2026-12-17T20:45:54.874856Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 12
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T16:29:32.456016Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T19:43:36.440212Z",
-      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "last_success_at": "2026-12-17T20:45:54.874856Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -77,10 +77,61 @@
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "4c840491d158d76f7dafd168",
+      "title": "Сделка Anthropic на $17 млрд по закупке чипов Nvidia обретает очертания",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/17/sdelka-anthropic-na-17-mlrd-po-zakupke-cipov-nvidia-obretaet-ocertaniia.html",
+      "published_at": "2026-12-17T20:24:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-17T20:45:54.874856Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "f1fc59f7172de77d4ccd6a03",
+      "title": "Perplexity выпустила открытую ИИ-модель Hydra 1 Flash, которая сама научилась управлять командами агентов",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/17/perplexity-vypustila-otkrytuiu-ii-model-hydra-1-flash-kotoraia-sama-naucilas-upravliat-komandami-agentov.html",
+      "published_at": "2026-12-17T20:11:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-17T20:45:54.874856Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "48f324855c064eb10f8cdc8f",
+      "title": "Будущий 22-ядерный 44-поточный процессор AMD семейства Medusa Point засветился в тестах — он быстрее Ryzen AI MAX+ 395, Core Ultra 9 285H и Core Ultra X7 358H",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/17/budushhii-22-iadernyi-44-potocnyi-processor-amd-semeistva-medusa-point-zasvetilsia-v-testax-on-bystree-ryzen-ai-max-395-core-ultra-9-285h-i-core-ultra-x7-358h.html",
+      "published_at": "2026-12-17T19:50:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-17T20:45:54.874856Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "f96338c2d66552fe6c5a9389",
       "title": "Хакеры взломали Министерство юстиции США с помощью ИИ и получили доступ к данным сотрудников",
@@ -173,12 +224,14 @@
       "first_seen_at": "2026-12-17T14:24:45.714963Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-17T14:24:45.714963Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как трансформеры справятся с реальным свечением воды, когда модель столкнется с десятками тысяч случайных импульсов в секунду вместо чистой симуляции.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-17T20:45:54.874856Z",
+      "reason": "Переход от симуляции к реальным помехам байкальской воды.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T20:45:54.874856Z"
     },
     {
       "id": "e4764f0d7dd3ef7aca2e1482",
@@ -311,12 +364,14 @@
       "first_seen_at": "2026-12-17T14:24:45.714963Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-17T14:24:45.714963Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "attempts": 2,
+      "last_attempt_at": "2026-12-17T20:45:54.874856Z",
+      "reason": "Не прошёл проверку: Комментарий утверждает, что мы будем заходить в сервисы 'по приглашению от нейросети', однако статья описывает стандартную функцию авторизации 'Sign in with Cla",
+      "link_status": "dzen_link_missing",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-17T20:45:54.874856Z"
     },
     {
       "id": "e3277ce4e019b9ec63ffc326",
@@ -330,12 +385,14 @@
       "first_seen_at": "2026-12-17T14:24:45.714963Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-17T14:24:45.714963Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что ради роста сделок на полтора процента пришлось охватить ассистентом аж тридцать пять миллионов человек. Масштаб воронки впечатляет больше, чем сам результат.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-17T20:45:54.874856Z",
+      "reason": "Метрика роста сделок на 1.4% при огромной базе пользователей.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T20:45:54.874856Z"
     },
     {
       "id": "11c37dc72132fcb3a805d80d",
