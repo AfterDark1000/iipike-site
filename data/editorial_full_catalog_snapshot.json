@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9b1ebaac17bbddb8c8516c9e90d4a0f07c1b57f4",
-  "source_blob_sha": "2b0eb520f604ca7c3a535acb7cf781d0983ec405",
+  "source_commit": "e9381abae5713ab59f92f2ab1b934315663e2db9",
+  "source_blob_sha": "522c027aa73a581c1b01934b2fb3de68d1e11e9e",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Новая видеонейросеть способна за одну генерацию создать минутный ролик с 40 сменами плана, диалогами и музыкой. Музыкальные нейросети тем временем осваивают профессию звукорежиссёра, а российские разработчики добрались до инженерных чертежей. PixVerse выпустила видеомодель с возможностью генерации роликов продолжительностью до 60 секунд со звуком и разрешением до 2K. В одном запросе автор может расписать целую сцену,",
       "published_at_utc": "2026-12-16T11:20:05+00:00"
+    },
+    {
+      "dzen_id": "6b222c677bff5b088d17c71c",
+      "title": "Журналистам пригрозили увольнением за отказ пользоваться нейросетью",
+      "dzen_url": "https://dzen.ru/a/ayIsZ3v_WwiNF8cc",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Сотрудников пяти американских газет обязали выпускать хотя бы один материал с помощью искусственного интеллекта каждую неделю. Издательская компания McClatchy внедрила в своих редакциях инструмент Content Scaling Agent...",
+      "published_at_utc": "2026-12-17T04:07:52+00:00"
     },
     {
       "dzen_id": "6b220d24c77e7d324b38018e",
