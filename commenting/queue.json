@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T00:56:11.184620Z",
+  "updated_at": "2026-12-17T02:45:58.801767Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-17T00:56:11.184620Z",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
       "error": null,
       "fresh_matches": 11
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-17T00:56:11.184620Z",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-16T02:13:35.577795Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-17T00:56:11.184620Z",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
       "error": null,
       "fresh_matches": 9
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-17T00:56:11.184620Z",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,20 +64,20 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T00:56:11.184620Z",
-      "last_success_at": "2026-12-17T00:56:11.184620Z",
+      "checked_at": "2026-12-17T02:45:58.801767Z",
+      "last_success_at": "2026-12-17T02:45:58.801767Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-17",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -154,10 +154,14 @@
       "first_seen_at": "2026-12-16T18:55:35.187191Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Пятнадцать минут на поиск дыры, которую люди не замечали сотнями часов — сильный результат. Жаль только, что модель из соображений безопасности спрятали от всех остальных.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T02:45:58.801767Z",
+      "reason": "Выделен контраст между скоростью работы ИИ и прошлыми безуспешными попытками людей.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T02:45:58.801767Z"
     },
     {
       "id": "0f74ca459aff2cadcdbc4f94",
@@ -266,10 +270,14 @@
       "first_seen_at": "2026-12-16T18:55:35.187191Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Червь проверяет русскую локаль ичистит всё подряд от ключей до криптокошельков при открытии обычной папки. Теперь перед открытием чужого репозитория придется дважды думать.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T02:45:58.801767Z",
+      "reason": "Задета деталь про сбор ключей и опасность обычных папок проектов.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T02:45:58.801767Z"
     },
     {
       "id": "3f84f3c254f58450bb664d18",
@@ -1022,10 +1030,14 @@
       "first_seen_at": "2026-12-15T16:45:30.641633Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T02:45:58.801767Z",
+      "reason": "Не прошёл проверку: В комментарии перепутаны тарифы: статья указывает лимит 5 часов в неделю для Pro 100, а для Pro 500 — 25 часов, а не 5 часов на «самом дорогом тарифе».",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-17T02:45:58.801767Z"
     },
     {
       "id": "76c9a2c408d487228fdc4b0e",
