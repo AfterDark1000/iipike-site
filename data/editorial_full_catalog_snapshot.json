@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e3cce737d9b012f252d70f5e57611e2b1bf05760",
-  "source_blob_sha": "88506b575c132bc048c2ce7029c5317e6605f9db",
+  "source_commit": "637bea427d472ab3f9fd2ed4e5b60cfe6f45c580",
+  "source_blob_sha": "4eccf296f5ada3684fc6bc5722f37b9f21bce6ea",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс",
       "published_at_utc": "2026-12-17T09:41:19+00:00"
+    },
+    {
+      "dzen_id": "6b231b7eda40f44389fc6b74",
+      "title": "Умеют ли нейросети радоваться вместе с нами? Учёные провели необычный эксперимент",
+      "dzen_url": "https://dzen.ru/a/ayMbftpA9EOJ_Gt0",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Из 52 случаев, когда собеседник выражал свои переживания исключительно интонацией, голосовые помощники отреагировали на его эмоциональное состояние лишь однажды. 11 декабря компания Cekura, специализирующаяся на тестировании голосового искусственного интеллекта, опубликовала результаты эксперимента CK-EQ. В нём участвовали семь голосовых систем, включая разработки OpenAI, Google, xAI и ElevenLabs. 23 человека разыгра",
+      "published_at_utc": "2026-12-17T14:17:52+00:00"
     },
     {
       "dzen_id": "6b22fbadc869a865ec68661a",
