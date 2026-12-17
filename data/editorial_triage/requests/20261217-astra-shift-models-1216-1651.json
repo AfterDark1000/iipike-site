@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261216",
+    "title": "Нейросети дня, 16 декабря 2026 г.: Gemini слушает, пока говорит, а Muse снимает кино по одному запросу",
+    "state": "ready_for_editor",
+    "primary_sequence": 1442,
+    "members": [
+      {
+        "sequence": 1439,
+        "pool_id": "n-43b0ac47f07d2285"
+      },
+      {
+        "sequence": 1440,
+        "pool_id": "n-c876e3b0ceac1fe4"
+      },
+      {
+        "sequence": 1442,
+        "pool_id": "n-9d4a7b03c9b0f4c7"
+      },
+      {
+        "sequence": 1443,
+        "pool_id": "n-82c8d8f2db35d5a0"
+      },
+      {
+        "sequence": 1448,
+        "pool_id": "n-2d3789acac50136e"
+      },
+      {
+        "sequence": 1449,
+        "pool_id": "n-4696394105df5f35"
+      }
+    ],
+    "note": "Ведущая №1442 — Gemini Live Duplex 1: одновременное зрение, слышит собеседника, пока говорит; доступ/ограничения сверить по AI Studio и официальному анонсу. №1448 — Muse Video 2 / Image 2, многосценное видео, проверить региональный доступ. №1443 — Perplexity Hydra 1 Flash, открытые веса и разделение работы между исследовательскими агентами. №1439 — HappyOyster 1.5, изменение интерактивной сцены текстом, не дублировать Qwen-Audio из общего анонса. №1440 — Gemini Decision 2 выдаёт вероятности по готовым вариантам; NVIDIA Decision из №1400 упоминать только как контекст. №1449 — π1, исследовательский показ, не публичный релиз; почти 7 минут по авторской метрике горизонта задачи, не гарантия работы без вмешательства, видео и условия теста на https://www.pi.website/blog/pi1. Предыдущий выпуск №1400 не менять. Права на иллюстрации отдельно не подтверждены."
+  }
+}
