@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-20261216-67-0702.json",
+  "pool_id": "n-505ef314b8036f54",
+  "pool_sequence": 1399,
+  "claimed_at": "2026-12-16T07:03:20.125632+00:00",
+  "expected_note": "",
+  "note": "Главред утвердил и прислал окончательный текст. Дзен уже опубликован: https://dzen.ru/a/ayOrs5cubT0o-PVb (6b23abb3972e6d3d28f8f55b). Текст и соцочереди сохранены; исключение из Dzen RSS добавлено для предотвращения повторного выпуска. Привязка к более ранней публикации Дзена требует штатной поддержки техштаба, автоматический site-first сопоставитель не допускает эту последовательность дат.",
+  "human_authorized": true,
+  "article_id": "openai-chatgpt-codex-shared-limits-20261217",
+  "story_sha": "5daf2166df6264602a1551bd8cfd666c433f20b8"
+}
