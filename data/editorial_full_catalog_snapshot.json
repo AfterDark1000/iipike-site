@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "637bea427d472ab3f9fd2ed4e5b60cfe6f45c580",
-  "source_blob_sha": "4eccf296f5ada3684fc6bc5722f37b9f21bce6ea",
+  "source_commit": "f578b0346b896591e21a61d27bdfa2a7f3a74b04",
+  "source_blob_sha": "c4f916e15989ba88440d5747a9dbb708cc2e393c",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс",
       "published_at_utc": "2026-12-17T09:41:19+00:00"
+    },
+    {
+      "dzen_id": "6b233b50c869a865ec69f9ac",
+      "title": "Не выбрасывайте старый жёсткий диск: он ещё может пригодиться для спасения искусственного интеллекта",
+      "dzen_url": "https://dzen.ru/a/ayM7UMhpqGXsafms",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Энтузиасты уже собрали архив нейросетей и обучающих данных объёмом более 136 терабайт. 11 декабря на площадке Hacker News представили OpenFace, некоммерческий проект по сохранению общедоступных нейросетей и наборов данных для их обучения. Сегодня одним из главных хранилищ открытых ИИ-моделей является Hugging Face. Именно оттуда энтузиасты скачивают нейросети, чтобы экспериментировать с ними на домашних компьютерах. Н",
+      "published_at_utc": "2026-12-17T16:22:53+00:00"
     },
     {
       "dzen_id": "6b231b7eda40f44389fc6b74",
