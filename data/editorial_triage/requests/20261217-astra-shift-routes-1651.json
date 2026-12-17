@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1249,
+      "pool_id": "n-9c9f8b2a56fa0bb2",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "trace_act_open_models_20261216",
+      "group_primary": 1249
+    },
+    {
+      "sequence": 1419,
+      "pool_id": "n-501779953880397b",
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
+    },
+    {
+      "sequence": 1441,
+      "pool_id": "n-ebb26629c5ca3647",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1444,
+      "pool_id": "n-4449efb1ae869cba",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1445,
+      "pool_id": "n-10e6ab34d6495332",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1446,
+      "pool_id": "n-624afa75f327c5f9",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1447,
+      "pool_id": "n-97468ff51b265be9",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1450,
+      "pool_id": "n-1023f7aa9938a68f",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
+    },
+    {
+      "sequence": 1451,
+      "pool_id": "n-bc79dc3295842de9",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1452,
+      "pool_id": "n-01341ff2f2d83999",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1453,
+      "pool_id": "n-d40b1de74d36b531",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1454,
+      "pool_id": "n-910b63035f4dc994",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1455,
+      "pool_id": "n-0523098e828357b0",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Участие ИИ-агента в инциденте с Citrix не установлено; карточка опирается на вторичный источник.",
+      "verification_task": "Найти исходный отчёт и независимое подтверждение. Разделить подтверждённые факты об инциденте, спорную атрибуцию и степень уверенности автора."
+    },
+    {
+      "sequence": 1456,
+      "pool_id": "n-420bb03346380b75",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1458,
+      "pool_id": "n-28d7e9fb8646368a",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1459,
+      "pool_id": "n-6194cb3a086cc770",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1460,
+      "pool_id": "n-c4dccee3ba17fc65",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "trace_act_open_models_20261216",
+      "group_primary": 1249
+    },
+    {
+      "sequence": 1461,
+      "pool_id": "n-8f7087116fc2abb6",
+      "decision": "reject_after_verification",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1462,
+      "pool_id": "n-0fdf802b713e2e22",
+      "decision": "short",
+      "lane": "short"
+    }
+  ]
+}
