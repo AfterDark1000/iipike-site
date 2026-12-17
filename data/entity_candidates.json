@@ -573,6 +573,18 @@
           "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
         }
       ]
+    },
+    {
+      "key": "newlane-university",
+      "name": "Newlane University",
+      "status": "candidate",
+      "first_seen": "2026-12-17",
+      "evidence": [
+        {
+          "article_id": "riley-walz-newlane-ai-college-degree-20261217",
+          "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+        }
+      ]
     }
   ],
   "products": [
@@ -1457,6 +1469,19 @@
         {
           "article_id": "superheat-i2c-rtx4090-water-heater-20261215",
           "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform"
+        }
+      ]
+    },
+    {
+      "key": "gpt-4o",
+      "name": "GPT-4o",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-17",
+      "evidence": [
+        {
+          "article_id": "riley-walz-newlane-ai-college-degree-20261217",
+          "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
         }
       ]
     }
