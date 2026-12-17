@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "667a99667fdaa3be9b74fdb8e0750d0cb7f7df93",
-  "source_blob_sha": "2c1bb3e294a477b5044be9824bbdee02d608fe72",
+  "source_commit": "70edf690a21d6289afcbcb9acf26c2cb4bf45a54",
+  "source_blob_sha": "d4af3303e24a04a71048b8707561379fc06d6ea0",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b22bcac7bff5b088d198cd8",
+      "title": "Российская нейросеть помогла найти тысячи людей, пропавших без вести",
+      "dzen_url": "https://dzen.ru/a/ayK8rHv_WwiNGYzY",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Всего за 2026 год с помощью российской технологии распознавания лиц удалось разыскать более 20 тысяч человек в странах БРИКС. Российская компания NtechLab, технологический партнёр Ростеха, подвела предварительные итоги работы своей системы видеоаналитики за 2026 год...",
+      "published_at_utc": "2026-12-17T08:27:06+00:00"
+    },
     {
       "dzen_id": "6b229d83c77e7d324b3b8b20",
       "title": "Нейросеть OpenAI попросила наказать её, чтобы будущие версии ИИ не повторяли её ошибок",
