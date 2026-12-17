@@ -14653,5 +14653,27 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "GitLab с июля подсовывал нейросетям инструкции, невидимые для программистов",
+    "summary": "Разработчик обнаружил скрытые инструкции для ИИ-агентов на собственном сервере GitLab. Компания добавляла их с июля и после огласки предложила изменить формулировки.",
+    "published": "2026-12-17",
+    "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+    "cover": "assets/editorial/gitlab-hidden-ai-instructions-20261210.webp",
+    "rubric": "skynet",
+    "vk_title": "👀 GitLab с июля раздавал нейросетям ТАЙНЫЕ ИНСТРУКЦИИ",
+    "vk_summary": "Программист обнаружил скрытые команды для ИИ-агентов на собственном сервере и заподозрил взлом. Выяснилось, что инструкции добавили сами разработчики GitLab. Причём штатной возможности полностью отключить их нет.",
+    "published_at_utc": "2026-12-17T04:15:57Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-10",
+    "id": "gitlab-hidden-ai-instructions-20261210",
+    "url": "articles/gitlab-hidden-ai-instructions-20261210/",
+    "topics": [
+      "agents",
+      "cybersecurity",
+      "development"
+    ],
+    "companies": [],
+    "products": []
   }
 ]
