@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "f151a28a4344370296aac1f9c449a0b5be64c324",
-  "source_blob_sha": "54c2f9c181aa1bd5614337f334df8bc436ac2400",
-  "snapshot_date": "2026-12-16",
+  "source_commit": "9b1ebaac17bbddb8c8516c9e90d4a0f07c1b57f4",
+  "source_blob_sha": "2b0eb520f604ca7c3a535acb7cf781d0983ec405",
+  "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Новая видеонейросеть способна за одну генерацию создать минутный ролик с 40 сменами плана, диалогами и музыкой. Музыкальные нейросети тем временем осваивают профессию звукорежиссёра, а российские разработчики добрались до инженерных чертежей. PixVerse выпустила видеомодель с возможностью генерации роликов продолжительностью до 60 секунд со звуком и разрешением до 2K. В одном запросе автор может расписать целую сцену,",
       "published_at_utc": "2026-12-16T11:20:05+00:00"
+    },
+    {
+      "dzen_id": "6b220d24c77e7d324b38018e",
+      "title": "Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить",
+      "dzen_url": "https://dzen.ru/a/ayINJMd-fTJLOAGO",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Разноцветные пальцы игрового персонажа и странные надписи на вывесках спровоцировали скандал среди поклонников Fortnite. 5 декабря Epic Games запустила новый сезон Fortnite Infinite. Разработчики обновили...",
+      "published_at_utc": "2026-12-17T02:01:05+00:00"
     },
     {
       "dzen_id": "6b21fb59c869a865ec6208c7",
