@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-16",
-  "source": "data/editorial_triage/requests/models-day-20261215-open-editor72.json",
+  "approved_date": "2026-12-17",
+  "source": "data/editorial_triage/requests/20261217-astra-shift-routes-1651.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -7172,8 +7172,10 @@
     {
       "sequence": 1249,
       "pool_id": "n-9c9f8b2a56fa0bb2",
+      "decision": "linked_primary",
       "lane": "long",
-      "decision": "hot"
+      "group": "trace_act_open_models_20261216",
+      "group_primary": 1249
     },
     {
       "sequence": 1250,
@@ -8300,8 +8302,10 @@
     {
       "sequence": 1419,
       "pool_id": "n-501779953880397b",
-      "decision": "full",
-      "lane": "long"
+      "decision": "linked_primary",
+      "lane": "long",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
     },
     {
       "sequence": 1420,
@@ -8430,6 +8434,112 @@
       "pool_id": "n-07d07f240f7cad6a",
       "decision": "defer",
       "lane": "hold"
+    },
+    {
+      "sequence": 1441,
+      "pool_id": "n-ebb26629c5ca3647",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1444,
+      "pool_id": "n-4449efb1ae869cba",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1445,
+      "pool_id": "n-10e6ab34d6495332",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1446,
+      "pool_id": "n-624afa75f327c5f9",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1447,
+      "pool_id": "n-97468ff51b265be9",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1450,
+      "pool_id": "n-1023f7aa9938a68f",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
+    },
+    {
+      "sequence": 1451,
+      "pool_id": "n-bc79dc3295842de9",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1452,
+      "pool_id": "n-01341ff2f2d83999",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1453,
+      "pool_id": "n-d40b1de74d36b531",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1454,
+      "pool_id": "n-910b63035f4dc994",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1455,
+      "pool_id": "n-0523098e828357b0",
+      "decision": "manual",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1456,
+      "pool_id": "n-420bb03346380b75",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1458,
+      "pool_id": "n-28d7e9fb8646368a",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1459,
+      "pool_id": "n-6194cb3a086cc770",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1460,
+      "pool_id": "n-c4dccee3ba17fc65",
+      "decision": "linked_secondary",
+      "lane": "hold",
+      "group": "trace_act_open_models_20261216",
+      "group_primary": 1249
+    },
+    {
+      "sequence": 1461,
+      "pool_id": "n-8f7087116fc2abb6",
+      "decision": "reject_after_verification",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1462,
+      "pool_id": "n-0fdf802b713e2e22",
+      "decision": "short",
+      "lane": "short"
     }
   ]
 }
