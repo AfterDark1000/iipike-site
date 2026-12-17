@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e9381abae5713ab59f92f2ab1b934315663e2db9",
-  "source_blob_sha": "522c027aa73a581c1b01934b2fb3de68d1e11e9e",
+  "source_commit": "667a99667fdaa3be9b74fdb8e0750d0cb7f7df93",
+  "source_blob_sha": "2c1bb3e294a477b5044be9824bbdee02d608fe72",
   "snapshot_date": "2026-12-17",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b229d83c77e7d324b3b8b20",
+      "title": "Нейросеть OpenAI попросила наказать её, чтобы будущие версии ИИ не повторяли её ошибок",
+      "dzen_url": "https://dzen.ru/a/ayKdg8d-fTJLO4sg",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Искусственный интеллект не успел выполнить задание и самостоятельно попросил разработчиков снизить ему оценку. В его рассуждениях обнаружилась неожиданная причина: нейросеть учитывала, чему этот пример может научить будущие модели...",
+      "published_at_utc": "2026-12-17T06:12:52+00:00"
+    },
     {
       "dzen_id": "6b2272dbc77e7d324b3a7ed3",
       "title": "Нейросети дня, 15 декабря 2026 г.: минута кино за один запрос, редактирование песен и ещё 10 новинок",
