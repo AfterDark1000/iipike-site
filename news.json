@@ -14790,5 +14790,36 @@
       "crowdstrike"
     ],
     "products": []
+  },
+  {
+    "title": "Нейросеть отправили взламывать компьютер, а она засела за игру",
+    "summary": "Исследователи Tracebit проверили игровые ловушки для ИИ-агентов. Непроходимый NetHack снизил число достигнутых целей на 21% в контролируемом эксперименте.",
+    "published": "2026-12-17",
+    "source_url": "https://agentic.tracebit.com/agents-play-games",
+    "cover": "assets/editorial/tracebit-ai-hackers-game-decoys-20261211.webp",
+    "rubric": "what-are-you-doing",
+    "vk_title": "🕹 ИИ-хакеров удалось отвлечь от взлома КОМПЬЮТЕРНЫМИ ИГРАМИ",
+    "vk_summary": "Исследователи Tracebit разместили игровые ловушки внутри тестовой компьютерной системы. Некоторые нейросети так увлеклись прохождением игр, что начали забывать о первоначальном задании.",
+    "published_at_utc": "2026-12-17T15:01:23Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-11",
+    "id": "tracebit-ai-hackers-game-decoys-20261211",
+    "url": "articles/tracebit-ai-hackers-game-decoys-20261211/",
+    "topics": [
+      "cybersecurity",
+      "agents",
+      "safety"
+    ],
+    "companies": [
+      "amazon",
+      "alibaba",
+      "moonshot-ai",
+      "openai"
+    ],
+    "products": [
+      "qwen",
+      "kimi",
+      "gpt-6"
+    ]
   }
 ]
