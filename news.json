@@ -14679,5 +14679,29 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Учёные восстановили фрагменты фильма по активности мозга зрителей",
+    "summary": "Brain Perception Decoder реконструирует видеоряд, звук и содержание диалогов по данным фМРТ зрителей.",
+    "published": "2026-12-17",
+    "source_url": "https://github.com/facebookresearch/brain-perception-decoder",
+    "cover": "assets/editorial/meta-brain-perception-decoder-20261210.webp",
+    "rubric": "news",
+    "vk_title": "🧠 Нейросеть восстанавливает КИНО по активности мозга зрителей",
+    "vk_summary": "Четыре добровольца смотрели фильмы внутри аппарата МРТ. Искусственный интеллект реконструировал изображение, звук и содержание разговоров по записям активности их мозга. Результаты эксперимента уже можно посмотреть.",
+    "published_at_utc": "2026-12-17T06:16:23Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-10",
+    "id": "meta-brain-perception-decoder-20261210",
+    "url": "articles/meta-brain-perception-decoder-20261210/",
+    "topics": [
+      "science",
+      "models",
+      "video"
+    ],
+    "companies": [
+      "meta"
+    ],
+    "products": []
   }
 ]
