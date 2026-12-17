@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:29:32.456016Z",
+  "updated_at": "2026-12-17T19:43:36.440212Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,32 +9,32 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
-      "last_success_at": "2026-12-17T16:29:32.456016Z",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
+      "last_success_at": "2026-12-17T19:43:36.440212Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 9
     },
     {
       "id": "overclockers",
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
-      "last_success_at": "2026-12-17T14:24:45.714963Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
+      "last_success_at": "2026-12-17T19:43:36.440212Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "mk",
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
+      "status": "error",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
       "last_success_at": "2026-12-17T16:29:32.456016Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
-      "last_success_at": "2026-12-17T16:29:32.456016Z",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
+      "last_success_at": "2026-12-17T19:43:36.440212Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
-      "last_success_at": "2026-12-17T16:29:32.456016Z",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
+      "last_success_at": "2026-12-17T19:43:36.440212Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 1
     },
     {
       "id": "iguides",
@@ -64,23 +64,65 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T16:29:32.456016Z",
-      "last_success_at": "2026-12-17T16:29:32.456016Z",
+      "checked_at": "2026-12-17T19:43:36.440212Z",
+      "last_success_at": "2026-12-17T19:43:36.440212Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 1
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-17",
-    "attempted": 21
+    "date": "2026-12-18",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "f96338c2d66552fe6c5a9389",
+      "title": "Хакеры взломали Министерство юстиции США с помощью ИИ и получили доступ к данным сотрудников",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/17/xakery-vzlomali-ministerstvo-iusticii-ssa-s-pomoshhiu-ii-i-polucili-dostup-k-dannym-sotrudnikov.html",
+      "published_at": "2026-12-17T19:17:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-17T19:43:36.440212Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что взлом вскрылся только из-за того, что хакеры забыли прибрать за собой журналы операций. С такими помощниками и врагов не надо.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T19:43:36.440212Z",
+      "reason": "Забавная деталь с оставленными логами взломщиков.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T19:43:36.440212Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "19c9b0e02e0d0d40a4100dc9",
+      "title": "Anthropic создаёт единый стандарт, с помощью которого ИИ сможет управлять роботами и датчиками разных производителей",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/17/anthropic-sozdaet-edinyi-standart-s-pomoshhiu-kotorogo-ii-smozet-upravliat-robotami-i-datcikami-raznyx-proizvoditelei.html",
+      "published_at": "2026-12-17T19:10:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-17T19:43:36.440212Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Полезная задумка, если датчики разных брендов наконец перестанут требовать для связи каждый свой костыль и отдельный компьютер.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-17T19:43:36.440212Z",
+      "reason": "Удобство единого стандарта для разного железа.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T19:43:36.440212Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "8656e5981e2e56cd3b36b0dc",
       "title": "Новый оптический фотодетектор передаёт данные со скоростью 520 Гбит/с — его создали для ИИ-дата-центров",
@@ -110,10 +152,14 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как эта малышка на 200 КБ справляется с нагрузкой на процессор. Не превратит ли она старые ноутбуки в печки при видеозвонках?",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T19:43:36.440212Z",
+      "reason": "Вопрос про реальную нагрузку модели на процессор.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T19:43:36.440212Z"
     },
     {
       "id": "1726853a46f8206517f4d066",
@@ -3030,78 +3076,6 @@
       "reason": "ИИ-агент учили на диссертациях для управления ускорителем СКИФ.",
       "fact_review": "passed",
       "generated_at": "2026-12-11T04:20:43.719709Z"
-    },
-    {
-      "id": "0ebe81c110dcb76c36f90c83",
-      "title": "Вышло обновление для Apple HomeView с поддержкой ChatGPT, Claude и Gemini",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/vyshlo_obnovlenie_dlya_apple_homeview_s_podderzhkoy_chatgpt_claude_i_gemini/",
-      "published_at": "2026-12-10T19:41:38Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что для умной колонки с кучей нейросетей всё равно нужен вот этот ручной запуск. Сидишь в экосистеме Apple, а приложения на экран вытаскивай сам.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-11T00:03:21.000210Z",
-      "reason": "Зацепился за ручной запуск сторонних ассистентов без голосовых команд.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-11T00:03:21.000210Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "3e8afaa17e5f487c3209b58e",
-      "title": "OpenAI обнаружила, что ИИ учитывает, как его действия повлияют на обучение следующих моделей",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/10/openai-obnaruzila-cto-ii-ucityvaet-kak-ego-deistviia-povliiaiut-na-obucenie-sleduiushhix-modelei.html",
-      "published_at": "2026-12-10T17:04:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "bfd10e3ba77a55b57e6111b5",
-      "title": "Компактная ИИ-модель Nanbeige4.3-3B обошла открытые модели размером до 20 млрд параметров",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/10/kompaktnaia-ii-model-nanbeige43-3b-obosla-otkrytye-modeli-razmerom-do-20-mlrd-parametrov.html",
-      "published_at": "2026-12-10T16:52:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "4f16d58e5a08a265772a7efb",
-      "title": "ИИ помог обнаружить 1658 ошибок в законодательстве Италии за сутки",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/10/ii-pomog-obnaruzit-1658-osibok-v-zakonodatelstve-italii-za-sutki.html",
-      "published_at": "2026-12-10T16:36:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
     }
   ]
 }
