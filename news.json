@@ -14703,5 +14703,32 @@
       "meta"
     ],
     "products": []
+  },
+  {
+    "title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
+    "summary": "GPT-6.3 Astra за 38 минут создала шестиминутный научно-популярный фильм и интерактивное приложение. Основатель Game Science также показал мультфильм, созданный моделью за 53 минуты.",
+    "published": "2026-12-17",
+    "source_url": "https://www.signalandnoise.email/projects/geb-astra/",
+    "cover": "assets/editorial/gpt-63-astra-autonomous-films-20261212.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎬 GPT-6.3 Astra самостоятельно сняла ФИЛЬМ за 38 минут",
+    "vk_summary": "Нейросеть написала сценарий, отрисовала 11 460 кадров, сочинила музыку и разработала интерактивное приложение. Расходы на работу модели составили $10,12. Создатель Black Myth: Wukong также показал мультфильм, созданный Astra за 53 минуты.",
+    "published_at_utc": "2026-12-17T08:31:14Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-12",
+    "id": "gpt-63-astra-autonomous-films-20261212",
+    "url": "articles/gpt-63-astra-autonomous-films-20261212/",
+    "topics": [
+      "video",
+      "agents"
+    ],
+    "companies": [
+      "openai",
+      "blender-foundation"
+    ],
+    "products": [
+      "gpt-6",
+      "blender"
+    ]
   }
 ]
