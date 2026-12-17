@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:45:54.874856Z",
+  "updated_at": "2026-12-17T23:37:45.646988Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
+      "last_success_at": "2026-12-17T23:37:45.646988Z",
       "error": null,
-      "fresh_matches": 12
+      "fresh_matches": 11
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
+      "last_success_at": "2026-12-17T23:37:45.646988Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
+      "status": "error",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
       "last_success_at": "2026-12-17T20:45:54.874856Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
+      "last_success_at": "2026-12-17T23:37:45.646988Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
+      "last_success_at": "2026-12-17T23:37:45.646988Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T20:45:54.874856Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
+      "checked_at": "2026-12-17T23:37:45.646988Z",
+      "last_success_at": "2026-12-17T23:37:45.646988Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -73,11 +73,11 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Обработано статей: 2"
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -93,10 +93,14 @@
       "first_seen_at": "2026-12-17T20:45:54.874856Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что железо Nvidia собираются оставлять в залоге под самые надежные куски долга. Интересно, кто будет оценивать износ этих ускорителей через пару лет.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T23:37:45.646988Z",
+      "reason": "Интересная деталь про залог в виде чипов, которая вызывает вопросы о реальной оценке рисков.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T23:37:45.646988Z"
     },
     {
       "id": "f1fc59f7172de77d4ccd6a03",
@@ -110,10 +114,14 @@
       "first_seen_at": "2026-12-17T20:45:54.874856Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Полезный бонус: масштабирование команды до шестнадцати участников дало прирост там, где учили всего на четырех. Любопытно, на каком этапе они упрутся в бессмысленный обмен сообщениями.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T23:37:45.646988Z",
+      "reason": "Забавно, что модель справляется с масштабированием команды лучше, чем её учили.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-17T23:37:45.646988Z"
     },
     {
       "id": "48f324855c064eb10f8cdc8f",
@@ -245,10 +253,12 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "read_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-17T23:37:45.646988Z",
+      "reason": "Не удалось прочитать статью целиком (URLError)"
     },
     {
       "id": "de8e92c4846b385ae62b7762",
@@ -3091,48 +3101,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "cd7631125f447e5dfdec2222",
-      "title": "ИИ-агенты научились самостоятельно настраивать три ускорителя и улучшать параметры пучка",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/11/ii-agenty-naucilis-samostoiatelno-nastraivat-tri-uskoritelia-i-ulucsat-parametry-pucka.html",
-      "published_at": "2026-12-10T22:59:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Приятно видеть, когда ИИ действительно ускоряет рутину инженеров, а не просто пишет тексты. Полчаса вместо двух часов на пусконаладку — уже ощутимо.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-11T00:03:21.000210Z",
-      "reason": "Реальное сокращение времени настройки ускорителей.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-11T00:03:21.000210Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "a17c19d2e447d5b3045077f3",
-      "title": "ИИ-агент для ускорителя СКИФ обучили на тысяче диссертаций и испытали на реальной установке",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/11/ii-agent-dlia-uskoritelia-skif-obucili-na-tysiace-dissertacii-i-ispytali-na-realnoi-ustanovke.html",
-      "published_at": "2026-12-10T22:46:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T00:03:21.000210Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Странно читать про диссертации как основу для промтовов. Главное, чтобы оператор вовремя успел заметить, куда этот ИИ пытается повернуть пучок.",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-11T04:20:43.719709Z",
-      "reason": "ИИ-агент учили на диссертациях для управления ускорителем СКИФ.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-11T04:20:43.719709Z"
     }
   ]
 }
