@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-17",
-  "source": "data/editorial_triage/requests/20261217-astra-shift-routes-1651.json",
+  "source": "data/editorial_triage/requests/20261217-astra-shift-models-prepare-1652.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -8442,6 +8442,18 @@
       "lane": "long"
     },
     {
+      "sequence": 1442,
+      "pool_id": "n-9d4a7b03c9b0f4c7",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1443,
+      "pool_id": "n-82c8d8f2db35d5a0",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
       "sequence": 1444,
       "pool_id": "n-4449efb1ae869cba",
       "decision": "short",
@@ -8464,6 +8476,12 @@
       "pool_id": "n-97468ff51b265be9",
       "decision": "defer",
       "lane": "hold"
+    },
+    {
+      "sequence": 1448,
+      "pool_id": "n-2d3789acac50136e",
+      "lane": "hold",
+      "decision": "defer"
     },
     {
       "sequence": 1450,
@@ -8508,6 +8526,14 @@
       "pool_id": "n-420bb03346380b75",
       "decision": "short",
       "lane": "short"
+    },
+    {
+      "sequence": 1457,
+      "pool_id": "n-b81c1160125b8f8f",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_medical_safety_20261209",
+      "group_primary": 1161
     },
     {
       "sequence": 1458,

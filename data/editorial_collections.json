@@ -463,9 +463,13 @@
         {
           "sequence": 1260,
           "pool_id": "n-787827b0371b9379"
+        },
+        {
+          "sequence": 1457,
+          "pool_id": "n-b81c1160125b8f8f"
         }
       ],
-      "note": "№1094 MedLean — формальная проверка онкологических рекомендаций, синтетические случаи, не клиническая эффективность. Учесть выводы Проверятора. №1161 MedLog https://hms.harvard.edu/news/monitoring-medical-ai-real-world — мониторинг действий медицинского ИИ; сверить исследование и условия испытаний.\n11.12.2026: №1260 — исследование Nature Communications https://www.nature.com/articles/s41467-026-79653-9 и сообщение UCLH https://www.uclhospitals.brc.nihr.ac.uk/news/ai-and-radiologists-do-best-when-each-helps-other (10 декабря); 11 радиологов, 564 случая. Уточнить методику, направление взаимной поддержки и величину эффекта; не обобщать на всю диагностику."
+      "note": "№1094 MedLean — формальная проверка онкологических рекомендаций, синтетические случаи, не клиническая эффективность. Учесть выводы Проверятора. №1161 MedLog https://hms.harvard.edu/news/monitoring-medical-ai-real-world — мониторинг действий медицинского ИИ; сверить исследование и условия испытаний.\n11.12.2026: №1260 — исследование Nature Communications https://www.nature.com/articles/s41467-026-79653-9 и сообщение UCLH https://www.uclhospitals.brc.nihr.ac.uk/news/ai-and-radiologists-do-best-when-each-helps-other (10 декабря); 11 радиологов, 564 случая. Уточнить методику, направление взаимной поддержки и величину эффекта; не обобщать на всю диагностику.\n№1457 RadAIBench: 13/70 без серьёзной ошибки, 19/70 при повторе с полным 3D на тех же КТ. Судья — модель; вывод ограничен тестом."
     },
     {
       "group": "ai_models_catchup_20261208",
