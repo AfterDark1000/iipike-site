@@ -2,55 +2,111 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/axL-bU1jHjJCQiTd",
-      "title": "Что такое токены в нейросетях и зачем их считают",
-      "published_at": "2026-12-17T07:01:45.000Z",
+      "url": "https://dzen.ru/a/axvw7v6SbAyyfuov",
+      "title": "Нейросеть для магазинов. Как сделать карточки товаров из неровного прайса",
+      "published_at": "2026-12-18T07:01:39.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-17T10:48:44.886Z",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axvy1thmaRuGBHTF",
-      "title": "Что такое температура нейросети и почему на один вопрос бывают разные ответы",
-      "published_at": "2026-12-17T05:03:19.000Z",
+      "url": "https://dzen.ru/a/axMY-7O1eEdyMjxC",
+      "title": "Нейросеть убрала царапину со старого фото. Что ещё изменилось?",
+      "published_at": "2026-12-18T06:40:48.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-17T10:48:44.886Z",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayTNW_E0y0Kxhud_",
+      "title": "Dot в ChatGPT: как включить ИИ-агента и какие задачи ему поручить в маркетинге",
+      "published_at": "2026-12-18T06:13:52.000Z",
+      "source_name": "Наташа Нагорнова",
+      "first_seen_at": "2026-12-18T10:22:39.590Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayPFE4K3oDqYeClp",
+      "title": "Google выпустила Lyria 4. В песне теперь можно заменить одну партию",
+      "published_at": "2026-12-17T17:02:12.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayPDGzQg90_dFR8v",
+      "title": "DeepSeek обновил Flash. Почему параллельная работа экономит время",
+      "published_at": "2026-12-17T16:02:46.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayPCVogdX0b2sAeB",
+      "title": "Gemini научился говорить и слушать одновременно. Зачем это нужно",
+      "published_at": "2026-12-17T13:03:48.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayPXb6uST05NEv2X",
+      "title": "Зачем мы променяли «совместные покупки» на маркетплейсы? Всё же было хорошо – и цены, и доставка!",
+      "published_at": "2026-12-17T12:56:52.000Z",
+      "source_name": "Блог НЕгуры",
+      "first_seen_at": "2026-12-18T10:22:39.054Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayPBtvjsER-28Ia8",
+      "title": "Claude теперь делает виджеты для телефона. Что вынести на главный экран",
+      "published_at": "2026-12-17T12:10:39.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayO5t3KCslyp5ssK",
+      "title": "ChatGPT получил собственный курсор на Mac. Что умеет Skydive",
+      "published_at": "2026-12-17T11:42:03.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-18T10:22:37.910Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-17T10:48:43.861Z",
+      "attempted_at": "2026-12-18T10:22:36.342Z",
       "failures": 0,
-      "next_at": "2026-12-17T11:48:43.861Z"
+      "next_at": "2026-12-18T11:22:36.342Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-17T10:48:44.886Z",
+      "attempted_at": "2026-12-18T10:22:37.910Z",
       "failures": 0,
-      "next_at": "2026-12-17T11:48:44.886Z"
+      "next_at": "2026-12-18T11:22:37.910Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-17T10:48:45.295Z",
+      "attempted_at": "2026-12-18T10:22:38.446Z",
       "failures": 0,
-      "next_at": "2026-12-17T11:48:45.295Z"
+      "next_at": "2026-12-18T11:22:38.446Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-17T10:48:45.731Z",
+      "attempted_at": "2026-12-18T10:22:39.054Z",
       "failures": 0,
-      "next_at": "2026-12-17T11:48:45.731Z"
+      "next_at": "2026-12-18T11:22:39.054Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-17T10:48:46.141Z",
+      "attempted_at": "2026-12-18T10:22:39.591Z",
       "failures": 0,
-      "next_at": "2026-12-17T11:48:46.141Z"
+      "next_at": "2026-12-18T11:22:39.591Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 50035228783,
+    "id": 50275239205,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 2
+    "added": 9
   }
 }
