@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "caf47f68d8197b5060820cb083a1e74ac20c2ce6",
-  "source_blob_sha": "8081f3d38c8f76ed917f55b212663d80d8aa242d",
+  "source_commit": "fa8b49d114fc3c382902f4a201098f92b5cb3e15",
+  "source_blob_sha": "dcab40eb58fb77c3d8b535954503555385b343ba",
   "snapshot_date": "2026-12-18",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b244a22da40f44389006053",
+      "title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
+      "dzen_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "38 минут и 9 секунд понадобилось GPT-6.3 Astra, чтобы создать шестиминутный научно-популярный фильм и интерактивное приложение к нему. 12 декабря автор проекта Signal & Noise под псевдонимом Synthia Cipher представил результаты эксперимента. Нейросети поручили подготовить видеоэссе по книге Дугласа Хофштадтера «Гёдель, Эшер, Бах», посвящённой математике, искусству и природе человеческого мышления. Выбор художественно",
+      "published_at_utc": "2026-12-18T12:53:22+00:00"
+    },
     {
       "dzen_id": "6b242a4dc77e7d324b4572ae",
       "title": "Учёные восстановили фрагменты фильма по активности мозга зрителей",
