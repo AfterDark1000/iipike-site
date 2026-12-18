@@ -1,205 +1,128 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-17T08:54:17Z",
-  "status": "ok",
+  "generated_at_utc": "2026-12-18T08:49:53Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "CV6P3NhAJ6A",
-      "url": "https://www.youtube.com/shorts/CV6P3NhAJ6A",
-      "title": "He Compressed 150 Energy Drinks Into ONE Tiny Drink 🤯(@NileRed/YT)",
-      "channel": "The Hidden Process",
-      "published_at": "2026-12-14T17:11:43Z",
-      "duration_seconds": 58,
-      "views": 27662,
-      "likes": null,
-      "subscribers": 17,
+      "id": "F8xUmpGVwBI",
+      "url": "https://www.youtube.com/shorts/F8xUmpGVwBI",
+      "title": "⚙️Tech Savvy Bahu kya impress kar sakegi sasumaa ko ? #viral #funny #shortsfeed #comedy #saasbahu",
+      "channel": "Mazedaar Creations",
+      "published_at": "2026-12-15T16:58:01Z",
+      "duration_seconds": 11,
+      "views": 27819,
+      "likes": 117,
+      "subscribers": 755,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-17T08:54:17Z",
+      "statistics_checked_at": "2026-12-18T08:49:53Z",
+      "is_confirmed_short": false,
+      "search_family": "humor",
+      "format_family_guess": "humor",
+      "growth_views_per_hour": 539.7,
+      "rank_score": 12.54,
+      "viral_status": "candidate_verified_stats",
+      "status": "failed",
+      "failure": "API HTTP 503"
+    },
+    {
+      "id": "F4lqdqUC2io",
+      "url": "https://www.youtube.com/shorts/F4lqdqUC2io",
+      "title": "Found a Sting Bottle Hidden in Mud 😱 | Unexpected Discovery! #shorts",
+      "channel": "Rifat skills zone ",
+      "published_at": "2026-12-16T03:59:52Z",
+      "duration_seconds": 12,
+      "views": 8694,
+      "likes": null,
+      "subscribers": 23,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-18T08:49:53Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": 747.4,
-      "rank_score": 12.73,
-      "viral_status": "candidate_verified_stats",
+      "growth_views_per_hour": 12.1,
+      "rank_score": 8.47,
+      "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "Человек в очках и черной футболке экспериментирует с банками энергетического напитка, выливая их в емкость, используя техническое оборудование для выпаривания и взвешивая получившийся порошок.",
-        "observed_audio": "Англоязычная речь рассказчика и блогера, фоновые звуки лабораторного процесса и процесса переливания жидкостей.",
-        "hook_0_3s": "Что произошло бы, если спрессовать 100 банок энергетика в один напиток? Вопрос и демонстрация банок.",
+        "observed_visuals": "Человек стоит на грязи, раскапывает глиняный комок, извлекает его, идет к воде и моет, смывая грязь с красной бутылки напитка, после чего открывает ее и пьет.",
+        "observed_audio": "Голос за кадром на хинди рассказывает историю про найденную странную вещь в грязи, которая оказывается напитком.",
+        "hook_0_3s": "Крупный план ног и рук человека, который раскапывает цилиндрический глиняный объект из грязи.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Человек переливает темную жидкость через воронку.",
-            "editing": "динамичный монтаж с субтитрами",
+            "visible_action": "Человек раскапывает глиняный объект в грязи",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
             "time": "00:01",
-            "visible_action": "Автор показывает пирамиду из банок энергетика.",
-            "editing": "склейка, появление текста",
+            "visible_action": "Человек достает объект из земли",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:06",
-            "visible_action": "Выливание содержимого банок в большой пластиковый контейнер.",
-            "editing": "ускоренная склейка",
+            "time": "00:04",
+            "visible_action": "Человек смывает грязь с объекта в воде",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:11",
-            "visible_action": "Демонстрация лабораторной установки и процесса обработки.",
-            "editing": "быстрая смена кадров оборудования",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20",
-            "visible_action": "Получение порошка и его взвешивание на весах.",
-            "editing": "монтажный переход к результатам",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Научно-популярный эксперимент с быстрой сменой стадий процесса, удержанием внимания через интригующий вопрос в начале и демонстрацией неожиданного результата.",
-        "transfer_to_hpii": "Использовать механику экстремального «сжатия» или концентрации сути для подачи новости об ИИ: например, показать объем работы отдела копирайтеров или программистов, а затем то же самое, упакованное нейросетью в один клик в мини-результат.",
-        "what_not_to_copy": "Не копировать сюжет про энергетики, физическое выпаривание жидкости и лабораторные приборы, не имеющие отношения к софту и ИИ.",
-        "limitations": "Часть мелких шагов оборудования показана слишком быстро, точные технические параметры процесса не установлены.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-17T08:54:22Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "PLY3U3qfwC4",
-      "url": "https://www.youtube.com/shorts/PLY3U3qfwC4",
-      "title": "Ai Vs Humans #funny #comedy",
-      "channel": "Mark Angel Comedian",
-      "published_at": "2026-12-10T15:00:05Z",
-      "duration_seconds": 112,
-      "views": 105512,
-      "likes": 3119,
-      "subscribers": 9630,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-17T08:54:17Z",
-      "is_confirmed_short": false,
-      "search_family": "humor",
-      "format_family_guess": "humor",
-      "growth_views_per_hour": 281.6,
-      "rank_score": 11.85,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Мужчина в серой футболке дает девочке тетрадь и ручку, просит ее выполнить домашнее задание с помощью ее собственного мозга, после чего уходит к человеку в черной одежде (обозначенному как 'Ai'), который выполняет задания за нее. Ситуация повторяется несколько раз с проверками.",
-        "observed_audio": "Диалоги между отцом, дочерью и персонажем ИИ на английском языке с характерными звуковыми эффектами и закадровым смехом.",
-        "hook_0_3s": "Мужчина дает указания другому человеку, надпись 'Ai' на экране и диалог о сложных вопросах для дочери.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Мужчина разговаривает с персонажем в черном ('Ai'), держа тетрадь и ручку.",
+            "time": "00:07",
+            "visible_action": "Обнаруживается красная бутылка напитка",
             "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
             "time": "00:09",
-            "visible_action": "Мужчина передает тетрадь девочке.",
-            "editing": "Монтажный переход на другую локацию (комната с диваном)",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:16",
-            "visible_action": "Девочка приносит тетрадь персонажу 'Ai' для выполнения заданий.",
-            "editing": "Склейка сцен",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:33",
-            "visible_action": "Отец снова проверяет тетрадь и несет ее к 'Ai'.",
-            "editing": "Смена кадра",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:22",
-            "visible_action": "Кульминация проверки: девочка наблюдает за процессом проверки тетради отцом и 'Ai'.",
-            "editing": "Динамичные склейки крупным планом",
+            "visible_action": "Человек открывает бутылку и пьет напиток",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Комедийный скетч с цикличным повторением шутки (gag loop), где персонаж использует ИИ для обмана в рутинных задачах, а контролер пытается поймать его на жульничестве.",
-        "transfer_to_hpii": "Использовать механику цикличного разоблачения для демонстрации ситуации, когда люди пытаться скрыть использование генеративного ИИ в рабочих или учебных задачах.",
-        "what_not_to_copy": "Не повторять буквальные диалоги про домашнее задание и конкретные бытовые кадры с передачей тетрадей.",
-        "limitations": "Часть реплик и быстрых мимических реакций может восприниматься с упущениями при дискретизации 1 FPS.",
+        "format_mechanic": "Драматическое извлечение знакомого предмета из необычной или грязной среды с интригующим закадровым повествованием.",
+        "transfer_to_hpii": "Показать процесс 'очистки' старой модели ИИ от мусора или устаревших данных, чтобы выявить новый мощный инструмент.",
+        "what_not_to_copy": "Буквальное закапывание бутылок в грязь и постановочные археологические раскопки напитков.",
+        "limitations": "Низкое разрешение кадров, отсутствие детального понимания речи без перевода.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-17T08:54:29Z",
+      "analyzed_at_utc": "2026-12-18T08:50:00Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "80Tkh7GKi3g",
-      "url": "https://www.youtube.com/shorts/80Tkh7GKi3g",
-      "title": "Can Quicksand Really Swallow You Whole? 😱 | Science Explained #animation #science #ai #3danimation",
+      "id": "JT0lKEu50nU",
+      "url": "https://www.youtube.com/shorts/JT0lKEu50nU",
+      "title": "The Weirdest Mystery in Quantum Physics! 🤯THE DOUBLE-SLIT EXPERIMENT #ai #science #animation",
       "channel": "Explained in 3D | Science ",
-      "published_at": "2026-12-13T12:00:08Z",
-      "duration_seconds": 40,
-      "views": 21592,
-      "likes": 210,
-      "subscribers": 87,
+      "published_at": "2026-12-11T13:01:43Z",
+      "duration_seconds": 52,
+      "views": 19499,
+      "likes": 230,
+      "subscribers": 98,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-17T08:54:17Z",
+      "statistics_checked_at": "2026-12-18T08:49:53Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 4.8,
-      "rank_score": 9.0,
+      "growth_views_per_hour": 5.9,
+      "rank_score": 8.36,
       "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "3D animated explanatory video showing a male avatar sinking into quicksand, microscopic views of sand particles and water mechanics, visual comparisons with a car lifting force, and rescue methods.",
-        "observed_audio": "Voiceover explaining quicksand mechanics and survival tactics, accompanied by background music.",
-        "hook_0_3s": "3D avatar sinking into quicksand with the caption 'Every movie tells you that if you struggle in quicksand, it pulls you under.'",
-        "timeline": [
-          {
-            "time": "00:00-00:03",
-            "visible_action": "3D avatar standing and sinking slightly in a patch of quicksand on a beach.",
-            "editing": "Direct cut, dynamic zoom, text overlay.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04-00:10",
-            "visible_action": "Cut to microscopic view of sand and water particles, showing density comparison.",
-            "editing": "Transition cut to cross-section animation.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:11-00:20",
-            "visible_action": "Animation showing sand collapsing around the avatar's legs as water drains.",
-            "editing": "Cut to cross-section with particle movement.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:21-00:28",
-            "visible_action": "Animation showing force required to pull a foot out, represented by lifting a car.",
-            "editing": "Cut with arrows indicating upward force.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:29-00:39",
-            "visible_action": "Avatar wiggling legs, leaning back, floating out, and tide coming in.",
-            "editing": "Fast sequence cuts demonstrating survival steps and final tide scene.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Educational breakdown of a common myth using 3D simulations, microscopic particle explanations, and clear actionable steps.",
-        "transfer_to_hpii": "Break down a complex AI myth or danger (e.g., neural network hallucinations) using a visual 3D simulation of data structures, followed by clear 'what not to do' and correct usage tactics.",
-        "what_not_to_copy": "Do not copy the exact quicksand theme, voiceover script, or asset designs.",
-        "limitations": "Some fast particle transitions might be compressed or missed at lower sampling rates.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-17T08:54:34Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "F8xUmpGVwBI",
+      "code": "analysis_failed"
+    },
+    {
+      "video_id": "JT0lKEu50nU",
+      "code": "analysis_failed"
+    }
+  ]
 }
