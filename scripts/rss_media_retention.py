@@ -16,7 +16,7 @@ from scripts import build_dzen_rss, build_vk_rss
 from scripts.vk_rss_asset_probe import IDS as VK_PROBE_IDS
 
 MANIFEST = Path("data/rss_media_confirmed.json")
-DAYS = 30
+DAYS = 7
 SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
 VK = re.compile(r"assets/vk/(" + SLUG + r")\.jpg\Z")
 DZEN = re.compile(r"assets/dzen/(" + SLUG + r")/(cover|inline-[A-Za-z0-9_.-]+)\.jpg\Z")

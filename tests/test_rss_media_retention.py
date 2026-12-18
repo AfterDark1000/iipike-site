@@ -38,6 +38,8 @@ class RetentionTests(unittest.TestCase):
             dzen = item("dzen-story","dzen")
             unknown = item("unknown-story",confirmed=False)
             recent = item("recent-story",date="2026-11-29T00:00:00Z")
+            exact_week = item("exact-week-story", date="2026-11-23T00:00:00Z")
+            under_week = item("under-week-story", date="2026-11-23T00:00:01Z")
             changed = item("changed-story")
             changed.write_bytes(b"other jpeg")
             missing = item("missing-story")
@@ -52,12 +54,12 @@ class RetentionTests(unittest.TestCase):
             with patch.object(r.build_dzen_rss,"render_bundle",return_value=("dzen",{})), \
                  patch.object(r.build_vk_rss,"render",return_value=("vk",{active:b"jpeg"})):
                 report = r.plan(root,now=NOW)
-                self.assertEqual(report["eligible"],sorted([str(old.relative_to(root)),str(dzen.relative_to(root))]))
+                self.assertEqual(report["eligible"],sorted([str(old.relative_to(root)),str(dzen.relative_to(root)),str(exact_week.relative_to(root))]))
                 self.assertEqual(report["active_or_pinned"],2)
                 self.assertEqual(report["unconfirmed"],1)
-                self.assertEqual(report["retained"],4)
-                self.assertEqual(report["eligible_bytes"],8)
-                self.assertTrue(all(p.exists() for p in [active,old,dzen,unknown,recent,changed,missing,referenced,pinned]))
+                self.assertEqual(report["retained"],5)
+                self.assertEqual(report["eligible_bytes"],12)
+                self.assertTrue(all(p.exists() for p in [active,old,dzen,unknown,recent,exact_week,under_week,changed,missing,referenced,pinned]))
                 write("vk-rss.xml",b"stale")
                 with self.assertRaisesRegex(ValueError,"Stale RSS"):
                     r.plan(root,now=NOW)
