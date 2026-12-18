@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:37:45.646988Z",
+  "updated_at": "2026-12-18T00:27:41.490047Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T23:37:45.646988Z",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
       "error": null,
       "fresh_matches": 11
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T23:37:45.646988Z",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T20:45:54.874856Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T23:37:45.646988Z",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T23:37:45.646988Z",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-17T23:37:45.646988Z",
-      "last_success_at": "2026-12-17T23:37:45.646988Z",
+      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "last_success_at": "2026-12-18T00:27:41.490047Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -73,11 +73,11 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 2"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 9
+    "attempted": 12
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -135,10 +135,14 @@
       "first_seen_at": "2026-12-17T20:45:54.874856Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Инженерный образец на архитектуре Zen 6 обходит актуальные флагманы в однопоточном и многопоточном тестах. До релиза ещё пара лет, так что цифры пока показательны скорее для пиара дорожной карты.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-18T00:27:41.490047Z",
+      "reason": "Зацепка за модель на Zen 6 и её тесты, рассуждение о сроках релиза.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-18T00:27:41.490047Z"
     },
     {
       "id": "f96338c2d66552fe6c5a9389",
@@ -194,10 +198,14 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Разработчики обошлись без внешних усилителей сигнала, разогнав германиевый фотодетектор прямо на кремниевой подложке. Полезная деталь для дата-центров, где каждый лишний компонент усложняет сборку.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-18T00:27:41.490047Z",
+      "reason": "Отказ от внешних усилителей при высокой скорости работы.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-18T00:27:41.490047Z"
     },
     {
       "id": "c2fd4ea8151c2041f663a9bb",
@@ -272,10 +280,14 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Даже уникальный зловред под конкретную жертву в итоге выдает себя типичными действиями вроде шифрования файлов. Поведенческий анализ как раз для того и нужен, чтобы ловить алгоритмы за руку независимо от их уникальности.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-18T00:27:41.490047Z",
+      "reason": "Фрагмент про шифрование как пример поведения вредоносной программы.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-18T00:27:41.490047Z"
     },
     {
       "id": "09877fa2e857f55feb57d318",
