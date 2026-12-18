@@ -351,6 +351,8 @@ class SiteFirstInboxTests(unittest.TestCase):
             "id": ID, "title": self.story["title"],
             "source_url": self.story["source_url"]
         }]), encoding="utf-8")
+        # Archived input artwork is not required in main after release.
+        self.cover_path.unlink()
         self.assertEqual(validate_story(self.root, ID, today=dt.date(2026, 11, 4),
                                         allow_published=True)["id"], ID)
         with self.assertRaisesRegex(ValueError, "already published"):
