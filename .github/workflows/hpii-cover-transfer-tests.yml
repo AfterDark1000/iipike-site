@@ -4,6 +4,8 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - 'admin/manual-cover.js'
+      - 'tests/manual-cover-size.test.mjs'
       - 'scripts/prepare_auto_cover_transfer.py'
       - 'tests/test_prepare_auto_cover_transfer.py'
       - 'docs/AUTO_COVER_BINARY_BRIDGE.md'
@@ -11,6 +13,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'admin/manual-cover.js'
+      - 'tests/manual-cover-size.test.mjs'
       - 'scripts/prepare_auto_cover_transfer.py'
       - 'tests/test_prepare_auto_cover_transfer.py'
       - '.github/workflows/hpii-cover-transfer-tests.yml'
@@ -36,3 +40,5 @@ jobs:
         run: |
           python -m py_compile scripts/prepare_auto_cover_transfer.py
           python -m unittest discover -s tests -p 'test_prepare_auto_cover_transfer.py' -v
+      - name: Test manual browser conversion policy offline
+        run: node --test tests/manual-cover-size.test.mjs

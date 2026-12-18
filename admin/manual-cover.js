@@ -36,11 +36,16 @@
       const scale=Math.min(1600/bitmap.width,900/bitmap.height);
       const w=bitmap.width*scale,h=bitmap.height*scale;
       ctx.drawImage(bitmap,(1600-w)/2,(900-h)/2,w,h);
+      // Prefer 400 KB at high quality; never force a detailed cover below it.
       let result=null;
       for(const quality of [.92,.88,.84,.80,.76,.70,.64,.58,.52]){
+        if(result&&quality<.84)break;
         const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/webp",quality));
         if(!blob||blob.type!=="image/webp")throw Error("Этот браузер не умеет сохранять WebP.");
-        if(blob.size>=15000&&blob.size<=800000){result=blob;break}
+        if(blob.size>=15000&&blob.size<=800000){
+          if(!result)result=blob;
+          if(blob.size<=400000||quality<.84){result=blob;break}
+        }
       }
       if(!result)throw Error("Не удалось подготовить WebP от 15 до 800 КБ.");
       return new File([result],id+".webp",{type:"image/webp"});

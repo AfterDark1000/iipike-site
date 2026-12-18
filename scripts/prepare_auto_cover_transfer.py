@@ -17,11 +17,32 @@ from PIL import Image, ImageOps
 
 SIZE = (1600, 900)
 MAX_BYTES = 800_000
+TARGET_BYTES = 400_000
+TARGET_MIN_QUALITY = 82
 QUALITIES = (86, 82, 78, 74, 70, 65, 60, 55)
 
 
 def blob_sha(data: bytes) -> str:
     return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data).hexdigest()
+
+
+def encode_cover(img: Image.Image) -> bytes:
+    """Prefer smaller high-quality output; preserve the original hard-limit fallback."""
+    chosen = None
+    for quality in QUALITIES:
+        if chosen is not None and quality < TARGET_MIN_QUALITY:
+            break
+        buf = io.BytesIO()
+        img.save(buf, format="WEBP", quality=quality, method=6)
+        data = buf.getvalue()
+        if len(data) <= MAX_BYTES:
+            if chosen is None:
+                chosen = data
+            if len(data) <= TARGET_BYTES or quality < TARGET_MIN_QUALITY:
+                return data
+    if chosen is None:
+        raise ValueError("No WebP version fits 800 KB limit")
+    return chosen
 
 
 def prepare(source: Path, target_dir: Path, stem: str) -> dict:
@@ -36,15 +57,7 @@ def prepare(source: Path, target_dir: Path, stem: str) -> dict:
         if im.width < 640 or im.height < 360 or abs(im.width / im.height - 16 / 9) > 0.03:
             raise ValueError("Source must be a real horizontal 16:9 image at least 640x360")
         img = ImageOps.fit(im.convert("RGB"), SIZE, method=Image.Resampling.LANCZOS)
-    chosen = None
-    for quality in QUALITIES:
-        buf = io.BytesIO()
-        img.save(buf, format="WEBP", quality=quality, method=6)
-        if len(buf.getvalue()) <= MAX_BYTES:
-            chosen = buf.getvalue()
-            break
-    if chosen is None:
-        raise ValueError("No WebP version fits 800 KB limit")
+    chosen = encode_cover(img)
     with Image.open(io.BytesIO(chosen)) as verified:
         verified.load()
         if verified.format != "WEBP" or verified.size != SIZE:
