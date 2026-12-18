@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261218-next02.json",
+  "pool_id": "n-a559609309f41da0",
+  "pool_sequence": 1323,
+  "claimed_at": "2026-12-18T07:18:42.111036+00:00",
+  "expected_note": "От Астры. Первоисточник AMD 11.12: https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html. Срез 30.11: 127 переносов с прошедшими тестами, 119 запросов в исходные проекты, 38 приняты, 1992 сбоя сборки. Порты сохраняют путь сборки для NVIDIA; изменения до отправки утверждают люди. Поддержка ROCm/HIP подтверждена документацией Barney https://github.com/NVIDIA/Barney и FAISS https://github.com/facebookresearch/faiss. Черновик и три версии для соцсетей готовы, ждут «берём».",
+  "note": "От Астры. Первоисточник AMD 11.12: https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html. Срез 30.11: 127 переносов с прошедшими тестами, 119 запросов в исходные проекты, 38 приняты, 1992 сбоя сборки. Порты сохраняют путь сборки для NVIDIA; изменения до отправки утверждают люди. Поддержка ROCm/HIP подтверждена документацией Barney https://github.com/NVIDIA/Barney и FAISS https://github.com/facebookresearch/faiss. Текст и соцверсии утверждены; обложка не заказана.",
+  "human_authorized": true,
+  "article_id": "amd-moat-cuda-rocm-ai-agents-20261211",
+  "story_sha": "7a9ec0593e11a45dbe4c5d626a2ffc175cfd6118"
+}
