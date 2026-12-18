@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 484 · **В каталоге Дзена подтверждены:** 467 · **Не подтверждены, уже на сайте:** 11 · **Не подтверждены, ждут сайт:** 6
+**Всего одобренных:** 485 · **В каталоге Дзена подтверждены:** 467 · **Не подтверждены, уже на сайте:** 11 · **Не подтверждены, ждут сайт:** 7
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -36,8 +36,9 @@
 | 2 | [Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/superheat-i2c-rtx4090-water-heater-20261215.md) | **Не ранее 18.12.2026 17:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/superheat-i2c-rtx4090-water-heater-20261215.webp) |
 | 3 | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/riley-walz-newlane-ai-college-degree-20261217.md) | **Не ранее 18.12.2026 19:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
 | 4 | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/home-assistant-15-ai-voice-benchmark-20261214.md) | **Не ранее 18.12.2026 21:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
-| 5 | [ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/amd-moat-cuda-rocm-ai-agents-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 6 | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/shakespeare-ai-court-debt-20261216.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 5 | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/shakespeare-ai-court-debt-20261216.md) | **Не ранее 18.12.2026 23:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
+| 6 | [ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/amd-moat-cuda-rocm-ai-agents-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 7 | [Claude взялся усилить защиту сервера и отключил то, что уже работало](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-code-post-quantum-protection-20261209.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
