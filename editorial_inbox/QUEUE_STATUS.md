@@ -2,20 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 479
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 480
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **18.12.2026 15:31 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **18.12.2026 17:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/superheat-i2c-rtx4090-water-heater-20261215.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 17:37 (Усть-Катав)**; пауза до 18.12.2026 17:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/superheat-i2c-rtx4090-water-heater-20261215.webp) |
-| **2** | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/riley-walz-newlane-ai-college-degree-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 19:37 (Усть-Катав)**; пауза до 18.12.2026 17:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
-| **3** | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/home-assistant-15-ai-voice-benchmark-20261214.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 21:37 (Усть-Катав)**; пауза до 18.12.2026 17:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
-| **4** | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 23:37 (Усть-Катав)**; пауза до 18.12.2026 17:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
+| **1** | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/riley-walz-newlane-ai-college-degree-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 19:52 (Усть-Катав)**; пауза до 18.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
+| **2** | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/home-assistant-15-ai-voice-benchmark-20261214.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 21:52 (Усть-Катав)**; пауза до 18.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
+| **3** | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 23:52 (Усть-Катав)**; пауза до 18.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -36,6 +35,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги](https://iipike.ru/articles/superheat-i2c-rtx4090-water-heater-20261215/) | 18.12.2026 17:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/superheat-i2c-rtx4090-water-heater-20261215.webp) |
 | [В Anthropic ИИ-агентов стало в восемь раз больше, чем людей](https://iipike.ru/articles/anthropic-scaling-agents-20261215/) | 18.12.2026 15:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-scaling-agents-20261215.webp) |
 | [Чёрный день ChatGPT. OpenAI объединила лимиты и превратила подписку Plus в бесполезную погремушку](https://iipike.ru/articles/openai-chatgpt-codex-shared-limits-20261217/) | 18.12.2026 13:19 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-chatgpt-codex-shared-limits-20261217.webp) |
 | [OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети](https://iipike.ru/articles/openai-12-math-papers-20261212/) | 18.12.2026 11:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-12-math-papers-20261212.webp) |
