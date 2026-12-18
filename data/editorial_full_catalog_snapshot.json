@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "fa8b49d114fc3c382902f4a201098f92b5cb3e15",
-  "source_blob_sha": "dcab40eb58fb77c3d8b535954503555385b343ba",
+  "source_commit": "d731851fc51b46f38f5975c10b3ff78936904fa8",
+  "source_blob_sha": "a677f48862cc0dd8b8f64092ab162e3eb15a2e3e",
   "snapshot_date": "2026-12-18",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2469a47bff5b088d210cb5",
+      "title": "Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077",
+      "dzen_url": "https://dzen.ru/a/ayRppHv_WwiNIQy1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "По улицам футуристического мегаполиса уже можно гулять и ездить на автомобиле. 12 декабря инженер платформы fal, известный под ником xikhar, опубликовал видеоролик с результатами своего эксперимента с GPT-6.3 Astra. Высотные здания, огромные рекламные экраны, пешеходы, автомобильные дороги. Персонаж свободно перемещается по городу с видом от третьего лица. Для создания игрового мира инженер использовал движок Unreal",
+      "published_at_utc": "2026-12-18T15:08:36+00:00"
+    },
     {
       "dzen_id": "6b244a22da40f44389006053",
       "title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
