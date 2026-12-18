@@ -6,7 +6,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from PIL import Image, ImageDraw
-from scripts.prepare_auto_cover_transfer import blob_sha, prepare
+from unittest.mock import Mock
+from scripts.prepare_auto_cover_transfer import blob_sha, encode_cover, prepare
 
 
 class CoverTransferTests(unittest.TestCase):
@@ -44,6 +45,20 @@ class CoverTransferTests(unittest.TestCase):
         with Image.open(folder / (stem + ".webp")) as img:
             self.assertEqual(img.format, "WEBP")
             self.assertEqual(img.size, (1600, 900))
+
+    def test_soft_target_and_quality_fallback(self):
+        for sizes, expected, calls in (
+            ({86: 300_000}, 86, [86]),
+            ({86: 550_000, 82: 390_000}, 82, [86, 82]),
+            ({86: 550_000, 82: 450_000}, 86, [86, 82]),
+            ({86: 900_000, 82: 850_000, 78: 700_000}, 78, [86, 82, 78]),
+        ):
+            with self.subTest(sizes=sizes):
+                image = Mock()
+                image.save.side_effect = lambda buf, *, quality, **kw: buf.write(
+                    bytes([quality]) * sizes[quality])
+                self.assertEqual(encode_cover(image), bytes([expected]) * sizes[expected])
+                self.assertEqual([c.kwargs["quality"] for c in image.save.call_args_list], calls)
 
     def test_existing_output_is_not_silently_overwritten(self):
         stem = "egg-story-test1234-r3-v1"
