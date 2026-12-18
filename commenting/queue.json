@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:53:00.634262Z",
+  "updated_at": "2026-12-18T21:53:00.497448Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T17:53:00.634262Z",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 12
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T17:53:00.634262Z",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T12:32:03.633850Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T17:53:00.634262Z",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
       "error": null,
       "fresh_matches": 9
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T17:53:00.634262Z",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,108 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T17:53:00.634262Z",
-      "last_success_at": "2026-12-18T17:53:00.634262Z",
+      "checked_at": "2026-12-18T21:53:00.497448Z",
+      "last_success_at": "2026-12-18T21:53:00.497448Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "daily_limit",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Дневной лимит подготовки исчерпан"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
-    "date": "2026-12-18",
-    "attempted": 24
+    "date": "2026-12-19",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "d8e454321b41c8fd12166ab5",
+      "title": "Через 7 месяцев после анонса Thinking Machines запустила свою ИИ-модель, работающую в режиме реального времени",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/19/cerez-7-mesiacev-posle-anonsa-thinking-machines-zapustila-svoiu-ii-model-rabotaiushhuiu-v-rezime-realnogo-vremeni.html",
+      "published_at": "2026-12-18T21:45:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T21:53:00.497448Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "b821526dc591458be1215d08",
+      "title": "GPT-6.3 Astra заработала в симуляции вендингового автомата больше 10⁴⁸ долларов и сломала бенчмарк",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/19/gpt-63-astra-zarabotala-v-simuliacii-vendingovogo-avtomata-bolse-1048-dollarov-i-slomala-bencmark.html",
+      "published_at": "2026-12-18T21:25:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T21:53:00.497448Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "50b7bb58bb6a0226010a1581",
+      "title": "Anthropic собрала сотни биологических гипотез с помощью Claude и выделит до $100 млн на их проверку",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/18/anthropic-sobrala-sotni-biologiceskix-gipotez-s-pomoshhiu-claude-i-vydelit-do-100-mln-na-ix-proverku.html",
+      "published_at": "2026-12-18T20:48:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T21:53:00.497448Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "d66edabae2ccf1eb2cb07d2a",
+      "title": "Google выпустила EmbeddingGemma Biomed — открытую биомедицинскую ИИ-модель, которая работает без интернета",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/18/google-vypustila-embeddinggemma-biomed-otkrytuiu-biomedicinskuiu-ii-model-kotoraia-rabotaet-bez-interneta.html",
+      "published_at": "2026-12-18T20:37:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T21:53:00.497448Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "448c0e2957758c763fe2c92d",
+      "title": "OpenAI выделила $18,6 млн на распознавание лиц детей, пропустивших прививки",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/18/openai-vydelila-186-mln-na-raspoznavanie-lic-detei-propustivsix-privivki.html",
+      "published_at": "2026-12-18T20:12:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T21:53:00.497448Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "635c40e1cd34a5b4bfd6383d",
       "title": "Будет как у Telegram? В мессенджер Max встроят ИИ",
@@ -316,8 +401,8 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-18T12:32:03.633850Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-18T21:53:00.497448Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     },
@@ -352,8 +437,8 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-18T12:32:03.633850Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-18T21:53:00.497448Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     },
@@ -388,8 +473,8 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-18T11:17:32.277735Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-18T21:53:00.497448Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     },
