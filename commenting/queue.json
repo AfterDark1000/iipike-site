@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:12:10.322703Z",
+  "updated_at": "2026-12-18T05:52:09.522302Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,32 +9,32 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
-      "last_success_at": "2026-12-18T05:12:10.322703Z",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
+      "last_success_at": "2026-12-18T05:52:09.522302Z",
       "error": null,
-      "fresh_matches": 13
+      "fresh_matches": 12
     },
     {
       "id": "overclockers",
       "name": "Overclockers.ru",
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "status": "error",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
       "last_success_at": "2026-12-18T05:12:10.322703Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "mk",
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
+      "last_success_at": "2026-12-18T05:52:09.522302Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
-      "last_success_at": "2026-12-18T05:12:10.322703Z",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
+      "last_success_at": "2026-12-18T05:52:09.522302Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
-      "last_success_at": "2026-12-18T05:12:10.322703Z",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
+      "last_success_at": "2026-12-18T05:52:09.522302Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "iguides",
@@ -64,23 +64,44 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T05:12:10.322703Z",
-      "last_success_at": "2026-12-18T05:12:10.322703Z",
+      "checked_at": "2026-12-18T05:52:09.522302Z",
+      "last_success_at": "2026-12-18T05:52:09.522302Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 2
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 15
+    "attempted": 18
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "759899d6775fef278c97489a",
+      "title": "Claude добавил суперполезную функцию для бесплатных пользователей",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/claude_dobavil_superpoleznuyu_funktsiyu_dlya_besplatnykh_polzovateley_/",
+      "published_at": "2026-12-18T05:30:00Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T05:52:09.522302Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-18T05:52:09.522302Z",
+      "reason": "Не прошёл проверку: В статье упоминается перевод речи на лету («каждый говорит на своём языке, Claude переводит обе стороны»), а не сурдоперевод.",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-18T05:52:09.522302Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "30035d547e126bdda71c8ab8",
       "title": "Найти, сравнить и купить: ИИ-ассистент «Ави» от «Авито» стал доступен 35 млн пользователей",
@@ -299,12 +320,14 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "read_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Приятно видеть нейросеть, которая не прячется за черным ящиком, а честно показывает каждый шаг расчетов. Если ученые действительно могут проверить физику процесса, это уже инженерный инструмент, а не гадание на кофейной гуще.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-17T23:37:45.646988Z",
-      "reason": "Не удалось прочитать статью целиком (URLError)"
+      "last_attempt_at": "2026-12-18T05:52:09.522302Z",
+      "reason": "Реплика про прозрачность расчетов физиков и отличие от обычных черных ящиков.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-18T05:52:09.522302Z"
     },
     {
       "id": "de8e92c4846b385ae62b7762",
@@ -392,10 +415,14 @@
       "first_seen_at": "2026-12-17T14:24:45.714963Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Четыре угадывания из пяти по веб-кампании MacBook — звук тревожный, особенно учитывая, что экран вообще не был виден. Интересно, как модель поведет себя при другом освещении или если пользователь просто сменит привычный темп ввода.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-18T05:52:09.522302Z",
+      "reason": "Реакция на эксперимент по угадыванию PIN-кода через веб-камеру и вопрос об условиях.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-18T05:52:09.522302Z"
     },
     {
       "id": "99758add632a3199413a3a05",
@@ -3102,57 +3129,6 @@
       "reason": "Выделил интеграцию с данными здоровья для персональных советов.",
       "fact_review": "passed",
       "generated_at": "2026-12-13T00:01:41.052204Z"
-    },
-    {
-      "id": "dea6821bd8fec7a73a1126f0",
-      "title": "4K, крупный сенсор, ИИ-стабилизация и автономность 16 часов. Представлены умные очки Xiaomi AI Glasses Pro",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/11/4k-krupnyi-sensor-ii-stabilizaciia-i-avtonomnost-16-casov-predstavleny-umnye-ocki-xiaomi-ai-glasses-pro.html",
-      "published_at": "2026-12-11T05:49:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T14:58:09.835908Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "61b84abdcaf4aeaed4130233",
-      "title": "Умные очки Google с Gemini поступили в продажу — и они работают с iPhone",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/umnye_ochki_google_s_gemini_postupili_v_prodazhu_i_oni_rabotayut_s_iphone/",
-      "published_at": "2026-12-11T05:30:00Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T14:58:09.835908Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "cee99ddb9bfec2b84cb40ff2",
-      "title": "4K, три камеры, ночная съёмка с ИИ и питание от солнечной панели. Baseus представила видеорегистратор PrimeTrip V2 Pro",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/11/4k-tri-kamery-nocnaia-sieemka-s-ii-i-pitanie-ot-solnecnoi-paneli-baseus-predstavila-videoregistrator-primetrip-v2-pro.html",
-      "published_at": "2026-12-11T05:17:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-11T14:58:09.835908Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
     }
   ]
 }
