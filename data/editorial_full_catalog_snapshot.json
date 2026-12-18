@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "362843a943e84eb07b2a84e65348a47d294673b0",
-  "source_blob_sha": "59231d4cadbbd6487511099f619e24c3f8326cbc",
+  "source_commit": "caf47f68d8197b5060820cb083a1e74ac20c2ce6",
+  "source_blob_sha": "8081f3d38c8f76ed917f55b212663d80d8aa242d",
   "snapshot_date": "2026-12-18",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b242a4dc77e7d324b4572ae",
+      "title": "Учёные восстановили фрагменты фильма по активности мозга зрителей",
+      "dzen_url": "https://dzen.ru/a/ayQqTcd-fTJLRXKu",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для эксперимента четырём добровольцам пришлось смотреть кино внутри аппарата МРТ. 10 декабря исследователи из лаборатории искусственного интеллекта Meta* представили Brain Perception Decoder, нейросеть, восстанавливающую увиденное и услышанное человеком по записям активности его мозга. На вход нейросеть получает до 30 секунд данных функциональной магнитно-резонансной томографии (фМРТ). На выходе получаются видеоряд,",
+      "published_at_utc": "2026-12-18T10:49:58+00:00"
+    },
     {
       "dzen_id": "6b240eb2ae4a6c52ce0ba39d",
       "title": "GitLab с июля подсовывал нейросетям инструкции, невидимые для программистов",
