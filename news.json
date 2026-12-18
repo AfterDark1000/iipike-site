@@ -14928,5 +14928,32 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
+    "summary": "OpenAI опубликовала двенадцать математических работ. Независимые машинные проверки ряда доказательств, включая расширенную гипотезу Римана, завершились успешно.",
+    "published": "2026-12-18",
+    "source_url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+    "cover": "assets/editorial/openai-12-math-papers-20261212.webp",
+    "rubric": "news",
+    "vk_title": "🧮 Нейросеть OpenAI представила 12 МАТЕМАТИЧЕСКИХ работ",
+    "vk_summary": "Среди заявленных результатов — доказательства фундаментальных гипотез Римана, Шануэля и ABC. Независимые специалисты уже проверяют их при помощи Claude Code. Ряд доказательств успешно прошёл машинную проверку.",
+    "published_at_utc": "2026-12-18T06:16:27Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-12",
+    "id": "openai-12-math-papers-20261212",
+    "url": "articles/openai-12-math-papers-20261212/",
+    "topics": [
+      "science",
+      "models"
+    ],
+    "companies": [
+      "openai",
+      "mit",
+      "anthropic"
+    ],
+    "products": [
+      "claude-code"
+    ]
   }
 ]
