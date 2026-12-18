@@ -1,6 +1,9 @@
 """Offline tests for site-first intake release proposal; no GitHub calls or site writes."""
 import unittest
 import os
+import subprocess
+import tempfile
+from pathlib import Path
 from contextlib import ExitStack
 from unittest.mock import patch
 from types import SimpleNamespace
@@ -123,7 +126,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         story = f"editorial_inbox/stories/{sid}.json"
         cover = f"editorial_inbox/covers/{sid}.webp"
         all_paths = [
-            story, cover, f"assets/editorial/{sid}.webp",
+            story, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "dzen-rss.xml", "sitemap.xml", "index.html",
             "articles/index.html", "rubrics/news/index.html",
@@ -140,7 +143,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
 
         with patch("scripts.site_first_release_pr.git", side_effect=fake_git), \
              patch("scripts.site_first_release_pr.run_checked") as rebuild:
-            auto_publish_site(sid, "safe-main-base", (story, cover))
+            auto_publish_site(sid, "safe-main-base", (story, cover), "intake")
         self.assertIn(("push", "origin", "HEAD:refs/heads/main"), calls)
         rebuild.assert_called_once_with(
             "gh", "api", "-X", "POST",
@@ -155,7 +158,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         story = f"editorial_inbox/stories/{sid}.json"
         cover = f"editorial_inbox/covers/{sid}.webp"
         required = [
-            story, cover, f"assets/editorial/{sid}.webp",
+            story, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "sitemap.xml", "index.html",
             "articles/index.html",
@@ -169,7 +172,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
             return SimpleNamespace(stdout="")
         with patch("scripts.site_first_release_pr.git", side_effect=fake_git) as git_call, \
              patch("scripts.site_first_release_pr.run_checked") as pages:
-            auto_publish_site(sid, "safe-main-base", (story, cover))
+            auto_publish_site(sid, "safe-main-base", (story, cover), "intake")
         self.assertTrue(any(c.args[:3] == ("push", "origin", "HEAD:refs/heads/main")
                             for c in git_call.call_args_list))
         pages.assert_called_once()
@@ -182,7 +185,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         with patch("scripts.site_first_release_pr.git", side_effect=fake_untrusted) as git_call, \
              patch("scripts.site_first_release_pr.run_checked") as pages:
             with self.assertRaisesRegex(ValueError, "non-editorial"):
-                auto_publish_site(sid, "safe-main-base", (story, cover))
+                auto_publish_site(sid, "safe-main-base", (story, cover), "intake")
         pages.assert_not_called()
         self.assertFalse(any(c.args[0] == "push" for c in git_call.call_args_list))
 
@@ -193,7 +196,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         source = f"editorial_inbox/illustrations/{sid}/checklist.webp"
         public = f"assets/editorial/inline/{sid}/checklist.webp"
         valid = [
-            story, cover, source, public, f"assets/editorial/{sid}.webp",
+            story, public, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "sitemap.xml", "index.html",
             "articles/index.html",
@@ -205,16 +208,16 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
             if args[0] == "diff":
                 return SimpleNamespace(stdout="\n".join(valid) + "\n")
             if args[0] == "rev-parse":
-                if args[1].startswith("HEAD:"):
+                if args[1].startswith(("HEAD:", "intake:")):
                     return SimpleNamespace(stdout="same-blob-sha\n")
                 return SimpleNamespace(stdout="base\n")
             return SimpleNamespace(stdout="")
 
         with patch("scripts.site_first_release_pr.git", side_effect=fake_git), \
              patch("scripts.site_first_release_pr.run_checked"):
-            auto_publish_site(sid, "base", (story, cover, source))
+            auto_publish_site(sid, "base", (story, cover, source), "intake")
         self.assertIn(("push", "origin", "HEAD:refs/heads/main"), calls)
-        self.assertIn(("rev-parse", "HEAD:" + source), calls)
+        self.assertIn(("rev-parse", "intake:" + source), calls)
         self.assertIn(("rev-parse", "HEAD:" + public), calls)
 
         # A copy of a different byte sequence must never be auto-published.
@@ -225,7 +228,54 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         with patch("scripts.site_first_release_pr.git", side_effect=changed_copy), \
              patch("scripts.site_first_release_pr.run_checked") as pages:
             with self.assertRaisesRegex(ValueError, "differs from approved source"):
-                auto_publish_site(sid, "base", (story, cover, source))
+                auto_publish_site(sid, "base", (story, cover, source), "intake")
+        pages.assert_not_called()
+
+    def test_release_media_removal_preserves_exact_intake_blob_and_public_file(self):
+        cover = f"editorial_inbox/covers/{ID}.webp"
+        inline = f"editorial_inbox/illustrations/{ID}/example.webp"
+        public_cover = f"assets/editorial/{ID}.webp"
+        public_inline = f"assets/editorial/inline/{ID}/example.webp"
+        source_paths = (f"editorial_inbox/stories/{ID}.json", cover, inline)
+        with tempfile.TemporaryDirectory() as folder:
+            previous = Path.cwd()
+            try:
+                os.chdir(folder)
+                subprocess.run(["git", "init", "-q"], check=True)
+                for name, raw in ((cover, b"approved cover"), (inline, b"approved illustration"),
+                                  (public_cover, b"approved cover"), (public_inline, b"wrong")):
+                    path = Path(name)
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(raw)
+                subprocess.run(["git", "add", "--", cover, inline], check=True)
+                subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.invalid",
+                                "commit", "-qm", "approved input"], check=True)
+                ref = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+                with self.assertRaisesRegex(ValueError, "differs from approved source"):
+                    pr.discard_transferred_media(ID, ref, source_paths)
+                self.assertTrue(Path(cover).is_file())
+                self.assertTrue(Path(inline).is_file())
+                Path(public_inline).write_bytes(b"approved illustration")
+                pr.discard_transferred_media(ID, ref, source_paths)
+                self.assertFalse(Path(cover).exists())
+                self.assertFalse(Path(inline).exists())
+                self.assertEqual(Path(public_cover).read_bytes(), b"approved cover")
+                self.assertEqual(Path(public_inline).read_bytes(), b"approved illustration")
+                self.assertEqual(subprocess.check_output(["git", "show", ref + ":" + cover]),
+                                 b"approved cover")
+            finally:
+                os.chdir(previous)
+
+    def test_auto_release_rejects_retained_editorial_cover_copy(self):
+        story = f"editorial_inbox/stories/{ID}.json"
+        cover = f"editorial_inbox/covers/{ID}.webp"
+        changed = [story, cover, f"assets/editorial/{ID}.webp",
+                   f"content/approved/{ID}.json", f"articles/{ID}/index.html",
+                   "news.json", "feed.xml", "sitemap.xml", "index.html", "articles/index.html"]
+        with patch.object(pr, "git", return_value=SimpleNamespace(stdout="\n".join(changed))), \
+             patch.object(pr, "run_checked") as pages:
+            with self.assertRaisesRegex(ValueError, "non-editorial"):
+                auto_publish_site(ID, "base", (story, cover), "intake")
         pages.assert_not_called()
 
     def test_auto_release_rejects_unapproved_inline_paths(self):
@@ -234,7 +284,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         cover = f"editorial_inbox/covers/{sid}.webp"
         good = f"editorial_inbox/illustrations/{sid}/checklist.webp"
         valid = [
-            story, cover, f"assets/editorial/{sid}.webp",
+            story, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "sitemap.xml", "index.html",
             "articles/index.html",
@@ -244,7 +294,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
             with self.subTest(bad=bad), \
                  patch("scripts.site_first_release_pr.git") as git_call:
                 with self.assertRaisesRegex(ValueError, "unapproved illustration"):
-                    auto_publish_site(sid, "base", (story, cover, bad))
+                    auto_publish_site(sid, "base", (story, cover, bad), "intake")
                 git_call.assert_not_called()
 
         # Even a story-scoped public asset is forbidden unless the source was
@@ -253,14 +303,14 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         with patch("scripts.site_first_release_pr.git",
                    return_value=SimpleNamespace(stdout="\n".join(valid + [extra]) + "\n")):
             with self.assertRaisesRegex(ValueError, "non-editorial"):
-                auto_publish_site(sid, "base", (story, cover))
+                auto_publish_site(sid, "base", (story, cover), "intake")
 
     def test_auto_release_accepts_only_preexisting_approved_html_refresh(self):
         sid = ID
         story = f"editorial_inbox/stories/{sid}.json"
         cover = f"editorial_inbox/covers/{sid}.webp"
         valid = [
-            story, cover, f"assets/editorial/{sid}.webp",
+            story, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "dzen-rss.xml", "sitemap.xml", "index.html",
             "articles/index.html",
@@ -285,7 +335,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
 
         with patch("scripts.site_first_release_pr.git", side_effect=fake_git), \
              patch("scripts.site_first_release_pr.run_checked"):
-            auto_publish_site(sid, "approved-base", (story, cover))
+            auto_publish_site(sid, "approved-base", (story, cover), "intake")
         self.assertIn(("push", "origin", "HEAD:refs/heads/main"), calls)
 
         for missing in (old_page, old_source):
@@ -296,7 +346,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
             with patch("scripts.site_first_release_pr.git", side_effect=missing_blob), \
                  patch("scripts.site_first_release_pr.run_checked") as pages:
                 with self.assertRaisesRegex(ValueError, "non-editorial"):
-                    auto_publish_site(sid, "approved-base", (story, cover))
+                    auto_publish_site(sid, "approved-base", (story, cover), "intake")
             pages.assert_not_called()
 
     def test_automatic_release_fails_closed_for_unexpected_file_or_moving_main(self):
@@ -304,7 +354,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         story = f"editorial_inbox/stories/{sid}.json"
         cover = f"editorial_inbox/covers/{sid}.webp"
         valid = [
-            story, cover, f"assets/editorial/{sid}.webp",
+            story, f"assets/editorial/{sid}.webp",
             f"content/approved/{sid}.json", f"articles/{sid}/index.html",
             "news.json", "feed.xml", "dzen-rss.xml", "sitemap.xml", "index.html",
             "articles/index.html",
@@ -315,7 +365,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
                 with patch("scripts.site_first_release_pr.git",
                            return_value=SimpleNamespace(stdout="\n".join(valid + [extra]))):
                     with self.assertRaisesRegex(ValueError, "non-editorial"):
-                        auto_publish_site(sid, "base", (story, cover))
+                        auto_publish_site(sid, "base", (story, cover), "intake")
         calls = []
         def fake_git(*args, **kwargs):
             calls.append(args)
@@ -327,7 +377,7 @@ class SiteFirstReleaseSelectionTests(unittest.TestCase):
         with patch("scripts.site_first_release_pr.git", side_effect=fake_git), \
              patch("scripts.site_first_release_pr.run_checked") as pages:
             with self.assertRaisesRegex(ValueError, "Main moved"):
-                auto_publish_site(sid, "old-base", (story, cover))
+                auto_publish_site(sid, "old-base", (story, cover), "intake")
         self.assertNotIn(("push", "origin", "HEAD:refs/heads/main"), calls)
         pages.assert_not_called()
 
@@ -413,6 +463,7 @@ class RebuildOnMainDriftTests(unittest.TestCase):
                                               side_effect=lambda *_: self.story_already_published))
         self.stack.enter_context(patch.object(pr, "transfer_blob"))
         self.checked = self.stack.enter_context(patch.object(pr, "run_checked"))
+        self.discard = self.stack.enter_context(patch.object(pr, "discard_transferred_media"))
         self.stack.enter_context(patch.object(pr, "proposed_changes",
                                               return_value=["news.json", f"articles/{SID}/index.html"]))
         self.stack.enter_context(patch.object(pr.subprocess, "run",
@@ -424,7 +475,8 @@ class RebuildOnMainDriftTests(unittest.TestCase):
         with patch.dict(pr.LEGACY_RECOVERY_RELEASES, {SID: "535d6f"}):
             result = pr.release_one(SID, "immutable-editorial-sha")
         self.assertEqual(result, "auto_published_rebuild_requested")
-        self.publish.assert_called_once_with(SID, "fresh-base-1", SRC)
+        self.publish.assert_called_once_with(SID, "fresh-base-1", SRC, "immutable-editorial-sha")
+        self.discard.assert_called_once_with(SID, "immutable-editorial-sha", SRC)
         self.assertIn(("switch", "--detach", "origin/main"), self.commands)
         self.assertIn(("switch", "-c",
                        f"site-first/auto/{SID}/44047326106-1-1"), self.commands)

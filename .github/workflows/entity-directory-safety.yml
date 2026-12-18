@@ -9,6 +9,10 @@ on:
       - 'scripts/site_entities.py'
       - 'scripts/site_first_inbox.py'
       - 'scripts/site_first_release_pr.py'
+      - 'scripts/site_inbox_media_guard.py'
+      - 'tests/test_site_inbox_media_guard.py'
+      - 'editorial_inbox/covers/**'
+      - 'editorial_inbox/illustrations/**'
       - 'tests/test_editorial_entities.py'
       - 'tests/test_site_first_inbox.py'
       - 'tests/test_site_first_release_pr.py'
@@ -59,7 +63,7 @@ jobs:
           import subprocess
           import json
           changed = subprocess.check_output(
-              ['git', 'diff', '--name-only', 'origin/main...HEAD'], text=True
+              ['git', 'diff', '--no-renames', '--name-only', 'origin/main...HEAD'], text=True
           ).splitlines()
           exact = {'data/entity_registry.json', 'data/entity_aliases.json',
                    'docs/AUTO_EDITOR_INSTRUCTIONS.md', 'scripts/site_entities.py',
@@ -440,9 +444,34 @@ jobs:
                       assert before != after and patch_page(before) == after, path
                       insertion_manifest(before, after)
                   allowed_legal_articles = legal_paths
+          # Reviewed storage cleanup: do not allow whole inbox directories.
+          # An exact deletion is admitted only after proving publication,
+          # identical retained public/intake blobs and no surviving links.
+          from scripts.site_inbox_media_guard import COVER, INLINE, confirmed_inbox_deletions
+          inbox_media = {x for x in changed if COVER.fullmatch(x) or INLINE.fullmatch(x)}
+          allowed_inbox_deletions = set()
+          if inbox_media:
+              cleanup_scope = {
+                  '.github/workflows/entity-directory-safety.yml',
+                  'scripts/site_inbox_media_guard.py', 'tests/test_site_inbox_media_guard.py',
+                  'scripts/site_first_release_pr.py', 'tests/test_site_first_release_pr.py',
+                  'tests/test_site_first_inbox.py', 'editorial_inbox/README.md',
+              }
+              if set(changed) - inbox_media <= cleanup_scope:
+                  base = subprocess.check_output(
+                      ['git', 'merge-base', 'origin/main', 'HEAD'], text=True).strip()
+                  subprocess.run(['git', 'fetch', '--depth=1', '--filter=blob:none',
+                                  '--no-tags', 'origin', 'editorial-intake'], check=True)
+                  intake = subprocess.check_output(
+                      ['git', 'rev-parse', 'FETCH_HEAD'], text=True).strip()
+                  allowed_inbox_deletions = confirmed_inbox_deletions(
+                      base, 'HEAD', intake, inbox_media)
+                  print('Verified inbox media deletions:', len(allowed_inbox_deletions))
+          exact.update({'scripts/site_inbox_media_guard.py', 'tests/test_site_inbox_media_guard.py'})
           unexpected = [x for x in changed
                         if x not in exact and x not in allowed_articles and x not in allowed_legal_articles
                         and x not in allowed_time_articles and x not in allowed_topic_paths
+                        and x not in allowed_inbox_deletions
                         and not x.startswith(prefixes + ('rubrics/',))]
           if unexpected:
               raise SystemExit('Unexpected editorial/production modifications: ' + str(unexpected))

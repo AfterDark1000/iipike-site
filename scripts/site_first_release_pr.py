@@ -250,7 +250,41 @@ def run_checked(*args):
     subprocess.run(args, check=True)
 
 
-def auto_publish_site(story_id, base_sha, source_paths):
+def media_pairs(story_id, source_paths):
+    """Map only exact story-scoped input images to their canonical public paths."""
+    cover = source_paths[1]
+    match = COVER.fullmatch(cover)
+    if not match or match[1] != story_id:
+        raise ValueError("Refusing unapproved cover path: " + cover)
+    pairs = [(cover, "assets/editorial/" + Path(cover).name)]
+    for path in source_paths[2:]:
+        match = ILLUSTRATION.fullmatch(path)
+        if not match or match[1] != story_id:
+            raise ValueError("Refusing unapproved illustration path: " + path)
+        pairs.append((path, image_asset(path.removeprefix("editorial_inbox/"))))
+    return pairs
+
+
+def discard_transferred_media(story_id, source_ref, source_paths):
+    """Drop temporary inputs only after all tests and exact source-blob checks.
+
+    The immutable editorial-intake commit retains the original; the release
+    branch keeps the public copy plus the textual approved story snapshot.
+    Validate the entire batch before unlinking anything.
+    """
+    pairs = media_pairs(story_id, source_paths)
+    for source, public in pairs:
+        expected = git("rev-parse", f"{source_ref}:{source}").stdout.strip()
+        for name in (source, public):
+            path = Path(name)
+            if (not path.is_file() or path.is_symlink() or not expected
+                    or git("hash-object", "--", name).stdout.strip() != expected):
+                raise ValueError("Release media differs from approved source: " + name)
+    for source, _ in pairs:
+        Path(source).unlink()
+
+
+def auto_publish_site(story_id, base_sha, source_paths, source_ref):
     """Fast-forward ONLY the already-tested site release, then request Pages build.
 
     GitHub Actions cannot open PRs with this repository's token, and pushes
@@ -259,24 +293,18 @@ def auto_publish_site(story_id, base_sha, source_paths):
     is reported as failure (the release branch remains for recovery).
     """
     expected_files = {
-        source_paths[0], source_paths[1],
+        source_paths[0],
         "assets/editorial/" + Path(source_paths[1]).name,
         f"content/approved/{story_id}.json",
         f"articles/{story_id}/index.html",
         "news.json", "feed.xml", "sitemap.xml", "index.html",
         "articles/index.html",
     }
-    # Inline illustrations are derived ONLY from the approved article's
-    # verified, story-scoped image references in pending_paths(). Both their
-    # editorial input and exact byte-for-byte copied public asset are required.
-    inline_pairs = []
-    for path in source_paths[2:]:
-        match = ILLUSTRATION.fullmatch(path)
-        if match is None or match[1] != story_id:
-            raise ValueError("Refusing unapproved illustration path: " + path)
-        public_path = image_asset(path.removeprefix("editorial_inbox/"))
-        expected_files.update((path, public_path))
-        inline_pairs.append((path, public_path))
+    # Public artwork must match the pinned editorial-intake Git objects.
+    # Transient input copies must not enter the release commit.
+    pairs = media_pairs(story_id, source_paths)
+    inline_pairs = pairs[1:]
+    expected_files.update(public for _, public in inline_pairs)
     # Only compiler-defined rubrics can be changed during auto-release.
     # A newly populated "made-with-ai" archive is a legitimate fifth page.
     # Never derive this allowlist from untrusted story metadata.
@@ -307,7 +335,7 @@ def auto_publish_site(story_id, base_sha, source_paths):
             )
     changed = set(git("diff", "--name-only", f"{base_sha}..HEAD").stdout.splitlines())
     original_cover = f"assets/editorial/{story_id}.webp"
-    if original_cover not in changed and verified_manual_reissue(story_id, "HEAD", base_sha):
+    if original_cover not in changed and verified_manual_reissue(story_id, source_ref, base_sha):
         # The original WebP bytes are deliberately reused, so Git sees
         # no diff for the public cover. Verify the exact byte identity.
         if git("rev-parse", f"HEAD:{original_cover}").stdout.strip() != MANUAL_REISSUE_COVER_BLOB:
@@ -316,11 +344,6 @@ def auto_publish_site(story_id, base_sha, source_paths):
     if not expected_files <= changed:
         raise ValueError("Release is missing required site/article artifacts: "
                          + str(sorted(expected_files - changed)))
-    for source, published in inline_pairs:
-        source_blob = git("rev-parse", "HEAD:" + source).stdout.strip()
-        published_blob = git("rev-parse", "HEAD:" + published).stdout.strip()
-        if not source_blob or source_blob != published_blob:
-            raise ValueError("Illustration public copy differs from approved source: " + published)
     # A new story may refresh inline crosslinks on *existing* approved
     # article pages. Allow these regenerated HTML files only when both the
     # page and its approved editorial source already existed in base main.
@@ -397,6 +420,11 @@ def auto_publish_site(story_id, base_sha, source_paths):
             tree = git("ls-tree", base_sha, "--", old_path).stdout.strip()
             if not tree.startswith("100644 blob ") or not tree.endswith("\t" + old_path):
                 raise ValueError("Refusing non-editorial changes in automatic release: " + path)
+    for source, public in pairs:
+        source_blob = git("rev-parse", f"{source_ref}:{source}").stdout.strip()
+        public_blob = git("rev-parse", "HEAD:" + public).stdout.strip()
+        if not source_blob or source_blob != public_blob:
+            raise ValueError("Release media differs from approved source: " + public)
     git("fetch", "origin", "main")
     remote_head = git("rev-parse", "origin/main").stdout.strip()
     if remote_head != base_sha:
@@ -501,6 +529,7 @@ def release_one(story_id, ref):
         ):
             run_checked(sys.executable, *cmd)
         run_checked(sys.executable, "-m", "scripts.run_article_release_tests")
+        discard_transferred_media(story_id, ref, paths)
         files = proposed_changes()
         git("add", "--", *files)
         git("commit", "-m", f"site-first: prepare reviewed story and artwork {story_id}")
@@ -510,7 +539,7 @@ def release_one(story_id, ref):
         if not auto:
             break
         try:
-            auto_publish_site(story_id, base_sha, paths)
+            auto_publish_site(story_id, base_sha, paths, ref)
         except MainMovedDuringRelease as error:
             print("::warning::SITE_RELEASE_MAIN_DRIFT_REBUILD:", story_id,
                   f"attempt={attempt}/{attempts}", str(error), flush=True)
