@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "b1c3794c4bb4181ea47c91f8b6386ae4868426db",
-  "source_blob_sha": "544641bfbddb0ae602d7c7c1cecb52109004b79b",
+  "source_commit": "362843a943e84eb07b2a84e65348a47d294673b0",
+  "source_blob_sha": "59231d4cadbbd6487511099f619e24c3f8326cbc",
   "snapshot_date": "2026-12-18",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b240eb2ae4a6c52ce0ba39d",
+      "title": "GitLab с июля подсовывал нейросетям инструкции, невидимые для программистов",
+      "dzen_url": "https://dzen.ru/a/ayQOsq5KbFLOC6Od",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Программист обнаружил подозрительные команды на собственном сервере, а их автором оказалась компания, разработавшая установленное на нём программное обеспечение. 10 декабря разработчик под псевдонимом Mubelotix рассказал, как поручил ИИ-агенту разобраться с одной из задач своего проекта. Нейросеть обнаружила на странице скрытые инструкции и сообщила о них хозяину. Первым подозрением программиста был взлом. Однако инс",
+      "published_at_utc": "2026-12-18T08:34:44+00:00"
+    },
     {
       "dzen_id": "6b23eec2c77e7d324b43e9fd",
       "title": "Нейросетям предложили необычный способ сочинять музыку без звука",
