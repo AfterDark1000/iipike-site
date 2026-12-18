@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "checkpoint",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261218-next07.json",
+  "pool_id": "n-f012d9ff435b0dde",
+  "pool_sequence": 1257,
+  "claimed_at": "2026-12-18T09:18:49.984128+00:00",
+  "expected_note": "",
+  "note": "От Астры. Microsoft Threat Intelligence, 08.12: ClickFix против интересующихся криптовалютами пользователей Windows; фальшивая капча, вредоносное расширение и использование легального OpenCode после компрометации. Статистика 1,1 млн устройств из Microsoft Digital Defense Report относится к ClickFix в целом (февраль — начало мая 2026), не к этой кампании. В статье меры распознавания и защиты, ссылка на опубликованный материал ХПИИ про ограничения доступа агентов; доноров из пула нет. Текст и соцверсии ждут «берём»."
+}
