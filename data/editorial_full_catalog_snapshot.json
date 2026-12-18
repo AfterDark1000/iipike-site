@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "8a62ae65b9de31de88ad857b6e5b7a7737cc3999",
-  "source_blob_sha": "18a179871979c708423bb2750a4a1721ceb462c8",
-  "snapshot_date": "2026-12-17",
+  "source_commit": "1d8329f32e5d32b93ee9d3ce114f9c5fc88e230d",
+  "source_blob_sha": "54367f71154398e50371434c0e1d18ba2d7f3396",
+  "snapshot_date": "2026-12-18",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс",
       "published_at_utc": "2026-12-17T09:41:19+00:00"
+    },
+    {
+      "dzen_id": "6b237a50c77e7d324b40dd49",
+      "title": "Кибератаки с применением ИИ затронули 17 американских штатов. В Мэриленде объявили чрезвычайное положение",
+      "dzen_url": "https://dzen.ru/a/ayN6UMd-fTJLQN1J",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "К защите государственных компьютерных систем привлекли специалистов Национальной гвардии США. 11 декабря губернатор Мэриленда Уэс Мур объявил чрезвычайное положение в связи с серией кибератак, которые власти связывают с использованием искусственного интеллекта...",
+      "published_at_utc": "2026-12-18T02:13:48+00:00"
     },
     {
       "dzen_id": "6b235b2dc77e7d324b401952",
