@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:17:32.277735Z",
+  "updated_at": "2026-12-18T12:32:03.633850Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 6
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 8
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T11:17:32.277735Z",
-      "last_success_at": "2026-12-18T11:17:32.277735Z",
+      "checked_at": "2026-12-18T12:32:03.633850Z",
+      "last_success_at": "2026-12-18T12:32:03.633850Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 3
     }
   ],
   "generator": {
@@ -77,10 +77,65 @@
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 21
+    "attempted": 24
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "64087f6b4d4b3922ec2d6b93",
+      "title": "ИИ Google помог сократить число остановок на светофорах максимум на 30%",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/163907-ii-google-pomog-sokratit-chislo-ostanovok-na-svetoforah-maksimum/",
+      "published_at": "2026-12-18T12:20:59Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T12:32:03.633850Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-18T12:32:03.633850Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "6614e62c2a1b75a439b19785",
+      "title": "Эксперт объяснил, чем может обернуться привычка говорить ИИ «спасибо»",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/163905-ekspert-obyasnil-chem-mozhet-obernutsya-privychka-govorit-ii/",
+      "published_at": "2026-12-18T12:14:13Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T12:32:03.633850Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "b394017307a96fab7cf42712",
+      "title": "Россиянам усложнили оплату в ChatGPT, Spotify, Netflix и Steam",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/rossiyanam_uslozhnili_oplatu_v_chatgpt_spotify_netflix_i_steam/",
+      "published_at": "2026-12-18T11:44:39Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T12:32:03.633850Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-18T12:32:03.633850Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "0d28d16a87a5a1267b420ca6",
       "title": "ИИ может увеличить мировые выбросы CO₂ на 11% к 2040 году — или помочь их сократить. Учёные впервые количественно оценили не только энергозатраты ИИ, но и его влияние на экологию",
@@ -341,8 +396,8 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-18T05:12:10.322703Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-18T12:32:03.633850Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     },
