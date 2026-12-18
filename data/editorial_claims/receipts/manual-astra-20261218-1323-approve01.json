@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261218-1323-approve01.json",
+  "request_sha256": "80fa066806053b66b0ad4f250a4cc575b5202e24bc25191122d8a91b704f7626",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-a559609309f41da0",
+  "pool_sequence": 1323,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-18T07:18:42.111036+00:00",
+  "note": "От Астры. Первоисточник AMD 11.12: https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html. Срез 30.11: 127 переносов с прошедшими тестами, 119 запросов в исходные проекты, 38 приняты, 1992 сбоя сборки. Порты сохраняют путь сборки для NVIDIA; изменения до отправки утверждают люди. Поддержка ROCm/HIP подтверждена документацией Barney https://github.com/NVIDIA/Barney и FAISS https://github.com/facebookresearch/faiss. Текст и соцверсии утверждены; обложка не заказана.",
+  "merged_members": []
+}

@@ -19825,12 +19825,12 @@
       "summary": "11 декабря: проект MOAT, адаптация 127 проектов CUDA; вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-12T19:35:04+00:00",
       "review_started_at": "2026-12-18T07:18:42.111036+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "От Астры. Первоисточник AMD 11.12: https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html. Срез 30.11: 127 переносов с прошедшими тестами, 119 запросов в исходные проекты, 38 приняты, 1992 сбоя сборки. Порты сохраняют путь сборки для NVIDIA; изменения до отправки утверждают люди. Поддержка ROCm/HIP подтверждена документацией Barney https://github.com/NVIDIA/Barney и FAISS https://github.com/facebookresearch/faiss. Черновик и три версии для соцсетей готовы, ждут «берём»."
+      "closed_at": "2026-12-18T07:23:59+00:00",
+      "article_id": "amd-moat-cuda-rocm-ai-agents-20261211",
+      "note": "От Астры. Первоисточник AMD 11.12: https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html. Срез 30.11: 127 переносов с прошедшими тестами, 119 запросов в исходные проекты, 38 приняты, 1992 сбоя сборки. Порты сохраняют путь сборки для NVIDIA; изменения до отправки утверждают люди. Поддержка ROCm/HIP подтверждена документацией Barney https://github.com/NVIDIA/Barney и FAISS https://github.com/facebookresearch/faiss. Текст и соцверсии утверждены; обложка не заказана."
     },
     {
       "id": "n-7f1bf929fb415104",
