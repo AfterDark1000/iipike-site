@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 481
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 8 · **Заблокированы:** 0 · **Опубликованы через site-first:** 482
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **18.12.2026 20:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **18.12.2026 22:16 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/home-assistant-15-ai-voice-benchmark-20261214.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 22:07 (Усть-Катав)**; пауза до 18.12.2026 22:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
-| **2** | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 19.12.2026 00:07 (Усть-Катав)**; пауза до 18.12.2026 22:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
+| **1** | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 19.12.2026 00:22 (Усть-Катав)**; пауза до 19.12.2026 00:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,6 +33,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://iipike.ru/articles/home-assistant-15-ai-voice-benchmark-20261214/) | 18.12.2026 22:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
 | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://iipike.ru/articles/riley-walz-newlane-ai-college-degree-20261217/) | 18.12.2026 20:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
 | [Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги](https://iipike.ru/articles/superheat-i2c-rtx4090-water-heater-20261215/) | 18.12.2026 17:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/superheat-i2c-rtx4090-water-heater-20261215.webp) |
 | [В Anthropic ИИ-агентов стало в восемь раз больше, чем людей](https://iipike.ru/articles/anthropic-scaling-agents-20261215/) | 18.12.2026 15:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-scaling-agents-20261215.webp) |
