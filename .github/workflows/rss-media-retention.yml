@@ -7,11 +7,14 @@ on:
     branches: [main]
     paths:
       - 'scripts/rss_media_retention.py'
+      - 'scripts/home_thumb_retention.py'
+      - 'tests/test_home_thumb_retention.py'
       - 'tests/test_rss_media_retention.py'
       - 'data/rss_media_confirmed.json'
       - '.github/workflows/rss-media-retention.yml'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: hpii-rss-media-retention
   cancel-in-progress: false
@@ -26,6 +29,20 @@ jobs:
       - run: python3 -m pip install --disable-pip-version-check pillow
       - run: python3 -m unittest discover -s tests -p 'test_rss_media_retention.py' -v
       - run: python3 scripts/rss_media_retention.py
+      - run: python3 -m unittest discover -s tests -p 'test_home_thumb_retention.py' -v
+      - name: Verify reviewed thumbnail deletions without writing
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          since=$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          git fetch --no-tags --shallow-since="$since" origin "$BASE_SHA"
+          deployed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=main&status=success&per_page=100" --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0].head_sha // empty')
+          test -n "$deployed"
+          if ! git cat-file -e "$deployed^{commit}"; then git fetch --no-tags --depth=1 origin "$deployed"; fi
+          python3 -m scripts.home_thumb_retention --verify-base "$BASE_SHA" --published-ref "$deployed"
   cleanup:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: verify
@@ -52,26 +69,31 @@ jobs:
           curl --fail --silent --show-error --max-time 30 --max-filesize 4000000 \
             https://raw.githubusercontent.com/AfterDark1000/dzen-telegram-crosspost/main/rss_media_observations.json -o "$evidence"
           python3 scripts/rss_media_retention.py --external-evidence "$evidence" --apply
+          deployed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?branch=main&status=success&per_page=100" --jq '[.workflow_runs[] | select(.name == "pages build and deployment")][0].head_sha // empty')
+          test -n "$deployed"
+          python3 -m scripts.home_thumb_retention --published-ref "$deployed" --apply
           if git diff --quiet; then
-            echo 'RSS_MEDIA_RETENTION: nothing safe to remove'
+            echo 'MEDIA_RETENTION: nothing safe to remove'
             exit 0
           fi
-          git add -u -- assets/vk/ assets/dzen/
+          git add -u -- assets/vk/ assets/dzen/ assets/thumbs/home-v1/
           python3 - <<'PY'
           import subprocess
           from scripts.rss_media_retention import media_key
+          from scripts.home_images import is_home_derivative
           lines = subprocess.check_output(['git','diff','--cached','--name-status'],text=True).splitlines()
           assert lines
           for line in lines:
               status, path = line.split('\t')
               assert status == 'D', line
-              media_key(path)
+              if not is_home_derivative(path):
+                  media_key(path)
           PY
           git diff --quiet
           busy=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed") | select((now - (.created_at | fromdateiso8601)) < 2700)] | length')
           if [ "$busy" -gt 0 ]; then echo 'Pages busy: defer cleanup'; exit 0; fi
           git fetch origin main
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then echo 'Main changed: defer cleanup'; exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(media): prune verified expired RSS JPEG copies [skip ci]'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(media): prune verified expired RSS and homepage derivatives [skip ci]'
           git push origin HEAD:main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
