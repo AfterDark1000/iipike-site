@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:27:41.490047Z",
+  "updated_at": "2026-12-18T05:12:10.322703Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "last_success_at": "2026-12-18T05:12:10.322703Z",
       "error": null,
-      "fresh_matches": 11
+      "fresh_matches": 13
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "last_success_at": "2026-12-18T05:12:10.322703Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
+      "status": "error",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
       "last_success_at": "2026-12-18T00:27:41.490047Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "last_success_at": "2026-12-18T05:12:10.322703Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "last_success_at": "2026-12-18T05:12:10.322703Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,61 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-18T00:27:41.490047Z",
-      "last_success_at": "2026-12-18T00:27:41.490047Z",
+      "checked_at": "2026-12-18T05:12:10.322703Z",
+      "last_success_at": "2026-12-18T05:12:10.322703Z",
       "error": null,
       "fresh_matches": 1
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-18",
-    "attempted": 12
+    "attempted": 15
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "30035d547e126bdda71c8ab8",
+      "title": "Найти, сравнить и купить: ИИ-ассистент «Ави» от «Авито» стал доступен 35 млн пользователей",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/18/naiti-sravnit-i-kupit-ii-assistent-avi-ot-avito-stal-dostupen-35-mln-polzovatelei.html",
+      "published_at": "2026-12-18T04:58:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T05:12:10.322703Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-18T05:12:10.322703Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "7c20bf9554a8da8eddd11ea6",
+      "title": "«Люмен» теперь знает, что вы смотрите, слушаете и читаете: ИИ-компаньон Яндекса стал универсальным",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/18/liumen-teper-znaet-cto-vy-smotrite-slusaete-i-citaete-ii-kompanyon-iandeksa-stal-universalnym.html",
+      "published_at": "2026-12-18T04:46:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-18T05:12:10.322703Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-18T05:12:10.322703Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "4c840491d158d76f7dafd168",
       "title": "Сделка Anthropic на $17 млрд по закупке чипов Nvidia обретает очертания",
@@ -301,10 +339,12 @@
       "first_seen_at": "2026-12-17T16:29:32.456016Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-18T05:12:10.322703Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "6eff0395f3e3dc72399f6fa7",
