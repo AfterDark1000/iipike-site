@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 478
+**В очереди:** 5 · **Готовы:** 0 · **Ждут интервал:** 5 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 478
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -16,6 +16,7 @@
 | **2** | [Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/superheat-i2c-rtx4090-water-heater-20261215.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 17:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/superheat-i2c-rtx4090-water-heater-20261215.webp) |
 | **3** | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/riley-walz-newlane-ai-college-degree-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 19:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
 | **4** | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/home-assistant-15-ai-voice-benchmark-20261214.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 21:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
+| **5** | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 18.12.2026 23:22 (Усть-Катав)**; пауза до 18.12.2026 15:19 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -23,8 +24,8 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/shakespeare-ai-court-debt-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 12:15 | Нет |
 | [ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-moat-cuda-rocm-ai-agents-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 12:23 | Нет |
+| [Claude взялся усилить защиту сервера и отключил то, что уже работало](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-post-quantum-protection-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 13:40 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
