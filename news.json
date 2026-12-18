@@ -14880,5 +14880,30 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы",
+    "summary": "Пользователь Claude Code рассказал, что ИИ-помощник обнаружил в его папке загрузок инструменты для снятия цифровой защиты электронных книг и отказался выполнять часть задания.",
+    "published": "2026-12-18",
+    "source_url": "https://x.com/jcenters/status/2131159012800626885",
+    "cover": "assets/editorial/claude-code-kindle-drm-files-20261210.webp",
+    "rubric": "what-are-you-doing",
+    "vk_title": "📚 Claude заподозрил пользователя в ПИРАТСТВЕ",
+    "vk_summary": "ИИ-помощник обнаружил в папке «Загрузки» инструменты для снятия защиты с электронных книг Kindle и отказался выполнять часть задания. Инцидент стал поводом внимательнее изучить настройки доступа нейросетей к личным файлам.",
+    "published_at_utc": "2026-12-18T02:01:23Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-10",
+    "id": "claude-code-kindle-drm-files-20261210",
+    "url": "articles/claude-code-kindle-drm-files-20261210/",
+    "topics": [
+      "agents",
+      "safety"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude-code"
+    ]
   }
 ]
