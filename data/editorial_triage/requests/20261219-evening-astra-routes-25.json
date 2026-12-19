@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1464,
+      "pool_id": "n-68a0a2422c600cce",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1465,
+      "pool_id": "n-66de1ef0a507e807",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1466,
+      "pool_id": "n-fd33b7ef0d5fa307",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1467,
+      "pool_id": "n-cf141fdc12f8c7b1",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1468,
+      "pool_id": "n-0503f67e77ef0e7c",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1469,
+      "pool_id": "n-b8d15c129b8995d5",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1470,
+      "pool_id": "n-80287ee3296402de",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1471,
+      "pool_id": "n-699859a80f98f8df",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_science_grants_20261217",
+      "group_primary": 1471,
+      "priority": "normal"
+    },
+    {
+      "sequence": 1472,
+      "pool_id": "n-900c1b11d95bb7de",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1477,
+      "pool_id": "n-85bbee8419a9f73d",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1478,
+      "pool_id": "n-d83a856607b58afd",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1480,
+      "pool_id": "n-94a2a78d844cb1f0",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1481,
+      "pool_id": "n-b3da75a71536d4e9",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1482,
+      "pool_id": "n-5c612464aca9b62c",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1483,
+      "pool_id": "n-3cc06e0e5c19351b",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Цифры опроса без подтверждённого знаменателя.",
+      "verification_task": "Найти исходный опрос ОТР, размер и состав выборки и формулировку вопроса про 7,3%."
+    },
+    {
+      "sequence": 1484,
+      "pool_id": "n-fca3793196762dbc",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_science_grants_20261217",
+      "group_primary": 1471,
+      "priority": "normal"
+    },
+    {
+      "sequence": 1485,
+      "pool_id": "n-84aa48aeff5e07d0",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Статистические признаки нельзя автоматически считать доказанной фальсификацией.",
+      "verification_task": "Сверить первичные работы, их даты, размер выборки, критерии отбора и точный смысл числа подозрительных статей."
+    },
+    {
+      "sequence": 1486,
+      "pool_id": "n-24a49e2339360f52",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Заметка университета не устанавливает точную дату и результат научной публикации.",
+      "verification_task": "Найти первичную работу, дату, что испытывали на реальных роботах, что в симуляции и какой результат показали."
+    },
+    {
+      "sequence": 1487,
+      "pool_id": "n-2fcd6aac050b1458",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1488,
+      "pool_id": "n-dfa521483ec9ae6d",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1489,
+      "pool_id": "n-ae92d6624520e09b",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1490,
+      "pool_id": "n-496e24f305498e1d",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1492,
+      "pool_id": "n-79d3185e7f086818",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1493,
+      "pool_id": "n-88243b2551bd3a7b",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1495,
+      "pool_id": "n-d6aa18c5f02ff355",
+      "lane": "short",
+      "decision": "short"
+    }
+  ]
+}
