@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "724b93ecd5e3298284bff1881bbc07d639cb25da",
-  "source_blob_sha": "6e47da1b178298ad270764b01bc68705d47520a6",
+  "source_commit": "e21b7f25aef6a445ecd5cd2c5c3ef239d94b92f2",
+  "source_blob_sha": "376ea4db1b89e95eabfdee7d42362aaf521c235a",
   "snapshot_date": "2026-12-19",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Умные алгоритмы уже пишут за нас тексты, рисуют картинки и выбирают музыку. А что если отдать им полный контроль над собственной жизнью, включая меню, бюджет и распорядок дня? В последнее время все вокруг только и говорят, что про нейросети. Они заменяют программистов, пишут дипломы и спорят о высоком искусстве. Мне стало до боли интересно, справятся ли эти цифровые гении с бытовой рутиной обычного человека. Я решил",
       "published_at_utc": "2026-12-19T13:03:05+00:00"
+    },
+    {
+      "dzen_id": "6b24c86bae4a6c52ce0df9bc",
+      "title": "Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд",
+      "dzen_url": "https://dzen.ru/a/ayTIa65KbFLODfm8",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В одном из испытаний температура двигателя в правом плече робота достигла 84 градусов, и оператору пришлось остановить эксперимент. 11 декабря китайская компания Unitree Robotics представила библиотеку RobotSkills, позволяющую подключать к настоящим роботам знакомые многим программистам ИИ-агенты Claude Code и Codex. Для освоения нового задания роботу достаточно предоставить набор инструкций и программных инструменто",
+      "published_at_utc": "2026-12-19T15:46:43+00:00"
     },
     {
       "dzen_id": "6b24a5c8ae4a6c52ce0d882b",
