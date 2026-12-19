@@ -1,128 +1,293 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-18T08:49:53Z",
-  "status": "partial",
+  "generated_at_utc": "2026-12-19T08:38:13Z",
+  "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "F8xUmpGVwBI",
-      "url": "https://www.youtube.com/shorts/F8xUmpGVwBI",
-      "title": "⚙️Tech Savvy Bahu kya impress kar sakegi sasumaa ko ? #viral #funny #shortsfeed #comedy #saasbahu",
-      "channel": "Mazedaar Creations",
-      "published_at": "2026-12-15T16:58:01Z",
-      "duration_seconds": 11,
-      "views": 27819,
-      "likes": 117,
-      "subscribers": 755,
+      "id": "RimqNjv0UkI",
+      "url": "https://www.youtube.com/shorts/RimqNjv0UkI",
+      "title": "A tech🤣🤣🤣 #comedy #kerala #fyp #shortvideo #trendingshorts #shortsfeed #funny shorts #shortfeed",
+      "channel": "Halkulth (ഹൽകുൽത്ത് ടീം )",
+      "published_at": "2026-12-17T13:00:30Z",
+      "duration_seconds": 89,
+      "views": 411298,
+      "likes": 5433,
+      "subscribers": 176000,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-18T08:49:53Z",
+      "statistics_checked_at": "2026-12-19T08:38:13Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 539.7,
-      "rank_score": 12.54,
-      "viral_status": "candidate_verified_stats",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "F4lqdqUC2io",
-      "url": "https://www.youtube.com/shorts/F4lqdqUC2io",
-      "title": "Found a Sting Bottle Hidden in Mud 😱 | Unexpected Discovery! #shorts",
-      "channel": "Rifat skills zone ",
-      "published_at": "2026-12-16T03:59:52Z",
-      "duration_seconds": 12,
-      "views": 8694,
-      "likes": null,
-      "subscribers": 23,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-18T08:49:53Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 12.1,
-      "rank_score": 8.47,
+      "growth_views_per_hour": 4362.7,
+      "rank_score": 15.14,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "Человек стоит на грязи, раскапывает глиняный комок, извлекает его, идет к воде и моет, смывая грязь с красной бутылки напитка, после чего открывает ее и пьет.",
-        "observed_audio": "Голос за кадром на хинди рассказывает историю про найденную странную вещь в грязи, которая оказывается напитком.",
-        "hook_0_3s": "Крупный план ног и рук человека, который раскапывает цилиндрический глиняный объект из грязи.",
+        "observed_visuals": "Женщина в коричневом халате подметает двор. Затем к ней подбегают родственники (девушка, мужчина) и пожилая женщина в красном сари, разыгрывается комедийная сценка с диалогами и жестикуляцией.",
+        "observed_audio": "Разговорная речь на языке малаялам с эмоциональными вскриками, звуковые эффекты комичного удивления и закадровый смех в финале.",
+        "hook_0_3s": "Женщина энергично подметает двор возле дома, привлекая внимание статичным началом кадра.",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Человек раскапывает глиняный объект в грязи",
+            "visible_action": "Женщина в коричневом платье подметает плитку во дворе.",
+            "editing": "Статичный кадр",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03",
+            "visible_action": "Девушка в розовом платье вбегает через ворота.",
             "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:01",
-            "visible_action": "Человек достает объект из земли",
-            "editing": "Прямая склейка",
+            "time": "00:10",
+            "visible_action": "Девушка шепчет что-то на ухо женщине в коричневом халате.",
+            "editing": "Средний план, смена ракурса",
             "confidence": "seen"
           },
           {
-            "time": "00:04",
-            "visible_action": "Человек смывает грязь с объекта в воде",
-            "editing": "Прямая склейка",
+            "time": "00:23",
+            "visible_action": "Пожилая женщина в красном сари сидит на стуле у стеклянной двери и листает газету.",
+            "editing": "Смена локации через склейку",
             "confidence": "seen"
           },
           {
-            "time": "00:07",
-            "visible_action": "Обнаруживается красная бутылка напитка",
-            "editing": "Прямая склейка",
+            "time": "00:29",
+            "visible_action": "Мужчина в розовой футболке комично забегает во двор через ворота.",
+            "editing": "Склейка возвращения во двор",
             "confidence": "seen"
           },
           {
-            "time": "00:09",
-            "visible_action": "Человек открывает бутылку и пьет напиток",
-            "editing": "Прямая склейка",
+            "time": "00:44",
+            "visible_action": "Все члены семьи подходят к пожилой женщине для важного разговора.",
+            "editing": "Монтажная склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:26",
+            "visible_action": "Появление финального логотипа со смеющимся смайликом и иконками соцсетей.",
+            "editing": "Анимированная заставка",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Драматическое извлечение знакомого предмета из необычной или грязной среды с интригующим закадровым повествованием.",
-        "transfer_to_hpii": "Показать процесс 'очистки' старой модели ИИ от мусора или устаревших данных, чтобы выявить новый мощный инструмент.",
-        "what_not_to_copy": "Буквальное закапывание бутылок в грязь и постановочные археологические раскопки напитков.",
-        "limitations": "Низкое разрешение кадров, отсутствие детального понимания речи без перевода.",
+        "format_mechanic": "Юмористическая зарисовка-скетч с участием нескольких поколений семьи, где разворачивается бытовой конфликт с неожиданным комедийным диалогом.",
+        "transfer_to_hpii": "Использовать механику многоуровневого диалога поколений для подачи новости о том, как пожилые люди и молодежь по-разному доверяют ИИ-рекомендациям.",
+        "what_not_to_copy": "Не копировать сюжет с результатами экзаменов и специфические локации двора.",
+        "limitations": "Перевод реплик не производился, оценивалась только видимая драматургия и структура сцен.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-18T08:50:00Z",
+      "analyzed_at_utc": "2026-12-19T08:38:19Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "JT0lKEu50nU",
-      "url": "https://www.youtube.com/shorts/JT0lKEu50nU",
-      "title": "The Weirdest Mystery in Quantum Physics! 🤯THE DOUBLE-SLIT EXPERIMENT #ai #science #animation",
-      "channel": "Explained in 3D | Science ",
-      "published_at": "2026-12-11T13:01:43Z",
-      "duration_seconds": 52,
-      "views": 19499,
-      "likes": 230,
-      "subscribers": 98,
+      "id": "CV6P3NhAJ6A",
+      "url": "https://www.youtube.com/shorts/CV6P3NhAJ6A",
+      "title": "He Compressed 150 Energy Drinks Into ONE Tiny Drink 🤯(@NileRed/YT)",
+      "channel": "The Hidden Process",
+      "published_at": "2026-12-14T17:11:43Z",
+      "duration_seconds": 58,
+      "views": 27722,
+      "likes": null,
+      "subscribers": 16,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-18T08:49:53Z",
+      "statistics_checked_at": "2026-12-19T08:38:13Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 1.6,
+      "rank_score": 8.78,
+      "viral_status": "candidate_verified_stats",
+      "analysis": {
+        "observed_visuals": "Человек в очках и черной футболке в лаборатории переливает темную жидкость через воронку, строит пирамиду из банок энергетика, сливает их в контейнер, использует лабораторное оборудование для выпаривания и взвешивает получившийся порошок.",
+        "observed_audio": "Динамичная англоязычная речь за кадром, описывающая процесс эксперимента с энергетическим напитком, фоновые звуки лаборатории и переливания жидкостей.",
+        "hook_0_3s": "Крупный план переливания темной жидкости в воронку с вопросом в титрах и закадровым голосом.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:02",
+            "visible_action": "Переливание жидкости в воронку, смена кадра на пирамиду из банок энергетика.",
+            "editing": "Быстрая склейка, динамичный монтаж под темп речи.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:06 - 00:10",
+            "visible_action": "Банки энергетика выливаются в большой прозрачный контейнер.",
+            "editing": "Ускоренная нарезка процесса.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:16 - 00:23",
+            "visible_action": "Работа сложного лабораторного прибора, испарение и сушка жидкости.",
+            "editing": "Смена средних и крупных планов оборудования.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:30 - 00:35",
+            "visible_action": "Извлечение порошка из бутылки и взвешивание на весах.",
+            "editing": "Последовательные монтажные склейки.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Научно-популярный эксперимент с трансформацией привычного продукта в концентрат с последующей оценкой результата.",
+        "transfer_to_hpii": "Использование механики эксперимента и контраста «было/стало» для демонстрации сжатия огромного массива данных или кода в одну компактную языковую модель ИИ.",
+        "what_not_to_copy": "Дословный сюжет с энергетиками, специфический химический процесс выпаривания и конкретные реплики ведущего.",
+        "limitations": "Зависимость восприятия от скорости смены кадров, возможные искажения реального времени экспериментов из-за таймлапсов.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-19T08:38:24Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "80Tkh7GKi3g",
+      "url": "https://www.youtube.com/shorts/80Tkh7GKi3g",
+      "title": "Can Quicksand Really Swallow You Whole? 😱 | Science Explained #animation #science #ai #3danimation",
+      "channel": "Explained in 3D | Science ",
+      "published_at": "2026-12-13T12:00:08Z",
+      "duration_seconds": 40,
+      "views": 21681,
+      "likes": 211,
+      "subscribers": 106,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-19T08:38:13Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 5.9,
-      "rank_score": 8.36,
+      "growth_views_per_hour": 1.2,
+      "rank_score": 8.01,
       "viral_status": "candidate_verified_stats",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    }
-  ],
-  "errors": [
-    {
-      "video_id": "F8xUmpGVwBI",
-      "code": "analysis_failed"
+      "analysis": {
+        "observed_visuals": "3D animated video showing a human figure sinking into quicksand, particle structure of sand, a car graphic, and waves covering the area.",
+        "observed_audio": "Voiceover explaining quicksand mechanics, background sound effects.",
+        "hook_0_3s": "A 3D character standing waist-deep in quicksand with dynamic captions appearing on screen.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "3D character standing on a beach sinking in quicksand",
+            "editing": "Direct cut with animated text",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:06",
+            "visible_action": "Cross-section visualization of sand particles and water levels",
+            "editing": "Zoom into particle simulation",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:26",
+            "visible_action": "Car graphic appearing above sand to represent weight force",
+            "editing": "Graphic overlay cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:32",
+            "visible_action": "Character falling backward onto the surface to escape",
+            "editing": "Smooth transition cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:39",
+            "visible_action": "Water tide covering the beach scene",
+            "editing": "Fade to dark/end",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Educational 3D explainer breaking down a popular myth using micro-particle physics simulations, visual scale comparisons, and clear step-by-step instructions.",
+        "transfer_to_hpii": "Use 3D particle simulations to visually demonstrate how an AI model hallucinates by showing data nodes collapsing and compacting under pressure, followed by a clear correction protocol.",
+        "what_not_to_copy": "Do not copy the quicksand theme, exact phrasing, or cartoon character style.",
+        "limitations": "Audio contains voiceover with specific measurements that may require verification; visual analysis is limited to 1 FPS extraction.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-19T08:38:29Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
     },
     {
-      "video_id": "JT0lKEu50nU",
-      "code": "analysis_failed"
+      "id": "l-zucxIOxmE",
+      "url": "https://www.youtube.com/shorts/l-zucxIOxmE",
+      "title": "What's Inside This Black Sphere? 🌍🔪 Unexpected Ending! | Satisfying ASMR #shorts",
+      "channel": "WOWZY LAB",
+      "published_at": "2026-12-18T21:23:50Z",
+      "duration_seconds": 26,
+      "views": 1028,
+      "likes": 9,
+      "subscribers": 46,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-19T08:38:13Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "sensory",
+      "growth_views_per_hour": null,
+      "rank_score": 5.09,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "На деревянной поверхности расположен шар с надписью 'WOWZY LAB' и 'WHAT\\'S INSIDE?', который разрезается ножом, обнажая внутренние слои (Земля, мантия, внешнее ядро, внутреннее ядро, золотой дождь).",
+        "observed_audio": "Звуки разрезания ножом, нарастающий гул и звуковые эффекты при смене слоев.",
+        "hook_0_3s": "Черный шар на деревянной поверхности с текстом 'WHAT\\'S INSIDE?' и нож, готовый разрезать объект.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Черный шар на деревянном фоне, надпись WHAT\\'S INSIDE?",
+            "editing": "Статичный кадр",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:01",
+            "visible_action": "Нож разрезает черный шар пополам",
+            "editing": "Прямая склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03",
+            "visible_action": "Появляется шар в виде планеты Земля с надписью EARTH",
+            "editing": "Смена кадра",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:06",
+            "visible_action": "Нож разрезает Землю, показывая слои",
+            "editing": "Прямая склейка",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:08",
+            "visible_action": "Появляется мантия с надписью MANTLE",
+            "editing": "Смена кадра",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:12",
+            "visible_action": "Появляется внешнее ядро с надписью OUTER CORE",
+            "editing": "Смена кадра",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:17",
+            "visible_action": "Появляется внутреннее ядро с надписью INNER CORE",
+            "editing": "Смена кадра",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:20",
+            "visible_action": "Разрез ядра превращается в золотой дождь с надписью GOLDEN RAIN",
+            "editing": "Финальная склейка",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Пошаговое разрезание вложенных объектов с демонстрацией внутренней структуры и текстовыми плашками.",
+        "transfer_to_hpii": "Использование механики «разрезания слоев» для демонстрации архитектуры нейросетей или скрытых слоев ИИ-моделей.",
+        "what_not_to_copy": "Дословное повторение темы строения Земли и анимации разрезания шаров.",
+        "limitations": "Анимационный ролик без реальных людей и озвучки голосом.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-19T08:38:33Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
     }
-  ]
+  ],
+  "errors": []
 }
