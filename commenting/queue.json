@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T17:51:49.143602Z",
+  "updated_at": "2026-12-19T21:11:25.166377Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
-      "fresh_matches": 10
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 9
     },
     {
       "id": "techinsider",
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 3
     },
     {
       "id": "iguides",
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T17:51:49.143602Z",
-      "last_success_at": "2026-12-19T17:51:49.143602Z",
+      "checked_at": "2026-12-19T21:11:25.166377Z",
+      "last_success_at": "2026-12-19T21:11:25.166377Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 4
     }
   ],
   "generator": {
@@ -76,11 +76,91 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-19",
-    "attempted": 15
+    "date": "2026-12-20",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "8b29b709e119f69bcff75a24",
+      "title": "США хотят поручить ИИ управление самолётами на больших высотах",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/19/ssa-xocet-porucit-ii-upravlenie-samoletami-na-bolsix-vysotax.html",
+      "published_at": "2026-12-19T20:34:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T21:11:25.166377Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Модель «управления исключениями» звучит неплохо на бумаге, пока диспетчер успевает следить за потоком. Главное, чтобы пара уволенных сотрудников за критику автоматизации не оказалась пророческой.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T21:11:25.166377Z",
+      "reason": "Выделил реакцию ведомства на критику сотрудников и сомнительность передачи высотного контроля.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T21:11:25.166377Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "cafa8b2386584a05bbd5acbd",
+      "title": "Рождественская ярмарка в стране ЕС отказалась от традиционной музыки в пользу ИИ",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2026/12/19/rozhdestvenskaya-yarmarka-v-strane-es-otkazalas-ot-tradicionnoy-muzyki-v-polzu-ii.html",
+      "published_at": "2026-12-19T19:38:13Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T21:11:25.166377Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Экономия в восемь тысяч евро на авторских отчислениях ради сгенерированного оркестра — понятный прагматизм. Интересно, сколько еще ярмарок переключатся на такую музыку, раз общество по защите прав так задирает цены.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T21:11:25.166377Z",
+      "reason": "Зацепился за конкретную сумму экономии на авторских отчислениях и замену живой музыки на нейросетевую.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T21:11:25.166377Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "51e11a21cfb2150ba280914d",
+      "title": "OpenAI представила функцию Skydive для ChatGPT: как она работает",
+      "source_id": "techinsider",
+      "source_name": "TechInsider",
+      "source_url": "https://www.techinsider.ru/gadgets/1752069-openai-predstavila-funkciyu-skydive-dlya-chatgpt-kak-ona-rabotaet/",
+      "published_at": "2026-12-19T18:59:00Z",
+      "channel_url": "https://dzen.ru/techinsider",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T21:11:25.166377Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как у них устроен приоритет ввода. Пишут, что при движении мыши управление сразу возвращается человеку, но пяти часов запаса на неделю на базовом тарифе как-то маловато для постоянной работы.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T21:11:25.166377Z",
+      "reason": "Зацепился за лимиты времени работы и приоритет мыши, рассуждаю о реальной применимости.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T21:11:25.166377Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "05e25d8a81025863f097948f",
+      "title": "Пользователи Android пожаловались на постоянные вылеты ChatGPT",
+      "source_id": "techinsider",
+      "source_name": "TechInsider",
+      "source_url": "https://www.techinsider.ru/news/news-1752065-polzovateli-android-pojalovalis-na-postoyannye-vylety-chatgpt/",
+      "published_at": "2026-12-19T18:47:00Z",
+      "channel_url": "https://dzen.ru/techinsider",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T21:11:25.166377Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "413087bf20a862a3a34d28d7",
       "title": "Нейросеть размером всего 11,5 МБ умеет озвучивать текст без интернета",
@@ -3471,61 +3551,6 @@
       "reason": "Комментарий к статье про использование ИИ мошенниками.",
       "fact_review": "passed",
       "generated_at": "2026-12-14T05:01:07.359314Z"
-    },
-    {
-      "id": "21af489bc078265e51a7c595",
-      "title": "GPT-6.3 Astra за 12 часов создала футуристическую игру в духе Cyberpunk 2077",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/gpt-63-astra-za-12-casov-sozdala-futuristiceskuiu-igru-v-duxe-cyberpunk-2077.html",
-      "published_at": "2026-12-12T20:55:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T00:01:41.052204Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Любопытно, сколько ушло на правку багов вручную. Сгенерировать город за полдня звучит красиво, но что там с логикой движка?",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T00:01:41.052204Z",
-      "reason": "Обратил внимание на срок в 12 часов создания демо-версии города.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T00:01:41.052204Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "8f72e58df7a76b8172fbaff2",
-      "title": "Нейросеть оживила смартфон HTC, который не работал 11 лет",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/neiroset-ozivila-smartfon-htc-kotoryi-ne-rabotal-11-let.html",
-      "published_at": "2026-12-12T20:11:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T00:01:41.052204Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "b405e7e2d69507b06e50a804",
-      "title": "Глава Anthropic назвал объединение ИИ-компаний одним из вариантов контроля над развитием технологии",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/glava-anthropic-nazval-obieedinenie-ii-kompanii-odnim-iz-variantov-kontrolia-nad-razvitiem-texnologii.html",
-      "published_at": "2026-12-12T19:51:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T00:01:41.052204Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
     }
   ]
 }
