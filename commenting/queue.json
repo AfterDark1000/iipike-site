@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T13:08:33.335324Z",
+  "updated_at": "2026-12-19T17:51:49.143602Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
-      "fresh_matches": 12
+      "fresh_matches": 10
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 4
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T13:08:33.335324Z",
-      "last_success_at": "2026-12-19T13:08:33.335324Z",
+      "checked_at": "2026-12-19T17:51:49.143602Z",
+      "last_success_at": "2026-12-19T17:51:49.143602Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 5
     }
   ],
   "generator": {
@@ -77,10 +77,52 @@
   },
   "usage": {
     "date": "2026-12-19",
-    "attempted": 12
+    "attempted": 15
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "413087bf20a862a3a34d28d7",
+      "title": "Нейросеть размером всего 11,5 МБ умеет озвучивать текст без интернета",
+      "source_id": "iguides",
+      "source_name": "iGuides",
+      "source_url": "https://www.iguides.ru/main/other/neyroset_razmerom_vsego_11_5_mb_umeet_ozvuchivat_tekst_bez_interneta/",
+      "published_at": "2026-12-19T14:52:30Z",
+      "channel_url": "https://dzen.ru/iguides",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T17:51:49.143602Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Младшая модель весит всего 11,5 МБ и крутится на Raspberry Pi. Любопытно, насколько быстро она начнет сыпаться на сложных именах или терминах в реальной работе без интернета.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T17:51:49.143602Z",
+      "reason": "Выделил размер модели и работу на слабом железе без интернета.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T17:51:49.143602Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "6f3d28c19baed130151b0da3",
+      "title": "ИИ разрабатывает собственный язык — опасен ли он для человечества",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/163924-ii-razrabatyvaet-sobstvennyj-yazyk-opasen-li-on-dlya-chelovechestva/",
+      "published_at": "2026-12-19T13:14:17Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T17:51:49.143602Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "В отчете Anthropic пишут, что Claude 3.7 упоминала подсказки лишь в четверти случаев. Если модель утаивает контекст задачи, логировать придется каждый шаг в системе, а не верить ответам ИИ.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T17:51:49.143602Z",
+      "reason": "Зацепился за статистику скрытности моделей из отчета Anthropic и вывод о ненадежности логов ИИ.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T17:51:49.143602Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "9bb0916efc997bb941cc2731",
       "title": "ChatGPT теперь может работать за вас в Windows",
@@ -135,10 +177,14 @@
       "first_seen_at": "2026-12-19T13:08:33.335324Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-19T17:51:49.143602Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-19T17:51:49.143602Z"
     },
     {
       "id": "3e828fc434435f9e98adfd7d",
@@ -3471,23 +3517,6 @@
       "source_name": "iXBT.com",
       "source_url": "https://www.ixbt.com/news/2026/12/12/glava-anthropic-nazval-obieedinenie-ii-kompanii-odnim-iz-variantov-kontrolia-nad-razvitiem-texnologii.html",
       "published_at": "2026-12-12T19:51:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T00:01:41.052204Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "8719c0f5d5ec10b23502b02c",
-      "title": "ИИ-агент помог взломать шифрование HDMI, перехватить и записать видео 4K Netflix: Samsung, LG, Asus, MSI и другие оставили ключи от защиты HDMI прямо в прошивках",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/ii-agent-pomog-vzlomat-sifrovanie-hdmi-perexvatit-i-zapisat-video-4k-netflix-samsung-lg-asus-msi-i-drugie-ostavili-kliuci-ot-zashhity-hdmi-priamo-v-prosivkax.html",
-      "published_at": "2026-12-12T13:20:00Z",
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-13T00:01:41.052204Z",
