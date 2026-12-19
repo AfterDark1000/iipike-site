@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "d731851fc51b46f38f5975c10b3ff78936904fa8",
-  "source_blob_sha": "a677f48862cc0dd8b8f64092ab162e3eb15a2e3e",
-  "snapshot_date": "2026-12-18",
+  "source_commit": "c6337095c4b563ccdf5765ef075be99e51952a11",
+  "source_blob_sha": "233743dc4f6b982f3d3b6b1a971ae5f229b86df6",
+  "snapshot_date": "2026-12-19",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2489747bff5b088d21cd4f",
+      "title": "Хакеры с искусственным интеллектом взломали 81 государственный сервер США менее чем за 13 часов",
+      "dzen_url": "https://dzen.ru/a/aySJdHv_WwiNIc1P",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Уязвимость, которой воспользовались злоумышленники, Microsoft устранила буквально накануне. 11 декабря британская компания Infrawatch, занимающаяся компьютерной безопасностью, раскрыла результаты расследования масштабной атаки на американские государственные учреждения. За неполные 13 часов злоумышленники получили доступ к 81 серверу, обслуживающему федеральные ведомства, суды, администрации штатов и муниципалитетов.",
+      "published_at_utc": "2026-12-19T05:18:04+00:00"
+    },
     {
       "dzen_id": "6b2469a47bff5b088d210cb5",
       "title": "Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077",
