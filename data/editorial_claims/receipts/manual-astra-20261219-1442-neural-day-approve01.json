@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261219-1442-neural-day-approve01.json",
+  "request_sha256": "8d4a1fb96c424fb5689cec27603725a7052eed2534f85130a34a82d094386634",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-9d4a7b03c9b0f4c7",
+  "pool_sequence": 1442,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-19T14:21:28.227245+00:00",
+  "note": "Главред утвердил последнюю версию Google Docs. Все 15 материалов выпуска сохранены в одном тексте; соцверсии подготовлены, обложку не запускали.",
+  "merged_members": [
+    {
+      "pool_id": "n-43b0ac47f07d2285",
+      "pool_sequence": 1439,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-c876e3b0ceac1fe4",
+      "pool_sequence": 1440,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-82c8d8f2db35d5a0",
+      "pool_sequence": 1443,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-2d3789acac50136e",
+      "pool_sequence": 1448,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-4696394105df5f35",
+      "pool_sequence": 1449,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-428b20e45f441471",
+      "pool_sequence": 1463,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-8d09cdaec4275607",
+      "pool_sequence": 1473,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-b3f11f5f5e1c2f7e",
+      "pool_sequence": 1474,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-12be5a024826a820",
+      "pool_sequence": 1475,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-b07b79e72a28d405",
+      "pool_sequence": 1476,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-7e17b86936709554",
+      "pool_sequence": 1479,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-2fcd6aac050b1458",
+      "pool_sequence": 1487,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-5db4b0d34c17cd12",
+      "pool_sequence": 1491,
+      "article_id": "ai-models-day-20261216"
+    },
+    {
+      "pool_id": "n-eb82e4058c09b5b9",
+      "pool_sequence": 1494,
+      "article_id": "ai-models-day-20261216"
+    }
+  ]
+}
