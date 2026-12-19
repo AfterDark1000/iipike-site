@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:11:25.166377Z",
+  "updated_at": "2026-12-19T23:59:32.303607Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 7
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
       "fresh_matches": 3
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T21:11:25.166377Z",
-      "last_success_at": "2026-12-19T21:11:25.166377Z",
+      "checked_at": "2026-12-19T23:59:32.303607Z",
+      "last_success_at": "2026-12-19T23:59:32.303607Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -77,10 +77,52 @@
   },
   "usage": {
     "date": "2026-12-20",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "932c55831a0d6984442e02fa",
+      "title": "СМИ сообщили о массовом бегстве экспертов по искусственному интеллекту из американских компаний",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2026/12/20/smi-soobshhili-o-massovom-begstve-ekspertov-po-iskusstvennomu-intellektu-iz-amerikanskikh-kompaniy.html",
+      "published_at": "2026-12-19T23:35:17Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T23:59:32.303607Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T23:59:32.303607Z",
+      "reason": "Не прошёл проверку: Комментарий содержит спекуляцию и вымысел о том, что независимые исследователи 'скоро соберут отдельную корпорацию', чего в тексте статьи нет.",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-19T23:59:32.303607Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "e04bad9dcf1d5f65d4d86ec4",
+      "title": "OpenAI выяснила, что её сотрудники не всегда понимают решения, которые принимает Codex",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/openai-vyiasnila-cto-ee-sotrudniki-ne-vsegda-ponimaiut-reseniia-kotorye-prinimaet-codex.html",
+      "published_at": "2026-12-19T22:25:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T23:59:32.303607Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Показатель угадывания в пятьдесят один процент на важных задачах звучит как подброс монетки. И ведь агент сам решает, о чем вообще стоит рассказывать.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T23:59:32.303607Z",
+      "reason": "Реакция на то, что сотрудники угадывают решения ИИ лишь в половине случаев",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T23:59:32.303607Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "8b29b709e119f69bcff75a24",
       "title": "США хотят поручить ИИ управление самолётами на больших высотах",
@@ -591,10 +633,14 @@
       "first_seen_at": "2026-12-18T17:42:17.604851Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавная деталь: вероятность катастрофы раньше оценивали в конкретных процентах, а потом просто отменили цифры. Удобный подход к управлению рисками.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-19T23:59:32.303607Z",
+      "reason": "Зацепка за отказ называть число вероятности риска",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T23:59:32.303607Z"
     },
     {
       "id": "22b9cf4fc0a4975fdaf5f037",
