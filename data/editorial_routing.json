@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-18",
-  "source": "data/editorial_triage/requests/20261218-astra-1431-to-short.json",
+  "approved_date": "2026-12-19",
+  "source": "data/editorial_triage/requests/20261219-evening-astra-routes-25.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -8596,6 +8596,160 @@
       "pool_id": "n-0fdf802b713e2e22",
       "decision": "short",
       "lane": "short"
+    },
+    {
+      "sequence": 1464,
+      "pool_id": "n-68a0a2422c600cce",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1465,
+      "pool_id": "n-66de1ef0a507e807",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1466,
+      "pool_id": "n-fd33b7ef0d5fa307",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1467,
+      "pool_id": "n-cf141fdc12f8c7b1",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1468,
+      "pool_id": "n-0503f67e77ef0e7c",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1469,
+      "pool_id": "n-b8d15c129b8995d5",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1470,
+      "pool_id": "n-80287ee3296402de",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1471,
+      "pool_id": "n-699859a80f98f8df",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_science_grants_20261217",
+      "group_primary": 1471
+    },
+    {
+      "sequence": 1472,
+      "pool_id": "n-900c1b11d95bb7de",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1477,
+      "pool_id": "n-85bbee8419a9f73d",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1478,
+      "pool_id": "n-d83a856607b58afd",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1480,
+      "pool_id": "n-94a2a78d844cb1f0",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1481,
+      "pool_id": "n-b3da75a71536d4e9",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1482,
+      "pool_id": "n-5c612464aca9b62c",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1483,
+      "pool_id": "n-3cc06e0e5c19351b",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1484,
+      "pool_id": "n-fca3793196762dbc",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_science_grants_20261217",
+      "group_primary": 1471
+    },
+    {
+      "sequence": 1485,
+      "pool_id": "n-84aa48aeff5e07d0",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1486,
+      "pool_id": "n-24a49e2339360f52",
+      "lane": "hold",
+      "decision": "manual"
+    },
+    {
+      "sequence": 1487,
+      "pool_id": "n-2fcd6aac050b1458",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1488,
+      "pool_id": "n-dfa521483ec9ae6d",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1489,
+      "pool_id": "n-ae92d6624520e09b",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1490,
+      "pool_id": "n-496e24f305498e1d",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1492,
+      "pool_id": "n-79d3185e7f086818",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1493,
+      "pool_id": "n-88243b2551bd3a7b",
+      "lane": "hold",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1495,
+      "pool_id": "n-d6aa18c5f02ff355",
+      "lane": "short",
+      "decision": "short"
     }
   ]
 }
