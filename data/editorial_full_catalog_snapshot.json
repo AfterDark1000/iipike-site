@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "3bf141339567f321593b93b8f3c560ffd39ec6bf",
-  "source_blob_sha": "67b84f8cf60b08fdac323a1826777a3a544164e9",
+  "source_commit": "724b93ecd5e3298284bff1881bbc07d639cb25da",
+  "source_blob_sha": "6e47da1b178298ad270764b01bc68705d47520a6",
   "snapshot_date": "2026-12-19",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b24db4cf134cb42b1a59a79",
+      "title": "Неделя под управлением нейросети: как я доверил искусственному интеллекту свою жизнь и едва не сошел с ума",
+      "dzen_url": "https://dzen.ru/a/ayTbTPE0y0KxpZp5",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Умные алгоритмы уже пишут за нас тексты, рисуют картинки и выбирают музыку. А что если отдать им полный контроль над собственной жизнью, включая меню, бюджет и распорядок дня? В последнее время все вокруг только и говорят, что про нейросети. Они заменяют программистов, пишут дипломы и спорят о высоком искусстве. Мне стало до боли интересно, справятся ли эти цифровые гении с бытовой рутиной обычного человека. Я решил",
+      "published_at_utc": "2026-12-19T13:03:05+00:00"
+    },
     {
       "dzen_id": "6b24a5c8ae4a6c52ce0d882b",
       "title": "Нейросеть отправили взламывать компьютер, а она засела за игру",
