@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261216",
+    "title": "Нейросети дня, 16–18 декабря 2026 г.: Gemini видит и слушает, а Seedance собрала героев Джета Ли в одном ролике",
+    "state": "ready_for_editor",
+    "primary_sequence": 1442,
+    "members": [
+      {
+        "sequence": 1439,
+        "pool_id": "n-43b0ac47f07d2285"
+      },
+      {
+        "sequence": 1440,
+        "pool_id": "n-c876e3b0ceac1fe4"
+      },
+      {
+        "sequence": 1442,
+        "pool_id": "n-9d4a7b03c9b0f4c7"
+      },
+      {
+        "sequence": 1443,
+        "pool_id": "n-82c8d8f2db35d5a0"
+      },
+      {
+        "sequence": 1448,
+        "pool_id": "n-2d3789acac50136e"
+      },
+      {
+        "sequence": 1449,
+        "pool_id": "n-4696394105df5f35"
+      },
+      {
+        "sequence": 1463,
+        "pool_id": "n-428b20e45f441471"
+      },
+      {
+        "sequence": 1473,
+        "pool_id": "n-8d09cdaec4275607"
+      },
+      {
+        "sequence": 1474,
+        "pool_id": "n-b3f11f5f5e1c2f7e"
+      },
+      {
+        "sequence": 1475,
+        "pool_id": "n-12be5a024826a820"
+      },
+      {
+        "sequence": 1476,
+        "pool_id": "n-b07b79e72a28d405"
+      },
+      {
+        "sequence": 1479,
+        "pool_id": "n-7e17b86936709554"
+      },
+      {
+        "sequence": 1487,
+        "pool_id": "n-2fcd6aac050b1458"
+      },
+      {
+        "sequence": 1491,
+        "pool_id": "n-5db4b0d34c17cd12"
+      },
+      {
+        "sequence": 1494,
+        "pool_id": "n-eb82e4058c09b5b9"
+      }
+    ],
+    "note": "Ведущая №1442: Gemini Live Duplex 1. Сохранены №1439 HappyOyster, №1440 Gemini Decision 2, №1443 Perplexity Hydra, №1448 Muse Image/Video 2, №1449 π1 (исследовательский показ). Добавлены девять анонсов 16–18.12; №1487 Seedance 2.6 с Джетом Ли — второй главный сюжет, 4K до 30 секунд; Flash до 1080p. №1474 и №1476 не смешивать с Gemini Live: у продуктов разная доступность, Inkling в ограниченном превью. По №1473 экономия выходных токенов только в сравнении Google; №1479 — открытие API, не первый запуск голоса Muse. №1475 Mistral в превью, №1491 и №1494 — скачиваемые веса, не обещать работу на старых GPU. №1463 прозрачный фон только в доступных режимах. Права на иллюстрации отдельно не подтверждены."
+  }
+}
