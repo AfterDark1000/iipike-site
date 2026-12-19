@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T01:13:15.493990Z",
+  "updated_at": "2026-12-19T06:55:19.923602Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
-      "last_success_at": "2026-12-19T01:13:15.493990Z",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
+      "last_success_at": "2026-12-19T06:55:19.923602Z",
       "error": null,
-      "fresh_matches": 13
+      "fresh_matches": 14
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
-      "last_success_at": "2026-12-19T01:13:15.493990Z",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
+      "last_success_at": "2026-12-19T06:55:19.923602Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
+      "status": "error",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
       "last_success_at": "2026-12-19T01:13:15.493990Z",
-      "error": null,
-      "fresh_matches": 1
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
-      "last_success_at": "2026-12-19T01:13:15.493990Z",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
+      "last_success_at": "2026-12-19T06:55:19.923602Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 6
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
-      "last_success_at": "2026-12-19T01:13:15.493990Z",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
+      "last_success_at": "2026-12-19T06:55:19.923602Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T01:13:15.493990Z",
-      "last_success_at": "2026-12-19T01:13:15.493990Z",
+      "checked_at": "2026-12-19T06:55:19.923602Z",
+      "last_success_at": "2026-12-19T06:55:19.923602Z",
       "error": null,
       "fresh_matches": 3
     }
@@ -77,10 +77,48 @@
   },
   "usage": {
     "date": "2026-12-19",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "009f020afe9c18279df676b9",
+      "title": "Anthropic представила язык программирования, который позволяет математически доказать корректность машинного кода",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/19/anthropic-predstavila-iazyk-programmirovaniia-kotoryi-pozvoliaet-matematiceski-dokazat-korrektnost-masinnogo-koda.html",
+      "published_at": "2026-12-19T06:51:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T06:55:19.923602Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Преобразование исходного кода пока без формальной семантики звучит как главное узкое место всей этой математической красоты.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T06:55:19.923602Z",
+      "reason": "Выделено слабое место в заявленной системе доказательств корректности кода.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T06:55:19.923602Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "33bf6b17de3566f3f3c1ac26",
+      "title": "Claude обнаружил критические уязвимости в Chrome. Одна из них позволяет получить доступ к Windows без скачивания файлов",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/19/claude-obnaruzil-opasnye-uiazvimosti-v-chrome-odna-iz-nix-pozvoliaet-polucit-dostup-k-windows-bez-skacivaniia-failov.html",
+      "published_at": "2026-12-19T06:24:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-19T06:55:19.923602Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "2be380198da8864185e907b1",
       "title": "Глава Anthropic возглавила рейтинг богатейших женщин США",
@@ -258,10 +296,14 @@
       "first_seen_at": "2026-12-18T17:42:17.604851Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Оптимизация добычи нефти и газа с помощью алгоритмов действительно способна перекрыть всю экономию энергии в дата-центрах.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-19T06:55:19.923602Z",
+      "reason": "Затронут парадоксальный косвенный эффект влияния ИИ на выбросы CO2.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T06:55:19.923602Z"
     },
     {
       "id": "7d3c25fef4dd1fe49aa4241f",
@@ -672,10 +714,14 @@
       "first_seen_at": "2026-12-18T11:17:32.277735Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как часто на часах вообще пользуются голосовым вводом на ходу, учитывая все фоновые шумы на улице.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-19T06:55:19.923602Z",
+      "reason": "Зацепились за сценарий голосового ввода на часах и практичность функции.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-19T06:55:19.923602Z"
     },
     {
       "id": "1238ff1fcc49c3060242d727",
@@ -3458,40 +3504,6 @@
       "reason": "Система находит вырубки по снимкам, но не определяет их легальность.",
       "fact_review": "passed",
       "generated_at": "2026-12-12T07:41:03.914547Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "45e39547bc81fa2991c6faf4",
-      "title": "ИИ ускорил разработку Российской орбитальной станции",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/razrabotku-rossiiskoi-orbitalnoi-stancii-uskoriaiut.html",
-      "published_at": "2026-12-12T06:13:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-12T07:41:03.914547Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "a969b33ba8d0b3d48fb2fa39",
-      "title": "ИИ, который работает сутками: OpenAI представила флагманскую модель GPT-6.3 Astra — она обходит Gemini и Claude в тестах и обходится дешевле",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/12/ii-kotoryi-rabotaet-sutkami-openai-predstavila-flagmanskuiu-model-gpt-63-astra-ona-obxodit-gemini-i-claude-v-testax-i-obxoditsia-desevle.html",
-      "published_at": "2026-12-12T02:50:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-12T07:41:03.914547Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
       "link_status": "dzen_link_missing"
     }
   ]
