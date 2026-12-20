@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cc3bb37b7fca0b40bf87075d3f9c80afb97cb90a",
-  "source_blob_sha": "8c809c9d6e4f7531bd6fc732c7e6a9fb391a8ee2",
+  "source_commit": "883456796bce9e08abae56174387f84fb7d00cec",
+  "source_blob_sha": "7c59be49026a59d56797f65d04ea63e15f722318",
   "snapshot_date": "2026-12-20",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b25b7ae15365648fa00184c",
+      "title": "В Anthropic ИИ-агентов стало в восемь раз больше, чем людей",
+      "dzen_url": "https://dzen.ru/a/ayW3rhU2Vkj6ABhM",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Одна из команд Claude умудрилась за день 61 435 раз запросить разрешение у другой нейросети. 15 декабря Anthropic опубликовала отчёт о том, как изменилась работа компании за последние восемь месяцев. В октябре на её основной внутренней платформе одновременно работали около 43 тысяч ИИ-агентов. При этом штат компании насчитывал всего 5300 человек. В марте лишь 1% агентов работал в командах из десяти и более нейросетей",
+      "published_at_utc": "2026-12-20T17:25:35+00:00"
+    },
     {
       "dzen_id": "6b257c3fcfab582458b48cfc",
       "title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
