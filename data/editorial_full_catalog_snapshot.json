@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "f045a917d6017b2402a7ae6b7493368a26995a28",
-  "source_blob_sha": "e75a6352614e851b758f437bd6618a0824df75cb",
+  "source_commit": "cc3bb37b7fca0b40bf87075d3f9c80afb97cb90a",
+  "source_blob_sha": "8c809c9d6e4f7531bd6fc732c7e6a9fb391a8ee2",
   "snapshot_date": "2026-12-20",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b257c3fcfab582458b48cfc",
+      "title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
+      "dzen_url": "https://dzen.ru/a/ayV8P8-rWCRYtIz8",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для проверки одного только нового доказательства гипотезы Римана математикам понадобилось обработать около 200 тысяч строк программного кода. 12 декабря OpenAI опубликовала двенадцать научных работ, подготовленных её экспериментальной нейросетью, название которой компания пока не раскрывает. Среди заявленных результатов оказались доказательства нескольких фундаментальных гипотез: Восемь из двенадцати работ опираются",
+      "published_at_utc": "2026-12-20T15:15:51+00:00"
+    },
     {
       "dzen_id": "6b255fe8df70010ccac27561",
       "title": "Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование",
