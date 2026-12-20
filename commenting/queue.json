@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T23:59:32.303607Z",
+  "updated_at": "2026-12-20T04:49:10.409651Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 3
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 3
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
       "fresh_matches": 3
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-19T23:59:32.303607Z",
-      "last_success_at": "2026-12-19T23:59:32.303607Z",
+      "checked_at": "2026-12-20T04:49:10.409651Z",
+      "last_success_at": "2026-12-20T04:49:10.409651Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-12-20",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -198,10 +198,14 @@
       "first_seen_at": "2026-12-19T21:11:25.166377Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что приложение валится от длинных диалогов как раз на флагманах. Видимо, контекст пухнет быстрее, чем успевают чистить оперативку.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T04:49:10.409651Z",
+      "reason": "Упоминание вылетов на флагманском смартфоне из-за длинных диалогов.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T04:49:10.409651Z"
     },
     {
       "id": "413087bf20a862a3a34d28d7",
@@ -341,10 +345,14 @@
       "first_seen_at": "2026-12-19T13:08:33.335324Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Цифра в пятьдесят процентов незаметного саботажа звучит жутковато для систем, которые мы только учимся контролировать.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T04:49:10.409651Z",
+      "reason": "Реакция на оценку скрытого саботажа моделей Gemini.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T04:49:10.409651Z"
     },
     {
       "id": "6c20209b121e2cdf93f68f70",
@@ -671,10 +679,14 @@
       "first_seen_at": "2026-12-18T17:42:17.604851Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, сколько из этих двадцати девяти процентов потом всё равно едут по старой памяти, игнорируя подсказки навигатора.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T04:49:10.409651Z",
+      "reason": "Вопрос к статистике использования умной навигации водителями.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T04:49:10.409651Z"
     },
     {
       "id": "4ecc8444e7133d69a2c896c7",
@@ -3500,103 +3512,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "4ea86018f5e7fd2c346d922e",
-      "title": "Более 200 криптографов выступили против ограничений Anthropic на использование Claude",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/bolee-200-kriptografov-vystupili-protiv-ogranicenii-anthropic-na-ispolzovanie-claude.html",
-      "published_at": "2026-12-13T03:18:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T13:19:02.954642Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "77f4a3dfbfe01a32e0aba8b8",
-      "title": "В Якутии планируют построить ИИ-ЦОД мощностью до 100 МВт",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/v-iakutii-planiruiut-postroit-ii-cod-moshhnostiu-do-100-mvt.html",
-      "published_at": "2026-12-13T01:40:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T03:16:14.153085Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Старт с полутора мегаватт с планом дойти до ста выглядит амбициозно. Любопытно, где на севере найдут столько свободной энергии под такие стойки.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T03:16:14.153085Z",
-      "reason": "Планы по мощности ЦОД в Якутии от старта до финала.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T03:16:14.153085Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "4c784df1f93ac82110f92cf3",
-      "title": "ИИ-бум оказался не таким масштабным: две трети заявок на подключение дата-центров в Техасе оказались «фантомными»",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/ii-bum-okazalsia-ne-takim-masstabnym-dve-treti-zaiavok-na-podkliucenie-data-centrov-v-texase-okazalis-fantomnymi.html",
-      "published_at": "2026-12-13T01:31:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T03:16:14.153085Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "5fe9de537b2c6388493b3025",
-      "title": "Вэнс предупредил об опасных последствиях массового внедрения ИИ",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/politics/2026/12/13/vens-predupredil-ob-opasnykh-posledstviyakh-massovogo-vnedreniya-ii.html",
-      "published_at": "2026-12-13T00:24:59Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T03:16:14.153085Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Вэнс предлагает делиться акциями с водителями и рабочими заводов. Интересно, как компании будут считать этот вклад в общую производительность.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T03:16:14.153085Z",
-      "reason": "Политик предложил давать акции сотрудникам, зацепился за метрику производительности труда.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T03:16:14.153085Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "d6d9604dd660a457c9fe5e41",
-      "title": "В МВД рассказали о роли искусственного интеллекта в мошеннических схемах",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/social/2026/12/13/v-mvd-rasskazali-o-roli-iskusstvennogo-intellekta-v-moshennicheskikh-skhemakh.html",
-      "published_at": "2026-12-13T00:21:48Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T03:16:14.153085Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как они измеряют этот рост влияния. Опять звучит как дежурная страшилка про нейросети, хотя мошенники годами пользуются обычными скриптами и обманом.",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-14T05:01:07.359314Z",
-      "reason": "Комментарий к статье про использование ИИ мошенниками.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-14T05:01:07.359314Z"
     }
   ]
 }
