@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "Prime Intellect открыла веса INTELLECT‑4 для длительных задач с ИИ-агентами",
+      "source_url": "https://www.primeintellect.ai/blog/intellect-4",
+      "summary": "18 декабря Prime Intellect выпустила INTELLECT‑4 на базе DeepSeek‑V4‑Flash‑Base. В своей среде Prime Agent модель сохраняет рабочее состояние и сжимает накопленный контекст, чтобы продолжать работу после заполнения окна в миллион токенов. Веса MIT: https://huggingface.co/PrimeIntellect/INTELLECT-4. 19 декабря модель появилась в OpenRouter: https://openrouter.ai/prime-intellect/intellect-4. Не обещать, что один вызов API воспроизводит возможности всей среды Prime Agent. Кандидат в «Нейросети дня».",
+      "origin": "ХПИИ — контрольный прогон Астры",
+      "priority": "normal",
+      "event_date": "2026-12-18"
+    }
+  ]
+}
