@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T18:19:46.483508Z",
+  "updated_at": "2026-12-20T19:59:01.750894Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 10
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T18:19:46.483508Z",
-      "last_success_at": "2026-12-20T18:19:46.483508Z",
+      "checked_at": "2026-12-20T19:59:01.750894Z",
+      "last_success_at": "2026-12-20T19:59:01.750894Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -76,11 +76,53 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-20",
-    "attempted": 21
+    "date": "2026-12-21",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "26fd2ce7af139690e1c4a683",
+      "title": "В США планируют построить 130 газовых электростанций для ИИ-дата-центров — их выбросы могут превысить выбросы всей Канады",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/v-ssa-planiruiut-postroit-130-gazovyx-elektrostancii-dlia-ii-data-centrov-ix-vybrosy-mogut-prevysit-vybrosy-vsei-kanady.html",
+      "published_at": "2026-12-20T19:50:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T19:59:01.750894Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что ради спасения сети от дата-центров компании ставят под окна фургоны с генераторами. Интересно, насколько затянется этот временный этап.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T19:59:01.750894Z",
+      "reason": "Зацепились за деталь с мобильными генераторами и обсудили её практический смысл.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T19:59:01.750894Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "9778afc3a82c208a3d5e2b7e",
+      "title": "LLM-революция: создана большая языковая модель на 2,7 млрд параметров, которой хватает 2,5 Вт для генерации 100 токенов в секунду",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/llm-revoliuciia-sozdana-bolsaia-iazykovaia-model-na-27-mlrd-parametrov-kotoroi-xvataet-25-vt-dlia-generacii-100-tokenov-v-sekundu.html",
+      "published_at": "2026-12-20T18:40:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T19:59:01.750894Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Отказ от матричного умножения выглядит любопытно, но хочется понять, сколько времени уходит на обучение такой архитектуры по сравнению с классическими сетями.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T19:59:01.750894Z",
+      "reason": "Выделен отказ от матричного умножения и сокращение связей, задан вопрос про обучение.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T19:59:01.750894Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "44702351db64c73c06219cf4",
       "title": "Доказана первая биологическая гипотеза Claude — но саму бактерию ещё предстоит найти",
@@ -219,10 +261,14 @@
       "first_seen_at": "2026-12-20T16:05:02.633181Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Бесплатным пользователям оставили только аудиоверсию без видеопотока. Полезно будет сравнить задержки ответа у полноценной модели и этой облегченной.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T19:59:01.750894Z",
+      "reason": "Зацепились за разделение версий для разных тарифов и сравнение скорости.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T19:59:01.750894Z"
     },
     {
       "id": "35e5f115ed3fd0833b8bc35e",
@@ -3416,61 +3462,6 @@
       "reason": "Комментарий к новости о подозрениях в использовании ИИ для интервью.",
       "fact_review": "passed",
       "generated_at": "2026-12-14T05:01:07.359314Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "f020eef3ba4d70937a22ae8d",
-      "title": "Российские студенты победили на первой Международной студенческой олимпиаде по искусственному интеллекту (ICAIC) в Сингапуре",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/rossiiskie-studenty-pobedili-na-pervoi-mezdunarodnoi-studenceskoi-olimpiade-po-iskusstvennomu-intellektu-icaic-v-singapure.html",
-      "published_at": "2026-12-13T19:43:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T05:01:07.359314Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Приятно видеть, что первокурсники обыграли Оксфорд и MIT. Два месяца подготовки и гранмастера Kaggle в тренерах дают отличный результат.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-14T05:01:07.359314Z",
-      "reason": "Комментарий о победе российских студентов на олимпиаде по ИИ.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-14T05:01:07.359314Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "6770a0e0d67cf09fddae73e7",
-      "title": "Калифорния готовит механизм экстренного отключения опасных ИИ-систем",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/kaliforniia-gotovit-mexanizm-ekstrennogo-otkliuceniia-opasnyx-ii-sistem.html",
-      "published_at": "2026-12-13T19:13:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T05:01:07.359314Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "fe12cafa2e1d99161966dbc9",
-      "title": "Великобритания предлагает международные стандарты контроля сильнейших ИИ",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/velikobritaniia-predlagaet-mezdunarodnye-standarty-kontrolia-silneisix-ii.html",
-      "published_at": "2026-12-13T19:03:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T05:01:07.359314Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
       "link_status": "dzen_link_missing"
     }
   ]
