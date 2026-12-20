@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T19:59:01.750894Z",
+  "updated_at": "2026-12-20T22:20:29.991416Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 10
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T19:59:01.750894Z",
-      "last_success_at": "2026-12-20T19:59:01.750894Z",
+      "checked_at": "2026-12-20T22:20:29.991416Z",
+      "last_success_at": "2026-12-20T22:20:29.991416Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -77,10 +77,31 @@
   },
   "usage": {
     "date": "2026-12-21",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "a470d7585fe4c27702a2d4ef",
+      "title": "Уолл-стрит ждёт от Anthropic выручку свыше $1 трлн, хотя компания обещает замедлить развитие ИИ",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/uoll-strit-zdet-ot-anthropic-vyrucku-svyse-1-trln-xotia-kompaniia-obeshhaet-zamedlit-razvitie-ii.html",
+      "published_at": "2026-12-20T20:35:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T22:20:29.991416Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как аналитики представляют себе триллионные доходы, если сама компания тормозит релизы из-за безопасности и тратит сотни миллиардов на железо.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T22:20:29.991416Z",
+      "reason": "Зацепка за прогноз аналитиков и контраст с реальными затратами на железо и паузами в обучении.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T22:20:29.991416Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "26fd2ce7af139690e1c4a683",
       "title": "В США планируют построить 130 газовых электростанций для ИИ-дата-центров — их выбросы могут превысить выбросы всей Канады",
@@ -324,10 +345,14 @@
       "first_seen_at": "2026-12-20T13:15:38.686792Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Показатель в тридцать миллиардов юаней посчитали как годовой темп по текущим поступлениям. Звучит масштабно, но до реальной годовой выручки здесь еще далеко.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T22:20:29.991416Z",
+      "reason": "Уточнение разницы между ARR и реальной выручкой компании.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T22:20:29.991416Z"
     },
     {
       "id": "7c79537cf282f1000c6c9dbe",
@@ -656,10 +681,14 @@
       "first_seen_at": "2026-12-19T13:08:33.335324Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Модель на тридцать миллиардов параметров активирует всего десятую часть на один токен. Архитектура смеси экспертов продолжает выжимать скорость из тяжелых весов.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T22:20:29.991416Z",
+      "reason": "Фокус на архитектурной особенности MoE и реальной нагрузке при обработке токенов.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T22:20:29.991416Z"
     },
     {
       "id": "2d1a4566904bf37a46218e80",
