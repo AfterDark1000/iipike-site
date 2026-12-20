@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a1ca8e269c6ebb66220066615965f29b9be19101",
-  "source_blob_sha": "af67e94d5997acdd2bac4ce4caa7c9ca7350f3d9",
+  "source_commit": "91e29c06ab81902132d7b9f19f9c9f4b45f560fe",
+  "source_blob_sha": "fb26470b794525fc854779b5ca500619b98eb159",
   "snapshot_date": "2026-12-20",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b25401421694766658b8d37",
+      "title": "Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы",
+      "dzen_url": "https://dzen.ru/a/ayVAFCFpR2Zli403",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Пользователь Claude обнаружил, что нейросеть интересуется содержимым папок, которые он не просил проверять. 10 декабря писатель Джош Сентерс рассказал в социальной сети X о неожиданном поведении ИИ-помощника Claude Code во время работы с электронными книгами Kindle. Нейросеть обнаружила в папке «Загрузки» инструменты для снятия DRM — цифровой защиты от копирования электронных книг. После этого Claude отказался конвер",
+      "published_at_utc": "2026-12-20T08:41:47+00:00"
+    },
     {
       "dzen_id": "6b24e4b8c77e7d324b4a1f57",
       "title": "Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись",
