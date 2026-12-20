@@ -2,55 +2,71 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/axfcsq7vtQdTQDzW",
-      "title": "Нейросеть для визиток: как подготовить макет к печати и сохранить читаемые контакты",
-      "published_at": "2026-12-19T07:01:31.000Z",
+      "url": "https://dzen.ru/a/ayQQcp4IHDcf2KZP",
+      "title": "Что оставить в 2026 году. ChatGPT дал по одному совету каждому знаку зодиака",
+      "published_at": "2026-12-20T08:01:29.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-19T09:53:54.922Z",
+      "first_seen_at": "2026-12-20T09:57:30.608Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axvyONhmaRuGAuk0",
-      "title": "Камеры на машинах дворников искали ямы. Как Сан-Хосе проверял находки",
-      "published_at": "2026-12-19T05:01:54.000Z",
+      "url": "https://dzen.ru/a/axvxrUOjoC9JTp1J",
+      "title": "Нейросеть для поиска работы. Как выбрать вакансии, на которые стоит откликнуться",
+      "published_at": "2026-12-20T07:02:29.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-19T09:53:54.922Z",
+      "first_seen_at": "2026-12-20T09:57:30.608Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayboY9bFTSrc25Pq",
+      "title": "Почему Зидан ударил Матерацци. Что показал ролик с GPT-6.3 Astra",
+      "published_at": "2026-12-20T06:31:06.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-20T09:57:30.608Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/axfcLjRObQYYZixU",
+      "title": "Нейросеть для создания сценария: как разложить идею короткого ролика на сцены и реплики",
+      "published_at": "2026-12-20T05:01:43.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-20T09:57:30.608Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-19T09:53:53.938Z",
+      "attempted_at": "2026-12-20T09:57:29.115Z",
       "failures": 0,
-      "next_at": "2026-12-19T10:53:53.938Z"
+      "next_at": "2026-12-20T10:57:29.115Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-19T09:53:54.922Z",
+      "attempted_at": "2026-12-20T09:57:30.608Z",
       "failures": 0,
-      "next_at": "2026-12-19T10:53:54.922Z"
+      "next_at": "2026-12-20T10:57:30.608Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-19T09:53:55.222Z",
+      "attempted_at": "2026-12-20T09:57:31.057Z",
       "failures": 0,
-      "next_at": "2026-12-19T10:53:55.222Z"
+      "next_at": "2026-12-20T10:57:31.057Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-19T09:53:55.553Z",
+      "attempted_at": "2026-12-20T09:57:31.511Z",
       "failures": 0,
-      "next_at": "2026-12-19T10:53:55.553Z"
+      "next_at": "2026-12-20T10:57:31.511Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-19T09:53:55.895Z",
+      "attempted_at": "2026-12-20T09:57:32.019Z",
       "failures": 0,
-      "next_at": "2026-12-19T10:53:55.895Z"
+      "next_at": "2026-12-20T10:57:32.019Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 50473107795,
+    "id": 50610362216,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 2
+    "added": 4
   }
 }
