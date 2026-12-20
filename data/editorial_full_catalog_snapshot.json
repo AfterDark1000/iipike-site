@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e21b7f25aef6a445ecd5cd2c5c3ef239d94b92f2",
-  "source_blob_sha": "376ea4db1b89e95eabfdee7d42362aaf521c235a",
-  "snapshot_date": "2026-12-19",
+  "source_commit": "a1ca8e269c6ebb66220066615965f29b9be19101",
+  "source_blob_sha": "af67e94d5997acdd2bac4ce4caa7c9ca7350f3d9",
+  "snapshot_date": "2026-12-20",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b24e4b8c77e7d324b4a1f57",
+      "title": "Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись",
+      "dzen_url": "https://dzen.ru/a/ayTkuMd-fTJLSh9X",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Доступ к цифровым копиям врачей обходится фармацевтическим компаниям в сумму до двух миллионов долларов в год. 14 декабря MIT Technology Review рассказало о необычном бизнесе американского стартапа Brox, которому удалось привлечь уже более тысячи врачей, преимущественно онкологов и дерматологов. Каждому предлагают создать собственную цифровую копию. За участие онколог может получить около трёх тысяч долларов. Пока бр",
+      "published_at_utc": "2026-12-20T04:17:03+00:00"
+    },
     {
       "dzen_id": "6b24db4cf134cb42b1a59a79",
       "title": "Неделя под управлением нейросети: как я доверил искусственному интеллекту свою жизнь и едва не сошел с ума",
