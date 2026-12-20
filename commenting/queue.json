@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T16:05:02.633181Z",
+  "updated_at": "2026-12-20T18:19:46.483508Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 8
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T16:05:02.633181Z",
-      "last_success_at": "2026-12-20T16:05:02.633181Z",
+      "checked_at": "2026-12-20T18:19:46.483508Z",
+      "last_success_at": "2026-12-20T18:19:46.483508Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -77,10 +77,52 @@
   },
   "usage": {
     "date": "2026-12-20",
-    "attempted": 18
+    "attempted": 21
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "44702351db64c73c06219cf4",
+      "title": "Доказана первая биологическая гипотеза Claude — но саму бактерию ещё предстоит найти",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/dokazana-pervaia-biologiceskaia-gipoteza-claude-no-samu-bakteriiu-eshhe-predstoit-naiti.html",
+      "published_at": "2026-12-20T18:15:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T18:19:46.483508Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T18:19:46.483508Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-20T18:19:46.483508Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "37711429026710ebf8da3a95",
+      "title": "Модели OpenAI освоили незнакомые ИИ-чипы Etched за 28 часов и выжали из них 97% максимальной производительности",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/modeli-openai-osvoili-neznakomye-ii-cipy-etched-za-28-casov-i-vyzali-iz-nix-97-maksimalnoi-proizvoditelnosti.html",
+      "published_at": "2026-12-20T16:29:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T18:19:46.483508Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Двадцать восемь часов на железо, специфика которого вообще лежала вне всех датасетов. Насколько это масштабируемо на другие архитектуры без постоянного ручного надзора?",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T18:19:46.483508Z",
+      "reason": "Интересно, как модель справилась с неизвестной архитектурой без подсказок.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T18:19:46.483508Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "a1c79c4c2b2d64c94d6f0c4a",
       "title": "The Economist назвал, чем займутся люди после массовой замены профессий на ИИ",
@@ -156,10 +198,14 @@
       "first_seen_at": "2026-12-20T16:05:02.633181Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T18:19:46.483508Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-20T18:19:46.483508Z"
     },
     {
       "id": "d8520168f195117e77223127",
@@ -3425,69 +3471,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "c61fa39c27bca7d4fc57df64",
-      "title": "Математики запустили реестр обвинений OpenAI и Anthropic в присвоении научных результатов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/matematiki-zapustili-reestr-obvinenii-openai-i-anthropic-v-prisvoenii-naucnyx-rezultatov.html",
-      "published_at": "2026-12-13T17:23:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T18:23:43.029519Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что авторы реестра сразу честно признались: они ничего не расследуют и чужие слова не проверяют. Получается просто склад чужих обид на языковые модели, который теперь каждый может полистать.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T18:23:43.029519Z",
-      "reason": "Зацепка за оговорку создателей реестра об отсутствии проверки фактов.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T18:23:43.029519Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "fddb44a8450d6a0e7d806413",
-      "title": "Техдир Anthropic отдаст $2,4 млрд в акциях компании детям",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/texdir-anthropic-otdast-24-mlrd-v-akciiax-kompanii-detiam.html",
-      "published_at": "2026-12-13T16:57:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T18:23:43.029519Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Любопытно, как эти акции будут делить на практике, если ребёнок родился в конце указанного периода. Всё-таки передача такого объёма бумаг физлицам через госпрограммы — штука сложная.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T18:23:43.029519Z",
-      "reason": "Реплика про механику распределения акций новорожденным.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T18:23:43.029519Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "5957976c79bb78af62b22817",
-      "title": "Anthropic опросила 490 тысяч человек об ИИ: богатые страны требуют безопасности, бедные — доступности",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/anthropic-oprosila-490-tysiac-celovek-ob-ii-bogatye-strany-trebuiut-bezopasnosti-bednye-dostupnosti.html",
-      "published_at": "2026-12-13T16:08:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T18:23:43.029519Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Странно удивляться разнице в запросах про безопасность и доступность, когда выборку делали прямо через интерфейс Claude. Очевидно, что отвечали те, кто уже допущен к технологиям.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-13T18:23:43.029519Z",
-      "reason": "Акцент на специфику формирования выборки через интерфейс чат-бота.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-13T18:23:43.029519Z",
       "link_status": "dzen_link_missing"
     }
   ]
