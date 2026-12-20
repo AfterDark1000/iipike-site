@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T04:49:10.409651Z",
+  "updated_at": "2026-12-20T10:45:09.364205Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 2
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
       "fresh_matches": 3
     },
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 2
     },
     {
       "id": "iguides",
@@ -64,10 +64,10 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-20T04:49:10.409651Z",
-      "last_success_at": "2026-12-20T04:49:10.409651Z",
+      "checked_at": "2026-12-20T10:45:09.364205Z",
+      "last_success_at": "2026-12-20T10:45:09.364205Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 3
     }
   ],
   "generator": {
@@ -77,10 +77,52 @@
   },
   "usage": {
     "date": "2026-12-20",
-    "attempted": 9
+    "attempted": 12
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "7c79537cf282f1000c6c9dbe",
+      "title": "ИИ помог учёным сделать необычные находки из бронзового века",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/science/2026/12/20/ii-pomog-uchyonym-sdelat-neobychnye-nakhodki-iz-bronzovogo-veka.html",
+      "published_at": "2026-12-20T10:26:08Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T10:45:09.364205Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Ошибка в девяносто километров для поиска древних деревень — это вообще попадание в другой район. Зато модель чуть-чуть обогнала старый метод пятилетней давности.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T10:45:09.364205Z",
+      "reason": "Обсуждается погрешность модели при поиске поселений.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T10:45:09.364205Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "84fabbf8f10fbfb762cdf9c0",
+      "title": "ИИ решил задачу, над которой математики бились десятилетиями. OpenAI заявила о доказательстве гипотезы Бёрча — Свиннертона-Дайера",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/20/ii-resil-zadacu-nad-kotoroi-matematiki-bilis-desiatiletiiami-openai-zaiavila-o-dokazatelstve-gipotezy-berca-svinnertona-daiera.html",
+      "published_at": "2026-12-20T04:55:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-20T10:45:09.364205Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Удобно доказывать гипотезы, когда самые сложные коэффициенты просто оставляют на потом. Интересно, сколько лет математики будут проверять такое машинное доказательство.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T10:45:09.364205Z",
+      "reason": "Затронута неполнота доказательства гипотезы.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T10:45:09.364205Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "932c55831a0d6984442e02fa",
       "title": "СМИ сообщили о массовом бегстве экспертов по искусственному интеллекту из американских компаний",
@@ -700,10 +742,14 @@
       "first_seen_at": "2026-12-18T17:42:17.604851Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Теперь брендам придется оптимизировать описания не под поисковые строки, а под капризы чужих чат-ботов. Представляю эту борьбу за симпатию случайной языковой модели.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-20T10:45:09.364205Z",
+      "reason": "Речь идет о перестройке работы продавцов под рекомендации нейросетей.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-20T10:45:09.364205Z"
     },
     {
       "id": "8bbd31819e7361f86a34fdd2",
@@ -3452,57 +3498,6 @@
       "source_name": "iXBT.com",
       "source_url": "https://www.ixbt.com/news/2026/12/13/openai-opublikovala-12-matematiceskix-rabot-s-zaiavleniiami-o-dokazatelstve-fundamentalnyx-gipotez-srazu-po-neskolkim-napravleniiam-teorii-cisel.html",
       "published_at": "2026-12-13T11:29:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T13:19:02.954642Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "bfa6e6edb3dfa78745c4dfeb",
-      "title": "ИИ-агенты за 49 часов создали движок молекулярной динамики, который в 4 раза быстрее существующих решений",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/ii-agenty-za-49-casov-sozdali-dvizok-molekuliarnoi-dinamiki-kotoryi-v-4-raza-bystree-sushhestvuiushhix-resenii.html",
-      "published_at": "2026-12-13T09:52:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T13:19:02.954642Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "1ce979b1f3783a8c7f4202dc",
-      "title": "Билл Гейтс: кибератаки с использованием ИИ будут происходить каждую неделю",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/bill-geits-kiberataki-s-ispolzovaniem-ii-budut-proisxodit-kazduiu-nedeliu.html",
-      "published_at": "2026-12-13T07:19:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-13T13:19:02.954642Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "78df7b974b4425b7f1337740",
-      "title": "ИИ-агенты будут расходовать в 1000 раз больше токенов, чем люди. Маск назвал сроки — всего 2–3 года",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/13/ii-agenty-budut-rasxodovat-v-1000-raz-bolse-tokenov-cem-liudi-mask-nazval-sroki-vsego-2-3-goda.html",
-      "published_at": "2026-12-13T06:55:00Z",
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-13T13:19:02.954642Z",
