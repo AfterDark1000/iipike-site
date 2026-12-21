@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "title": "General Reasoning выпустила Relic-Y2K: нейросеть с данными предобучения до 2000 года",
+      "source_url": "https://www.gr.inc/releases/relic",
+      "summary": "Открытые веса и веб-демо ChatY2K. Модель позволяет спрашивать о событиях XXI века как о будущем и сравнивать ответы с тем, что произошло. Включено в текст «Нейросети недели» к 21 декабря, ID ai-models-day-20261216; не брать повторно.",
+      "event_date": "2026-12-17",
+      "origin": "ХПИИ — Астра",
+      "priority": "normal"
+    },
+    {
+      "title": "Telegram открыл веса TinyASR для распознавания речи на устройстве",
+      "source_url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "summary": "Сжатые языковые пакеты занимают около 30–38 МиБ каждый, есть русский. Распознавание работает на телефоне, компьютере и в браузере. Включено в текст «Нейросети недели» к 21 декабря, ID ai-models-day-20261216; не брать повторно.",
+      "event_date": "2026-12-17",
+      "origin": "ХПИИ — Астра",
+      "priority": "normal"
+    },
+    {
+      "title": "Suno добавила Spin: музыку можно менять прямо во время прослушивания",
+      "source_url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+      "summary": "Режим в приложении для iOS и Android позволяет начать с жанра, настроения или своего трека и менять его звучание на ходу. Включено в текст «Нейросети недели» к 21 декабря, ID ai-models-day-20261216; не брать повторно.",
+      "event_date": "2026-12-17",
+      "origin": "ХПИИ — Астра",
+      "priority": "normal"
+    },
+    {
+      "title": "Stability AI открыла настройку Stable Audio 3 на собственных записях",
+      "source_url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+      "summary": "Signature Models позволяют настроить аудиомодель на музыке и звуках, права на которые есть у пользователя. Функция доступна на сайте и через API. Включено в текст «Нейросети недели» к 21 декабря, ID ai-models-day-20261216; не брать повторно.",
+      "event_date": "2026-12-17",
+      "origin": "ХПИИ — Астра",
+      "priority": "normal"
+    },
+    {
+      "title": "OpenRouter добавил в MCP фоновые задачи для генерации видео, изображений и речи",
+      "source_url": "https://openrouter.ai/docs/guides/overview/mcp-server",
+      "summary": "На совместимом клиенте долгая генерация возвращает идентификатор задания, чтобы помощник мог продолжить другую работу и забрать результат позже. Включено в текст «Нейросети недели» к 21 декабря, ID ai-models-day-20261216; не брать повторно.",
+      "event_date": "2026-12-19",
+      "origin": "ХПИИ — Астра",
+      "priority": "normal"
+    }
+  ]
+}
