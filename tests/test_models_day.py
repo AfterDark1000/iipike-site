@@ -38,6 +38,18 @@ class ModelsDayTests(unittest.TestCase):
         self.assertNotIn(issue["url"], home_section(rows + [dict(issue, cover="../secret.webp")]))
         self.assertNotIn(issue["url"], home_section(rows + [issue], [issue["id"]]))
 
+    def test_weekly_issue_uses_the_same_series_without_changing_its_title(self):
+        rows = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))
+        issue = next(row for row in rows if row["id"] == "ai-models-day-20261216")
+        self.assertTrue(issue["title"].startswith("Нейросети недели:"))
+        self.assertIn(issue, model_rows(rows))
+        section = home_section([issue])
+        archive = render_archive([issue])
+        self.assertIn('href="' + issue["url"] + '"', section)
+        self.assertIn('href="/' + issue["url"] + '"', archive)
+        self.assertIn(issue["title"], archive)
+        self.assertEqual(model_rows([dict(issue, title="Нейросети месяца: не эта серия")]), [])
+
 
 if __name__ == "__main__":
     unittest.main()
