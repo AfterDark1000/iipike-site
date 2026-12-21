@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a54fea2a70a06ab2bece39683a8d1b4230bd6c35",
-  "source_blob_sha": "a033a43cc00e1daabea655aae7630bdc4e51b0bb",
+  "source_commit": "851ddc12f1ab2de723f45bee0685cee28e5bf8e3",
+  "source_blob_sha": "7c72190b14a15587a81dc521a69949f87f96eb3b",
   "snapshot_date": "2026-12-21",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b28ffd315365648fa130075",
+      "title": "Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ",
+      "dzen_url": "https://dzen.ru/a/ayj_0xU2Vkj6EwB1",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросеть учили на текстах до 2000 года. Теперь её можно спросить, каким она видит будущее, и сразу проверить, угадала ли. Собрали 25 новинок. Среди них озвучка без интернета в 11,5 МБ, распознавание русской речи на устройстве и агент, который продолжает работу после заполнения контекста...",
+      "published_at_utc": "2026-12-21T13:08:46+00:00"
+    },
+    {
+      "dzen_id": "6b26327c21694766658e7a52",
+      "title": "На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть",
+      "dzen_url": "https://dzen.ru/a/ayYyfCFpR2ZljnpS",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В иске на 40 фунтов историк заметил имя Уильяма Шекспира. Но фамилия ещё ничего не доказывала: гораздо интереснее были люди, которых вызвали в суд вместе с ним. Американский историк Бенджамин Брин искал старые судебные дела в Glyph Machina. Это цифровой архив, где можно искать по машинной расшифровке рукописей. Он наткнулся на запись за осень 1593 года: двое истцов требовали с семерых ответчиков 40 фунтов. Шекспиру т",
+      "published_at_utc": "2026-12-21T13:02:13+00:00"
+    },
     {
       "dzen_id": "6b2616d1cfab582458b655ea",
       "title": "Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?",
