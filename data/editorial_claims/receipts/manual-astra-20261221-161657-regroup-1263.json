@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261221-161657-regroup-1263.json",
+  "request_sha256": "870d03b4ab48145e6d2cc6a9d847175fce753a70c3d249d04cd5f939966d89f7",
+  "worker": "hpii-manual-editor",
+  "status": "returned",
+  "pool_id": "n-afe1e125f3ba3f14",
+  "pool_sequence": 1263,
+  "pool_status": "queued",
+  "claimed_at": null,
+  "note": "21.12.2026: по двум анонсам Anthropic проверены пересмотр оценки рисков от 10.12 и правила следующей Claude Opus от 18.12. Готов единый черновик с соцверсиями в Google Docs; возможный донор №1495 включён в текст и отдельно пока не закрыт. Ожидает решения редактора.\n21.12.2026: версия в Google Docs утверждена. Перепривязка №1263 и №1495 к одной статье, чтобы закрыть обе карточки штатно."
+}
