@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1497,
+      "pool_id": "n-aad0480f03307824",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1498,
+      "pool_id": "n-26736fe5d2c4f8aa",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1499,
+      "pool_id": "n-645015ee05e345cf",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1500,
+      "pool_id": "n-305672cc7dc5cd49",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1509,
+      "pool_id": "n-d81bff9f9015b580",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1504,
+      "pool_id": "n-d7a1be67d2375005",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1507,
+      "pool_id": "n-88f5bfc0a828ea1a",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1508,
+      "pool_id": "n-30bc467cf00aa228",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1502,
+      "pool_id": "n-9066d64a7739527e",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1505,
+      "pool_id": "n-bae32194ecdbec46",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1506,
+      "pool_id": "n-402f61c0bb090645",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1501,
+      "pool_id": "n-acc5919a643d76bc",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "TianYi 3.0: профильные СМИ подтверждают презентацию 19 декабря, но датированный оригинальный анонс и официальная спецификация не найдены.",
+      "verification_task": "Найти официальный анонс X-Humanoid или отчет с конференции 19.12, сверить назначение, нагрузку одной руки до 11 кг, условия измерения, цену и сроки поставки; не выдавать заявления производителя за независимые испытания."
+    }
+  ]
+}
