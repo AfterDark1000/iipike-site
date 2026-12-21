@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "4ef7f6e64ef96eeb704c45dff54c2214830637cc",
-  "source_blob_sha": "94178888ac77f42f9b607e5c243585bbb114b0ed",
+  "source_commit": "a54fea2a70a06ab2bece39683a8d1b4230bd6c35",
+  "source_blob_sha": "a033a43cc00e1daabea655aae7630bdc4e51b0bb",
   "snapshot_date": "2026-12-21",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2616d1cfab582458b655ea",
+      "title": "Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?",
+      "dzen_url": "https://dzen.ru/a/ayYW0c-rWCRYtlXq",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Включить свет в виртуальной квартире при помощи китайской нейросети оказалось примерно в 150 раз дешевле, чем при помощи YandexGPT. 14 декабря автор под псевдонимом dreamer2000 опубликовал на Хабре результаты любопытного эксперимента. Он собрал в системе Home Assistant виртуальную квартиру из восьми комнат с 23 устройствами: от светильников и кондиционера до робота-пылесоса и электронного замка входной двери. Управле",
+      "published_at_utc": "2026-12-21T10:02:53+00:00"
+    },
     {
       "dzen_id": "6b25f6fc15365648fa0195f0",
       "title": "Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом",
