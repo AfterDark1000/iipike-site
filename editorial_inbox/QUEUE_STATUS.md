@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 8 · **Готовы:** 0 · **Ждут интервал:** 8 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 485
+**В очереди:** 9 · **Готовы:** 0 · **Ждут интервал:** 9 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 485
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -20,6 +20,7 @@
 | **6** | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-four-states-high-risk-ai-lawsuit-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 07:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-four-states-high-risk-ai-lawsuit-20261216.webp) |
 | **7** | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sakana-autosim-physical-simulators-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 09:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sakana-autosim-physical-simulators-20261209.webp) |
 | **8** | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-eim1-agents-wedding-20261220.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 11:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
+| **9** | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 13:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -27,7 +28,7 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 21.12.2026 13:47 | Нет |
+| [Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-ai-smart-home-diagnostics-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 21.12.2026 14:43 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
