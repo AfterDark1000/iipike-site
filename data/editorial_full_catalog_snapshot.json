@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "f271ebf47e31f8c5c8a9259a1d04c39b84619eeb",
-  "source_blob_sha": "710e1b6daaef9795bcfa87e62fdbd77b773ca1df",
+  "source_commit": "4ef7f6e64ef96eeb704c45dff54c2214830637cc",
+  "source_blob_sha": "94178888ac77f42f9b607e5c243585bbb114b0ed",
   "snapshot_date": "2026-12-21",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b25f6fc15365648fa0195f0",
+      "title": "Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом",
+      "dzen_url": "https://dzen.ru/a/ayX2_BU2Vkj6AZXw",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Одну из написанных искусственным интеллектом студенческих работ преподавательница похвалила за человечность изложения. В мае 2025 года американский программист Райли Уолз поступил в Newlane University, аккредитованное учебное заведение в штате Юта, где можно получить высшее образование дистанционно. Учиться самостоятельно он не собирался. Уолз хотел выяснить, способен ли искусственный интеллект пройти всю образовател",
+      "published_at_utc": "2026-12-21T07:02:04+00:00"
+    },
     {
       "dzen_id": "6b25d726cfab582458b59b43",
       "title": "Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги",
