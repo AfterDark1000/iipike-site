@@ -9,14 +9,15 @@ END = "<!-- HPII_MODELS_DAY_END -->"
 ARCHIVE = Path("models-of-day/index.html")
 ID = re.compile(r"ai-models-(?:of-)?day-[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 COVER = re.compile(r"assets/editorial/[a-zA-Z0-9_-]+\.(?:webp|png|jpg|jpeg)\Z")
-TITLE = re.compile(r"^Нейросети дня,\s*(.+?)\s+г\.\s*:\s*(.+)$", re.I)
+SERIES_TITLE = re.compile(r"^Нейросети (?:дня|недели)(?:[,: —–]|$)", re.I)
+TITLE = re.compile(r"^Нейросети (?:дня|недели),\s*(.+?)\s+г\.\s*:\s*(.+)$", re.I)
 
 
 def model_rows(records):
     return sorted((r for r in records if ID.fullmatch(r.get("id", ""))
                    and r.get("url") == "articles/" + r["id"] + "/"
                    and COVER.fullmatch(r.get("cover", ""))
-                   and re.match(r"^Нейросети дня(?:[,: —–]|$)", r.get("title", ""), re.I)),
+                   and SERIES_TITLE.match(r.get("title", ""))),
                   key=publication_sort_key, reverse=True)
 
 
