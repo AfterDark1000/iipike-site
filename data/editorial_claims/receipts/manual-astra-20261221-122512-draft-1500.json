@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261221-122512-draft-1500.json",
+  "request_sha256": "ae59ffcc7de2c911aeef84a43a86c7ea94f7fedce77d0efbabde8cf49e12f2e8",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-305672cc7dc5cd49",
+  "pool_sequence": 1500,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-21T07:25:50.217721+00:00",
+  "note": "21.12.2026: по AMD, DeepSeek и Unsloth проверены тестовый ПК на Ryzen AI Max+ PRO 495 с 192 ГБ общей памяти, сжатая сборка, таблица на NVMe и до 32 токенов/с на Linux. Черновик и соцверсии сохранены в Google Docs, ждут решения главреда. Не опубликовано."
+}
