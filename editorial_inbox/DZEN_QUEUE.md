@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 493 · **В каталоге Дзена подтверждены:** 481 · **Не подтверждены, уже на сайте:** 4 · **Не подтверждены, ждут сайт:** 8
+**Всего одобренных:** 494 · **В каталоге Дзена подтверждены:** 481 · **Не подтверждены, уже на сайте:** 4 · **Не подтверждены, ждут сайт:** 9
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -32,7 +32,8 @@
 | 5 | [Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-models-day-20261216.md) | **Не ранее 21.12.2026 23:22 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261216.webp) |
 | 6 | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/us-four-states-high-risk-ai-lawsuit-20261216.md) | **Не ранее 22.12.2026 07:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-four-states-high-risk-ai-lawsuit-20261216.webp) |
 | 7 | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sakana-autosim-physical-simulators-20261209.md) | **Не ранее 22.12.2026 09:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sakana-autosim-physical-simulators-20261209.webp) |
-| 8 | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-eim1-agents-wedding-20261220.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 8 | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-eim1-agents-wedding-20261220.md) | **Не ранее 22.12.2026 11:07 (Усть-Катав)**; пауза до 21.12.2026 15:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
+| 9 | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/amd-deepseek-v41-flash-local-pc-20261218.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
