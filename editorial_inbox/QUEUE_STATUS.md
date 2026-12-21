@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 484
+**В очереди:** 6 · **Готовы:** 0 · **Ждут интервал:** 6 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 484
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -16,6 +16,8 @@
 | **2** | [ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/magic-longrun-ai-alignment-pivot-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 15:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/magic-longrun-ai-alignment-pivot-20261209.webp) |
 | **3** | [Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/radar-rare-disease-doctor-trial-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 17:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/radar-rare-disease-doctor-trial-20261209.webp) |
 | **4** | [Мошенники спрятали ИИ-программиста за проверкой «Я не робот»](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/opencode-clickfix-fake-captcha-20261208.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 19:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/opencode-clickfix-fake-captcha-20261208.webp) |
+| **5** | [Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-ftc-child-privacy-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 21:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-ftc-child-privacy-20261216.webp) |
+| **6** | [Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 23:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261216.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -24,9 +26,7 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sakana-autosim-physical-simulators-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 14:56 | Нет |
-| [Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-ftc-child-privacy-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 15:25 | Нет |
 | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-four-states-high-risk-ai-lawsuit-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 15:38 | Нет |
-| [Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 19.12.2026 19:33 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
