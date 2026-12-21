@@ -1484,6 +1484,19 @@
           "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
         }
       ]
+    },
+    {
+      "key": "eim1",
+      "name": "EIM1",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-21",
+      "evidence": [
+        {
+          "article_id": "openai-eim1-agents-wedding-20261220",
+          "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        }
+      ]
     }
   ]
 }
