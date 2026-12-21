@@ -22,6 +22,7 @@ class ClientTests(unittest.TestCase):
         self.assertNotIn("password", fields)
 
     def test_fresh_challenge(self):
+        self.api.getevents.return_value = {"events": []}
         self.client.read(2)
         self.client.recent()
         self.assertEqual(self.api.getchallenge.call_count, 2)
