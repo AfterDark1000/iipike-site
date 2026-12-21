@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261221-161657-approve-1263-1495.json",
+  "request_sha256": "12d4b58b0fb00dfa9784bf41f3bcdb168f4b66a8220b58efa1497ca6cff57c79",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-afe1e125f3ba3f14",
+  "pool_sequence": 1263,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-21T11:19:50.679431+00:00",
+  "note": "21.12.2026: главред утвердил окончательную версию о правилах следующей Claude Opus. №1263 и №1495 включены в один текст. Версии для Threads, X и ВКонтакте сохранены.",
+  "merged_members": [
+    {
+      "pool_id": "n-d6aa18c5f02ff355",
+      "pool_sequence": 1495,
+      "article_id": "anthropic-claude-opus-pretraining-restrictions-20261218"
+    }
+  ]
+}
