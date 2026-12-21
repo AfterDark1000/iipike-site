@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1263,
+      "pool_id": "n-afe1e125f3ba3f14",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "anthropic_pretraining_20261218",
+      "group_primary": 1263
+    },
+    {
+      "sequence": 1495,
+      "pool_id": "n-d6aa18c5f02ff355",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "anthropic_pretraining_20261218",
+      "group_primary": 1263
+    }
+  ]
+}
