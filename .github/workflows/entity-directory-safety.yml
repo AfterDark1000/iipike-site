@@ -125,6 +125,33 @@ jobs:
                    'data/article_edits/.gitkeep', '.github/workflows/dzen-reading-queue.yml',
                    'assets/social-footer.js', 'admin/article-edit/index.html', 'admin/article-edit/app.js',
                    'admin-auth-worker/tests/article-edit.test.mjs', 'docs/ARTICLE_EDITS.md', 'tests/article-edit-scroll-browser.mjs', 'tests/rubric-r2-production-browser.mjs'}
+          # Weekly/daily series rebuild: keep the taxonomy guard closed to
+          # all unrelated content, and verify the exact generated site output.
+          series_files = {
+              'scripts/site_models_day.py', 'tests/test_models_day.py',
+              'index.html', 'models-of-day/index.html',
+          }
+          series_scope = series_files | {'.github/workflows/entity-directory-safety.yml'}
+          series_extras = set(changed) - series_scope
+          if series_files <= set(changed):
+              from pathlib import Path
+              from scripts.home_images import is_home_derivative, verify_new_derivatives
+              from scripts.site_home import update_home
+              from scripts.site_models_day import render_archive
+              if all(is_home_derivative(path) for path in series_extras):
+                  current_home = Path('index.html').read_text(encoding='utf-8')
+                  original_home = subprocess.check_output(
+                      ['git', 'show', 'origin/main:index.html'], text=True)
+                  rows = json.loads(Path('news.json').read_text(encoding='utf-8'))
+                  assert current_home == update_home(original_home, rows, root=Path('.')), 'Noncanonical series homepage'
+                  actual_archive = Path('models-of-day/index.html').read_text(encoding='utf-8')
+                  assert actual_archive == render_archive(rows), 'Noncanonical series archive'
+                  added = set(subprocess.check_output(
+                      ['git', 'diff', '--no-renames', '--diff-filter=A', '--name-only',
+                       'origin/main...HEAD'], text=True).splitlines())
+                  assert series_extras <= added, 'Series rebuild must not replace existing thumbnails'
+                  verify_new_derivatives(Path('.'), series_extras)
+                  exact.update(series_scope | series_extras)
           # Reviewed public tools landing page: only this exact navigation patch.
           tools_navigation_scope = {
               'tools/index.html', 'index.html', 'sitemap.xml',
