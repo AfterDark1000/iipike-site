@@ -15138,5 +15138,24 @@
     "topics": [
       "infrastructure"
     ]
+  },
+  {
+    "title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
+    "summary": "В 17 из 56 тестов сервер терял защиту от квантовых компьютеров, хотя по-прежнему мог устанавливать защищённые соединения.",
+    "published": "2026-12-21",
+    "source_url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/",
+    "cover": "assets/editorial/claude-code-post-quantum-protection-20261209.webp",
+    "rubric": "news",
+    "vk_title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
+    "vk_summary": "Claude попросили усилить защиту сервера. В 17 из 56 тестов после правки исчез постквантовый обмен ключами, а обычное соединение продолжало работать. Рассказываем, как это случилось и как менялся выбор ИИ, когда ему говорили, что данные нужно хранить годами.",
+    "published_at_utc": "2026-12-21T08:16:01Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-09",
+    "id": "claude-code-post-quantum-protection-20261209",
+    "url": "articles/claude-code-post-quantum-protection-20261209/",
+    "topics": [
+      "infrastructure",
+      "safety"
+    ]
   }
 ]
