@@ -2,17 +2,20 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 9 · **Заблокированы:** 0 · **Опубликованы через site-first:** 483
+**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 484
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **19.12.2026 00:16 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **21.12.2026 11:02 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| — | Готовых к выбору материалов нет | — | — | — |
+| **1** | [Claude взялся усилить защиту сервера и отключил то, что уже работало](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-post-quantum-protection-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 13:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-post-quantum-protection-20261209.webp) |
+| **2** | [ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/magic-longrun-ai-alignment-pivot-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 15:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/magic-longrun-ai-alignment-pivot-20261209.webp) |
+| **3** | [Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/radar-rare-disease-doctor-trial-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 17:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/radar-rare-disease-doctor-trial-20261209.webp) |
+| **4** | [Мошенники спрятали ИИ-программиста за проверкой «Я не робот»](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/opencode-clickfix-fake-captcha-20261208.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 21.12.2026 19:07 (Усть-Катав)**; пауза до 21.12.2026 13:02 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/opencode-clickfix-fake-captcha-20261208.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -20,20 +23,16 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-moat-cuda-rocm-ai-agents-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 12:23 | Нет |
-| [Claude взялся усилить защиту сервера и отключил то, что уже работало](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-post-quantum-protection-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 13:40 | Нет |
-| [ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/magic-longrun-ai-alignment-pivot-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 13:52 | Нет |
-| [Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/radar-rare-disease-doctor-trial-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 14:12 | Нет |
-| [Мошенники спрятали ИИ-программиста за проверкой «Я не робот»](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/opencode-clickfix-fake-captcha-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 14:26 | Нет |
 | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sakana-autosim-physical-simulators-20261209.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 14:56 | Нет |
 | [Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-ftc-child-privacy-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 15:25 | Нет |
 | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-four-states-high-risk-ai-lawsuit-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 18.12.2026 15:38 | Нет |
-| [Нейросети дня, 16–18 декабря: Джет Ли встретил своих киногероев, а Gemini перестала ждать своей очереди](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 19.12.2026 19:33 | Нет |
+| [Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 19.12.2026 19:33 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA](https://iipike.ru/articles/amd-moat-cuda-rocm-ai-agents-20261211/) | 21.12.2026 11:02 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-moat-cuda-rocm-ai-agents-20261211.webp) |
 | [На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть](https://iipike.ru/articles/shakespeare-ai-court-debt-20261216/) | 19.12.2026 00:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/shakespeare-ai-court-debt-20261216.webp) |
 | [Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?](https://iipike.ru/articles/home-assistant-15-ai-voice-benchmark-20261214/) | 18.12.2026 22:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/home-assistant-15-ai-voice-benchmark-20261214.webp) |
 | [Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом](https://iipike.ru/articles/riley-walz-newlane-ai-college-degree-20261217/) | 18.12.2026 20:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/riley-walz-newlane-ai-college-degree-20261217.webp) |
