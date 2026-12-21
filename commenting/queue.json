@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:49:15.559021Z",
+  "updated_at": "2026-12-21T09:40:40.854638Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 9
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,23 +64,78 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T08:49:15.559021Z",
-      "last_success_at": "2026-12-21T08:49:15.559021Z",
+      "checked_at": "2026-12-21T09:40:40.854638Z",
+      "last_success_at": "2026-12-21T09:40:40.854638Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-21",
-    "attempted": 12
+    "attempted": 15
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "90850eb3ac81ff6c9258ce69",
+      "title": "В России предложили проводить турниры по созданию ИИ-контента по модели киберспорта",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164036-v-rossii-predlozhili-sozdat-ligu-dlya-avtorov-ii-video/",
+      "published_at": "2026-12-21T09:07:13Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T09:40:40.854638Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-21T09:40:40.854638Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "72db1e348bc3432404dcf157",
+      "title": "В ChatGPT вернулся голос Санта-Клауса: как его включить и что нового",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164031-v-chatgpt-vernulsya-golos-santa-klausa-kak-vklyuchit/",
+      "published_at": "2026-12-21T08:52:41Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T09:40:40.854638Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-21T09:40:40.854638Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "b99a15d3cb069c56b2349dfa",
+      "title": "GPT-6.3 Astra нашла идеальное место для тарелки в микроволновке",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164030-virusnyj-rolik-o-mikrovolnovke-ot-tsentra/",
+      "published_at": "2026-12-21T08:51:38Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T09:40:40.854638Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "ad6d55f10ddfd78b57c57f26",
       "title": "ИИ запустили на эмуляторе компьютера Apollo Guidance Computer, который использовался в лунных миссиях NASA",
@@ -114,10 +169,12 @@
       "first_seen_at": "2026-12-21T08:49:15.559021Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-21T09:40:40.854638Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "6273330de0807f7810561dc7",
@@ -3509,65 +3566,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "3ad3d30a9efd6c3bcddcf565",
-      "title": "Независимый исследователь ИИ объявил о достижении AGI",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/14/nezavisimyi-issledovatel-ii-obieiavil-o-dostizenii-agi.html",
-      "published_at": "2026-12-14T09:32:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T22:27:15.442246Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "8741788dcc3fd117edb110ac",
-      "title": "ИИ поднял людей по жизни: пользователи раскрыли, как Claude их выручает (но не всех)",
-      "source_id": "iguides",
-      "source_name": "iGuides",
-      "source_url": "https://www.iguides.ru/main/other/ii_podnyal_lyudey_po_zhizni_polzovateli_raskryli_kak_claude_ikh_vyruchaet_no_ne_vsekh/",
-      "published_at": "2026-12-14T09:30:00Z",
-      "channel_url": "https://dzen.ru/iguides",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T22:27:15.442246Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавная цифра: почти полмиллиона опрошенных, но выборка только среди тех, кто добровольно согласился болтать с ботом. Предсказуемо, что отшельников среди них не оказалось.",
-      "attempts": 1,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-15T05:38:13.245848Z",
-      "reason": "Ирония над методологией опроса пользователей через саму нейросеть.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-15T05:38:13.245848Z"
-    },
-    {
-      "id": "8e2cdbc5f9ef61fada417b74",
-      "title": "Российская команда из Центрального университета одержала победу на Международной студенческой олимпиаде по ИИ",
-      "source_id": "techinsider",
-      "source_name": "TechInsider",
-      "source_url": "https://www.techinsider.ru/news/news-1751777-rossiiskaya-komanda-iz-centralnogo-universiteta-oderjala-pobedu-na-mejdunarodnoi-studencheskoi-olimpiade-po-ii/",
-      "published_at": "2026-12-14T09:03:00Z",
-      "channel_url": "https://dzen.ru/techinsider",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T22:27:15.442246Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-16T08:01:54.986640Z",
-      "reason": "Модель не дала точную опору на текст статьи",
-      "fact_review": "rejected",
-      "generated_at": "2026-12-16T08:01:54.986640Z"
     }
   ]
 }
