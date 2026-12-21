@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "claim_request": "manual-astra-20261221-161657-claim-linked-1263.json",
+  "pool_id": "n-afe1e125f3ba3f14",
+  "pool_sequence": 1263,
+  "claimed_at": "2026-12-21T11:19:50.679431+00:00",
+  "expected_note": "21.12.2026: по двум анонсам Anthropic проверены пересмотр оценки рисков от 10.12 и правила следующей Claude Opus от 18.12. Готов единый черновик с соцверсиями в Google Docs; возможный донор №1495 включён в текст и отдельно пока не закрыт. Ожидает решения редактора.\n21.12.2026: версия в Google Docs утверждена. Перепривязка №1263 и №1495 к одной статье, чтобы закрыть обе карточки штатно.",
+  "note": "21.12.2026: главред утвердил окончательную версию о правилах следующей Claude Opus. №1263 и №1495 включены в один текст. Версии для Threads, X и ВКонтакте сохранены.",
+  "article_id": "anthropic-claude-opus-pretraining-restrictions-20261218",
+  "story_sha": "4c8d47e10853afcfaa25eab59d7feeb9af642504",
+  "included_pool_ids": [
+    "n-d6aa18c5f02ff355"
+  ]
+}
