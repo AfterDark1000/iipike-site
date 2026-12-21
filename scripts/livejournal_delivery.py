@@ -47,7 +47,7 @@ def deliver(client, ledger, article_id, source_url, fields, verify_source):
         result = client.call("postevent", fields)
         records = client.read(result["itemid"])
         if len(records) == 1 and records[0]["itemid"] == result["itemid"] and matches(records[0], fields):
-            confirm(ledger, article_id, records[0])
+            confirm(ledger, article_id, dict(records[0], ditemid=result["ditemid"], url=result["url"]))
         else:
             ledger.hold(article_id)
     except Exception:
