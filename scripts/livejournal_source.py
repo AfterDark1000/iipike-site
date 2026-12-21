@@ -4,7 +4,7 @@ import html
 import json
 import re
 from urllib.parse import urljoin
-from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asset
+from scripts.site_rich_text import markdown_to_blocks, render_blocks
 from scripts.livejournal_delivery import payload
 
 BASE = "https://iipike.ru/"
@@ -25,7 +25,9 @@ def article_payload(root, row, *, private=True):
     blocks = markdown_to_blocks(data["article_markdown"])
     if blocks != data.get("paragraphs"):
         raise ValueError("Approved block mismatch")
-    cover = image_asset(row["cover"])
+    cover = row["cover"]
+    if not isinstance(cover, str) or not re.fullmatch(r"assets/editorial/[a-zA-Z0-9_-]+\.(?:webp|png|jpg|jpeg)", cover):
+        raise ValueError("Invalid cover path")
     if data.get("cover") != cover or not (root / cover).is_file():
         raise ValueError("Missing or inconsistent cover")
     source = urljoin(BASE, relative)
