@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:54:35.779611Z",
+  "updated_at": "2026-12-21T19:47:09.391485Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T18:54:35.779611Z",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
       "error": null,
-      "fresh_matches": 11
+      "fresh_matches": 13
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T18:54:35.779611Z",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T09:40:40.854638Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T18:54:35.779611Z",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 6
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T18:54:35.779611Z",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T18:54:35.779611Z",
-      "last_success_at": "2026-12-21T18:54:35.779611Z",
+      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "last_success_at": "2026-12-21T19:47:09.391485Z",
       "error": null,
       "fresh_matches": 3
     }
@@ -76,11 +76,45 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-21",
-    "attempted": 18
+    "date": "2026-12-22",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "13fe6746a81b65cb6c5d2ebd",
+      "title": "Китай пригрозил ответными мерами из-за ограничений США на экспорт ИИ-чипов",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/21/kitai-prigrozil-otvetnymi-merami-iz-za-ogranicenii-ssa-na-eksport-ii-cipov.html",
+      "published_at": "2026-12-21T19:41:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T19:47:09.391485Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "698bafe179e470354ef79c8b",
+      "title": "Сенат США единогласно одобрил новые ограничения на экспорт ИИ-чипов",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/21/senat-ssa-edinoglasno-odobril-novye-ograniceniia-na-eksport-ii-cipov.html",
+      "published_at": "2026-12-21T19:02:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T19:47:09.391485Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "fba1283d95aa6dfe51ad8f32",
       "title": "Закрытая модель OpenAI помогла физикам построить модель расширяющейся Вселенной в M-теории",
@@ -159,6 +193,57 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-21T18:54:35.779611Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "0bd555df706582aa7207e860",
+      "title": "DeepSeek планирует впервые ввести платные функции на сайте и в приложении",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164157-deepseek-planiruet-vpervye-vvesti-platnye-funktsii-na-saite-i-v/",
+      "published_at": "2026-12-21T15:14:45Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T19:47:09.391485Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "a276ac6cf928b91aca150fcb",
+      "title": "OpenAI открыла доступ к невыпущенной GPT-Ada: это мощнейшая ИИ-модель",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164154-openai-otkryla-dostup-k-nevypushennoj-gpt-ada-eto-moshnejshaya-ii-model/",
+      "published_at": "2026-12-21T15:04:56Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T19:47:09.391485Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "7edee5ace0e5d02309243461",
+      "title": "Epic Games запретит обучать генеративный ИИ на материалах из своих игр",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164155-epic-games-zapretit-obuchat-generativnyi-ii-na-materialah-iz/",
+      "published_at": "2026-12-21T15:03:31Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-21T19:47:09.391485Z",
       "views": null,
       "comments": null,
       "status": "pending",
@@ -271,10 +356,14 @@
       "first_seen_at": "2026-12-21T18:54:35.779611Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Сама идея записать параметры модели в картинку забавная, но то, что для работы всё равно нужен отдельный софт, сразу возвращает к реальности.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-21T19:47:09.391485Z",
+      "reason": "Модель поместили в QR-код, но для запуска требуется отдельное ПО.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-21T19:47:09.391485Z"
     },
     {
       "id": "3a4414a48236073b08dc66e6",
@@ -326,12 +415,14 @@
       "first_seen_at": "2026-12-21T09:40:40.854638Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-21T09:40:40.854638Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, много ли пользователей правда запускают этот голосовой режим ради шутки со снегом. Или это просто приятная мелочь на пару минут.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-21T19:47:09.391485Z",
+      "reason": "Возвращение голоса Санты в ChatGPT и визуальные эффекты в приложении.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-21T19:47:09.391485Z"
     },
     {
       "id": "b99a15d3cb069c56b2349dfa",
@@ -383,12 +474,14 @@
       "first_seen_at": "2026-12-21T08:49:15.559021Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Забавно, как расходы на безопасность называют налогом. Звучит так, будто платить всё равно придется, вопрос только в процентах.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-21T09:40:40.854638Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2026-12-21T19:47:09.391485Z",
+      "reason": "Глава Microsoft называет траты на ИИ-безопасность налогом на экономику.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-21T19:47:09.391485Z"
     },
     {
       "id": "6273330de0807f7810561dc7",
