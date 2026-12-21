@@ -15218,5 +15218,23 @@
     "topics": [
       "health"
     ]
+  },
+  {
+    "title": "Мошенники спрятали ИИ-программиста за проверкой «Я не робот»",
+    "summary": "На заражённых компьютерах с Windows нашли обычный ИИ-инструмент для работы с кодом. Задания ему давали мошенники.",
+    "published": "2026-12-21",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/#mitigation-and-protection-guidance",
+    "cover": "assets/editorial/opencode-clickfix-fake-captcha-20261208.webp",
+    "rubric": "news",
+    "vk_title": "Мошенники спрятали ИИ-программиста за проверкой «Я не робот»",
+    "vk_summary": "Поддельная капча привела на заражённые компьютеры легальный ИИ-инструмент OpenCode. Разбираем, зачем он понадобился мошенникам, как распознать такую «проверку» и что делать, если уже выполнили её просьбу.",
+    "published_at_utc": "2026-12-21T16:46:03Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-08",
+    "id": "opencode-clickfix-fake-captcha-20261208",
+    "url": "articles/opencode-clickfix-fake-captcha-20261208/",
+    "topics": [
+      "engineering"
+    ]
   }
 ]
