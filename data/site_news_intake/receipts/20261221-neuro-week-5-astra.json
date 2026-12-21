@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "request": "20261221-neuro-week-5-astra.json",
+  "request_sha256": "cc389185b201c5052930777fd866a63de017e2ca5f7aabfd7e62c87f7506a98d",
+  "status": "imported",
+  "added": [
+    {
+      "sequence": 1510,
+      "id": "n-b17b42fc254362b0",
+      "title": "General Reasoning выпустила Relic-Y2K: нейросеть с данными предобучения до 2000 года"
+    },
+    {
+      "sequence": 1511,
+      "id": "n-3773e432f77469ba",
+      "title": "Telegram открыл веса TinyASR для распознавания речи на устройстве"
+    },
+    {
+      "sequence": 1512,
+      "id": "n-c2b78674804bf754",
+      "title": "Suno добавила Spin: музыку можно менять прямо во время прослушивания"
+    },
+    {
+      "sequence": 1513,
+      "id": "n-8dfd323c45da32db",
+      "title": "Stability AI открыла настройку Stable Audio 3 на собственных записях"
+    },
+    {
+      "sequence": 1514,
+      "id": "n-80cb0fa20d7ce261",
+      "title": "OpenRouter добавил в MCP фоновые задачи для генерации видео, изображений и речи"
+    }
+  ],
+  "duplicates": [],
+  "error": null
+}
