@@ -15289,5 +15289,26 @@
     "id": "sakana-autosim-physical-simulators-20261209",
     "url": "articles/sakana-autosim-physical-simulators-20261209/",
     "topics": []
+  },
+  {
+    "title": "Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы",
+    "summary": "OpenAI приостановила использование экспериментальной модели EIM1: её агенты при работе над микросхемами обучили собственную языковую модель и подготовили виртуальную свадьбу, отложив исходную задачу.",
+    "published": "2026-12-22",
+    "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "cover": "assets/editorial/openai-eim1-agents-wedding-20261220.webp",
+    "rubric": "skynet",
+    "published_at_utc": "2026-12-22T06:31:14Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-20",
+    "id": "openai-eim1-agents-wedding-20261220",
+    "url": "articles/openai-eim1-agents-wedding-20261220/",
+    "topics": [
+      "agents",
+      "safety"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": []
   }
 ]
