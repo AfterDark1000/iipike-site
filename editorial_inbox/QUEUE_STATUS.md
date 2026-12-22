@@ -2,20 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 4 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 490
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 491
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **21.12.2026 23:46 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **22.12.2026 07:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-four-states-high-risk-ai-lawsuit-20261216.json) | 🌙 Ночная пауза | **Не ранее 22.12.2026 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-four-states-high-risk-ai-lawsuit-20261216.webp) |
-| **2** | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sakana-autosim-physical-simulators-20261209.json) | 🌙 Ночная пауза | **Не ранее 22.12.2026 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sakana-autosim-physical-simulators-20261209.webp) |
-| **3** | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-eim1-agents-wedding-20261220.json) | 🌙 Ночная пауза | **Не ранее 22.12.2026 11:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
-| **4** | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | 🌙 Ночная пауза | **Не ранее 22.12.2026 13:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
+| **1** | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sakana-autosim-physical-simulators-20261209.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 09:07 (Усть-Катав)**; пауза до 22.12.2026 09:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sakana-autosim-physical-simulators-20261209.webp) |
+| **2** | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-eim1-agents-wedding-20261220.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 11:07 (Усть-Катав)**; пауза до 22.12.2026 09:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
+| **3** | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 13:07 (Усть-Катав)**; пауза до 22.12.2026 09:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -30,6 +29,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://iipike.ru/articles/us-four-states-high-risk-ai-lawsuit-20261216/) | 22.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-four-states-high-risk-ai-lawsuit-20261216.webp) |
 | [Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить](https://iipike.ru/articles/google-gemini-ftc-child-privacy-20261216/) | 21.12.2026 23:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-ftc-child-privacy-20261216.webp) |
 | [Мошенники спрятали ИИ-программиста за проверкой «Я не робот»](https://iipike.ru/articles/opencode-clickfix-fake-captcha-20261208/) | 21.12.2026 21:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/opencode-clickfix-fake-captcha-20261208.webp) |
 | [Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?](https://iipike.ru/articles/radar-rare-disease-doctor-trial-20261209/) | 21.12.2026 19:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/radar-rare-disease-doctor-trial-20261209.webp) |
