@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cce3b47143d64b6c534e6f58a6c4f0181cede030",
-  "source_blob_sha": "ac3f9426d86226094fad0165561f7d67831847cc",
+  "source_commit": "93d4413b7df19a0f3c68dd6cf761740ae8e80efa",
+  "source_blob_sha": "46638ebb7235102bc935afe023e3ffd28a8e8672",
   "snapshot_date": "2026-12-22",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2a58d315365648fa1b62de",
+      "title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
+      "dzen_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Подписчики ChatGPT считают, сколько процентов лимита съест следующий вопрос, а у подписчиков Claude счётчик теперь движется вдвое медленнее. 21 декабря Anthropic представила две новые модели, Claude Opus 5...",
+      "published_at_utc": "2026-12-22T11:44:22+00:00"
+    },
     {
       "dzen_id": "6b2a4387cfab582458c23ef8",
       "title": "Нейросети дня, 16–22 декабря: новая Claude 5.6 доступна бесплатно, а Kimi выпустила бюджетную модель",
@@ -15,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,",
       "published_at_utc": "2026-12-22T09:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b29c40bdf70010ccadc40a0",
+      "title": "ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента",
+      "dzen_url": "https://dzen.ru/a/aynEC99wAQzK3ECg",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Из Magic ушла примерно треть команды, а компания свернула разработку своих самых мощных нейросетей. 10 миллиардов долларов — оценка всего стартапа при предложенной сделке. По словам гендиректора и сооснователя Эрика Штайнбергера, годом раньше компания привлекала деньги при оценке в 2,75 миллиарда. От нового предложения отказались: оно привязывало команду к прежней работе. Компания объявила о развороте 9 декабря. Штай",
+      "published_at_utc": "2026-12-22T12:01:39+00:00"
     },
     {
       "dzen_id": "6b298cda2169476665985938",
