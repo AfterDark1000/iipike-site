@@ -1310,6 +1310,10 @@
         {
           "article_id": "amd-deepseek-v41-flash-local-pc-20261218",
           "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "article_id": "deepseek-paid-chat-token-billing-20261221",
+          "source_url": "https://api-docs.deepseek.com/news/news261214/"
         }
       ]
     },
@@ -1739,6 +1743,32 @@
         {
           "article_id": "openai-gpt-ada-voyager-20261221",
           "source_url": "https://openai.com/index/next-generation-game-development/"
+        }
+      ]
+    },
+    {
+      "key": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "company": "deepseek",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "deepseek-paid-chat-token-billing-20261221",
+          "source_url": "https://api-docs.deepseek.com/news/news250115/"
+        }
+      ]
+    },
+    {
+      "key": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "company": "deepseek",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "deepseek-paid-chat-token-billing-20261221",
+          "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
         }
       ]
     }
