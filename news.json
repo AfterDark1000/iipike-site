@@ -15312,5 +15312,30 @@
       "openai"
     ],
     "products": []
+  },
+  {
+    "title": "AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты",
+    "summary": "AMD запустила DeepSeek V4.1 Flash 1214 на одном компьютере со 192 ГБ общей памяти. Сжатые веса и таблица на SSD позволили получить до 32 токенов в секунду в тесте под Linux.",
+    "published": "2026-12-22",
+    "source_url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+    "cover": "assets/editorial/amd-deepseek-v41-flash-local-pc-20261218.webp",
+    "rubric": "news",
+    "vk_title": "AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты",
+    "vk_summary": "Модель выдавала до 32 токенов в секунду: часть весов сжали, а таблицу Engram перенесли на SSD. Разбираемся, сколько памяти надо и где можно запустить ту же сборку.",
+    "published_at_utc": "2026-12-22T08:46:11Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-18",
+    "id": "amd-deepseek-v41-flash-local-pc-20261218",
+    "url": "articles/amd-deepseek-v41-flash-local-pc-20261218/",
+    "topics": [
+      "models"
+    ],
+    "companies": [
+      "amd",
+      "deepseek"
+    ],
+    "products": [
+      "ryzen-ai-max"
+    ]
   }
 ]

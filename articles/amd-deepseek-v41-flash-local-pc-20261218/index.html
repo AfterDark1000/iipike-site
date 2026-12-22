@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AMD запустила DeepSeek V4.1 Flash 1214 на одном компьютере со 192 ГБ общей памяти. Сжатые веса и таблица на SSD позволили получить до 32 токенов в секунду в тесте под Linux."><meta property="og:type" content="article">
+<meta property="og:title" content="AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты"><meta property="og:description" content="AMD запустила DeepSeek V4.1 Flash 1214 на одном компьютере со 192 ГБ общей памяти. Сжатые веса и таблица на SSD позволили получить до 32 токенов в секунду в тесте под Linux.">
+<meta property="og:image" content="https://iipike.ru/assets/editorial/amd-deepseek-v41-flash-local-pc-20261218.webp">
+<meta property="og:url" content="https://iipike.ru/articles/amd-deepseek-v41-flash-local-pc-20261218/"><meta property="article:published_time" content="2026-12-22T08:46:11Z">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты", "mainEntityOfPage": "https://iipike.ru/articles/amd-deepseek-v41-flash-local-pc-20261218/", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "Хроники Пикирующего ИИ"}, "datePublished": "2026-12-22T08:46:11Z", "image": "https://iipike.ru/assets/editorial/amd-deepseek-v41-flash-local-pc-20261218.webp"}</script>
+<link rel="canonical" href="https://iipike.ru/articles/amd-deepseek-v41-flash-local-pc-20261218/"><title>AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты — ХПИИ</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/entities.css">
+<link rel="alternate" type="application/rss+xml" href="../../feed.xml" title="Новости ХПИИ">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml"></head>
+<body><header class="header"><div class="wrap bar">
+<a class="logo" href="../../index.html"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu"><a href="../">Статьи</a><a href="../../index.html">Главная</a></nav></div></header>
+<main class="wrap"><div class="article-title"><a href="../">← Все статьи</a>
+<p class="kicker"><a href="../../rubrics/news/">Новости ИИ</a></p><h1>AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты</h1>
+<p class="summary">AMD запустила DeepSeek V4.1 Flash 1214 на одном компьютере со 192 ГБ общей памяти. Сжатые веса и таблица на SSD позволили получить до 32 токенов в секунду в тесте под Linux.</p><p class="date">Опубликовано: 22 декабря 2026 · 13:46</p><nav class="topic-links" aria-label="Темы статьи"><a href="../../topics/models/">Модели и исследования</a></nav><nav class="article-entity-links" aria-label="Компании и продукты статьи"><span class="article-entity-links-label">Компании и продукты</span><a href="../../entities/companies/deepseek/"><img src="../../assets/entity-icons/deepseek.svg" alt="" loading="lazy">DeepSeek</a><a href="../../entities/companies/amd/"><img src="../../assets/entity-icons/amd.svg" alt="" loading="lazy">AMD</a><a href="../../entities/products/ryzen-ai-max/"><img src="../../assets/entity-icons/ryzen-ai-max.svg" alt="" loading="lazy">AMD Ryzen AI Max</a></nav></div>
+<figure class="cover"><img src="../../assets/editorial/amd-deepseek-v41-flash-local-pc-20261218.webp" alt="Обложка: AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты" width="1600" height="900"></figure>
+<section class="article-body"><aside class="sources"><h3>Первоисточник</h3>
+<a href="https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html" target="_blank" rel="noopener noreferrer">Run DeepSeek V4.1 Flash on AMD Ryzen AI Max PRO 400 Series Agentic PCs ↗</a>
+</aside><article class="article-text"><p class="lead">Одну из самых больших частей модели компьютер читал прямо с SSD.</p>
+<p>18 декабря <strong>AMD</strong> показала, как <strong>DeepSeek V4.1 Flash 1214</strong> работает на ПК с процессором <strong>Ryzen AI Max+ PRO 495</strong>. Графика встроена в чип и берёт память из того же запаса, что и процессор. В тестовой машине этого запаса было <strong>192 ГБ</strong>. На Linux она выдавала до <strong>32 токенов в секунду</strong>.</p>
+<h2>Что вынесли на диск</h2>
+<p>Из 763 млрд параметров около 196 млрд приходятся на таблицу <strong>Engram</strong>.</p>
+<p>Она устроена как справочник: когда модели нужна запись, она знает, по какому адресу её искать. Справочник можно держать на диске и читать нужные строки по мере работы. Главную часть модели, которая считает ответ, держат в быстрой памяти.</p>
+<p>Её тоже пришлось ужать.</p>
+<p>AMD взяла сборку <strong>Unsloth</strong> с квантованием IQ2_XXS: в ней параметры записаны с меньшей точностью, поэтому занимают меньше места. DeepSeek открыла веса под лицензией MIT. Unsloth выложила сжатую сборку отдельно. Для этой конфигурации AMD указывает <strong>свыше 170 ГБ памяти, доступной графике, и 135 ГБ свободного места на NVMe</strong>. У старой GTX 1080 Ti из нашего теста всего 11 ГБ видеопамяти. Дополнительный SSD на таком ПК поможет хранить файлы, но не заменит память для основной части модели.</p>
+<a class="editorial-related-card" href="https://iipike.ru/articles/gtx-1080-ti-local-ai-benchmark-20261205/" aria-label="По теме: Программист устроил соревнование 12 нейросетей на девятилетней видеокарте"><img loading="lazy" decoding="async" src="../../assets/editorial/gtx-1080-ti-local-ai-benchmark-20261205.webp" alt=""><span class="editorial-related-card-copy"><span class="editorial-related-card-eyebrow">По теме</span><span class="editorial-related-card-title">Программист устроил соревнование 12 нейросетей на девятилетней видеокарте</span><span class="editorial-related-card-meta">Материал · 13 декабря 2026</span></span></a>
+<p>Даже в сжатой версии DeepSeek умеет принимать тексты и картинки.</p>
+<p>У модели заявлено окно на миллион токенов, но на конкретном ПК под длинный документ остаётся только та память, которую не заняла сама модель. В замер скорости вошла выдача ответа. Сколько времени уйдёт на обработку длинного входного документа, цифра 32 не показывает.</p>
+<h2>Где это можно повторить</h2>
+<p>Цифру 32 AMD получила с <strong>HRX-loom 0.3.0</strong> под Linux.</p>
+<p>Компания также указывает на LM Studio и Unsloth Desktop: через них можно загрузить совместимую сжатую сборку, а Unsloth умеет сам переносить таблицу на SSD, если не хватает памяти. Для запуска самой модели запросы на сервер DeepSeek отправлять не нужно. Например, можно дать ей местный документ с таблицами и схемами и задать вопросы по нему, не загружая файл в чат на сайте.</p></article></section></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
+<script defer src="../../assets/social-footer.js"></script></body></html>
