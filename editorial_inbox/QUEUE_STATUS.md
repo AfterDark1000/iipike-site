@@ -2,20 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 496
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 497
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **22.12.2026 15:38 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **22.12.2026 17:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-ai-smart-home-diagnostics-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 17:52 (Усть-Катав)**; пауза до 22.12.2026 17:38 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-alice-ai-smart-home-diagnostics-20261217.webp) |
-| **2** | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-opus-pretraining-restrictions-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 19:52 (Усть-Катав)**; пауза до 22.12.2026 17:38 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
-| **3** | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-ada-voyager-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 21:52 (Усть-Катав)**; пауза до 22.12.2026 17:38 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
-| **4** | [DeepSeek станет платным](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/deepseek-paid-chat-token-billing-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 23:52 (Усть-Катав)**; пауза до 22.12.2026 17:38 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/deepseek-paid-chat-token-billing-20261221.webp) |
+| **1** | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-opus-pretraining-restrictions-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 19:52 (Усть-Катав)**; пауза до 22.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
+| **2** | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-ada-voyager-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 21:52 (Усть-Катав)**; пауза до 22.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
+| **3** | [DeepSeek станет платным](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/deepseek-paid-chat-token-billing-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 23:52 (Усть-Катав)**; пауза до 22.12.2026 19:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/deepseek-paid-chat-token-billing-20261221.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -29,6 +28,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело](https://iipike.ru/articles/yandex-alice-ai-smart-home-diagnostics-20261217/) | 22.12.2026 17:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-alice-ai-smart-home-diagnostics-20261217.webp) |
 | [Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты](https://iipike.ru/articles/anthropic-claude-holiday-limits-chatgpt-20261221/) | 22.12.2026 15:38 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-holiday-limits-chatgpt-20261221.webp) |
 | [Нейросети дня, 16–22 декабря: новая Claude 5.6 доступна бесплатно, а Kimi выпустила бюджетную модель](https://iipike.ru/articles/ai-models-day-20261222/) | 22.12.2026 14:24 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261222.webp) |
 | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://iipike.ru/articles/amd-deepseek-v41-flash-local-pc-20261218/) | 22.12.2026 13:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
