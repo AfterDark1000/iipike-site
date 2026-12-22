@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 495
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 495
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -14,6 +14,7 @@
 |---:|---|---|---|---|
 | **1** | [Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-ai-smart-home-diagnostics-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 16:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-alice-ai-smart-home-diagnostics-20261217.webp) |
 | **2** | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-opus-pretraining-restrictions-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 18:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
+| **3** | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-ada-voyager-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 20:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -21,7 +22,7 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-gpt-ada-voyager-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 22.12.2026 14:20 | Нет |
+| [Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-holiday-limits-chatgpt-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 22.12.2026 14:43 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
