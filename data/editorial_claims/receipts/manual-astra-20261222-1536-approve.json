@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261222-1536-approve.json",
+  "request_sha256": "d6b819441234161306f2cfa7d1738383ba2116eaf7a71558975d06d828ee3fe3",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-5685e97eef09b169",
+  "pool_sequence": 1536,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-22T08:34:46.574439+00:00",
+  "note": "22.12.2026. От Астры. Главред утвердил выпуск «Нейросети дня, 16–22 декабря» в актуальной версии Google Docs. Все семь новинок: №1515,1524,1533,1536,1542,1543,1545. Текст, Threads/X/ВК сохранены и сверены, в Markdown подтверждённая ссылка Дзена на предыдущий выпуск; восемь отсутствующих сущностей записаны в очередь справочника. Ждёт обложку.",
+  "merged_members": [
+    {
+      "pool_id": "n-5cae81ab5a52b86d",
+      "pool_sequence": 1515,
+      "article_id": "ai-models-day-20261222"
+    },
+    {
+      "pool_id": "n-ea2f6250042c9b36",
+      "pool_sequence": 1524,
+      "article_id": "ai-models-day-20261222"
+    },
+    {
+      "pool_id": "n-985b64b7cd1871b7",
+      "pool_sequence": 1533,
+      "article_id": "ai-models-day-20261222"
+    },
+    {
+      "pool_id": "n-67626c11204e8ab4",
+      "pool_sequence": 1542,
+      "article_id": "ai-models-day-20261222"
+    },
+    {
+      "pool_id": "n-249e64156ed1e017",
+      "pool_sequence": 1543,
+      "article_id": "ai-models-day-20261222"
+    },
+    {
+      "pool_id": "n-0f7bbf802387fe04",
+      "pool_sequence": 1545,
+      "article_id": "ai-models-day-20261222"
+    }
+  ]
+}
