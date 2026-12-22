@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261221_22",
+    "title": "Нейросети дня, 16–22 декабря: Claude, Kimi и три пропущенные новинки",
+    "state": "ready_for_editor",
+    "primary_sequence": 1536,
+    "members": [
+      {
+        "sequence": 1515,
+        "pool_id": "n-5cae81ab5a52b86d"
+      },
+      {
+        "sequence": 1524,
+        "pool_id": "n-ea2f6250042c9b36"
+      },
+      {
+        "sequence": 1533,
+        "pool_id": "n-985b64b7cd1871b7"
+      },
+      {
+        "sequence": 1536,
+        "pool_id": "n-5685e97eef09b169"
+      },
+      {
+        "sequence": 1542,
+        "pool_id": "n-67626c11204e8ab4"
+      },
+      {
+        "sequence": 1543,
+        "pool_id": "n-249e64156ed1e017"
+      },
+      {
+        "sequence": 1545,
+        "pool_id": "n-0f7bbf802387fe04"
+      }
+    ],
+    "note": "Основной период 21–22 декабря: №1536 Claude Opus 5.6 и Sonnet 5.6 (Sonnet — бесплатный тариф, обе платно; временное увеличение лимитов для подходящих аккаунтов); №1545 Kimi K3.2 Flash (раскатка продукта; API и открытие весов в будущем); №1542 ускорители Liquid AI (заявленные результаты в условиях производителя); №1543 TaichuAI открытые веса/код для роботов. Догоняющий блок 16–19 декабря: №1515 DeFormer — открытые веса и код разделения музыки; №1524 Model Specializer — исследовательский прототип и регистрация на ранний доступ, не общедоступный релиз; №1533 CDX Fold — способ снижения памяти на Mac, заявленные разработчиком замеры. Проверить текущую доступность, даты, условия тестов и дубли; не включать десять уже вышедших материалов из ai-models-day-20261216. Оригинальные графики Kimi https://www.kimi.com/en/blog/kimi-k3-2-flash и модели Taichu https://taichu-ai.github.io/ZDTaichu5.1-4B/ — проверить права на иллюстрации."
+  }
+}
