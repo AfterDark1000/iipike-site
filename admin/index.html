@@ -335,8 +335,17 @@ await astraRefresh;
 document.getElementById("updated").textContent="Прочитаны журналы GitHub · "+new Date().toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit"})+" · время загрузки, не выпуска";
 render()}catch(err){data=null;panel.replaceChildren();notice(panel,"Не удалось прочитать живые отчёты: "+err.message+". Ни один статус не подменяется демонстрацией.","error");document.getElementById("updated").textContent="Данные недоступны · проверь ссылки на журналы";["kQueue","kProblem","kDone","kDzen"].forEach(function(id){document.getElementById(id).textContent="—"})}finally{refreshButton.disabled=false}}
 function escapeHtml(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
-function inlines(s){var escaped=escapeHtml(s);escaped=escaped.replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g,function(_,label,url){return '<a href="'+url.replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'" target="_blank" rel="noopener">'+label+"</a>"});
-return escaped.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g,"$1<em>$2</em>")}
+function inlines(s,links=true,depth=0){
+if(depth>=3)return escapeHtml(s);
+var re=/\[([^\]\n]{1,200})\]\((https:\/\/[^)\s]{1,2000})\)|\*\*([^*\n]{1,3000})\*\*|\*([^*\n]{1,3000})\*|(?<!~)~~([^~\n]{1,3000})~~(?!~)/g;
+var out="",last=0,m;
+while((m=re.exec(s))){out+=escapeHtml(s.slice(last,m.index));
+if(m[1]!==undefined){
+var safe=false;try{var u=new URL(m[2]);safe=u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")&&!/[\\<>"\s]/.test(m[2])}catch(_){}
+out+=safe&&links?'<a href="'+escapeHtml(m[2])+'" target="_blank" rel="noopener">'+inlines(m[1],false,depth+1)+"</a>":escapeHtml(m[0]);
+}else{var tag=m[3]!==undefined?"strong":m[4]!==undefined?"em":"del";out+="<"+tag+">"+inlines(m[3]??m[4]??m[5],links,depth+1)+"</"+tag+">"}
+last=re.lastIndex}
+return out+escapeHtml(s.slice(last))}
 function textBlocks(s){var groups=s.replace(/\r\n/g,"\n").trim().split(/\n\s*\n/);return groups.map(function(p){var lines=p.split("\n"),first=lines[0];
 if(/^#{2,3} /.test(first)){var level=first.startsWith("### ")?"h3":"h2";return "<"+level+">"+inlines(first.replace(/^#{2,3} /,""))+"</"+level+">"+(lines.length>1?"<p>"+inlines(lines.slice(1).join(" "))+"</p>":"")}
 if(lines.every(function(x){return /^[-*] /.test(x)}))return "<ul>"+lines.map(function(x){return "<li>"+inlines(x.slice(2))+"</li>"}).join("")+"</ul>";

@@ -31,7 +31,7 @@ main{max-width:1440px}textarea{width:100%;min-height:460px;padding:14px;border:1
 </style>
 <script type="module" src="/admin/auth/gate.js"></script>
 <script src="/admin/dzen-tables.js"></script>
-<script defer src="/admin/article-edit/app.js?v=20261214-cover1"></script>
+<script defer src="/admin/article-edit/app.js?v=20261222-strike1"></script>
 </head><body>
 <header class="mast"><div><a href="/admin/">← Пульт публикаций</a><h1>Редактирование статьи</h1><span>Одна редакция для сайта и Дзена</span></div></header>
 <main>
@@ -44,7 +44,7 @@ main{max-width:1440px}textarea{width:100%;min-height:460px;padding:14px;border:1
 <p id="dzenWarning" class="warning" hidden>Эта статья уже подтверждена в Дзене. Сохранение обновит сайт и подготовленный текст, но не исправит публикацию в самом Дзене.</p>
 <p>Исправь текст, раздели абзацы, выдели важные фразы. Можно добавить иллюстрацию в текст. Заголовок и уже добавленные изображения остаются прежними. Обложку опубликованной статьи можно заменить отдельно.</p>
 <div class="article-context"><img id="cover" alt="Обложка статьи"><h2 id="title"></h2></div><div class="toolbar"><button id="replaceCover" type="button" hidden>Заменить обложку</button><input id="coverFile" type="file" accept="image/png,image/jpeg,image/webp,.jfif" hidden style="display:none"><button id="cancelCover" type="button" hidden>Отменить замену</button></div><div id="coverPreview" hidden><p>Новая обложка (16:9). До сохранения сайт не меняется.</p><img id="newCover" alt="Предпросмотр новой обложки" style="display:block;max-width:100%;width:640px;height:auto"><button id="saveCover" type="button" class="primary">Сохранить новую обложку</button></div>
-<div class="editor-toolbar"><div class="toolbar"><button type="button" data-wrap="**">Жирный</button><button type="button" data-wrap="*">Курсив</button><button id="paragraph" type="button">Новый абзац</button><button id="heading" type="button">Подзаголовок</button><button id="addImage" type="button">＋ Картинки</button><input id="imageFile" type="file" multiple accept="image/png,image/jpeg,image/webp,.jfif" hidden style="display:none"><button id="restore" type="button">Восстановить оригинал</button></div><label class="sync-option"><input id="syncScroll" type="checkbox" checked> Синхронная прокрутка</label></div>
+<div class="editor-toolbar"><div class="toolbar"><button type="button" data-wrap="**">Жирный</button><button type="button" data-wrap="*">Курсив</button><button type="button" data-wrap="~~">Зачеркнуть</button><button id="paragraph" type="button">Новый абзац</button><button id="heading" type="button">Подзаголовок</button><button id="addImage" type="button">＋ Картинки</button><input id="imageFile" type="file" multiple accept="image/png,image/jpeg,image/webp,.jfif" hidden style="display:none"><button id="restore" type="button">Восстановить оригинал</button></div><label class="sync-option"><input id="syncScroll" type="checkbox" checked> Синхронная прокрутка</label></div>
 <p id="imageStatus" class="image-status" role="status" aria-live="polite" hidden></p>
 <div class="pane-heading"><label for="body">Текст статьи</label><span>Предпросмотр</span></div>
 <div class="workspace">

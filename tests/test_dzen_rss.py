@@ -314,6 +314,18 @@ class DzenRssTests(unittest.TestCase):
         self.assertIn("><b>жирный</b> и <i>курсив</i></a>", body)
         self.assertIn("<ul><li><b>70%</b> и <i>20%</i></li></ul>", body)
 
+    def test_strikethrough_in_dzen_html_and_tables(self):
+        from scripts.build_dzen_rss import draft_html
+        from scripts.dzen_table_images import cell, wrap
+        body = draft_html(self.root, SLUG, [
+            {"type": "lead", "text": "~~Старое~~ новое"},
+            {"type": "p", "text": "После этого ~~карета опять превратится в тыкву~~ обычный расход."},
+        ], {})
+        self.assertIn("<p><b><del>Старое</del> новое</b></p>", body)
+        self.assertIn("<del>карета опять превратится в тыкву</del>", body)
+        self.assertEqual(cell("~~Цена~~").runs, [("Цена", "normal", False, True)])
+        self.assertTrue(wrap("~~Цена~~", 200)[0][0][0][3])
+
     def test_table_multipage_cache_and_changed_content(self):
         from scripts.dzen_table_images import table_images, layout, table_links
         from scripts.build_dzen_rss import draft_html

@@ -81,6 +81,10 @@ try{
   let s=await until("editor loaded",async()=>{const v=await snapshot();const ready=await evaluate('document.getElementById("sourceMirror")?.querySelectorAll("span").length>20');return ready&&v?.blocks>20&&v.lmax>0&&v.rmax>0?v:null});
   assert.ok(Math.abs(s.lt-s.rt)<=1&&Math.abs(s.lh-s.rh)<=2,"same top and viewport height");
   assert.equal(s.l,0);assert.equal(s.r,0);
+  // Exercise the real editor toolbar and rendered look, then restore the fixture.
+  assert.equal(await evaluate(`(()=>{const t=document.getElementById("body");const selected=t.value.slice(0,10);t.setSelectionRange(0,10);document.querySelector('button[data-wrap="~~"]').click();return t.value.startsWith("~~")&&document.querySelector("#preview del")?.textContent===selected})()`),true);
+  await evaluate(`(()=>{const t=document.getElementById("body");t.setSelectionRange(0,14);document.querySelector('button[data-wrap="~~"]').click()})()`);
+
   await evaluate('document.getElementById("body").scrollTop=600');
   s=await until("left scroll drives right",async()=>{const v=await snapshot();return v.r>50?v:null});
   console.log("left drives right",s);
