@@ -15421,5 +15421,29 @@
     "products": [
       "alice-ai"
     ]
+  },
+  {
+    "title": "Anthropic запретит следующей Claude Opus учить другие нейросети.",
+    "summary": "В приложениях Anthropic задачи по предобучению будет брать более ранняя Claude. Внутренние исследовательские модели компании сохранят доступ.",
+    "published": "2026-12-22",
+    "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "cover": "assets/editorial/anthropic-claude-opus-pretraining-restrictions-20261218.webp",
+    "rubric": "news",
+    "vk_title": "Следующей Claude Opus запретят помогать обучать языковые модели с нуля",
+    "vk_summary": "В приложениях Anthropic такие запросы будет брать более ранняя Claude. Внутренние исследовательские модели компании сохранят доступ. Объясняем, что изменилось в оценке рисков и чего запрет не касается.",
+    "published_at_utc": "2026-12-22T14:46:03Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-18",
+    "id": "anthropic-claude-opus-pretraining-restrictions-20261218",
+    "url": "articles/anthropic-claude-opus-pretraining-restrictions-20261218/",
+    "topics": [
+      "models"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
