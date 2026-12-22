@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cd41e26b07d25e604c05c075f7fb9db501659889",
-  "source_blob_sha": "bcb61a3a5cd5fa5e8624303d1dec25654ad26096",
+  "source_commit": "cce3b47143d64b6c534e6f58a6c4f0181cede030",
+  "source_blob_sha": "ac3f9426d86226094fad0165561f7d67831847cc",
   "snapshot_date": "2026-12-22",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2a4387cfab582458c23ef8",
+      "title": "Нейросети дня, 16–22 декабря: новая Claude 5.6 доступна бесплатно, а Kimi выпустила бюджетную модель",
+      "dzen_url": "https://dzen.ru/a/aypDh8-rWCRYwj74",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,",
+      "published_at_utc": "2026-12-22T09:47:31+00:00"
+    },
     {
       "dzen_id": "6b298cda2169476665985938",
       "title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
