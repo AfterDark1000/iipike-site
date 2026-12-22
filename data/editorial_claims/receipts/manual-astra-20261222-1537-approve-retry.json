@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261222-1537-approve-retry.json",
+  "request_sha256": "673ec6d53509fd43bcdf1c5f62fbd9008fd67336f852d98a72bf6ebe27271ca1",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-9935b53850acd722",
+  "pool_sequence": 1537,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-22T09:00:19.089110+00:00",
+  "note": "22.12.2026. От Астры. Главред утвердил последнюю версию статьи про GPT-Ada и Voyager, №1537 и донор №1530 (правила от 17.12). Текст, Threads/X/ВК подтверждены; темы models/development/science, 11 кандидатов справочника сохранены. Ссылка Дзена проверена, ждёт обложку.",
+  "merged_members": [
+    {
+      "pool_id": "n-e64764924758e86b",
+      "pool_sequence": 1530,
+      "article_id": "openai-gpt-ada-voyager-20261221"
+    }
+  ]
+}

@@ -23054,12 +23054,12 @@
       "summary": "С 17 декабря правила запрещают использовать сервисы для разработки или улучшения атак на широко используемую криптографию. В редакционном разборе достаточно сравнить формулировки правил и их значение для исследователей.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-21T11:02:45+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-22T09:21:42+00:00",
+      "article_id": "openai-gpt-ada-voyager-20261221",
+      "note": "Объединено с №1537, article_id=openai-gpt-ada-voyager-20261221",
       "event_date": "2026-12-17"
     },
     {
@@ -23166,12 +23166,12 @@
       "summary": "Первую модель программы, GPT‑Ada, дают отдельным компаниям и исследовательским организациям. OpenAI показала примеры применения в разработке программ и проектировании чипов. Широкого релиза модели в ChatGPT не было.",
       "origin": "ХПИИ — подстраховка крупных ИИ-релизов",
       "priority": "bomb",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-22T03:45:20+00:00",
       "review_started_at": "2026-12-22T09:00:19.089110+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "22.12.2026. От Астры. Черновик и соцверсии: https://docs.google.com/document/d/12XxHxvbZbTnTSfK-4N3pthk2dtO5UowovZWjyB2BUb4/edit. Бомбическая №1537 + донор №1530 (правила 17.12). Движок jillclimb, процессор RISC-V в симуляции, тест SemiAnalysis, две игры, 25/68 задач Эрдёша, два препринта, закрытый доступ. Ссылка Дзена в теле уже проверена https://dzen.ru/a/ayV8P8-rWCRYtIz8 (сайт openai-12-math-papers-20261212). Цитата Том Причард: две строки с отступом, преобразовать в >. На «берём» перечитать Doc, темы models/development/science, проверить кандидатов GPT-Ada, Voyager, jillclimb, Native Foreign, Amersia, Shopify, Epoch AI, SemiAnalysis, Unreal Engine и проекты-доноры, зарегистрировать отсутствующих значимых участников. Не публиковать.",
+      "closed_at": "2026-12-22T09:21:42+00:00",
+      "article_id": "openai-gpt-ada-voyager-20261221",
+      "note": "22.12.2026. От Астры. Главред утвердил последнюю версию статьи про GPT-Ada и Voyager, №1537 и донор №1530 (правила от 17.12). Текст, Threads/X/ВК подтверждены; темы models/development/science, 11 кандидатов справочника сохранены. Ссылка Дзена проверена, ждёт обложку.",
       "event_date": "2026-12-21"
     },
     {
