@@ -125,6 +125,22 @@ jobs:
                    'data/article_edits/.gitkeep', '.github/workflows/dzen-reading-queue.yml',
                    'assets/social-footer.js', 'admin/article-edit/index.html', 'admin/article-edit/app.js',
                    'admin-auth-worker/tests/article-edit.test.mjs', 'docs/ARTICLE_EDITS.md', 'tests/article-edit-scroll-browser.mjs', 'tests/rubric-r2-production-browser.mjs'}
+          # Formatting-only strikethrough support. No article, catalog, media,
+          # feeds or publication settings may be included in this allowance.
+          strike_required = {
+              'scripts/site_rich_text.py', 'scripts/dzen_table_images.py',
+              'tests/test_site_rich_text.py', 'tests/test_dzen_rss.py',
+          }
+          strike_scope = strike_required | {
+              'admin/article-edit/app.js', 'admin/article-edit/index.html',
+              'admin/dzen-tables.js', 'admin/index.html',
+              'editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md',
+              'editorial_inbox/RICH_TEXT_FORMAT.md',
+              'tests/article-edit-scroll-browser.mjs', 'tests/dzen-tables.test.cjs',
+              'tests/test_admin_dashboard.py', '.github/workflows/entity-directory-safety.yml',
+          }
+          if strike_required <= set(changed) <= strike_scope:
+              exact.add('scripts/dzen_table_images.py')
           # Weekly/daily series rebuild: keep the taxonomy guard closed to
           # all unrelated content, and verify the exact generated site output.
           series_files = {
