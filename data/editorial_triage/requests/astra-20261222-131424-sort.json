@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1509,
+      "pool_id": "n-d81bff9f9015b580",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_chip_export_20261222",
+      "group_primary": 1509
+    },
+    {
+      "sequence": 1515,
+      "pool_id": "n-5cae81ab5a52b86d",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1516,
+      "pool_id": "n-dc0cf12734f463d4",
+      "lane": "hold",
+      "decision": "reject_after_verification",
+      "priority": "low"
+    },
+    {
+      "sequence": 1517,
+      "pool_id": "n-8b11c29989ab940f",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1518,
+      "pool_id": "n-9f6030eb692c2405",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_chip_export_20261222",
+      "group_primary": 1509
+    },
+    {
+      "sequence": 1519,
+      "pool_id": "n-a5572776ab7ee35b",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1520,
+      "pool_id": "n-c7eeccc2869056d1",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1521,
+      "pool_id": "n-fdd44ab18c565c5b",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1522,
+      "pool_id": "n-a630f50f8646d510",
+      "lane": "hold",
+      "decision": "reject_after_verification",
+      "priority": "low"
+    },
+    {
+      "sequence": 1523,
+      "pool_id": "n-8d9f0d5b33d28611",
+      "lane": "hold",
+      "decision": "reject_after_verification",
+      "priority": "low"
+    },
+    {
+      "sequence": 1524,
+      "pool_id": "n-ea2f6250042c9b36",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1525,
+      "pool_id": "n-ff59153ac9600634",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_chip_export_20261222",
+      "group_primary": 1509
+    },
+    {
+      "sequence": 1526,
+      "pool_id": "n-0b6e5d3e649f98fd",
+      "lane": "hold",
+      "decision": "reject_after_verification",
+      "priority": "low"
+    },
+    {
+      "sequence": 1527,
+      "pool_id": "n-c5cf79ce7ee8e9ab",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_shopping_agents_20261222",
+      "group_primary": 1527
+    },
+    {
+      "sequence": 1528,
+      "pool_id": "n-0e8fbbfb0f4267d4",
+      "lane": "hold",
+      "decision": "reject_after_verification",
+      "priority": "low"
+    },
+    {
+      "sequence": 1529,
+      "pool_id": "n-b096702c3910444e",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1530,
+      "pool_id": "n-e64764924758e86b",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "openai_voyager_20261222",
+      "group_primary": 1537
+    },
+    {
+      "sequence": 1531,
+      "pool_id": "n-46fd5146eac42067",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1532,
+      "pool_id": "n-47b6f9edf31939c3",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "low"
+    },
+    {
+      "sequence": 1533,
+      "pool_id": "n-985b64b7cd1871b7",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1534,
+      "pool_id": "n-9f1ebb41211c23b2",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1535,
+      "pool_id": "n-7d4d74655051672c",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1536,
+      "pool_id": "n-5685e97eef09b169",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1537,
+      "pool_id": "n-9935b53850acd722",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "openai_voyager_20261222",
+      "group_primary": 1537
+    },
+    {
+      "sequence": 1538,
+      "pool_id": "n-4c444ea2e6abc42c",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1539,
+      "pool_id": "n-31719a0c91b64139",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_shopping_agents_20261222",
+      "group_primary": 1527
+    },
+    {
+      "sequence": 1540,
+      "pool_id": "n-c0b22c5eabc06455",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_shopping_agents_20261222",
+      "group_primary": 1527
+    },
+    {
+      "sequence": 1541,
+      "pool_id": "n-9fbc684402e29424",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1542,
+      "pool_id": "n-67626c11204e8ab4",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1543,
+      "pool_id": "n-249e64156ed1e017",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1544,
+      "pool_id": "n-d433c7cf24b949c4",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1545,
+      "pool_id": "n-0f7bbf802387fe04",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    }
+  ]
+}
