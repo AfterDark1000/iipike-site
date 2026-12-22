@@ -15455,5 +15455,36 @@
     "products": [
       "claude"
     ]
+  },
+  {
+    "title": "70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada",
+    "summary": "Инженер OpenAI отправил нейросети всего 88 сообщений, чтобы создать программу, которая выполняет чужой код внутри приложений компании.",
+    "published": "2026-12-22",
+    "source_url": "https://openai.com/index/voyager/",
+    "cover": "assets/editorial/openai-gpt-ada-voyager-20261221.webp",
+    "rubric": "news",
+    "vk_title": "🤖 70 ИИ-АГЕНТОВ за два дня написали движок JavaScript",
+    "vk_summary": "OpenAI показала GPT-Ada. Один инженер отправил 88 сообщений, а команда агентов создала движок JavaScript. Модель также спроектировала процессорное ядро, помогла сделать две игры и решила 25 задач Эрдёша. Доступ получат участники Voyager.",
+    "published_at_utc": "2026-12-22T16:46:07Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-21",
+    "id": "openai-gpt-ada-voyager-20261221",
+    "url": "articles/openai-gpt-ada-voyager-20261221/",
+    "topics": [
+      "models",
+      "development",
+      "science"
+    ],
+    "companies": [
+      "openai",
+      "amd",
+      "epic-games",
+      "moonshot-ai"
+    ],
+    "products": [
+      "codex",
+      "amd-instinct",
+      "kimi"
+    ]
   }
 ]
