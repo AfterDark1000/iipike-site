@@ -23141,6 +23141,38 @@
       "article_id": null,
       "note": "",
       "event_date": "2026-12-17"
+    },
+    {
+      "id": "n-5685e97eef09b169",
+      "sequence": 1536,
+      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6, новую модель для бесплатного тарифа",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "Обе модели доступны на платных тарифах Claude и через API. Sonnet 5.6 стала моделью по умолчанию на бесплатном тарифе. Цены API не изменились; для подходящих платных аккаунтов Anthropic временно увеличила лимиты до двух раз.",
+      "origin": "ХПИИ — подстраховка крупных ИИ-релизов",
+      "priority": "high",
+      "status": "queued",
+      "added_at": "2026-12-22T03:45:20+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-21"
+    },
+    {
+      "id": "n-9935b53850acd722",
+      "sequence": 1537,
+      "title": "OpenAI открыла партнёрам доступ к GPT‑Ada через программу Voyager",
+      "source_url": "https://openai.com/index/voyager",
+      "summary": "Первую модель программы, GPT‑Ada, дают отдельным компаниям и исследовательским организациям. OpenAI показала примеры применения в разработке программ и проектировании чипов. Широкого релиза модели в ChatGPT не было.",
+      "origin": "ХПИИ — подстраховка крупных ИИ-релизов",
+      "priority": "high",
+      "status": "queued",
+      "added_at": "2026-12-22T03:45:20+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-21"
     }
   ]
 }
