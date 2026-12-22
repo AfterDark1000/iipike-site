@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "b3d68b866cb8582ba86100d032baf48cf1be3983",
-  "source_blob_sha": "7bf362fed5037288a93767f6e4d6ae3b5e6d42f1",
+  "source_commit": "cd41e26b07d25e604c05c075f7fb9db501659889",
+  "source_blob_sha": "bcb61a3a5cd5fa5e8624303d1dec25654ad26096",
   "snapshot_date": "2026-12-22",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b298cda2169476665985938",
+      "title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
+      "dzen_url": "https://dzen.ru/a/aymM2iFpR2ZlmFk4",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В 17 из 56 тестов сервер терял защиту от квантовых компьютеров, хотя по-прежнему мог устанавливать защищённые соединения. В тестах компании OX Security после правки Claude Code защищённое соединение по-прежнему могло установиться. Подвох в настройках: из доступных способов согласовать ключ исчезал постквантовый вариант. В некоторых версиях Node.js и Go постквантовый обмен ключами работает по умолчанию. Задача звучала",
+      "published_at_utc": "2026-12-22T09:05:05+00:00"
+    },
     {
       "dzen_id": "6b296cfbcfab582458bfb15f",
       "title": "ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA",
