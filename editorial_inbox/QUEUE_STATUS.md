@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 492
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 493
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **22.12.2026 09:16 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **22.12.2026 11:31 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-eim1-agents-wedding-20261220.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 11:22 (Усть-Катав)**; пауза до 22.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
-| **2** | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 13:22 (Усть-Катав)**; пауза до 22.12.2026 11:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
+| **1** | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amd-deepseek-v41-flash-local-pc-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 22.12.2026 13:37 (Усть-Катав)**; пауза до 22.12.2026 13:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -28,6 +27,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы](https://iipike.ru/articles/openai-eim1-agents-wedding-20261220/) | 22.12.2026 11:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-eim1-agents-wedding-20261220.webp) |
 | [ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор](https://iipike.ru/articles/sakana-autosim-physical-simulators-20261209/) | 22.12.2026 09:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sakana-autosim-physical-simulators-20261209.webp) |
 | [Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ](https://iipike.ru/articles/us-four-states-high-risk-ai-lawsuit-20261216/) | 22.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-four-states-high-risk-ai-lawsuit-20261216.webp) |
 | [Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить](https://iipike.ru/articles/google-gemini-ftc-child-privacy-20261216/) | 21.12.2026 23:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-ftc-child-privacy-20261216.webp) |
