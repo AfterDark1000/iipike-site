@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T19:47:09.391485Z",
+  "updated_at": "2026-12-22T01:22:18.039761Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
-      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
+      "last_success_at": "2026-12-22T01:22:18.039761Z",
       "error": null,
-      "fresh_matches": 13
+      "fresh_matches": 14
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
-      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
+      "last_success_at": "2026-12-22T01:22:18.039761Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
+      "status": "error",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
       "last_success_at": "2026-12-21T19:47:09.391485Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
-      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
+      "last_success_at": "2026-12-22T01:22:18.039761Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
-      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
+      "last_success_at": "2026-12-22T01:22:18.039761Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,61 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-21T19:47:09.391485Z",
-      "last_success_at": "2026-12-21T19:47:09.391485Z",
+      "checked_at": "2026-12-22T01:22:18.039761Z",
+      "last_success_at": "2026-12-22T01:22:18.039761Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-22",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "32c16aa57de07d6fe1dcb6ba",
+      "title": "В ответ на жалобы OpenAI ослабила ограничения для специалистов по кибербезопасности",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/22/v-otvet-na-zaloby-openai-oslabila-ograniceniia-dlia-specialistov-po-kiberbezopasnosti.html",
+      "published_at": "2026-12-21T21:59:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-22T01:22:18.039761Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T01:22:18.039761Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "fc7005d3ffc1c90e91ee0066",
+      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: модели стали лучше в программировании и работе с графикой",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/21/anthropic-vypustila-claude-opus-56-i-sonnet-56-modeli-stali-lucse-v-programmirovanii-i-rabote-s-grafikoi.html",
+      "published_at": "2026-12-21T19:51:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-22T01:22:18.039761Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-22T01:22:18.039761Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "13fe6746a81b65cb6c5d2ebd",
       "title": "Китай пригрозил ответными мерами из-за ограничений США на экспорт ИИ-чипов",
@@ -212,10 +250,12 @@
       "first_seen_at": "2026-12-21T19:47:09.391485Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-22T01:22:18.039761Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "a276ac6cf928b91aca150fcb",
@@ -3601,27 +3641,6 @@
       "status": "pending",
       "comment": "",
       "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "179d66f14d99bc0c901fbd56",
-      "title": "OpenAI представила Skydive — ИИ-агента, который управляет компьютером в 26 раз быстрее прежней версии",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/14/openai-predstavila-skydive-ii-agenta-kotoryi-upravliaet-kompiuterom-v-26-raz-bystree-preznei-versii.html",
-      "published_at": "2026-12-14T19:49:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-14T22:27:15.442246Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Агент начинает действовать до того, как ты договорил мысль. Главное теперь — вовремя успеть сказать «стоп», если он полез не в ту папку.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-14T22:27:15.442246Z",
-      "reason": "Забавная деталь про старт работы агента до окончания формулировки запроса.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-14T22:27:15.442246Z",
       "link_status": "dzen_link_missing"
     }
   ]
