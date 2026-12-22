@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 498 · **В каталоге Дзена подтверждены:** 486 · **Не подтверждены, уже на сайте:** 9 · **Не подтверждены, ждут сайт:** 3
+**Всего одобренных:** 499 · **В каталоге Дзена подтверждены:** 486 · **Не подтверждены, уже на сайте:** 9 · **Не подтверждены, ждут сайт:** 4
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -32,7 +32,8 @@
 |---:|---|---|---|---|
 | 1 | [Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/yandex-alice-ai-smart-home-diagnostics-20261217.md) | **Не ранее 22.12.2026 16:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-alice-ai-smart-home-diagnostics-20261217.webp) |
 | 2 | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/anthropic-claude-opus-pretraining-restrictions-20261218.md) | **Не ранее 22.12.2026 18:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
-| 3 | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-gpt-ada-voyager-20261221.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 3 | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-gpt-ada-voyager-20261221.md) | **Не ранее 22.12.2026 20:37 (Усть-Катав)**; пауза до 22.12.2026 16:24 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
+| 4 | [Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/anthropic-claude-holiday-limits-chatgpt-20261221.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
