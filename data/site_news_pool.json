@@ -23301,6 +23301,22 @@
       "article_id": "ai-models-day-20261222",
       "note": "Объединено с №1536, article_id=ai-models-day-20261222",
       "event_date": "2026-12-22"
+    },
+    {
+      "id": "n-7bcfd617ed679f32",
+      "sequence": 1546,
+      "title": "OpenAI представила GPT-6.2 Cyber: ИИ находит уязвимости в прошивках и исправляет их без исходного кода",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "21 декабря OpenAI представила специализированную модель для исследований кибербезопасности. Внутренние проверки показали способность самостоятельно выявлять уязвимости и тестировать исправления в скомпилированном ПО и прошивках. Доступ ограничен отдельными участниками Daybreak Red, в том числе через Amazon Bedrock.",
+      "origin": "ХПИИ — подстраховка Астры",
+      "priority": "high",
+      "status": "queued",
+      "added_at": "2026-12-22T16:03:17+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-21"
     }
   ]
 }
