@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261222-133346-models-1536.json",
+  "pool_id": "n-5685e97eef09b169",
+  "pool_sequence": 1536,
+  "claimed_at": "2026-12-22T08:34:46.574439+00:00",
+  "expected_note": "22.12.2026. От Астры. Готов черновик в Google Docs https://docs.google.com/document/d/1su6C2KI-jhzUZTyt1ncGGkiYORNTxQyQFGVb8dpgQ6c/edit. Семь новинок: №1515,1524,1533,1536,1542,1543,1545. Проверены первоисточники. Ведущая Claude Sonnet/Opus 5.6; Kimi K3.2 Flash: выкатывается в продуктах, API и веса позднее; тесты Liquid AI и Taichu — заявленные разработчиками, не собственные. CDX Fold и Model Specializer — инструменты, последний прототип. Встроенная ссылка на прошлый выпуск на сайте, для Дзена заменить на https://dzen.ru/a/ayj_0xU2Vkj6EwB1. Threads/X/ВК в документе, черновик ждёт «берём», перечитать актуальные правки пользователя. Ничего не публиковать.",
+  "note": "22.12.2026. От Астры. Главред утвердил выпуск «Нейросети дня, 16–22 декабря» в актуальной версии Google Docs. Все семь новинок: №1515,1524,1533,1536,1542,1543,1545. Текст, Threads/X/ВК сохранены и сверены, в Markdown подтверждённая ссылка Дзена на предыдущий выпуск; восемь отсутствующих сущностей записаны в очередь справочника. Ждёт обложку.",
+  "human_authorized": true,
+  "article_id": "ai-models-day-20261222",
+  "story_sha": "9d2f9da97a287e827f09fb0c158fd4e8a1485b81"
+}
