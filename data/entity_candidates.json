@@ -585,6 +585,30 @@
           "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
         }
       ]
+    },
+    {
+      "key": "taichu-ai",
+      "name": "TaichuAI",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+        }
+      ]
+    },
+    {
+      "key": "cantor-labs",
+      "name": "Cantor Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://cdxengine.com/fold_en"
+        }
+      ]
     }
   ],
   "products": [
@@ -1499,6 +1523,84 @@
         {
           "article_id": "openai-eim1-agents-wedding-20261220",
           "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        }
+      ]
+    },
+    {
+      "key": "lfm3",
+      "name": "LFM3",
+      "company": "liquid-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "key": "lfm3-dflash2",
+      "name": "LFM3-DFlash2",
+      "company": "liquid-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "key": "zdtaichu",
+      "name": "ZDTaichu",
+      "company": "taichu-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+        }
+      ]
+    },
+    {
+      "key": "deformer",
+      "name": "DeFormer",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://github.com/facebookresearch/DeFormer"
+        }
+      ]
+    },
+    {
+      "key": "model-specializer",
+      "name": "Model Specializer",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+        }
+      ]
+    },
+    {
+      "key": "cdx-fold",
+      "name": "CDX Fold",
+      "company": "cantor-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261222",
+          "source_url": "https://cdxengine.com/fold_en"
         }
       ]
     }
