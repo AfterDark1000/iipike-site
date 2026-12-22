@@ -609,6 +609,66 @@
           "source_url": "https://cdxengine.com/fold_en"
         }
       ]
+    },
+    {
+      "key": "native-foreign",
+      "name": "Native Foreign",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/next-generation-game-development/"
+        }
+      ]
+    },
+    {
+      "key": "amersia",
+      "name": "Amersia",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/next-generation-game-development/"
+        }
+      ]
+    },
+    {
+      "key": "shopify",
+      "name": "Shopify",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/voyager/"
+        }
+      ]
+    },
+    {
+      "key": "epoch-ai",
+      "name": "Epoch AI",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://deploymentsafety.openai.com/gpt-ada"
+        }
+      ]
+    },
+    {
+      "key": "semianalysis",
+      "name": "SemiAnalysis",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada"
+        }
+      ]
     }
   ],
   "products": [
@@ -1601,6 +1661,84 @@
         {
           "article_id": "ai-models-day-20261222",
           "source_url": "https://cdxengine.com/fold_en"
+        }
+      ]
+    },
+    {
+      "key": "gpt-ada",
+      "name": "GPT-Ada",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/voyager/"
+        }
+      ]
+    },
+    {
+      "key": "openai-voyager",
+      "name": "OpenAI Voyager",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/voyager/"
+        }
+      ]
+    },
+    {
+      "key": "jillclimb",
+      "name": "jillclimb",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://github.com/openai/jillclimb"
+        }
+      ]
+    },
+    {
+      "key": "unreal-engine",
+      "name": "Unreal Engine",
+      "company": "epic-games",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/next-generation-game-development/"
+        }
+      ]
+    },
+    {
+      "key": "bite-size-town",
+      "name": "Bite Size Town",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/next-generation-game-development/"
+        }
+      ]
+    },
+    {
+      "key": "critterz-game",
+      "name": "CRITTERZ (игровая демоверсия)",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-22",
+      "evidence": [
+        {
+          "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/next-generation-game-development/"
         }
       ]
     }
