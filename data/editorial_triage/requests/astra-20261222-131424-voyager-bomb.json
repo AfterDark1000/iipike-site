@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "promote_linked_primary",
+  "decision": "bomb",
+  "items": [
+    {
+      "sequence": 1537,
+      "pool_id": "n-9935b53850acd722",
+      "group": "openai_voyager_20261222"
+    }
+  ]
+}
