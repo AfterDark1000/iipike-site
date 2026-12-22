@@ -29,12 +29,13 @@ def image_asset(src):
     if not isinstance(src, str) or not IMAGE_SOURCE.fullmatch(src):
         raise ValueError("Image must use illustrations/<story-id>/<name>.webp|png|jpg|jpeg")
     return "assets/editorial/inline/" + src[len("illustrations/"):]
-# Only editor-used inline forms: **bold**, *italic*, [label](https://url).
+# Only editor-used inline forms: **bold**, *italic*, ~~strike~~, [label](https://url).
 # Keep the format deliberately small, auditable, and safe.
 _INLINE = re.compile(
     r"\[(?P<label>[^\]\n]{1,200})\]\((?P<href>[^)\n]{1,2000})\)"
     r"|\*\*(?P<strong>[^*\n]{1,3000})\*\*"
     r"|\*(?P<em>[^*\n]{1,3000})\*"
+    r"|(?<!~)~~(?P<strike>[^~\n]{1,3000})~~(?!~)"
 )
 
 
@@ -123,8 +124,10 @@ def inline_html(text, site_links=None, *, _links=True, _depth=0):
             )
         elif match.group("strong") is not None:
             fragments.append("<strong>" + inline_html(match.group("strong"), site_links, _links=_links, _depth=_depth+1) + "</strong>")
-        else:
+        elif match.group("em") is not None:
             fragments.append("<em>" + inline_html(match.group("em"), site_links, _links=_links, _depth=_depth+1) + "</em>")
+        else:
+            fragments.append("<del>" + inline_html(match.group("strike"), site_links, _links=_links, _depth=_depth+1) + "</del>")
         pos = match.end()
     fragments.append(html.escape(text[pos:], quote=True))
     return "".join(fragments)

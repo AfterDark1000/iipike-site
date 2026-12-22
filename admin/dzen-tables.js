@@ -39,13 +39,13 @@ function tableHtml(table,inline){
   function row(items,tag){return "<tr>"+items.map((x,i)=>"<"+tag+(tag==="th"?' scope="col"':"")+' style="text-align:'+table.align[i]+'">'+inline(x)+"</"+tag+">").join("")+"</tr>"}
   return '<table class="dzen-preview-table"><thead>'+row(table.headers,"th")+"</thead><tbody>"+table.rows.map(x=>row(x,"td")).join("")+"</tbody></table>";
 }
-// Same supported inline syntax as site_rich_text: labels, bold, italic.
+// Same supported inline syntax as site_rich_text: labels, bold, italic, strikethrough.
 // Canvas receives text only, never HTML; literal characters are preserved.
 function runs(text,header=false){
-  const pattern=/\[([^\]\n]{1,200})\]\(([^)\n]{1,2000})\)|\*\*([^*\n]{1,3000})\*\*|\*([^*\n]{1,3000})\*/g;
+  const pattern=/\[([^\]\n]{1,200})\]\(([^)\n]{1,2000})\)|\*\*([^*\n]{1,3000})\*\*|\*([^*\n]{1,3000})\*|(?<!~)~~([^~\n]{1,3000})~~(?!~)/g;
   let pos=0,result=[],m;
-  const add=(s,style)=>{if(s)result.push({text:s,style:header?"bold":style})};
-  while((m=pattern.exec(text))){add(text.slice(pos,m.index),"normal");add(m[1]??m[3]??m[4],m[1]!==undefined?"link":m[3]!==undefined?"bold":"italic");pos=pattern.lastIndex}
+  const add=(s,style,strike=false)=>{if(s)result.push({text:s,style:header?"bold":style,...(strike?{strike:true}:{})})};
+  while((m=pattern.exec(text))){add(text.slice(pos,m.index),"normal");add(m[1]??m[3]??m[4]??m[5],m[1]!==undefined?"link":m[3]!==undefined?"bold":m[4]!==undefined?"italic":"normal",m[5]!==undefined);pos=pattern.lastIndex}
   add(text.slice(pos),"normal");return result;
 }
 const FONT=32,LINE=44,PAD=22,MARGIN=48,TOP=118,FOOT=76,MAX_PAGE=2400;
@@ -61,12 +61,12 @@ function wrap(ctx,value,width,header){
         if(line.length&&used+size>width)flush();
         // Discard only layout whitespace at a new line; never truncate content.
         if(!line.length&&/^\s+$/.test(word))continue;
-        line.push({text:word,style:run.style,width:size});used+=size;continue;
+        line.push({text:word,style:run.style,width:size,...(run.strike?{strike:true}:{})});used+=size;continue;
       }
       for(const ch of Array.from(word)){
         const w=measure(ctx,ch,run.style);
         if(line.length&&used+w>width)flush();
-        line.push({text:ch,style:run.style,width:w});used+=w;
+        line.push({text:ch,style:run.style,width:w,...(run.strike?{strike:true}:{})});used+=w;
       }
     }
   }
@@ -127,7 +127,7 @@ function draw(table,plan,index,canvas){
         if(table.align[i]==="center")dx=x+(col-l.width)/2;
         for(const run of l.runs){
           ctx.font=font(run.style);ctx.fillStyle=header?"#ffffff":run.style==="link"?"#9b482a":"#242b28";
-          ctx.fillText(run.text,dx,y+PAD+LINE/2+j*LINE);dx+=run.width;
+          const middle=y+PAD+LINE/2+j*LINE;ctx.fillText(run.text,dx,middle);if(run.strike)ctx.fillRect(dx,middle-1,run.width,2);dx+=run.width;
         }
       }
       ctx.strokeStyle=header?"#52695b":"#d6d7ce";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x+col,y);ctx.lineTo(x+col,y+row.height);ctx.stroke();

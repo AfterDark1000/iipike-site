@@ -43,7 +43,7 @@ function controls(){
 }
 function inline(parent,value,links=true,depth=0){
  if(depth>=3){parent.append(document.createTextNode(value));return}
- const re=/\[([^\]\n]+)\]\((https:\/\/[^)\s]+)\)|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
+ const re=/\[([^\]\n]+)\]\((https:\/\/[^)\s]+)\)|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*|(?<!~)~~([^~\n]{1,3000})~~(?!~)/g;
  let last=0,m;
  while((m=re.exec(value))){
   parent.append(document.createTextNode(value.slice(last,m.index)));
@@ -51,7 +51,7 @@ function inline(parent,value,links=true,depth=0){
    let safe=false;try{const u=new URL(m[2]);safe=u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")}catch(_){}
    if(safe&&links){const a=node("a");inline(a,m[1],false,depth+1);a.href=m[2];a.target="_blank";a.rel="noopener noreferrer";parent.append(a)}
    else parent.append(document.createTextNode(m[0]));
-  }else{const e=node(m[3]!==undefined?"strong":"em");inline(e,m[3]??m[4],links,depth+1);parent.append(e)}
+  }else{const e=node(m[3]!==undefined?"strong":m[4]!==undefined?"em":"del");inline(e,m[3]??m[4]??m[5],links,depth+1);parent.append(e)}
   last=re.lastIndex;
  }
  parent.append(document.createTextNode(value.slice(last)));

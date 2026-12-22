@@ -33,3 +33,8 @@ test("layout never crops a long row; paginates with repeat headers",()=>{
  assert.ok(rows.filter(x=>x.index===0).length>1||rows[0].lines[0].length>1);
  assert.equal(p.columns.reduce((a,b)=>a+b,0),p.width-96);
 });
+test("strikethrough survives table wrapping",()=>{
+ const ctx={measureText:s=>({width:s.length*18})};
+ assert.deepEqual(T.runs("~~Цена~~"),[{text:"Цена",style:"normal",strike:true}]);
+ assert.equal(T.wrap(ctx,"~~Цена~~",200,false)[0].runs[0].strike,true);
+});

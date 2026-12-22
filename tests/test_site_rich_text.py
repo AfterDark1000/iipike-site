@@ -43,6 +43,18 @@ class SiteRichTextTests(unittest.TestCase):
         self.assertLess(result.index("<ul "), result.index("<ol "))
         self.assertLess(result.index("<ol "), result.index("<blockquote "))
 
+    def test_strikethrough_rendering_preserves_safe_inline_formatting(self):
+        phrase = "После этого ~~карета опять превратится в тыкву~~ каждое действие снова будет списывать ресурсы."
+        source = "Начало статьи. " * 30 + "\n\n" + phrase
+        self.assertIn("<del>карета опять превратится в тыкву</del>", render_blocks(markdown_to_blocks(source)))
+        self.assertEqual(inline_html("~~<script> **старое**~~"), "<del>&lt;script&gt; <strong>старое</strong></del>")
+        self.assertEqual(inline_html("**~~старое~~**"), "<strong><del>старое</del></strong>")
+        self.assertEqual(inline_html("~~~не зачёркивать~~~"), "~~~не зачёркивать~~~")
+        self.assertEqual(inline_html("~~незакрыто"), "~~незакрыто")
+        self.assertIn('href="https://example.org/~~unchanged~~"', inline_html("[ссылка](https://example.org/~~unchanged~~)"))
+        with self.assertRaises(ValueError):
+            inline_html("~~[опасная ссылка](http://example.org)~~")
+
     def test_chatgpt_utm_guard_preserves_functional_and_first_party_urls(self):
         cases = [
             ("https://example.org/a?utm_source=chatgpt.com", "https://example.org/a"),

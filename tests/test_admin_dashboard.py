@@ -27,6 +27,20 @@ for (const heading of ['## Опубликованы через site-first — н
 """
         subprocess.run(['node', '-'], input=script, text=True, check=True)
 
+    def test_dzen_rich_copy_strikethrough_and_safe_links(self):
+        import subprocess
+        script = self.html[self.html.index("function escapeHtml(s)"):self.html.index("function textBlocks(s)")]
+        script += """
+const assert = require('node:assert/strict');
+assert.equal(inlines('После этого ~~карета опять превратится в тыкву~~ новое'), 'После этого <del>карета опять превратится в тыкву</del> новое');
+assert.equal(inlines('~~<script> **старое**~~'), '<del>&lt;script&gt; <strong>старое</strong></del>');
+assert.ok(inlines('[ссылка](https://example.org/~~keep~~?a=1&b=2)').includes('href="https://example.org/~~keep~~?a=1&amp;b=2"'));
+assert.ok(!inlines('[ссылка](javascript:alert(1))').includes('<a '));
+"""
+        subprocess.run(["node", "-"], input=script, text=True, check=True)
+        editor = (ROOT / "admin/article-edit/index.html").read_text(encoding="utf-8")
+        self.assertIn('data-wrap="~~"', editor)
+
     def test_dashboard_has_real_git_sources(self):
         self.assertIn("raw.githubusercontent.com/AfterDark1000/iipike-site/editorial-intake/editorial_inbox/", self.html)
         self.assertIn('QUEUE_STATUS.md', self.html)

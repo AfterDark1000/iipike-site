@@ -27,7 +27,7 @@ class CellParser(HTMLParser):
     def handle_data(self, data):
         style = "bold" if self.header or "strong" in self.tags else (
             "italic" if "em" in self.tags else "normal")
-        self.runs.append((data, style, "a" in self.tags))
+        self.runs.append((data, style, "a" in self.tags, "del" in self.tags))
 
 def cell(value, header=False):
     parser = CellParser(header)
@@ -50,22 +50,22 @@ def wrap(value, width, header=False):
         nonlocal line, used
         lines.append((line, used))
         line, used = [], 0
-    def add(word, style, link):
+    def add(word, style, link, strike):
         nonlocal used
         w = font(style).getlength(word)
         if line and used + w > width:
             flush()
         if not line and word.isspace():
             return
-        line.append((word, style, link, w))
+        line.append((word, style, link, strike, w))
         used += w
-    for text, style, link in cell(value, header).runs:
+    for text, style, link, strike in cell(value, header).runs:
         for word in re.findall(r"\s+|\S+", text):
             if font(style).getlength(word) <= width:
-                add(word, style, link)
+                add(word, style, link, strike)
             else:
                 for ch in word:
-                    add(ch, style, link)
+                    add(ch, style, link, strike)
     if line or not lines:
         flush()
     return lines
@@ -126,9 +126,12 @@ def draw(block, number, plan, index):
             col=columns[i]
             for j,(runs,lw) in enumerate(lines):
                 dx=x+PAD if block["align"][i]=="left" else (x+col-PAD-lw if block["align"][i]=="right" else x+(col-lw)/2)
-                for text,style,link,w in runs:
+                for text,style,link,strike,w in runs:
                     color="white" if is_header else ("#9b482a" if link else "#242b28")
                     d.text((dx,y+PAD+LINE/2+j*LINE),text,font=font(style),fill=color,anchor="lm")
+                    if strike:
+                        middle = y+PAD+LINE/2+j*LINE
+                        d.line((dx,middle,dx+w,middle),fill=color,width=2)
                     dx += w
             d.line((x+col,y,x+col,y+rh),fill="#52695b" if is_header else "#d6d7ce")
             x+=col
@@ -148,7 +151,8 @@ def table_images(root, sid, block, number, *, reuse=True):
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", sid):
         raise ValueError("Invalid table article ID")
     _validate_table(block)
-    key=hashlib.sha256(json.dumps([VERSION,number,block],ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()[:24]
+    version = VERSION + "-strike" if any(strike for row in [block["headers"], *block["rows"]] for value in row for _, _, _, strike in cell(value).runs) else VERSION
+    key=hashlib.sha256(json.dumps([version,number,block],ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()).hexdigest()[:24]
     directory=Path(root)/"assets/dzen"/sid
     if directory.is_symlink():
         raise ValueError("Unexpected table directory symlink")
