@@ -1771,6 +1771,32 @@
           "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
         }
       ]
+    },
+    {
+      "key": "facebook",
+      "name": "Facebook",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-23",
+      "evidence": [
+        {
+          "article_id": "meta-muse-interests-ad-targeting-20261218",
+          "source_url": "https://muse.ai/blog/muse-interests-connector"
+        }
+      ]
+    },
+    {
+      "key": "muse-interests",
+      "name": "Muse Interests",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-23",
+      "evidence": [
+        {
+          "article_id": "meta-muse-interests-ad-targeting-20261218",
+          "source_url": "https://muse.ai/blog/muse-interests-connector"
+        }
+      ]
     }
   ]
 }
