@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "7d61ba32d2e2e3130989e8b3260c802d90ef8304",
-  "source_blob_sha": "93973ebd0032b06235b2d016f281099f436a60f8",
+  "source_commit": "ba8ae78e2f497b3f619ebc0a0afe2c7e5fae5c2f",
+  "source_blob_sha": "4935bcd5940c4d99cbfa3a1e817d5d57c8e676a1",
   "snapshot_date": "2026-12-23",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2b71ebdf70010ccae75c2b",
+      "title": "DeepSeek станет платным",
+      "dzen_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения...",
+      "published_at_utc": "2026-12-23T15:53:58+00:00"
+    },
     {
       "dzen_id": "6b2a58d315365648fa1b62de",
       "title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
