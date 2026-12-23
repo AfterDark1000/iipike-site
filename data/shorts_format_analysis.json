@@ -1,174 +1,211 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-22T09:35:19Z",
-  "status": "partial",
+  "generated_at_utc": "2026-12-23T09:08:18Z",
+  "status": "ok",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "RimqNjv0UkI",
-      "url": "https://www.youtube.com/shorts/RimqNjv0UkI",
-      "title": "A tech🤣🤣🤣 #comedy #kerala #fyp #shortvideo #trendingshorts #shortsfeed #funny shorts #shortfeed",
-      "channel": "Halkulth (ഹൽകുൽത്ത് ടീം )",
-      "published_at": "2026-12-17T13:00:30Z",
-      "duration_seconds": 89,
-      "views": 508930,
-      "likes": 6557,
-      "subscribers": 181000,
+      "id": "ukZy_W4HpBs",
+      "url": "https://www.youtube.com/shorts/ukZy_W4HpBs",
+      "title": "Paras ka 3D pen🥲🔥 #shorts #indian #comedy #3dpenart #funny #trending",
+      "channel": "Paras the fun",
+      "published_at": "2026-12-16T13:20:21Z",
+      "duration_seconds": 30,
+      "views": 1072859,
+      "likes": 5414,
+      "subscribers": 86900,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-22T09:35:19Z",
+      "statistics_checked_at": "2026-12-23T09:08:18Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 1367.1,
-      "rank_score": 13.78,
-      "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "W4iMdGSiUmE",
-      "url": "https://www.youtube.com/shorts/W4iMdGSiUmE",
-      "title": "Old Keypad Phone Secret Code 😱📱#shorts #experiment #science #viral",
-      "channel": "Deepex Experiment ",
-      "published_at": "2026-12-21T02:15:07Z",
-      "duration_seconds": 41,
-      "views": 6466,
-      "likes": 103,
-      "subscribers": 3690,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-22T09:35:19Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 200.1,
-      "rank_score": 9.33,
-      "viral_status": "unconfirmed",
+      "growth_views_per_hour": 1114.6,
+      "rank_score": 15.07,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Рука вводит комбинацию цифр на кнопочном телефоне Samsung, после чего на экране появляется демонстрация ленты Instagram с короткими видео. В кадре также присутствует человек в черной балаклаве и зеленой худи, держащий другой кнопочный телефон марки ACE.",
-        "observed_audio": "Энергичная музыкальная дорожка с басами и ритмичными звуками нажатия клавиш.",
-        "hook_0_3s": "Нажатие клавиш на кнопочном телефоне на фоне фонового узора и появление интерфейса Instagram на экране.",
+        "observed_visuals": "A young man in glasses and a beige jacket demonstrates a pink 3D pen, drawing various objects on paper like text, phone case, glasses, ring, and heart, interacting with other people who react to the items.",
+        "observed_audio": "Voiceover in Hindi, comedic background music, sound effects corresponding to actions.",
+        "hook_0_3s": "A young man excitedly presents a pink 3D pen, inserting filament and drawing directly on a surface.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Рука нажимает цифры и знаки на клавиатуре кнопочного телефона Samsung, экран меняет отображение цифр.",
-            "editing": "Прямая склейка кадров ввода номера.",
+            "time": "00:00",
+            "visible_action": "Young man holding a pink 3D pen and showing it to the camera.",
+            "editing": "Direct cut",
             "confidence": "seen"
           },
           {
-            "time": "00:04 - 00:06",
-            "visible_action": "На экране телефона открывается лента Instagram с различными видеороликами.",
-            "editing": "Быстрая смена интерфейса экрана.",
+            "time": "00:02",
+            "visible_action": "Man shows bundles of colored filament.",
+            "editing": "Quick cut",
             "confidence": "seen"
           },
           {
-            "time": "00:07 - 00:11",
-            "visible_action": "Человек в балаклаве и зеленой кофте показывает кнопочный телефон на камеру и начинает нажимать кнопки.",
-            "editing": "Смена плана на крупный план человека.",
+            "time": "00:06",
+            "visible_action": "Man draws letters on white paper with the 3D pen.",
+            "editing": "Cut to close-up",
             "confidence": "seen"
           },
           {
-            "time": "00:12 - 00:40",
-            "visible_action": "Крупный план кнопочного телефона ACE, пальцы вводят комбинацию, после чего на маленьком экране быстро проигрываются ролики.",
-            "editing": "Динамичная смена видео в интерфейсе телефона с быстрыми склейками.",
+            "time": "00:11",
+            "visible_action": "Man creates a phone cover using plastic filament.",
+            "editing": "Jump cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:14",
+            "visible_action": "Another man enters demanding his glasses back.",
+            "editing": "Scene transition cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:17",
+            "visible_action": "Drawing replacement glasses with the 3D pen.",
+            "editing": "Quick cuts",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:23",
+            "visible_action": "Making a ring and handing it over.",
+            "editing": "Jump cut",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:28",
+            "visible_action": "Drawing a heart shape with an arrow.",
+            "editing": "Final cut",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Интерактивная имитация управления современным контентом через устаревшее или неожиданное устройство с быстрым перебором визуального ряда.",
-        "transfer_to_hpii": "Использование контраста между архаичными технологиями (кнопочный телефон) и ультрасовременными возможностями (генеративный ИИ, нейросети) для демонстрации работы новых алгоритмов.",
-        "what_not_to_copy": "Не стоит копировать специфический антураж с балаклавой, фоновые паттерны и конкретный дизайн интерфейсов чужих приложений.",
-        "limitations": "Анализ опирается только на визуальные и звуковые элементы видеоряда без учета скрытого смысла или текстовых описаний автора.",
+        "format_mechanic": "Rapid DIY demonstration skit where a creator solves fictional everyday problems using a gadget with humorous reactions.",
+        "transfer_to_hpii": "Demonstrating abstract AI capabilities by 'drawing' solutions to complex problems in real-time with rapid visual transitions and comedic character reactions.",
+        "what_not_to_copy": "Literal crafting content, 3D pens, and non-AI related skits.",
+        "limitations": "Translations of spoken Hindi are inferred from visual context.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-22T09:35:30Z",
+      "analyzed_at_utc": "2026-12-23T09:08:23Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "rcCi4W1Wl7o",
-      "url": "https://www.youtube.com/shorts/rcCi4W1Wl7o",
-      "title": "Why Are Dogs' Noses Wet? 🐶 The Amazing Science Explained! #Shorts",
-      "channel": "​MICRO 3D",
-      "published_at": "2026-12-21T01:20:00Z",
-      "duration_seconds": 33,
-      "views": 1671,
-      "likes": null,
-      "subscribers": 65,
+      "id": "sp_Rr4DGsSI",
+      "url": "https://www.youtube.com/shorts/sp_Rr4DGsSI",
+      "title": "😱 This Unexpected Trick Reveals an Amazing Secret! 💧🔥",
+      "channel": "Mk Skill Zone",
+      "published_at": "2026-12-20T11:49:32Z",
+      "duration_seconds": 22,
+      "views": 20641,
+      "likes": 101,
+      "subscribers": 283,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-22T09:35:19Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 13.6,
-      "rank_score": 6.36,
-      "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "qlQJNqEFjQU",
-      "url": "https://www.youtube.com/shorts/qlQJNqEFjQU",
-      "title": "Two Bowls, Two Colors! 😍🌈 The Most Unexpected Color Reveal! #satisfying",
-      "channel": "Candy Pop",
-      "published_at": "2026-12-15T18:28:46Z",
-      "duration_seconds": 21,
-      "views": 1194,
-      "likes": 6,
-      "subscribers": 133,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-22T09:35:19Z",
+      "statistics_checked_at": "2026-12-23T09:08:18Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
-      "format_family_guess": "sensory",
-      "growth_views_per_hour": null,
-      "rank_score": 2.77,
-      "viral_status": "unconfirmed",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 2.6,
+      "rank_score": 8.93,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Руки держат красную пачку Choco Bean Toffee на фоне искусственной травы, рядом стоят две тарелки с желтой и оранжевой жидкостью и рассыпанные конфеты.",
-        "observed_audio": "Динамичная ритмичная клубная музыка с басами.",
-        "hook_0_3s": "Крупный план рук с красной упаковкой сладостей над тарелками с цветными жидкостями.",
+        "observed_visuals": "Man holding a green plastic canister, dipping it into water, then placing it over a metal pot on the grass. Water pours through a hole in the canister. Later, the metal pot is lifted to reveal wrapped candies, which are unwrapped.",
+        "observed_audio": "Sound of water splashing, pouring, bubbling, and ASMR-style rustling and crackling noises.",
+        "hook_0_3s": "A hand dips a green plastic canister into a pond, filling it with water and immediately lifting it up.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Руки держат красную упаковку Choco Bean Toffee над двумя белыми тарелками с жидкостью.",
-            "editing": "Статичный кадр сверху",
+            "time": "00:00 - 00:02",
+            "visible_action": "Man dips and fills a green plastic canister in water.",
+            "editing": "Continuous shot",
             "confidence": "seen"
           },
           {
-            "time": "00:04 - 00:12",
-            "visible_action": "Упаковка слегка потряхивается, рядом на траве лежат мелкие цветные конфеты.",
-            "editing": "Без склеек",
+            "time": "00:03 - 00:05",
+            "visible_action": "Water pours out of a hole in the side of the canister.",
+            "editing": "Cut to holding canister above water",
             "confidence": "seen"
           },
           {
-            "time": "00:13 - 00:20",
-            "visible_action": "Пальцы касаются тарелок с жидкостью, затем берут конфету.",
-            "editing": "Без склеек",
+            "time": "00:06 - 00:09",
+            "visible_action": "Canister placed on top of a metal pot on the grass, water streaming into it.",
+            "editing": "Cut to placement on grass",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:10 - 00:14",
+            "visible_action": "Metal pot is lifted, revealing candies spilling out. Hands unwrap a candy.",
+            "editing": "Cut to reveal and unwrapping",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:15 - 00:21",
+            "visible_action": "Hole in canister is plugged, water poured out normally, thumbs up shown.",
+            "editing": "Cut to final demonstration",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Залипательное ASMR-видео с манипуляциями над сладостями и жидкостями на контрастном фоне.",
-        "transfer_to_hpii": "Использовать контрастный фон и динамичное взаимодействие с объектами для демонстрации сравнения двух разных ИИ-моделей.",
-        "what_not_to_copy": "Бессмысленное пересыпание конфет и использование чужих упаковок брендов.",
-        "limitations": "Слабый нарратив, видео подходит только для визуальных демонстраций процесса.",
+        "format_mechanic": "DIY magic trick or transformation illusion with ASMR sounds, revealing a hidden item under a common object.",
+        "transfer_to_hpii": "Demonstrating how complex AI features or deepfakes emerge unexpectedly from simple data inputs, capturing immediate user attention.",
+        "what_not_to_copy": "Literal water and candy tricks, low-production outdoor DIY format.",
+        "limitations": "Subjective interpretation of magical/hidden elements.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-22T09:35:36Z",
+      "analyzed_at_utc": "2026-12-23T09:08:29Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "Jj2I-2cbwsk",
+      "url": "https://www.youtube.com/shorts/Jj2I-2cbwsk",
+      "title": "Why Does Your Stomach Growl? #stickman #animation #science #facts #brain #humanbody #funfacts #carto",
+      "channel": "DoodleStick Toons",
+      "published_at": "2026-12-23T07:13:06Z",
+      "duration_seconds": 27,
+      "views": 889,
+      "likes": 10,
+      "subscribers": 33,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-23T09:08:18Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": null,
+      "rank_score": 6.65,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "3D-анимация человека и розовой анатомической модели желудка/кишечника в помещении с желтыми концентрическими кругами в области живота и всплывающими титрами.",
+        "observed_audio": "Голос за кадром на английском языке объясняет природу звуков в желудке, фоновая музыка.",
+        "hook_0_3s": "Анимация мужского торса с 3D-моделью внутренних органов и желтыми кольцами на фоне, сопровождаемая фразой о пропуске обеда.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:03",
+            "visible_action": "Демонстрация 3D-модели человека и органов пищеварения, появление желтых анимированных кругов на животе.",
+            "editing": "Прямая склейка без эффектов.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:04 - 00:15",
+            "visible_action": "Показ крупным планом работы розовой модели желудка, сокращений и перемещения жидкости.",
+            "editing": "Смена ракурса камеры.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:16 - 00:26",
+            "visible_action": "Возврат к фигуре персонажа, демонстрация стопки сэндвичей в руке как иллюстрации еды.",
+            "editing": "Появление объекта сэндвичей на монтаже.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Научно-популярный 3D-эксплейнер с наглядной визуализацией внутренних процессов организма и субтитрами для удержания внимания.",
+        "transfer_to_hpii": "Использовать 3D-моделирование и метафору внутренней уборки (уборочная машина ИИ) для объяснения того, как алгоритмы очищают базы данных в фоновом режиме, когда нет активных запросов.",
+        "what_not_to_copy": "Буквальное копирование 3D-моделей анатомии человека и тему работы желудка.",
+        "limitations": "Аудиоречь и текст на английском языке, переведены для анализа. Часть мелких деталей анимации может пропадать при дискретизации.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-23T09:08:36Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
-  "errors": [
-    {
-      "video_id": "RimqNjv0UkI",
-      "code": "analysis_failed"
-    },
-    {
-      "video_id": "rcCi4W1Wl7o",
-      "code": "analysis_failed"
-    }
-  ]
+  "errors": []
 }
