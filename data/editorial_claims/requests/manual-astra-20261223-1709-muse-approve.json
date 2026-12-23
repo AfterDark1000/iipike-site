@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261223-104639.json",
+  "pool_id": "n-b096702c3910444e",
+  "pool_sequence": 1529,
+  "claimed_at": "2026-12-23T10:47:29.858806+00:00",
+  "expected_note": "Фактчекинг: официальный анонс Muse 18.12, справка Meta 22.12, публичный отчёт Q3, интервью Axios. Interests.md передаёт сводку предпочтений в другие сервисы; новые аккаунты с привязанными профилями по умолчанию, рекламное применение не ранее 31.03.2027. Черновик (сайт/Дзен/Threads/X/VK, точная перелинковка): https://docs.google.com/document/d/1F8ksbPrmDFdGaz2yMFqyVOTMdaJAbFA-hWgQUVtLPY8/edit. Ждёт утверждения главреда.",
+  "note": "Утверждено главредом 23.12.2026 с заголовком «Muse заведёт на пользователей досье для рекламы». Текст, Threads, X и ВК сохранены, точная динамическая перелинковка Дзен/сайт подтверждена. Ждёт обложку.",
+  "human_authorized": true,
+  "article_id": "meta-muse-interests-ad-targeting-20261218",
+  "story_sha": "89212f807b2cf73073ea62f189b127e25d45df17"
+}
