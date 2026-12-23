@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "76ffe0678b0c02a1d862e0d7d82776dfbaf30cd3",
-  "source_blob_sha": "be8109c872ea7ad08fac185b0fd65e49f0851037",
+  "source_commit": "7d61ba32d2e2e3130989e8b3260c802d90ef8304",
+  "source_blob_sha": "93973ebd0032b06235b2d016f281099f436a60f8",
   "snapshot_date": "2026-12-23",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,",
       "published_at_utc": "2026-12-22T09:47:31+00:00"
+    },
+    {
+      "dzen_id": "6b2a2018df70010ccade711c",
+      "title": "Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить",
+      "dzen_url": "https://dzen.ru/a/ayogGN9wAQzK3nEc",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Ребёнку закрывали доступ к чату Gemini, но ИИ оставался в поиске, которым он пользовался каждый день. К этому у Федеральной торговой комиссии США (FTC) возникли вопросы. 16 декабря она объявила, что Google согласилась на штраф в миллиард долларов. В федеральный суд в Калифорнии подали согласованный сторонами документ. Штраф и требования к Google вступят в силу после утверждения судьёй. В карточке FTC дело пока отмече",
+      "published_at_utc": "2026-12-23T08:03:49+00:00"
     },
     {
       "dzen_id": "6b2a03cc216947666599cc83",
