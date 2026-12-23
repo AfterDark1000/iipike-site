@@ -1,6 +1,7 @@
 // Aggregate download requests only. Never forward or store visitor identifiers.
 const BASE = "https://iipike.ru/tools/prognoznik/";
 const RELEASES = Object.freeze({
+  "/download/chromium/0.5.21": {platform:"chromium",version:"0.5.21",file:"prognoznik-hpii-0.5.21-release.zip"},
   "/download/chromium/0.4.12": {platform:"chromium",version:"0.4.12",file:"prognoznik-hpii-0.4.12-release.zip"},
   "/download/firefox/0.4.12": {platform:"firefox",version:"0.4.12",file:"prognoznik-hpii-0.4.12-firefox-release.zip"}
 });
