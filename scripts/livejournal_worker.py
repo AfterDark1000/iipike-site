@@ -11,6 +11,7 @@ import tempfile
 from contextlib import closing
 from pathlib import Path
 from scripts.livejournal_client import LiveJournal
+from scripts.livejournal_cover import prepare_cover
 from scripts.livejournal_delivery import matches
 from scripts.livejournal_fetch import Snapshot, timestamp, UTC, SLUG
 from scripts.livejournal_guard import exclusive_run, verify_public_page
@@ -170,6 +171,7 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--publish-one", metavar="SLUG")
     mode.add_argument("--publish-next", action="store_true")
+    mode.add_argument("--check-next", action="store_true", help="Verify next article and JPEG; do not send to LJ")
     mode.add_argument("--status", action="store_true")
     mode.add_argument("--reconcile", metavar="SLUG")
     args = parser.parse_args()
@@ -191,11 +193,11 @@ def main():
         if args.publish_one and posts:
             raise SystemExit("Manual pilot already attempted; use status or reconcile")
         cutover = state / "livejournal-cutover.txt"
-        if args.publish_next and not cutover.is_file():
+        if (args.publish_next or args.check_next) and not cutover.is_file():
             raise SystemExit("PUBLIC_PILOT_REQUIRED")
-        if args.publish_next and not posts:
+        if (args.publish_next or args.check_next) and not posts:
             raise SystemExit("PUBLIC_PILOT_REQUIRED")
-        if args.publish_next and now() - max(timestamp(p["updated"]) for p in posts) < INTERVAL:
+        if (args.publish_next or args.check_next) and now() - max(timestamp(p["updated"]) for p in posts) < INTERVAL:
             print("RATE_WAIT")
             return
         at = now()
@@ -224,10 +226,17 @@ def main():
                 return
         with tempfile.TemporaryDirectory(dir=state, prefix="snapshot-") as work:
             source, fields = snapshot.prepare(Path(work), row)
+            fields, cover_url = prepare_cover(Path(work), row, fields)
+            print("JPEG_VERIFIED", cover_url)
             fields["security"] = "public"
-            client = credentials(state)
             if not verify_public_page(source, Path(work) / row["url"] / "index.html"):
                 raise SystemExit("Public deployment changed; no send")
+            if args.check_next:
+                print("GITHUB_COMMIT", snapshot.sha)
+                print("ARTICLE_VERIFIED", source)
+                print("NO_LJ_SEND")
+                return
+            client = credentials(state)
             if args.publish_one and not cutover.exists():
                 with cutover.open("x", encoding="utf-8") as stream:
                     stream.write(at.isoformat() + "\n")
