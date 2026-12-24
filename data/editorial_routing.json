@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-22",
-  "source": "data/editorial_triage/requests/astra-20261222-131424-models-retry.json",
+  "approved_date": "2026-12-24",
+  "source": "data/editorial_triage/requests/astra-20261224-1120-sort.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -9152,6 +9152,144 @@
       "decision": "linked_secondary",
       "group": "ai_models_day_20261221_22",
       "group_primary": 1536
+    },
+    {
+      "sequence": 1546,
+      "pool_id": "n-7bcfd617ed679f32",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1547,
+      "pool_id": "n-fba487420c2a575d",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1548,
+      "pool_id": "n-ac21fc6458ba5b9e",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1549,
+      "pool_id": "n-bcb138e2775990be",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1550,
+      "pool_id": "n-04cd3bacb083cb9b",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1551,
+      "pool_id": "n-7b13aa6bff3fd769",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1552,
+      "pool_id": "n-e60c249c3f8a0ed8",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1553,
+      "pool_id": "n-6502fab165bc9cf8",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1554,
+      "pool_id": "n-b3ec849ea60b66db",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1555,
+      "pool_id": "n-e3e6b7a6d6598b9e",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1556,
+      "pool_id": "n-3ee7f1651226c2d7",
+      "decision": "hot",
+      "lane": "long"
+    },
+    {
+      "sequence": 1557,
+      "pool_id": "n-820f4b17e8ca7577",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1558,
+      "pool_id": "n-0113052fff5fd7ed",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1559,
+      "pool_id": "n-47883fe6ec9ac09d",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1560,
+      "pool_id": "n-fd4f1311722fd622",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1561,
+      "pool_id": "n-1280bd2ad55a8f22",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1562,
+      "pool_id": "n-ddd4a07308175d66",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1563,
+      "pool_id": "n-6a29b6f26c43daf5",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1564,
+      "pool_id": "n-1d0f336cb64356c3",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1565,
+      "pool_id": "n-34f523d1bf8176d1",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1566,
+      "pool_id": "n-736b007161b8e160",
+      "decision": "defer",
+      "lane": "hold"
+    },
+    {
+      "sequence": 1567,
+      "pool_id": "n-4fab33da78714cc2",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1568,
+      "pool_id": "n-7c825765ca7384c2",
+      "decision": "short",
+      "lane": "short"
     }
   ]
 }
