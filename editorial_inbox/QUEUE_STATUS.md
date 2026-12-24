@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 7 · **Готовы:** 0 · **Ждут интервал:** 7 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 502
+**В очереди:** 10 · **Готовы:** 0 · **Ждут интервал:** 10 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 502
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -19,6 +19,9 @@
 | **5** | [Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 11:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261224.webp) |
 | **6** | [Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/arcay-ai-game-tournament-20261218.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 13:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/arcay-ai-game-tournament-20261218.webp) |
 | **7** | [Mistral запустила подписку за $75. Даже на ней есть недельный лимит](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mistral-vibe-max-weekly-limits-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 15:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mistral-vibe-max-weekly-limits-20261223.webp) |
+| **8** | [ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-chatgpt-codex-sound-generation-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 17:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-chatgpt-codex-sound-generation-20261223.webp) |
+| **9** | [Алиса добралась до Госуслуг. Теперь нейросеть сама заполняет заявления за вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-browser-agent-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 19:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-alice-browser-agent-20261224.webp) |
+| **10** | [Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-search-fusion-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 21:07 (Усть-Катав)**; пауза до 24.12.2026 21:57 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-search-fusion-20261222.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -26,9 +29,8 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-chatgpt-codex-sound-generation-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 16:26 | Нет |
-| [Алиса добралась до Госуслуг. Теперь нейросеть сама заполняет заявления за вас](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-alice-browser-agent-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 19:56 | Нет |
-| [Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-search-fusion-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 20:21 | Нет |
+| [Нейросеть устроила Стивена Кинга на работу без его согласия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/grammarly-expert-review-settlement-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 20:33 | Нет |
+| [США хотят следить за ИИ-чипами по всему миру. Даже после их продажи](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-ai-chip-export-tracking-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 20:41 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
