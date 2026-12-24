@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T21:32:09.710286Z",
+  "updated_at": "2026-12-24T01:50:49.597788Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T21:32:09.710286Z",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
       "error": null,
       "fresh_matches": 4
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T21:32:09.710286Z",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T16:30:51.629033Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
+      "error": null,
+      "fresh_matches": 2
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T21:32:09.710286Z",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
       "error": null,
       "fresh_matches": 5
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T21:32:09.710286Z",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,23 +64,59 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-23T21:32:09.710286Z",
-      "last_success_at": "2026-12-23T21:32:09.710286Z",
+      "checked_at": "2026-12-24T01:50:49.597788Z",
+      "last_success_at": "2026-12-24T01:50:49.597788Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-24",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "d6722b7b9dca125713613fbd",
+      "title": "Игрушки с ИИ заговорили с детьми об оружии и сексе",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2026/12/24/igrushki-s-ii-zagovorili-s-detmi-ob-oruzhii-i-sekse.html",
+      "published_at": "2026-12-23T23:58:29Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-24T01:50:49.597788Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T01:50:49.597788Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "9696d94f203f32392f8ac51e",
+      "title": "Глава OpenAI призвал власти США взять ИИ под контроль",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/science/2026/12/24/glava-openai-prizval-vlasti-ssha-vzyat-ii-pod-kontrol.html",
+      "published_at": "2026-12-23T22:53:23Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-24T01:50:49.597788Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "515aefa70e83208187f31b55",
       "title": "2500 долларов за мини-ПК без дискретной видеокарты, но со встроенным экраном и OCuLink: представлен Minix EU738-AI Ultra 3",
@@ -116,8 +152,8 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-23T16:30:51.629033Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-24T01:50:49.597788Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     },
@@ -133,10 +169,12 @@
       "first_seen_at": "2026-12-23T21:32:09.710286Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-24T01:50:49.597788Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "90061f52b766b4d34b922d44",
