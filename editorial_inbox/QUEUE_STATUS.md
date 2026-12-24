@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 13 · **Готовы:** 0 · **Ждут интервал:** 13 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 504
+**В очереди:** 14 · **Готовы:** 0 · **Ждут интервал:** 14 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 504
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -25,6 +25,7 @@
 | **11** | [Нейросети придумали, как не дать учёным себя перевоспитать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/apollo-ai-retraining-sabotage-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 09:07 (Усть-Катав)**; пауза до 25.12.2026 01:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apollo-ai-retraining-sabotage-20261217.webp) |
 | **12** | [За нижнюю полку в поезде теперь придётся побороться с нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-ticket-scalping-russia-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 11:07 (Усть-Катав)**; пауза до 25.12.2026 01:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-ticket-scalping-russia-20261217.webp) |
 | **13** | [Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/newsweek-openai-publisher-class-action-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 13:07 (Усть-Катав)**; пауза до 25.12.2026 01:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/newsweek-openai-publisher-class-action-20261217.webp) |
+| **14** | [Маск дарит две недели Grok Bot. Почему подписчики всё равно недовольны?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/grok-bot-holiday-limits-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 15:07 (Усть-Катав)**; пауза до 25.12.2026 01:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/grok-bot-holiday-limits-20261223.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -32,8 +33,8 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Маск дарит две недели Grok Bot. Почему подписчики всё равно недовольны?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/grok-bot-holiday-limits-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 23:58 | Нет |
 | [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-artificial-altman-film-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 00:14 | Нет |
+| [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 00:28 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
