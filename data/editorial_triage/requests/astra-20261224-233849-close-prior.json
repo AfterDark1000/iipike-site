@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "action": "owner_close_stale",
+  "worker": "hpii-admin-owner",
+  "approval": "explicit_owner_admin_confirmation",
+  "items": [
+    {
+      "pool_id": "n-dd9188a8c982ecaa",
+      "sequence": 109
+    },
+    {
+      "pool_id": "n-c5c47b45e48f02af",
+      "sequence": 177
+    },
+    {
+      "pool_id": "n-8e4ca78447a7e5be",
+      "sequence": 202
+    },
+    {
+      "pool_id": "n-cd81a6641c0205c7",
+      "sequence": 352
+    },
+    {
+      "pool_id": "n-fbea0ada6a33bdcd",
+      "sequence": 380
+    },
+    {
+      "pool_id": "n-dc88cc571d8c7771",
+      "sequence": 396
+    },
+    {
+      "pool_id": "n-6bdfccb498eb826a",
+      "sequence": 421
+    },
+    {
+      "pool_id": "n-7aa6acbd35f79e1a",
+      "sequence": 429
+    },
+    {
+      "pool_id": "n-bb198be887420ebb",
+      "sequence": 430
+    },
+    {
+      "pool_id": "n-6be4258a5882474e",
+      "sequence": 464
+    },
+    {
+      "pool_id": "n-5c68aa6a0bf76ca8",
+      "sequence": 488
+    },
+    {
+      "pool_id": "n-4724d2883d77090d",
+      "sequence": 491
+    },
+    {
+      "pool_id": "n-f52216bdae320c52",
+      "sequence": 497
+    },
+    {
+      "pool_id": "n-9d2cc308949b4b63",
+      "sequence": 498
+    },
+    {
+      "pool_id": "n-6d84638a75160d99",
+      "sequence": 500
+    },
+    {
+      "pool_id": "n-fc89656cfdfdc858",
+      "sequence": 509
+    },
+    {
+      "pool_id": "n-e6e5258b91853da9",
+      "sequence": 520
+    },
+    {
+      "pool_id": "n-6edd6d9371779464",
+      "sequence": 521
+    },
+    {
+      "pool_id": "n-f61b01f05c8e7332",
+      "sequence": 542
+    },
+    {
+      "pool_id": "n-30b47bb3a9d614fc",
+      "sequence": 565
+    },
+    {
+      "pool_id": "n-a156feb9e8477db3",
+      "sequence": 584
+    },
+    {
+      "pool_id": "n-abb6dcd7e6eb4a5e",
+      "sequence": 585
+    },
+    {
+      "pool_id": "n-e8c8f1449e4adc0b",
+      "sequence": 586
+    },
+    {
+      "pool_id": "n-982d389dc6420875",
+      "sequence": 587
+    },
+    {
+      "pool_id": "n-ac030ed1cfeedaba",
+      "sequence": 595
+    },
+    {
+      "pool_id": "n-a38a13ef446659f2",
+      "sequence": 597
+    },
+    {
+      "pool_id": "n-4f5d561c717c59f9",
+      "sequence": 600
+    },
+    {
+      "pool_id": "n-3e2210888d08ff89",
+      "sequence": 621
+    },
+    {
+      "pool_id": "n-c14bf41c312079c6",
+      "sequence": 629
+    },
+    {
+      "pool_id": "n-f6dc78f70163c210",
+      "sequence": 643
+    },
+    {
+      "pool_id": "n-5c090a774c8e95ad",
+      "sequence": 660
+    },
+    {
+      "pool_id": "n-88b8914b5b583ee2",
+      "sequence": 702
+    },
+    {
+      "pool_id": "n-6981706c4e635ee9",
+      "sequence": 706
+    },
+    {
+      "pool_id": "n-2ce3d3f31193a809",
+      "sequence": 708
+    },
+    {
+      "pool_id": "n-d9ea07ad51f9fa76",
+      "sequence": 710
+    },
+    {
+      "pool_id": "n-08f58cbf330d03ab",
+      "sequence": 711
+    },
+    {
+      "pool_id": "n-b7da3ba67396e046",
+      "sequence": 716
+    },
+    {
+      "pool_id": "n-7ccf4f60f4681c81",
+      "sequence": 743
+    },
+    {
+      "pool_id": "n-4f0c247ca97a3626",
+      "sequence": 744
+    },
+    {
+      "pool_id": "n-93a1969b5b120009",
+      "sequence": 751
+    },
+    {
+      "pool_id": "n-aa5acb6882197e3f",
+      "sequence": 753
+    },
+    {
+      "pool_id": "n-6e2dff2f77b7a02b",
+      "sequence": 777
+    },
+    {
+      "pool_id": "n-8e6f4f71483489d8",
+      "sequence": 788
+    },
+    {
+      "pool_id": "n-168bf55a76147ee1",
+      "sequence": 803
+    },
+    {
+      "pool_id": "n-05192f7cc755beb2",
+      "sequence": 820
+    },
+    {
+      "pool_id": "n-6507bf4c3c7c82dd",
+      "sequence": 835
+    },
+    {
+      "pool_id": "n-cd1ad35639d02df3",
+      "sequence": 843
+    },
+    {
+      "pool_id": "n-961ce66e3d7bb8e7",
+      "sequence": 848
+    },
+    {
+      "pool_id": "n-94e31a527098e339",
+      "sequence": 886
+    },
+    {
+      "pool_id": "n-0132a82307ce8385",
+      "sequence": 905
+    },
+    {
+      "pool_id": "n-1992c189230378c7",
+      "sequence": 906
+    },
+    {
+      "pool_id": "n-1d0c29efe49b727b",
+      "sequence": 912
+    },
+    {
+      "pool_id": "n-d4bbceed1cca1ee7",
+      "sequence": 920
+    },
+    {
+      "pool_id": "n-db554964acde2a37",
+      "sequence": 929
+    },
+    {
+      "pool_id": "n-4aa54f2f76cf0f17",
+      "sequence": 933
+    },
+    {
+      "pool_id": "n-29f47e78f4c577b0",
+      "sequence": 1013
+    },
+    {
+      "pool_id": "n-1140a8c197a399ec",
+      "sequence": 1025
+    },
+    {
+      "pool_id": "n-d924a78dd5a58652",
+      "sequence": 1066
+    },
+    {
+      "pool_id": "n-932a2c2f851bcdf3",
+      "sequence": 1070
+    },
+    {
+      "pool_id": "n-5e4def7e1d2042fd",
+      "sequence": 1095
+    },
+    {
+      "pool_id": "n-9a3edb46e38c8126",
+      "sequence": 1119
+    },
+    {
+      "pool_id": "n-9ae7c7a198254aba",
+      "sequence": 1191
+    },
+    {
+      "pool_id": "n-e937ec68e76133b8",
+      "sequence": 1194
+    },
+    {
+      "pool_id": "n-bd4268f07e2a00cd",
+      "sequence": 1196
+    },
+    {
+      "pool_id": "n-d8695ea4346971b7",
+      "sequence": 1197
+    },
+    {
+      "pool_id": "n-4ecb0f0f28bf099c",
+      "sequence": 1198
+    },
+    {
+      "pool_id": "n-f61be398d19d4207",
+      "sequence": 1199
+    },
+    {
+      "pool_id": "n-7166652c916d1cf3",
+      "sequence": 1204
+    },
+    {
+      "pool_id": "n-7f2fd870fb76f1da",
+      "sequence": 1205
+    },
+    {
+      "pool_id": "n-711d68ea0d309ed9",
+      "sequence": 1219
+    },
+    {
+      "pool_id": "n-bf0be176bbdb2411",
+      "sequence": 1285
+    },
+    {
+      "pool_id": "n-b4d9fadf45b020fe",
+      "sequence": 1321
+    },
+    {
+      "pool_id": "n-307acda1df6071a1",
+      "sequence": 1327
+    },
+    {
+      "pool_id": "n-c155b2e8d786062e",
+      "sequence": 1328
+    },
+    {
+      "pool_id": "n-f5220dab8f55b741",
+      "sequence": 1332
+    },
+    {
+      "pool_id": "n-0fe024c3ab50a80b",
+      "sequence": 1335
+    },
+    {
+      "pool_id": "n-e2e16a55a8a57fe0",
+      "sequence": 1357
+    },
+    {
+      "pool_id": "n-4c7b61f39c17cd5c",
+      "sequence": 1371
+    },
+    {
+      "pool_id": "n-e87952a3d820bc88",
+      "sequence": 1412
+    },
+    {
+      "pool_id": "n-ff8a1166a6216ed8",
+      "sequence": 1437
+    },
+    {
+      "pool_id": "n-8f7087116fc2abb6",
+      "sequence": 1461
+    },
+    {
+      "pool_id": "n-dc0cf12734f463d4",
+      "sequence": 1516
+    },
+    {
+      "pool_id": "n-a630f50f8646d510",
+      "sequence": 1522
+    },
+    {
+      "pool_id": "n-8d9f0d5b33d28611",
+      "sequence": 1523
+    },
+    {
+      "pool_id": "n-0b6e5d3e649f98fd",
+      "sequence": 1526
+    },
+    {
+      "pool_id": "n-0e8fbbfb0f4267d4",
+      "sequence": 1528
+    }
+  ]
+}
