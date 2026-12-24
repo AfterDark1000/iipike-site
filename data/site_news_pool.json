@@ -895,12 +895,12 @@
       "summary": "12 ноября: министр науки Британии призывает использовать медицинские данные NHS для исследований; вопрос конфиденциальности.",
       "origin": "ХПИИ — добытчик новостей (утро и контрольный проход 12–13.11.2026)",
       "priority": "normal",
-      "status": "in_review",
+      "status": "queued",
       "added_at": "2026-11-13T03:10:00+00:00",
-      "review_started_at": "2026-11-20T16:55:11+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": "AUTO_EDITOR claim=auto-20261120-1654-ordinary-006.json; article_id=britanskiy-ministr-predlozhil-ispolzovat-dannye-n-f1276fcf4509a500"
+      "note": "24.12.2026: возврат техштабом по указанию главреда. Старый авто-черновик r1 отклонён по качеству текста; не утверждён. Исходный черновик и решение сохранены в editorial-intake: britanskiy-ministr-predlozhil-ispolzovat-dannye-n-f1276fcf4509a500."
     },
     {
       "id": "n-fea30cfaa0c9d6e8",
@@ -5275,12 +5275,12 @@
       "summary": "19 ноября. Сообщается о Streaming DiLoCo в MaxText для распределённого обучения; вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "queued",
       "added_at": "2026-11-20T04:03:18+00:00",
-      "review_started_at": "2026-11-27T06:55:54+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": "AUTO_EDITOR claim=dispatch-20261127-064651.json; article_id=google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1"
+      "note": "24.12.2026: возврат техштабом по указанию главреда. Старый авто-черновик r2 drafting после замечания к r1, без утверждения. Сохранён в editorial-intake: google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1. При новой редактуре сверить прежний текст и источники."
     },
     {
       "id": "n-ed80d1bd7d710065",
@@ -5290,12 +5290,12 @@
       "summary": "19 ноября. Сообщается об исследовании косвенного воздействия дата-центров на загрязнение воздуха; вторичный источник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "queued",
       "added_at": "2026-11-20T04:03:18+00:00",
-      "review_started_at": "2026-11-27T09:59:52+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": "AUTO_EDITOR claim=dispatch-20261127-094650.json; article_id=issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065"
+      "note": "24.12.2026: возврат техштабом по указанию главреда. Старый авто-черновик r2 drafting, без утверждения. Сохранён в editorial-intake: issledovateli-mit-svyazali-data-tsentry-s-zagryaz-ed80d1bd7d710065. При новой редактуре сверить прежний текст и источники."
     },
     {
       "id": "n-efdbd6c83627cffe",
@@ -11170,12 +11170,12 @@
       "summary": "Clipstral, 1,2 млрд параметров; поиск визуального контента по тексту.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
+      "status": "queued",
       "added_at": "2026-12-01T18:12:04+00:00",
-      "review_started_at": "2026-12-10T11:15:11.179463+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": ""
+      "note": "24.12.2026: возврат техштабом по указанию главреда. Старый резерв от 10.12 без заметки и обнаруженного сохранённого черновика подборки. Состав и ведущая позиция накопителя ai_models_catchup_20261208 сохранены (13 релизов)."
     },
     {
       "id": "n-be9370131d0f76e4",
