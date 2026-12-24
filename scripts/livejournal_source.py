@@ -4,7 +4,7 @@ import html
 import json
 import re
 from urllib.parse import urljoin
-from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asset, safe_href, strip_chatgpt_utm
+from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asset
 from scripts.livejournal_delivery import payload
 
 BASE = "https://iipike.ru/"
@@ -43,10 +43,6 @@ def article_payload(root, row, *, private=True):
     primary = data.get("source_url")
     if primary != row.get("source_url"):
         raise ValueError("Inconsistent primary source")
-    if primary:
-        primary = strip_chatgpt_utm(safe_href(primary))
-        label = data.get("source_title") or primary
-        body += '<p>Первоисточник: <a href="' + html.escape(primary, quote=True) + '">' + html.escape(label) + '</a></p>'
     body = re.sub(r' (href|src)="([^"]*)"', lambda m: ' ' + m[1] + '="' +
                   html.escape(urljoin(source, html.unescape(m[2])), quote=True) + '"', body)
     body = '<p><img src="' + html.escape(urljoin(BASE, cover), quote=True) + '" alt="' + html.escape(row["title"], quote=True) + '"></p>' + body.replace("\n", "")
