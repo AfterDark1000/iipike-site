@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261224-151522.json",
+  "pool_id": "n-6502fab165bc9cf8",
+  "pool_sequence": 1553,
+  "claimed_at": "2026-12-24T10:16:02.314274+00:00",
+  "expected_note": "Фактчекинг: рассказ Бена Сафди на Anthropic от 22.12, открытый axionMultiPhysics, препринт arXiv:2611.23374, официальный CAL-Pathfinder. Оптимизированный проект примерно вдвое дешевле, не утверждать фактическую экономию или открытие; эксперимент ещё без финансирования. Текст и соцверсии с проверенными @, перелинковка: https://docs.google.com/document/d/1uN17z1CnhhZ-NmwkJFilbJcClW7X67ll-RQ-3XMaoTk/edit?usp=drivesdk; ждёт утверждения владельца.",
+  "note": "Утверждено владельцем 24.12.2026. Заголовок про лимиты, актуальная редакция Google Docs, отдельный блок цитаты, проверенные соцверсии, перелинковка, метка Астры и кандидаты справочника. Ждёт обложку.",
+  "human_authorized": true,
+  "article_id": "claude-axion-dark-matter-detector-20261222",
+  "story_sha": "bb2239926093f372c95cac819fa3795253291c03",
+  "included_pool_ids": []
+}
