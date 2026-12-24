@@ -51,6 +51,15 @@ class WorkerTests(unittest.TestCase):
         self.client.call.assert_called_once()
         self.client.recent.assert_not_called()
 
+    def test_reconcile_ack_with_lj_dash_entity_without_repost(self):
+        self.fields["event"] = "<p>21–23 декабря</p>"
+        self.record["event"] = "<p>21&ndash;23 декабря</p>"
+        self.client.read.side_effect = TimeoutError()
+        self.assertEqual(self.post()["status"], "HELD")
+        self.client.read.side_effect = None
+        self.assertEqual(reconcile(self.client, self.queue, "a")["status"], "PUBLISHED")
+        self.client.call.assert_called_once()
+
     def test_no_ack_recovers_by_exact_match(self):
         self.client.call.side_effect = ConnectionResetError()
         self.assertEqual(self.post()["status"],"HELD")
