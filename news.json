@@ -15579,5 +15579,39 @@
       "gemini",
       "minimax-h3"
     ]
+  },
+  {
+    "title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
+    "summary": "Для скачивания одной новой нейросети потребуется почти терабайт на диске, а другая умеет несколько раз подряд проходить одни и те же слои, чтобы лучше решить задачу.",
+    "published": "2026-12-24",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+    "cover": "assets/editorial/ai-models-day-20261224.webp",
+    "rubric": "news",
+    "vk_title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
+    "vk_summary": "GLM-5.4 теперь можно скачать, маленькая Dory2.0 умеет думать в несколько проходов, а Tencent создаёт редактируемые 3D-миры. В подборке восемь новинок, включая GPT-6.2 Cyber, голосовые модели и Laser Blue для науки.",
+    "published_at_utc": "2026-12-24T16:33:54Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-23",
+    "id": "ai-models-day-20261224",
+    "url": "articles/ai-models-day-20261224/",
+    "topics": [
+      "models",
+      "audio",
+      "engineering"
+    ],
+    "companies": [
+      "z-ai",
+      "nvidia",
+      "openai",
+      "tencent",
+      "zyphra",
+      "alibaba"
+    ],
+    "products": [
+      "glm",
+      "nemotron",
+      "zonos",
+      "qwen"
+    ]
   }
 ]
