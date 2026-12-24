@@ -20,9 +20,16 @@ def payload(title, body, source_url, published_at, tags="", private=True):
                 props=dict(taglist=tags, opt_preformatted=1))
 
 
+def equivalent_event(actual, expected):
+    """Allow only the observed LJ HTML encoding of an en dash."""
+    if not isinstance(actual, str) or not isinstance(expected, str):
+        return False
+    return actual.replace("&ndash;", "\u2013") == expected.replace("&ndash;", "\u2013")
+
+
 def matches(record, fields):
     return (decode_text(record.get("subject")) == fields["subject"]
-            and decode_text(record.get("event")) == fields["event"]
+            and equivalent_event(decode_text(record.get("event")), fields["event"])
             and record.get("security", "public") == fields["security"])
 
 
