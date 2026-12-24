@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-204532-checkpoint.json",
+  "request_sha256": "3fca4ceee2270cfaed6ab9530cf4fdb19c51ef22958241f9ae1b6dee4e8c74a1",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-80287ee3296402de",
+  "pool_sequence": 1470,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-24T15:46:12.984069+00:00",
+  "note": "24.12.2026. От Астры. Проверены оригинальная работа Apollo/Anthropic, результаты трёх оценок, ограничения, конституция Claude и пилот независимого контроля с OpenAI. ~4500 знаков, цитата, точная перелинковка, соцверсии. На утверждение: https://docs.google.com/document/d/1kOwYXjgyPMJP9r7CQP7CWi9-nj1zAsJZZWEGd36E4XY/edit?usp=drivesdk"
+}
