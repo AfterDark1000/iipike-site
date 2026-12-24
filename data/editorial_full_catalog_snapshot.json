@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "ba8ae78e2f497b3f619ebc0a0afe2c7e5fae5c2f",
-  "source_blob_sha": "4935bcd5940c4d99cbfa3a1e817d5d57c8e676a1",
-  "snapshot_date": "2026-12-23",
+  "source_commit": "5aece2c415460c2d3faaf8cc20bee0176110ee5f",
+  "source_blob_sha": "5e41f7e34a82fc32e5422edc49fd15d138d336f5",
+  "snapshot_date": "2026-12-24",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения...",
       "published_at_utc": "2026-12-23T15:53:58+00:00"
+    },
+    {
+      "dzen_id": "6b2a861a15365648fa1cae37",
+      "title": "Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ",
+      "dzen_url": "https://dzen.ru/a/ayqGGhU2Vkj6HK43",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Прокуроры требуют от разработчиков тратить не меньше 10% вычислительной мощности на безопасность и пустить в лаборатории проверяющих, которых одобрит суд. 16 декабря Род-Айленд, Кентукки, Нью-Мексико и Нью-Гэмпшир подали иск в федеральный суд...",
+      "published_at_utc": "2026-12-24T03:00:35+00:00"
     },
     {
       "dzen_id": "6b2a58d315365648fa1b62de",
