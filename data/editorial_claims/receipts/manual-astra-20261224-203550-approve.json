@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-203550-approve.json",
+  "request_sha256": "114af1ce11db61b5a44b82c824c06b4de58a0d7dd883f203db7f892563f9e53d",
+  "worker": "hpii-manual-editor",
+  "status": "rejected",
+  "error": "Legacy group approval requires explicit included_pool_ids"
+}
