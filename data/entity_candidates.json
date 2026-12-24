@@ -765,6 +765,54 @@
           "source_url": "https://t.me/s/telerzd/9020"
         }
       ]
+    },
+    {
+      "key": "newsweek",
+      "name": "Newsweek",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "newsweek-openai-publisher-class-action-20261217",
+          "source_url": "https://www.cohenmilstein.com/case-study/openai-copyright-litigation/"
+        }
+      ]
+    },
+    {
+      "key": "news-corp",
+      "name": "News Corp",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "newsweek-openai-publisher-class-action-20261217",
+          "source_url": "https://openai.com/index/news-corp-and-openai-sign-landmark-multi-year-global-partnership/"
+        }
+      ]
+    },
+    {
+      "key": "the-washington-post",
+      "name": "The Washington Post",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "newsweek-openai-publisher-class-action-20261217",
+          "source_url": "https://openai.com/global-affairs/the-washington-post-partners-with-openai/"
+        }
+      ]
+    },
+    {
+      "key": "the-new-york-times",
+      "name": "The New York Times",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "newsweek-openai-publisher-class-action-20261217",
+          "source_url": "https://iipike.ru/articles/nyt-spacex-grok-copyright-lawsuit-20261207/"
+        }
+      ]
     }
   ],
   "products": [
