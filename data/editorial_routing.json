@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-24",
-  "source": "data/editorial_triage/requests/astra-20261224-1120-toolkit.json",
+  "source": "data/editorial_triage/requests/astra-20261224-1120-education.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Chief-approved collection transition; no publication.",
   "items": [
@@ -4620,8 +4620,8 @@
     {
       "sequence": 859,
       "pool_id": "n-1f81b8c4266ef954",
-      "lane": "hold",
-      "decision": "defer",
+      "lane": "long",
+      "decision": "linked_primary",
       "group": "ai_education_work_assessment_20261203",
       "group_primary": 859
     },
@@ -9292,8 +9292,10 @@
     {
       "sequence": 1565,
       "pool_id": "n-34f523d1bf8176d1",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_education_work_assessment_20261203",
+      "group_primary": 859
     },
     {
       "sequence": 1566,
