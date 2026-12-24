@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "55d39309d28bde15705f316aeee6a8bdddb349cf",
-  "source_blob_sha": "1d32dfe69bce119b543957db21afd66a7e7fb752",
+  "source_commit": "feb8b1d8ac7b23aff1bd64d2e86192de217cf8a1",
+  "source_blob_sha": "f6fc1480718eb7c22cd3aa9f3edfdbbd548d4b0d",
   "snapshot_date": "2026-12-24",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2d4c022169476665a51755",
+      "title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
+      "dzen_url": "https://dzen.ru/a/ay1MAiFpR2ZlpRdV",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Для скачивания одной новой нейросети потребуется почти терабайт на диске, а другая умеет несколько раз подряд проходить одни и те же слои, чтобы лучше решить задачу. За последние три дня разработчики открыли веса китайского флагмана, представили ИИ для ремонта программ и научили нейросети редактировать целые виртуальные миры. В выпуск попали и две новинки, которые мы пропустили ранее. 23 декабря китайская Z.ai открыл",
+      "published_at_utc": "2026-12-24T17:46:32+00:00"
+    },
     {
       "dzen_id": "6b2b71ebdf70010ccae75c2b",
       "title": "DeepSeek станет платным",
