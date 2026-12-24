@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_toolkit_20261223",
+    "title": "ИИ-инструментарий, 21–23 декабря: агенты на нескольких компьютерах, музыка и GitHub",
+    "state": "ready_for_editor",
+    "primary_sequence": 1559,
+    "members": [
+      {
+        "sequence": 1559,
+        "pool_id": "n-47883fe6ec9ac09d"
+      },
+      {
+        "sequence": 1562,
+        "pool_id": "n-ddd4a07308175d66"
+      },
+      {
+        "sequence": 1563,
+        "pool_id": "n-6a29b6f26c43daf5"
+      },
+      {
+        "sequence": 1580,
+        "pool_id": "n-828e36d670091d28"
+      }
+    ],
+    "note": "24.12 утверждено. №1559 Hermes Agent 1.1 — открытый релиз 23.12; видеогенерация зависит от провайдера. №1562 GemJam — коллекция навыков Google Creative Lab, не отдельная нейросеть; исходники https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/README.md. №1563 три готовых агента OpenAI с GitHub на чтение; функциональность подтверждена в документации, точную дату появления уточнить перед выпуском. Проверить актуальность, реальные возможности и источники; не обещать бесплатное использование моделей.\n№1580: публичная альфа Pi Roam 21.12, открытая платформа совместной работы с агентами на своём компьютере. Не новая системная ОС; https://earendil.com/posts/announcing-roam-and-seed/."
+  }
+}
