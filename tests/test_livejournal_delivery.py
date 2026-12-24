@@ -16,7 +16,8 @@ class DeliveryTests(unittest.TestCase):
         self.fields = payload("Новости ИИ", "<p>Текст</p>", self.url,
                               datetime(2026, 12, 21, tzinfo=timezone.utc), "ИИ")
         self.client = Mock()
-        self.client.call.return_value = {"itemid": 2}
+        self.client.call.return_value = {"itemid": 2, "ditemid": 747,
+                                         "url": "https://iipike.livejournal.com/747.html"}
         self.record = dict(itemid=2, ditemid=747,
                            url="https://iipike.livejournal.com/747.html",
                            subject=self.fields["subject"].encode("utf-8"),
