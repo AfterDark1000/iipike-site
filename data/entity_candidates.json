@@ -705,6 +705,30 @@
           "source_url": "https://www.comsol.com/comsol-multiphysics"
         }
       ]
+    },
+    {
+      "key": "fortytwo",
+      "name": "Fortytwo",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://laser.fortytwo.network/"
+        }
+      ]
+    },
+    {
+      "key": "tubitak",
+      "name": "TÜBİTAK",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://www.bilge.gov.tr/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2108,6 +2132,149 @@
         {
           "article_id": "arcay-ai-game-tournament-20261218",
           "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "glm-5-4",
+      "name": "GLM-5.4",
+      "company": "z-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://huggingface.co/zai-org/GLM-5.4/tree/main"
+        }
+      ]
+    },
+    {
+      "key": "nemotron-dory2-0-4b",
+      "name": "Nemotron-Labs Dory2.0 4B",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+        }
+      ]
+    },
+    {
+      "key": "gpt-6-2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        }
+      ]
+    },
+    {
+      "key": "hy-world-3",
+      "name": "Hy World 3",
+      "company": "tencent",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://arxiv.org/abs/2612.34622"
+        }
+      ]
+    },
+    {
+      "key": "zonos3-small",
+      "name": "ZONOS3-Small",
+      "company": "zyphra",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://www.zyphra.com/our-work/zonos3-small"
+        }
+      ]
+    },
+    {
+      "key": "laser-blue",
+      "name": "Laser Blue",
+      "company": "fortytwo",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://laser.fortytwo.network/"
+        }
+      ]
+    },
+    {
+      "key": "bilge",
+      "name": "Bilge",
+      "company": "tubitak",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://www.bilge.gov.tr/open-models/"
+        }
+      ]
+    },
+    {
+      "key": "bilge-9b",
+      "name": "Bilge-9B",
+      "company": "tubitak",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://www.bilge.gov.tr/open-models/"
+        }
+      ]
+    },
+    {
+      "key": "qwen-audio-3-1-live",
+      "name": "Qwen-Audio-3.1-Live",
+      "company": "alibaba",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892"
+        }
+      ]
+    },
+    {
+      "key": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "company": "deepseek",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://docs.fortytwo.network/agents/opencode-desktop"
+        }
+      ]
+    },
+    {
+      "key": "amazon-bedrock",
+      "name": "Amazon Bedrock",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261224",
+          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
         }
       ]
     }
