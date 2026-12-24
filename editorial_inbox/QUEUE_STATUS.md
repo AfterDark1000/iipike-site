@@ -2,17 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 500
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 501
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **22.12.2026 23:46 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **24.12.2026 15:47 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| — | Готовых к выбору материалов нет | — | — | — |
+| **1** | [Википедию превратили в телевизор. Нейросети снимают шоу по любой статье](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wikitv-wikipedia-live-shows-20261216.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 24.12.2026 17:52 (Усть-Катав)**; пауза до 24.12.2026 17:47 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wikitv-wikipedia-live-shows-20261216.webp) |
+| **2** | [10 тысяч ИИ-агентов решили задачу тысячелетия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-agent-fleet-safety-pause-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 24.12.2026 19:52 (Усть-Катав)**; пауза до 24.12.2026 17:47 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-agent-fleet-safety-pause-20261222.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -20,17 +21,16 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Muse заведёт на пользователей досье для рекламы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-muse-interests-ad-targeting-20261218.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 23.12.2026 22:11 | Нет |
-| [Википедию превратили в телевизор. Нейросети снимают шоу по любой статье](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wikitv-wikipedia-live-shows-20261216.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 11:05 | Нет |
-| [10 тысяч ИИ-агентов решили задачу тысячелетия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-agent-fleet-safety-pause-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 13:38 | Нет |
 | [400 роботов собрали под одной крышей и заставили круглосуточно мыть посуду](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/figure-the-loop-400-robots-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 13:49 | Нет |
 | [Кто остановит Claude, если он взбунтуется? Проверяющие обманули защиту Anthropic 735 раз](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-metr-agent-control-audit-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 15:10 | Нет |
 | [Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-axion-dark-matter-detector-20261222.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 15:27 | Нет |
+| [Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/arcay-ai-game-tournament-20261218.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 15:46 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Muse заведёт на пользователей досье для рекламы](https://iipike.ru/articles/meta-muse-interests-ad-targeting-20261218/) | 24.12.2026 15:47 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-interests-ad-targeting-20261218.webp) |
 | [DeepSeek станет платным](https://iipike.ru/articles/deepseek-paid-chat-token-billing-20261221/) | 22.12.2026 23:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/deepseek-paid-chat-token-billing-20261221.webp) |
 | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://iipike.ru/articles/openai-gpt-ada-voyager-20261221/) | 22.12.2026 21:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
 | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://iipike.ru/articles/anthropic-claude-opus-pretraining-restrictions-20261218/) | 22.12.2026 19:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
