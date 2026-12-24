@@ -2316,6 +2316,45 @@
           "source_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
         }
       ]
+    },
+    {
+      "key": "openai-sound",
+      "name": "Sound",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "openai-chatgpt-codex-sound-generation-20261223",
+          "source_url": "https://deploymentsafety.openai.com/sound"
+        }
+      ]
+    },
+    {
+      "key": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "openai-chatgpt-codex-sound-generation-20261223",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "key": "synthid",
+      "name": "SynthID",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "openai-chatgpt-codex-sound-generation-20261223",
+          "source_url": "https://deploymentsafety.openai.com/sound/sound.pdf"
+        }
+      ]
     }
   ]
 }
