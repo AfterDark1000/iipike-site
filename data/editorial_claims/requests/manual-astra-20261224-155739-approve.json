@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "pool_id": "n-3ee7f1651226c2d7",
+  "pool_sequence": 1556,
+  "claimed_at": "2026-12-24T10:58:15.013887+00:00",
+  "expected_note": "Проверено по Mistral Pricing и официальным docs: $74,99 Max / $14,99 Pro, 5x Vibe и отдельная API квота, месячные и недельные Vibe-лимиты, скорость API прежняя; точная дата введения недельного лимита не подтверждена. PAYG предоплата и ограничение дополнительных расходов. Сверены OpenAI/Anthropic и 2 опубликованные статьи Дзена. Цитата, соцверсии, точная перелинковка. Черновик https://docs.google.com/document/d/1N7kw-xPyQLKhEdEpV2z9YJTRfibgcXnb7LjOz5o-cpA/edit?usp=drivesdk; ждёт утверждения.",
+  "note": "Главред утвердил последнюю редакцию Google Docs. Статья сохранена, соцверсии, обе перелинковки Дзена и кандидаты справочника проверены. Ждёт обложку.",
+  "article_id": "mistral-vibe-max-weekly-limits-20261223",
+  "story_sha": "8b335302a0cea138c73d9595fa1fe1b6313f7a1c"
+}
