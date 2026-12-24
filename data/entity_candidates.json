@@ -1942,6 +1942,19 @@
           "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
         }
       ]
+    },
+    {
+      "key": "anthropic-model-4",
+      "name": "Anthropic Model 4",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "anthropic-metr-agent-control-audit-20261222",
+          "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        }
+      ]
     }
   ]
 }
