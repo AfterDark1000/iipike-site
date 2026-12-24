@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261225-001818.json",
+  "human_authorized": true,
+  "pool_id": "n-e96ce88eaf523875",
+  "pool_sequence": 1572,
+  "claimed_at": "2026-12-24T19:18:56.327096+00:00",
+  "expected_note": "25.12.2026. От Астры. Материал готов, ожидает решения главреда: https://docs.google.com/document/d/1rlfNG69AGU6Y95-Vp9SZhxajPoBD9kg7JThfenPv0RU/edit. Проверены судебное изложение, трудовой закон КНР и примеры Пекина/Ханчжоу; контекст и ссылки в редакционной карточке.",
+  "note": "25.12.2026. От Астры. Главред утвердил текст с правками; соцверсии и перелинковка сохранены.",
+  "article_id": "china-ai-dismissal-beijing-court-20261222",
+  "story_sha": "778c4ea2c8f1cf2af38f4c5c1ed11b52601418d4",
+  "included_pool_ids": []
+}
