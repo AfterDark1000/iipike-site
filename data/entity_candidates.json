@@ -1839,6 +1839,32 @@
           "source_url": "https://github.com/Pika-Labs/Pika-H3-Flex"
         }
       ]
+    },
+    {
+      "key": "openai-im2",
+      "name": "Internal Model 2 (IM2)",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "openai-agent-fleet-safety-pause-20261222",
+          "source_url": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf"
+        }
+      ]
+    },
+    {
+      "key": "openai-control-room",
+      "name": "Control Room",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "openai-agent-fleet-safety-pause-20261222",
+          "source_url": "https://openai.com/index/openai-safety-cases-update/"
+        }
+      ]
     }
   ]
 }
