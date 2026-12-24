@@ -275,25 +275,63 @@ class PublisherTests(unittest.TestCase):
         # it must appear once in sitemap and expose its newly published story.
         self.article["rubric"] = "made-with-ai"
         self.write_article()
-        prior = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
-        # site-first CI also runs the suite AFTER staging the real ArtCraft
-        # article; count what is already published instead of assuming zero.
-        expected_count = 1 + sum(row.get("rubric", "news") == "made-with-ai"
-                                 for row in prior)
+        catalog = self.root / "news.json"
+        prior = json.loads(catalog.read_text(encoding="utf-8"))
+        # Isolate the empty-rubric transition from the real catalogue, even
+        # when CI runs again after staging another production article.
+        for row in prior:
+            if row.get("rubric") == "made-with-ai":
+                row["rubric"] = "news"
+        catalog.write_text(json.dumps(prior, ensure_ascii=False), encoding="utf-8")
+        self.assertNotIn("made-with-ai", populated(prior))
+        expected_count = 1
         PUBLISHER.publish(self.root, "sample-verified-news", apply=True)
         records = json.loads((self.root / "news.json").read_text(encoding="utf-8"))
         self.assertIn("made-with-ai", populated(records))
         self.assertEqual(
             sum(row.get("rubric", "news") == "made-with-ai" for row in records),
             expected_count)
-        rubric_page = (self.root / "rubrics/made-with-ai/index.html").read_text(encoding="utf-8")
+        rubric_path = self.root / "rubrics/made-with-ai/index.html"
+        rubric_page = rubric_path.read_text(encoding="utf-8")
         self.assertIn(f"Материалов: {expected_count}", rubric_page)
-        self.assertIn("sample-verified-news", rubric_page)
-        self.assertNotIn('name="robots" content="noindex', rubric_page)
+        # A historical fixture can land on a continuation once the live
+        # catalogue grows beyond LISTING_PAGE_SIZE. Follow the actual links.
+        rubric_listing = listing_markup(rubric_path)
+        self.assertEqual(rubric_listing.count('href="../../articles/sample-verified-news/"'), 1)
+        self.assertNotIn('name="robots" content="noindex', rubric_listing)
         sitemap = ET.fromstring((self.root / "sitemap.xml").read_text(encoding="utf-8"))
         urls = [node.text for node in sitemap.iter() if node.tag.endswith("}loc")]
         self.assertEqual(urls.count("https://iipike.ru/rubrics/made-with-ai/"), 1)
         self.assertEqual(urls.count("https://iipike.ru/articles/sample-verified-news/"), 1)
+
+    def test_made_with_ai_release_across_pagination_boundary(self):
+        # Make exactly one full page of newer entries, regardless of how
+        # many articles are currently in the production catalogue.
+        from scripts.site_rubrics import LISTING_PAGE_SIZE, publication_sort_key
+        catalog = self.root / "news.json"
+        prior = json.loads(catalog.read_text(encoding="utf-8"))
+        for row in prior:
+            if row.get("rubric") == "made-with-ai":
+                row["rubric"] = "news"
+        newer = [row for row in sorted(prior, key=publication_sort_key, reverse=True)
+                 if publication_sort_key(row)[0] > self.article["published_at_utc"]]
+        self.assertGreaterEqual(len(newer), LISTING_PAGE_SIZE)
+        for row in newer[:LISTING_PAGE_SIZE]:
+            row["rubric"] = "made-with-ai"
+        catalog.write_text(json.dumps(prior, ensure_ascii=False), encoding="utf-8")
+        self.article["rubric"] = "made-with-ai"
+        self.write_article()
+        PUBLISHER.publish(self.root, "sample-verified-news", apply=True)
+        rubric_path = self.root / "rubrics/made-with-ai/index.html"
+        first = rubric_path.read_text(encoding="utf-8")
+        second = rubric_path.with_name("page-2.html").read_text(encoding="utf-8")
+        link = 'href="../../articles/sample-verified-news/"'
+        self.assertIn(f"Материалов: {LISTING_PAGE_SIZE + 1}", first)
+        self.assertIn('data-listing-next href="page-2.html"', first)
+        self.assertNotIn(link, first)
+        self.assertIn(link, second)
+        self.assertEqual(listing_markup(rubric_path).count(link), 1)
+        self.assertNotIn('name="robots" content="noindex', first + second)
 
     def test_full_editor_layout_is_preserved_in_published_html(self):
         self.article["paragraphs"] = [
