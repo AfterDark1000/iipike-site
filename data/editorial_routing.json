@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-24",
-  "source": "techstaff: chief-approved one-off dissolution ai_intimate_image_law_20261204",
+  "source": "data/editorial_triage/requests/astra-20261224-alice-browser-bomb.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Chief-approved one-off recovery: rejected primary #928 preserved; #941 returned to short lane; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -9312,6 +9312,12 @@
       "pool_id": "n-7c825765ca7384c2",
       "decision": "short",
       "lane": "short"
+    },
+    {
+      "sequence": 1570,
+      "pool_id": "n-e987d273d03e56bb",
+      "lane": "long",
+      "decision": "bomb"
     }
   ]
 }
