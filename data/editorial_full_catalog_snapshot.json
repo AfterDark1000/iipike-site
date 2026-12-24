@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "b356b66f62da7c7ab18de9ad22c711012ebd9fa7",
-  "source_blob_sha": "6ce2b0d97ed3a2540ab5fdb9376005b161d5c7ff",
+  "source_commit": "55d39309d28bde15705f316aeee6a8bdddb349cf",
+  "source_blob_sha": "1d32dfe69bce119b543957db21afd66a7e7fb752",
   "snapshot_date": "2026-12-24",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Нейросети можно пожаловаться даже на лампочку, которая не включилась вовремя. Яндекс добавил в режим «Действуй!» работу с умным домом. В чат можно написать, что перестало работать. Алиса AI посмотрит настройки, события с датчиков и историю запусков...",
       "published_at_utc": "2026-12-24T05:02:15+00:00"
+    },
+    {
+      "dzen_id": "6b2ac5d421694766659c78ed",
+      "title": "Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы",
+      "dzen_url": "https://dzen.ru/a/ayrF1CFpR2ZlnHjt",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Три дня работы команды искусственных интеллектов закончились отключением экспериментальной модели. 17 декабря сотрудник OpenAI собрал команду из нескольких десятков ИИ-агентов на базе экспериментальной нейросети EIM1...",
+      "published_at_utc": "2026-12-24T11:05:12+00:00"
     },
     {
       "dzen_id": "6b2aa5f7df70010ccae2273d",
