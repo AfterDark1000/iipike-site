@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "decision": "hot",
+  "items": [
+    {
+      "sequence": 1550,
+      "pool_id": "n-04cd3bacb083cb9b",
+      "group": "zai_glm54_access_architecture_20261203"
+    }
+  ]
+}
