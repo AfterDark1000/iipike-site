@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-24",
-  "source": "data/editorial_triage/requests/astra-20261224-1120-models.json",
+  "source": "data/editorial_triage/requests/astra-20261224-1120-toolkit.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
   "note": "Chief-approved collection transition; no publication.",
   "items": [
@@ -9246,8 +9246,10 @@
     {
       "sequence": 1559,
       "pool_id": "n-47883fe6ec9ac09d",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_toolkit_20261223",
+      "group_primary": 1559
     },
     {
       "sequence": 1560,
@@ -9268,14 +9270,18 @@
     {
       "sequence": 1562,
       "pool_id": "n-ddd4a07308175d66",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_toolkit_20261223",
+      "group_primary": 1559
     },
     {
       "sequence": 1563,
       "pool_id": "n-6a29b6f26c43daf5",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_toolkit_20261223",
+      "group_primary": 1559
     },
     {
       "sequence": 1564,
