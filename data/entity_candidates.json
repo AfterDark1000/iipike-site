@@ -729,6 +729,18 @@
           "source_url": "https://www.bilge.gov.tr/"
         }
       ]
+    },
+    {
+      "key": "pew-research-center",
+      "name": "Pew Research Center",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-search-fusion-20261222",
+          "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2392,6 +2404,45 @@
         {
           "article_id": "yandex-alice-browser-agent-20261224",
           "source_url": "https://alice.yandex.ru/act"
+        }
+      ]
+    },
+    {
+      "key": "yandex-fusion",
+      "name": "Фьюжн",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-search-fusion-20261222",
+          "source_url": "https://ir.yandex.ru/press-releases?id=22-12-2026-01&year=2026"
+        }
+      ]
+    },
+    {
+      "key": "yandex-search-lab",
+      "name": "Лаборатория Поиска",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-search-fusion-20261222",
+          "source_url": "https://ya.ru/project/lab/"
+        }
+      ]
+    },
+    {
+      "key": "yandex-webmaster",
+      "name": "Яндекс Вебмастер",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-search-fusion-20261222",
+          "source_url": "https://yandex.ru/company/news/07-04-2026-01"
         }
       ]
     }
