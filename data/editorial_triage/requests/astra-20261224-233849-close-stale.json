@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "action": "owner_close_stale",
+  "worker": "hpii-admin-owner",
+  "approval": "explicit_owner_admin_confirmation",
+  "items": [
+    {
+      "pool_id": "n-47586c41947fa450",
+      "sequence": 55
+    },
+    {
+      "pool_id": "n-8b0fd7b329fb7a80",
+      "sequence": 120
+    },
+    {
+      "pool_id": "n-5dd6a91d0e60ecea",
+      "sequence": 121
+    },
+    {
+      "pool_id": "n-e834c99d574c7a0f",
+      "sequence": 133
+    },
+    {
+      "pool_id": "n-646c0d68a19aec4f",
+      "sequence": 136
+    },
+    {
+      "pool_id": "n-6e4ad6cae755ae8d",
+      "sequence": 171
+    },
+    {
+      "pool_id": "n-dabe8f307636040a",
+      "sequence": 173
+    },
+    {
+      "pool_id": "n-639ecf85c1badba5",
+      "sequence": 186
+    },
+    {
+      "pool_id": "n-06e51d6f0fdac88f",
+      "sequence": 195
+    },
+    {
+      "pool_id": "n-ab156d0249c17afb",
+      "sequence": 203
+    },
+    {
+      "pool_id": "n-6d0c7f60dd499bd7",
+      "sequence": 221
+    },
+    {
+      "pool_id": "n-d6ce1fd724864a44",
+      "sequence": 244
+    },
+    {
+      "pool_id": "n-14e71a463863d650",
+      "sequence": 245
+    },
+    {
+      "pool_id": "n-6da45ad568d60255",
+      "sequence": 280
+    },
+    {
+      "pool_id": "n-000dfa1975827c73",
+      "sequence": 281
+    },
+    {
+      "pool_id": "n-74360e27295b708c",
+      "sequence": 283
+    },
+    {
+      "pool_id": "n-3cbd056aa7e029fe",
+      "sequence": 351
+    },
+    {
+      "pool_id": "n-8c74da9392aae70d",
+      "sequence": 356
+    },
+    {
+      "pool_id": "n-de8cbacb06e1383a",
+      "sequence": 419
+    },
+    {
+      "pool_id": "n-5449c44fd696ee30",
+      "sequence": 455
+    },
+    {
+      "pool_id": "n-f98d1c44450f1e18",
+      "sequence": 459
+    },
+    {
+      "pool_id": "n-716ddf581d146167",
+      "sequence": 487
+    },
+    {
+      "pool_id": "n-cc5e8f65eaaca95a",
+      "sequence": 505
+    },
+    {
+      "pool_id": "n-0162d4886027e702",
+      "sequence": 508
+    },
+    {
+      "pool_id": "n-28c48f816e4d2e4f",
+      "sequence": 510
+    },
+    {
+      "pool_id": "n-ee49075fab924212",
+      "sequence": 615
+    },
+    {
+      "pool_id": "n-069577b4dacbbbbe",
+      "sequence": 783
+    },
+    {
+      "pool_id": "n-4f4f1ab0f9e0b23f",
+      "sequence": 910
+    },
+    {
+      "pool_id": "n-a2b1a8e3c344e565",
+      "sequence": 923
+    },
+    {
+      "pool_id": "n-7b18742e7ccef971",
+      "sequence": 935
+    },
+    {
+      "pool_id": "n-092aeb6d8fabe00f",
+      "sequence": 936
+    },
+    {
+      "pool_id": "n-30ad71fe25f7a7cc",
+      "sequence": 938
+    },
+    {
+      "pool_id": "n-efcc7adcb11c50a9",
+      "sequence": 959
+    },
+    {
+      "pool_id": "n-363e33f590dcb826",
+      "sequence": 974
+    },
+    {
+      "pool_id": "n-be502f22364339ea",
+      "sequence": 975
+    },
+    {
+      "pool_id": "n-058ce40c5ace5053",
+      "sequence": 999
+    },
+    {
+      "pool_id": "n-63cb14c196622b61",
+      "sequence": 1000
+    },
+    {
+      "pool_id": "n-2811d474d09c31d7",
+      "sequence": 1034
+    },
+    {
+      "pool_id": "n-8e3e75865722a057",
+      "sequence": 1040
+    },
+    {
+      "pool_id": "n-af2a3e39981566bf",
+      "sequence": 1054
+    },
+    {
+      "pool_id": "n-c433c5faf4e99857",
+      "sequence": 1414
+    },
+    {
+      "pool_id": "n-f41dfa485c49154c",
+      "sequence": 1429
+    },
+    {
+      "pool_id": "n-357dfc9cdadffc92",
+      "sequence": 726
+    },
+    {
+      "pool_id": "n-424b018888936377",
+      "sequence": 1100
+    },
+    {
+      "pool_id": "n-6fe3314969490e45",
+      "sequence": 1353
+    },
+    {
+      "pool_id": "n-90e3ce864188d666",
+      "sequence": 1358
+    },
+    {
+      "pool_id": "n-974ad9b2839a5e5f",
+      "sequence": 1406
+    },
+    {
+      "pool_id": "n-e03cf0783fbbd11c",
+      "sequence": 1433
+    },
+    {
+      "pool_id": "n-b3da75a71536d4e9",
+      "sequence": 1481
+    },
+    {
+      "pool_id": "n-17ed396e8529fe9e",
+      "sequence": 554
+    },
+    {
+      "pool_id": "n-9f93afaf300b2cca",
+      "sequence": 1092
+    },
+    {
+      "pool_id": "n-9a54cb42b8781965",
+      "sequence": 942
+    },
+    {
+      "pool_id": "n-1e9974681ebb3038",
+      "sequence": 1264
+    }
+  ]
+}
