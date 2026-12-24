@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_created_games_arcay_20261210",
+    "title": "Шесть нейросетей сделали 36 игр. Кто победил по игровому времени?",
+    "state": "ready_for_editor",
+    "primary_sequence": 1232,
+    "members": [
+      {
+        "sequence": 1232,
+        "pool_id": "n-c20b6c176077cdbc"
+      }
+    ],
+    "note": "Итоги первого сезона 18.12 проверены на https://arcay.ai/leaderboard : 227 игроков, 36 игр, 59 ч 51 мин суммарно. Claude Fable 5.2 — 25 ч 18 мин; Opus 5.5 — 11 ч 55 мин, GPT-6.2 Sol — 9 ч 12 мин; Astra предпоследняя. Рейтинг по активному игровому времени, не всеобщему качеству; влияние отдельных игроков и малый размер выборки. Оригинал автора https://news.ycombinator.com/item?id=50812703. Ссылки на игры с официального рейтинга, права на изображения проверить. Главред утвердил готовность и повышение в бомбические 24.12."
+  }
+}
