@@ -1,0 +1,70 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from scripts.livejournal_source import article_payload
+from scripts.site_rich_text import markdown_to_blocks
+
+
+class SourceTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.markdown = ('Вступительный абзац. ' * 20 + '\n\n## Заголовок\n\n'
+                         'Обычный **текст**.\n\n![Подпись & детали](illustrations/demo/one.webp)')
+        self.row = dict(id='demo', title='Тест', url='articles/demo/',
+                        published_at_utc='2026-12-21T14:31:18Z',
+                        cover='assets/editorial/demo.webp',
+                        source_url='https://example.org/paper?utm_source=chatgpt.com&x=1')
+        self.data = dict(self.row, slug='demo', status='approved', approved_by='human',
+                         source_title='Научная & работа',
+                         article_markdown=self.markdown, paragraphs=markdown_to_blocks(self.markdown))
+        self.put('articles/demo/index.html', '<html></html>')
+        self.put(self.row['cover'], 'fixture')
+        self.put('assets/editorial/inline/demo/one.webp', 'fixture')
+        self.save()
+
+    def put(self, path, value):
+        file = self.root / path
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(value, encoding='utf-8')
+
+    def save(self):
+        self.put('content/approved/demo.json', json.dumps(self.data))
+
+    def test_full_html(self):
+        source, fields = article_payload(self.root, self.row)
+        event = fields['event']
+        self.assertEqual(fields['security'], 'private')
+        self.assertEqual(fields['hour'], 19)
+        self.assertIn('<strong>текст</strong>', event)
+        self.assertIn('https://iipike.ru/assets/editorial/demo.webp', event)
+        self.assertIn('https://iipike.ru/assets/editorial/inline/demo/one.webp', event)
+        self.assertIn('<i>Подпись &amp; детали</i>', event)
+        self.assertIn('https://example.org/paper?x=1', event)
+        self.assertIn('Научная &amp; работа', event)
+        self.assertIn(source, event)
+
+    def test_missing_inline(self):
+        (self.root / 'assets/editorial/inline/demo/one.webp').unlink()
+        with self.assertRaises(ValueError):
+            article_payload(self.root, self.row)
+
+    def test_source_mismatch(self):
+        self.data['source_url'] = 'https://example.org/other'
+        self.save()
+        with self.assertRaises(ValueError):
+            article_payload(self.root, self.row)
+
+    def test_unapproved(self):
+        self.data['status'] = 'draft'
+        self.save()
+        with self.assertRaises(ValueError):
+            article_payload(self.root, self.row)
+
+    def test_block_mismatch(self):
+        self.data['paragraphs'][0]['text'] = 'changed'
+        self.save()
+        with self.assertRaises(ValueError):
+            article_payload(self.root, self.row)
