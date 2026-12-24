@@ -31,15 +31,17 @@ def article_payload(root, row, *, private=True):
     if data.get("cover") != cover or not (root / cover).is_file():
         raise ValueError("Missing or inconsistent cover")
     source = urljoin(BASE, relative)
-    captions = {}
+    # The approved block sequence starts with a lead. Keep the cover and lead
+    # visible in the journal; collapse everything after the lead.
+    inserts = {0: '<lj-cut text="Читать дальше">'}
     for index, block in enumerate(blocks):
         if block["type"] == "image":
             asset = image_asset(block["src"])
             if not (root / asset).is_file():
                 raise ValueError("Missing inline image")
             if block["alt"].strip():
-                captions[index] = '<p><i>' + html.escape(block["alt"]) + '</i></p>'
-    body = render_blocks(blocks, after_blocks=captions)
+                inserts[index] = '<p><i>' + html.escape(block["alt"]) + '</i></p>'
+    body = render_blocks(blocks, after_blocks=inserts) + "</lj-cut>"
     primary = data.get("source_url")
     if primary != row.get("source_url"):
         raise ValueError("Inconsistent primary source")
