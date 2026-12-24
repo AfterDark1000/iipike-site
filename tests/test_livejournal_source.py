@@ -48,6 +48,22 @@ class SourceTests(unittest.TestCase):
         self.assertNotIn(source, event)
         self.assertIn('https://iipike.ru/articles/other/', event)
 
+    def test_cut_after_lead(self):
+        _, fields = article_payload(self.root, self.row)
+        event = fields['event']
+        opener = '<lj-cut text="Читать дальше">'
+        self.assertEqual(event.count(opener), 1)
+        self.assertEqual(event.count('</lj-cut>'), 1)
+        before, after = event.split(opener)
+        self.assertIn('https://iipike.ru/assets/editorial/demo.webp', before)
+        self.assertIn('Вступительный абзац.', before)
+        self.assertTrue(before.endswith('</p>'))
+        self.assertNotIn('Обычный', before)
+        self.assertIn('<h2>Заголовок</h2>', after)
+        self.assertIn('<strong>текст</strong>', after)
+        self.assertIn('Подпись &amp; детали', after)
+        self.assertTrue(after.endswith('</lj-cut>'))
+
     def test_missing_inline(self):
         (self.root / 'assets/editorial/inline/demo/one.webp').unlink()
         with self.assertRaises(ValueError):
