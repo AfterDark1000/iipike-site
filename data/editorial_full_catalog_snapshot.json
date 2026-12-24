@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "5aece2c415460c2d3faaf8cc20bee0176110ee5f",
-  "source_blob_sha": "5e41f7e34a82fc32e5422edc49fd15d138d336f5",
+  "source_commit": "1e8f918374f531da1a1b05a223bcd3cc6b455d40",
+  "source_blob_sha": "9bef00c5e3578ff3e3feb395841b1f8e3d8e9763",
   "snapshot_date": "2026-12-24",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения...",
       "published_at_utc": "2026-12-23T15:53:58+00:00"
+    },
+    {
+      "dzen_id": "6b2b1dabcfab582458c51e00",
+      "title": "Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело",
+      "dzen_url": "https://dzen.ru/a/aysdq8-rWCRYxR4A",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросети можно пожаловаться даже на лампочку, которая не включилась вовремя. Яндекс добавил в режим «Действуй!» работу с умным домом. В чат можно написать, что перестало работать. Алиса AI посмотрит настройки, события с датчиков и историю запусков...",
+      "published_at_utc": "2026-12-24T05:02:15+00:00"
     },
     {
       "dzen_id": "6b2a861a15365648fa1cae37",
