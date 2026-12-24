@@ -741,6 +741,18 @@
           "source_url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
         }
       ]
+    },
+    {
+      "key": "superhuman",
+      "name": "Superhuman",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "grammarly-expert-review-settlement-20261222",
+          "source_url": "https://blog.superhuman.com/introducing-new-superhuman/"
+        }
+      ]
     }
   ],
   "products": [
@@ -2443,6 +2455,32 @@
         {
           "article_id": "yandex-search-fusion-20261222",
           "source_url": "https://yandex.ru/company/news/07-04-2026-01"
+        }
+      ]
+    },
+    {
+      "key": "grammarly",
+      "name": "Grammarly",
+      "company": "superhuman",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "grammarly-expert-review-settlement-20261222",
+          "source_url": "https://superhuman.com/agents/grammarly"
+        }
+      ]
+    },
+    {
+      "key": "grammarly-expert-review",
+      "name": "Expert Review",
+      "company": "superhuman",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "grammarly-expert-review-settlement-20261222",
+          "source_url": "https://www.businesswire.com/news/home/20250818186419/en/Grammarly-Launches-Specialized-AI-Agents-and-Writing-Surface-for-Students-and-Professionals"
         }
       ]
     }
