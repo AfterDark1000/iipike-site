@@ -1514,6 +1514,10 @@
         {
           "article_id": "ai-models-day-20261214",
           "source_url": "https://grok.com/product/bot/changelog"
+        },
+        {
+          "article_id": "grok-bot-holiday-limits-20261223",
+          "source_url": "https://docs.grok.com/x-subscription/grok-bot"
         }
       ]
     },
@@ -2645,6 +2649,32 @@
         {
           "article_id": "ai-ticket-scalping-russia-20261217",
           "source_url": "https://rzddigital.ru/events/servis-list-ozhidaniya-stal-dostupen-v-mobilnom-prilozhenii-rzhd-passazhiram/"
+        }
+      ]
+    },
+    {
+      "key": "grok-build",
+      "name": "Grok Build",
+      "company": "xai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "grok-bot-holiday-limits-20261223",
+          "source_url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits"
+        }
+      ]
+    },
+    {
+      "key": "the-x-subscription",
+      "name": "The X Subscription",
+      "company": "xai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "grok-bot-holiday-limits-20261223",
+          "source_url": "https://docs.grok.com/x-subscription/pricing"
         }
       ]
     }
