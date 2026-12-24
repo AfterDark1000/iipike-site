@@ -753,6 +753,18 @@
           "source_url": "https://blog.superhuman.com/introducing-new-superhuman/"
         }
       ]
+    },
+    {
+      "key": "rzd",
+      "name": "РЖД",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-ticket-scalping-russia-20261217",
+          "source_url": "https://t.me/s/telerzd/9020"
+        }
+      ]
     }
   ],
   "products": [
@@ -2546,6 +2558,45 @@
         {
           "article_id": "apollo-ai-retraining-sabotage-20261217",
           "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        }
+      ]
+    },
+    {
+      "key": "kaspersky-fraud-prevention",
+      "name": "Kaspersky Fraud Prevention",
+      "company": "kaspersky",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-ticket-scalping-russia-20261217",
+          "source_url": "https://www.kaspersky.ru/about/press-releases/ohota-za-udobnymi-mestami-zloumyshlenniki-nachali-ispolzovat-ii-agentov-dlya-massovoj-skupki-transportnyh-biletov"
+        }
+      ]
+    },
+    {
+      "key": "rzd-waiting-list",
+      "name": "Лист ожидания",
+      "company": "rzd",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-ticket-scalping-russia-20261217",
+          "source_url": "https://t.me/s/telerzd/7177"
+        }
+      ]
+    },
+    {
+      "key": "rzd-passazhiram",
+      "name": "РЖД Пассажирам",
+      "company": "rzd",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "ai-ticket-scalping-russia-20261217",
+          "source_url": "https://rzddigital.ru/events/servis-list-ozhidaniya-stal-dostupen-v-mobilnom-prilozhenii-rzhd-passazhiram/"
         }
       ]
     }
