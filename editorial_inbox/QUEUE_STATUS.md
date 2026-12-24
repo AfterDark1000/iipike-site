@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 11 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 503
+**В очереди:** 12 · **Готовы:** 0 · **Ждут интервал:** 12 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 503
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -23,6 +23,7 @@
 | **9** | [Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/yandex-search-fusion-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 21:07 (Усть-Катав)**; пауза до 24.12.2026 23:33 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/yandex-search-fusion-20261222.webp) |
 | **10** | [Нейросеть устроила Стивена Кинга на работу без его согласия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/grammarly-expert-review-settlement-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 25.12.2026 23:07 (Усть-Катав)**; пауза до 24.12.2026 23:33 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/grammarly-expert-review-settlement-20261222.webp) |
 | **11** | [США хотят следить за ИИ-чипами по всему миру. Даже после их продажи](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/us-ai-chip-export-tracking-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 07:07 (Усть-Катав)**; пауза до 24.12.2026 23:33 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-ai-chip-export-tracking-20261221.webp) |
+| **12** | [Нейросети придумали, как не дать учёным себя перевоспитать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/apollo-ai-retraining-sabotage-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 09:07 (Усть-Катав)**; пауза до 24.12.2026 23:33 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apollo-ai-retraining-sabotage-20261217.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -30,8 +31,8 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Нейросети придумали, как не дать учёным себя перевоспитать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/apollo-ai-retraining-sabotage-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 22:40 | Нет |
 | [За нижнюю полку в поезде теперь придётся побороться с нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-ticket-scalping-russia-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 22:59 | Нет |
+| [Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/newsweek-openai-publisher-class-action-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 24.12.2026 23:20 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
