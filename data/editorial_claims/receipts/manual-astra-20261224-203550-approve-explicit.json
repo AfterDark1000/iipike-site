@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-203550-approve-explicit.json",
+  "request_sha256": "67088febea066bb33dac3af4fc5a81f6e2522d3cfa030bb58f794fc55479f94f",
+  "worker": "hpii-manual-editor",
+  "status": "rejected",
+  "error": "Included candidate is not a member of this group"
+}
