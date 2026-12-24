@@ -2277,6 +2277,45 @@
           "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
         }
       ]
+    },
+    {
+      "key": "mistral-vibe",
+      "name": "Mistral Vibe",
+      "company": "mistral",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "mistral-vibe-max-weekly-limits-20261223",
+          "source_url": "https://mistral.ai/news/vibe-agent/"
+        }
+      ]
+    },
+    {
+      "key": "mistral-vibe-max",
+      "name": "Vibe Max",
+      "company": "mistral",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "mistral-vibe-max-weekly-limits-20261223",
+          "source_url": "https://mistral.ai/pricing/"
+        }
+      ]
+    },
+    {
+      "key": "mistral-le-chat",
+      "name": "Le Chat",
+      "company": "mistral",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "mistral-vibe-max-weekly-limits-20261223",
+          "source_url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+        }
+      ]
     }
   ]
 }
