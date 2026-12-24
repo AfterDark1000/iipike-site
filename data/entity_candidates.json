@@ -693,6 +693,18 @@
           "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
         }
       ]
+    },
+    {
+      "key": "comsol",
+      "name": "COMSOL",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "claude-axion-dark-matter-detector-20261222",
+          "source_url": "https://www.comsol.com/comsol-multiphysics"
+        }
+      ]
     }
   ],
   "products": [
@@ -1953,6 +1965,58 @@
         {
           "article_id": "anthropic-metr-agent-control-audit-20261222",
           "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        }
+      ]
+    },
+    {
+      "key": "comsol-multiphysics",
+      "name": "COMSOL Multiphysics",
+      "company": "comsol",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "claude-axion-dark-matter-detector-20261222",
+          "source_url": "https://www.comsol.com/comsol-multiphysics"
+        }
+      ]
+    },
+    {
+      "key": "axionmultiphysics",
+      "name": "axionMultiPhysics",
+      "company": "uc-berkeley",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "claude-axion-dark-matter-detector-20261222",
+          "source_url": "https://github.com/bsafdi/axionMultiPhysics"
+        }
+      ]
+    },
+    {
+      "key": "cal-axion-lc",
+      "name": "Cal Axion LC (CAL)",
+      "company": "uc-berkeley",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "claude-axion-dark-matter-detector-20261222",
+          "source_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+        }
+      ]
+    },
+    {
+      "key": "cal-pathfinder",
+      "name": "CAL-Pathfinder",
+      "company": "uc-berkeley",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "claude-axion-dark-matter-detector-20261222",
+          "source_url": "https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/"
         }
       ]
     }
