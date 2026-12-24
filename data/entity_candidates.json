@@ -2355,6 +2355,45 @@
           "source_url": "https://deploymentsafety.openai.com/sound/sound.pdf"
         }
       ]
+    },
+    {
+      "key": "yandex-browser",
+      "name": "Яндекс Браузер",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-alice-browser-agent-20261224",
+          "source_url": "https://yandex.ru/company/news/24-12-2026-01"
+        }
+      ]
+    },
+    {
+      "key": "alice-plus",
+      "name": "Алиса Плюс",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-alice-browser-agent-20261224",
+          "source_url": "https://alice.yandex.ru/support/ru/assistant/chat/agent-act.html"
+        }
+      ]
+    },
+    {
+      "key": "alice-act",
+      "name": "Действуй!",
+      "company": "yandex",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "yandex-alice-browser-agent-20261224",
+          "source_url": "https://alice.yandex.ru/act"
+        }
+      ]
     }
   ]
 }
