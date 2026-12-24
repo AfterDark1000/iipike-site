@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261223-171327.json",
+  "pool_id": "n-fdd44ab18c565c5b",
+  "pool_sequence": 1521,
+  "claimed_at": "2026-12-23T17:14:12.316175+00:00",
+  "expected_note": "Фактчекинг: живые страницы television.wiki и публичная техническая документация WikiTV; первые кадры через ~15 с по данным авторов, 22 жанра, DeepSeek V4.1 Flash, Pika H3 Flex, Gemini; стоимость $0,54/мин по Reactor, 5 выпусков в стандартной конфигурации. Проверены три страницы, сам видеопоток не проверен. Черновик сайта/Дзена/Threads/X/ВК, точная перелинковка: https://docs.google.com/document/d/1oBGbUtDQiDXbupy4DdBB3AL4imPvKHbNVxwklZTn414/edit. Ждёт утверждения главреда.",
+  "note": "24.12.2026. Главред утвердил финальную версию Google Docs «Википедию превратили в телевизор. Нейросети снимают шоу по любой статье». Текст, Threads, X и ВК сохранены, точная перелинковка Дзен/сайт подтверждена. Ждёт обложку.",
+  "human_authorized": true,
+  "article_id": "wikitv-wikipedia-live-shows-20261216",
+  "story_sha": "618d098f8640381d25c85215bd6abe7e01f11fe5"
+}
