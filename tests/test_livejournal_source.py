@@ -12,7 +12,7 @@ class SourceTests(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
         self.markdown = ('Вступительный абзац. ' * 20 + '\n\n## Заголовок\n\n'
-                         'Обычный **текст**.\n\n![Подпись & детали](illustrations/demo/one.webp)')
+                         'Обычный **текст**. [По теме](https://iipike.ru/articles/other/)\n\n![Подпись & детали](illustrations/demo/one.webp)')
         self.row = dict(id='demo', title='Тест', url='articles/demo/',
                         published_at_utc='2026-12-21T14:31:18Z',
                         cover='assets/editorial/demo.webp',
@@ -42,9 +42,11 @@ class SourceTests(unittest.TestCase):
         self.assertIn('https://iipike.ru/assets/editorial/demo.webp', event)
         self.assertIn('https://iipike.ru/assets/editorial/inline/demo/one.webp', event)
         self.assertIn('<i>Подпись &amp; детали</i>', event)
-        self.assertIn('https://example.org/paper?x=1', event)
-        self.assertIn('Научная &amp; работа', event)
-        self.assertIn(source, event)
+        self.assertNotIn('https://example.org/paper', event)
+        self.assertNotIn('Первоисточник:', event)
+        self.assertNotIn('Источник:', event)
+        self.assertNotIn(source, event)
+        self.assertIn('https://iipike.ru/articles/other/', event)
 
     def test_missing_inline(self):
         (self.root / 'assets/editorial/inline/demo/one.webp').unlink()
