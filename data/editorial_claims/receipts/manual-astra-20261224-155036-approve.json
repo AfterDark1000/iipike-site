@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-155036-approve.json",
+  "request_sha256": "3e16733bf15f2b7179a484fdc3fb4eec7220c556bc3763c9f04da9e4269e9a9a",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-04cd3bacb083cb9b",
+  "pool_sequence": 1550,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-24T10:51:31.118488+00:00",
+  "note": "Утверждено главредом 24.12.2026. Включены все 10 карточек накопителя, 8 новинок, #523/802 — контекст GLM. Текст, соцверсии и справочные кандидаты сохранены.",
+  "merged_members": [
+    {
+      "pool_id": "n-f1db7ce98881d890",
+      "pool_sequence": 523,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-54ac0b294f0a07c3",
+      "pool_sequence": 801,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-342028ddfd6f434b",
+      "pool_sequence": 802,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-32d1d2374de1c23f",
+      "pool_sequence": 821,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-7bcfd617ed679f32",
+      "pool_sequence": 1546,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-fba487420c2a575d",
+      "pool_sequence": 1547,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-0113052fff5fd7ed",
+      "pool_sequence": 1558,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-fd4f1311722fd622",
+      "pool_sequence": 1560,
+      "article_id": "ai-models-day-20261224"
+    },
+    {
+      "pool_id": "n-1280bd2ad55a8f22",
+      "pool_sequence": 1561,
+      "article_id": "ai-models-day-20261224"
+    }
+  ]
+}

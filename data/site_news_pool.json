@@ -7825,12 +7825,12 @@
       "summary": "23 ноября. Z.ai выпустила модель с повторным использованием 28 слоёв; заявленная эффективность требует проверки.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-11-24T14:30:26+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224"
     },
     {
       "id": "n-7b9e1527ad48bc87",
@@ -11995,12 +11995,12 @@
       "summary": "2 декабря объявлен план запуска 11 декабря.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224"
     },
     {
       "id": "n-342028ddfd6f434b",
@@ -12010,12 +12010,12 @@
       "summary": "1–2 декабря. Программирование и понимание изображений; проверить дату API и доступность.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224"
     },
     {
       "id": "n-168bf55a76147ee1",
@@ -12295,12 +12295,12 @@
       "summary": "Зацепка. Двустороннее голосовое общение; проверить название, релиз и первоисточник.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-03T03:25:23+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": ""
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224"
     },
     {
       "id": "n-2863a47fcf32fa8f",
@@ -23310,12 +23310,12 @@
       "summary": "21 декабря OpenAI представила специализированную модель для исследований кибербезопасности. Внутренние проверки показали способность самостоятельно выявлять уязвимости и тестировать исправления в скомпилированном ПО и прошивках. Доступ ограничен отдельными участниками Daybreak Red, в том числе через Amazon Bedrock.",
       "origin": "ХПИИ — подстраховка Астры",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-22T16:03:17+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224",
       "event_date": "2026-12-21"
     },
     {
@@ -23326,12 +23326,12 @@
       "summary": "22 декабря. NVIDIA открыла веса Nemotron-Labs Dory2.0 4B с регулируемым числом проходов по общему блоку слоёв; в собственных тестах четыре прохода повысили SWE-bench Verified с 47,1% до 65,5%. Доступны GGUF и NVFP4, также BF16. Результаты зависят от вычислительного бюджета.",
       "origin": "ХПИИ — подстраховка Астры",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-23T03:47:59+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224",
       "event_date": "2026-12-22"
     },
     {
@@ -23374,12 +23374,12 @@
       "summary": "23 декабря Z.ai опубликовала веса GLM-5.4 на Hugging Face в двух вариантах — FP8 (780 ГБ файлов) и BF16. Флагман, анонсированный в ноябре, теперь можно разворачивать на собственных серверах с поддерживаемыми движками. Лицензия весов особая, её условия следует проверить отдельно. Это новый этап доступности, а не повтор ноябрьского анонса №523/802.",
       "origin": "ХПИИ — подстраховка Астры",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-24T06:04:34+00:00",
       "review_started_at": "2026-12-24T10:51:31.118488+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Проверены первоисточники всех 8 новинок (10 карточек). GLM-5.4 MXFP8 780 ГБ, BF16, 754B, особая лицензия; Dory2.0 4B результаты NVIDIA; Cyber ограничен Daybreak Red; Hy World 3 доклад/онлайн, без утверждения об открытых весах; ZONOS3-Small Apache 2.0; Laser Blue метрики Fortytwo, API; Bilge открыт 11.12, Qwen Audio 16.12. Старые #523/802 контекст GLM, не отдельные релизы. Дзен-перелинковка подтверждена, соцверсии готовы. Черновик: https://docs.google.com/document/d/1MHcAQZxhYaOi5CvrggAUNYVeJ1YQuXgHis7xiU4Tmu8/edit?usp=drivesdk; ждёт утверждения.",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Утверждено главредом 24.12.2026. Включены все 10 карточек накопителя, 8 новинок, #523/802 — контекст GLM. Текст, соцверсии и справочные кандидаты сохранены.",
       "event_date": "2026-12-23"
     },
     {
@@ -23502,12 +23502,12 @@
       "summary": "22 декабря презентация Hy World 3: панорамы высокой чёткости, реконструкция 3D-сцен, раздельные объекты и редактирование с ИИ-агентами. Доклад 21 декабря, обновлён 23 декабря; ссылки на проект и онлайн-продукт в работе. Не утверждать наличие открытых весов.",
       "origin": "ХПИИ — контрольный прогон Астры",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-24T06:12:50+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224",
       "event_date": "2026-12-22"
     },
     {
@@ -23534,12 +23534,12 @@
       "summary": "22 декабря. Аудиоязыковая модель с 61 млрд общих и 3,9 млрд активных параметров; распознавание, синтез речи и понимание аудио в одном интерфейсе.",
       "origin": "ХПИИ — контрольный прогон Астры",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-24T06:12:50+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224",
       "event_date": "2026-12-22"
     },
     {
@@ -23550,12 +23550,12 @@
       "summary": "23 декабря. Дообученная DeepSeek V4.1 Flash 1214 с контекстом 1 048 576 токенов. В собственном тесте разработчика на научной математике решено 58,5% против 53,2% у исходной модели при меньших расходах токенов; результаты условны и требуют независимой проверки.",
       "origin": "ХПИИ — контрольный прогон Астры",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-24T06:12:50+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-24T10:56:57+00:00",
+      "article_id": "ai-models-day-20261224",
+      "note": "Объединено с №1550, article_id=ai-models-day-20261224",
       "event_date": "2026-12-23"
     },
     {
