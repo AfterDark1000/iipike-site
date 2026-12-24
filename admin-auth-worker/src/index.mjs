@@ -88,11 +88,27 @@ function getCookie(request) {
 function githubHeaders(token) {
   return {"authorization":"Bearer "+token,"accept":"application/vnd.github+json","x-github-api-version":"2022-11-28","user-agent":"hpii-admin-auth"};
 }
+const hydratedJson = Symbol("hydratedGitHubJson");
 async function githubJson(path, env, opts={}) {
-  const response = await fetch("https://api.github.com/repos/AfterDark1000/iipike-site"+path,{
-    ...opts, headers:{...githubHeaders(env.GITHUB_REPO_TOKEN),...(opts.headers||{})}
+  const api = "https://api.github.com/repos/AfterDark1000/iipike-site";
+  const readJsonFile = (!opts.method || opts.method==="GET") &&
+    path.startsWith("/contents/") && /\.json(?:\?|$)/.test(path);
+  const response = await fetch(api+path,{
+    ...opts, headers:{...githubHeaders(env.GITHUB_REPO_TOKEN),
+      ...(readJsonFile?{accept:"application/vnd.github.object+json"}:{}),...(opts.headers||{})}
   });
   const result = await response.json().catch(()=>({}));
+  // GitHub Contents omits base64 content for files larger than 1 MiB.
+  // Read the exact immutable blob, not the branch again; native JSON parsing
+  // avoids allocating and decoding a large base64 copy in the Worker.
+  if(readJsonFile && response.status===200 && result?.type==="file" && result.encoding==="none"){
+    if(!SHA40.test(result.sha)||result.content!=="")throw Error("large_json_metadata_invalid");
+    const blob=await fetch(api+"/git/blobs/"+result.sha,{
+      headers:{...githubHeaders(env.GITHUB_REPO_TOKEN),accept:"application/vnd.github.raw+json"}
+    });
+    if(blob.status!==200)throw Error("large_json_blob_unavailable");
+    result[hydratedJson]=await blob.json();
+  }
   return {status:response.status,data:result};
 }
 const FIRST_CAR_WORKFLOW = "/actions/workflows/first-car-dzen-collector.yml";
@@ -219,6 +235,7 @@ function validReview(d) {
 }
 function decodeGitHubContent(data) {
   if (!data || data.type!=="file" || !data.sha || typeof data.content!=="string") throw Error("file_missing");
+  if (Object.hasOwn(data,hydratedJson)) return data[hydratedJson];
   return JSON.parse(dec.decode(Uint8Array.from(atob(data.content.replace(/\s/g,"")),c=>c.charCodeAt(0))));
 }
 
@@ -1274,7 +1291,7 @@ export default {
     if (url.pathname==="/auth/callback" && request.method==="GET") return callback(request,oauthEnv);
     if (url.pathname==="/health" && request.method==="GET") return send({
       ok:true,service:"hpii-auth-gateway",cover_review_max_version:5,parallel_cover_review:true,copyedit_review:true,dossier_management:true,article_editing:true,article_illustration_upload:true,published_cover_replacement:true,manual_cover_upload:true,manual_dzen_link:true,dzen_title_edit:true,pool_cleanup:true,pool_route_transfer:true,pool_verification:true,owner_urgent_publication:true,
-      prognoznik_download_stats:true,
+      prognoznik_download_stats:true,large_json_catalog_reads:true,
       first_car_text_binding:Boolean(env.FIRST_CAR_TEXT),
       first_car_text_active:Boolean(env.FIRST_CAR_TEXT && firstCarTextArticle(env)),
     });

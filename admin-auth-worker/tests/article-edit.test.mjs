@@ -157,7 +157,9 @@ test("owner image and edit request commit atomically without overwriting publish
 
 
 test("approved queued article is readable without cover and submits a version-bound inbox request",async()=>{
- const saved=globalThis.fetch,writes=[];let pending=null,published=false;
+ const saved=globalThis.fetch,writes=[];let pending=null,published=false,largeBlobFailure=false,blobReads=0;
+ const catalogBlob="e".repeat(40);
+ const padding={id:"padding",summary:"x".repeat(1048576)};
  const intake="d".repeat(40);
  const story={id:"queued",status:"editor_approved",approved_by:"human_editor",title:"В очереди",article_markdown:"Текст"};
  const live={slug:"queued",status:"approved",title:"В очереди",cover:"assets/editorial/queued.webp",article_markdown:"Текст"};
@@ -168,7 +170,15 @@ test("approved queued article is readable without cover and submits a version-bo
    assert.ok(u.startsWith(root));const p=u.slice(root.length);
    if(p==="/git/ref/heads/main")return Response.json({object:{sha:head}});
    if(p==="/git/ref/heads/editorial-intake")return Response.json({object:{sha:intake}});
-   if(p==="/contents/news.json?ref="+head)return box(published?[...rows,{id:"queued",url:"articles/queued/"}]:rows,next);
+   if(p==="/contents/news.json?ref="+head){
+     assert.equal(opts.headers.accept,"application/vnd.github.object+json");
+     return Response.json({type:"file",sha:catalogBlob,encoding:"none",content:"",size:1049000});
+   }
+   if(p==="/git/blobs/"+catalogBlob){
+     assert.equal(opts.headers.accept,"application/vnd.github.raw+json");blobReads++;
+     if(largeBlobFailure)return Response.json({}, {status:403});
+     return Response.json(published?[...rows,padding,{id:"queued",url:"articles/queued/"}]:[...rows,padding]);
+   }
    if(p==="/contents/content/approved/queued.json?ref="+head)return published?box(live,next):Response.json({}, {status:404});
    if(p==="/contents/editorial_inbox/stories/queued.json?ref="+intake||p==="/contents/editorial_inbox/stories/queued.json?ref="+head)return box(story,sha);
    if(p==="/contents/editorial_inbox/covers?ref="+intake)return Response.json([]);
@@ -185,6 +195,11 @@ test("approved queued article is readable without cover and submits a version-bo
    const get=await call("/api/article-edit?article_id=queued",{headers});
    assert.equal(get.status,200);const state=await get.json();
    assert.equal(state.target,"inbox");assert.equal(state.cover,null);assert.equal(state.base_sha,sha);assert.equal(state.inbox_ref,intake);
+   assert.equal(blobReads,1);
+   largeBlobFailure=true;
+   const unavailable=await call("/api/article-edit?article_id=queued",{headers});
+   assert.equal(unavailable.status,502);assert.equal(writes.length,0);
+   largeBlobFailure=false;
    const send=d=>call("/api/article-edit",{method:"POST",headers,body:JSON.stringify(d)});
    const d={article_id:"queued",target:"inbox",base_sha:sha,article_markdown:"Исправленный текст"};
    assert.equal((await send({...d,target:"main"})).status,400);
