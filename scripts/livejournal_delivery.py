@@ -1,6 +1,5 @@
 """Build and deliver one verified article; never replay an uncertain POST."""
 import hashlib
-import html
 from datetime import datetime
 from urllib.parse import urlsplit
 from .livejournal_client import decode_text
@@ -14,8 +13,7 @@ def payload(title, body, source_url, published_at, tags="", private=True):
         raise ValueError("Timezone-aware publication date required")
     if not title.strip() or not body.strip():
         raise ValueError("Empty article")
-    link = html.escape(source_url, quote=True)
-    event = body + '<p>Источник: <a href="' + link + '">' + link + '</a></p>'
+    event = body
     return dict(subject=title, event=event, security="private" if private else "public",
                 year=published_at.year, mon=published_at.month, day=published_at.day,
                 hour=published_at.hour, min=published_at.minute, lineendings="unix",
