@@ -2019,6 +2019,97 @@
           "source_url": "https://salemigroup.github.io/research/lumped-element-detectors/cal-pathfinder/"
         }
       ]
+    },
+    {
+      "key": "google-antigravity",
+      "name": "Google Antigravity",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
+    },
+    {
+      "key": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "arcay-ai-game-tournament-20261218",
+          "source_url": "https://arcay.ai/leaderboard"
+        }
+      ]
     }
   ]
 }
