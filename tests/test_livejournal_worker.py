@@ -96,3 +96,31 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(next_row(rows,posts,since,at)[1],"RATE_WAIT")
         posts[0]["status"]="HELD"
         self.assertEqual(next_row(rows,posts,since,at)[1],"HELD_REVIEW_REQUIRED")
+
+
+class WorkerPreviewTests(unittest.TestCase):
+    def test_check_next_no_lj_and_no_claim(self):
+        from unittest.mock import patch
+        from scripts.livejournal_worker import main
+        with tempfile.TemporaryDirectory() as tmp:
+            state = Path(tmp)
+            queue = Queue(state / "public.sqlite")
+            fields = {"subject": "Old", "event": "old", "security": "public"}
+            queue.claim("old", "https://iipike.ru/articles/old/", fields)
+            queue.transition("old", "PUBLISHED", {"itemid": 1, "ditemid": 1, "url": "https://iipike.livejournal.com/1.html"})
+            with queue.connect() as db:
+                db.execute("UPDATE posts SET updated='2026-12-24T12:00:00+00:00'")
+            (state / "livejournal-cutover.txt").write_text("2026-12-24T12:00:00+00:00")
+            row = {"id": "next", "url": "articles/next/", "published_at_utc": "2026-12-24T13:00:00Z"}
+            snapshot = Mock(sha="a"*40)
+            snapshot.index.return_value = [row]
+            snapshot.prepare.return_value = ("https://iipike.ru/articles/next/", dict(fields))
+            with patch("sys.argv", ["worker", "--state", str(state), "--check-next"]), \
+                 patch("scripts.livejournal_worker.now", return_value=timestamp("2026-12-24T15:00:00Z")), \
+                 patch("scripts.livejournal_worker.Snapshot", return_value=snapshot), \
+                 patch("scripts.livejournal_worker.prepare_cover", return_value=(dict(fields), "https://lj-img.iipike.ru/a.jpg")), \
+                 patch("scripts.livejournal_worker.verify_public_page", return_value=True), \
+                 patch("scripts.livejournal_worker.credentials") as credentials_mock:
+                main()
+                credentials_mock.assert_not_called()
+                self.assertIsNone(queue.get("next"))
