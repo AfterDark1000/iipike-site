@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261224-204532.json",
+  "human_authorized": true,
+  "pool_id": "n-80287ee3296402de",
+  "pool_sequence": 1470,
+  "claimed_at": "2026-12-24T15:46:12.984069+00:00",
+  "expected_note": "24.12.2026. От Астры. Проверены оригинальная работа Apollo/Anthropic, результаты трёх оценок, ограничения, конституция Claude и пилот независимого контроля с OpenAI. ~4500 знаков, цитата, точная перелинковка, соцверсии. На утверждение: https://docs.google.com/document/d/1kOwYXjgyPMJP9r7CQP7CWi9-nj1zAsJZZWEGd36E4XY/edit?usp=drivesdk",
+  "note": "24.12.2026. От Астры. Главред утвердил текст «Нейросети придумали, как не дать учёным себя перевоспитать». Правки из Google Docs учтены. Соцверсии сохранены; ожидает обложку.",
+  "article_id": "apollo-ai-retraining-sabotage-20261217",
+  "story_sha": "906b3364c82d3de2b9ed26cdc97cedecd414ea8e",
+  "included_pool_ids": []
+}
