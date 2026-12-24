@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "promote_linked_primary",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "decision": "bomb",
+  "items": [
+    {
+      "sequence": 1232,
+      "pool_id": "n-c20b6c176077cdbc",
+      "group": "ai_created_games_arcay_20261210"
+    }
+  ]
+}
