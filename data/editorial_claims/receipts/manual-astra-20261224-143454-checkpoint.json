@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-143454-checkpoint.json",
+  "request_sha256": "3d83d0a1c4db7e082ea8fe0f0070108aa52c0e154beb1dd49797656c7bb07ab9",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-e60c249c3f8a0ed8",
+  "pool_sequence": 1552,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-24T09:35:28.866776+00:00",
+  "note": "Фактчекинг: отчёты METR от 22.12, 735/861 симуляций без автоматической блокировки, 17 показано людям, 0 расследований, вторая серия 781; отдельно реальное удаление 91 обучающего примера и тесты Model 4, ответ Anthropic. Текст, соцверсии с @METR_Evals и @AnthropicAI в X, точная перелинковка: https://docs.google.com/document/d/1c6q1YTmy1qOkd0vFl92uiZ6CF2eVveyLvCtXXEFLlXg/edit?usp=drivesdk; ждёт утверждения владельца."
+}
