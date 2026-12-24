@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261224-161457.json",
+  "human_authorized": true,
+  "pool_id": "n-4d7b0b4185a2dde1",
+  "pool_sequence": 1569,
+  "claimed_at": "2026-12-24T11:15:32.603046+00:00",
+  "expected_note": "23.12 system card / 24.12 официальное объявление Sound; проверены справка OpenAI, системная карта, тест JP Caparas (9 звуков <0,2 с; 1:47 озвучка), обращение GitHub #70477 и Reddit (жалобы на отказ MIDI; не установлен массовый запрет). Дзен-ссылка на опубликованный фильм GPT-6.3, соцверсии, цитата. Черновик https://docs.google.com/document/d/1zwJZOjAA_p4A6oQo8ugg2v8GH-bkelzQnicBEclx8dI/edit?usp=drivesdk; ждёт утверждения.",
+  "note": "Главред утвердил текст с правками в Google Docs; статья, соцверсии, цитата, перелинковка Дзена, кандидаты справочника сохранены и проверены. Ждёт обложку.",
+  "article_id": "openai-chatgpt-codex-sound-generation-20261223",
+  "story_sha": "ce8de98c9d8ad3b43c95c5111ad9c8ed55691c16"
+}
