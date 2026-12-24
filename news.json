@@ -15615,5 +15615,32 @@
       "zonos",
       "qwen"
     ]
+  },
+  {
+    "title": "10 тысяч ИИ-агентов решили задачу тысячелетия",
+    "summary": "На решение ушло меньше четырёх суток, а на проверку безопасности такой команды — почти шесть недель.",
+    "published": "2026-12-24",
+    "source_url": "https://openai.com/index/openai-safety-cases-update/",
+    "cover": "assets/editorial/openai-agent-fleet-safety-pause-20261222.webp",
+    "rubric": "skynet",
+    "vk_title": "10 тысяч ИИ-агентов решили задачу тысячелетия. OpenAI остановила эксперименты",
+    "vk_summary": "В сентябре 10 тысяч ИИ-агентов OpenAI нашли доказательство для задачи тысячелетия. После публикации продолжение экспериментов с такими командами заморозили почти на шесть недель. Работу возобновили с ограничением численности агентов и усиленным контролем.",
+    "published_at_utc": "2026-12-24T18:46:08Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-22",
+    "id": "openai-agent-fleet-safety-pause-20261222",
+    "url": "articles/openai-agent-fleet-safety-pause-20261222/",
+    "topics": [
+      "agents",
+      "safety",
+      "models"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "codex",
+      "gpt-6"
+    ]
   }
 ]
