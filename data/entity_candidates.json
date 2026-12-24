@@ -2496,6 +2496,58 @@
           "source_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
         }
       ]
+    },
+    {
+      "key": "kimi-k2-6",
+      "name": "Kimi K2.6",
+      "company": "moonshot-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "apollo-ai-retraining-sabotage-20261217",
+          "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        }
+      ]
+    },
+    {
+      "key": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "apollo-ai-retraining-sabotage-20261217",
+          "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        }
+      ]
+    },
+    {
+      "key": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "apollo-ai-retraining-sabotage-20261217",
+          "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        }
+      ]
+    },
+    {
+      "key": "inkling",
+      "name": "Inkling",
+      "company": "thinking-machines",
+      "status": "candidate",
+      "first_seen": "2026-12-24",
+      "evidence": [
+        {
+          "article_id": "apollo-ai-retraining-sabotage-20261217",
+          "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        }
+      ]
     }
   ]
 }
