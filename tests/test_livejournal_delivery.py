@@ -31,6 +31,7 @@ class DeliveryTests(unittest.TestCase):
 
     def test_private_default(self):
         self.assertEqual(self.fields["security"], "private")
+        self.assertEqual(self.fields["event"], "<p>Текст</p>")
         self.assertEqual(self.fields["props"]["opt_preformatted"], 1)
 
     def test_source_unavailable(self):
