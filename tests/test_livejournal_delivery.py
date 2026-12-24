@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import Mock
 from scripts.livejournal_ledger import Ledger
-from scripts.livejournal_delivery import payload, deliver, reconcile
+from scripts.livejournal_delivery import payload, deliver, reconcile, matches
 
 
 class DeliveryTests(unittest.TestCase):
@@ -55,6 +55,25 @@ class DeliveryTests(unittest.TestCase):
     def test_wrong_security_not_confirmed(self):
         self.record["security"] = "public"
         self.assertEqual(self.send()["status"], "LJ_UNCONFIRMED_HELD")
+
+    def test_lj_en_dash_encoding_confirmed(self):
+        self.fields["event"] = "<p>21–23 декабря</p>"
+        self.record["event"] = b"<p>21&ndash;23 " + "декабря</p>".encode()
+        self.assertEqual(self.send()["status"], "LJ_PUBLISHED")
+
+    def test_other_html_change_not_confirmed(self):
+        self.fields["event"] = '<p>21–23</p><lj-cut text="Read">body</lj-cut>'
+        self.record["event"] = '<p>21&ndash;23</p>body'
+        self.assertFalse(matches(self.record, self.fields))
+
+    def test_not_broad_entity_unescape(self):
+        self.fields["event"] = "<p>&lt;b&gt;</p>"
+        self.record["event"] = "<p><b></p>"
+        self.assertFalse(matches(self.record, self.fields))
+
+    def test_missing_event_not_confirmed(self):
+        del self.record["event"]
+        self.assertFalse(matches(self.record, self.fields))
 
     def test_ambiguous_reconcile(self):
         self.client.call.side_effect = TimeoutError()
