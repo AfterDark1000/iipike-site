@@ -1363,6 +1363,55 @@
         }
       ],
       "note": "№967 Project C2: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss — заявлены >800 ошибок в 22 открытых проектах; проверить критерии и подтверждение. №968 AWS Greenlight: https://aws.amazon.com/greenlight/ — формальные правила для агентов, предварительная версия; не обещать непреодолимость или абсолютную безопасность. Общий сюжет — формальная математическая проверка результатов/действий ИИ. Сверить даты re:Invent, границы результатов и статус доступа. Оригинальные иллюстрации только с проверкой прав. Открыто по утверждению главреда."
+    },
+    {
+      "group": "zai_glm54_access_architecture_20261203",
+      "title": "Нейросети дня, 21–23 декабря: GLM-5.4 открыла веса, а Tencent создаёт редактируемые миры",
+      "state": "ready_for_editor",
+      "primary_sequence": 1550,
+      "members": [
+        {
+          "sequence": 523,
+          "pool_id": "n-f1db7ce98881d890"
+        },
+        {
+          "sequence": 801,
+          "pool_id": "n-54ac0b294f0a07c3"
+        },
+        {
+          "sequence": 802,
+          "pool_id": "n-342028ddfd6f434b"
+        },
+        {
+          "sequence": 821,
+          "pool_id": "n-32d1d2374de1c23f"
+        },
+        {
+          "sequence": 1546,
+          "pool_id": "n-7bcfd617ed679f32"
+        },
+        {
+          "sequence": 1547,
+          "pool_id": "n-fba487420c2a575d"
+        },
+        {
+          "sequence": 1550,
+          "pool_id": "n-04cd3bacb083cb9b"
+        },
+        {
+          "sequence": 1558,
+          "pool_id": "n-0113052fff5fd7ed"
+        },
+        {
+          "sequence": 1560,
+          "pool_id": "n-fd4f1311722fd622"
+        },
+        {
+          "sequence": 1561,
+          "pool_id": "n-1280bd2ad55a8f22"
+        }
+      ],
+      "note": "Главред 24.12 утвердил готовый выпуск. №523,802 — старые сообщения о GLM-5.4, использовать как контекст №1550 (23.12 опубликованы веса в FP8/BF16, https://huggingface.co/zai-org/GLM-5.4/tree/main; особая лицензия). №1546 GPT-6.2 Cyber — ограниченный доступ, №1547 Dory2.0 — веса открыты, №1558 Hy World 3 — онлайн-проект/доклад, не утверждать открытие весов. №1560 ZONOS3-Small, №1561 Laser Blue — сверить доступность и методику. Два пропущенных релиза отдельным мини-блоком: №801 BİLGE, 11.12 https://bilge.gov.tr/; №821 Qwen-Audio-3.1-Live, 16.12 https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892. Предыдущие выпуски сверены; восемь новинок, 10 карточек. Не считать старые GLM-сообщения отдельными новинками."
     }
   ]
 }

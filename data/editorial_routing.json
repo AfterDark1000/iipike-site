@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-24",
-  "source": "data/editorial_triage/requests/astra-20261224-1120-sort.json",
+  "source": "data/editorial_triage/requests/astra-20261224-1120-models.json",
   "source_pool_sha": "671e8558d5622afb1e66c93b1d4889c9b67faad2",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -2439,7 +2439,7 @@
       "lane": "hold",
       "decision": "linked_secondary",
       "group": "zai_glm54_access_architecture_20261203",
-      "group_primary": 802
+      "group_primary": 1550
     },
     {
       "sequence": 524,
@@ -4233,15 +4233,17 @@
       "sequence": 801,
       "pool_id": "n-54ac0b294f0a07c3",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 802,
       "pool_id": "n-342028ddfd6f434b",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "linked_secondary",
       "group": "zai_glm54_access_architecture_20261203",
-      "group_primary": 802
+      "group_primary": 1550
     },
     {
       "sequence": 803,
@@ -4371,7 +4373,9 @@
       "sequence": 821,
       "pool_id": "n-32d1d2374de1c23f",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 822,
@@ -9156,14 +9160,18 @@
     {
       "sequence": 1546,
       "pool_id": "n-7bcfd617ed679f32",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1547,
       "pool_id": "n-fba487420c2a575d",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1548,
@@ -9180,8 +9188,10 @@
     {
       "sequence": 1550,
       "pool_id": "n-04cd3bacb083cb9b",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1551,
@@ -9228,8 +9238,10 @@
     {
       "sequence": 1558,
       "pool_id": "n-0113052fff5fd7ed",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1559,
@@ -9240,14 +9252,18 @@
     {
       "sequence": 1560,
       "pool_id": "n-fd4f1311722fd622",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1561,
       "pool_id": "n-1280bd2ad55a8f22",
-      "decision": "defer",
-      "lane": "hold"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "zai_glm54_access_architecture_20261203",
+      "group_primary": 1550
     },
     {
       "sequence": 1562,
