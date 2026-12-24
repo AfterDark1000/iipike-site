@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "checkpoint",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261224-155036.json",
+  "pool_id": "n-04cd3bacb083cb9b",
+  "pool_sequence": 1550,
+  "claimed_at": "2026-12-24T10:51:31.118488+00:00",
+  "expected_note": "",
+  "note": "Проверены первоисточники всех 8 новинок (10 карточек). GLM-5.4 MXFP8 780 ГБ, BF16, 754B, особая лицензия; Dory2.0 4B результаты NVIDIA; Cyber ограничен Daybreak Red; Hy World 3 доклад/онлайн, без утверждения об открытых весах; ZONOS3-Small Apache 2.0; Laser Blue метрики Fortytwo, API; Bilge открыт 11.12, Qwen Audio 16.12. Старые #523/802 контекст GLM, не отдельные релизы. Дзен-перелинковка подтверждена, соцверсии готовы. Черновик: https://docs.google.com/document/d/1MHcAQZxhYaOi5CvrggAUNYVeJ1YQuXgHis7xiU4Tmu8/edit?usp=drivesdk; ждёт утверждения."
+}
