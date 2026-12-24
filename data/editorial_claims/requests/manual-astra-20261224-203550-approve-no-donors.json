@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261224-203550.json",
+  "human_authorized": true,
+  "pool_id": "n-d81bff9f9015b580",
+  "pool_sequence": 1509,
+  "claimed_at": "2026-12-24T15:36:29.332537+00:00",
+  "expected_note": "24.12.2026. От Астры. Проверены окончательный текст S.6088, голосование Палаты 331–0, официальный комментарий сенатора, программа Fleet Intelligence NVIDIA и актуальный статус у президента. ~4500 знаков, цитата, перелинковка, соцверсии. №1518 не использована (отдельный проект правила). На утверждение: https://docs.google.com/document/d/1IDVYUvLqIsYKB2AtzHZkeBIYuoFiixZorDLlhL3WusE/edit?usp=drivesdk",
+  "note": "24.12.2026. От Астры. Главред утвердил текст «США хотят следить за ИИ-чипами по всему миру. Даже после их продажи». Соцверсии сохранены; ожидает обложку. Доноры не использованы.",
+  "article_id": "us-ai-chip-export-tracking-20261221",
+  "story_sha": "6faa18b1a4417c3aa431598b5524339e6f68c30b",
+  "included_pool_ids": []
+}
