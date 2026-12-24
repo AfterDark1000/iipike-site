@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261224-155739-checkpoint.json",
+  "request_sha256": "6ba14c3c5de9a6cc1310a65c043dbda653e58ee332de0db1187055588049eabd",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-3ee7f1651226c2d7",
+  "pool_sequence": 1556,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-24T10:58:15.013887+00:00",
+  "note": "Проверено по Mistral Pricing и официальным docs: $74,99 Max / $14,99 Pro, 5x Vibe и отдельная API квота, месячные и недельные Vibe-лимиты, скорость API прежняя; точная дата введения недельного лимита не подтверждена. PAYG предоплата и ограничение дополнительных расходов. Сверены OpenAI/Anthropic и 2 опубликованные статьи Дзена. Цитата, соцверсии, точная перелинковка. Черновик https://docs.google.com/document/d/1N7kw-xPyQLKhEdEpV2z9YJTRfibgcXnb7LjOz5o-cpA/edit?usp=drivesdk; ждёт утверждения."
+}
