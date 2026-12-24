@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 503 · **В каталоге Дзена подтверждены:** 496 · **Не подтверждены, уже на сайте:** 4 · **Не подтверждены, ждут сайт:** 3
+**Всего одобренных:** 507 · **В каталоге Дзена подтверждены:** 496 · **Не подтверждены, уже на сайте:** 5 · **Не подтверждены, ждут сайт:** 6
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -18,6 +18,7 @@
 | 2 | [AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/amd-deepseek-v41-flash-local-pc-20261218.md) | 22.12.2026, 13:46 | [На сайте](https://iipike.ru/articles/amd-deepseek-v41-flash-local-pc-20261218/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amd-deepseek-v41-flash-local-pc-20261218.webp) |
 | 3 | [Anthropic запретит следующей Claude Opus учить другие нейросети.](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/anthropic-claude-opus-pretraining-restrictions-20261218.md) | 22.12.2026, 19:46 | [На сайте](https://iipike.ru/articles/anthropic-claude-opus-pretraining-restrictions-20261218/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-opus-pretraining-restrictions-20261218.webp) |
 | 4 | [70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-gpt-ada-voyager-20261221.md) | 22.12.2026, 21:46 | [На сайте](https://iipike.ru/articles/openai-gpt-ada-voyager-20261221/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-gpt-ada-voyager-20261221.webp) |
+| 5 | [Muse заведёт на пользователей досье для рекламы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-muse-interests-ad-targeting-20261218.md) | 24.12.2026, 15:47 | [На сайте](https://iipike.ru/articles/meta-muse-interests-ad-targeting-20261218/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-interests-ad-targeting-20261218.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -25,9 +26,12 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Muse заведёт на пользователей досье для рекламы](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-muse-interests-ad-targeting-20261218.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 2 | [10 тысяч ИИ-агентов решили задачу тысячелетия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-agent-fleet-safety-pause-20261222.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 3 | [Википедию превратили в телевизор. Нейросети снимают шоу по любой статье](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/wikitv-wikipedia-live-shows-20261216.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 1 | [Википедию превратили в телевизор. Нейросети снимают шоу по любой статье](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/wikitv-wikipedia-live-shows-20261216.md) | **Не ранее 24.12.2026 17:52 (Усть-Катав)**; пауза до 24.12.2026 17:47 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wikitv-wikipedia-live-shows-20261216.webp) |
+| 2 | [10 тысяч ИИ-агентов решили задачу тысячелетия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-agent-fleet-safety-pause-20261222.md) | **Не ранее 24.12.2026 19:52 (Усть-Катав)**; пауза до 24.12.2026 17:47 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-agent-fleet-safety-pause-20261222.webp) |
+| 3 | [Кто остановит Claude, если он взбунтуется? Проверяющие обманули защиту Anthropic 735 раз](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/anthropic-metr-agent-control-audit-20261222.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 4 | [Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/arcay-ai-game-tournament-20261218.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 5 | [Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-axion-dark-matter-detector-20261222.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 6 | [400 роботов собрали под одной крышей и заставили круглосуточно мыть посуду](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/figure-the-loop-400-robots-20261222.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/figure-the-loop-400-robots-20261222.webp) |
 
 ## 3. Подтверждены опубликованными в Дзене
 
