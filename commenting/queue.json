@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T21:29:03.065425Z",
+  "updated_at": "2026-12-25T01:45:10.264932Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
-      "fresh_matches": 6
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 8
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,20 +64,20 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-24T21:29:03.065425Z",
-      "last_success_at": "2026-12-24T21:29:03.065425Z",
+      "checked_at": "2026-12-25T01:45:10.264932Z",
+      "last_success_at": "2026-12-25T01:45:10.264932Z",
       "error": null,
       "fresh_matches": 3
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-25",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -93,10 +93,12 @@
       "first_seen_at": "2026-12-24T21:29:03.065425Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-25T01:45:10.264932Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "e071a86e10d7830cda3f6566",
@@ -282,9 +284,60 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-24T16:25:02.523598Z",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-25T01:45:10.264932Z",
       "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "aa6a8e087367aa6324fcb65b",
+      "title": "Агенты VK AI Space самостоятельно пишут и запускают код для большинства задач",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164513-agenty-vk-ai-space-samostoyatelno-pishut-i-zapuskayut-kod-dlya-bolshinstva-zadach/",
+      "published_at": "2026-12-24T10:00:00Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-25T01:45:10.264932Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "219f4783aa137f6e024f291e",
+      "title": "В банках Канады закончились наличные после предупреждения об угрозе ИИ",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164514-v-bankah-kanady-zakonchilis-nalichnye-posle-ugrozy-ii/",
+      "published_at": "2026-12-24T09:56:08Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-25T01:45:10.264932Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "2c68b27902d365b824c11951",
+      "title": "OpenAI добавила генерацию звука в ChatGPT и Codex для всех платных пользователей",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164509-openai-dobavila-generaciyu-zvuka-v-chatgpt-i-codex/",
+      "published_at": "2026-12-24T09:25:31Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-25T01:45:10.264932Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
       "link_status": "dzen_link_missing"
     },
     {
@@ -538,9 +591,9 @@
       "comments": null,
       "status": "generation_error",
       "comment": "",
-      "attempts": 1,
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-24T16:25:02.523598Z",
+      "last_attempt_at": "2026-12-25T01:45:10.264932Z",
       "reason": "Не удалось подготовить комментарий"
     },
     {
