@@ -1097,6 +1097,54 @@
           "source_url": "https://zenodo.org/records/24733015"
         }
       ]
+    },
+    {
+      "key": "andreessen-horowitz",
+      "name": "Andreessen Horowitz (a16z)",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://jacksondahl.com/dialectic/martin-casado"
+        }
+      ]
+    },
+    {
+      "key": "chroma",
+      "name": "Chroma",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://www.trychroma.com/research/context-rot"
+        }
+      ]
+    },
+    {
+      "key": "world-labs",
+      "name": "World Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://worldlabs.ai/blog/atlas-paper"
+        }
+      ]
+    },
+    {
+      "key": "open-home-foundation",
+      "name": "Open Home Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://contributors.home-assistant.io/glossary/open-home-foundation/"
+        }
+      ]
     }
   ],
   "products": [
@@ -1806,6 +1854,10 @@
         {
           "article_id": "grok-bot-holiday-limits-20261223",
           "source_url": "https://docs.grok.com/x-subscription/grok-bot"
+        },
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://jacksondahl.com/dialectic/martin-casado"
         }
       ]
     },
@@ -3261,6 +3313,58 @@
         {
           "article_id": "ai-fabricated-scientific-citations-nature-20261223",
           "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "home-assistant",
+      "name": "Home Assistant",
+      "company": "open-home-foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://www.home-assistant.io/faq"
+        }
+      ]
+    },
+    {
+      "key": "mac-mini",
+      "name": "Mac mini",
+      "company": "apple",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        }
+      ]
+    },
+    {
+      "key": "ipad",
+      "name": "iPad",
+      "company": "apple",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        }
+      ]
+    },
+    {
+      "key": "atlas",
+      "name": "Atlas",
+      "company": "world-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "martin-casado-grokbot-smart-home-20261220",
+          "source_url": "https://worldlabs.ai/blog/atlas-paper"
         }
       ]
     }
