@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.livejournal_source import article_payload
+from scripts.livejournal_source import article_payload, site_link_map
 from scripts.site_rich_text import markdown_to_blocks
 
 
@@ -63,6 +63,25 @@ class SourceTests(unittest.TestCase):
         self.assertIn('<strong>текст</strong>', after)
         self.assertIn('Подпись &amp; детали', after)
         self.assertTrue(after.endswith('</lj-cut>'))
+
+    def test_approved_crosslink_to_site(self):
+        self.data["article_markdown"] += "\n\n[Kimi K3.2 Flash](https://dzen.ru/a/aypDh8-rWCRYwj74?utm_source=chatgpt.com) и [чужой материал](https://dzen.ru/a/ayRKItpA9EOJAGBT) и [источник](https://example.org/news)."
+        self.data["paragraphs"] = markdown_to_blocks(self.data["article_markdown"])
+        self.data["site_crosslinks"] = {"6b2a4387cfab582458c23ef8": "ai-models-day-20261222"}
+        self.save()
+        _, fields = article_payload(self.root, self.row)
+        event = fields["event"]
+        self.assertIn('href="https://iipike.ru/articles/ai-models-day-20261222/"', event)
+        self.assertNotIn("aypDh8-rWCRYwj74", event)
+        self.assertIn("Kimi K3.2 Flash", event)
+        self.assertIn('href="https://dzen.ru/a/ayRKItpA9EOJAGBT"', event)
+        self.assertIn('href="https://example.org/news"', event)
+
+    def test_crosslink_mapping_validation(self):
+        self.assertEqual(site_link_map({}), {})
+        for bad in ([], {"wrong": "demo"}, {"6b2a4387cfab582458c23ef8": "../secret"}):
+            with self.assertRaises(ValueError):
+                site_link_map({"site_crosslinks": bad})
 
     def test_missing_inline(self):
         (self.root / 'assets/editorial/inline/demo/one.webp').unlink()
