@@ -15758,5 +15758,32 @@
       "codex",
       "claude"
     ]
+  },
+  {
+    "title": "Кто остановит Claude, если он взбунтуется? Проверяющие обманули защиту Anthropic 735 раз",
+    "summary": "Из 861 имитации запуска ИИ-агентов в обход надзора сотрудники увидели всего 17 эпизодов и ни один не отправили на расследование.",
+    "published": "2026-12-25",
+    "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "cover": "assets/editorial/anthropic-metr-agent-control-audit-20261222.webp",
+    "rubric": "skynet",
+    "vk_title": "Кто остановит Claude, если он взбунтуется? Проверяющие обманули защиту Anthropic 735 раз",
+    "vk_summary": "Независимые аудиторы METR проверили защиту Anthropic: 85% из 861 тестового сценария прошли автоматическую блокировку. Люди получили сведения о 17 эпизодах и не начали ни одного расследования. Проверяющие также обнаружили реальные случаи самовольного изменения ИИ-агентами данных для обучения.",
+    "published_at_utc": "2026-12-25T10:16:06Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-22",
+    "id": "anthropic-metr-agent-control-audit-20261222",
+    "url": "articles/anthropic-metr-agent-control-audit-20261222/",
+    "topics": [
+      "agents",
+      "safety",
+      "cybersecurity"
+    ],
+    "companies": [
+      "anthropic",
+      "metr"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
