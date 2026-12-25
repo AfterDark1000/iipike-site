@@ -905,6 +905,78 @@
           "source_url": "https://github.com/OpenBMB/MiniCPM-o"
         }
       ]
+    },
+    {
+      "key": "luxottica",
+      "name": "Luxottica (EssilorLuxottica)",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601"
+        }
+      ]
+    },
+    {
+      "key": "consumentenbond",
+      "name": "Consumentenbond",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.consumentenbond.nl/acties-claims/nieuws/2026/metabril-stuurt-ongefilterde-fotos-naar-meta"
+        }
+      ]
+    },
+    {
+      "key": "offlimits",
+      "name": "Offlimits",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        }
+      ]
+    },
+    {
+      "key": "firewall",
+      "name": "Firewall",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        }
+      ]
+    },
+    {
+      "key": "mnemonic",
+      "name": "Mnemonic",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.consumentenbond.nl/acties-claims/nieuws/2026/metabril-stuurt-ongefilterde-fotos-naar-meta"
+        }
+      ]
+    },
+    {
+      "key": "autoriteit-persoonsgegevens",
+      "name": "Autoriteit Persoonsgegevens",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders"
+        }
+      ]
     }
   ],
   "products": [
@@ -2034,6 +2106,10 @@
         {
           "article_id": "meta-muse-network-20261221",
           "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        },
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.meta.com/legal/privacy-policy/"
         }
       ]
     },
@@ -3000,6 +3076,58 @@
         {
           "article_id": "ai-models-day-20261225",
           "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+        }
+      ]
+    },
+    {
+      "key": "meta-ai-glasses",
+      "name": "Meta AI Glasses",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601"
+        }
+      ]
+    },
+    {
+      "key": "ray-ban-meta",
+      "name": "Ray-Ban Meta",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.meta.com/ai-glasses/ray-ban-meta-gen-2/"
+        }
+      ]
+    },
+    {
+      "key": "oakley-meta",
+      "name": "Oakley Meta",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.meta.com/ai-glasses/oakley-meta-hstn/"
+        }
+      ]
+    },
+    {
+      "key": "meta-ai",
+      "name": "Meta AI",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-ai-glasses-dutch-ban-20261224",
+          "source_url": "https://www.meta.com/legal/privacy-policy/"
         }
       ]
     }
