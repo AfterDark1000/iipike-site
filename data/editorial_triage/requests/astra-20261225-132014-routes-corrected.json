@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1585,
+      "pool_id": "n-f7a38aa0f2ab37ad",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1586,
+      "pool_id": "n-33db535e530511d1",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1587,
+      "pool_id": "n-add133c0337b1919",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1588,
+      "pool_id": "n-6a61799d07b4bc45",
+      "lane": "long",
+      "decision": "linked_primary",
+      "group": "ai_leaders_control_20261223",
+      "group_primary": 1588
+    },
+    {
+      "sequence": 1589,
+      "pool_id": "n-3d8f06549cf0b946",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_leaders_control_20261223",
+      "group_primary": 1588
+    },
+    {
+      "sequence": 1590,
+      "pool_id": "n-c96faa3c88555b42",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1591,
+      "pool_id": "n-a6a6c79e8f3f3204",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1592,
+      "pool_id": "n-38c0d64b7763b300",
+      "lane": "hold",
+      "decision": "defer",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1593,
+      "pool_id": "n-f26cd5c099d78442",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1594,
+      "pool_id": "n-73d33e51dcf027f2",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1595,
+      "pool_id": "n-75e0302d78f5cb25",
+      "lane": "hold",
+      "decision": "manual",
+      "verification_reason": "Оригинальная публикация автора TinyRink недоступна в веб-поиске. Вторичные сообщения подтверждают обсуждение проекта, но демонстрация и детали ещё не сверены.",
+      "verification_task": "Открыть https://simedw.com/2026/12/23/tinyrink-ice-hockey/ или доступную авторскую копию, проверить дату, видео, возможности распознавания шайбы и игроков, озвучку и готовность приложения. Отделить демонстрацию автора от независимых результатов."
+    },
+    {
+      "sequence": 1596,
+      "pool_id": "n-f4a2494356501424",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1597,
+      "pool_id": "n-da2194e5d9378b21",
+      "lane": "long",
+      "decision": "hot"
+    }
+  ]
+}
