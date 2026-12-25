@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-25",
-  "source": "data/editorial_triage/requests/astra-20261225-132014-routes-corrected.json",
+  "source": "data/editorial_triage/requests/astra-20261225-132100-models-day-corrected.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -9449,19 +9449,25 @@
       "sequence": 1590,
       "pool_id": "n-c96faa3c88555b42",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261224",
+      "group_primary": 1575
     },
     {
       "sequence": 1591,
       "pool_id": "n-a6a6c79e8f3f3204",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261224",
+      "group_primary": 1575
     },
     {
       "sequence": 1592,
       "pool_id": "n-38c0d64b7763b300",
       "lane": "hold",
-      "decision": "defer"
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261224",
+      "group_primary": 1575
     },
     {
       "sequence": 1593,
