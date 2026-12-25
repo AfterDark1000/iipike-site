@@ -1958,6 +1958,10 @@
         {
           "article_id": "meta-muse-interests-ad-targeting-20261218",
           "source_url": "https://muse.ai/blog/muse-interests-connector"
+        },
+        {
+          "article_id": "meta-muse-network-20261221",
+          "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
         }
       ]
     },
@@ -2699,6 +2703,45 @@
         {
           "article_id": "grok-bot-holiday-limits-20261223",
           "source_url": "https://docs.grok.com/x-subscription/pricing"
+        }
+      ]
+    },
+    {
+      "key": "muse-network",
+      "name": "Muse Network",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-muse-network-20261221",
+          "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "key": "muse-spaces",
+      "name": "Muse Spaces",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-muse-network-20261221",
+          "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "key": "whatsapp",
+      "name": "WhatsApp",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "meta-muse-network-20261221",
+          "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
         }
       ]
     }
