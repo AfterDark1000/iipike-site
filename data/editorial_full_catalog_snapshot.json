@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "f5e173fef7a97526f8d1ff30a95907a3c3f5cac8",
-  "source_blob_sha": "a06c9cd9013ab61606a02542ca30a1d9446062af",
+  "source_commit": "d020fec0d5b31bdeddcaeb73f39afe66748bf6e8",
+  "source_blob_sha": "e1f88251799d73ca7c19589a05314cec9c5bd0b4",
   "snapshot_date": "2026-12-25",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Команда Grok Bot решила сделать пользователям два подарка на Новый год: новым подписчикам предлагают две недели бесплатного доступа, а тем, кто уже пользуется ИИ-агентом, увеличили недельные лимиты вдвое. 23 декабря компания разослала письма с предложением бесплатно попробовать тариф Premium. Акция продлится до 4 января. Получить 14 дней бесплатного доступа могут новые подписчики, но при регистрации придётся указать",
       "published_at_utc": "2026-12-25T10:17:57+00:00"
+    },
+    {
+      "dzen_id": "6b2da3cbdf70010ccaf64bfc",
+      "title": "Muse заведёт на пользователей досье для рекламы",
+      "dzen_url": "https://dzen.ru/a/ay2jy99wAQzK9kv8",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "С 22 декабря новым владельцам ИИ-помощника Muse с привязанными соцсетями автоматически подключают сбор интересов для рекламы. Ещё 7 декабря компания Meta* выпустила своего персонального агента Muse в Евросоюзе. Его создатели подчеркнули, что разговоры с помощником и данные из его виртуального компьютера не передаются в рекламные системы компании. Спустя 11 дней Meta представила функцию Interests, которая даст рекламн",
+      "published_at_utc": "2026-12-25T12:13:33+00:00"
     },
     {
       "dzen_id": "6b2d4c022169476665a51755",
