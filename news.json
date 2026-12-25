@@ -15856,5 +15856,33 @@
       "codex",
       "claude"
     ]
+  },
+  {
+    "title": "ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности",
+    "summary": "Нейросети достаточно показать немой ролик: она сама подберёт звуки, расставит их по кадрам и подправит громкость.",
+    "published": "2026-12-25",
+    "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "cover": "assets/editorial/openai-chatgpt-codex-sound-generation-20261223.webp",
+    "rubric": "news",
+    "vk_title": "ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности",
+    "vk_summary": "ChatGPT и Codex получили отдельную модель звука. Она умеет озвучивать видео, создавать шумы, музыку и речь. В тесте девять звуков появились с погрешностью менее 0,2 секунды. Тем временем пользователи Codex жалуются, что после обновления перестали получать редактируемые MIDI-файлы.",
+    "published_at_utc": "2026-12-25T14:43:45Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-23",
+    "id": "openai-chatgpt-codex-sound-generation-20261223",
+    "url": "articles/openai-chatgpt-codex-sound-generation-20261223/",
+    "topics": [
+      "audio",
+      "video",
+      "development"
+    ],
+    "companies": [
+      "openai"
+    ],
+    "products": [
+      "chatgpt",
+      "codex",
+      "gpt-6"
+    ]
   }
 ]
