@@ -15663,5 +15663,33 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты",
+    "summary": "На разработку программы для расчётов ушли десятки миллиардов токенов, а недельный лимит Claude у учёного закончился уже на третий день.",
+    "published": "2026-12-25",
+    "source_url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "cover": "assets/editorial/claude-axion-dark-matter-detector-20261222.webp",
+    "rubric": "news",
+    "vk_title": "Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты",
+    "vk_summary": "Физики из Беркли с помощью Claude разработали программу для проектирования детектора аксионов. По их расчётам, новую установку можно построить примерно вдвое дешевле прежнего проекта. Уменьшенный детектор CAL-Pathfinder уже строят.",
+    "published_at_utc": "2026-12-25T04:01:47Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-22",
+    "id": "claude-axion-dark-matter-detector-20261222",
+    "url": "articles/claude-axion-dark-matter-detector-20261222/",
+    "topics": [
+      "science",
+      "models",
+      "development"
+    ],
+    "companies": [
+      "anthropic",
+      "uc-berkeley"
+    ],
+    "products": [
+      "claude",
+      "claude-code"
+    ]
   }
 ]
