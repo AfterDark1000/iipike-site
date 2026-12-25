@@ -15785,5 +15785,38 @@
     "products": [
       "claude"
     ]
+  },
+  {
+    "title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
+    "summary": "Нейросеть с 26 миллиардами параметров уместили в файл размером 4,8 ГБ. Сбер открыл модель для перевода русского жестового языка, а китайские разработчики научили голосового помощника выполнять поручения прямо во время разговора.",
+    "published": "2026-12-25",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "cover": "assets/editorial/ai-models-day-20261225.webp",
+    "rubric": "news",
+    "vk_title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
+    "vk_summary": "Локальный ИИ на 4,8 ГБ, разговорный помощник с самостоятельными поручениями, переводчик русского жестового языка, редактируемая геометрия для Blender и другие релизы за 21–24 декабря.",
+    "published_at_utc": "2026-12-25T10:28:56Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-24",
+    "id": "ai-models-day-20261225",
+    "url": "articles/ai-models-day-20261225/",
+    "topics": [
+      "models",
+      "audio",
+      "engineering"
+    ],
+    "companies": [
+      "tencent",
+      "sber",
+      "openbmb",
+      "mistral",
+      "blender-foundation"
+    ],
+    "products": [
+      "minicpm",
+      "hy4-flash",
+      "sber-mira",
+      "blender"
+    ]
   }
 ]
