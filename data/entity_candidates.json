@@ -1145,6 +1145,18 @@
           "source_url": "https://contributors.home-assistant.io/glossary/open-home-foundation/"
         }
       ]
+    },
+    {
+      "key": "friend-global",
+      "name": "Friend Global",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "friend-ai-pendant-999-subscription-20261224",
+          "source_url": "https://friend.com/privacy/"
+        }
+      ]
     }
   ],
   "products": [
@@ -3365,6 +3377,45 @@
         {
           "article_id": "martin-casado-grokbot-smart-home-20261220",
           "source_url": "https://worldlabs.ai/blog/atlas-paper"
+        }
+      ]
+    },
+    {
+      "key": "friend-pendant",
+      "name": "Friend (ИИ-кулон)",
+      "company": "friend-global",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "friend-ai-pendant-999-subscription-20261224",
+          "source_url": "https://friend.com/pendant/"
+        }
+      ]
+    },
+    {
+      "key": "friend-chat",
+      "name": "Friend (ИИ-чат)",
+      "company": "friend-global",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "friend-ai-pendant-999-subscription-20261224",
+          "source_url": "https://friend.com/"
+        }
+      ]
+    },
+    {
+      "key": "iphone",
+      "name": "iPhone",
+      "company": "apple",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "friend-ai-pendant-999-subscription-20261224",
+          "source_url": "https://friend.com/pendant/"
         }
       ]
     }
