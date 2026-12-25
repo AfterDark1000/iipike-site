@@ -23773,7 +23773,7 @@
       "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
       "summary": "220 млрд параметров включая Engram, 12 млрд активных, 74,9% в OSWorld 2.1 по тестам Tencent (+6,8 пункта), улучшения работы с документами, таблицами и интерфейсами. Есть INT4.",
       "origin": "ХПИИ — контрольный прогон Астры",
-      "priority": "normal",
+      "priority": "high",
       "status": "queued",
       "added_at": "2026-12-24T18:28:19+00:00",
       "review_started_at": null,
