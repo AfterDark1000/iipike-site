@@ -1,0 +1,30 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:iipike.ru:skills/hpii-find-ai-tools",
+      "displayName": "HPII — Find AI tools / Подбор нейросетей",
+      "type": "application/agent-skills+md",
+      "url": "https://iipike.ru/skills/hpii-find-ai-tools/SKILL.md",
+      "description": "Discover recent AI tools and models for a task from the Russian-language HPII public archive. Produces a dated shortlist with primary sources, verified constraints and links, not a benchmarking or pricing guarantee.",
+      "capabilities": [
+        "FindAIModels",
+        "FindAITools",
+        "CompareVerifiedFeatures"
+      ],
+      "tags": [
+        "ai-tools",
+        "model-discovery",
+        "russian",
+        "open-models",
+        "read-only"
+      ],
+      "representativeQueries": [
+        "Подбери нейросеть для моей задачи, которая работает локально",
+        "Какая новая модель умеет озвучивать текст на русском без облака?",
+        "Find recent AI tools for a specific task with sources and deployment constraints",
+        "Which open AI models can run locally on my hardware?"
+      ]
+    }
+  ]
+}
