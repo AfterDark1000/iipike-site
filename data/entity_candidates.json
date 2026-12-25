@@ -837,6 +837,30 @@
           "source_url": "https://www.neonrated.com/film/artificial"
         }
       ]
+    },
+    {
+      "key": "harvard-medical-school",
+      "name": "Harvard Medical School",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-medical-advice-patient-resistance-20261224",
+          "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        }
+      ]
+    },
+    {
+      "key": "weill-cornell-medicine",
+      "name": "Weill Cornell Medicine",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-medical-advice-patient-resistance-20261224",
+          "source_url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        }
+      ]
     }
   ],
   "products": [
@@ -2612,6 +2636,10 @@
         {
           "article_id": "apollo-ai-retraining-sabotage-20261217",
           "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
+        },
+        {
+          "article_id": "ai-medical-advice-patient-resistance-20261224",
+          "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
         }
       ]
     },
@@ -2742,6 +2770,32 @@
         {
           "article_id": "meta-muse-network-20261221",
           "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "key": "gpt-5-5",
+      "name": "GPT-5.5",
+      "company": "openai",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-medical-advice-patient-resistance-20261224",
+          "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        }
+      ]
+    },
+    {
+      "key": "gemini-3-1-pro",
+      "name": "Gemini 3.1 Pro",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-medical-advice-patient-resistance-20261224",
+          "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
         }
       ]
     }
