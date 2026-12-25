@@ -13,6 +13,7 @@
     { name: "MAX", kind: "max", label: "Новости без шума", url: "https://max.ru/channel_iipike" },
     { name: "YouTube", kind: "youtube", label: "Видео и Shorts", url: "https://www.youtube.com/channel/UCCEtLy-Id7ynkGtI_M-OtUQ" },
     { name: "RuTube", kind: "rutube", label: "Видеоархив ХПИИ", url: "https://rutube.ru/channel/82377426" },
+    { name: "Живой Журнал", kind: "livejournal", label: "Блог ХПИИ", url: "https://iipike.livejournal.com/" },
     { name: "Instagram", kind: "instagram", label: "Публикации на паузе", url: "https://www.instagram.com/iipike.ai/", paused: true }
   ];
   // Copy checked against the single legal registry by test_social_footer.py.
@@ -58,6 +59,8 @@
     } else if (kind === "rutube") {
       shape(svg, "rect", {x:"2",y:"5",width:"20",height:"14",rx:"4",fill:"none",stroke:"currentColor","stroke-width":"2"});
       shape(svg, "path", {d:"m10 8 6 4-6 4Z",fill:"currentColor"});
+    } else if (kind === "livejournal") {
+      shape(svg, "text", {x:"12",y:"15.5","text-anchor":"middle","font-family":"Arial,sans-serif","font-weight":"900","font-size":"10.2",fill:"currentColor"}, "ЖЖ");
     } else if (kind === "instagram") {
       shape(svg, "rect", {x:"3",y:"3",width:"18",height:"18",rx:"5",fill:"none",stroke:"currentColor","stroke-width":"2"});
       shape(svg, "circle", {cx:"12",cy:"12",r:"4",fill:"none",stroke:"currentColor","stroke-width":"2"});

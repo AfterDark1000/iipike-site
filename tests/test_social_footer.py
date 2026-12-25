@@ -43,13 +43,18 @@ class SocialFooterTests(unittest.TestCase):
             "https://www.youtube.com/channel/UCCEtLy-Id7ynkGtI_M-OtUQ",
             "https://rutube.ru/channel/82377426",
             "https://www.instagram.com/iipike.ai/",
+            "https://iipike.livejournal.com/",
         ]
         for address in expected:
             self.assertIn('url: "' + address + '"', self.source)
-        self.assertEqual(len(re.findall(r'url: "https://', self.source)), 9)
+        self.assertEqual(len(re.findall(r'url: "https://', self.source)), 10)
         self.assertIn('kind: "rutube"', self.source)
         self.assertIn('kind === "rutube"', self.source)
         self.assertIn(".hpi-social-rutube", self.css)
+        self.assertIn('kind: "livejournal"', self.source)
+        self.assertIn('kind === "livejournal"', self.source)
+        self.assertIn(".hpi-social-livejournal", self.css)
+        self.assertIn(".hpi-social-grid{display:grid;grid-template-columns:repeat(5", self.css)
         self.assertNotIn("ссылка на канал уточняется", self.source)
         self.assertIn("paused: true", self.source)
 
