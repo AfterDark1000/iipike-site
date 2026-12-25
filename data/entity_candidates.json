@@ -11,6 +11,10 @@
         {
           "article_id": "sber-kandinsky-6-5-20261126",
           "source_url": "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
+        },
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/ai-forever/SignFlow-SLT"
         }
       ]
     },
@@ -247,6 +251,10 @@
         {
           "article_id": "ai-models-day-20261214",
           "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+        },
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
         }
       ]
     },
@@ -861,6 +869,42 @@
           "source_url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
         }
       ]
+    },
+    {
+      "key": "fermion-research",
+      "name": "Fermion Research",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/FermionResearch/Neutrino-2"
+        }
+      ]
+    },
+    {
+      "key": "loyal-ai",
+      "name": "Loyal AI",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B"
+        }
+      ]
+    },
+    {
+      "key": "modelbest",
+      "name": "ModelBest",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ]
     }
   ],
   "products": [
@@ -1264,6 +1308,10 @@
         {
           "article_id": "ai-models-day-20261210-14",
           "source_url": "https://thinkingmachines.ai/news/inkling-2-mini-base"
+        },
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/FermionResearch/Neutrino-2"
         }
       ]
     },
@@ -2796,6 +2844,162 @@
         {
           "article_id": "ai-medical-advice-patient-resistance-20261224",
           "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+        }
+      ]
+    },
+    {
+      "key": "neutrino-2",
+      "name": "Neutrino-2",
+      "company": "fermion-research",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/FermionResearch/Neutrino-2"
+        }
+      ]
+    },
+    {
+      "key": "loyal-puli-1-5",
+      "name": "Loyal Puli 1.5",
+      "company": "loyal-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B"
+        }
+      ]
+    },
+    {
+      "key": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "company": "meta",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B"
+        }
+      ]
+    },
+    {
+      "key": "minicpm-o-5-5",
+      "name": "MiniCPM-o 5.5",
+      "company": "openbmb",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ]
+    },
+    {
+      "key": "cpm-o-desktop",
+      "name": "CPM-o Desktop",
+      "company": "openbmb",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/OpenBMB/CPM-o-Desktop"
+        }
+      ]
+    },
+    {
+      "key": "hy4-1-flash",
+      "name": "Hy4.1 flash",
+      "company": "tencent",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/tencent/Hy4.1-flash"
+        }
+      ]
+    },
+    {
+      "key": "workbuddy",
+      "name": "WorkBuddy",
+      "company": "tencent",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/tencent/Hy4.1-flash"
+        }
+      ]
+    },
+    {
+      "key": "sage-ncp-preview-9b-blender",
+      "name": "Sage-NCP-Preview-9B-Blender",
+      "company": "shanghai-ai-laboratory",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender"
+        }
+      ]
+    },
+    {
+      "key": "sensenova-decision-4b",
+      "name": "SenseNova Decision 4B",
+      "company": "sensetime",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+        }
+      ]
+    },
+    {
+      "key": "signflow-slt",
+      "name": "SignFlow-SLT",
+      "company": "sber",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/ai-forever/SignFlow-SLT"
+        }
+      ]
+    },
+    {
+      "key": "signflow-slt2",
+      "name": "SLT2",
+      "company": "sber",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://github.com/ai-forever/SignFlow-SLT"
+        }
+      ]
+    },
+    {
+      "key": "voxtral-3-1",
+      "name": "Voxtral 3.1",
+      "company": "mistral",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261225",
+          "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
         }
       ]
     }
