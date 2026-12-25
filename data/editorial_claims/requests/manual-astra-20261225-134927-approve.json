@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261225-134927.json",
+  "human_authorized": true,
+  "pool_id": "n-c25d7c5d49903765",
+  "pool_sequence": 1575,
+  "claimed_at": "2026-12-25T08:50:02.814252+00:00",
+  "expected_note": "25.12.2026. От Астры. Готов выпуск «Нейросети дня» 21–24 декабря из восьми подтверждённых релизов: 1575–1579, 1590–1592, новые открытые веса SignFlow-SLT и компактные Neutrino-2/Puli. Google Docs, соцверсии, два точных Dzen-соответствия и карточка кандидатов: https://docs.google.com/document/d/1KHTp99ZUP6U9gQSWIpenEQHsfvS9a6iLIFOMCTptpBw/edit. На утверждении главреда.",
+  "note": "25.12.2026. От Астры. Главред утвердил выпуск «Нейросети дня, 25 декабря» (8 новинок). Текст и соцверсии сохранены, кандидаты справочника учтены; ждёт обложку.",
+  "article_id": "ai-models-day-20261225",
+  "story_sha": "a1c818cbc8144823817988886520ccea309418f0",
+  "included_pool_ids": []
+}
