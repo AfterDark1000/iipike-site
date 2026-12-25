@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "feb8b1d8ac7b23aff1bd64d2e86192de217cf8a1",
-  "source_blob_sha": "f6fc1480718eb7c22cd3aa9f3edfdbbd548d4b0d",
-  "snapshot_date": "2026-12-24",
+  "source_commit": "eb6802a121e6e0fc7adcca5894163b7eab3d3cd4",
+  "source_blob_sha": "549865b7c20e6b6d3bea3e617703f1df6f4323e4",
+  "snapshot_date": "2026-12-25",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения...",
       "published_at_utc": "2026-12-23T15:53:58+00:00"
+    },
+    {
+      "dzen_id": "6b2b55a0df70010ccae6a2ec",
+      "title": "70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada",
+      "dzen_url": "https://dzen.ru/a/aytVoN9wAQzK5qLs",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Инженер OpenAI отправил нейросети всего 88 сообщений, чтобы создать программу, которая выполняет чужой код внутри приложений компании. 21 декабря OpenAI представила GPT-Ada и открыла доступ первым участникам программы Voyager...",
+      "published_at_utc": "2026-12-25T02:12:14+00:00"
     },
     {
       "dzen_id": "6b2b1dabcfab582458c51e00",
