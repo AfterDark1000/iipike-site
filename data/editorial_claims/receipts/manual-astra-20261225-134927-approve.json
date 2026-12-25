@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261225-134927-approve.json",
+  "request_sha256": "5c06ba8b92861bebffd72dfed9a6669fd98aff94b43ea1ad8a24f965b5ee5f52",
+  "worker": "hpii-manual-editor",
+  "status": "rejected",
+  "error": "Ready collection approval requires all registered members"
+}
