@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261225-134927-approve-group.json",
+  "request_sha256": "558951cf36b7a4941c886c963dd7038f44ab37eb19642f36e7abbfcd880cda4d",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-c25d7c5d49903765",
+  "pool_sequence": 1575,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-25T08:50:02.814252+00:00",
+  "note": "25.12.2026. От Астры. Главред утвердил выпуск «Нейросети дня, 25 декабря» (8 новинок). Текст и соцверсии сохранены, кандидаты справочника учтены; ждёт обложку.",
+  "merged_members": [
+    {
+      "pool_id": "n-79bde01e72b89b22",
+      "pool_sequence": 1576,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-dc87e463d8a7e11f",
+      "pool_sequence": 1577,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-9865a14d2d60f393",
+      "pool_sequence": 1578,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-15500406b173323a",
+      "pool_sequence": 1579,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-c96faa3c88555b42",
+      "pool_sequence": 1590,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-a6a6c79e8f3f3204",
+      "pool_sequence": 1591,
+      "article_id": "ai-models-day-20261225"
+    },
+    {
+      "pool_id": "n-38c0d64b7763b300",
+      "pool_sequence": 1592,
+      "article_id": "ai-models-day-20261225"
+    }
+  ]
+}
