@@ -1,4 +1,5 @@
 """Adapt approved site articles without Dzen-specific exclusions or CTA."""
+import base64
 import datetime as dt
 import html
 import json
@@ -8,6 +9,22 @@ from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asse
 from scripts.livejournal_delivery import payload
 
 BASE = "https://iipike.ru/"
+
+
+def site_link_map(data):
+    """Use only the human-approved Dzen ID -> site slug crosslinks."""
+    mapping = data.get("site_crosslinks", {})
+    if not isinstance(mapping, dict):
+        raise ValueError("Invalid site crosslinks")
+    links = {}
+    for dzen_id, slug in mapping.items():
+        if not isinstance(dzen_id, str) or not re.fullmatch(r"[0-9a-fA-F]{24}", dzen_id):
+            raise ValueError("Invalid crosslink Dzen ID")
+        if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            raise ValueError("Invalid crosslink site slug")
+        token = base64.urlsafe_b64encode(bytes.fromhex(dzen_id)).decode("ascii")
+        links["https://dzen.ru/a/" + token] = BASE + "articles/" + slug + "/"
+    return links
 
 
 def article_payload(root, row, *, private=True):
@@ -41,7 +58,7 @@ def article_payload(root, row, *, private=True):
                 raise ValueError("Missing inline image")
             if block["alt"].strip():
                 inserts[index] = '<p><i>' + html.escape(block["alt"]) + '</i></p>'
-    body = render_blocks(blocks, after_blocks=inserts) + "</lj-cut>"
+    body = render_blocks(blocks, site_links=site_link_map(data), after_blocks=inserts) + "</lj-cut>"
     primary = data.get("source_url")
     if primary != row.get("source_url"):
         raise ValueError("Inconsistent primary source")
