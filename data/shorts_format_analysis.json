@@ -1,211 +1,155 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-23T09:08:18Z",
-  "status": "ok",
+  "generated_at_utc": "2026-12-25T09:31:51Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "ukZy_W4HpBs",
-      "url": "https://www.youtube.com/shorts/ukZy_W4HpBs",
-      "title": "Paras ka 3D pen🥲🔥 #shorts #indian #comedy #3dpenart #funny #trending",
-      "channel": "Paras the fun",
-      "published_at": "2026-12-16T13:20:21Z",
-      "duration_seconds": 30,
-      "views": 1072859,
-      "likes": 5414,
-      "subscribers": 86900,
+      "id": "FD5b5Z_ffsI",
+      "url": "https://www.youtube.com/shorts/FD5b5Z_ffsI",
+      "title": "Transform Your Home with These Cool Tools! #shorts #gadgets\"116",
+      "channel": "ADALHAT Comedy 2.0",
+      "published_at": "2026-12-21T14:30:12Z",
+      "duration_seconds": 49,
+      "views": 567058,
+      "likes": 4048,
+      "subscribers": 16100,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-23T09:08:18Z",
+      "statistics_checked_at": "2026-12-25T09:31:51Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 1114.6,
-      "rank_score": 15.07,
+      "growth_views_per_hour": 1318.7,
+      "rank_score": 15.92,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "A young man in glasses and a beige jacket demonstrates a pink 3D pen, drawing various objects on paper like text, phone case, glasses, ring, and heart, interacting with other people who react to the items.",
-        "observed_audio": "Voiceover in Hindi, comedic background music, sound effects corresponding to actions.",
-        "hook_0_3s": "A young man excitedly presents a pink 3D pen, inserting filament and drawing directly on a surface.",
+        "observed_visuals": "Скетч в декорациях кабинета врача, где актер в белом халате ведет диалог с пациентом, чередующийся со смеющимися в студии известными людьми",
+        "observed_audio": "Диалог на хинди в комедийной манере, звуковые эффекты сменяются закадровым смехом и реакцией аудитории",
+        "hook_0_3s": "Доктор за столом в больничном антураже резко реагирует на появление пациента под быстрый монтаж",
         "timeline": [
           {
             "time": "00:00",
-            "visible_action": "Young man holding a pink 3D pen and showing it to the camera.",
-            "editing": "Direct cut",
+            "visible_action": "Пациент подходит к столу доктора",
+            "editing": "склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:02",
-            "visible_action": "Man shows bundles of colored filament.",
-            "editing": "Quick cut",
+            "time": "00:01",
+            "visible_action": "Лицо женщины в студии со смехом",
+            "editing": "склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:06",
-            "visible_action": "Man draws letters on white paper with the 3D pen.",
-            "editing": "Cut to close-up",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:11",
-            "visible_action": "Man creates a phone cover using plastic filament.",
-            "editing": "Jump cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:14",
-            "visible_action": "Another man enters demanding his glasses back.",
-            "editing": "Scene transition cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:17",
-            "visible_action": "Drawing replacement glasses with the 3D pen.",
-            "editing": "Quick cuts",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:23",
-            "visible_action": "Making a ring and handing it over.",
-            "editing": "Jump cut",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:28",
-            "visible_action": "Drawing a heart shape with an arrow.",
-            "editing": "Final cut",
+            "time": "00:03",
+            "visible_action": "Доктор за столом выписывает рецепт",
+            "editing": "склейка",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Rapid DIY demonstration skit where a creator solves fictional everyday problems using a gadget with humorous reactions.",
-        "transfer_to_hpii": "Demonstrating abstract AI capabilities by 'drawing' solutions to complex problems in real-time with rapid visual transitions and comedic character reactions.",
-        "what_not_to_copy": "Literal crafting content, 3D pens, and non-AI related skits.",
-        "limitations": "Translations of spoken Hindi are inferred from visual context.",
+        "format_mechanic": "Резкие комические диалоги с перебивками на реакцию зала/звезд",
+        "transfer_to_hpii": "Использование контраста «серьезная экспертная тема (ИИ) + абсурдная бытовая реакция» для разбора новостей об искусственном интеллекте",
+        "what_not_to_copy": "Дословный сценарий и старые шутки про медицину",
+        "limitations": "Слабый темп переходов при 1 FPS нарезке",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-23T09:08:23Z",
+      "analyzed_at_utc": "2026-12-25T09:31:57Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "sp_Rr4DGsSI",
-      "url": "https://www.youtube.com/shorts/sp_Rr4DGsSI",
-      "title": "😱 This Unexpected Trick Reveals an Amazing Secret! 💧🔥",
-      "channel": "Mk Skill Zone",
-      "published_at": "2026-12-20T11:49:32Z",
-      "duration_seconds": 22,
-      "views": 20641,
-      "likes": 101,
-      "subscribers": 283,
+      "id": "YoyuWiikdFc",
+      "url": "https://www.youtube.com/shorts/YoyuWiikdFc",
+      "title": "Why Ice Gets Stuck to Your Tongue 🥶 #shorts  #animation",
+      "channel": "Stern VII Shorts",
+      "published_at": "2026-12-20T23:30:19Z",
+      "duration_seconds": 31,
+      "views": 25521,
+      "likes": 136,
+      "subscribers": 97,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-23T09:08:18Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 2.6,
-      "rank_score": 8.93,
-      "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Man holding a green plastic canister, dipping it into water, then placing it over a metal pot on the grass. Water pours through a hole in the canister. Later, the metal pot is lifted to reveal wrapped candies, which are unwrapped.",
-        "observed_audio": "Sound of water splashing, pouring, bubbling, and ASMR-style rustling and crackling noises.",
-        "hook_0_3s": "A hand dips a green plastic canister into a pond, filling it with water and immediately lifting it up.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:02",
-            "visible_action": "Man dips and fills a green plastic canister in water.",
-            "editing": "Continuous shot",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:03 - 00:05",
-            "visible_action": "Water pours out of a hole in the side of the canister.",
-            "editing": "Cut to holding canister above water",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:06 - 00:09",
-            "visible_action": "Canister placed on top of a metal pot on the grass, water streaming into it.",
-            "editing": "Cut to placement on grass",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:10 - 00:14",
-            "visible_action": "Metal pot is lifted, revealing candies spilling out. Hands unwrap a candy.",
-            "editing": "Cut to reveal and unwrapping",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:15 - 00:21",
-            "visible_action": "Hole in canister is plugged, water poured out normally, thumbs up shown.",
-            "editing": "Cut to final demonstration",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "DIY magic trick or transformation illusion with ASMR sounds, revealing a hidden item under a common object.",
-        "transfer_to_hpii": "Demonstrating how complex AI features or deepfakes emerge unexpectedly from simple data inputs, capturing immediate user attention.",
-        "what_not_to_copy": "Literal water and candy tricks, low-production outdoor DIY format.",
-        "limitations": "Subjective interpretation of magical/hidden elements.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-23T09:08:29Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "Jj2I-2cbwsk",
-      "url": "https://www.youtube.com/shorts/Jj2I-2cbwsk",
-      "title": "Why Does Your Stomach Growl? #stickman #animation #science #facts #brain #humanbody #funfacts #carto",
-      "channel": "DoodleStick Toons",
-      "published_at": "2026-12-23T07:13:06Z",
-      "duration_seconds": 27,
-      "views": 889,
-      "likes": 10,
-      "subscribers": 33,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-23T09:08:18Z",
+      "statistics_checked_at": "2026-12-25T09:31:51Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
       "growth_views_per_hour": null,
-      "rank_score": 6.65,
-      "viral_status": "unconfirmed",
+      "rank_score": 8.11,
+      "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "3D-анимация человека и розовой анатомической модели желудка/кишечника в помещении с желтыми концентрическими кругами в области живота и всплывающими титрами.",
-        "observed_audio": "Голос за кадром на английском языке объясняет природу звуков в желудке, фоновая музыка.",
-        "hook_0_3s": "Анимация мужского торса с 3D-моделью внутренних органов и желтыми кольцами на фоне, сопровождаемая фразой о пропуске обеда.",
+        "observed_visuals": "Animated chef character interacting with ice cubes, zooming into scientific explanation of freezing and melting processes on a tongue.",
+        "observed_audio": "Voiceover explaining the physics and biology behind why an ice cube sticks to the tongue, accompanied by upbeat background music.",
+        "hook_0_3s": "Animated chef with a long tongue and an ice cube sliding off it instantly.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Демонстрация 3D-модели человека и органов пищеварения, появление желтых анимированных кругов на животе.",
-            "editing": "Прямая склейка без эффектов.",
+            "time": "00:00",
+            "visible_action": "Animated chef shows an ice cube sliding off his tongue",
+            "editing": "Direct shot with dynamic text captions",
             "confidence": "seen"
           },
           {
-            "time": "00:04 - 00:15",
-            "visible_action": "Показ крупным планом работы розовой модели желудка, сокращений и перемещения жидкости.",
-            "editing": "Смена ракурса камеры.",
+            "time": "00:03",
+            "visible_action": "Chef shows another ice cube getting stuck to his tongue",
+            "editing": "Cut to character reaction shot",
             "confidence": "seen"
           },
           {
-            "time": "00:16 - 00:26",
-            "visible_action": "Возврат к фигуре персонажа, демонстрация стопки сэндвичей в руке как иллюстрации еды.",
-            "editing": "Появление объекта сэндвичей на монтаже.",
+            "time": "00:07",
+            "visible_action": "Refrigerator opens to show ice cubes inside",
+            "editing": "Camera pan to a red fridge",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:14",
+            "visible_action": "Microscopic 3D animation showing heat transfer and ice bridge formation on tissue",
+            "editing": "Zoom-in transition into scientific visualization",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:27",
+            "visible_action": "Return to the chef character with the ice cube",
+            "editing": "Cut back to main animated scene",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Научно-популярный 3D-эксплейнер с наглядной визуализацией внутренних процессов организма и субтитрами для удержания внимания.",
-        "transfer_to_hpii": "Использовать 3D-моделирование и метафору внутренней уборки (уборочная машина ИИ) для объяснения того, как алгоритмы очищают базы данных в фоновом режиме, когда нет активных запросов.",
-        "what_not_to_copy": "Буквальное копирование 3D-моделей анатомии человека и тему работы желудка.",
-        "limitations": "Аудиоречь и текст на английском языке, переведены для анализа. Часть мелких деталей анимации может пропадать при дискретизации.",
+        "format_mechanic": "Explaining a counterintuitive everyday physics phenomenon through animated character storytelling backed by a scientific micro-visualization.",
+        "transfer_to_hpii": "Break down a complex AI breakthrough or error by visualizing the internal mechanics step-by-step using a relatable macro-to-micro analogy.",
+        "what_not_to_copy": "Literal animation styles of cartoon chefs and tongue-sticking visuals.",
+        "limitations": "Audio lyrics and exact voiceover words are summarized, not fully transcribed word-for-word.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-23T09:08:36Z",
+      "analyzed_at_utc": "2026-12-25T09:32:00Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
+    },
+    {
+      "id": "VzIt8AjNdhM",
+      "url": "https://www.youtube.com/shorts/VzIt8AjNdhM",
+      "title": "🌶️ The Impossible Giant Chili Surprise",
+      "channel": "up wali indu vlogs",
+      "published_at": "2026-12-24T08:30:00Z",
+      "duration_seconds": 11,
+      "views": 88,
+      "likes": 1,
+      "subscribers": 1050,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-25T09:31:51Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": null,
+      "rank_score": 1.57,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "VzIt8AjNdhM",
+      "code": "analysis_failed"
+    }
+  ]
 }
