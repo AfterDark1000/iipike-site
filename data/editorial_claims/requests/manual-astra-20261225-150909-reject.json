@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "action": "reject",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261225-150909.json",
+  "pool_id": "n-7758c04a629331bf",
+  "pool_sequence": 568,
+  "claimed_at": "2026-12-25T10:09:46.873506+00:00",
+  "expected_note": "",
+  "note": "25.12.2026. От Астры. Устаревший сюжет от 24.11.2026: OpenAI сообщала о кандидатах, а не открытых планетах (https://openai.com/index/searching-for-distant-planets-with-astra/). Декабрьская независимая перепроверка воспроизвела сигналы обеих звёзд, но не установила их планетную природу (https://skydex.org/kepler-ai-search-two-planet-candidates-recheck). Подтверждения открытия в свежих источниках не найдено. Отклонено как самостоятельная бомбическая новость; при официальном подтверждении планеты — новый инфоповод."
+}
