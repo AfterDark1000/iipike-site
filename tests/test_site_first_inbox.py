@@ -317,6 +317,29 @@ class SiteFirstInboxTests(unittest.TestCase):
         automatic = stage(self.root, ID, now=UTC, apply=False)
         self.assertIsInstance(automatic["topics"], list)
 
+    def test_overflow_topics_are_capped_in_priority_order_without_rewriting_story(self):
+        self.story["topics"] = ["agents", "safety", "cybersecurity", "models"]
+        self.save_story()
+        source = self.story_path.read_bytes()
+        self.save_cover()
+        selected = ["agents", "safety", "cybersecurity"]
+        self.assertEqual(validate_story(self.root, ID, today=UTC.date())["topics"], selected)
+        self.assertEqual(stage(self.root, ID, now=UTC, apply=False)["topics"], selected)
+        self.assertEqual(self.story_path.read_bytes(), source)
+        from scripts.site_topics import validate_topics
+        with self.assertRaisesRegex(ValueError, "at most three"):
+            validate_topics(self.story["topics"])
+
+    def test_overflow_topics_never_hide_invalid_tail(self):
+        for tail, error in (("unknown-topic", "Unknown topic"),
+                            ("agents", "Repeated topic"),
+                            (None, "Unknown topic")):
+            with self.subTest(tail=tail):
+                self.story["topics"] = ["agents", "safety", "models", tail]
+                self.save_story()
+                with self.assertRaisesRegex(ValueError, error):
+                    validate_story(self.root, ID, today=UTC.date())
+
     def test_optional_schedule_must_have_explicit_ekaterinburg_offset(self):
         self.story["site_publish_at"] = "2026-11-06T14:00:00+05:00"
         self.save_story()

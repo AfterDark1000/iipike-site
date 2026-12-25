@@ -26,7 +26,7 @@ from scripts.publish_approved_article import approved_article, publish, validate
 from scripts.site_rubrics import RUBRICS
 from scripts.site_rich_text import validate_blocks, markdown_to_blocks, IMAGE_SOURCE, IMAGE_LINE, image_asset, dzen_external_links, dzen_cta
 from scripts.site_related import explicit_site_crosslinks
-from scripts.site_topics import validate_topics, infer_topics
+from scripts.site_topics import validate_topics, infer_topics, MAX_TOPICS
 from scripts.site_entities import load_registry, validate_editor_entities
 
 EDITORIAL_TZ = ZoneInfo("Asia/Yekaterinburg")
@@ -73,6 +73,22 @@ def published_markdown_matches(original, published, story_id):
     return index == len(before)
 
 
+def normalize_inbox_topics(values):
+    """Treat topic order as priority; cap only valid, distinct editorial keys.
+
+    Never hide an unknown or repeated key beyond the displayed limit. The
+    canonical publisher still requires at most MAX_TOPICS, and the inbound
+    story file (including its approved text) is never rewritten here.
+    """
+    if not isinstance(values, list) or len(values) <= MAX_TOPICS:
+        return validate_topics(values)
+    for key in values:
+        validate_topics([key])
+    if len(set(values)) != len(values):
+        raise ValueError("Repeated topic key")
+    return validate_topics(values[:MAX_TOPICS])
+
+
 def validate_story(root, story_id, *, today=None, allow_published=False):
     if not isinstance(story_id, str) or len(story_id) > 72 or not STORY_ID.fullmatch(story_id):
         raise ValueError("Invalid stable editorial ID")
@@ -103,7 +119,7 @@ def validate_story(root, story_id, *, today=None, allow_published=False):
     for name, limit in (("summary", 1500), ("section", 120), ("source_title", 500)):
         required_text(data, name, limit)
     if "topics" in data:
-        validate_topics(data["topics"])
+        data["topics"] = normalize_inbox_topics(data["topics"])
     if "companies" in data or "products" in data:
         validate_editor_entities(load_registry(ROOT), data.get("companies"), data.get("products"))
     original = required_text(data, "source_url", 2000)
