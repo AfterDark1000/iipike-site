@@ -977,6 +977,126 @@
           "source_url": "https://autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders"
         }
       ]
+    },
+    {
+      "key": "cornell-university",
+      "name": "Cornell University",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "berkeley-haas",
+      "name": "Haas School of Business",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "ucla",
+      "name": "University of California, Los Angeles",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "name": "Nature",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "arxiv",
+      "name": "arXiv",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "biorxiv",
+      "name": "bioRxiv",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "ssrn",
+      "name": "SSRN",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "pubmed-central",
+      "name": "PubMed Central",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "key": "iclr",
+      "name": "ICLR",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/"
+        }
+      ]
+    },
+    {
+      "key": "zenodo",
+      "name": "Zenodo",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://zenodo.org/records/24733015"
+        }
+      ]
     }
   ],
   "products": [
@@ -3128,6 +3248,19 @@
         {
           "article_id": "meta-ai-glasses-dutch-ban-20261224",
           "source_url": "https://www.meta.com/legal/privacy-policy/"
+        }
+      ]
+    },
+    {
+      "key": "google-scholar",
+      "name": "Google Scholar",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-25",
+      "evidence": [
+        {
+          "article_id": "ai-fabricated-scientific-citations-nature-20261223",
+          "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
         }
       ]
     }
