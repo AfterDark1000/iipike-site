@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e3efd1d565d573599e1c2b0c6e95554f46afcbce",
-  "source_blob_sha": "be45ef8cc5de7abdbeaa5f314e8b4f28a50d9c76",
+  "source_commit": "a1483df950164d86498b9501554746b7d286d517",
+  "source_blob_sha": "77a38edb0eefb43c9d3a426857426d9b0e4a56a8",
   "snapshot_date": "2026-12-26",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Нейросеть уже готова сходить за вас на Госуслуги, заполнить заявление и выяснить, какие коммунальные счета остались неоплаченными. 24 декабря Яндекс выпустил режим «Действуй на сайтах». Алиса AI получила возможность управлять Яндекс Браузером на компьютере человека...",
       "published_at_utc": "2026-12-26T08:24:51+00:00"
+    },
+    {
+      "dzen_id": "6b2eb64415365648fa39a82b",
+      "title": "Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов",
+      "dzen_url": "https://dzen.ru/a/ay62RBU2Vkj6Oagr",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Разработчик устроил соревнование между Claude, GPT и Gemini, в котором победителя определили по времени, проведённому людьми за играми. Любитель игр по имени Себ запустил проект Arcay, чтобы проверить, какая нейросеть способна увлечь геймеров надолго...",
+      "published_at_utc": "2026-12-26T16:29:52+00:00"
     },
     {
       "dzen_id": "6b2e966e2169476665a99200",
