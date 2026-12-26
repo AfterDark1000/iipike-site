@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 from scripts.livejournal_guard import exclusive_run, verify_public_page
 from scripts.livejournal_source import article_payload
+from scripts.livejournal_tags import load_registry
 from scripts.site_rich_text import image_asset
 
 API = "https://api.github.com/repos/AfterDark1000/iipike-site"
@@ -102,7 +103,8 @@ class Snapshot:
             raise ValueError("Too many inline images for pilot")
         for path in [cover, *sorted(images)]:
             save(path, 12_000_000)
-        return article_payload(root, row, private=True)
+        registry = load_registry(self) if data.get("companies") or data.get("products") else {}
+        return article_payload(root, row, private=True, registry=registry)
 
 
 def choose(rows, *, since, now, preview_latest=False):
