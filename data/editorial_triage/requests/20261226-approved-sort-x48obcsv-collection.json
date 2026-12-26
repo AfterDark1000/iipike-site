@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_upsert",
+  "collection": {
+    "group": "ai_models_day_20261223_25",
+    "title": "Нейросети дня, 23–25 декабря: десятиминутные песни, поиск по фотографиям и другие новинки",
+    "state": "collecting",
+    "primary_sequence": 1598,
+    "members": [
+      {
+        "sequence": 1598,
+        "pool_id": "n-6e0404ff30609dc1"
+      },
+      {
+        "sequence": 1609,
+        "pool_id": "n-ae26978d53758826"
+      },
+      {
+        "sequence": 1610,
+        "pool_id": "n-08ed59069cfeaab7"
+      },
+      {
+        "sequence": 1611,
+        "pool_id": "n-82adbb6622b327e2"
+      },
+      {
+        "sequence": 1612,
+        "pool_id": "n-8f8555b73e1b4292"
+      },
+      {
+        "sequence": 1613,
+        "pool_id": "n-bbc9f70e777a5d3f"
+      }
+    ],
+    "note": "Согласованный накопитель за 23–25 декабря 2026, продолжаем пополнять; предыдущий выпуск уже закрыт. HappyShrimp 2.0: китайский регион, правка текста/мелодии; Agent-Venus, Ling и Uni-Merge — карточки моделей, авторские оценки не независимы; DeepSeek — функция API; Gemini Helium for cyber — отдельное обновление 23 декабря для одобренных участников Fairwind, не повтор базовой модели №1473. Перед открытием проверить дополнения, доступность и утверждение главреда."
+  }
+}
