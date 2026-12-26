@@ -1,5 +1,6 @@
 """Build and deliver one verified article; never replay an uncertain POST."""
 import hashlib
+import re
 from datetime import datetime
 from urllib.parse import urlsplit
 from .livejournal_client import decode_text
@@ -20,11 +21,17 @@ def payload(title, body, source_url, published_at, tags="", private=True):
                 props=dict(taglist=tags, opt_preformatted=1))
 
 
+def lj_inline_images(event):
+    """Remove only the site wrapper around a single inline image."""
+    return re.sub(r'<figure class="editorial-inline-figure">(<img\b[^<>]*>)</figure>', r'\1', event)
+
+
 def equivalent_event(actual, expected):
-    """Allow only the observed LJ HTML encoding of an en dash."""
+    """Allow observed dash encoding and removal of the inline image wrapper."""
     if not isinstance(actual, str) or not isinstance(expected, str):
         return False
-    return actual.replace("&ndash;", "\u2013") == expected.replace("&ndash;", "\u2013")
+    return actual.replace("&ndash;", "\u2013") == expected.replace("&ndash;", "\u2013") or (
+        actual.replace("&ndash;", "\u2013") == lj_inline_images(expected).replace("&ndash;", "\u2013"))
 
 
 def matches(record, fields):
