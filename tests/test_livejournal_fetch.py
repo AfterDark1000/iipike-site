@@ -75,12 +75,13 @@ class FetchTests(unittest.TestCase):
                    title="Тест",published_at_utc="2026-12-24T10:01:00Z",
                    source_url="https://example.org/news")
         data = dict(row,slug="demo",status="approved",approved_by="human",
-                    article_markdown=md,paragraphs=markdown_to_blocks(md))
+                    article_markdown=md,paragraphs=markdown_to_blocks(md), companies=["xai"], topics=["agents"])
         contents = {"articles/demo/index.html":b"<html/>",
                     "content/approved/demo.json":json.dumps(data).encode(),
-                    row["cover"]:b"cover"}
+                    row["cover"]:b"cover", "data/entity_registry.json":json.dumps({"schema_version":1,"companies":[{"key":"xai","name":"xAI"}]}).encode()}
         with tempfile.TemporaryDirectory() as tmp, patch.object(snap,"read",side_effect=lambda p,l:contents[p]):
             _, fields = snap.prepare(Path(tmp), row)
             self.assertEqual(fields["security"], "private")
+            self.assertEqual(fields["props"]["taglist"], "xAI, ИИ-агенты")
             self.assertIn("https://iipike.ru/articles/other/", fields["event"])
             self.assertNotIn("Источник:", fields["event"])
