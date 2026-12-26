@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 519
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 520
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **26.12.2026 15:32 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **26.12.2026 17:46 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-artificial-altman-film-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 17:37 (Усть-Катав)**; пауза до 26.12.2026 17:32 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amazon-artificial-altman-film-20261224.webp) |
-| **2** | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 19:37 (Усть-Катав)**; пауза до 26.12.2026 17:32 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
+| **1** | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 19:52 (Усть-Катав)**; пауза до 26.12.2026 19:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -32,6 +31,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://iipike.ru/articles/amazon-artificial-altman-film-20261224/) | 26.12.2026 17:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amazon-artificial-altman-film-20261224.webp) |
 | [Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT](https://iipike.ru/articles/newsweek-openai-publisher-class-action-20261217/) | 26.12.2026 15:32 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/newsweek-openai-publisher-class-action-20261217.webp) |
 | [За нижнюю полку в поезде теперь придётся побороться с нейросетью](https://iipike.ru/articles/ai-ticket-scalping-russia-20261217/) | 26.12.2026 13:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-ticket-scalping-russia-20261217.webp) |
 | [Нейросети придумали, как не дать учёным себя перевоспитать](https://iipike.ru/articles/apollo-ai-retraining-sabotage-20261217/) | 26.12.2026 11:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apollo-ai-retraining-sabotage-20261217.webp) |
