@@ -69,5 +69,5 @@ test('truncated or malformed content and mismatched blob identity are rejected',
 });
 test('invalid UTF-8 fails instead of silently replacing characters', async () => {
   const {meta,blob}=fixture(Buffer.from([0xff]));
-  await assert.rejects(mock(meta,blob).read(...readArgs),/UTF-8/);
+  await assert.rejects(mock(meta,blob).read(...readArgs),{code:'ERR_ENCODING_INVALID_ENCODED_DATA'});
 });
