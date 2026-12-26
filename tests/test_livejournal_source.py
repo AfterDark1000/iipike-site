@@ -49,6 +49,13 @@ class SourceTests(unittest.TestCase):
         self.assertNotIn(source, event)
         self.assertIn('https://iipike.ru/articles/other/', event)
 
+    def test_editorial_tags(self):
+        self.data.update(companies=['xai'], products=['grok'], topics=['agents'])
+        self.save()
+        registry = {'companies':[{'key':'xai','name':'xAI'}], 'products':[{'key':'grok','name':'Grok'}]}
+        _, fields = article_payload(self.root, self.row, registry=registry)
+        self.assertEqual(fields['props']['taglist'], 'xAI, Grok, ИИ-агенты')
+
     def test_cut_after_lead(self):
         _, fields = article_payload(self.root, self.row)
         event = fields['event']
