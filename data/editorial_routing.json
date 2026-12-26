@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-26",
-  "source": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-collection-normalize.json",
+  "source": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-collection-retry.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -9502,8 +9502,10 @@
     {
       "sequence": 1598,
       "pool_id": "n-6e0404ff30609dc1",
+      "lane": "hold",
       "decision": "defer",
-      "lane": "hold"
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
     },
     {
       "sequence": 1599,
@@ -9564,6 +9566,46 @@
       "pool_id": "n-ebf483e09d0479ba",
       "decision": "full",
       "lane": "long"
+    },
+    {
+      "sequence": 1609,
+      "pool_id": "n-ae26978d53758826",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
+    },
+    {
+      "sequence": 1610,
+      "pool_id": "n-08ed59069cfeaab7",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
+    },
+    {
+      "sequence": 1611,
+      "pool_id": "n-82adbb6622b327e2",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
+    },
+    {
+      "sequence": 1612,
+      "pool_id": "n-8f8555b73e1b4292",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
+    },
+    {
+      "sequence": 1613,
+      "pool_id": "n-bbc9f70e777a5d3f",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261223_25",
+      "group_primary": 1598
     }
   ]
 }
