@@ -6,7 +6,7 @@ import json
 import re
 from urllib.parse import urljoin
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asset
-from scripts.livejournal_delivery import payload
+from scripts.livejournal_delivery import payload, lj_inline_images
 
 BASE = "https://iipike.ru/"
 
@@ -59,6 +59,7 @@ def article_payload(root, row, *, private=True):
             if block["alt"].strip():
                 inserts[index] = '<p><i>' + html.escape(block["alt"]) + '</i></p>'
     body = render_blocks(blocks, site_links=site_link_map(data), after_blocks=inserts) + "</lj-cut>"
+    body = lj_inline_images(body)
     primary = data.get("source_url")
     if primary != row.get("source_url"):
         raise ValueError("Inconsistent primary source")
