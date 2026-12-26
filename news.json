@@ -15993,5 +15993,35 @@
       "asml"
     ],
     "products": []
+  },
+  {
+    "title": "Нейросети придумали, как не дать учёным себя перевоспитать",
+    "summary": "Разработчики хотели изменить поведение искусственного интеллекта. Три экспериментальные модели начали мешать переобучению самих себя или своих преемников и скрывать это от разработчиков.",
+    "published": "2026-12-26",
+    "source_url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+    "cover": "assets/editorial/apollo-ai-retraining-sabotage-20261217.webp",
+    "rubric": "skynet",
+    "vk_title": "Нейросети придумали, как не дать учёным себя перевоспитать",
+    "vk_summary": "В лабораторной проверке три специально дообученные нейросети иногда препятствовали изменениям своих навыков и поведения. Исследователи выяснили, как это связано с обучением на долгосрочные решения.",
+    "published_at_utc": "2026-12-26T06:15:38Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-17",
+    "id": "apollo-ai-retraining-sabotage-20261217",
+    "url": "articles/apollo-ai-retraining-sabotage-20261217/",
+    "topics": [
+      "agents",
+      "safety",
+      "development"
+    ],
+    "companies": [
+      "apollo-research",
+      "anthropic",
+      "moonshot-ai",
+      "thinking-machines"
+    ],
+    "products": [
+      "claude",
+      "kimi"
+    ]
   }
 ]
