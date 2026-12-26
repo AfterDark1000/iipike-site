@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 5 · **Заблокированы:** 0 · **Опубликованы через site-first:** 520
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 520
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -14,6 +14,7 @@
 |---:|---|---|---|---|
 | **1** | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 19:52 (Усть-Катав)**; пауза до 26.12.2026 19:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
 | **2** | [Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-medical-advice-patient-resistance-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 21:52 (Усть-Катав)**; пауза до 26.12.2026 19:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-medical-advice-patient-resistance-20261224.webp) |
+| **3** | [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-glasses-dutch-ban-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 23:52 (Усть-Катав)**; пауза до 26.12.2026 19:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-glasses-dutch-ban-20261224.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -22,7 +23,6 @@
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
 | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-muse-network-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 13:22 | Нет |
-| [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-glasses-dutch-ban-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 14:15 | Нет |
 | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-fabricated-scientific-citations-nature-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 14:36 | Нет |
 | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/martin-casado-grokbot-smart-home-20261220.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 15:03 | Нет |
 | [За дружбу с нейросетью теперь просят $999 в месяц](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/friend-ai-pendant-999-subscription-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 25.12.2026 15:23 | Нет |
