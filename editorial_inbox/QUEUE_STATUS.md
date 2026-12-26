@@ -2,20 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 517
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 6 · **Заблокированы:** 0 · **Опубликованы через site-first:** 518
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **26.12.2026 11:15 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **26.12.2026 13:16 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [За нижнюю полку в поезде теперь придётся побороться с нейросетью](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-ticket-scalping-russia-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 13:22 (Усть-Катав)**; пауза до 26.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-ticket-scalping-russia-20261217.webp) |
-| **2** | [Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/newsweek-openai-publisher-class-action-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 15:22 (Усть-Катав)**; пауза до 26.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/newsweek-openai-publisher-class-action-20261217.webp) |
-| **3** | [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-artificial-altman-film-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 17:22 (Усть-Катав)**; пауза до 26.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amazon-artificial-altman-film-20261224.webp) |
-| **4** | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 19:22 (Усть-Катав)**; пауза до 26.12.2026 13:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
+| **1** | [Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/newsweek-openai-publisher-class-action-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 15:22 (Усть-Катав)**; пауза до 26.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/newsweek-openai-publisher-class-action-20261217.webp) |
+| **2** | [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/amazon-artificial-altman-film-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 17:22 (Усть-Катав)**; пауза до 26.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amazon-artificial-altman-film-20261224.webp) |
+| **3** | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-ai-dismissal-beijing-court-20261222.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 26.12.2026 19:22 (Усть-Катав)**; пауза до 26.12.2026 15:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,6 +33,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [За нижнюю полку в поезде теперь придётся побороться с нейросетью](https://iipike.ru/articles/ai-ticket-scalping-russia-20261217/) | 26.12.2026 13:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-ticket-scalping-russia-20261217.webp) |
 | [Нейросети придумали, как не дать учёным себя перевоспитать](https://iipike.ru/articles/apollo-ai-retraining-sabotage-20261217/) | 26.12.2026 11:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/apollo-ai-retraining-sabotage-20261217.webp) |
 | [США хотят следить за ИИ-чипами по всему миру. Даже после их продажи](https://iipike.ru/articles/us-ai-chip-export-tracking-20261221/) | 26.12.2026 09:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/us-ai-chip-export-tracking-20261221.webp) |
 | [Нейросеть устроила Стивена Кинга на работу без его согласия](https://iipike.ru/articles/grammarly-expert-review-settlement-20261222/) | 26.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/grammarly-expert-review-settlement-20261222.webp) |
