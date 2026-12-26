@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "67bc219d223e06c92f93dc0c743f293a0e64ed2f",
-  "source_blob_sha": "0dc4cef0d2cfadde64f6497fcaa36be07cbe0189",
+  "source_commit": "0429ae0c3b90d6967c586426ad1ffc6d8ce0a14e",
+  "source_blob_sha": "27465fc22ceeb8238a25822e52f854345e47e9d9",
   "snapshot_date": "2026-12-26",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2e7acccfab582458d0dcec",
+      "title": "400 роботов собрали под одной крышей и заставили круглосуточно мыть посуду",
+      "dzen_url": "https://dzen.ru/a/ay56zM-rWCRY0Nzs",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Если одна из машин научится ловчее обращаться с тарелками, её опыт пригодится сразу нескольким сотням соратников. 22 декабря американская компания Figure показала необычный исследовательский центр под названием The Loop...",
+      "published_at_utc": "2026-12-26T07:31:41+00:00"
+    },
     {
       "dzen_id": "6b2e4938df70010ccafaa08f",
       "title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
