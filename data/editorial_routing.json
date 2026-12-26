@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-26",
-  "source": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json",
+  "source": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-collection-normalize.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Explicitly approved sorter routing or quarantine assignment; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -9498,6 +9498,12 @@
       "pool_id": "n-da2194e5d9378b21",
       "lane": "long",
       "decision": "hot"
+    },
+    {
+      "sequence": 1598,
+      "pool_id": "n-6e0404ff30609dc1",
+      "decision": "defer",
+      "lane": "hold"
     },
     {
       "sequence": 1599,
