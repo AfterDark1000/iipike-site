@@ -12719,7 +12719,7 @@
       "enrolled_at": "2026-12-16T06:36:54+00:00",
       "reason": "Нужна первичная проверка разработки МАИ и сравнения стоимости с промышленными установками.",
       "task": "Найти оригинал МАИ, дату, стадию прототипа, диапазон стоимости 300–500 тыс. рублей, сопоставимость установок, роль ИИ и методику измерения уменьшения деформации на 15%.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12748,7 +12748,29 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Явно одобрено главредом. Декабрьская новизна — ML-модуль, а не вся установка. Заявлено уменьшение вектора деформации на 15%, не брака. Майские цена/прототип повторно не подавать как новость; сравнение стоимости не равенство характеристик.",
+          "sources": [
+            {
+              "url": "https://mai.ru/press/news/detail.php?ID=188344",
+              "finding": "Датированная 21.05.2026 официальная публикация в поисковом индексе с тем же прототипом, ценами и испытаниями; при прямом открытии ошибка."
+            },
+            {
+              "url": "https://www.akm.ru/press/uchyenye_mai_sozdali_kompleks_predotvrashchayushchiy_brak_pechatnykh_plat_s_pomoshchyu_ii/",
+              "finding": "Пресс-релиз МАИ 15.12, подробности ML-модуля, показатель деформации, патенты и цены."
+            },
+            {
+              "url": "https://www.cnews.ru/news/top/2026-12-15_rossijskie_uchenye_sozdali",
+              "finding": "Вторичное декабрьское сообщение."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-0a34781ae8f17707": {
       "pool_id": "n-0a34781ae8f17707",
@@ -12757,7 +12779,7 @@
       "enrolled_at": "2026-12-16T06:36:54+00:00",
       "reason": "Наличие 41 открытой задачи в OpenPhysics-Bench не означает решения этих задач.",
       "task": "Изучить оригинальный препринт, дату, состав 50 задач, определение открытых задач, какие результаты реально получены, насколько проверены решения и есть ли смысловой дубль.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12786,7 +12808,29 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "bomb",
+          "reason": "Явно одобрено главредом. Яркий научный сюжет: 41 открытая исследовательская задача в тесте, 30 улучшений относительно исходного результата и 35 новых результатов по оценке авторов. Не писать, что все задачи решены; препринт, независимая репликация не установлена.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2612.18501",
+              "finding": "Первичный препринт, дата, числа, методика проверки и примеры."
+            },
+            {
+              "url": "https://arxiv.cnoctave.top/pdf/2612.18501#page=2",
+              "finding": "Текст PDF подтверждает 41 открытую и 9 задач воспроизведения, распределение по разделам."
+            },
+            {
+              "url": "https://openrsi.foundation/openrsi-physics/blog/openphysics-bench/",
+              "finding": "Авторский обзор проекта; датирован 1 декабря, то есть обсуждение бенчмарка началось до публикации препринта."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-4c42f96c94d4b338": {
       "pool_id": "n-4c42f96c94d4b338",
@@ -12795,7 +12839,7 @@
       "enrolled_at": "2026-12-16T06:36:54+00:00",
       "reason": "Декабрьский номер PNAS может повторять первоначальную публикацию 8 декабря; нужны методика и выводы.",
       "task": "Найти оригинал статьи, даты, численность людей и агентов, условия передачи и изменения историй, метрики коллективной креативности, выводы и ограничения; проверить новизну и смысловые дубли.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12824,7 +12868,29 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "bomb",
+          "reason": "Явно одобрено главредом. Сильный самостоятельный эксперимент о коллективной креативности и разнообразии. Численность суммарно по серии экспериментов, не единое общество; нет универсального эффекта или значимого роста индивидуальной креативности. Дата первой публикации 8 декабря.",
+          "sources": [
+            {
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13875326/",
+              "finding": "Полный опубликованный текст, методика, даты, ограничения и статистические сравнения."
+            },
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43153519/",
+              "finding": "Библиографические даты и численность."
+            },
+            {
+              "url": "https://www.gold.ac.uk/news/2026/hybrid-ai-human-societies-could-improve-creativity/",
+              "finding": "Объяснение эксперимента университетом-соавтором."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-0523098e828357b0": {
       "pool_id": "n-0523098e828357b0",
@@ -12833,7 +12899,7 @@
       "enrolled_at": "2026-12-17T11:52:39+00:00",
       "reason": "Участие ИИ-агента в инциденте с Citrix не установлено; карточка опирается на вторичный источник.",
       "task": "Найти исходный отчёт и независимое подтверждение. Разделить подтверждённые факты об инциденте, спорную атрибуцию и степень уверенности автора.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12866,7 +12932,33 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Явно одобрено главредом. Не доказано участие автономной модели; подтверждена лишь уязвимость и наличие сообщения об инциденте. Вернуть при доступном первичном отчёте, независимой атрибуции или новой доказательной информации.",
+          "sources": [
+            {
+              "url": "https://support.citrix.com/external/article/CTX697390",
+              "finding": "Бюллетень производителя, факт уязвимости и исправления."
+            },
+            {
+              "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+              "finding": "Вторичное сообщение 15.12 с атрибуцией и ссылкой на оригинал."
+            },
+            {
+              "url": "https://x.com/DefusedCyber/status/2132782908788060634",
+              "finding": "Установлена точная ссылка на первичное сообщение; открыть через веб-инструмент не удалось."
+            },
+            {
+              "url": "https://labs.beazley.security/advisories/BSL-A1262",
+              "finding": "Дополнительная оценка безопасности пересказывает сообщение Defused Cyber."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-3cc06e0e5c19351b": {
       "pool_id": "n-3cc06e0e5c19351b",
@@ -12875,7 +12967,7 @@
       "enrolled_at": "2026-12-19T14:16:14+00:00",
       "reason": "Цифры опроса без подтверждённого знаменателя.",
       "task": "Найти исходный опрос ОТР, размер и состав выборки и формулировку вопроса про 7,3%.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12900,7 +12992,25 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Явно одобрено главредом. Опрос не подтверждает фактические увольнения или массовые планы; выборка и формулировка вопроса неполностью раскрыты. Вернуть для обзорного материала о занятости при наличии методологии и сопоставимых данных.",
+          "sources": [
+            {
+              "url": "https://www.cnews.ru/news/line/2026-12-18_tolko_7_oproshennyh_nazvali",
+              "finding": "Сведения от ГК ОТР, численность и состав выборки, варианты ответов."
+            },
+            {
+              "url": "https://south.vedomosti.ru/south/news/2026/12/21/1422488-ii",
+              "finding": "Дополнительная публикация со ссылкой на исследование ГК ОТР; не независимый опрос."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-84aa48aeff5e07d0": {
       "pool_id": "n-84aa48aeff5e07d0",
@@ -12909,7 +13019,7 @@
       "enrolled_at": "2026-12-19T14:16:14+00:00",
       "reason": "Статистические признаки нельзя автоматически считать доказанной фальсификацией.",
       "task": "Сверить первичные работы, их даты, размер выборки, критерии отбора и точный смысл числа подозрительных статей.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12946,7 +13056,37 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "full",
+          "reason": "Явно одобрено главредом. Самостоятельный сюжет о подозрительных данных в научных работах, не дубль истории о вымышленных ссылках. 740 уникальных совпадений на 17 декабря, позднее изменившийся список; не доказанные фальсификации и не обязательно числа, сгенерированные ИИ. Проверить текущий срез и разграничить источники.",
+          "sources": [
+            {
+              "url": "https://blacklight.science/posts/papers-report-rng-data/",
+              "finding": "Первичный отчёт 10.12, критерии, 500 результатов, оговорка об отсутствии выводов о намерении."
+            },
+            {
+              "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+              "finding": "Блог основателя Observatory, дата и методика."
+            },
+            {
+              "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+              "finding": "Текущая методика скрининга, обновляемые результаты."
+            },
+            {
+              "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings/rng-analytics",
+              "finding": "Позднейшие 541 и пересечение 201."
+            },
+            {
+              "url": "https://www.nature.com/articles/d41586-026-04116-6",
+              "finding": "Сводка на 17.12, 740 уникальных работ и ограничения."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-24a49e2339360f52": {
       "pool_id": "n-24a49e2339360f52",
@@ -12955,7 +13095,7 @@
       "enrolled_at": "2026-12-19T14:16:14+00:00",
       "reason": "Заметка университета не устанавливает точную дату и результат научной публикации.",
       "task": "Найти первичную работу, дату, что испытывали на реальных роботах, что в симуляции и какой результат показали.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -12988,7 +13128,33 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "defer",
+          "reason": "Явно одобрено главредом. Ноябрьский препринт, декабрьская заметка повторяет работу, моделирование в VR на 24 участниках. Вернуть при испытаниях физических роботов либо при содержательном обзорном материале о коллективном управлении.",
+          "sources": [
+            {
+              "url": "https://arxiv.org/abs/2611.03548",
+              "finding": "Первичная научная работа, дата, методика, выборка и результаты."
+            },
+            {
+              "url": "https://news.ufl.edu/2026/12/sheepdogs-and-autonomous-robots/",
+              "finding": "Университетская заметка, представление работы на IROS."
+            },
+            {
+              "url": "https://cise.ufl.edu/2026/12/looking-to-sheepdogs-for-lessons-in-controlling-autonomous-robot-swarms/",
+              "finding": "Копия университетского сообщения от 18 декабря."
+            },
+            {
+              "url": "https://jainlab.cise.ufl.edu/research/human-robot-interaction/",
+              "finding": "Страница лаборатории, указание IROS 2026."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-acc5919a643d76bc": {
       "pool_id": "n-acc5919a643d76bc",
@@ -12997,7 +13163,7 @@
       "enrolled_at": "2026-12-21T05:55:06+00:00",
       "reason": "TianYi 3.0: профильные СМИ подтверждают презентацию 19 декабря, но датированный оригинальный анонс и официальная спецификация не найдены.",
       "task": "Найти официальный анонс X-Humanoid или отчет с конференции 19.12, сверить назначение, нагрузку одной руки до 11 кг, условия измерения, цену и сроки поставки; не выдавать заявления производителя за независимые испытания.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -13026,7 +13192,29 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
-      "resolutions": []
+      "resolutions": [
+        {
+          "decision": "short",
+          "reason": "Явно одобрено главредом. Обособленная краткая новость об анонсе TianYi 3.0; характеристики заявлены производителем, серийные поставки, цена и независимые испытания не подтверждены.",
+          "sources": [
+            {
+              "url": "https://www.ncsti.gov.cn/kjdt/scyq/bjjjjskfq/jkdt/202612/t20261222_270489.html",
+              "finding": "Официальный отчет от 22.12 с характеристиками и демонстрацией."
+            },
+            {
+              "url": "https://www.ithome.com/1/044/595.htm",
+              "finding": "Сообщение от 19.12 с датой конференции и заявленными характеристиками."
+            },
+            {
+              "url": "https://www.dronenews.org/story/x-humanoid-unveils-tianyi-3-0-a-wheeled-humanoid-for-factories-and-warehouses",
+              "finding": "Назначение, сведения об отсутствии цены и сроков поставок."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
     },
     "n-75e0302d78f5cb25": {
       "pool_id": "n-75e0302d78f5cb25",
@@ -13035,7 +13223,7 @@
       "enrolled_at": "2026-12-25T08:20:14+00:00",
       "reason": "Оригинальная публикация автора TinyRink недоступна в веб-поиске. Вторичные сообщения подтверждают обсуждение проекта, но демонстрация и детали ещё не сверены.",
       "task": "Открыть https://simedw.com/2026/12/23/tinyrink-ice-hockey/ или доступную авторскую копию, проверить дату, видео, возможности распознавания шайбы и игроков, озвучку и готовность приложения. Отделить демонстрацию автора от независимых результатов.",
-      "revision": 3,
+      "revision": 4,
       "reservation": null,
       "history": [
         {
@@ -13056,6 +13244,32 @@
           "request": "data/editorial_triage/requests/20261226-verifier-manual-results-01.json"
         }
       ],
+      "resolutions": [
+        {
+          "decision": "bomb",
+          "reason": "Явно одобрено главредом. Яркий бытовой эксперимент TinyRink. Авторский прототип, озвучка из заранее подготовленных фрагментов, в демонстрации скорректированы звук и счёт; публичный выпуск не установлен. Не представлять как свободную генерацию комментариев в реальном времени.",
+          "sources": [
+            {
+              "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+              "finding": "Открытый авторский материал: имя, дата, демонстрация в виде встроенного ролика, алгоритмы, численные результаты, ошибки счета, статус приложения."
+            }
+          ],
+          "approved_at": "2026-12-26T13:12:22+00:00",
+          "revision": 4,
+          "request": "data/editorial_triage/requests/20261226-approved-sort-x48obcsv-verification.json"
+        }
+      ]
+    },
+    "n-2f7d905bf9bb8b03": {
+      "pool_id": "n-2f7d905bf9bb8b03",
+      "sequence": 1599,
+      "sent_at": "2026-12-26T13:12:22+00:00",
+      "enrolled_at": "2026-12-26T13:12:22+00:00",
+      "reason": "Вероятная находка в архиве Apollo 8: ключевая интерпретация вспышки пока гипотеза, а не подтвержденное открытие.",
+      "task": "Найти оригинальную публикацию Нитаршана Раджкумара и снимки/архив NASA; проверить роль Claude, датировку снимков и независимые комментарии специалистов. Разделить факт обнаружения кандидата, совпадение с историческими данными и неподтвержденную интерпретацию; проверить смысловые дубли.",
+      "revision": 1,
+      "reservation": null,
+      "history": [],
       "resolutions": []
     }
   }
