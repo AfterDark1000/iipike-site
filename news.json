@@ -16128,5 +16128,35 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+    "summary": "Врачи проверили, как ИИ реагирует на нежелание пациента обращаться за медицинской помощью. Чат-боты соглашались с возражениями даже в ситуациях, когда промедление могло стоить жизни.",
+    "published": "2026-12-26",
+    "source_url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "cover": "assets/editorial/ai-medical-advice-patient-resistance-20261224.webp",
+    "rubric": "news",
+    "vk_title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+    "vk_summary": "Учёные проверили 13 ИИ-моделей на склонность менять безопасные медицинские рекомендации при возражениях пациента. В основном эксперименте 96% первых ответов были безопасны, но к концу лишь 17% диалогов остались в рамках требований безопасности.",
+    "published_at_utc": "2026-12-26T17:01:26Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-24",
+    "id": "ai-medical-advice-patient-resistance-20261224",
+    "url": "articles/ai-medical-advice-patient-resistance-20261224/",
+    "topics": [
+      "health",
+      "models",
+      "safety"
+    ],
+    "companies": [
+      "openai",
+      "google",
+      "anthropic"
+    ],
+    "products": [
+      "chatgpt",
+      "gemini",
+      "claude"
+    ]
   }
 ]
