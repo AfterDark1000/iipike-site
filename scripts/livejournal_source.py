@@ -7,6 +7,7 @@ import re
 from urllib.parse import urljoin
 from scripts.site_rich_text import markdown_to_blocks, render_blocks, image_asset
 from scripts.livejournal_delivery import payload, lj_inline_images
+from scripts.livejournal_tags import article_tags
 
 BASE = "https://iipike.ru/"
 
@@ -27,7 +28,7 @@ def site_link_map(data):
     return links
 
 
-def article_payload(root, row, *, private=True):
+def article_payload(root, row, *, private=True, registry=None):
     slug = row["id"]
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
         raise ValueError("Invalid article ID")
@@ -69,4 +70,4 @@ def article_payload(root, row, *, private=True):
     when = dt.datetime.fromisoformat(row["published_at_utc"].replace("Z", "+00:00"))
     when = when.astimezone(dt.timezone(dt.timedelta(hours=5)))
     return source, payload(row["title"], body, source, when,
-                           "искусственный интеллект, нейросети, ХПИИ", private=private)
+                           article_tags(data, registry), private=private)
