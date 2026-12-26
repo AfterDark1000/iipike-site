@@ -41,6 +41,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn('<strong>текст</strong>', event)
         self.assertIn('https://iipike.ru/assets/editorial/demo.webp', event)
         self.assertIn('https://iipike.ru/assets/editorial/inline/demo/one.webp', event)
+        self.assertNotIn('<figure', event)
         self.assertIn('<i>Подпись &amp; детали</i>', event)
         self.assertNotIn('https://example.org/paper', event)
         self.assertNotIn('Первоисточник:', event)
