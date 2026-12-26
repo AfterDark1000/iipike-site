@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/dzen-reading-queue.yml'
+      - 'tests/test_dzen_reading_queue_get_text.cjs'
   # GITHUB_TOKEN pushes to editorial-intake do not trigger ordinary push
   # workflows. React to verified successful validation or automatic handoff.
   # Periodic schedule remains a fallback for missed notifications.
@@ -55,7 +56,7 @@ jobs:
               "\n".join(line[12:] for line in raw)+"\n",encoding='utf-8')
           PY
           node --input-type=module --check < /tmp/hpii-dzen-reading-workflow.js
-          node --test tests/test_dzen_crosslink_rewrite.cjs
+          node --test tests/test_dzen_crosslink_rewrite.cjs tests/test_dzen_reading_queue_get_text.cjs
   update-reading-queue:
     # Never trust an unverified intake run or another branch's workflow.
     if: >-
@@ -90,12 +91,32 @@ jobs:
               const indexPath = 'editorial_inbox/DZEN_QUEUE.md';
               const baseUrl = 'https://github.com/' + owner + '/' + repo + '/blob/' + branch + '/';
               const getText = async (o, r, path, ref) => {
-                const response = await github.rest.repos.getContent({owner:o, repo:r, path, ref});
+                const location = o + '/' + r + '/' + path;
+                const response = await github.rest.repos.getContent({
+                  owner:o, repo:r, path, ref,
+                  headers:{accept:'application/vnd.github.object+json'}
+                });
                 const f = response.data;
-                if (Array.isArray(f) || typeof f.content !== 'string' || f.encoding !== 'base64') {
-                  throw new Error('Expected a UTF-8 file: ' + o + '/' + r + '/' + path);
+                const invalid = reason => new Error('Cannot read UTF-8 file: ' + location + ' (' + reason + ')');
+                if (!f || f.type !== 'file' || !/^[a-f0-9]{40}$/.test(f.sha || '') ||
+                    !Number.isSafeInteger(f.size) || f.size < 0) throw invalid('invalid file metadata');
+                // Contents API omits inline base64 for files above 1 MiB.
+                // Read the exact immutable blob from the same repository, not a moving branch or download URL.
+                let payload = f;
+                if (f.encoding === 'none' && f.content === '') {
+                  payload = (await github.rest.git.getBlob({owner:o, repo:r, file_sha:f.sha})).data;
+                  if (!payload || payload.sha !== f.sha || payload.size !== f.size)
+                    throw invalid('blob metadata mismatch');
                 }
-                return Buffer.from(f.content.replace(/\s/g, ''), 'base64').toString('utf8');
+                if (payload.encoding !== 'base64' || typeof payload.content !== 'string')
+                  throw invalid('unsupported content encoding');
+                const encoded = payload.content.replace(/\s/g, '');
+                const bytes = Buffer.from(encoded, 'base64');
+                if (bytes.toString('base64') !== encoded || bytes.length !== f.size)
+                  throw invalid('invalid or incomplete base64');
+                const sha = crypto.createHash('sha1').update('blob ' + bytes.length + '\0').update(bytes).digest('hex');
+                if (sha !== f.sha) throw invalid('blob hash mismatch');
+                return new TextDecoder('utf-8', {fatal:true, ignoreBOM:true}).decode(bytes);
               };
               const directory = async (path, ref) => {
                 const response = await github.rest.repos.getContent({owner, repo, path, ref});
