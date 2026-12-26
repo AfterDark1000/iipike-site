@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "0429ae0c3b90d6967c586426ad1ffc6d8ce0a14e",
-  "source_blob_sha": "27465fc22ceeb8238a25822e52f854345e47e9d9",
+  "source_commit": "3a69e05bcce3d975a770f6e1ca3c71fa0725ff8b",
+  "source_blob_sha": "f0aa251e9a5088cb59c112fc3fb9f11a9aff27d1",
   "snapshot_date": "2026-12-26",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2f4a41cfab582458d35e5a",
+      "title": "Алиса добралась до Госуслуг. Теперь нейросеть сама заполняет заявления за вас",
+      "dzen_url": "https://dzen.ru/a/ay9KQc-rWCRY015a",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Нейросеть уже готова сходить за вас на Госуслуги, заполнить заявление и выяснить, какие коммунальные счета остались неоплаченными. 24 декабря Яндекс выпустил режим «Действуй на сайтах». Алиса AI получила возможность управлять Яндекс Браузером на компьютере человека...",
+      "published_at_utc": "2026-12-26T08:24:51+00:00"
+    },
     {
       "dzen_id": "6b2e7acccfab582458d0dcec",
       "title": "400 роботов собрали под одной крышей и заставили круглосуточно мыть посуду",
