@@ -71,6 +71,19 @@ class DeliveryTests(unittest.TestCase):
         self.record["event"] = "<p><b></p>"
         self.assertFalse(matches(self.record, self.fields))
 
+    def test_lj_inline_figure_removal(self):
+        image = '<img loading="lazy" decoding="async" src="https://iipike.ru/a.webp" alt="A">'
+        self.fields['event'] = '<p>21–23</p><figure class="editorial-inline-figure">' + image + '</figure><p>Caption</p>'
+        self.record['event'] = '<p>21&ndash;23</p>' + image + '<p>Caption</p>'
+        self.assertEqual(self.send()['status'], 'LJ_PUBLISHED')
+        for changed in (self.record['event'].replace('a.webp', 'b.webp'), self.record['event'].replace(image, ''), self.record['event'].replace('Caption', 'Other')):
+            self.assertFalse(matches(dict(self.record, event=changed), self.fields))
+
+    def test_other_figure_not_ignored(self):
+        self.fields['event'] = '<figure class="other"><img src="a"></figure>'
+        self.record['event'] = '<img src="a">'
+        self.assertFalse(matches(self.record, self.fields))
+
     def test_missing_event_not_confirmed(self):
         del self.record["event"]
         self.assertFalse(matches(self.record, self.fields))
