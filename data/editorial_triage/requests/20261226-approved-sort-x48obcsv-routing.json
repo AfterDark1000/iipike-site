@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "apply_approved_triage",
+  "items": [
+    {
+      "sequence": 1599,
+      "pool_id": "n-2f7d905bf9bb8b03",
+      "decision": "manual",
+      "lane": "hold",
+      "verification_reason": "Вероятная находка в архиве Apollo 8: ключевая интерпретация вспышки пока гипотеза, а не подтвержденное открытие.",
+      "verification_task": "Найти оригинальную публикацию Нитаршана Раджкумара и снимки/архив NASA; проверить роль Claude, датировку снимков и независимые комментарии специалистов. Разделить факт обнаружения кандидата, совпадение с историческими данными и неподтвержденную интерпретацию; проверить смысловые дубли."
+    },
+    {
+      "sequence": 1600,
+      "pool_id": "n-0f7c9708f4942a7f",
+      "decision": "bomb",
+      "lane": "long"
+    },
+    {
+      "sequence": 1601,
+      "pool_id": "n-d8bcaab977e7aeff",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1602,
+      "pool_id": "n-3342efa2f8c4697a",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1603,
+      "pool_id": "n-ed8692f602e9240f",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1604,
+      "pool_id": "n-24f8a43af1fc7ded",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1605,
+      "pool_id": "n-64e672423ca97908",
+      "decision": "full",
+      "lane": "long"
+    },
+    {
+      "sequence": 1606,
+      "pool_id": "n-e579bce61b81403a",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1607,
+      "pool_id": "n-860cc35507990c5a",
+      "decision": "short",
+      "lane": "short"
+    },
+    {
+      "sequence": 1608,
+      "pool_id": "n-ebf483e09d0479ba",
+      "decision": "full",
+      "lane": "long"
+    }
+  ]
+}
