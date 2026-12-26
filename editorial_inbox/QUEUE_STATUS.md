@@ -2,19 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 3 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 522
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 523
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **26.12.2026 22:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **27.12.2026 00:15 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-ai-glasses-dutch-ban-20261224.json) | 🟢 Готова к выпуску | **Не ранее 27.12.2026 00:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-glasses-dutch-ban-20261224.webp) |
-| **2** | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-fabricated-scientific-citations-nature-20261223.json) | 🟢 Готова к выпуску | **Не ранее 27.12.2026 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-fabricated-scientific-citations-nature-20261223.webp) |
-| **3** | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/martin-casado-grokbot-smart-home-20261220.json) | 🟢 Готова к выпуску | **Не ранее 27.12.2026 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
+| **1** | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-fabricated-scientific-citations-nature-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 27.12.2026 07:07 (Усть-Катав)**; пауза до 27.12.2026 02:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-fabricated-scientific-citations-nature-20261223.webp) |
+| **2** | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/martin-casado-grokbot-smart-home-20261220.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 27.12.2026 09:07 (Усть-Катав)**; пауза до 27.12.2026 02:15 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -29,6 +28,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://iipike.ru/articles/meta-ai-glasses-dutch-ban-20261224/) | 27.12.2026 00:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-glasses-dutch-ban-20261224.webp) |
 | [Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?](https://iipike.ru/articles/ai-medical-advice-patient-resistance-20261224/) | 26.12.2026 22:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-medical-advice-patient-resistance-20261224.webp) |
 | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://iipike.ru/articles/china-ai-dismissal-beijing-court-20261222/) | 26.12.2026 20:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
 | [Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать](https://iipike.ru/articles/amazon-artificial-altman-film-20261224/) | 26.12.2026 17:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/amazon-artificial-altman-film-20261224.webp) |
