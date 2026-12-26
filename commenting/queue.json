@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:33:33.955594Z",
+  "updated_at": "2026-12-26T01:43:51.950639Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
-      "fresh_matches": 10
+      "fresh_matches": 9
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 8
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-25T21:33:33.955594Z",
-      "last_success_at": "2026-12-25T21:33:33.955594Z",
+      "checked_at": "2026-12-26T01:43:51.950639Z",
+      "last_success_at": "2026-12-26T01:43:51.950639Z",
       "error": null,
       "fresh_matches": 1
     }
@@ -77,10 +77,31 @@
   },
   "usage": {
     "date": "2026-12-26",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "73a024dffb7112b566408c11",
+      "title": "20 дней вместо 6 месяцев: SpaceX в 9 раз ускорила обучение мощной ИИ-модели Grok на 3,6 трлн параметров",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/26/20-dnei-vmesto-6-mesiacev-spacex-v-9-raz-uskorila-obucenie-moshhnoi-ii-modeli-grok-na-36-trln-parametrov.html",
+      "published_at": "2026-12-25T23:20:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-26T01:43:51.950639Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Двести двадцать тысяч свежих ускорителей на один кластер — цифра дикая. Интересно, сколько из них реально молотит полезную работу, а сколько уходит на синхронизацию.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T01:43:51.950639Z",
+      "reason": "Зацепился за огромный масштаб кластера и отказ от старого стека в пользу самописного на C и C++.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-26T01:43:51.950639Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "dd3757092e7b1f4ba7f925e0",
       "title": "Еще больше обязательного софта: Минцифры хочет обязать производителей смартфонов предустанавливать российские ИИ-помощники",
@@ -114,10 +135,14 @@
       "first_seen_at": "2026-12-25T21:33:33.955594Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Всего год на полный переезд для больниц и школ звучит слишком бодро. Интересно, кто будет отвечать, когда реестр еще пустой, а сроки уже тикают.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-26T01:43:51.950639Z",
+      "reason": "Выделен жесткий дедлайн на переход в один год.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-26T01:43:51.950639Z"
     },
     {
       "id": "15e007c779fbb298b70dc797",
@@ -308,10 +333,14 @@
       "first_seen_at": "2026-12-25T08:55:31.820659Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Тут автор прав на все сто: шаблонное «тепла и уюта» от нейросети выдает отправителя с головой. Настоящие поздравления всегда звучат немного неловко.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-26T01:43:51.950639Z",
+      "reason": "Выделен фрагмент про шаблонные поздравления от ИИ, которые легко раскусить.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-26T01:43:51.950639Z"
     },
     {
       "id": "45bc7378b194585e70adb9c1",
@@ -3566,65 +3595,6 @@
       "reason": "Комментарий про роль ИИ в поиске уязвимостей в коде.",
       "fact_review": "passed",
       "generated_at": "2026-12-20T23:26:43.333545Z"
-    },
-    {
-      "id": "2be380198da8864185e907b1",
-      "title": "Глава Anthropic возглавила рейтинг богатейших женщин США",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/social/2026/12/19/glava-anthropic-vozglavila-reyting-bogateyshikh-zhenshhin-ssha.html",
-      "published_at": "2026-12-18T23:30:54Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-19T01:13:15.493990Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как распределятся эти благотворительные проценты, когда компания пройдет пик оценки. 80 процентов от такого капитала — это бюджет небольшой страны.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-19T01:13:15.493990Z",
-      "reason": "Зацепился за обещание отдать большую часть состояния на благотворительность на фоне гигантской оценки.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-19T01:13:15.493990Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "81b5554e23e16945b72000a1",
-      "title": "Китайские гиганты в сфере ИИ пытаются сократить закупки памяти по долгосрочным контрактам",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/19/kitaiskie-giganty-v-sfere-ii-pytaiutsia-sokratit-zakupki-pamiati-po-dolgosrocnym-kontraktam.html",
-      "published_at": "2026-12-18T22:04:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-19T01:13:15.493990Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Логично, что при дефиците ускорителей заводы сидят с лишними гигабайтами кремния. Вопрос только, согласятся ли поставщики подвинуться по цене, учитывая очереди.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-19T01:13:15.493990Z",
-      "reason": "Реагирую на попытку китайских гигантов пересмотреть закупку памяти из-за нехватки чипов.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-19T01:13:15.493990Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "d8e454321b41c8fd12166ab5",
-      "title": "Через 7 месяцев после анонса Thinking Machines запустила свою ИИ-модель, работающую в режиме реального времени",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/19/cerez-7-mesiacev-posle-anonsa-thinking-machines-zapustila-svoiu-ii-model-rabotaiushhuiu-v-rezime-realnogo-vremeni.html",
-      "published_at": "2026-12-18T21:45:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-18T21:53:00.497448Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
     }
   ]
 }
