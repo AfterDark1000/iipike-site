@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "78e48396b83d2f3950fa6e0c09175f43567d6941",
-  "source_blob_sha": "26fa7a12f42a610972203b1e853953065285ea66",
+  "source_commit": "82ffc730337e07c8c4057810f4a72af53915ce09",
+  "source_blob_sha": "4c87f0f8341ed9bf1547f9fefb20937e9d7a1f21",
   "snapshot_date": "2026-12-27",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2fcc2edf70010cca03bcd9",
+      "title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
+      "dzen_url": "https://dzen.ru/a/ay_MLt9wAQzKA7zZ",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "За $12 в месяц пользователи сервиса получали советы по тексту от имени знаменитых писателей и журналистов. Многие из этих людей даже не подозревали, что у них появилась вторая работа. 22 декабря стало известно, что Superhuman, владелец текстового редактора Grammarly, согласилась выделить от $3 до $3,5 млн для урегулирования коллективного иска. Условия соглашения предстоит утвердить федеральному суду в Нью-Йорке. В ав",
+      "published_at_utc": "2026-12-27T16:37:55+00:00"
+    },
     {
       "dzen_id": "6b2f69c115365648fa3de777",
       "title": "Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится",
