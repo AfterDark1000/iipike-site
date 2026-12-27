@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "67c4384539ce24fa9915f9fe6815dba2e74b46ff",
-  "source_blob_sha": "17e8fa7cad0cea1c922d4b54b00f6b6171ad8a53",
+  "source_commit": "78e48396b83d2f3950fa6e0c09175f43567d6941",
+  "source_blob_sha": "26fa7a12f42a610972203b1e853953065285ea66",
   "snapshot_date": "2026-12-27",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2f69c115365648fa3de777",
+      "title": "Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится",
+      "dzen_url": "https://dzen.ru/a/ay9pwRU2Vkj6Ped3",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Поисковик может создать для вас целую мини-энциклопедию с картинками, разделами и интерактивными схемами, которой ещё минуту назад нигде в интернете не существовало. 22 декабря Яндекс открыл Лабораторию Поиска...",
+      "published_at_utc": "2026-12-27T13:55:24+00:00"
+    },
     {
       "dzen_id": "6b2f4a41cfab582458d35e5a",
       "title": "Алиса добралась до Госуслуг. Теперь нейросеть сама заполняет заявления за вас",
