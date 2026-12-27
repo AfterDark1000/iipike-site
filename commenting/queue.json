@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T16:57:28.753432Z",
+  "updated_at": "2026-12-27T19:42:31.442358Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 9
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T16:57:28.753432Z",
-      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "checked_at": "2026-12-27T19:42:31.442358Z",
+      "last_success_at": "2026-12-27T19:42:31.442358Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -76,11 +76,32 @@
     "message": "Обработано статей: 3"
   },
   "usage": {
-    "date": "2026-12-27",
-    "attempted": 21
+    "date": "2026-12-28",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "ab9c6cdba4a80bbb0238025c",
+      "title": "ChatGPT и Codex помогли разблокировать скрытые возможности OLED-монитора MSI: яркости стало больше, мерцания — меньше",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/chatgpt-i-codex-pomogli-razblokirovat-skrytye-vozmoznosti-oled-monitora-msi-iarkosti-stalo-bolse-mercaniia-mense.html",
+      "published_at": "2026-12-27T18:02:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T19:42:31.442358Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что функции уже лежали внутри, производитель просто забыл повернуть ручку. Главное, чтобы после такого взлома матрицы экран не начал жить своей жизнью.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T19:42:31.442358Z",
+      "reason": "Зацепился за то, что скрытые функции уже были в заводской прошивке монитора.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T19:42:31.442358Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "c40da2365f9a96902bb33587",
       "title": "Nvidia меняет профиль: компания станет полноценным разработчиком ИИ, а свои ускорители будет сдавать в аренду",
@@ -255,10 +276,14 @@
       "first_seen_at": "2026-12-27T07:08:28.697828Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T19:42:31.442358Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-27T19:42:31.442358Z"
     },
     {
       "id": "adc54b941d06f27edf281657",
@@ -314,10 +339,14 @@
       "first_seen_at": "2026-12-26T23:36:55.729573Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Самое неудобное тут — туманные правила списания кредитов для текстовых правок. Платишь за подписку, а сколько именно можешь сократить или пересказать — узнаешь уже по факту.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T19:42:31.442358Z",
+      "reason": "Выделил деталь про нераскрытые лимиты списания кредитов в Блокноте.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T19:42:31.442358Z"
     },
     {
       "id": "60a248a07d0f860f4960c017",
@@ -3518,48 +3547,6 @@
       "reason": "Зацепились за деталь с мобильными генераторами и обсудили её практический смысл.",
       "fact_review": "passed",
       "generated_at": "2026-12-20T19:59:01.750894Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9778afc3a82c208a3d5e2b7e",
-      "title": "LLM-революция: создана большая языковая модель на 2,7 млрд параметров, которой хватает 2,5 Вт для генерации 100 токенов в секунду",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/20/llm-revoliuciia-sozdana-bolsaia-iazykovaia-model-na-27-mlrd-parametrov-kotoroi-xvataet-25-vt-dlia-generacii-100-tokenov-v-sekundu.html",
-      "published_at": "2026-12-20T18:40:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-20T19:59:01.750894Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Отказ от матричного умножения выглядит любопытно, но хочется понять, сколько времени уходит на обучение такой архитектуры по сравнению с классическими сетями.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-20T19:59:01.750894Z",
-      "reason": "Выделен отказ от матричного умножения и сокращение связей, задан вопрос про обучение.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-20T19:59:01.750894Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "44702351db64c73c06219cf4",
-      "title": "Доказана первая биологическая гипотеза Claude — но саму бактерию ещё предстоит найти",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/20/dokazana-pervaia-biologiceskaia-gipoteza-claude-no-samu-bakteriiu-eshhe-predstoit-naiti.html",
-      "published_at": "2026-12-20T18:15:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-20T18:19:46.483508Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-20T18:19:46.483508Z",
-      "reason": "Модель не дала точную опору на текст статьи",
-      "fact_review": "rejected",
-      "generated_at": "2026-12-20T18:19:46.483508Z",
       "link_status": "dzen_link_missing"
     }
   ]
