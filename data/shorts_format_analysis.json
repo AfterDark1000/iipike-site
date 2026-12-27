@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-26T09:07:03Z",
+  "generated_at_utc": "2026-12-27T09:28:21Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,56 +9,46 @@
   },
   "videos": [
     {
-      "id": "aEwxI6se9sU",
-      "url": "https://www.youtube.com/shorts/aEwxI6se9sU",
-      "title": "girlfriend ♥️ & Short Films#Comedy #Funny #Skit #Pranks #Memes #Entertainment #shorts",
-      "channel": "Pyar Wali Story",
-      "published_at": "2026-12-24T16:12:55Z",
-      "duration_seconds": 11,
-      "views": 20268,
-      "likes": 79,
-      "subscribers": 83,
+      "id": "FD5b5Z_ffsI",
+      "url": "https://www.youtube.com/shorts/FD5b5Z_ffsI",
+      "title": "Transform Your Home with These Cool Tools! #shorts #gadgets\"116",
+      "channel": "ADALHAT Comedy 2.0",
+      "published_at": "2026-12-21T14:30:12Z",
+      "duration_seconds": 49,
+      "views": 619560,
+      "likes": 4398,
+      "subscribers": 17200,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-26T09:07:03Z",
+      "statistics_checked_at": "2026-12-27T09:28:21Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 640.1,
-      "rank_score": 12.53,
+      "growth_views_per_hour": 1214.0,
+      "rank_score": 15.55,
       "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Двое молодых людей стоят на улице возле столба на фоне стены, двигаются под ритмичную музыку. Вокруг них наложены цифровые анимированные стикеры (смайлики, звезды, лайки). В кадре появляются и исчезают другие участники, происходит активное движение и смена ракурсов.",
-        "observed_audio": "Звучит ритмичный музыкальный трек с вокалом и басами.",
-        "hook_0_3s": "Резкое появление персонажей в кадре под бит музыки с динамичным наложением анимированных смайликов.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Двое парней танцуют возле столба, вокруг них появляются анимированные эмодзи и звезды.",
-            "editing": "Динамичная смена кадров, наложение графических элементов.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04 - 00:07",
-            "visible_action": "К танцующим присоединяются другие люди, движения ускоряются.",
-            "editing": "Быстрые склейки, добавление новых анимированных элементов.",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:08 - 00:10",
-            "visible_action": "Участники разбегаются в разные стороны.",
-            "editing": "Уход камеры в движение, завершение ролика.",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Динамичный танец под трек с наложением интерактивных цифровых стикеров, создающих ощущение дополненной реальности и вирусного контента.",
-        "transfer_to_hpii": "Использовать механику появления анимированных ИИ-интерфейсов или цифровых аватаров, синхронизированных с движениями спикера на фоне реальной новости об искусственном интеллекте.",
-        "what_not_to_copy": "Бессмысленные танцы у столба и наложение случайных детских смайликов без привязки к смыслу новости.",
-        "limitations": "Низкое разрешение, быстрые переходы не позволяют детально рассмотреть фоновые элементы.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-26T09:07:09Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "status": "failed",
+      "failure": "API HTTP 503"
+    },
+    {
+      "id": "BzOjd8WK5no",
+      "url": "https://www.youtube.com/shorts/BzOjd8WK5no",
+      "title": "oil rig hindi 3d Ai Animation #3danimation #aianimation #aivideo #facts #explained #knowledge #3d",
+      "channel": "Visual Wonder World",
+      "published_at": "2026-12-25T14:43:58Z",
+      "duration_seconds": 47,
+      "views": 4224,
+      "likes": null,
+      "subscribers": 34,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-27T09:28:21Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 103.9,
+      "rank_score": 8.72,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     },
     {
       "id": "sp_Rr4DGsSI",
@@ -67,94 +57,96 @@
       "channel": "Mk Skill Zone",
       "published_at": "2026-12-20T11:49:32Z",
       "duration_seconds": 22,
-      "views": 20696,
+      "views": 20701,
       "likes": 102,
-      "subscribers": 308,
+      "subscribers": 315,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-26T09:07:03Z",
+      "statistics_checked_at": "2026-12-27T09:28:21Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
-      "growth_views_per_hour": 0.5,
-      "rank_score": 7.7,
+      "growth_views_per_hour": 0.2,
+      "rank_score": 7.41,
       "viral_status": "candidate_verified_stats",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "Hksgyukkf8A",
-      "url": "https://www.youtube.com/shorts/Hksgyukkf8A",
-      "title": "How Lightning Is Born in the Sky ⚡🌩️ | Amazing Science Facts",
-      "channel": "Bhaskar Hindi story",
-      "published_at": "2026-12-25T04:20:39Z",
-      "duration_seconds": 38,
-      "views": 1191,
-      "likes": 6,
-      "subscribers": 14,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-26T09:07:03Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 11.2,
-      "rank_score": 5.88,
-      "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "Animated 2D cartoon characters (a girl and her grandmother) in the rain, transitioning to educational schema diagrams explaining how lightning forms with clouds, arrows, ice crystals, and plus/minus charges.",
-        "observed_audio": "Voiceover in Hindi telling a story with dialogue between the girl and grandmother about lightning, accompanied by sound effects of rain and thunder.",
-        "hook_0_3s": "Animated characters standing under rain and stormy clouds while text in Hindi appears at the bottom.",
+        "observed_visuals": "Man dips a green plastic container into a pond, fills it with water, lifts it up showing water leaking from a hole, places it over a metal pot on the grass, plugs the hole, uncovers the pot revealing candies inside, opens one candy, then unplugs the hole to pour clean water.",
+        "observed_audio": "Sound of splashing water, bubbling, pouring liquids, and subtle Foley effects matching the actions.",
+        "hook_0_3s": "Dipping a green container into a pond and pulling it out filled with water.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Cartoon girl and grandmother under dark stormy clouds with rain falling, subtitle text displayed.",
-            "editing": "Direct shot with continuous rain animation",
+            "time": "00:00 - 00:02",
+            "visible_action": "Man immerses a green container into water and lifts it up.",
+            "editing": "Direct continuous shot",
             "confidence": "seen"
           },
           {
-            "time": "00:07",
-            "visible_action": "Scene shifts to an educational graphic with a sun, cloud, and upward orange arrows.",
-            "editing": "Jump cut to diagrammatic animation",
+            "time": "00:03 - 00:05",
+            "visible_action": "Water streams out from a hole in the side of the container.",
+            "editing": "Jump cut or continuous flow",
             "confidence": "seen"
           },
           {
-            "time": "00:14",
-            "visible_action": "Diagram showing hexagonal ice crystals colliding inside a dark cloud.",
-            "editing": "Direct transition within the educational sequence",
+            "time": "00:06 - 00:09",
+            "visible_action": "Container is placed on top of a metal pot; person blocks the hole with a finger.",
+            "editing": "Cut to new angle/setup",
             "confidence": "seen"
           },
           {
-            "time": "00:20",
-            "visible_action": "Diagram showing positive and negative electrical charges separating inside the cloud.",
-            "editing": "Direct transition within the educational sequence",
+            "time": "00:10 - 00:14",
+            "visible_action": "Lifting the metal pot reveals multiple colorful candies underneath; hands unwrap one candy.",
+            "editing": "Fast cut/transition",
             "confidence": "seen"
           },
           {
-            "time": "00:25",
-            "visible_action": "Cloud over a tree with rain and lightning discharge.",
-            "editing": "Direct transition showing the lightning effect",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:31",
-            "visible_action": "Characters safe inside a house during the storm.",
-            "editing": "Cut back to the story characters",
+            "time": "00:15 - 00:21",
+            "visible_action": "The hole is plugged with a white stopper, water is poured cleanly from the container into the pot, person gives a thumbs up.",
+            "editing": "Cut sequence",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Educational narrative using a dialogue-driven cartoon intro that transitions into clear 2D infographics to explain a complex scientific phenomenon simply.",
-        "transfer_to_hpii": "Use the 'character question + infographic breakdown' mechanic to explain complex AI news topics, starting with a relatable human scenario and instantly visualizing the underlying mechanism.",
-        "what_not_to_copy": "Do not copy the specific character designs, the rainy weather theme, or the literal topic of lightning generation.",
-        "limitations": "Audio lyrics and precise Hindi text translations are interpreted via visual context; exact conversational nuances are generalized.",
+        "format_mechanic": "DIY transformation trick revealing a hidden surprise underneath a common object, using problem-solving escalation and satisfaction payoff.",
+        "transfer_to_hpii": "Demonstrating how raw, unprocessed AI data input transforms into a polished, structured output, using a visual metaphor of filtration and sudden reveal.",
+        "what_not_to_copy": "Do not replicate physical DIY tricks with water and plastic containers in a backyard.",
+        "limitations": "The transition showing how candies appeared under the pot relies on a hidden setup cut.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-26T09:07:14Z",
+      "analyzed_at_utc": "2026-12-27T09:28:30Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
+    },
+    {
+      "id": "b05_8ypHGi0",
+      "url": "https://www.youtube.com/shorts/b05_8ypHGi0",
+      "title": "Green Tea ➜ Energy Drink?! 🍵⚡ The Muddy Water Surprise!#shorts #satisfying #greentea",
+      "channel": "Mud & Magic",
+      "published_at": "2026-12-24T21:00:00Z",
+      "duration_seconds": 19,
+      "views": 29539,
+      "likes": 159,
+      "subscribers": 82300,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-27T09:28:21Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "sensory",
+      "growth_views_per_hour": null,
+      "rank_score": 6.44,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
   "errors": [
     {
-      "video_id": "sp_Rr4DGsSI",
+      "video_id": "FD5b5Z_ffsI",
+      "code": "analysis_failed"
+    },
+    {
+      "video_id": "BzOjd8WK5no",
+      "code": "analysis_failed"
+    },
+    {
+      "video_id": "b05_8ypHGi0",
       "code": "analysis_failed"
     }
   ]
