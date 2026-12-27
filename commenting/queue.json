@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:08:28.697828Z",
+  "updated_at": "2026-12-27T10:06:18.779707Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 5
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T07:08:28.697828Z",
-      "last_success_at": "2026-12-27T07:08:28.697828Z",
+      "checked_at": "2026-12-27T10:06:18.779707Z",
+      "last_success_at": "2026-12-27T10:06:18.779707Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -77,10 +77,44 @@
   },
   "usage": {
     "date": "2026-12-27",
-    "attempted": 12
+    "attempted": 15
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "527bc94c12ada832ee801872",
+      "title": "Северокорейские хакеры использовали ChatGPT, Claude и Gemini для кражи криптовалюты и данных",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/severokoreiskie-xakery-ispolzovali-chatgpt-claude-i-gemini-dlia-krazi-kriptovaliuty-i-dannyx.html",
+      "published_at": "2026-12-27T09:58:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T10:06:18.779707Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "59cab5d25adf8012bfcd4eff",
+      "title": "В Кремниевой долине обсуждают, как человечество может добровольно передать управление цивилизацией ИИ",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/v-kremnievoi-doline-obsuzdaiut-kak-celovecestvo-mozet-dobrovolno-peredat-upravlenie-civilizaciei-ii.html",
+      "published_at": "2026-12-27T09:13:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T10:06:18.779707Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "d8f7a69ea4b43768363a1c24",
       "title": "Выяснено воздействие ИИ на оглупление подростков",
@@ -152,12 +186,14 @@
       "first_seen_at": "2026-12-27T02:51:55.193295Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что астрономический архив копает не научный сотрудник, а очередная версия нейросети. Ждем, пока телескопы начнут сами себя чинить по инструкциям из чата.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-27T10:06:18.779707Z",
+      "reason": "Зацепился за использование нейросети для анализа архивов вместо человека.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T10:06:18.779707Z"
     },
     {
       "id": "5d5755acc8849ffa700e054e",
@@ -171,12 +207,14 @@
       "first_seen_at": "2026-12-26T23:36:55.729573Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Удобно: ИИ сам за тебя решит, что тебе купить, и сам же сочинит оправдание, почему этот утюг лучше остальных. Реклама теперь даже не притворяется мнением живого человека.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2026-12-27T10:06:18.779707Z",
+      "reason": "Реплика про подмену честного поиска рекламными аргументами от нейросети.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T10:06:18.779707Z"
     },
     {
       "id": "df934815c54e60961643d069",
@@ -620,12 +658,14 @@
       "first_seen_at": "2026-12-26T08:33:14.035023Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Странно покупать коробочку ради голосового управления домашним компутером, если проще вызывать тот же софт прямо с клавиатуры. Хотя авторам надо же как-то продать остатки со склада.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2026-12-27T10:06:18.779707Z",
+      "reason": "Реплика про бесполезность железа ради банального удаленного доступа к ПК.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T10:06:18.779707Z"
     },
     {
       "id": "a972a0d9042b8ff223215b56",
