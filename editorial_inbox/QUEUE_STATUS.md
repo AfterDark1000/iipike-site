@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 525
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 526
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **27.12.2026 09:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **27.12.2026 11:01 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [За дружбу с нейросетью теперь просят $999 в месяц](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/friend-ai-pendant-999-subscription-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 27.12.2026 11:07 (Усть-Катав)**; пауза до 27.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/friend-ai-pendant-999-subscription-20261224.webp) |
-| **2** | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-muse-network-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 27.12.2026 13:07 (Усть-Катав)**; пауза до 27.12.2026 11:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-network-20261221.webp) |
+| **1** | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/meta-muse-network-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 27.12.2026 13:07 (Усть-Катав)**; пауза до 27.12.2026 13:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-network-20261221.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -27,6 +26,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [За дружбу с нейросетью теперь просят $999 в месяц](https://iipike.ru/articles/friend-ai-pendant-999-subscription-20261224/) | 27.12.2026 11:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/friend-ai-pendant-999-subscription-20261224.webp) |
 | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://iipike.ru/articles/martin-casado-grokbot-smart-home-20261220/) | 27.12.2026 09:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
 | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://iipike.ru/articles/ai-fabricated-scientific-citations-nature-20261223/) | 27.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-fabricated-scientific-citations-nature-20261223.webp) |
 | [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://iipike.ru/articles/meta-ai-glasses-dutch-ban-20261224/) | 27.12.2026 00:15 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-glasses-dutch-ban-20261224.webp) |
