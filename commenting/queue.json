@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:51:55.193295Z",
+  "updated_at": "2026-12-27T07:08:28.697828Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 6
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 1
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,23 +64,82 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T02:51:55.193295Z",
-      "last_success_at": "2026-12-27T02:51:55.193295Z",
+      "checked_at": "2026-12-27T07:08:28.697828Z",
+      "last_success_at": "2026-12-27T07:08:28.697828Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-27",
-    "attempted": 9
+    "attempted": 12
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "d8f7a69ea4b43768363a1c24",
+      "title": "Выяснено воздействие ИИ на оглупление подростков",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2026/12/27/vyyasneno-vozdeystvie-ii-na-ogluplenie-podrostkov.html",
+      "published_at": "2026-12-27T06:54:53Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T07:08:28.697828Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавная деталь: общий ChatGPT на результаты особо не повлиял, а вот узкоспециализированные помощники почему-то утянули баллы вниз. Видимо, готовые пошаговые решения отучают думать быстрее всего.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T07:08:28.697828Z",
+      "reason": "Затронута неожиданная разница в результатах пользователей разных типов чат-ботов.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T07:08:28.697828Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "9f08648599e2446fa10c8171",
+      "title": "На фоне массовых увольнений и популяризации ИИ Илон Маск всё ещё верит даже в джунов: миллиардер открыл набор в команду суперинтеллекта SpaceX",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/na-fone-massovyx-uvolnenii-i-populiarizacii-ii-ilon-mask-vse-eshhe-verit-daze-v-dzunov-milliarder-otkryl-nabor-v-komandu-superintellekta-spacex.html",
+      "published_at": "2026-12-27T06:06:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T07:08:28.697828Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Сразу замах на цивилизацию третьего типа по шкале Кардашёва. Когда ставишь такие задачи для резюме, поиск джунов звучит масштабно.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T07:08:28.697828Z",
+      "reason": "Выделен амбициозный масштаб целей Маска для нового подразделения.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T07:08:28.697828Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "60ab04624d41ad5b87cd4469",
+      "title": "«Мы вдвое моложе Anthropic и вчетверо моложе OpenAI»: Илон Маск объяснил, почему xAI пока не лидирует в гонке нейросетей",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/my-vdvoe-moloze-anthropic-i-vcetvero-moloze-openai-ilon-mask-obieiasnil-pocemu-xai-poka-ne-lidiruet-v-gonke-neirosetei.html",
+      "published_at": "2026-12-27T06:02:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T07:08:28.697828Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "adc54b941d06f27edf281657",
       "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
@@ -580,10 +639,14 @@
       "first_seen_at": "2026-12-26T08:33:14.035023Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Сначала бы добиться точности, а потом уже доверять нейросетям развернутые ответы проверять. Здравый подход, но интересно, как именно они это собираются тестировать на живых экзаменах.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T07:08:28.697828Z",
+      "reason": "Отмечено ключевое условие министра о проверке точности алгоритмов перед допуском к экзаменам.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T07:08:28.697828Z"
     },
     {
       "id": "1a2d68971f628ae5528b1d65",
@@ -3579,27 +3642,6 @@
       "attempts": 1,
       "last_attempt_at": "2026-12-20T10:45:09.364205Z",
       "reason": "Обсуждается погрешность модели при поиске поселений.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-20T10:45:09.364205Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "84fabbf8f10fbfb762cdf9c0",
-      "title": "ИИ решил задачу, над которой математики бились десятилетиями. OpenAI заявила о доказательстве гипотезы Бёрча — Свиннертона-Дайера",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/20/ii-resil-zadacu-nad-kotoroi-matematiki-bilis-desiatiletiiami-openai-zaiavila-o-dokazatelstve-gipotezy-berca-svinnertona-daiera.html",
-      "published_at": "2026-12-20T04:55:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-20T10:45:09.364205Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Удобно доказывать гипотезы, когда самые сложные коэффициенты просто оставляют на потом. Интересно, сколько лет математики будут проверять такое машинное доказательство.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-20T10:45:09.364205Z",
-      "reason": "Затронута неполнота доказательства гипотезы.",
       "fact_review": "passed",
       "generated_at": "2026-12-20T10:45:09.364205Z",
       "link_status": "dzen_link_missing"
