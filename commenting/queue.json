@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T23:36:55.729573Z",
+  "updated_at": "2026-12-27T02:51:55.193295Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,23 +64,42 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-26T23:36:55.729573Z",
-      "last_success_at": "2026-12-26T23:36:55.729573Z",
+      "checked_at": "2026-12-27T02:51:55.193295Z",
+      "last_success_at": "2026-12-27T02:51:55.193295Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2026-12-27",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "adc54b941d06f27edf281657",
+      "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/gpt-63-astra-nasla-planetu-cut-bolse-zemli-na-kotoroi-mozet-byt-zidkaia-voda.html",
+      "published_at": "2026-12-27T00:18:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T02:51:55.193295Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "5d5755acc8849ffa700e054e",
       "title": "Google готовит новый формат рекламы в ИИ-поиске: Gemini будет объяснять выбор товара",
@@ -93,10 +112,12 @@
       "first_seen_at": "2026-12-26T23:36:55.729573Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "df934815c54e60961643d069",
@@ -540,10 +561,12 @@
       "first_seen_at": "2026-12-26T08:33:14.035023Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T02:51:55.193295Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "a972a0d9042b8ff223215b56",
