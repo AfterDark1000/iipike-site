@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a1483df950164d86498b9501554746b7d286d517",
-  "source_blob_sha": "77a38edb0eefb43c9d3a426857426d9b0e4a56a8",
-  "snapshot_date": "2026-12-26",
+  "source_commit": "7a59e72667d6783c3c0c42395fe295ed3d7a17f8",
+  "source_blob_sha": "ebd77cf10b92f6ec488014222db8c920e31eb2a7",
+  "snapshot_date": "2026-12-27",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Нейросеть уже готова сходить за вас на Госуслуги, заполнить заявление и выяснить, какие коммунальные счета остались неоплаченными. 24 декабря Яндекс выпустил режим «Действуй на сайтах». Алиса AI получила возможность управлять Яндекс Браузером на компьютере человека...",
       "published_at_utc": "2026-12-26T08:24:51+00:00"
+    },
+    {
+      "dzen_id": "6b2f0e0e15365648fa3bc901",
+      "title": "Mistral запустила подписку за $75. Даже на ней есть недельный лимит",
+      "dzen_url": "https://dzen.ru/a/ay8ODhU2Vkj6O8kB",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Французский конкурент ChatGPT предложил платить в пять раз больше за пятикратный запас ресурсов ИИ. К 24 декабря в списке тарифов Mistral появилась подписка Vibe Max за $74,99 в месяц. Компания сохранила привычный Pro за $14,99 и бесплатный доступ...",
+      "published_at_utc": "2026-12-27T03:28:53+00:00"
     },
     {
       "dzen_id": "6b2eb64415365648fa39a82b",
