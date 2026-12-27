@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:30:04.510545Z",
+  "updated_at": "2026-12-27T16:57:28.753432Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T14:30:04.510545Z",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 9
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T14:30:04.510545Z",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T10:06:18.779707Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T14:30:04.510545Z",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T14:30:04.510545Z",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,23 +64,65 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T14:30:04.510545Z",
-      "last_success_at": "2026-12-27T14:30:04.510545Z",
+      "checked_at": "2026-12-27T16:57:28.753432Z",
+      "last_success_at": "2026-12-27T16:57:28.753432Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-27",
-    "attempted": 18
+    "attempted": 21
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "c40da2365f9a96902bb33587",
+      "title": "Nvidia меняет профиль: компания станет полноценным разработчиком ИИ, а свои ускорители будет сдавать в аренду",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/nvidia-meniaet-profil-kompaniia-stanet-polnocennym-razrabotcikom-ii-a-svoi-uskoriteli-budet-sdavat-v-arendu.html",
+      "published_at": "2026-12-27T16:12:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T16:57:28.753432Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересный поворот: продавать железо уже не так выгодно, как следить за каждым чипом через аренду. Похоже, контроль за экспортом заставил Nvidia самим стать арендодателем.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T16:57:28.753432Z",
+      "reason": "Зацепился за переход к аренде чипов из-за экспортных ограничений.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T16:57:28.753432Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "ca787c70a20f28b3257bbe82",
+      "title": "Китайская ИИ-модель разработала 55-нанометровый чип, обещающий быть в 7,86 раза энергоэффективнее Nvidia RTX PRO 6000",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/27/kitaiskaia-ii-model-razrabotala-55-nanometrovyi-cip-obeshhaiushhii-byt-v-786-raza-energoeffektivnee-nvidia-rtx-pro-6000.html",
+      "published_at": "2026-12-27T15:36:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-27T16:57:28.753432Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что гигантскую энергоэффективность замерили ровно на одной задаче с разреженным вниманием. Посмотрим, что получится, когда чип наконец доберется до кремния.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T16:57:28.753432Z",
+      "reason": "Зацепился за узкую специализированную задачу сравнения чипов.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T16:57:28.753432Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "f24327b98ac46ad9524f5fac",
       "title": "В США предложили запретить страховым компаниям отказывать пациентам в лечении на основании решений ИИ",
@@ -150,10 +192,14 @@
       "first_seen_at": "2026-12-27T10:06:18.779707Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно называть добровольной сдачу позиций алгоритмам просто потому, что так выгоднее экономически. Если передать всю рутину машинам, возвращать штурвал обратно уже никто не захочет.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-27T16:57:28.753432Z",
+      "reason": "Зацепился за идею экономической невыгодности человеческого контроля.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-27T16:57:28.753432Z"
     },
     {
       "id": "d8f7a69ea4b43768363a1c24",
@@ -3514,48 +3560,6 @@
       "reason": "Модель не дала точную опору на текст статьи",
       "fact_review": "rejected",
       "generated_at": "2026-12-20T18:19:46.483508Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "37711429026710ebf8da3a95",
-      "title": "Модели OpenAI освоили незнакомые ИИ-чипы Etched за 28 часов и выжали из них 97% максимальной производительности",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/20/modeli-openai-osvoili-neznakomye-ii-cipy-etched-za-28-casov-i-vyzali-iz-nix-97-maksimalnoi-proizvoditelnosti.html",
-      "published_at": "2026-12-20T16:29:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-20T18:19:46.483508Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Двадцать восемь часов на железо, специфика которого вообще лежала вне всех датасетов. Насколько это масштабируемо на другие архитектуры без постоянного ручного надзора?",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-20T18:19:46.483508Z",
-      "reason": "Интересно, как модель справилась с неизвестной архитектурой без подсказок.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-20T18:19:46.483508Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "a1c79c4c2b2d64c94d6f0c4a",
-      "title": "The Economist назвал, чем займутся люди после массовой замены профессий на ИИ",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/social/2026/12/20/the-economist-nazval-chem-zaymutsya-lyudi-posle-massovoy-zameny-professiy-na-ii.html",
-      "published_at": "2026-12-20T15:20:45Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-20T16:05:02.633181Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что даже при полной отмене работы одни выбирают лежать на пляже, а другие продолжают пахать по двенадцать часов. Видимо, привычку суетиться не победить никаким безусловным доходом.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-20T16:05:02.633181Z",
-      "reason": "Затронуто интересное сравнение двух моделей поведения людей при отсутствии необходимости работать.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-20T16:05:02.633181Z",
       "link_status": "dzen_link_missing"
     }
   ]
