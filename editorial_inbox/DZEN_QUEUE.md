@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 527 · **В каталоге Дзена подтверждены:** 510 · **Не подтверждены, уже на сайте:** 13 · **Не подтверждены, ждут сайт:** 4
+**Всего одобренных:** 527 · **В каталоге Дзена подтверждены:** 510 · **Не подтверждены, уже на сайте:** 14 · **Не подтверждены, ждут сайт:** 3
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -27,6 +27,7 @@
 | 11 | [В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-ai-dismissal-beijing-court-20261222.md) | 26.12.2026, 20:01 | [На сайте](https://iipike.ru/articles/china-ai-dismissal-beijing-court-20261222/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-ai-dismissal-beijing-court-20261222.webp) |
 | 12 | [Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-medical-advice-patient-resistance-20261224.md) | 26.12.2026, 22:01 | [На сайте](https://iipike.ru/articles/ai-medical-advice-patient-resistance-20261224/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-medical-advice-patient-resistance-20261224.webp) |
 | 13 | [В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-ai-glasses-dutch-ban-20261224.md) | 27.12.2026, 00:15 | [На сайте](https://iipike.ru/articles/meta-ai-glasses-dutch-ban-20261224/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-ai-glasses-dutch-ban-20261224.webp) |
+| 14 | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-fabricated-scientific-citations-nature-20261223.md) | 27.12.2026, 07:01 | [На сайте](https://iipike.ru/articles/ai-fabricated-scientific-citations-nature-20261223/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-fabricated-scientific-citations-nature-20261223.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -34,10 +35,9 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Нейросети придумали научные работы, на которые теперь ссылаются учёные](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-fabricated-scientific-citations-nature-20261223.md) | **Не ранее 27.12.2026 07:07 (Усть-Катав)** | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-fabricated-scientific-citations-nature-20261223.webp) |
-| 2 | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/martin-casado-grokbot-smart-home-20261220.md) | **Не ранее 27.12.2026 09:07 (Усть-Катав)** | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
-| 3 | [За дружбу с нейросетью теперь просят $999 в месяц](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/friend-ai-pendant-999-subscription-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 4 | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-muse-network-20261221.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 1 | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/martin-casado-grokbot-smart-home-20261220.md) | **Не ранее 27.12.2026 09:07 (Усть-Катав)**; пауза до 27.12.2026 09:01 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
+| 2 | [За дружбу с нейросетью теперь просят $999 в месяц](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/friend-ai-pendant-999-subscription-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 3 | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-muse-network-20261221.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
