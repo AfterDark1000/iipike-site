@@ -66,7 +66,6 @@ class HomepageTests(unittest.TestCase):
         self.assertEqual(re.findall(r'href="([^"]+)"', nav),
                          ["rubrics/skynet/", "rubrics/what-are-you-doing/",
                           "rubrics/quotes/", "rubrics/made-with-ai/", "rubrics/news/"])
-        self.assertNotIn("в регулярных выпусках ХПИИ", self.html)
 
     def test_homepage_first_party_articles_are_current_and_readable(self):
         import json

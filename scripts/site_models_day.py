@@ -44,7 +44,7 @@ def home_section(records, pinned=()):
     return ('<section class="wrap models-day" id="models-day" aria-labelledby="models-day-heading">'
             '<div class="home-section-head"><h2 id="models-day-heading">Нейросети дня</h2>'
             '<a class="home-text-link" href="models-of-day/">Все выпуски ↗</a></div>'
-            '<p class="models-day-intro">Подборки необычных новинок: модели, инструменты и возможности, которые стоит заметить.</p>'
+            '<p class="models-day-intro">Новые модели, инструменты и необычные возможности нейросетей — в регулярных выпусках ХПИИ.</p>'
             '<div class="models-day-grid">' + cards(rows) + '</div></section>')
 
 
@@ -56,7 +56,7 @@ def render_archive(records):
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml"></head>
 <body class="home-page home-v1"><header class="header"><div class="wrap bar"><a class="logo" href="/"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
 <nav class="menu"><a href="/">Главная</a><a href="/articles/">Все статьи</a></nav></div></header>
-<main id="content"><section class="wrap models-day models-day-archive"><a href="/">← Главная</a><h1>Нейросети дня</h1><p class="models-day-intro">Все выпуски редакционной серии об интересных моделях, инструментах и неожиданных возможностях ИИ.</p><div class="models-day-grid">'''
+<main id="content"><section class="wrap models-day models-day-archive"><a href="/">← Главная</a><h1>Нейросети дня</h1><p class="models-day-intro">Все выпуски редакционной серии. Свежие модели, инструменты, исследования и релизы — от новых возможностей до практических применений.</p><div class="models-day-grid">'''
             + cards(model_rows(records), archive=True)
             + '''</div></section></main>
 <footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
