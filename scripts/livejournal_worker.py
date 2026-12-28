@@ -15,6 +15,7 @@ from scripts.livejournal_cover import prepare_cover
 from scripts.livejournal_delivery import matches
 from scripts.livejournal_fetch import Snapshot, timestamp, UTC, SLUG
 from scripts.livejournal_guard import exclusive_run, verify_public_page
+from scripts.livejournal_health import monitor
 
 INTERVAL = dt.timedelta(hours=2)
 JOURNAL = "https://iipike.livejournal.com/"
@@ -92,9 +93,11 @@ class Queue:
 def send(client, queue, slug, source, fields):
     if not queue.claim(slug, source, fields):
         return queue.get(slug)
+    stage = "POST"
     try:
         ack = identity(client.call("postevent", fields))
         queue.transition(slug, "SENDING", ack)
+        stage = "READBACK"
         records = client.read(ack["itemid"])
         if len(records) != 1 or records[0]["itemid"] != ack["itemid"] or not matches(records[0], fields):
             raise ValueError("LJ readback mismatch")
@@ -102,7 +105,7 @@ def send(client, queue, slug, source, fields):
             raise ValueError("LJ display ID mismatch")
         queue.transition(slug, "PUBLISHED", ack)
     except Exception as exc:
-        print("LJ_REVIEW", type(exc).__name__, file=sys.stderr)
+        print("LJ_REVIEW", stage, type(exc).__name__, file=sys.stderr)
         queue.transition(slug, "HELD")
     return queue.get(slug)
 
@@ -122,10 +125,17 @@ def reconcile(client, queue, slug):
                         and r.get("ditemid", ack["ditemid"]) == ack["ditemid"])]
         if len(records) != 1:
             raise ValueError("No unique match")
-        queue.transition(slug, "PUBLISHED", ack or identity(records[0]))
+        confirmed = ack or identity(records[0])
+        for other in queue.all():
+            if other["slug"] != slug and other["ack"]:
+                prior = identity(json.loads(other["ack"]))
+                if prior["itemid"] == confirmed["itemid"] or prior["ditemid"] == confirmed["ditemid"]:
+                    raise ValueError("LJ identity already assigned")
+        queue.transition(slug, "PUBLISHED", confirmed)
     except Exception as exc:
-        print("LJ_REVIEW", type(exc).__name__, file=sys.stderr)
-        queue.transition(slug, "HELD")
+        print("LJ_REVIEW", "RECONCILE", type(exc).__name__, file=sys.stderr)
+        if row["status"] != "HELD":
+            queue.transition(slug, "HELD")
     return queue.get(slug)
 
 
@@ -171,6 +181,7 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--publish-one", metavar="SLUG")
     mode.add_argument("--publish-next", action="store_true")
+    mode.add_argument("--recover-only", action="store_true", help="Reconcile held delivery; never create a new LJ post")
     mode.add_argument("--check-next", action="store_true", help="Verify next article and JPEG; do not send to LJ")
     mode.add_argument("--status", action="store_true")
     mode.add_argument("--reconcile", metavar="SLUG")
@@ -180,71 +191,108 @@ def main():
         raise SystemExit("State must be private (0700)")
     with exclusive_run(state / "run.lock"):
         queue = Queue(state / "public.sqlite")
-        posts = queue.all()
-        if args.status:
-            for post in posts:
-                print(post["slug"], post["status"], json.loads(post["ack"])["url"] if post["ack"] else "")
-            return
-        if args.reconcile:
-            report(reconcile(credentials(state), queue, args.reconcile))
-            return
-        if any(p["status"] in ("SENDING", "HELD") for p in posts):
-            raise SystemExit("HELD_REVIEW_REQUIRED")
-        if args.publish_one and posts:
-            raise SystemExit("Manual pilot already attempted; use status or reconcile")
-        cutover = state / "livejournal-cutover.txt"
-        if (args.publish_next or args.check_next) and not cutover.is_file():
-            raise SystemExit("PUBLIC_PILOT_REQUIRED")
-        if (args.publish_next or args.check_next) and not posts:
-            raise SystemExit("PUBLIC_PILOT_REQUIRED")
-        if (args.publish_next or args.check_next) and now() - max(timestamp(p["updated"]) for p in posts) < INTERVAL:
-            print("RATE_WAIT")
-            return
-        at = now()
-        snapshot = Snapshot()
-        rows = snapshot.index()
-        if args.publish_one:
-            if not SLUG.fullmatch(args.publish_one):
-                raise SystemExit("Invalid article ID")
-            selected = [r for r in rows if r["id"] == args.publish_one and timestamp(r["published_at_utc"]) <= at]
-            if len(selected) != 1:
-                raise SystemExit("Expected one published article")
-            row = selected[0]
-            # Do not create a public duplicate of the old private test.
-            pilot = state / "private-pilot.sqlite"
-            if pilot.exists():
-                with closing(sqlite3.connect(str(pilot))) as db:
-                    if db.execute("SELECT 1 FROM delivery WHERE article_id=?", (row["id"],)).fetchone():
-                        raise SystemExit("Article already used in private pilot")
+        if args.publish_next or args.recover_only:
+            with monitor(state, queue) as health:
+                run_job(args, state, queue, health)
         else:
-            since = timestamp(cutover.read_text().strip())
-            if since > at:
-                raise SystemExit("Future cutover; check clock")
-            row, reason = next_row(rows, posts, since, at)
-            if not row:
-                print(reason)
-                return
-        with tempfile.TemporaryDirectory(dir=state, prefix="snapshot-") as work:
-            source, fields = snapshot.prepare(Path(work), row)
-            fields, cover_url = prepare_cover(Path(work), row, fields)
-            print("JPEG_VERIFIED", cover_url)
-            fields["security"] = "public"
-            if not verify_public_page(source, Path(work) / row["url"] / "index.html"):
-                raise SystemExit("Public deployment changed; no send")
-            if args.check_next:
-                print("GITHUB_COMMIT", snapshot.sha)
-                print("ARTICLE_VERIFIED", source)
-                print("NO_LJ_SEND")
-                return
-            client = credentials(state)
-            if args.publish_one and not cutover.exists():
-                with cutover.open("x", encoding="utf-8") as stream:
-                    stream.write(at.isoformat() + "\n")
-                    stream.flush()
-                    os.fsync(stream.fileno())
-                print("CUTOVER_SAVED", at.isoformat())
+            run_job(args, state, queue, None)
+
+
+def run_job(args, state, queue, health):
+    posts = queue.all()
+    if args.status:
+        for post in posts:
+            print(post["slug"], post["status"], json.loads(post["ack"])["url"] if post["ack"] else "")
+        return
+    if args.reconcile:
+        report(reconcile(credentials(state), queue, args.reconcile))
+        return
+    held = [p for p in posts if p["status"] in ("SENDING", "HELD")]
+    if held:
+        if not (args.publish_next or args.recover_only) or len(held) != 1:
+            raise SystemExit("HELD_REVIEW_REQUIRED")
+        # One read-only attempt per cron invocation. Never call postevent here,
+        # even if the previous POST had no acknowledgement or no match is found.
+        print("LJ_AUTO_RECONCILE", held[0]["slug"])
+        recovered = reconcile(credentials(state), queue, held[0]["slug"])
+        if health is not None:
+            health["result"] = "RECOVERED" if recovered["status"] == "PUBLISHED" else "HELD"
+        report(recovered)
+        return
+    if args.recover_only:
+        health["result"] = "NO_HELD"
+        print("NO_HELD")
+        return
+    if args.publish_one and posts:
+        raise SystemExit("Manual pilot already attempted; use status or reconcile")
+    cutover = state / "livejournal-cutover.txt"
+    if (args.publish_next or args.check_next) and not cutover.is_file():
+        raise SystemExit("PUBLIC_PILOT_REQUIRED")
+    if (args.publish_next or args.check_next) and not posts:
+        raise SystemExit("PUBLIC_PILOT_REQUIRED")
+    if (args.publish_next or args.check_next) and now() - max(timestamp(p["updated"]) for p in posts) < INTERVAL:
+        if health is not None:
+            health["result"] = "RATE_WAIT"
+        print("RATE_WAIT")
+        return
+    at = now()
+    snapshot = Snapshot()
+    rows = snapshot.index()
+    if args.publish_one:
+        if not SLUG.fullmatch(args.publish_one):
+            raise SystemExit("Invalid article ID")
+        selected = [r for r in rows if r["id"] == args.publish_one and timestamp(r["published_at_utc"]) <= at]
+        if len(selected) != 1:
+            raise SystemExit("Expected one published article")
+        row = selected[0]
+        # Do not create a public duplicate of the old private test.
+        pilot = state / "private-pilot.sqlite"
+        if pilot.exists():
+            with closing(sqlite3.connect(str(pilot))) as db:
+                if db.execute("SELECT 1 FROM delivery WHERE article_id=?", (row["id"],)).fetchone():
+                    raise SystemExit("Article already used in private pilot")
+    else:
+        since = timestamp(cutover.read_text().strip())
+        if since > at:
+            raise SystemExit("Future cutover; check clock")
+        if health is not None:
+            known = {p["slug"] for p in posts}
+            pending = sorted((r for r in rows if r["id"] not in known and since < timestamp(r["published_at_utc"]) <= at), key=lambda r: (timestamp(r["published_at_utc"]), r["id"]))
+            health["pending_count"] = len(pending)
+            health["first_pending"] = pending[0]["id"] if pending else None
+        row, reason = next_row(rows, posts, since, at)
+        if not row:
+            if health is not None:
+                health["result"] = reason
+            print(reason)
+            return
+    with tempfile.TemporaryDirectory(dir=state, prefix="snapshot-") as work:
+        source, fields = snapshot.prepare(Path(work), row)
+        fields, cover_url = prepare_cover(Path(work), row, fields)
+        print("JPEG_VERIFIED", cover_url)
+        fields["security"] = "public"
+        if not verify_public_page(source, Path(work) / row["url"] / "index.html"):
+            raise SystemExit("Public deployment changed; no send")
+        if args.check_next:
             print("GITHUB_COMMIT", snapshot.sha)
-            report(send(client, queue, row["id"], source, fields))
+            print("ARTICLE_VERIFIED", source)
+            print("NO_LJ_SEND")
+            return
+        client = credentials(state)
+        if args.publish_one and not cutover.exists():
+            with cutover.open("x", encoding="utf-8") as stream:
+                stream.write(at.isoformat() + "\n")
+                stream.flush()
+                os.fsync(stream.fileno())
+            print("CUTOVER_SAVED", at.isoformat())
+        print("GITHUB_COMMIT", snapshot.sha)
+        sent = send(client, queue, row["id"], source, fields)
+        if health is not None and sent:
+            health["result"] = sent["status"]
+            if sent["status"] == "PUBLISHED" and health["pending_count"] is not None:
+                health["pending_count"] -= 1
+                health["first_pending"] = pending[1]["id"] if len(pending) > 1 else None
+        report(sent)
 
 
 if __name__ == "__main__":
