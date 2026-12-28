@@ -3,11 +3,11 @@
   "article_id": "nvidia-vypustila-nauchnyy-ii-kotoromu-mozhno-poru-4ef3fbc0562fdcd7",
   "revision": 3,
   "updated_at": "2026-11-26T05:25:58.705Z",
-  "action": "approve_text",
-  "note": "",
+  "action": "reject",
+  "note": "Главред отменил выпуск №223 при переходе на ХПИИ 2.0, задача №881. Не возвращать в очередь. | Отменённое утверждение SHA: 6f5022e6e513cecfbc031f92d96ec642c6cb49eb",
   "decided_by": "AfterDark1000",
-  "decided_at": "2026-11-26T06:37:49.703Z",
+  "decided_at": "2026-12-28T10:41:16+00:00",
   "draft_blob_sha": "79e32d6e093782b09860d725f64676de5586e6bc",
-  "status": "text_approved_cover_pending",
-  "channel": "hpii-admin-oauth-gateway"
+  "status": "rejected",
+  "channel": "hpii-chief-approved-cancellation"
 }
