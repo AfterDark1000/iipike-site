@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-24T10:26:01.274556+00:00",
-  "valid_until": "2026-12-24T11:56:01.274556+00:00",
+  "prepared_at": "2026-12-28T12:31:13.035171+00:00",
+  "valid_until": "2026-12-28T14:01:13.035171+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -9,146 +9,50 @@
     "limit": 5
   },
   "job": {
-    "receipt": {
-      "schema_version": 1,
-      "request": "dispatch-20261127-064651.json",
-      "request_sha256": "60fe267907f54d2a98dd6fd3d4ade553d997a7f370cc37cfcb0ed17a671eea2e",
-      "status": "reserved",
-      "pool_id": "n-5b0dcaf377b0a4d1",
-      "pool_sequence": 353,
-      "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
-      "priority": "normal",
-      "title": "Google предложила обучать большие нейросети на компьютерах в разных частях мира",
-      "source_url": "https://ainewsbites.com/google-streaming-diloco-distributed-llm-training",
-      "claimed_at": "2026-11-27T06:55:54+00:00",
-      "worker": "hpii-auto-editor"
-    },
+    "kind": "new",
+    "request": "dispatch-20261228-123113.json",
     "candidate": {
-      "id": "n-5b0dcaf377b0a4d1",
-      "sequence": 353,
-      "title": "Google предложила обучать большие нейросети на компьютерах в разных частях мира",
-      "source_url": "https://ainewsbites.com/google-streaming-diloco-distributed-llm-training",
-      "summary": "19 ноября. Сообщается о Streaming DiLoCo в MaxText для распределённого обучения; вторичный источник.",
+      "id": "n-b9d1ddbff2a1f270",
+      "sequence": 483,
+      "title": "Claude помогла сделать музыкальный инструмент, на котором играют руками прямо в воздухе",
+      "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1y1xtu9/i_built_a_musical_instrument_you_play_in_thin_air",
+      "summary": "21 ноября. Пользователь показал инструмент с отслеживанием рук через веб-камеру и виртуальными струнами. Со слов автора.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "normal",
-      "status": "in_review",
-      "added_at": "2026-11-20T04:03:18+00:00",
-      "review_started_at": "2026-11-27T06:55:54+00:00",
+      "status": "queued",
+      "added_at": "2026-11-22T18:28:16+00:00",
+      "review_started_at": null,
       "closed_at": null,
       "article_id": null,
-      "note": "AUTO_EDITOR claim=dispatch-20261127-064651.json; article_id=google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1"
+      "note": ""
     },
-    "draft": {
-      "schema_version": 1,
-      "request": "dispatch-20261127-064651.json",
-      "pool_id": "n-5b0dcaf377b0a4d1",
-      "pool_sequence": 353,
-      "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
-      "status": "drafting",
-      "revision": 2,
-      "created_at": "2026-11-27T06:55:54+00:00",
-      "updated_at": "2026-11-30T19:04:00Z",
-      "content": {
-        "title": "Google придумала, как обучать нейросети почти в 10 раз быстрее при медленной связи",
-        "dzen_title": "Google придумала, как обучать нейросети почти в 10 раз быстрее при медленной связи",
-        "summary": "В эксперименте Google две группы ускорителей обменялись 67 ГБ данных вместо 4,26 ТБ за 65 шагов обучения. При медленной связи каждый шаг занимал почти в десять раз меньше времени.",
-        "rubric": "news",
-        "section": "НОВОСТИ ИИ",
-        "topics": [
-          "infrastructure"
-        ],
-        "companies": [
-          "google",
-          "alibaba"
-        ],
-        "products": [
-          "tpu",
-          "qwen"
-        ],
-        "source_url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
-        "source_title": "Google Developers Blog — Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-        "event_date": "2026-11-19",
-        "related_dzen_ids": [
-          "6af2ef52c39de244cb16e843"
-        ],
-        "site_crosslinks": {},
-        "article_markdown": "В эксперименте Google двум группам ускорителей понадобилось передать друг другу всего 67 гигабайт данных вместо 4,26 терабайта за 65 шагов обучения.\n\nЗачем вообще соединять компьютеры из разных дата-центров? Представьте, что в одном городе у компании уже не хватает оборудования для обучения большой нейросети, зато в другом есть свободные мощности. Можно задействовать и их, но возникает проблема со связью.\n\nПри обычном обучении компьютеры постоянно обмениваются результатами своей работы. Если сеть медленная, часть времени дорогое оборудование просто ждёт, пока до него дойдут данные.\n\nGoogle предложила дать каждой группе компьютеров возможность некоторое время работать самостоятельно. Затем они обмениваются накопленными изменениями модели. Этот метод, названный DiLoCo, исследователи описали ещё в 2023 году.\n\nПозже появилась его потоковая версия. Вместо того чтобы пересылать всё разом, компьютеры обмениваются небольшими частями изменений прямо во время обучения.\n\n## Насколько быстрее?\n\nGoogle проверила метод на модели Qwen3-32B. В эксперименте участвовали две группы ускорителей TPU v5p-32, а скорость связи между ними специально ограничили до 10 Гбит/с. При обычном обучении один шаг занимал 55,11 секунды, при новом способе — 5,76 секунды.\n\nЕсли убрать ограничение скорости сети, почти десятикратное преимущество исчезает: все проверенные способы работают примерно одинаково быстро.\n\nВ ноябре Google также [представила два новых TPU](https://dzen.ru/a/avLvUsOd4kTLFuhD). А новый способ обмена данными компания добавила в открытый инструмент обучения нейросетей MaxText версии 0.2.5, о чём сообщила 19 ноября.",
-        "threads_text": "Google придумала, как уменьшить простои компьютеров при обучении одной нейросети по медленной сети.\n\nВ эксперименте при 10 Гбит/с один шаг обучения занимал 55,11 секунды, а с новым способом обмена данными — всего 5,76. Компьютеры передают изменения модели по частям, продолжая работать.\n\nКабель больше не начальник.",
-        "x_text": "@Google добавила Streaming DiLoCo в MaxText. При ограничении связи между двумя группами TPU до 10 Гбит/с шаг обучения сократился с 55,11 до 5,76 секунды. Компьютеры обмениваются изменениями модели по частям, продолжая вычисления.",
-        "vk_title": "Google ускорила обучение нейросети почти В 10 РАЗ при медленной связи",
-        "vk_summary": "В эксперименте Google при скорости связи между двумя группами ускорителей 10 Гбит/с шаг обучения занимал 55,11 секунды. Новый способ сократил его до 5,76 секунды: компьютеры обмениваются изменениями модели по частям, продолжая работать."
-      },
-      "research": {
-        "sources": [
-          {
-            "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
-            "title": "Google Developers Blog: Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-            "date": "2026-11-19"
-          },
-          {
-            "url": "https://arxiv.org/abs/2311.08105",
-            "title": "DiLoCo: Distributed Low-Communication Training of Language Models",
-            "date": "2023-11-14"
-          },
-          {
-            "url": "https://arxiv.org/abs/2501.18512",
-            "title": "Streaming DiLoCo with overlapping communication: Towards a Distributed Free Lunch",
-            "date": "2025-01-30"
-          }
-        ],
-        "fact_checks": [
-          "Google Developers Blog, Fig. 1: 4258.8 GB vs 67.0 GB за 65 шагов; округление 4,26 ТБ.",
-          "Fig. 2: 55,11 с против 5,76 с при искусственном ограничении 10 Гбит/с; 9,57×; без ограничения ~5,6–5,9 с.",
-          "Qwen3-32B, 2× TPU v5p-32; речь о лабораторном ограничении сети, а не подтверждённом эксперименте между конкретными городами.",
-          "DiLoCo опубликован в 2023, Streaming DiLoCo в 2025; событие 19.11.2026 — реализация в MaxText, доступная в v0.2.5.",
-          "Архив main:news.json: google-tpu-8tx-8i-max-20261109, site_first_dzen_id=6af2ef52c39de244cb16e843, site_first_dzen_url=https://dzen.ru/a/avLvUsOd4kTLFuhD; опубликованный HTML существует в main."
-        ],
-        "notes": "Смысловой дубль DiLoCo/MaxText в опубликованном news.json не найден. Ссылка Дзена взята из подтверждённой site-first карты, не из предположения. Прямой веб-доступ к страницам Дзена и сайта в текущем сеансе ограничен. Проверка SHA реестра и ключей Google, Alibaba, TPU, Qwen выполнена."
-      },
-      "entity_candidates": {
-        "companies": [],
-        "products": [
-          {
-            "key": "maxtext",
-            "name": "MaxText",
-            "company": "google",
-            "status": "candidate",
-            "first_seen": "2026-11-27",
-            "evidence": [
-              {
-                "article_id": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1",
-                "source_url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/"
-              }
-            ]
-          }
-        ]
-      },
-      "cover_brief": {
-        "fact": "При 10 Гбит/с шаг обучения Qwen3-32B на двух группах TPU сократился с 55,11 до 5,76 с.",
-        "hook": "Два вычислительных комплекса, соединённые узким каналом; данные идут порциями, пока вычисления продолжаются.",
-        "constraints": "Горизонтальная авторская обложка. Не обещать ускорение всех моделей в десять раз и не изображать подтверждённое обучение на разных континентах."
-      },
-      "editor_notes": [
-        "Восстановлено по существующему резерву №353; новое резервирование не создавалось.",
-        "Компактная проверка схемы, длины соцтекстов, источников и идентичности; независимая CI после записи.",
-        "r2: замечание главреда от 30.11 выполнено: упрощён язык, сохранены условия эксперимента; первоисточник Google повторно открыт. Независимая штатная валидация ещё не выполнена."
-      ]
+    "preview": {
+      "pool_id": "n-b9d1ddbff2a1f270",
+      "pool_sequence": 483,
+      "article_id": "claude-pomogla-sdelat-muzykalnyy-instrument-na-ko-b9d1ddbff2a1f270",
+      "priority": "normal",
+      "title": "Claude помогла сделать музыкальный инструмент, на котором играют руками прямо в воздухе",
+      "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1y1xtu9/i_built_a_musical_instrument_you_play_in_thin_air",
+      "claimed_at": "2026-12-28T12:31:13.035171+00:00",
+      "worker": "hpii-auto-editor"
     },
-    "draft_sha": "eceb90933459b0da378a40d99e8e16e7c22bb462",
-    "decision_name": "google-predlozhila-obuchat-bolshie-neyroseti-na-k-5b0dcaf377b0a4d1-r2.json",
-    "decision_sha": null,
-    "kind": "resume"
+    "route": {
+      "sequence": 483,
+      "pool_id": "n-b9d1ddbff2a1f270",
+      "lane": "long",
+      "decision": "full"
+    }
   },
   "main_guard": {
-    "data/site_news_pool.json": "3d183ab7642b36239b661bcda3bb9e296d26de35",
-    "data/editorial_routing.json": "879a5e36f1ed9c6a0bc74c8bb7d217ba7d4ba9a1",
+    "data/site_news_pool.json": "7e7787d0315884f8c59f7963abf892254ef287bc",
+    "data/editorial_routing.json": "fda431f77a092cdd2516672080ff07eda3a7e1eb",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
-    "news.json": "af5dbe2eaf92d17192746c6ca8885067edacbda4"
+    "news.json": "f9120072c4aa283a5a57adf33ea3716b9d505c10"
   },
   "intake_guard": {
     "editorial_inbox/auto_drafts": "79dda9ee5fa61f037759ce32f8da17c39534d59a",
-    "editorial_inbox/auto_decisions": "b769a8ccbd47c55f2b6ef632162ae7b177786a46",
+    "editorial_inbox/auto_decisions": "1c32193949ddeba317c88d49ef5910fe56844491",
     "editorial_inbox/auto_copyedits": "0b5bc56cdd1ca23d8dcaf2bf408cf05bdb28e341",
     "editorial_inbox/auto_copyedit_responses": "9b75f7b90fa2f3d35c6135276b2febee3d3332af"
   },
@@ -156,6 +60,6 @@
     "docs/AUTO_EDITOR_INSTRUCTIONS.md": "8e2a41181e8580f2c7d4a94213281cbce22474ac",
     "docs/AUTO_EDITOR_STAGE2.md": "974245625b6671c909dac07d3d259de7161628ab",
     "docs/AUTO_COPYEDITOR_FEEDBACK.md": "8f4f0c49a0997f0309cd29becf22bda6fc0889b0",
-    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "356549dae3d974fb5c55e499278eac390c91abaa"
+    "editorial_inbox/CHATGPT_EDITOR_INSTRUCTIONS.md": "2dcf218869dc6e5731855459ea6e2edd8d1c99ff"
   }
 }
