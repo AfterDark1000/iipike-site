@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e06ab1c79324cf2da74eba6aefcc13fc15ca1825",
-  "source_blob_sha": "2b0cf6cb2ef58b6bc4f701e7c5cf4f1056a00cb8",
+  "source_commit": "cd90d7dacab743f4bad2bbb882b0bde37b88acca",
+  "source_blob_sha": "0fb42b7dc6531a2c78810000858fdf12c9be5d22",
   "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3082eb2169476665af3087",
+      "title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
+      "dzen_url": "https://dzen.ru/a/azCC6yFpR2ZlrzCH",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Китайская тестировщица почти два года судилась с компанией, которая распустила проектную команду и создала отдел искусственного интеллекта. В декабре 2020 года женщина по фамилии Гао устроилась в технологическую компанию тестировщицей программ. Через три года руководство решило сменить направление работы. 5 января 2024 года ей вручили уведомление об увольнении, сославшись на изменение обстоятельств, при которых заклю",
+      "published_at_utc": "2026-12-28T16:01:21+00:00"
+    },
     {
       "dzen_id": "6b3063be15365648fa438300",
       "title": "Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать",
