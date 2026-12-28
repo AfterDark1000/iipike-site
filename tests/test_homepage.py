@@ -59,6 +59,15 @@ class HomepageTests(unittest.TestCase):
         self.assertIn("home-site-posts", self.html)
         self.assertNotIn("https://dzen.ru/iipike", self.html)
 
+    def test_hpii_positioning_and_rubric_priority(self):
+        self.assertIn("<h1>Хроника рождения Скайнета. Пока ещё с юмором.</h1>", self.html)
+        self.assertIn("Взломы, причуды нейросетей, безумные эксперименты и громкие обещания. Проверяем факты и возвращаемся к прогнозам, когда наступает срок.", self.html)
+        nav = re.search(r'<nav class="rubric-navigation"[^>]*>(.*?)</nav>', self.html, re.S).group(1)
+        self.assertEqual(re.findall(r'href="([^"]+)"', nav),
+                         ["rubrics/skynet/", "rubrics/what-are-you-doing/",
+                          "rubrics/quotes/", "rubrics/made-with-ai/", "rubrics/news/"])
+        self.assertNotIn("в регулярных выпусках ХПИИ", self.html)
+
     def test_homepage_first_party_articles_are_current_and_readable(self):
         import json
         from scripts.site_home import update_home, sorted_published
