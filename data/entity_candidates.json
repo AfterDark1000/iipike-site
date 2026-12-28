@@ -699,6 +699,10 @@
         {
           "article_id": "figure-the-loop-400-robots-20261222",
           "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        },
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
         }
       ]
     },
@@ -1155,6 +1159,30 @@
         {
           "article_id": "friend-ai-pendant-999-subscription-20261224",
           "source_url": "https://friend.com/privacy/"
+        }
+      ]
+    },
+    {
+      "key": "mifeng-technology",
+      "name": "觅蜂科技 (Мифэн)",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202610/t20261010_5380058.htm"
+        }
+      ]
+    },
+    {
+      "key": "heshi-siwei",
+      "name": "合十思维（北京）科技有限公司",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://news.youth.cn/gn/202612/t20261227_17034683.htm"
         }
       ]
     }
@@ -2424,6 +2452,10 @@
         {
           "article_id": "figure-the-loop-400-robots-20261222",
           "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        },
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
         }
       ]
     },
@@ -3416,6 +3448,32 @@
         {
           "article_id": "friend-ai-pendant-999-subscription-20261224",
           "source_url": "https://friend.com/pendant/"
+        }
+      ]
+    },
+    {
+      "key": "nvidia-egoscale",
+      "name": "EgoScale",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://research.nvidia.com/labs/gear/egoscale/"
+        }
+      ]
+    },
+    {
+      "key": "nvidia-gr00t-2",
+      "name": "GR00T 2",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "china-robot-human-data-workers-20261227",
+          "source_url": "https://research.nvidia.com/labs/gear/gr00t-2/"
         }
       ]
     }
