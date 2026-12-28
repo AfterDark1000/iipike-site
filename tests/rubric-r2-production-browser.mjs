@@ -136,6 +136,24 @@ try{
   try{
     await call("Network.setBlockedURLs",{urls:["https://*"]});
     const origin="http://127.0.0.1:"+server.address().port;
+    for(const width of [320,390,1440]){
+      await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
+      const url=origin+"/promises/";
+      await call("Page.navigate",{url});
+      const state=await until("promises loaded "+width,async()=>{
+        const s=await evaluate('(()=>({url:location.href,width:innerWidth,count:document.querySelectorAll(".promises-entry").length,overflow:document.documentElement.scrollWidth>innerWidth,groups:[...document.querySelectorAll(".promises-section>h2")].map(e=>e.textContent),status:[...document.querySelectorAll(".promises-status")].map(e=>e.textContent),links:[...document.querySelectorAll(".promises-entry a")].every(a=>["http:","https:"].includes(a.protocol))}))()');
+        return s.url===url&&s.width===width&&s.count>0?s:null;
+      });
+      const registry=JSON.parse(await readFile("data/promises_registry.json","utf8"));
+      assert.equal(state.count,registry.entries.length);
+      assert.ok(!state.overflow&&state.links,"promises readable and safe");
+      if(registry.entries.some(x=>x.record_type==="candidate"))assert.ok(state.groups.includes("На проверке")&&state.status.includes("На проверке"));
+      if(registry.entries.some(x=>x.record_type==="retrospective_statement"))assert.ok(state.groups.includes("Громкие заявления")&&state.status.includes("Заявление, не прогноз"));
+    }
+    const quotes=origin+"/rubrics/quotes/";
+    await call("Page.navigate",{url:quotes});
+    await until("quotes promises link",()=>evaluate('location.href.endsWith("/rubrics/quotes/")&&!!document.querySelector("main a[href=\\"../../promises/\\"]")'));
+    console.log("PASS promises registry and rubric link");
     for(const pathname of ["/articles/","/rubrics/skynet/","/topics/agents/","/entities/companies/openai/","/briefs/"]){
       const url=origin+pathname;
       await call("Page.navigate",{url});

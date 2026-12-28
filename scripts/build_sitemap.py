@@ -37,6 +37,11 @@ def get_urls():
         if f'rel="canonical" href="{BASE}/models-of-day/"' not in models.read_text(encoding="utf-8"):
             raise ValueError("Invalid models-of-day canonical")
         urls.append(BASE + "/models-of-day/")
+    promises = ROOT / "promises/index.html"
+    if promises.is_file():
+        if f'rel="canonical" href="{BASE}/promises/"' not in promises.read_text(encoding="utf-8"):
+            raise ValueError("Invalid Promises canonical")
+        urls.append(BASE + "/promises/")
     # Public product documentation is not an article but is indexable.
     for rel in ("tools/", "tools/prognoznik/", "tools/prognoznik/android/"):
         page = ROOT / rel / "index.html"

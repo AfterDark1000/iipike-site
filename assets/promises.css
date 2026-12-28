@@ -1,0 +1,25 @@
+.promises-page .promises-tagline{font:700 clamp(19px,3vw,27px)/1.3 Georgia,serif;margin:12px 0 0}
+.promises-page #promises-message{color:var(--muted);font-size:14px}
+.promises-page #promises-entries{max-width:850px;margin:0 auto;overflow-wrap:anywhere}
+.promises-section{margin:26px 0 38px}
+.promises-section>h2{font:700 25px/1.2 Georgia,serif;margin:0 0 14px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.promises-entry{min-width:0;background:#fffcf5;border:1px solid var(--line);border-left:4px solid var(--line);border-radius:8px;padding:clamp(13px,3vw,26px);margin:0 0 16px}
+.promises-entry-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.promises-entry h3{font:700 clamp(20px,3vw,28px)/1.2 Georgia,serif;margin:10px 0}
+.promises-date,.promises-role{color:var(--muted);font-size:14px}
+.promises-author{font-weight:750;margin:0}
+.promises-entry p{margin:8px 0;max-width:100%}
+.promises-entry blockquote{border-left:3px solid var(--red);padding:3px 0 3px 14px;margin:16px 0;font-size:18px;line-height:1.5}
+.promises-entry dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 12px;margin:15px 0}
+.promises-entry dt{font-size:14px;color:var(--muted)}.promises-entry dd{margin:0;min-width:0}
+.promises-entry details{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.promises-entry summary{font-weight:700;cursor:pointer}
+.promises-entry li{margin:6px 0}
+.promises-status{font-size:13px;font-weight:750;border-radius:5px;padding:3px 9px;background:#e7e4dc;color:#35322c}
+.promises-status-waiting{background:#f8ebbc;color:#604900}
+.promises-status-fulfilled{background:#deeedc;color:#21552a}
+.promises-status-partial{background:#f8dfc3;color:#793a06}
+.promises-status-missed{background:#f6d9d6;color:#8a2620}
+.promises-status-fulfilled_late{background:#deebfa;color:#204b81}
+.promises-return{margin-top:28px}
+@media(max-width:540px){.promises-entry dl{grid-template-columns:minmax(0,1fr);gap:2px}.promises-entry dd{margin-bottom:8px}.promises-entry blockquote{font-size:16px}.promises-section>h2{font-size:22px}}
