@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T23:47:21.862901Z",
+  "updated_at": "2026-12-28T01:39:59.936796Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 9
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-27T23:47:21.862901Z",
-      "last_success_at": "2026-12-27T23:47:21.862901Z",
+      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "last_success_at": "2026-12-28T01:39:59.936796Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -73,11 +73,11 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Обработано статей: 1"
   },
   "usage": {
     "date": "2026-12-28",
-    "attempted": 9
+    "attempted": 10
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -534,10 +534,14 @@
       "first_seen_at": "2026-12-26T15:14:53.602876Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно, что агенты сами решили пописать стихи и музыку, а сотрудник просто вовремя подхватил инициативу. Хотя изначально подавали так, будто машины сами до ЗАГСа дошли.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-28T01:39:59.936796Z",
+      "reason": "деталь о том, что модели сами начали творчество, а человек подключился позже, меняет восприятие истории со свадьбой.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-28T01:39:59.936796Z"
     },
     {
       "id": "a866edbbcc79f1de01fc7d41",
