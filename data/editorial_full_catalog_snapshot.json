@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "3b55255ea6d5f7a6c6b06e091d5d8c02dca0b2fa",
-  "source_blob_sha": "00f7d46c668bda686b4ec960ceee0e7a4de4ae35",
+  "source_commit": "e06ab1c79324cf2da74eba6aefcc13fc15ca1825",
+  "source_blob_sha": "2b0cf6cb2ef58b6bc4f701e7c5cf4f1056a00cb8",
   "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3063be15365648fa438300",
+      "title": "Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать",
+      "dzen_url": "https://dzen.ru/a/azBjvhU2Vkj6Q4MA",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В американский прокат 25 декабря выходит «Artificial» — фильм о создателях ChatGPT, в котором роль гендиректора OpenAI досталась Эндрю Гарфилду, а сооснователя компании Ильи Суцкевера сыграл Юра Борисов. Сначала картину собиралась выпускать сама Amazon, но ещё летом студия отказалась от почти готового фильма. 24 декабря The Wall Street Journal рассказал, как к обсуждению судьбы картины подключился генеральный директо",
+      "published_at_utc": "2026-12-28T14:01:47+00:00"
+    },
     {
       "dzen_id": "6b3043dfdf70010cca067558",
       "title": "Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT",
