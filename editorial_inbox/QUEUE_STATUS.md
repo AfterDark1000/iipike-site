@@ -2,17 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 527
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 528
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **27.12.2026 13:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **28.12.2026 23:16 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| — | Готовых к выбору материалов нет | — | — | — |
+| **1** | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-nano-code2video-rally-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 07:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
+| **2** | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tinyrink-ai-table-hockey-commentator-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 09:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -20,14 +21,13 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/china-robot-human-data-workers-20261227.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 28.12.2026 16:39 | Нет |
-| [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-nano-code2video-rally-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 28.12.2026 16:53 | Нет |
-| [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tinyrink-ai-table-hockey-commentator-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 28.12.2026 20:26 | Нет |
+| — | Нет проблемных материалов | — | — | — |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия](https://iipike.ru/articles/china-robot-human-data-workers-20261227/) | 28.12.2026 23:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-human-data-workers-20261227.webp) |
 | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://iipike.ru/articles/meta-muse-network-20261221/) | 27.12.2026 13:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-network-20261221.webp) |
 | [За дружбу с нейросетью теперь просят $999 в месяц](https://iipike.ru/articles/friend-ai-pendant-999-subscription-20261224/) | 27.12.2026 11:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/friend-ai-pendant-999-subscription-20261224.webp) |
 | [Инвестор дал нейросети $20 тысяч на создание собственного тела](https://iipike.ru/articles/martin-casado-grokbot-smart-home-20261220/) | 27.12.2026 09:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/martin-casado-grokbot-smart-home-20261220.webp) |
