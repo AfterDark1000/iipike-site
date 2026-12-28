@@ -1,0 +1,6 @@
+HPII LiveJournal update 09
+Install over existing hpii-lj-pilot; preserve state, credentials, database, cron.
+Automatic recovery: one read-only reconciliation per normal cron run if HELD/SENDING; never resubmit an uncertain POST. If recovery succeeds, existing two-hour interval applies from confirmation. Real mismatch remains held. Existing HTML equivalence unchanged.
+Temporary check (no new publication): python3.11 -m unittest discover -s tests -q && python3.11 -m scripts.livejournal_worker --state state --recover-only
+Public heartbeat: https://lj-img.iipike.ru/lj-health.json (atomic, only operational metadata; no credentials or article bodies). pending_count null means not queried on this run; last_confirmed_utc is verification time, not necessarily publication time. Cron failure/hang appears as stale heartbeat.
+Optional Telegram alerts: NOT enabled until private state/telegram-alert.json is installed, mode 0600, with JSON keys bot_token and chat_id, for a bot authorized to send to your private chat. Do not put this config in public_html, archive, GitHub or chat. Held alert immediately; general errors after two consecutive failures; repeat no more often than six hours for same incident; recovery once. Alert failure does not prevent publication. Existing cron command unchanged.
