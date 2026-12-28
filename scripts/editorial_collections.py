@@ -73,6 +73,42 @@ def validate_request(req):
                 req["decision"] not in {"full", "hot", "bomb"}):
             raise ValueError("Invalid member release")
         _member(req["member"])
+    elif req["action"] == "collection_revise":
+        if set(req) != COMMON | {"expected", "replacement", "standalone", "legacy", "reason"}:
+            raise ValueError("Unexpected collection revision fields")
+        if type(req["reason"]) is not str or not 8 <= len(req["reason"]) <= 900:
+            raise ValueError("Collection revision requires a reason")
+        for key in ("expected", "replacement"):
+            if type(req[key]) is not list or len(req[key]) > 30:
+                raise ValueError("Invalid collection revision groups")
+            for col in req[key]:
+                _collection(col)
+            if len({col["group"] for col in req[key]}) != len(req[key]):
+                raise ValueError("Duplicate collection revision group")
+        if type(req["standalone"]) is not list or len(req["standalone"]) > 300:
+            raise ValueError("Invalid standalone destinations")
+        for row in req["standalone"]:
+            if type(row) is not dict or set(row) != {"sequence", "pool_id", "decision"}:
+                raise ValueError("Invalid standalone destination")
+            _member({k: row[k] for k in ("sequence", "pool_id")})
+            if row["decision"] not in {"reject_after_verification", "defer", "short", "full"}:
+                raise ValueError("Unsupported standalone destination")
+        if type(req["legacy"]) is not list or len(req["legacy"]) > 20:
+            raise ValueError("Invalid legacy groups")
+        for row in req["legacy"]:
+            if type(row) is not dict or set(row) != {"group", "primary", "article_id", "members"}:
+                raise ValueError("Invalid legacy group")
+            if type(row["group"]) is not str or not GROUP.fullmatch(row["group"]):
+                raise ValueError("Invalid legacy group ID")
+            _member(row["primary"])
+            if type(row["article_id"]) is not str or not site_news_pool.SLUG.fullmatch(row["article_id"]):
+                raise ValueError("Invalid closed leader article identity")
+            if type(row["members"]) is not list or not 1 <= len(row["members"]) <= 30:
+                raise ValueError("Invalid legacy members")
+            for member in row["members"]:
+                _member(member)
+        if not req["expected"] and not req["legacy"]:
+            raise ValueError("Empty collection revision")
     else:
         raise ValueError("Unsupported collection action")
     return req
@@ -129,9 +165,107 @@ def _apply(pool, routes_doc, doc, *, source):
     return pool, routes_doc, doc
 
 
-def apply_request(pool, routes_doc, collections_doc, request, *, source):
+def revise_groups(pool, routes_doc, collections_doc, request, *, source, root):
+    """Atomically partition exact groups, without exposing excluded members.
+    
+    All affected managed members must still be queued. A closed legacy
+    leader stays untouched; only its exact unused secondary members may leave.
+    The immutable request/receipt preserves the earlier membership and reason.
+    """
+    validate_request(request)
+    validate_document(collections_doc, pool, routes_doc)
+    newpool, newroutes, newcols = copy.deepcopy((pool, routes_doc, collections_doc))
+    by_seq = {x["sequence"]: x for x in newpool["items"]}
+    routes = {x["sequence"]: x for x in newroutes["items"]}
+    groups = {x["group"]: x for x in newcols["items"]}
+    expected = {x["group"]: x for x in request["expected"]}
+    replacements = {x["group"]: x for x in request["replacement"]}
+    reserved = editorial_routing.reserved_brief_ids(root)
+    affected = {}
+
+    def include(m):
+        seq, rid = m["sequence"], m["pool_id"]
+        item = by_seq.get(seq)
+        if (seq in affected or item is None or item["id"] != rid
+                or item["status"] != "queued" or rid in reserved):
+            raise ValueError("Collection revision member changed, reserved or duplicated")
+        affected[seq] = rid
+
+    for group, old in expected.items():
+        if groups.get(group) != old:
+            raise ValueError("Collection changed after revision approval")
+        for m in old["members"]:
+            include(m)
+    for legacy in request["legacy"]:
+        group = legacy["group"]
+        primary = legacy["primary"]
+        seq = primary["sequence"]
+        leader = by_seq.get(seq, {})
+        if (group in groups or leader.get("id") != primary["pool_id"]
+                or leader.get("status") != "approved"
+                or leader.get("article_id") != legacy["article_id"]
+                or routes.get(seq) != {**primary, "decision": "linked_primary",
+                                       "lane": "long", "group": group, "group_primary": seq}):
+            raise ValueError("Legacy group closed primary changed")
+        expected_members = {seq} | {m["sequence"] for m in legacy["members"]}
+        if {i for i, route in routes.items() if route.get("group") == group} != expected_members:
+            raise ValueError("Legacy group membership changed")
+        for m in legacy["members"]:
+            if routes.get(m["sequence"]) != {**m, "decision": "linked_secondary",
+                    "lane": "hold", "group": group, "group_primary": seq}:
+                raise ValueError("Legacy secondary changed")
+            include(m)
+
+    placed = set()
+    def place(m):
+        seq = m["sequence"]
+        if seq in placed or affected.get(seq) != m["pool_id"]:
+            raise ValueError("Unexpected or duplicate collection destination")
+        placed.add(seq)
+    
+    for group, col in replacements.items():
+        if group not in expected:
+            raise ValueError("New group requires separate approved creation")
+        old = expected[group]
+        if (col["state"] == "ready_for_editor" and
+                (old["state"] != "ready_for_editor" or old["primary_sequence"] != col["primary_sequence"])):
+            raise ValueError("Cannot open a new or changed primary during cleanup")
+        for m in col["members"]:
+            place(m)
+            seq = m["sequence"]
+            primary = seq == col["primary_sequence"]
+            if by_seq[seq]["priority"] in {"high", "bomb"} and not (
+                    primary and old["primary_sequence"] == seq
+                    and col["state"] == "ready_for_editor"):
+                raise ValueError("Cannot absorb a hot story")
+            routes[seq] = {**m, "group": group, "group_primary": col["primary_sequence"],
+                           "decision": ("linked_primary" if col["state"] == "ready_for_editor" else "defer")
+                                       if primary else "linked_secondary",
+                           "lane": "long" if primary and col["state"] == "ready_for_editor" else "hold"}
+    for m in request["standalone"]:
+        place(m)
+        seq = m["sequence"]
+        decision = m["decision"]
+        # No accidental demotion of a previously promoted/bomb raw item.
+        if by_seq[seq]["priority"] in {"high", "bomb"}:
+            raise ValueError("Hot story needs separate priority review")
+        routes[seq] = {**m, "lane": {"short": "short", "full": "long"}.get(decision, "hold")}
+    if placed != set(affected):
+        raise ValueError("Every affected member needs exactly one destination")
+    for group in expected:
+        del groups[group]
+    groups.update(replacements)
+    newcols["items"] = sorted(groups.values(), key=lambda x: x["group"])
+    newroutes["items"] = list(routes.values())
+    _apply(newpool, newroutes, newcols, source=source)
+    return newpool, newroutes, newcols, {"applied": sorted(placed), "unchanged": [], "skipped": []}
+
+
+def apply_request(pool, routes_doc, collections_doc, request, *, source, root=SCRIPT_ROOT):
     """Atomic *plan*; persistence is owned by triage_apply_requests.consume."""
     validate_request(request)
+    if request["action"] == "collection_revise":
+        return revise_groups(pool, routes_doc, collections_doc, request, source=source, root=root)
     validate_document(collections_doc, pool, routes_doc)
     newpool, newroutes, newcols = (
         copy.deepcopy(pool), copy.deepcopy(routes_doc), copy.deepcopy(collections_doc))

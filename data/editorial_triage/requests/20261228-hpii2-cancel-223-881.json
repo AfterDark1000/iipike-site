@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "cancel_auto_approval",
+  "sequence": 223,
+  "pool_id": "n-4ef3fbc0562fdcd7",
+  "article_id": "nvidia-vypustila-nauchnyy-ii-kotoromu-mozhno-poru-4ef3fbc0562fdcd7",
+  "claim": "auto-20261123-work-ordinary-009.json",
+  "review_started_at": "2026-11-23T12:59:12+00:00",
+  "revision": 3,
+  "draft_sha": "79e32d6e093782b09860d725f64676de5586e6bc",
+  "decision_sha": "6f5022e6e513cecfbc031f92d96ec642c6cb49eb",
+  "reason": "Главред отменил выпуск №223 при переходе на ХПИИ 2.0, задача №881. Не возвращать в очередь."
+}

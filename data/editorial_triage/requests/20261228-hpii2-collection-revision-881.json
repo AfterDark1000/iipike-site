@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "action": "collection_revise",
+  "reason": "ХПИИ 2.0: утверждённая ревизия №881. Исключить 86 участников накопителей и 2 старых остатка; сохранить 19 участников. Без новой публикации.",
+  "expected": [
+    {
+      "group": "ai_biology_genetic_research_20261203",
+      "title": "От генетического кода до раковых клеток. Пять научных разработок с ИИ",
+      "state": "collecting",
+      "primary_sequence": 752,
+      "members": [
+        {
+          "sequence": 752,
+          "pool_id": "n-31edce895a6f5a2c"
+        },
+        {
+          "sequence": 786,
+          "pool_id": "n-184617273ee55002"
+        },
+        {
+          "sequence": 805,
+          "pool_id": "n-a78d2b622948e419"
+        },
+        {
+          "sequence": 867,
+          "pool_id": "n-8e258907410711b0"
+        },
+        {
+          "sequence": 1176,
+          "pool_id": "n-8707510fa1ed0dd4"
+        }
+      ],
+      "note": "№752/835 CodonFM 5B https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b ; №805 BridgeRNA https://science.nasa.gov/science-research/biological-foundation-model-open-source/ ; №786 GlioTrace https://www.uu.se/en/press/press-releases/2026/2026-11-11-new-method-reveals-how-brain-cancer-cells-spread (работа 02.11); №867 HRD-Fuse https://www.nature.com/articles/s41588-026-02861-y ; прогноз ответа на платину, без установленной проспективной проверки. №1176 CupOFMoCA https://phys.org/news/2026-12-ai-tool-conjugate-drugs-future.html — найти оригинал Penn/NeurIPS, уточнить дату и результаты. Не выдавать лабораторные результаты за лечение. Проверить права на графики и микрофото. №813 отдельно. Открыто по утверждению главреда. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_cinema_industry_20261204",
+      "title": "Кино и нейросети: фестивали, премьеры и киноиндустрия",
+      "state": "collecting",
+      "primary_sequence": 875,
+      "members": [
+        {
+          "sequence": 875,
+          "pool_id": "n-5e5fa42252ebf600"
+        }
+      ],
+      "note": "№875 — фестиваль в Пусане, 3–5 декабря, заявлены 22 фильма из семи стран. Официальный анонс https://www.busan.go.kr/nbtnewsBU/1765789 ; оригинальную афишу искать там, права проверять. Ждать итогов фестиваля и других самостоятельных кинопремьер/событий киноиндустрии. Не смешивать с накопителем любительских фильмов 818 и рядовыми релизами видеомоделей. Открытие только по отдельному согласию. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_editable_graphics_20261204",
+      "title": "ИИ для редактируемой графики",
+      "state": "collecting",
+      "primary_sequence": 808,
+      "members": [
+        {
+          "sequence": 808,
+          "pool_id": "n-7092f5ca514269dc"
+        },
+        {
+          "sequence": 850,
+          "pool_id": "n-5380ede6c85e4e35"
+        },
+        {
+          "sequence": 952,
+          "pool_id": "n-53b6a60178116eac"
+        }
+      ],
+      "note": "№808 Baidu: https://github.com/baidu/Unlimited-SVG — редактируемая векторная графика. №850 https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer — прозрачные слои; отличать от №638. №952 SpeLL https://doi.org/10.1145/3830398.3830697 — редактируемые 3D-эффекты из библиотеки ресурсов, работа 01.11, сообщение университета 03.12; сверить. Общий сюжет: возможность дорабатывать сгенерированное по элементам. Проверить лицензии, доступность, демонстрации и даты. Брать оригинальные иллюстрации, проверить права. Открыто по утверждению главреда. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_education_experiments_20261129",
+      "title": "ИИ переделывает образование",
+      "primary_sequence": 679,
+      "note": "Интерактивные уроки по эволюции и переработка учебника по инвестициям. Перед выпуском проверить оригиналы, результаты и реальный вклад ИИ; продолжать накопление. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб.",
+      "state": "collecting",
+      "members": [
+        {
+          "sequence": 679,
+          "pool_id": "n-1d983de93937541d"
+        },
+        {
+          "sequence": 681,
+          "pool_id": "n-be3e1047b4b76d17"
+        }
+      ]
+    },
+    {
+      "group": "ai_education_work_assessment_20261203",
+      "title": "ИИ за партой: самостоятельность студентов и работа преподавателей",
+      "state": "collecting",
+      "primary_sequence": 859,
+      "members": [
+        {
+          "sequence": 859,
+          "pool_id": "n-1f81b8c4266ef954"
+        },
+        {
+          "sequence": 892,
+          "pool_id": "n-09b77a6db934e251"
+        },
+        {
+          "sequence": 1565,
+          "pool_id": "n-34f523d1bf8176d1"
+        }
+      ],
+      "note": "Проверить №859 https://www.hse.ru/news/edu/1223307936.html — совместное исследование критериев самостоятельности, не готовая система оценки. №892 https://www.aaup.org/news/new-report-state-ai-higher-education — качественный нерепрезентативный опрос более 200 ответов, отдельные преподаватели компенсируют нагрузку ИИ; массовая зависимость и причинность не установлены. №1565 https://tass.ru/obschestvo/28445087 — 23.12, опрос ВШЭ более 3,3 тыс. работников образовательных организаций из 85 регионов, Алиса AI наиболее популярна среди опрошенных. Проверить первичную методику; не смешивать выборки. Не включать №861/878 либо 679/681 без отдельного согласования. Готовность утверждена 24.12. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 892, исключить 859,1565. Ждёт техштаб."
+    },
+    {
+      "group": "ai_everyday_assistants_20261210",
+      "title": "ИИ в быту: помощники для повседневных дел",
+      "state": "collecting",
+      "primary_sequence": 1184,
+      "members": [
+        {
+          "sequence": 1184,
+          "pool_id": "n-1fe9f17f84b2db69"
+        },
+        {
+          "sequence": 1185,
+          "pool_id": "n-920b7f42356a0321"
+        },
+        {
+          "sequence": 1391,
+          "pool_id": "n-b1b240a403b09436"
+        }
+      ],
+      "note": "10.12.2026: №1184 SuperNori — проверить первоисточник, подписку $59,99 в год, доступность и реальные возможности; №1185 Quiver — проверить оригинальную страницу, платформы и локальную сортировку новостей. Ждать подтверждённых дополнений и отдельного открытия.\n15.12: №1391 «Нейрон Петрович» — подбор стройматериалов, расчет расхода/сметы и корзина; заявлено около 700 диалогов в день и каждый восьмой консультировавшийся оформляет заказ за сутки. Проверить официальный источник, доступность и методику цифр. Вторичный источник https://ai.cnews.ru/news/line/2026-12-14_petrovich_sozdal_ii-agenta. Не открывать до отдельного согласия. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_formal_math_20261204",
+      "title": "Как нейросети доказывают теоремы",
+      "state": "collecting",
+      "primary_sequence": 757,
+      "members": [
+        {
+          "sequence": 757,
+          "pool_id": "n-1e42ee986beb0abb"
+        },
+        {
+          "sequence": 879,
+          "pool_id": "n-4dc0f233c0429b17"
+        },
+        {
+          "sequence": 1056,
+          "pool_id": "n-23a23dc42140f6b1"
+        },
+        {
+          "sequence": 1112,
+          "pool_id": "n-5dc58970dfba4d7b"
+        }
+      ],
+      "note": "№879 QED https://github.com/ObservedObserver/QED — связка программирующих агентов и Lean 4/Mathlib, примеры автора, код не запускался, не гарантирует решения произвольной теоремы. №757 отдельная работа Axiom по формализации известной теоремы; уточнить первоисточник. №901 оставить самостоятельной бомбической. Продолжать накопление; не открывать без нового одобрения.\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1112, исключить 757,879,1056. Ждёт техштаб."
+    },
+    {
+      "group": "ai_hardware_limits_20261208",
+      "title": "ИИ на пределе железа",
+      "state": "collecting",
+      "primary_sequence": 1077,
+      "members": [
+        {
+          "sequence": 1077,
+          "pool_id": "n-b2bccf2ba5e82cc2"
+        },
+        {
+          "sequence": 1103,
+          "pool_id": "n-1b7e48529f6bdcca"
+        },
+        {
+          "sequence": 1108,
+          "pool_id": "n-289f3cc1d333f197"
+        },
+        {
+          "sequence": 1172,
+          "pool_id": "n-71e429480dd7da77"
+        },
+        {
+          "sequence": 1226,
+          "pool_id": "n-6751c5f195313c12"
+        }
+      ],
+      "note": "\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй.\n10.12.2026: №1172 Strata https://habr.com/ru/articles/1117050 ; https://github.com/dzubakin/strata-scoria — авторские замеры, проверить конфигурацию и методику. №1226 Earshot — https://thevibetimes.com/editions/2026-12-09-morning ; найти первоисточник, проверить ONNX, размер модели и фактическую работу на iPhone. Включать лишь подтверждённые результаты; при существенном конфликте фактов согласовать исключение, не выдавать авторские замеры за независимые. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_indie_cinema_2_20261203",
+      "title": "Как энтузиасты снимают кино с ИИ — выпуск №2",
+      "state": "collecting",
+      "primary_sequence": 818,
+      "members": [
+        {
+          "sequence": 818,
+          "pool_id": "n-680a1d799235981f"
+        },
+        {
+          "sequence": 1033,
+          "pool_id": "n-edc34a339ee12690"
+        },
+        {
+          "sequence": 1116,
+          "pool_id": "n-7cde6255884543ff"
+        }
+      ],
+      "note": "№818: авторский рассказ о производстве клипа под руководством Grok, 257 изображений, 169 видеодублей, две песни Suno; найдено сообщение через зеркало, проверить оригинальную демонстрацию. №795 и №823 только кандидаты после проверки и нового утверждения. №665 остаётся самостоятельной статьёй. Не открывать редактору без решения главреда.\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_medical_safety_20261209",
+      "title": "Кто проверяет медицинский искусственный интеллект?",
+      "state": "collecting",
+      "primary_sequence": 1161,
+      "members": [
+        {
+          "sequence": 1094,
+          "pool_id": "n-a88a1c893bce4dc3"
+        },
+        {
+          "sequence": 1161,
+          "pool_id": "n-ea21b69726531c59"
+        },
+        {
+          "sequence": 1260,
+          "pool_id": "n-787827b0371b9379"
+        },
+        {
+          "sequence": 1457,
+          "pool_id": "n-b81c1160125b8f8f"
+        }
+      ],
+      "note": "№1094 MedLean — формальная проверка онкологических рекомендаций, синтетические случаи, не клиническая эффективность. Учесть выводы Проверятора. №1161 MedLog https://hms.harvard.edu/news/monitoring-medical-ai-real-world — мониторинг действий медицинского ИИ; сверить исследование и условия испытаний.\n11.12.2026: №1260 — исследование Nature Communications https://www.nature.com/articles/s41467-026-79653-9 и сообщение UCLH https://www.uclhospitals.brc.nihr.ac.uk/news/ai-and-radiologists-do-best-when-each-helps-other (10 декабря); 11 радиологов, 564 случая. Уточнить методику, направление взаимной поддержки и величину эффекта; не обобщать на всю диагностику.\n№1457 RadAIBench: 13/70 без серьёзной ошибки, 19/70 при повторе с полным 3D на тех же КТ. Судья — модель; вывод ограничен тестом. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1161,1260,1457, исключить 1094. Ждёт техштаб."
+    },
+    {
+      "group": "ai_models_catchup_20261208",
+      "title": "Нейросети, которые вы могли пропустить: резерв для практического обзора",
+      "state": "collecting",
+      "primary_sequence": 746,
+      "members": [
+        {
+          "sequence": 461,
+          "pool_id": "n-f7c5fc96307a13fd"
+        },
+        {
+          "sequence": 467,
+          "pool_id": "n-eaf01188aadd6144"
+        },
+        {
+          "sequence": 575,
+          "pool_id": "n-f5390a2aecae5dc0"
+        },
+        {
+          "sequence": 627,
+          "pool_id": "n-1a9b21a9784c2946"
+        },
+        {
+          "sequence": 712,
+          "pool_id": "n-cd3827675fd6fde1"
+        },
+        {
+          "sequence": 714,
+          "pool_id": "n-9139b7038b86c6b6"
+        },
+        {
+          "sequence": 746,
+          "pool_id": "n-47bb3376ffa7931e"
+        },
+        {
+          "sequence": 747,
+          "pool_id": "n-be9370131d0f76e4"
+        },
+        {
+          "sequence": 781,
+          "pool_id": "n-ee3f6f2b54140a0d"
+        },
+        {
+          "sequence": 804,
+          "pool_id": "n-61ea041d4b28c4b0"
+        },
+        {
+          "sequence": 816,
+          "pool_id": "n-32f27fad36cd0173"
+        },
+        {
+          "sequence": 845,
+          "pool_id": "n-20802d8324157c08"
+        },
+        {
+          "sequence": 1082,
+          "pool_id": "n-e99d8ff1b66f5f31"
+        }
+      ],
+      "note": "Утверждённый догоняющий обзор: AURA-5B, GPT-Live-1.1 API, Niji 8, SenseNova-RoboRSI, Kandinsky ImageSR, LingBot, Clipstral, Olmicro, DR Tulu 2, Xiaomi-Robotics-U1, T-Decision-1, Magenta RealTime 3. Проверить даты, веса, лицензии, доступность и дубли. Magenta: различать демонстрацию и релиз весов. GLM-5.4 №802/523 и Gemini 4 Live №853/831 — отдельные связанные группы; включать лишь при штатном совместном резервировании и закрытии, не дублировать.\n09.12.2026: по решению главреда добавлена №845 Millie 2, отдельную статью не писать. Использовать сохранённый фактчекинг, перепроверить актуальную редакцию исследования, условия потоковой загрузки и измерения скорости.\n24.12: не выпускать как свежие новости. Весь состав сохранить, повторная сверка доступности и новизны перед практическим обзором. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_models_day_20261223_25",
+      "title": "Нейросети дня, 23–25 декабря: десятиминутные песни, поиск по фотографиям и другие новинки",
+      "state": "collecting",
+      "primary_sequence": 1598,
+      "members": [
+        {
+          "sequence": 1598,
+          "pool_id": "n-6e0404ff30609dc1"
+        },
+        {
+          "sequence": 1609,
+          "pool_id": "n-ae26978d53758826"
+        },
+        {
+          "sequence": 1610,
+          "pool_id": "n-08ed59069cfeaab7"
+        },
+        {
+          "sequence": 1611,
+          "pool_id": "n-82adbb6622b327e2"
+        },
+        {
+          "sequence": 1612,
+          "pool_id": "n-8f8555b73e1b4292"
+        },
+        {
+          "sequence": 1613,
+          "pool_id": "n-bbc9f70e777a5d3f"
+        }
+      ],
+      "note": "Согласованный накопитель за 23–25 декабря 2026, продолжаем пополнять; предыдущий выпуск уже закрыт. HappyShrimp 2.0: китайский регион, правка текста/мелодии; Agent-Venus, Ling и Uni-Merge — карточки моделей, авторские оценки не независимы; DeepSeek — функция API; Gemini Helium for cyber — отдельное обновление 23 декабря для одобренных участников Fairwind, не повтор базовой модели №1473. Перед открытием проверить дополнения, доступность и утверждение главреда. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_robot_motion_touch_20261205",
+      "title": "Роботы наступают. Как машины осваивают новые движения и ощущения",
+      "state": "collecting",
+      "primary_sequence": 1007,
+      "members": [
+        {
+          "sequence": 995,
+          "pool_id": "n-8afb08d916d79db9"
+        },
+        {
+          "sequence": 996,
+          "pool_id": "n-103a078f7e41ea75"
+        },
+        {
+          "sequence": 1007,
+          "pool_id": "n-db5c6a2a70ec0bfc"
+        },
+        {
+          "sequence": 1008,
+          "pool_id": "n-53e1812fdb5f2f50"
+        },
+        {
+          "sequence": 1010,
+          "pool_id": "n-a2c0107729fe926f"
+        }
+      ],
+      "note": "№995 RoboMo https://arxiv.org/abs/2612.06159 — движения по музыке и тексту. №996 RoboLINE https://arxiv.org/abs/2612.06297 — ориентация на говорящего в движении. №1007 SeeingTouch https://arxiv.org/abs/2612.06044 — тактильные данные как изображение на дисплее захвата. №1008 SageVLA-A2 https://arxiv.org/abs/2612.06090 — история наблюдений для манипуляций. №1010 DexNDF https://arxiv.org/abs/2612.06306 — перенос навыков захвата. Сверить даты, реальные аппараты, результаты и условия экспериментов, физические испытания отдельно от симуляций. Оригинальные схемы и демонстрации с проверкой прав. Открыто по утверждению главреда. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1007,1008, исключить 995,996,1010. Ждёт техштаб."
+    },
+    {
+      "group": "ai_robots_20261208",
+      "title": "Роботы наступают: новые навыки и способы обучения",
+      "state": "collecting",
+      "primary_sequence": 1046,
+      "members": [
+        {
+          "sequence": 529,
+          "pool_id": "n-efeb1dd0cef98688"
+        },
+        {
+          "sequence": 1042,
+          "pool_id": "n-993244b4882702ec"
+        },
+        {
+          "sequence": 1044,
+          "pool_id": "n-3497e6dee9449e3a"
+        },
+        {
+          "sequence": 1046,
+          "pool_id": "n-f06aa3bae82d333e"
+        },
+        {
+          "sequence": 1051,
+          "pool_id": "n-b904ed37b52dc32c"
+        },
+        {
+          "sequence": 1148,
+          "pool_id": "n-386ff05b8a39781c"
+        },
+        {
+          "sequence": 1503,
+          "pool_id": "n-808594ed73000f59"
+        },
+        {
+          "sequence": 1566,
+          "pool_id": "n-736b007161b8e160"
+        }
+      ],
+      "note": "Утверждено 08.12 по результатам Проверятора: использовать facts, corrections, limitations, sources из data/editorial_verification.json; частично подтверждённые авторские эксперименты атрибутировать авторам. Проверить демонстрации, права и дубли. №529 — предыстория Embo; №1148 https://embo.com/dream — Cortex, симуляция, не реальный бытовой навык. №1503 https://nvlabs.github.io/SuperSONIC/ — контроллер гуманоидов, сверить испытания, действия оператора, автономность; код обещан. 24.12 главред утвердил №1566 Murata/ABEJA https://corporate.murata.com/en-eu/newsroom/news/company/general/2026/1223 — лабораторный прототип стирания доски с обратной связью от суставов; не серийный робот. Готовность и ведущий сохранены. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1046,1051,1148, исключить 529,1042,1044,1503,1566. Ждёт техштаб."
+    },
+    {
+      "group": "ai_russian_space_20261213",
+      "title": "ИИ на орбите: от отчётов космонавтов до проектирования станции",
+      "state": "collecting",
+      "primary_sequence": 1311,
+      "members": [
+        {
+          "sequence": 1282,
+          "pool_id": "n-dc7e180cff033da2"
+        },
+        {
+          "sequence": 1311,
+          "pool_id": "n-652ecccee7e98fa2"
+        },
+        {
+          "sequence": 1326,
+          "pool_id": "n-45e39547bc81fa29"
+        }
+      ],
+      "note": "Главред 13.12 утвердил группу. №1311 — GigaChat на МКС, найти заявление Роскосмоса, проверить сотни отчётов и экономию времени. №1282 — планы автоматизации РОС, №1326 — проектирование станции, проверить даты и конкретный результат. Сверить прежние №621 (закрыт маршрутом hold) и №688 (full), не включать без отдельного решения. До подтверждения и утверждения готовности не открывать. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1311, исключить 1282,1326. Ждёт техштаб."
+    },
+    {
+      "group": "ai_toolkit_20261203",
+      "title": "Пять ИИ-инструментов, о которых вы могли не знать",
+      "state": "collecting",
+      "primary_sequence": 865,
+      "members": [
+        {
+          "sequence": 846,
+          "pool_id": "n-d206e86bff948f1d"
+        },
+        {
+          "sequence": 865,
+          "pool_id": "n-8bee61d896b5e33a"
+        },
+        {
+          "sequence": 887,
+          "pool_id": "n-fb89575b05f0672d"
+        },
+        {
+          "sequence": 897,
+          "pool_id": "n-2d98f76c0cdd8aa7"
+        },
+        {
+          "sequence": 898,
+          "pool_id": "n-927402cf20a7474f"
+        }
+      ],
+      "note": "№865 VoiceStudio: https://github.com/debpalash/voicestudio ; локальная речь, проверить зависимости/языки. №846 JetBrains Air: https://www.jetbrains.com/help/air/air-on-mobile.html ; ранний доступ 15.11, мобильное демо 01.12, вычисления удалённые. №887 https://github.com/pierridotite/mobile-agent-testers ; проверить параллелизм и зависимости. №897 https://draftmux.raine.dev/ ; https://github.com/raine/draftmux ; MIT, Windows/Linux/macOS, Claude Code/pi. №898 https://github.com/Guitarist-Tools/guitarist.tools ; https://guitarist.tools/app.html (демо не открылось); разделение дорожек desktop, Python 3.12/FFmpeg/extraction engine; Gemini API опционален. Проверить требования, лицензии, оригинальные скриншоты и права. Не обещать бесплатность сторонних API. Открыто по утверждению главреда. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_toolkit_20261205",
+      "title": "ИИ-инструментарий: новые инструменты от разработчиков",
+      "state": "collecting",
+      "primary_sequence": 989,
+      "members": [
+        {
+          "sequence": 988,
+          "pool_id": "n-5c670d693a6c7e8e"
+        },
+        {
+          "sequence": 989,
+          "pool_id": "n-794f5c7408ec713a"
+        },
+        {
+          "sequence": 1012,
+          "pool_id": "n-5b55d9719cddbce6"
+        },
+        {
+          "sequence": 1087,
+          "pool_id": "n-23fe6ebbc27cd989"
+        },
+        {
+          "sequence": 1113,
+          "pool_id": "n-a73750df2e1df70b"
+        },
+        {
+          "sequence": 1114,
+          "pool_id": "n-b03c66734a114c8a"
+        },
+        {
+          "sequence": 1147,
+          "pool_id": "n-5f4e4147fdaabb4f"
+        },
+        {
+          "sequence": 1159,
+          "pool_id": "n-b596cf605d6d0eb0"
+        }
+      ],
+      "note": "№989 Forma https://github.com/wrong-nebula/forma — компактный 3D-движок; №1012 OfflaneAI https://offlaneai.com — проверить локальность. №988 KiTherm https://github.com/samerps/KiTherm GPL-3.0, ранний этап, перепроверять расчёты. №1087 Elyro — виртуальная компания для тестов агентов; №1113 VTuber kit — ограниченная альфа; №1114 GPT-chan — неофициальный питомец Codex; №1147 ToolUniverse — научная публикация, не первый релиз; №1159 Eclipse AI Registry — бета. Сверить источники, даты, доступность, лицензии, дубли; учесть все выводы Проверятора. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1114, исключить 988,989,1012,1087,1113,1147,1159. Ждёт техштаб."
+    },
+    {
+      "group": "ai_toolkit_20261210",
+      "title": "ИИ-инструментарий: двенадцать новых инструментов",
+      "state": "collecting",
+      "primary_sequence": 1186,
+      "members": [
+        {
+          "sequence": 1183,
+          "pool_id": "n-b0c1a2e096e43258"
+        },
+        {
+          "sequence": 1186,
+          "pool_id": "n-0223611cdc1d390c"
+        },
+        {
+          "sequence": 1187,
+          "pool_id": "n-c57742535d440936"
+        },
+        {
+          "sequence": 1209,
+          "pool_id": "n-b590213aecbb6f6d"
+        },
+        {
+          "sequence": 1210,
+          "pool_id": "n-10f57f2f89578a95"
+        },
+        {
+          "sequence": 1242,
+          "pool_id": "n-8b0eaafedc559312"
+        },
+        {
+          "sequence": 1272,
+          "pool_id": "n-968b5a3a033ef423"
+        },
+        {
+          "sequence": 1294,
+          "pool_id": "n-a22074bb76ffca67"
+        },
+        {
+          "sequence": 1310,
+          "pool_id": "n-4a8b06c93eb7908f"
+        },
+        {
+          "sequence": 1315,
+          "pool_id": "n-5232e4b68b587092"
+        },
+        {
+          "sequence": 1325,
+          "pool_id": "n-a31a550b7fe080ec"
+        },
+        {
+          "sequence": 1349,
+          "pool_id": "n-3e84cf06cb56e8f2"
+        }
+      ],
+      "note": "10–13.12, состав утвержден главредом. №1183 Gemini Notebook — оригинал/доступность; №1186 RawTrail — macOS/лицензия; №1187 Heimdal — код, 25 языков, синтетические тесты; №1209 Spell — прототип; при сильном эксперименте согласовать отдельную статью; №1210 Aipager — релиз и ограничения; №1242 Datasette/llama.cpp — авторский блог; №1272 Engram — репозиторий, лицензия; №1294 Radius — маршрутизация и платность; №1310 Relecture — локально, проверить RAM/LibreOffice/OnlyOffice; №1315 hf-s3ream — 1 ПБ, условия теста; №1325 Infire — Rust, открытый код, лицензия. Проверить источники, даты и дубли; не открывать до отдельного согласования.\n14.12: №1349 No Slop UI — набор инструкций для ИИ-агентов; оригинальный сайт не удалось открыть, проверить код, лицензию, демонстрации, дату. | 28.12 ХПИИ 2.0: не открывать; закрытие/пересборка утверждены, ждёт техштаб."
+    },
+    {
+      "group": "ai_toolkit_20261223",
+      "title": "ИИ-инструментарий, 21–23 декабря: агенты на нескольких компьютерах, музыка и GitHub",
+      "state": "collecting",
+      "primary_sequence": 1559,
+      "members": [
+        {
+          "sequence": 1559,
+          "pool_id": "n-47883fe6ec9ac09d"
+        },
+        {
+          "sequence": 1562,
+          "pool_id": "n-ddd4a07308175d66"
+        },
+        {
+          "sequence": 1563,
+          "pool_id": "n-6a29b6f26c43daf5"
+        },
+        {
+          "sequence": 1580,
+          "pool_id": "n-828e36d670091d28"
+        }
+      ],
+      "note": "24.12 утверждено. №1559 Hermes Agent 1.1 — открытый релиз 23.12; видеогенерация зависит от провайдера. №1562 GemJam — коллекция навыков Google Creative Lab, не отдельная нейросеть; исходники https://github.com/googlecreativelab/agent-skills/blob/main/gemjam/README.md. №1563 три готовых агента OpenAI с GitHub на чтение; функциональность подтверждена в документации, точную дату появления уточнить перед выпуском. Проверить актуальность, реальные возможности и источники; не обещать бесплатное использование моделей.\n№1580: публичная альфа Pi Roam 21.12, открытая платформа совместной работы с агентами на своём компьютере. Не новая системная ОС; https://earendil.com/posts/announcing-roam-and-seed/. | 28.12 ХПИИ 2.0: не открывать. Закрыть целиком. Ждёт техштаб."
+    },
+    {
+      "group": "ai_virtual_worlds_20261208",
+      "title": "Как энтузиасты создают виртуальные миры с ИИ",
+      "state": "collecting",
+      "primary_sequence": 1105,
+      "members": [
+        {
+          "sequence": 1032,
+          "pool_id": "n-698387c876a4a3f3"
+        },
+        {
+          "sequence": 1105,
+          "pool_id": "n-caa4fe516e0b2ac1"
+        },
+        {
+          "sequence": 1107,
+          "pool_id": "n-901c4d99153030e5"
+        },
+        {
+          "sequence": 1109,
+          "pool_id": "n-19b7744338a72b54"
+        },
+        {
+          "sequence": 1110,
+          "pool_id": "n-98686804fc53b119"
+        },
+        {
+          "sequence": 1111,
+          "pool_id": "n-9dd5b16707615112"
+        }
+      ],
+      "note": "\nУтверждено главредом 08.12.2026 по результатам Проверятора. Обязательно использовать факты, corrections, limitations и sources из data/editorial_verification.json для каждой записи; частично подтверждённые авторские эксперименты атрибутировать авторам, не утверждать независимую проверку. Сверить доступность демонстраций и отсутствие дублей перед статьёй. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 1032,1105,1107,1110, исключить 1109,1111. Ждёт техштаб."
+    },
+    {
+      "group": "amazon_formal_ai_verification_20261204",
+      "title": "Amazon пытается контролировать нейросети с помощью математики",
+      "state": "collecting",
+      "primary_sequence": 967,
+      "members": [
+        {
+          "sequence": 967,
+          "pool_id": "n-ef51164c5e16cce1"
+        },
+        {
+          "sequence": 968,
+          "pool_id": "n-7d4b272d12bedb4b"
+        }
+      ],
+      "note": "№967 Project C2: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss — заявлены >800 ошибок в 22 открытых проектах; проверить критерии и подтверждение. №968 AWS Greenlight: https://aws.amazon.com/greenlight/ — формальные правила для агентов, предварительная версия; не обещать непреодолимость или абсолютную безопасность. Общий сюжет — формальная математическая проверка результатов/действий ИИ. Сверить даты re:Invent, границы результатов и статус доступа. Оригинальные иллюстрации только с проверкой прав. Открыто по утверждению главреда. | 28.12 ХПИИ 2.0: не открывать. Пересобрать; оставить 968, исключить 967. Ждёт техштаб."
+    },
+    {
+      "group": "ai_agent_security_20261211",
+      "title": "Как защитить компьютер от самовольных действий ИИ-агентов",
+      "state": "ready_for_editor",
+      "primary_sequence": 1241,
+      "members": [
+        {
+          "sequence": 961,
+          "pool_id": "n-4ab3443b86b01f17"
+        },
+        {
+          "sequence": 1241,
+          "pool_id": "n-a86a7a17168fb62c"
+        },
+        {
+          "sequence": 1582,
+          "pool_id": "n-405742c61e44c0a9"
+        }
+      ],
+      "note": "№961: найден оригинал https://arxiv.org/abs/2612.06137 — 36,58→8,26% в AgentDojo с Qwen3.6 по тестам авторов, не реальная эксплуатация. №1241 AaOS https://arxiv.org/abs/2612.14107 — исследовательская архитектура контроля. №1582 Google DeepMind https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ — гибридная проверка действий до исполнения, почти 99% обычных действий в внутренних сценариях пропущено; поэтапное внедрение. Сравнить принципы, не сопоставлять несопоставимые метрики."
+    }
+  ],
+  "replacement": [
+    {
+      "group": "ai_medical_safety_20261209",
+      "title": "Кто проверяет медицинский искусственный интеллект?",
+      "state": "collecting",
+      "primary_sequence": 1161,
+      "members": [
+        {
+          "sequence": 1161,
+          "pool_id": "n-ea21b69726531c59"
+        },
+        {
+          "sequence": 1260,
+          "pool_id": "n-787827b0371b9379"
+        },
+        {
+          "sequence": 1457,
+          "pool_id": "n-b81c1160125b8f8f"
+        }
+      ],
+      "note": "ХПИИ 2.0, решение главреда №881: оставить тематический обзор; не открывать до отдельной готовности и проверки ограничений исследований."
+    },
+    {
+      "group": "ai_virtual_worlds_20261208",
+      "title": "Как энтузиасты создают виртуальные миры с ИИ",
+      "state": "collecting",
+      "primary_sequence": 1105,
+      "members": [
+        {
+          "sequence": 1032,
+          "pool_id": "n-698387c876a4a3f3"
+        },
+        {
+          "sequence": 1105,
+          "pool_id": "n-caa4fe516e0b2ac1"
+        },
+        {
+          "sequence": 1107,
+          "pool_id": "n-901c4d99153030e5"
+        }
+      ],
+      "note": "ХПИИ 2.0, решение главреда №881: оставить тематический обзор; не открывать до отдельной готовности и проверки ограничений исследований."
+    },
+    {
+      "group": "ai_agent_security_20261211",
+      "title": "Как защитить компьютер от самовольных действий ИИ-агентов",
+      "state": "ready_for_editor",
+      "primary_sequence": 1241,
+      "members": [
+        {
+          "sequence": 961,
+          "pool_id": "n-4ab3443b86b01f17"
+        },
+        {
+          "sequence": 968,
+          "pool_id": "n-7d4b272d12bedb4b"
+        },
+        {
+          "sequence": 1241,
+          "pool_id": "n-a86a7a17168fb62c"
+        },
+        {
+          "sequence": 1582,
+          "pool_id": "n-405742c61e44c0a9"
+        }
+      ],
+      "note": "№961: найден оригинал https://arxiv.org/abs/2612.06137 — 36,58→8,26% в AgentDojo с Qwen3.6 по тестам авторов, не реальная эксплуатация. №1241 AaOS https://arxiv.org/abs/2612.14107 — исследовательская архитектура контроля. №1582 Google DeepMind https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ — гибридная проверка действий до исполнения, почти 99% обычных действий в внутренних сценариях пропущено; поэтапное внедрение. Сравнить принципы, не сопоставлять несопоставимые метрики. №968: включено по решению главреда №881; сохранить проверку первоисточника."
+    }
+  ],
+  "standalone": [
+    {
+      "sequence": 461,
+      "pool_id": "n-f7c5fc96307a13fd",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 467,
+      "pool_id": "n-eaf01188aadd6144",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 529,
+      "pool_id": "n-efeb1dd0cef98688",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 575,
+      "pool_id": "n-f5390a2aecae5dc0",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 627,
+      "pool_id": "n-1a9b21a9784c2946",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 679,
+      "pool_id": "n-1d983de93937541d",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 681,
+      "pool_id": "n-be3e1047b4b76d17",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 712,
+      "pool_id": "n-cd3827675fd6fde1",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 714,
+      "pool_id": "n-9139b7038b86c6b6",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 746,
+      "pool_id": "n-47bb3376ffa7931e",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 747,
+      "pool_id": "n-be9370131d0f76e4",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 752,
+      "pool_id": "n-31edce895a6f5a2c",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 757,
+      "pool_id": "n-1e42ee986beb0abb",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 781,
+      "pool_id": "n-ee3f6f2b54140a0d",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 786,
+      "pool_id": "n-184617273ee55002",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 804,
+      "pool_id": "n-61ea041d4b28c4b0",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 805,
+      "pool_id": "n-a78d2b622948e419",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 808,
+      "pool_id": "n-7092f5ca514269dc",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 816,
+      "pool_id": "n-32f27fad36cd0173",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 818,
+      "pool_id": "n-680a1d799235981f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 845,
+      "pool_id": "n-20802d8324157c08",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 846,
+      "pool_id": "n-d206e86bff948f1d",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 850,
+      "pool_id": "n-5380ede6c85e4e35",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 859,
+      "pool_id": "n-1f81b8c4266ef954",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 865,
+      "pool_id": "n-8bee61d896b5e33a",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 867,
+      "pool_id": "n-8e258907410711b0",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 875,
+      "pool_id": "n-5e5fa42252ebf600",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 879,
+      "pool_id": "n-4dc0f233c0429b17",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 887,
+      "pool_id": "n-fb89575b05f0672d",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 897,
+      "pool_id": "n-2d98f76c0cdd8aa7",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 898,
+      "pool_id": "n-927402cf20a7474f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 952,
+      "pool_id": "n-53b6a60178116eac",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 967,
+      "pool_id": "n-ef51164c5e16cce1",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 988,
+      "pool_id": "n-5c670d693a6c7e8e",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 989,
+      "pool_id": "n-794f5c7408ec713a",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 995,
+      "pool_id": "n-8afb08d916d79db9",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 996,
+      "pool_id": "n-103a078f7e41ea75",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1010,
+      "pool_id": "n-a2c0107729fe926f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1012,
+      "pool_id": "n-5b55d9719cddbce6",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1033,
+      "pool_id": "n-edc34a339ee12690",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1042,
+      "pool_id": "n-993244b4882702ec",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1044,
+      "pool_id": "n-3497e6dee9449e3a",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1056,
+      "pool_id": "n-23a23dc42140f6b1",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1077,
+      "pool_id": "n-b2bccf2ba5e82cc2",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1082,
+      "pool_id": "n-e99d8ff1b66f5f31",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1087,
+      "pool_id": "n-23fe6ebbc27cd989",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1094,
+      "pool_id": "n-a88a1c893bce4dc3",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1103,
+      "pool_id": "n-1b7e48529f6bdcca",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1108,
+      "pool_id": "n-289f3cc1d333f197",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1109,
+      "pool_id": "n-19b7744338a72b54",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1111,
+      "pool_id": "n-9dd5b16707615112",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1113,
+      "pool_id": "n-a73750df2e1df70b",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1116,
+      "pool_id": "n-7cde6255884543ff",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1147,
+      "pool_id": "n-5f4e4147fdaabb4f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1159,
+      "pool_id": "n-b596cf605d6d0eb0",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1172,
+      "pool_id": "n-71e429480dd7da77",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1176,
+      "pool_id": "n-8707510fa1ed0dd4",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1183,
+      "pool_id": "n-b0c1a2e096e43258",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1184,
+      "pool_id": "n-1fe9f17f84b2db69",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1185,
+      "pool_id": "n-920b7f42356a0321",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1187,
+      "pool_id": "n-c57742535d440936",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1210,
+      "pool_id": "n-10f57f2f89578a95",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1226,
+      "pool_id": "n-6751c5f195313c12",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1242,
+      "pool_id": "n-8b0eaafedc559312",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1272,
+      "pool_id": "n-968b5a3a033ef423",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1282,
+      "pool_id": "n-dc7e180cff033da2",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1294,
+      "pool_id": "n-a22074bb76ffca67",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1310,
+      "pool_id": "n-4a8b06c93eb7908f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1315,
+      "pool_id": "n-5232e4b68b587092",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1325,
+      "pool_id": "n-a31a550b7fe080ec",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1326,
+      "pool_id": "n-45e39547bc81fa29",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1349,
+      "pool_id": "n-3e84cf06cb56e8f2",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1391,
+      "pool_id": "n-b1b240a403b09436",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1503,
+      "pool_id": "n-808594ed73000f59",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1518,
+      "pool_id": "n-9f6030eb692c2405",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1525,
+      "pool_id": "n-ff59153ac9600634",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1559,
+      "pool_id": "n-47883fe6ec9ac09d",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1562,
+      "pool_id": "n-ddd4a07308175d66",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1563,
+      "pool_id": "n-6a29b6f26c43daf5",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1565,
+      "pool_id": "n-34f523d1bf8176d1",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1566,
+      "pool_id": "n-736b007161b8e160",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1580,
+      "pool_id": "n-828e36d670091d28",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1598,
+      "pool_id": "n-6e0404ff30609dc1",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1609,
+      "pool_id": "n-ae26978d53758826",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1610,
+      "pool_id": "n-08ed59069cfeaab7",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1611,
+      "pool_id": "n-82adbb6622b327e2",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1612,
+      "pool_id": "n-8f8555b73e1b4292",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 1613,
+      "pool_id": "n-bbc9f70e777a5d3f",
+      "decision": "reject_after_verification"
+    },
+    {
+      "sequence": 892,
+      "pool_id": "n-09b77a6db934e251",
+      "decision": "short"
+    },
+    {
+      "sequence": 1007,
+      "pool_id": "n-db5c6a2a70ec0bfc",
+      "decision": "short"
+    },
+    {
+      "sequence": 1008,
+      "pool_id": "n-53e1812fdb5f2f50",
+      "decision": "short"
+    },
+    {
+      "sequence": 1046,
+      "pool_id": "n-f06aa3bae82d333e",
+      "decision": "short"
+    },
+    {
+      "sequence": 1110,
+      "pool_id": "n-98686804fc53b119",
+      "decision": "short"
+    },
+    {
+      "sequence": 1114,
+      "pool_id": "n-b03c66734a114c8a",
+      "decision": "short"
+    },
+    {
+      "sequence": 1148,
+      "pool_id": "n-386ff05b8a39781c",
+      "decision": "short"
+    },
+    {
+      "sequence": 1186,
+      "pool_id": "n-0223611cdc1d390c",
+      "decision": "short"
+    },
+    {
+      "sequence": 1209,
+      "pool_id": "n-b590213aecbb6f6d",
+      "decision": "short"
+    },
+    {
+      "sequence": 1311,
+      "pool_id": "n-652ecccee7e98fa2",
+      "decision": "short"
+    },
+    {
+      "sequence": 1051,
+      "pool_id": "n-b904ed37b52dc32c",
+      "decision": "defer"
+    },
+    {
+      "sequence": 1112,
+      "pool_id": "n-5dc58970dfba4d7b",
+      "decision": "defer"
+    }
+  ],
+  "legacy": [
+    {
+      "group": "ai_chip_export_20261222",
+      "primary": {
+        "sequence": 1509,
+        "pool_id": "n-d81bff9f9015b580"
+      },
+      "article_id": "us-ai-chip-export-tracking-20261221",
+      "members": [
+        {
+          "sequence": 1518,
+          "pool_id": "n-9f6030eb692c2405"
+        },
+        {
+          "sequence": 1525,
+          "pool_id": "n-ff59153ac9600634"
+        }
+      ]
+    }
+  ]
+}

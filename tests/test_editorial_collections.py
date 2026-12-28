@@ -358,3 +358,81 @@ class CollectionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CollectionRevisionTests(unittest.TestCase):
+    def plan(self, pool):
+        old = collection(pool)
+        return {**{k: v for k, v in request(old).items() if k != "collection"}, "action": "collection_revise",
+                "expected": [old], "replacement": [],
+                "standalone": [dict(m, decision=d) for m, d in zip(
+                    old["members"], ["reject_after_verification", "short", "defer"])],
+                "legacy": [], "reason": "Chief-approved cleanup of unused members."}
+
+    def setup_revision(self):
+        pool, routes, cols = fixture()
+        return c.apply_request(pool, routes, cols, request(collection(pool)), source="old")[:3]
+
+    def test_disband_primary_without_ever_opening_rejected_stories(self):
+        p, r, cols = self.setup_revision()
+        req = self.plan(p)
+        np, nr, nc, receipt = c.apply_request(p, r, cols, req, source="new")
+        self.assertEqual(np, p)
+        self.assertEqual(nc, c.empty())
+        self.assertEqual(receipt["applied"], [1, 2, 3])
+        self.assertEqual([x["lane"] for x in nr["items"][:3]], ["hold", "short", "hold"])
+        self.assertTrue(all("group" not in x for x in nr["items"][:3]))
+        self.assertEqual(nr["items"][3:], r["items"][3:])
+
+    def test_fail_closed_on_stale_group_and_incomplete_partition(self):
+        p, r, cols = self.setup_revision()
+        for change in ("stale", "missing", "duplicate"):
+            req = self.plan(p)
+            if change == "stale":
+                req["expected"][0]["note"] += " changed"
+            elif change == "missing":
+                req["standalone"].pop()
+            else:
+                req["standalone"].append(req["standalone"][0])
+            before = copy.deepcopy((p, r, cols))
+            with self.assertRaises(ValueError):
+                c.apply_request(p, r, cols, req, source="new")
+            self.assertEqual((p, r, cols), before)
+
+    def test_ready_target_can_keep_primary_and_receive_member(self):
+        p, r, cols = self.setup_revision()
+        target = dict(collection(p, (4, 5), state="ready_for_editor"),
+                      group="target_existing_collection", primary_sequence=4)
+        p, r, cols, _ = c.apply_request(p, r, cols, request(target), source="target")
+        req = self.plan(p)
+        req["expected"].append(target)
+        req["standalone"].pop()
+        req["replacement"] = [dict(target, members=members(p, (3, 4, 5)))]
+        np, nr, nc, _ = c.apply_request(p, r, cols, req, source="new")
+        self.assertEqual(np, p)
+        self.assertEqual(nc["items"][0]["primary_sequence"], 4)
+        self.assertEqual(nr["items"][2]["lane"], "hold")
+        self.assertEqual(nr["items"][3], r["items"][3])
+        # A newly reserved primary must block the whole operation.
+        reserved = copy.deepcopy(p)
+        reserved["items"][3].update(status="in_review", review_started_at=NOW)
+        with self.assertRaises(ValueError):
+            c.apply_request(reserved, r, cols, req, source="new")
+
+    def test_legacy_closed_leader_and_unrelated_routes_are_untouched(self):
+        p, r, cols = fixture()
+        a, b = members(p, (1, 2))
+        group = "legacy_closed_group"
+        p["items"][0].update(status="approved", article_id="old-article", review_started_at=NOW, closed_at=NOW)
+        r["items"][0] = dict(a, group=group, group_primary=1, lane="long", decision="linked_primary")
+        r["items"][1] = dict(b, group=group, group_primary=1, lane="hold", decision="linked_secondary")
+        req = self.plan(p)
+        req.update(expected=[], standalone=[dict(b, decision="reject_after_verification")],
+                   legacy=[dict(group=group, primary=a, article_id="old-article", members=[b])])
+        np, nr, nc, _ = c.apply_request(p, r, cols, req, source="new")
+        self.assertEqual(np, p)
+        self.assertEqual(nr["items"][0], r["items"][0])
+        self.assertEqual(nr["items"][1], dict(b, lane="hold", decision="reject_after_verification"))
+        req["legacy"][0]["article_id"] = "other"
+        with self.assertRaises(ValueError):
+            c.apply_request(p, r, cols, req, source="new")

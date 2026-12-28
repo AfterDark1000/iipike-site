@@ -152,3 +152,29 @@
   ведущая №376. Требуется проверить демонстрации №535 и №536.
 
 Обе стартуют в `collecting` без автоматического назначения редактору.
+
+### Chief-approved revision and disbanding (HPII 2.0)
+
+`collection_revise` is a single immutable triage request with a reason:
+`expected` contains the complete before-snapshot of each affected managed
+group, `replacement` contains the surviving groups, and `standalone` lists
+all freed members with their exact sequence, pool ID and decision
+(`reject_after_verification`, `defer`, `short`, or `full`). Each affected
+member must occur exactly once in the replacement or standalone partition.
+A ready group may retain its ready primary; this mechanism cannot open a new
+group or change a ready primary. Excluded members go directly to hold, never
+through the long/short queues. A separately specified `legacy` group may
+detach queued secondaries only when the exact approved leader, article ID
+and complete route membership still match. Brief reserves and active
+verification are protected. No source records are deleted. Changed
+membership, reservations or malformed partitions reject the entire request.
+
+`cancel_auto_approval` is a separate revision-/claim-/blob-bound request for
+an explicitly cancelled autonomous draft. The triage worker first records
+the canonical rejection on editorial-intake and preserves the exact former
+approval in `auto_decision_history`. No existing draft, cover, or article is
+deleted. A handoff or eligible cover approval blocks this operation. Only
+after the intake commit is confirmed may the main pool transition to
+rejected/hold; it is never requeued. The two-ref operation deliberately
+fails closed: if main changes after the intake rejection, the rejection
+remains effective and the main reservation is rechecked, not forced.
