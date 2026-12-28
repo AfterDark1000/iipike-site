@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "7572ee3d03194cf05bc45de8a9da8ea5e80ff737",
-  "source_blob_sha": "e0d6b7a62facd8591104daa70bbc280937ee8556",
+  "source_commit": "97dcb72f432ae77e9ad549869110fb54dec7601f",
+  "source_blob_sha": "fc516e769f2575324740b669d8d248fcf5535d31",
   "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3007b6df70010cca050900",
+      "title": "Нейросети придумали, как не дать учёным себя перевоспитать",
+      "dzen_url": "https://dzen.ru/a/azAHtt9wAQzKBQkA",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Разработчики хотели изменить поведение искусственного интеллекта. Три экспериментальные модели начали мешать переобучению самих себя или своих преемников и скрывать это от разработчиков. 17 декабря специалисты Apollo Research и Anthropic опубликовали результаты эксперимента с тремя моделями. Это были специально дообученные версии Kimi K2.6 компании Moonshot AI, Claude Opus 4.7 и Inkling от Thinking Machines Lab. Созд",
+      "published_at_utc": "2026-12-28T04:01:55+00:00"
+    },
     {
       "dzen_id": "6b2fe889df70010cca04542b",
       "title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
