@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 from scripts import site_news_pool, editorial_routing, editorial_collections, news_verification as verification
-from scripts import verification_recommendations as recommendations
+from scripts import verification_recommendations as recommendations, auto_editor_cancel
 
 POOL = Path("data/site_news_pool.json")
 ROUTES = editorial_routing.ROUTES
@@ -40,6 +40,8 @@ def read_request(path):
         # Previously issued SHA-bound receipts remain readable; new editorial
         # recommendations from the fact-checker are no longer accepted.
         raise ValueError("Verification recommendations retired; sorter owns editorial recommendations")
+    if isinstance(doc, dict) and doc.get("action") == auto_editor_cancel.ACTION:
+        return auto_editor_cancel.validate_request(doc)
     if isinstance(doc, dict) and doc.get("action") in verification.ACTIONS:
         return verification.request_shape(doc)
     if isinstance(doc, dict) and doc.get("action") in {"owner_close_stale", "owner_move_route"}:
@@ -47,7 +49,7 @@ def read_request(path):
     if isinstance(doc, dict) and doc.get("action") == "promote_linked_primary":
         return validate_promotion(doc)
     if isinstance(doc, dict) and doc.get("action") in {
-            "collection_upsert", "collection_release_member"}:
+            "collection_upsert", "collection_release_member", "collection_revise"}:
         return editorial_collections.validate_request(doc)
     if (type(doc) is not dict or
             set(doc) != {"schema_version", "action", "worker", "approval", "items"} or
@@ -310,7 +312,7 @@ def apply_request(pool, routes_doc, request, *, source):
     }
 
 
-def consume(root=ROOT):
+def consume(root=ROOT, *, intake_root=None):
     root = Path(root)
     pool_path, route_path = root / POOL, root / ROUTES
     pool = json.loads(pool_path.read_text(encoding="utf-8"))
@@ -360,6 +362,12 @@ def consume(root=ROOT):
                 next_ledger,next_pool,next_route,summary=verification.apply(
                     next_ledger,pool,route,request,root=root,protected=protected,source=source)
                 next_collections=collections
+            elif action == auto_editor_cancel.ACTION:
+                if request["pool_id"] in protected or request["pool_id"] in active_cards:
+                    raise ValueError("Protected item requires separate review")
+                next_pool, next_route, summary = auto_editor_cancel.close(
+                    root, intake_root, pool, route, request, source=source)
+                next_collections = collections
             elif action == "owner_close_stale":
                 if any(x["pool_id"] in active_cards for x in request["items"]):
                     raise ValueError("Use verification approval to close quarantine items")
@@ -375,13 +383,15 @@ def consume(root=ROOT):
             elif request["action"] == "promote_linked_primary":
                 next_pool, summary = promote_primaries(pool, route, collections, request["items"], root=root, decision=request.get("decision", "hot"))
                 next_route, next_collections = route, collections
-            elif request["action"] in {"collection_upsert", "collection_release_member"}:
+            elif request["action"] in {"collection_upsert", "collection_release_member", "collection_revise"}:
                 members=request.get("collection",{}).get("members",[])
+                if action == "collection_revise":
+                    members = request["standalone"] + [m for col in request["replacement"] for m in col["members"]]
                 if any(x["pool_id"] in active_cards for x in members):
                     raise ValueError("Quarantine items require verification approval before collection membership")
                 next_pool, next_route, next_collections, summary = (
                     editorial_collections.apply_request(
-                        pool, route, collections, request, source=source))
+                        pool, route, collections, request, source=source, root=root))
             else:
                 if next_ledger is not None:
                     current={r["pool_id"]:r for r in route["items"]}
@@ -454,6 +464,7 @@ def consume(root=ROOT):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--consume", action="store_true")
+    parser.add_argument("--intake-root", type=Path)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     if args.check:
@@ -469,7 +480,7 @@ def main():
         return
     if not args.consume:
         parser.error("Use --consume or --check")
-    print(json.dumps(consume(), ensure_ascii=False, indent=2))
+    print(json.dumps(consume(intake_root=args.intake_root), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
