@@ -2210,6 +2210,10 @@
         {
           "article_id": "openai-gpt-ada-voyager-20261221",
           "source_url": "https://openai.com/index/voyager/"
+        },
+        {
+          "article_id": "nvidia-nano-code2video-rally-20261224",
+          "source_url": "https://openai.com/index/voyager/"
         }
       ]
     },
@@ -2222,6 +2226,10 @@
       "evidence": [
         {
           "article_id": "openai-gpt-ada-voyager-20261221",
+          "source_url": "https://openai.com/index/voyager/"
+        },
+        {
+          "article_id": "nvidia-nano-code2video-rally-20261224",
           "source_url": "https://openai.com/index/voyager/"
         }
       ]
@@ -3474,6 +3482,32 @@
         {
           "article_id": "china-robot-human-data-workers-20261227",
           "source_url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+        }
+      ]
+    },
+    {
+      "key": "nano-code2video",
+      "name": "Nano Code2Video",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "nvidia-nano-code2video-rally-20261224",
+          "source_url": "https://github.com/NVlabs/nanolize"
+        }
+      ]
+    },
+    {
+      "key": "nanolize",
+      "name": "Nanolize",
+      "company": "nvidia",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "nvidia-nano-code2video-rally-20261224",
+          "source_url": "https://github.com/NVlabs/nanolize"
         }
       ]
     }
