@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T01:39:59.936796Z",
+  "updated_at": "2026-12-28T06:12:42.392854Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
-      "last_success_at": "2026-12-28T01:39:59.936796Z",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
+      "last_success_at": "2026-12-28T06:12:42.392854Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 6
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
-      "last_success_at": "2026-12-28T01:39:59.936796Z",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
+      "last_success_at": "2026-12-28T06:12:42.392854Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,22 +30,22 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "status": "error",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
       "last_success_at": "2026-12-28T01:39:59.936796Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
       "name": "Hi-Tech Mail",
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
+      "status": "error",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
       "last_success_at": "2026-12-28T01:39:59.936796Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (URLError)",
+      "fresh_matches": null
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
-      "last_success_at": "2026-12-28T01:39:59.936796Z",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
+      "last_success_at": "2026-12-28T06:12:42.392854Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,16 +64,16 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T01:39:59.936796Z",
-      "last_success_at": "2026-12-28T01:39:59.936796Z",
+      "checked_at": "2026-12-28T06:12:42.392854Z",
+      "last_success_at": "2026-12-28T06:12:42.392854Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "idle",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 1"
+    "message": "Новых статей для подготовки нет"
   },
   "usage": {
     "date": "2026-12-28",
@@ -3465,40 +3465,6 @@
       "source_url": "https://hi-tech.mail.ru/news/163977-ii-agenty-openai-brosili-chipy-radi-stihov-i-svadby/",
       "published_at": "2026-12-21T06:19:52Z",
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T08:49:15.559021Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "af3a004205a2165ea4a9171c",
-      "title": "«Сбер» предложил привязать госсубсидии к использованию суверенного ИИ",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/163976-sber-predlozhil-privyazat-gossubsidii-k-suverennomu-ii/",
-      "published_at": "2026-12-21T06:08:51Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T08:49:15.559021Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9d89b20bfab6db4e1e685a53",
-      "title": "Подмена лиц, кража денег и мошеннические звонки. Xiaomi добавила в Redmi Note 18 защиту от шести видов обмана с помощью ИИ",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/podmena-lic-kraza-deneg-i-mosenniceskie-zvonki-xiaomi-dobavila-v-redmi-note-18-zashhitu-ot-sesti-vidov-obmana-s-pomoshhiu-ii.html",
-      "published_at": "2026-12-21T04:52:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-21T08:49:15.559021Z",
       "views": null,
