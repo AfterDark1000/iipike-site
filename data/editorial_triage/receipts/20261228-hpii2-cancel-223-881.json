@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "20261228-hpii2-cancel-223-881.json",
+  "request_sha256": "b188fbd1ff3d26c683e54ae1458088a201ecdd7887c0de5891ca8e197f241ffd",
+  "status": "applied",
+  "applied": [
+    223
+  ],
+  "unchanged": [],
+  "skipped": [],
+  "cancelled_decision_blob": "7e94770e9288218274660e03b6a43b7a8ce6ec1d",
+  "archived_approval_blob": "6f5022e6e513cecfbc031f92d96ec642c6cb49eb"
+}
