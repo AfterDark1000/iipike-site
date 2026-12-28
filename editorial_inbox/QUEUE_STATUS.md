@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 528
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 2 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 528
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -12,8 +12,8 @@
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-nano-code2video-rally-20261224.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 07:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
-| **2** | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tinyrink-ai-table-hockey-commentator-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 09:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
+| **1** | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/nvidia-nano-code2video-rally-20261224.json) | 🌙 Ночная пауза | **Не ранее 29.12.2026 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
+| **2** | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tinyrink-ai-table-hockey-commentator-20261223.json) | 🌙 Ночная пауза | **Не ранее 29.12.2026 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
