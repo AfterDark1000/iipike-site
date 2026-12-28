@@ -122,9 +122,14 @@ try{
     assert.equal(s.dayDisplay,width<=700?"block":"grid");
     assert.deepEqual(s.menu,["Все статьи","Коротко","Досье","Компании и продукты"]);
   }
+  let promisesFixture=null;
   const server=createServer(async(req,res)=>{
     try{
       const pathname=new URL(req.url,"http://localhost").pathname;
+      if(pathname==="/data/promises_registry.json"&&promisesFixture!==null){
+        res.writeHead(promisesFixture.status,{"Content-Type":"application/json; charset=utf-8"});
+        res.end(JSON.stringify(promisesFixture.data));return;
+      }
       const path=resolve("."+decodeURIComponent(pathname)+(pathname.endsWith("/")?"index.html":""));
       if(!path.startsWith(resolve(".")+"/"))throw Error("outside root");
       const content=await readFile(path);
@@ -150,6 +155,24 @@ try{
       if(registry.entries.some(x=>x.record_type==="candidate"))assert.ok(state.groups.includes("На проверке")&&state.status.includes("На проверке"));
       if(registry.entries.some(x=>x.record_type==="retrospective_statement"))assert.ok(state.groups.includes("Громкие заявления")&&state.status.includes("Заявление, не прогноз"));
     }
+    const statusLabels=["Ждём","Сбылось","Частично","Не сбылось","Сбылось позже","Непроверяемо"];
+    promisesFixture={status:200,data:{schema_version:1,entries:["waiting","fulfilled","partial","missed","fulfilled_late","unverifiable"].map((status,i)=>({
+      id:"fixture-"+i,record_type:i===0?"promise":"forecast",title:i===0?"<img src=x onerror=alert(1)>":"Test "+i,
+      statement_date:"2026-12-01",quote:null,source:{original_url:"javascript:alert(1)",evidence_urls:["data:text/html,unsafe","https://example.org/evidence"]},
+      assessment:{status},history:[{on:"2026-12-02",note:"Preserved history",evidence_urls:["https://example.org/history"]}]
+    }))}};
+    await call("Page.navigate",{url:origin+"/promises/?fixture=1"});
+    const fixtureState=await until("promises fixture",()=>evaluate('(()=>{const rows=[...document.querySelectorAll(".promises-entry")];return rows.length===6?{statuses:rows.map(e=>e.querySelector(".promises-status").textContent),title:rows[0].querySelector("h3").textContent,images:rows[0].querySelectorAll("img").length,links:[...rows[0].querySelectorAll("a")].map(a=>a.href),history:rows[0].textContent.includes("Preserved history")}:null})()'));
+    assert.deepEqual(fixtureState.statuses,statusLabels);
+    assert.equal(fixtureState.title,"<img src=x onerror=alert(1)>");
+    assert.equal(fixtureState.images,0);assert.deepEqual(fixtureState.links,["https://example.org/evidence","https://example.org/history"]);assert.ok(fixtureState.history);
+    promisesFixture={status:200,data:{schema_version:1,entries:[]}};
+    await call("Page.navigate",{url:origin+"/promises/?fixture=empty"});
+    await until("empty promises registry",()=>evaluate('location.search==="?fixture=empty"&&document.querySelector("#promises-message")?.textContent==="В книге пока нет записей."'));
+    promisesFixture={status:503,data:{}};
+    await call("Page.navigate",{url:origin+"/promises/?fixture=error"});
+    await until("failed promises load",()=>evaluate('location.search==="?fixture=error"&&document.querySelector("#promises-message")?.textContent.startsWith("Не удалось загрузить")'));
+    promisesFixture=null;
     const quotes=origin+"/rubrics/quotes/";
     await call("Page.navigate",{url:quotes});
     await until("quotes promises link",()=>evaluate('location.href.endsWith("/rubrics/quotes/")&&!!document.querySelector("main a[href=\\"../../promises/\\"]")'));
