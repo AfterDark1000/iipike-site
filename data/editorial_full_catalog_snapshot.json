@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "8d1a3147dd09afe481a6cfbb108cc5bc86920968",
-  "source_blob_sha": "509e4f2fe7a2f35c7182857471dad0921644896d",
+  "source_commit": "3b55255ea6d5f7a6c6b06e091d5d8c02dca0b2fa",
+  "source_blob_sha": "00f7d46c668bda686b4ec960ceee0e7a4de4ae35",
   "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3043dfdf70010cca067558",
+      "title": "Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT",
+      "dzen_url": "https://dzen.ru/a/azBD399wAQzKBnVY",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американское издание Newsweek подало в суд на создателей ChatGPT и хочет добиться компенсации сразу для сотен других редакций. Иск был зарегистрирован 17 декабря в федеральном суде Нью-Йорка. Его подали четыре юридических лица, связанных с Newsweek, журналом, который выходит с 1933 года. Ответчиками стали десять организаций, входящих в структуру OpenAI. В последние годы на разработчиков нейросетей регулярно подают в",
+      "published_at_utc": "2026-12-28T11:03:01+00:00"
+    },
     {
       "dzen_id": "6b30240915365648fa41f682",
       "title": "За нижнюю полку в поезде теперь придётся побороться с нейросетью",
