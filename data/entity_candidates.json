@@ -1185,6 +1185,30 @@
           "source_url": "https://news.youth.cn/gn/202612/t20261227_17034683.htm"
         }
       ]
+    },
+    {
+      "key": "open-source-vision-foundation",
+      "name": "Open Source Vision Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
+          "source_url": "https://opencv.org/about/"
+        }
+      ]
+    },
+    {
+      "key": "raspberry-pi",
+      "name": "Raspberry Pi",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
+          "source_url": "https://www.raspberrypi.com/about/"
+        }
+      ]
     }
   ],
   "products": [
@@ -3456,6 +3480,10 @@
         {
           "article_id": "friend-ai-pendant-999-subscription-20261224",
           "source_url": "https://friend.com/pendant/"
+        },
+        {
+          "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
+          "source_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
         }
       ]
     },
@@ -3508,6 +3536,32 @@
         {
           "article_id": "nvidia-nano-code2video-rally-20261224",
           "source_url": "https://github.com/NVlabs/nanolize"
+        }
+      ]
+    },
+    {
+      "key": "opencv",
+      "name": "OpenCV",
+      "company": "open-source-vision-foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
+          "source_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+        }
+      ]
+    },
+    {
+      "key": "raspberry-pi-5",
+      "name": "Raspberry Pi 5",
+      "company": "raspberry-pi",
+      "status": "candidate",
+      "first_seen": "2026-12-28",
+      "evidence": [
+        {
+          "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
+          "source_url": "https://simedw.com/2026/12/10/skiva-retro-console/"
         }
       ]
     }
