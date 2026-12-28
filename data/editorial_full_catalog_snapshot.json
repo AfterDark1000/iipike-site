@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "97dcb72f432ae77e9ad549869110fb54dec7601f",
-  "source_blob_sha": "fc516e769f2575324740b669d8d248fcf5535d31",
+  "source_commit": "8d1a3147dd09afe481a6cfbb108cc5bc86920968",
+  "source_blob_sha": "509e4f2fe7a2f35c7182857471dad0921644896d",
   "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b30240915365648fa41f682",
+      "title": "За нижнюю полку в поезде теперь придётся побороться с нейросетью",
+      "dzen_url": "https://dzen.ru/a/azAkCRU2Vkj6QfaC",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Перекупщики транспортных билетов обзавелись помощниками на базе искусственного интеллекта. Они способны искать свободные места и бронировать их без постоянного участия человека. 17 декабря специалисты «Лаборатории Касперского» рассказали об изменениях на рынке программ для покупки билетов в российских транспортных сервисах. Исследователи изучили несколько сотен проектов с открытым исходным кодом на GitHub и обнаружил",
+      "published_at_utc": "2026-12-28T08:04:51+00:00"
+    },
     {
       "dzen_id": "6b3007b6df70010cca050900",
       "title": "Нейросети придумали, как не дать учёным себя перевоспитать",
