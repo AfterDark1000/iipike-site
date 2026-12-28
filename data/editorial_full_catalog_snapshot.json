@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "82ffc730337e07c8c4057810f4a72af53915ce09",
-  "source_blob_sha": "4c87f0f8341ed9bf1547f9fefb20937e9d7a1f21",
-  "snapshot_date": "2026-12-27",
+  "source_commit": "7572ee3d03194cf05bc45de8a9da8ea5e80ff737",
+  "source_blob_sha": "e0d6b7a62facd8591104daa70bbc280937ee8556",
+  "snapshot_date": "2026-12-28",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b2fe889df70010cca04542b",
+      "title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
+      "dzen_url": "https://dzen.ru/a/ay_oid9wAQzKBFQr",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "У процессоров для нейросетей вскоре может появиться механизм проверки местоположения. Покупателю придётся доказывать, что оборудование работает именно там, куда его разрешили продать. 21 декабря Палата представителей США приняла законопроект о модернизации экспортного контроля S. 6088. За проголосовал 331 конгрессмен, против — ни одного. Накануне документ единогласно одобрил Сенат. Осталось решение Дональда Трампа. С",
+      "published_at_utc": "2026-12-28T03:02:35+00:00"
+    },
     {
       "dzen_id": "6b2fcc2edf70010cca03bcd9",
       "title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
