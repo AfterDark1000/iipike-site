@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:37:12.261997Z",
+  "updated_at": "2026-12-28T20:46:41.284036Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
+      "last_success_at": "2026-12-28T20:46:41.284036Z",
       "error": null,
       "fresh_matches": 8
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
+      "last_success_at": "2026-12-28T20:46:41.284036Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
+      "status": "error",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
       "last_success_at": "2026-12-28T16:37:12.261997Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
+      "last_success_at": "2026-12-28T20:46:41.284036Z",
       "error": null,
       "fresh_matches": 12
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
+      "last_success_at": "2026-12-28T20:46:41.284036Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T16:37:12.261997Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
+      "checked_at": "2026-12-28T20:46:41.284036Z",
+      "last_success_at": "2026-12-28T20:46:41.284036Z",
       "error": null,
       "fresh_matches": 2
     }
@@ -76,11 +76,47 @@
     "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
-    "date": "2026-12-28",
-    "attempted": 16
+    "date": "2026-12-29",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "0a0c8a7a535f0e65568f44bd",
+      "title": "Джеффри Хинтон предупредил о возможном «ИИ-Чернобыле» в 2027 году и предложил запретить открытые веса мощных моделей",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/28/dzeffri-xinton-predupredil-o-vozmoznom-ii-cernobyle-v-2027-godu-i-predlozil-zapretit-otkrytye-vesa-moshhnyx-modelei.html",
+      "published_at": "2026-12-28T19:40:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-28T20:46:41.284036Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-28T20:46:41.284036Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "95d9a4818b87d39c788b7201",
+      "title": "Nvidia стала учредительным инвестором индийской ИИ-платформы, которая строит дата-центр мощностью 1 ГВт",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/28/nvidia-stala-ucreditelnym-investorom-indiiskoi-ii-platformy-kotoraia-stroit-data-centr-moshhnostiu-1-gvt.html",
+      "published_at": "2026-12-28T19:30:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-28T20:46:41.284036Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "d11fbf0016abf64f363ce678",
       "title": "Nvidia создает одну из крупнейших открытых ИИ-моделей в мире — Nemotron получит 2 трлн параметров",
@@ -112,10 +148,12 @@
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "read_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-28T20:46:41.284036Z",
+      "reason": "Не удалось прочитать статью целиком (URLError)"
     },
     {
       "id": "6d7d68e9ab71aa36be65fcf9",
@@ -439,10 +477,12 @@
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-28T20:46:41.284036Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "3be9c7d23b397a548ed0f27d",
@@ -3352,101 +3392,6 @@
       "link_status": "dzen_link_missing",
       "fact_review": "passed",
       "generated_at": "2026-12-22T21:54:10.862644Z"
-    },
-    {
-      "id": "fc7005d3ffc1c90e91ee0066",
-      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: модели стали лучше в программировании и работе с графикой",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/anthropic-vypustila-claude-opus-56-i-sonnet-56-modeli-stali-lucse-v-programmirovanii-i-rabote-s-grafikoi.html",
-      "published_at": "2026-12-21T19:51:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-22T01:22:18.039761Z",
-      "views": null,
-      "comments": null,
-      "status": "skipped_by_editor",
-      "comment": "",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-23T02:11:55.086909Z",
-      "reason": "Модель не дала точную опору на текст статьи",
-      "link_status": "dzen_link_missing",
-      "fact_review": "rejected",
-      "generated_at": "2026-12-23T02:11:55.086909Z"
-    },
-    {
-      "id": "13fe6746a81b65cb6c5d2ebd",
-      "title": "Китай пригрозил ответными мерами из-за ограничений США на экспорт ИИ-чипов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/kitai-prigrozil-otvetnymi-merami-iz-za-ogranicenii-ssa-na-eksport-ii-cipov.html",
-      "published_at": "2026-12-21T19:41:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T19:47:09.391485Z",
-      "views": null,
-      "comments": null,
-      "status": "read_error",
-      "comment": "",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-22T08:46:37.622928Z",
-      "reason": "Не удалось прочитать статью целиком (ValueError)"
-    },
-    {
-      "id": "698bafe179e470354ef79c8b",
-      "title": "Сенат США единогласно одобрил новые ограничения на экспорт ИИ-чипов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/senat-ssa-edinoglasno-odobril-novye-ograniceniia-na-eksport-ii-cipov.html",
-      "published_at": "2026-12-21T19:02:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T19:47:09.391485Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как они собираются проверять этот обязательный учёт местонахождения. Чипы же крошечные, их можно перевезти через третьи страны в чемодане.",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-22T16:40:27.956890Z",
-      "reason": "Зацепился за пункт об учете местонахождения чипов и усомнился в том, как это технически осуществимо на практике.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-22T16:40:27.956890Z"
-    },
-    {
-      "id": "fba1283d95aa6dfe51ad8f32",
-      "title": "Закрытая модель OpenAI помогла физикам построить модель расширяющейся Вселенной в M-теории",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/zakrytaia-model-openai-pomogla-fizikam-postroit-model-rassiriaiushheisia-vselennoi-v-m-teorii.html",
-      "published_at": "2026-12-21T18:36:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T18:54:35.779611Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "e059fb4368d884fdc506a4e0",
-      "title": "DeepSeek начнёт брать деньги с обычных пользователей, но не за подписку",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/21/deepseek-nacnet-brat-dengi-s-obycnyx-polzovatelei-no-ne-za-podpisku.html",
-      "published_at": "2026-12-21T17:10:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-21T18:54:35.779611Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
     }
   ]
 }
