@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-27T09:28:21Z",
+  "generated_at_utc": "2026-12-28T10:25:18Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,108 +9,60 @@
   },
   "videos": [
     {
-      "id": "FD5b5Z_ffsI",
-      "url": "https://www.youtube.com/shorts/FD5b5Z_ffsI",
-      "title": "Transform Your Home with These Cool Tools! #shorts #gadgets\"116",
-      "channel": "ADALHAT Comedy 2.0",
-      "published_at": "2026-12-21T14:30:12Z",
-      "duration_seconds": 49,
-      "views": 619560,
-      "likes": 4398,
-      "subscribers": 17200,
+      "id": "W6GtDcq4PF0",
+      "url": "https://www.youtube.com/shorts/W6GtDcq4PF0",
+      "title": "Uncle ka technology me kaam Kia part 7😜😂 #comedy #humor #funny #hilarious #entertainment #short￼￼",
+      "channel": "S9COMEDIAN ",
+      "published_at": "2026-12-26T01:29:25Z",
+      "duration_seconds": 44,
+      "views": 1708746,
+      "likes": 12627,
+      "subscribers": 8340,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-27T09:28:21Z",
+      "statistics_checked_at": "2026-12-28T10:25:18Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 1214.0,
-      "rank_score": 15.55,
-      "viral_status": "candidate_verified_stats",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "BzOjd8WK5no",
-      "url": "https://www.youtube.com/shorts/BzOjd8WK5no",
-      "title": "oil rig hindi 3d Ai Animation #3danimation #aianimation #aivideo #facts #explained #knowledge #3d",
-      "channel": "Visual Wonder World",
-      "published_at": "2026-12-25T14:43:58Z",
-      "duration_seconds": 47,
-      "views": 4224,
-      "likes": null,
-      "subscribers": 34,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-27T09:28:21Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 103.9,
-      "rank_score": 8.72,
-      "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "sp_Rr4DGsSI",
-      "url": "https://www.youtube.com/shorts/sp_Rr4DGsSI",
-      "title": "😱 This Unexpected Trick Reveals an Amazing Secret! 💧🔥",
-      "channel": "Mk Skill Zone",
-      "published_at": "2026-12-20T11:49:32Z",
-      "duration_seconds": 22,
-      "views": 20701,
-      "likes": 102,
-      "subscribers": 315,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-27T09:28:21Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 0.2,
-      "rank_score": 7.41,
+      "growth_views_per_hour": 7909.0,
+      "rank_score": 19.96,
       "viral_status": "candidate_verified_stats",
       "analysis": {
-        "observed_visuals": "Man dips a green plastic container into a pond, fills it with water, lifts it up showing water leaking from a hole, places it over a metal pot on the grass, plugs the hole, uncovers the pot revealing candies inside, opens one candy, then unplugs the hole to pour clean water.",
-        "observed_audio": "Sound of splashing water, bubbling, pouring liquids, and subtle Foley effects matching the actions.",
-        "hook_0_3s": "Dipping a green container into a pond and pulling it out filled with water.",
+        "observed_visuals": "Мужчина в зеленой рубашке, повязке на голове и с испачканным лицом держит палку и ведро, подходит к воротам и стучит в дом, где открывает девочка.",
+        "observed_audio": "Звуки ударов, сменяющиеся смехом и репликами действующих лиц.",
+        "hook_0_3s": "Мужчина крупным планом с ведром и палкой обращается к зрителю.",
         "timeline": [
           {
-            "time": "00:00 - 00:02",
-            "visible_action": "Man immerses a green container into water and lifts it up.",
-            "editing": "Direct continuous shot",
+            "time": "00:00",
+            "visible_action": "Мужчина в зеленой рубашке держит палку и ведро.",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:05",
-            "visible_action": "Water streams out from a hole in the side of the container.",
-            "editing": "Jump cut or continuous flow",
+            "time": "00:02",
+            "visible_action": "Мужчина стучит в металлические ворота.",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:06 - 00:09",
-            "visible_action": "Container is placed on top of a metal pot; person blocks the hole with a finger.",
-            "editing": "Cut to new angle/setup",
+            "time": "00:04",
+            "visible_action": "Девочка открывает дверь.",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           },
           {
-            "time": "00:10 - 00:14",
-            "visible_action": "Lifting the metal pot reveals multiple colorful candies underneath; hands unwrap one candy.",
-            "editing": "Fast cut/transition",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:15 - 00:21",
-            "visible_action": "The hole is plugged with a white stopper, water is poured cleanly from the container into the pot, person gives a thumbs up.",
-            "editing": "Cut sequence",
+            "time": "00:10",
+            "visible_action": "Мужчина пачкает краской дверь и получает деньги.",
+            "editing": "Прямая склейка",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "DIY transformation trick revealing a hidden surprise underneath a common object, using problem-solving escalation and satisfaction payoff.",
-        "transfer_to_hpii": "Demonstrating how raw, unprocessed AI data input transforms into a polished, structured output, using a visual metaphor of filtration and sudden reveal.",
-        "what_not_to_copy": "Do not replicate physical DIY tricks with water and plastic containers in a backyard.",
-        "limitations": "The transition showing how candies appeared under the pot relies on a hidden setup cut.",
+        "format_mechanic": "Юмористическая зарисовка с твистом в конце (обмен услугами со скрытым подвохом).",
+        "transfer_to_hpii": "Создание роликов про ИИ-сервисы по механике ложных обещаний: сначала пользователю предлагают 'помощь', а на выходе получается курьезный сбой или месть системы.",
+        "what_not_to_copy": "Напрямую копировать сюжет с покраской ворот и местью через напиток.",
+        "limitations": "Слабый контраст, высокая зашумленность заднего плана, часть мелких деталей лица неразличима при быстром движении.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-27T09:28:30Z",
+      "analyzed_at_utc": "2026-12-28T10:25:23Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
@@ -121,30 +73,150 @@
       "channel": "Mud & Magic",
       "published_at": "2026-12-24T21:00:00Z",
       "duration_seconds": 19,
-      "views": 29539,
-      "likes": 159,
+      "views": 30327,
+      "likes": 164,
       "subscribers": 82300,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-27T09:28:21Z",
+      "statistics_checked_at": "2026-12-28T10:25:18Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "sensory",
-      "growth_views_per_hour": null,
-      "rank_score": 6.44,
+      "growth_views_per_hour": 31.6,
+      "rank_score": 8.22,
       "viral_status": "unconfirmed",
       "status": "failed",
       "failure": "API HTTP 503"
+    },
+    {
+      "id": "cRUwby6e4kA",
+      "url": "https://www.youtube.com/shorts/cRUwby6e4kA",
+      "title": "3d ai animation sewage treatment hindi  #3danimation #explained #facts #aivideo#aianimation#anime#3d",
+      "channel": "Visual Wonder World",
+      "published_at": "2026-12-27T07:18:11Z",
+      "duration_seconds": 70,
+      "views": 1424,
+      "likes": null,
+      "subscribers": 36,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-28T10:25:18Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": 57.0,
+      "rank_score": 7.12,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "3D animated explanatory video showing wastewater treatment stages from a toilet flush to purification and return into the river.",
+        "observed_audio": "Voiceover explaining water treatment steps in Hindi, with ambient sounds.",
+        "hook_0_3s": "A toilet flush is shown with bubbling water, immediately transitioning to a stylized city animation with a sewage pipe.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Toilet flush bowl with churning water",
+            "editing": "Direct shot",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:02",
+            "visible_action": "Pipe draining waste into a blue river next to a 3D cartoon town",
+            "editing": "Jump cut / camera pan",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09",
+            "visible_action": "Underground view of sewage pipes and a pump station",
+            "editing": "Cut to underground cross-section view",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:19",
+            "visible_action": "Wastewater treatment plant overview and filtration stages (bar screen, grit chamber, tanks, aeration, UV light)",
+            "editing": "Fast sequence of cuts and pans",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:02",
+            "visible_action": "Clean water flowing back into the river",
+            "editing": "Cut to river outlet",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Step-by-step 3D visual breakdown explaining a complex infrastructure process through cause-and-effect stages.",
+        "transfer_to_hpii": "Break down an AI model training pipeline into animated sequential steps, showing how raw unstructured data goes through filtration, cleaning, and optimization to become clean usable intelligence.",
+        "what_not_to_copy": "Do not copy literal toilet flush animations or wastewater treatment graphics for an AI news video.",
+        "limitations": "Video relies on 3D simulation graphics; some transitions occur too fast to trace individual mechanics without pausing.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-28T10:25:31Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "_B99fzejRDk",
+      "url": "https://www.youtube.com/shorts/_B99fzejRDk",
+      "title": "Will This Weight Fall or Float? 🤯 Slinky Experiment",
+      "channel": "NVY Discover",
+      "published_at": "2026-12-27T19:12:19Z",
+      "duration_seconds": 17,
+      "views": 840,
+      "likes": 1,
+      "subscribers": 3,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-28T10:25:18Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": null,
+      "rank_score": 4.52,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "3D-анимация пружин на темном фоне. Слева обычная пружина, справа пружина с грузом снизу. Текст с вопросом и вариантами ответа для интерактивного голосования.",
+        "observed_audio": "Мужской голос задает вопрос о физике процесса, объясняет распространение волны натяжения и предлагает сделать выбор.",
+        "hook_0_3s": "Вопрос 'WILL IT FALL?' и демонстрация двух пружин (простой и утяжеленной), провоцирующая зрителя сделать выбор.",
+        "timeline": [
+          {
+            "time": "00:00",
+            "visible_action": "Показ двух пружин с надписями 'PLAIN' и 'WEIGHTED', вопрос 'WILL IT FALL?' и варианты 'A HOVER BRIEFLY B DROP NOW'.",
+            "editing": "Статичный кадр с анимированным текстом",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:02",
+            "visible_action": "Пружины начинают падать, но утяжеленная зависает в воздухе на мгновение.",
+            "editing": "Плавная анимация замедленной съемки",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:05",
+            "visible_action": "Объяснение физики процесса: баланс сил между пружиной и гравитацией.",
+            "editing": "Появление текстовых подсказок и стрелок",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:09",
+            "visible_action": "Демонстрация волны натяжения, идущей сверху вниз по пружине.",
+            "editing": "Анимация волны с подсветкой",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:12",
+            "visible_action": "Интерактивный призыв к действию: выбор следующего объекта для падения между цепью и монетами.",
+            "editing": "Смена кадра на два новых объекта с вариантами голосования",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Научно-популярный интерактивный тест (предсказание физического эксперимента с последующим объяснением).",
+        "transfer_to_hpii": "Использование механики 'предсказание исхода сложного процесса' для новостей об ИИ (например: угадай, какая нейросеть справится с задачей, а какая упадет в ошибку).",
+        "what_not_to_copy": "Прямое визуальное оформление пружин и физические формулы, не относящиеся к сфере искусственного интеллекта.",
+        "limitations": "Анимация является симуляцией, реальные физические эксперименты могут иметь другие визуальные погрешности.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-28T10:25:40Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
     }
   ],
   "errors": [
-    {
-      "video_id": "FD5b5Z_ffsI",
-      "code": "analysis_failed"
-    },
-    {
-      "video_id": "BzOjd8WK5no",
-      "code": "analysis_failed"
-    },
     {
       "video_id": "b05_8ypHGi0",
       "code": "analysis_failed"
