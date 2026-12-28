@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-28",
-  "source": "data/editorial_triage/requests/20261228-hpii2-approved-legacy-za45amre.json",
+  "source": "data/editorial_triage/requests/20261228-hpii2-freeze-amazon_formal_ai_verification_20261204-zi3z1.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
+  "note": "Chief-approved collection transition; no publication.",
   "items": [
     {
       "sequence": 55,
@@ -3906,8 +3906,8 @@
     {
       "sequence": 752,
       "pool_id": "n-31edce895a6f5a2c",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_biology_genetic_research_20261203",
       "group_primary": 752
     },
@@ -3938,8 +3938,8 @@
     {
       "sequence": 757,
       "pool_id": "n-1e42ee986beb0abb",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_formal_math_20261204",
       "group_primary": 757
     },
@@ -4274,8 +4274,8 @@
     {
       "sequence": 808,
       "pool_id": "n-7092f5ca514269dc",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_editable_graphics_20261204",
       "group_primary": 808
     },
@@ -4604,8 +4604,8 @@
     {
       "sequence": 859,
       "pool_id": "n-1f81b8c4266ef954",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_education_work_assessment_20261203",
       "group_primary": 859
     },
@@ -4642,8 +4642,8 @@
     {
       "sequence": 865,
       "pool_id": "n-8bee61d896b5e33a",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_toolkit_20261203",
       "group_primary": 865
     },
@@ -5300,8 +5300,8 @@
     {
       "sequence": 967,
       "pool_id": "n-ef51164c5e16cce1",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "amazon_formal_ai_verification_20261204",
       "group_primary": 967
     },
@@ -5450,8 +5450,8 @@
     {
       "sequence": 989,
       "pool_id": "n-794f5c7408ec713a",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_toolkit_20261205",
       "group_primary": 989
     },
@@ -5564,8 +5564,8 @@
     {
       "sequence": 1007,
       "pool_id": "n-db5c6a2a70ec0bfc",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_robot_motion_touch_20261205",
       "group_primary": 1007
     },
@@ -5818,8 +5818,8 @@
     {
       "sequence": 1046,
       "pool_id": "n-f06aa3bae82d333e",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_robots_20261208",
       "group_primary": 1046
     },
@@ -6022,8 +6022,8 @@
     {
       "sequence": 1077,
       "pool_id": "n-b2bccf2ba5e82cc2",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_hardware_limits_20261208",
       "group_primary": 1077
     },
@@ -6202,8 +6202,8 @@
     {
       "sequence": 1105,
       "pool_id": "n-caa4fe516e0b2ac1",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_virtual_worlds_20261208",
       "group_primary": 1105
     },
@@ -9212,8 +9212,8 @@
     {
       "sequence": 1559,
       "pool_id": "n-47883fe6ec9ac09d",
-      "lane": "long",
-      "decision": "linked_primary",
+      "lane": "hold",
+      "decision": "defer",
       "group": "ai_toolkit_20261223",
       "group_primary": 1559
     },
