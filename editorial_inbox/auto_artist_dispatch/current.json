@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2026-12-28T06:12:31Z",
-  "valid_until": "2026-12-28T07:42:31Z",
+  "prepared_at": "2026-12-28T12:24:42Z",
+  "valid_until": "2026-12-28T13:54:42Z",
   "status": "idle",
   "quota": {
     "used": 0,
@@ -10,11 +10,5 @@
   },
   "parallel_cover_review": true,
   "job": null,
-  "waiting_for_manual_upload": [
-    {
-      "stem": "nvidia-vypustila-nauchnyy-ii-kotoromu-mozhno-poru-4ef3fbc0562fdcd7-r3-v1",
-      "title": "ИИ NVIDIA взялся писать инструкции для опытов с квантовыми точками",
-      "state": "reserved_or_prior_attempt"
-    }
-  ]
+  "waiting_for_manual_upload": []
 }
