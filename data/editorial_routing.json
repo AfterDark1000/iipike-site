@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-28",
-  "source": "data/editorial_triage/requests/20261228-hpii2-approved-standalone-buamflpe.json",
+  "source": "data/editorial_triage/requests/20261228-hpii2-approved-legacy-za45amre.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -1727,9 +1727,7 @@
       "sequence": 410,
       "pool_id": "n-e8720308bcbc644a",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "ai_model_weight_architecture_20261202",
-      "group_primary": 756
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 411,
@@ -3934,10 +3932,8 @@
     {
       "sequence": 756,
       "pool_id": "n-b01ef78729701a43",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "ai_model_weight_architecture_20261202",
-      "group_primary": 756
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 757,
@@ -3968,18 +3964,14 @@
     {
       "sequence": 761,
       "pool_id": "n-d0b0b777ba36f18e",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "ai_quantum_computing_two_ways_20261201",
-      "group_primary": 761
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 762,
       "pool_id": "n-276b263bbdcc9f8a",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "ai_quantum_computing_two_ways_20261201",
-      "group_primary": 761
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 763,
@@ -4016,18 +4008,14 @@
     {
       "sequence": 768,
       "pool_id": "n-774d1f0434289411",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "genetic_ai_clinical_validation_20261202",
-      "group_primary": 768
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 769,
       "pool_id": "n-76c4cae3e665e2d5",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "genetic_ai_clinical_validation_20261202",
-      "group_primary": 768
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 770,
@@ -4437,9 +4425,7 @@
       "sequence": 831,
       "pool_id": "n-4ccfaae356131cef",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "gemini4_live_translate_20261202",
-      "group_primary": 853
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 832,
@@ -4582,10 +4568,8 @@
     {
       "sequence": 853,
       "pool_id": "n-3e5b60dbed2d30fc",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "gemini4_live_translate_20261202",
-      "group_primary": 853
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 854,
@@ -4932,10 +4916,12 @@
       "lane": "hold"
     },
     {
-      "pool_id": "n-75edfde0db12007e",
       "sequence": 907,
-      "decision": "full",
-      "lane": "long"
+      "pool_id": "n-75edfde0db12007e",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
     },
     {
       "sequence": 908,
@@ -6078,18 +6064,14 @@
     {
       "sequence": 1083,
       "pool_id": "n-fe8c95bc68c98b60",
-      "decision": "linked_primary",
-      "lane": "long",
-      "group": "google_creative_tools_20261207",
-      "group_primary": 1083
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 1084,
       "pool_id": "n-cac92182908843b7",
-      "decision": "linked_secondary",
       "lane": "hold",
-      "group": "google_creative_tools_20261207",
-      "group_primary": 1083
+      "decision": "reject_after_verification"
     },
     {
       "pool_id": "n-51e44fa8a35ed40d",
@@ -7888,10 +7870,8 @@
     {
       "sequence": 1355,
       "pool_id": "n-50ca93128fe3ee03",
-      "decision": "linked_secondary",
       "lane": "hold",
-      "group": "south_korea_ai_for_all_20261214",
-      "group_primary": 1365
+      "decision": "reject_after_verification"
     },
     {
       "pool_id": "n-936a63113e4bb0ba",
@@ -7950,10 +7930,8 @@
     {
       "sequence": 1365,
       "pool_id": "n-4851d643be94f179",
-      "decision": "linked_primary",
-      "lane": "long",
-      "group": "south_korea_ai_for_all_20261214",
-      "group_primary": 1365
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 1366,
@@ -8652,10 +8630,8 @@
     {
       "sequence": 1471,
       "pool_id": "n-699859a80f98f8df",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "ai_science_grants_20261217",
-      "group_primary": 1471
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 1472,
@@ -8743,9 +8719,7 @@
       "sequence": 1484,
       "pool_id": "n-fca3793196762dbc",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "ai_science_grants_20261217",
-      "group_primary": 1471
+      "decision": "reject_after_verification"
     },
     {
       "pool_id": "n-84aa48aeff5e07d0",
@@ -8892,8 +8866,10 @@
     {
       "sequence": 1507,
       "pool_id": "n-88f5bfc0a828ea1a",
-      "lane": "long",
-      "decision": "full"
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_agent_concealment_20261215",
+      "group_primary": 1419
     },
     {
       "sequence": 1508,
@@ -9022,10 +8998,8 @@
     {
       "sequence": 1527,
       "pool_id": "n-c5cf79ce7ee8e9ab",
-      "lane": "long",
-      "decision": "linked_primary",
-      "group": "ai_shopping_agents_20261222",
-      "group_primary": 1527
+      "lane": "hold",
+      "decision": "reject_after_verification"
     },
     {
       "sequence": 1528,
@@ -9104,18 +9078,14 @@
     {
       "sequence": 1539,
       "pool_id": "n-31719a0c91b64139",
-      "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "ai_shopping_agents_20261222",
-      "group_primary": 1527
+      "lane": "short",
+      "decision": "short"
     },
     {
       "sequence": 1540,
       "pool_id": "n-c0b22c5eabc06455",
       "lane": "hold",
-      "decision": "linked_secondary",
-      "group": "ai_shopping_agents_20261222",
-      "group_primary": 1527
+      "decision": "reject_after_verification"
     },
     {
       "pool_id": "n-9fbc684402e29424",
