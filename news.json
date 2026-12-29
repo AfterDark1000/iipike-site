@@ -16069,7 +16069,9 @@
       "kaspersky",
       "united-airlines"
     ],
-    "products": []
+    "products": [],
+    "site_first_dzen_id": "6b30240915365648fa41f682",
+    "site_first_dzen_url": "https://dzen.ru/a/azAkCRU2Vkj6QfaC"
   },
   {
     "title": "Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT",
@@ -16096,7 +16098,9 @@
     ],
     "products": [
       "chatgpt"
-    ]
+    ],
+    "site_first_dzen_id": "6b3043dfdf70010cca067558",
+    "site_first_dzen_url": "https://dzen.ru/a/azBD399wAQzKBnVY"
   },
   {
     "title": "Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать",
@@ -16123,7 +16127,9 @@
     ],
     "products": [
       "chatgpt"
-    ]
+    ],
+    "site_first_dzen_id": "6b3063be15365648fa438300",
+    "site_first_dzen_url": "https://dzen.ru/a/azBjvhU2Vkj6Q4MA"
   },
   {
     "title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
@@ -16145,7 +16151,9 @@
       "development"
     ],
     "companies": [],
-    "products": []
+    "products": [],
+    "site_first_dzen_id": "6b3082eb2169476665af3087",
+    "site_first_dzen_url": "https://dzen.ru/a/azCC6yFpR2ZlrzCH"
   },
   {
     "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
@@ -16301,6 +16309,89 @@
     "products": [
       "muse",
       "instagram"
+    ]
+  },
+  {
+    "title": "Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия",
+    "summary": "В китайском уезде Дамин обычным людям платят за то, что они демонстрируют машинам самые простые бытовые действия.",
+    "published": "2026-12-28",
+    "source_url": "https://news.youth.cn/gn/202612/t20261227_17034683.htm",
+    "cover": "assets/editorial/china-robot-human-data-workers-20261227.webp",
+    "rubric": "news",
+    "vk_title": "🤖 Китай нашёл необычных УЧИТЕЛЕЙ для роботов",
+    "vk_summary": "51-летняя китаянка, никогда не пользовавшаяся ИИ, записывает бытовые действия на камеру за 100 юаней в день. Чем занимаются сборщики обучающих данных для роботов и почему разработчикам нужны сотни тысяч часов таких видеозаписей?",
+    "published_at_utc": "2026-12-28T18:16:03Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-27",
+    "id": "china-robot-human-data-workers-20261227",
+    "url": "articles/china-robot-human-data-workers-20261227/",
+    "topics": [
+      "engineering",
+      "models"
+    ],
+    "companies": [
+      "agibot",
+      "jd-com",
+      "nvidia"
+    ],
+    "products": []
+  },
+  {
+    "title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
+    "summary": "На виртуальную поездку по мокрой лесной дороге ушло 6,28 миллиарда токенов. В смету даже не вошла работа видеокарт.",
+    "published": "2026-12-29",
+    "source_url": "https://github.com/NVlabs/nanolize",
+    "cover": "assets/editorial/nvidia-nano-code2video-rally-20261224.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎬 NVIDIA подсчитала, во сколько обошлись 40 секунд ИИ-КИНО",
+    "vk_summary": "Агенты создали 40-секундный ролик с гонкой по мокрой дороге, потратив 6,28 млрд токенов. Разработчики оценили стоимость обращений к моделям в $4518,60, не считая работы видеокарт. В опубликованном журнале видно, какие исправления понадобились во время съёмки.",
+    "published_at_utc": "2026-12-29T02:01:18Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-24",
+    "id": "nvidia-nano-code2video-rally-20261224",
+    "url": "articles/nvidia-nano-code2video-rally-20261224/",
+    "topics": [
+      "video",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "nvidia",
+      "openai",
+      "anthropic",
+      "blender-foundation"
+    ],
+    "products": [
+      "gpt-6",
+      "codex",
+      "claude",
+      "blender"
+    ]
+  },
+  {
+    "title": "Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом",
+    "summary": "Чтобы устроить домашнюю трансляцию как по телевизору, разработчику понадобились смартфон, кусок проволоки и нейросеть размером всего 19 КБ.",
+    "published": "2026-12-29",
+    "source_url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "cover": "assets/editorial/tinyrink-ai-table-hockey-commentator-20261223.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🏒 Настольный хоккей с ИИ-комментатором и неожиданным финалом",
+    "vk_summary": "Автор TinyRink подвесил смартфон над настольным хоккеем и научил приложение следить за шайбой, комментировать голы и делать повторы. Первое судейство оказалось неожиданным: реальную победу 3:2 программа превратила в поражение 0:2.",
+    "published_at_utc": "2026-12-29T04:02:46Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-23",
+    "id": "tinyrink-ai-table-hockey-commentator-20261223",
+    "url": "articles/tinyrink-ai-table-hockey-commentator-20261223/",
+    "topics": [
+      "engineering",
+      "apps"
+    ],
+    "companies": [
+      "google",
+      "apple"
+    ],
+    "products": [
+      "gemini"
     ]
   }
 ]

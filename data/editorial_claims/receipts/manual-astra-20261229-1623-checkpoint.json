@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261229-1623-checkpoint.json",
+  "request_sha256": "002a96514c30a75dff3a17401a5703a171ce8075b657413aec6d74238845a45a",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-ad2b31b1ecd6650e",
+  "pool_sequence": 1623,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-29T04:18:51.672258+00:00",
+  "note": "29.12.2026: главред перевёл из short в hot/long, квитанция applied. Т-Банк: релиз 23.12, https://max.ru/tbank/AaKnmcx9CUM подтверждает условие передачи желания родителю; к 25.12 >5 млн звонков по данным банка (https://www.fontanka.ru/2026/12/25/76858865/), повтор BFM 28.12. Пожелания/доли за сезон 2025/26; линия до 15.01.2027. Ростелеком: первичный релиз https://www.company.rt.ru/press/news/d480763/; другая линия до 31.12, отдельного кандидата в пуле нет. T-Pro 2.1, VoiceKit подтверждены. Ссылка Дзена 6b0f0166da40f44389c03272 -> voice-ai-funding-crunchbase-20261118. Не утверждать, что передаётся весь разговор или все звонки уникальны. Draft https://docs.google.com/document/d/1pqoHn0X_1cF3YnzZK-h6ta8F6JTutLV0ku8f8Gm8GX4/edit?usp=drivesdk; соцверсии и карточка готовы. Ждёт утверждения."
+}

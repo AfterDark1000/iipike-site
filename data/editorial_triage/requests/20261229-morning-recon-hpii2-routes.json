@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1636,
+      "pool_id": "n-6aefcda95e1f9898",
+      "lane": "long",
+      "decision": "bomb",
+      "priority": "bomb"
+    },
+    {
+      "sequence": 1637,
+      "pool_id": "n-1337f4a050d4cc69",
+      "lane": "long",
+      "decision": "full",
+      "priority": "normal"
+    },
+    {
+      "sequence": 1638,
+      "pool_id": "n-7eece7a8ff43de84",
+      "lane": "short",
+      "decision": "short",
+      "priority": "normal"
+    }
+  ]
+}

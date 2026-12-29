@@ -8,7 +8,6 @@ on:
       - 'scripts/site_home.py'
       - 'scripts/site_rubrics.py'
       - 'promises/**'
-      - 'data/promises_registry.json'
       - 'assets/promises.js'
       - 'assets/promises.css'
       - 'data/home_focus.json'
@@ -34,7 +33,6 @@ on:
       - 'scripts/site_home.py'
       - 'scripts/site_rubrics.py'
       - 'promises/**'
-      - 'data/promises_registry.json'
       - 'assets/promises.js'
       - 'assets/promises.css'
       - 'data/home_focus.json'
@@ -88,6 +86,16 @@ jobs:
         with:
           node-version: '22'
       - name: Verify actual rubric R2 layout in Chrome
+        env:
+          PROMISES_PREVIEW_DIR: ${{ github.event_name == 'pull_request' && github.head_ref == 'feat/public-promises-884' && 'promises-preview' || '' }}
         run: node tests/rubric-r2-production-browser.mjs
+      - name: Share promises acceptance screenshots (this PR only)
+        if: github.event_name == 'pull_request' && github.head_ref == 'feat/public-promises-884'
+        uses: actions/upload-artifact@v4
+        with:
+          name: promises-preview
+          path: promises-preview/*.png
+          retention-days: 7
+          if-no-files-found: error
       - name: Verify published A4 article layout on desktop and phones
         run: node tests/article-a4-production-browser.mjs

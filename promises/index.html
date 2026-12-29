@@ -13,8 +13,16 @@
 <nav class="menu home-menu" aria-label="Основное меню"><a href="../articles/">Все статьи</a><a href="../briefs/">Коротко</a><a href="../dossier/">Досье</a><a href="../entities/">Компании и продукты</a></nav></div></header>
 <div class="home-v1-rubrics"><div class="wrap"><nav class="rubric-navigation" aria-label="Рубрики"><a href="../rubrics/news/">Новости ИИ</a><a href="../rubrics/skynet/">Скайнет просыпается</a><a href="../rubrics/what-are-you-doing/">ИИ, ты чего творишь?</a><a href="../rubrics/quotes/">Громко сказано</a><a href="../rubrics/made-with-ai/">Сделано с ИИ</a></nav></div></div>
 <main class="wrap rubric-main"><div class="rubric-head"><div><span class="rubric-kicker"><a href="../rubrics/quotes/">Громко сказано</a> / Летопись</span><h1>Книга обещаний</h1><p class="promises-tagline">Они обещают. Мы записываем. Время рассудит.</p><p class="rubric-deck">Летопись человеческой самоуверенности: сохраняем точные слова, условия и сроки публичных прогнозов об искусственном интеллекте. Проверяем по источникам, не объявляем прогноз сбывшимся или провалившимся только по календарю.</p></div></div>
+<nav class="promises-nav" aria-label="Книга обещаний"><a href="./" aria-current="page">Все заявления</a><a href="authors/">Прогнозисты</a><a href="#neurooracle">Нейрооракул</a></nav>
 <p id="promises-message" role="status" aria-live="polite">Загружаем летопись…</p>
 <noscript><p>Для отображения карточек нужен JavaScript. <a href="../data/promises_registry.json">Открыть исходный реестр</a>.</p></noscript>
+<form id="promises-filters" class="promises-filters" hidden aria-label="Фильтры заявлений людей и организаций">
+<label>Автор<select id="promises-author-filter"><option value="">Все авторы</option></select></label>
+<label>Год высказывания<select id="promises-year-filter"><option value="">Все годы</option></select></label>
+<label>Статус<select id="promises-status-filter"><option value="">Все статусы</option></select></label>
+<button type="button" id="promises-reset">Сбросить</button>
+<p id="promises-filter-result" role="status" aria-live="polite"></p>
+</form>
 <div id="promises-entries"></div>
 <p class="promises-return"><a href="../rubrics/quotes/">← Все материалы рубрики «Громко сказано»</a></p>
 </main><footer class="footer"><div class="wrap home-v1-footer"><span>Хроники Пикирующего ИИ · Новости без истерики</span><nav><a href="../registry/">Архив Дзена</a><a href="../drafts/">Лаборатория редакции</a><a href="../feed.xml">RSS</a></nav></div></footer>

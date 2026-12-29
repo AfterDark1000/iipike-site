@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {createServer} from "node:http";
-import {mkdtemp,readFile,rm} from "node:fs/promises";
+import {mkdtemp,readFile,rm,mkdir,writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join,resolve} from "node:path";
 import {pathToFileURL} from "node:url";
@@ -141,29 +141,75 @@ try{
   try{
     await call("Network.setBlockedURLs",{urls:["https://*"]});
     const origin="http://127.0.0.1:"+server.address().port;
-    for(const width of [320,390,1440]){
+    async function preview(name){
+      const dir=process.env.PROMISES_PREVIEW_DIR;
+      if(!dir)return;
+      await mkdir(dir,{recursive:true});
+      const {cssContentSize}=await call("Page.getLayoutMetrics");
+      const {data}=await call("Page.captureScreenshot",{format:"png",captureBeyondViewport:true,
+        clip:{x:0,y:0,width:cssContentSize.width,height:cssContentSize.height,scale:1}});
+      await writeFile(join(dir,name+".png"),Buffer.from(data,"base64"));
+    }
+    for(const width of [320,390,760,900,1440]){
       await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
       const url=origin+"/promises/";
       await call("Page.navigate",{url});
       const state=await until("promises loaded "+width,async()=>{
-        const s=await evaluate('(()=>({url:location.href,width:innerWidth,count:document.querySelectorAll(".promises-entry").length,overflow:document.documentElement.scrollWidth>innerWidth,groups:[...document.querySelectorAll(".promises-section>h2")].map(e=>e.textContent),status:[...document.querySelectorAll(".promises-status")].map(e=>e.textContent),links:[...document.querySelectorAll(".promises-entry a")].every(a=>["http:","https:"].includes(a.protocol))}))()');
+        const s=await evaluate('(()=>({url:location.href,width:innerWidth,count:document.querySelectorAll(".promises-entry").length,columns:getComputedStyle(document.querySelector(".promises-grid")||document.body).gridTemplateColumns.split(" ").length,overflow:document.documentElement.scrollWidth>innerWidth,groups:[...document.querySelectorAll(".promises-section>h2")].map(e=>e.textContent),status:[...document.querySelectorAll(".promises-status")].map(e=>e.textContent),links:[...document.querySelectorAll(".promises-entry a")].every(a=>["http:","https:"].includes(a.protocol))}))()');
         return s.url===url&&s.width===width&&s.count>0?s:null;
       });
       const registry=JSON.parse(await readFile("data/promises_registry.json","utf8"));
       assert.equal(state.count,registry.entries.length);
       assert.ok(!state.overflow&&state.links,"promises readable and safe");
+      assert.equal(state.columns,width<=760?1:2);
+      if(width===390||width===1440)await preview(width===390?"mobile":"desktop");
       if(registry.entries.some(x=>x.record_type==="candidate"))assert.ok(state.groups.includes("На проверке")&&state.status.includes("На проверке"));
       if(registry.entries.some(x=>x.record_type==="retrospective_statement"))assert.ok(state.groups.includes("Громкие заявления")&&state.status.includes("Заявление, не прогноз"));
     }
+    const realRegistry=JSON.parse(await readFile("data/promises_registry.json","utf8"));
+    const humanRows=realRegistry.entries.filter(e=>e.track!=="neurooracle"&&e.id!=="p-20261227-xu-claude-2027-experiment");
+    const firstAuthor=await evaluate('document.querySelector("#promises-author-filter").options[1]?.value');
+    if(firstAuthor){
+      const selectedName=await evaluate('(()=>{const s=document.querySelector("#promises-author-filter");s.selectedIndex=1;s.dispatchEvent(new Event("change",{bubbles:true}));return s.selectedOptions[0].textContent})()');
+      const expected=humanRows.filter(e=>e.author.name===selectedName).length;
+      assert.equal(await evaluate('document.querySelectorAll(".promises-section:not(#neurooracle) .promises-entry").length'),expected);
+      await evaluate('(()=>{const s=document.querySelector("#promises-status-filter");s.value="unknown";s.dispatchEvent(new Event("change",{bubbles:true}));})()');
+      if(!humanRows.some(e=>e.author.name===selectedName&&!e.assessment?.status&&!["candidate","retrospective_statement"].includes(e.record_type)))
+        assert.ok(await evaluate('!!document.querySelector(".promises-empty")'));
+      await evaluate('document.querySelector("#promises-reset").click()');
+      assert.equal(await evaluate('document.querySelectorAll(".promises-section:not(#neurooracle) .promises-entry").length'),humanRows.length);
+      const year=await evaluate('(()=>{const s=document.querySelector("#promises-year-filter");s.selectedIndex=1;s.dispatchEvent(new Event("change",{bubbles:true}));return s.value})()');
+      assert.equal(await evaluate('document.querySelectorAll(".promises-section:not(#neurooracle) .promises-entry").length'),humanRows.filter(e=>e.statement_date.startsWith(year)).length);
+      await evaluate('document.querySelector("#promises-reset").click()');
+      const detail=await evaluate('(()=>{const d=document.querySelector(".promises-entry details");const before=d.open;d.querySelector("summary").click();return {before,after:d.open,history:d.textContent.includes("История")}})()');
+      assert.deepEqual(detail,{before:false,after:true,history:true});
+      await preview("details");
+      await evaluate('document.querySelector("#promises-author-filter").selectedIndex=1;document.querySelector("#promises-author-filter").dispatchEvent(new Event("change",{bubbles:true}));');
+      await preview("filtered");
+      await evaluate('document.querySelector("#promises-reset").click()');
+      const profile=await evaluate('document.querySelector(".promises-name a").href');
+      await call("Page.navigate",{url:profile});
+      const profileState=await until("author profile",()=>evaluate('(()=>{const s=document.querySelector(".promises-profile");return s?{name:document.querySelector("#promises-title").textContent,count:document.querySelectorAll(".promises-entry").length,stats:[...s.querySelectorAll(".promises-stats dd")].map(x=>Number(x.textContent)),oracle:!!document.querySelector("#neurooracle")}:null})()'));
+      const ownRows=humanRows.filter(e=>e.author.name===profileState.name);
+      assert.equal(profileState.count,ownRows.length);
+      assert.equal(profileState.stats.reduce((a,b)=>a+b,0),ownRows.filter(e=>["forecast","promise","goal"].includes(e.record_type)&&e.assessment?.mode==="numeric"&&e.assessment?.criterion&&["direct_verified","mirror_verified"].includes(e.source?.access)&&["waiting","fulfilled","partial","missed","fulfilled_late","unverifiable"].includes(e.assessment.status)).length);
+      assert.equal(profileState.oracle,false);
+      await preview("profile");
+      await call("Page.navigate",{url:origin+"/promises/authors/"});
+      await until("authors catalogue",()=>evaluate('location.pathname.endsWith("/authors/")&&!!document.querySelector(".promises-person")'));
+      assert.equal(await evaluate('document.querySelectorAll(".promises-person").length'),new Set(humanRows.map(e=>e.author.id||e.author.name)).size);
+      await preview("catalogue");
+    }
     const statusLabels=["Ждём","Сбылось","Частично","Не сбылось","Сбылось позже","Непроверяемо"];
     promisesFixture={status:200,data:{schema_version:1,entries:["waiting","fulfilled","partial","missed","fulfilled_late","unverifiable"].map((status,i)=>({
-      id:"fixture-"+i,record_type:i===0?"promise":"forecast",title:i===0?"<img src=x onerror=alert(1)>":"Test "+i,
-      statement_date:"2026-12-01",quote:null,source:{original_url:"javascript:alert(1)",evidence_urls:["data:text/html,unsafe","https://example.org/evidence"]},
-      assessment:{status},history:[{on:"2026-12-02",note:"Preserved history",evidence_urls:["https://example.org/history"]}]
+      id:"fixture-"+i,record_type:i===0?"promise":i===1?"goal":"forecast",title:i===0?"<img src=x onerror=alert(1)>":"Test "+i,
+      statement_date:"2026-12-01",quote:null,source:{access:"direct_verified",original_url:"javascript:alert(1)",evidence_urls:["data:text/html,unsafe","https://example.org/evidence"]},
+      assessment:{status,mode:"numeric",criterion:"Objective test"},history:[{on:"2026-12-02",note:"Preserved history",evidence_urls:["https://example.org/history"]}]
     }))}};
     await call("Page.navigate",{url:origin+"/promises/?fixture=1"});
-    const fixtureState=await until("promises fixture",()=>evaluate('(()=>{const rows=[...document.querySelectorAll(".promises-entry")];return rows.length===6?{statuses:rows.map(e=>e.querySelector(".promises-status").textContent),title:rows[0].querySelector("h3").textContent,images:rows[0].querySelectorAll("img").length,links:[...rows[0].querySelectorAll("a")].map(a=>a.href),history:rows[0].textContent.includes("Preserved history")}:null})()'));
+    const fixtureState=await until("promises fixture",()=>evaluate('(()=>{const rows=[...document.querySelectorAll(".promises-entry")];return rows.length===6?{statuses:rows.map(e=>e.querySelector(".promises-status").textContent),title:rows[0].querySelector("h3").textContent,types:rows.map(e=>e.querySelector(".promises-type").textContent),images:rows[0].querySelectorAll("img").length,links:[...rows[0].querySelectorAll("a")].map(a=>a.href),history:rows[0].textContent.includes("Preserved history")}:null})()'));
     assert.deepEqual(fixtureState.statuses,statusLabels);
+    assert.deepEqual(fixtureState.types,["Обещание","Цель","Прогноз","Прогноз","Прогноз","Прогноз"]);
     assert.equal(fixtureState.title,"<img src=x onerror=alert(1)>");
     assert.equal(fixtureState.images,0);assert.deepEqual(fixtureState.links,["https://example.org/evidence","https://example.org/history"]);assert.ok(fixtureState.history);
     promisesFixture={status:200,data:{schema_version:1,entries:[]}};
