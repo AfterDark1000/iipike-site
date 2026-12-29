@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "e95913e1c93dc1542d753989c698b0059e2f39e7",
-  "source_blob_sha": "5fbc69ae9beeeed7c081c73c37f0b9997074f607",
+  "source_commit": "79d4c018e1b01fd056301c9fe05ede5b49edfd95",
+  "source_blob_sha": "42ca5ae136fa7e87c30706f39d7e9fff0b48aaf3",
   "snapshot_date": "2026-12-29",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3171b5df70010cca0d52e3",
+      "title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
+      "dzen_url": "https://dzen.ru/a/azFxtd9wAQzKDVLj",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Два личных ИИ-помощника теперь могут сами договориться о встрече своих хозяев. Для этого им придётся обмениваться информацией о владельцах. 21 декабря Meta* запустила Muse Network. Владельцы персональных агентов Muse могут объединять их в сеть: приглашать помощников друзей, родственников и коллег. Нейросети ведут переговоры в фоне, даже если люди заняты своими делами. Каждый из участников сохраняет собственного помощ",
+      "published_at_utc": "2026-12-29T08:01:07+00:00"
+    },
+    {
+      "dzen_id": "6b30be6d15365648fa459753",
+      "title": "В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?",
+      "dzen_url": "https://dzen.ru/a/azC-bRU2Vkj6RZdT",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "На камеру в очках легко не обратить внимания. А при обращении к голосовому помощнику даже сигнальная лампочка не загорается. Нидерландские испытатели решили проверить, какие снимки в этот момент получает разработчик нейросети. 24 декабря суд в Амстердаме запретил Meta* продавать свои умные очки в Нидерландах. Компании также придётся изменить обращение с записями, сделанными уже проданными устройствами. За невыполнени",
+      "published_at_utc": "2026-12-29T08:03:32+00:00"
+    },
     {
       "dzen_id": "6b309f41df70010cca089254",
       "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
