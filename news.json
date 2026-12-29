@@ -16496,5 +16496,32 @@
     "products": [
       "claude"
     ]
+  },
+  {
+    "title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
+    "summary": "Нейросеть теперь выполняет ночные задания самостоятельно. За время её работы уже пришлось восстанавливать удалённые таблицы и менять правила доступа к оборудованию.",
+    "published": "2026-12-29",
+    "source_url": "https://tproger.ru/articles/kak-ya-dal-ii-agentu-root-na-tryohsotnyah-serverov-i-chto-ego-na-sa",
+    "cover": "assets/editorial/claude-code-ai-fleet-root-servers-20261217.webp",
+    "rubric": "skynet",
+    "vk_title": "🤖 Claude доверили управление сотнями серверов",
+    "vk_summary": "ИИ-помощник выполняет ночные задания без подтверждения каждой команды. В одном случае он лишился доступа к серверу из-за собственных изменений, в другом восстанавливал удалённые таблицы до четырёх утра. Разбираемся, как устроен эксперимент и что ещё осталось за человеком.",
+    "published_at_utc": "2026-12-29T18:31:23Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-17",
+    "id": "claude-code-ai-fleet-root-servers-20261217",
+    "url": "articles/claude-code-ai-fleet-root-servers-20261217/",
+    "topics": [
+      "agents",
+      "infrastructure",
+      "safety"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude",
+      "claude-code"
+    ]
   }
 ]
