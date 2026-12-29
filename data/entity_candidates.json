@@ -991,6 +991,10 @@
         {
           "article_id": "ai-fabricated-scientific-citations-nature-20261223",
           "source_url": "https://www.nature.com/articles/s41586-026-11457-9"
+        },
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
         }
       ]
     },
@@ -1243,6 +1247,42 @@
         {
           "article_id": "claude-kevin-xu-2027-predictions-20261227",
           "source_url": "https://x.com/kevinxu"
+        }
+      ]
+    },
+    {
+      "key": "princeton-university",
+      "name": "Princeton University",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
+        }
+      ]
+    },
+    {
+      "key": "goldsmiths-university-of-london",
+      "name": "Goldsmiths, University of London",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
+        }
+      ]
+    },
+    {
+      "key": "shizuoka-university",
+      "name": "Shizuoka University",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
         }
       ]
     }
@@ -2166,6 +2206,10 @@
         {
           "article_id": "riley-walz-newlane-ai-college-degree-20261217",
           "source_url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html"
+        },
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
         }
       ]
     },
@@ -3665,6 +3709,19 @@
           "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
         }
       ]
+    },
+    {
+      "key": "claude-3-7-sonnet",
+      "name": "Claude 3.7 Sonnet",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "human-ai-collective-creativity-story-experiment-20261208",
+          "source_url": "https://doi.org/10.1073/pnas.2610278123"
+        }
+      ],
+      "company": "anthropic"
     }
   ]
 }
