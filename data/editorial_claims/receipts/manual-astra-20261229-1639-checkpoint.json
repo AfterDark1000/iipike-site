@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261229-1639-checkpoint.json",
+  "request_sha256": "25525745b83ec74a7b4f25876d60be557b17f5bec0c357dea60905646aa849ac",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-73de1b25833fd625",
+  "pool_sequence": 1639,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-29T08:21:01.213940+00:00",
+  "note": "Подготовлен и проверен полный черновик: https://docs.google.com/document/d/1_qqqv8vWD8j2XFRe9ONPznN5JGF-jdR6CJXwXu-pzSA/edit — разграничены офлайн-тест 153 запросов/136 полей и реальный обмен, подтверждение Osmani и удаление 20.3155.2, точная перелинковка Дзен/сайт и социальные тексты; ожидает утверждения главредом."
+}
