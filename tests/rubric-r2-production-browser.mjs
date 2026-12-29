@@ -122,10 +122,11 @@ try{
     assert.equal(s.dayDisplay,width<=700?"block":"grid");
     assert.deepEqual(s.menu,["Все статьи","Коротко","Досье","Компании и продукты"]);
   }
-  let promisesFixture=null;
+  let promisesFixture=null, avatarsUnavailable=false;
   const server=createServer(async(req,res)=>{
     try{
       const pathname=new URL(req.url,"http://localhost").pathname;
+      if(pathname==="/assets/promises-authors/catalog.json"&&avatarsUnavailable){res.writeHead(503);res.end();return;}
       if(pathname==="/data/promises_registry.json"&&promisesFixture!==null){
         res.writeHead(promisesFixture.status,{"Content-Type":"application/json; charset=utf-8"});
         res.end(JSON.stringify(promisesFixture.data));return;
@@ -150,6 +151,18 @@ try{
         clip:{x:0,y:0,width:cssContentSize.width,height:cssContentSize.height,scale:1}});
       await writeFile(join(dir,name+".png"),Buffer.from(data,"base64"));
     }
+    const avatars=JSON.parse(await readFile("assets/promises-authors/catalog.json","utf8"));
+    for(const [key,p] of Object.entries(avatars)){
+      assert.match(key,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+      assert.equal(p.path,"assets/promises-authors/"+key+".webp");
+      const file=await readFile(p.path);
+      assert.ok(file.byteLength<=20*1024&&file.toString("ascii",8,12)==="WEBP");
+      assert.ok(p.credit&&p.license&&p.changes&&p.source_url.startsWith("https://")&&p.license_url.startsWith("https://"));
+    }
+    async function checkAvatars(selector,expected){
+      const actual=await evaluate(`(async()=>{const nodes=[...document.querySelectorAll(${JSON.stringify(selector)})];await Promise.all(nodes.map(async img=>{img.loading="eager";try{await img.decode()}catch{}}));return nodes.map(img=>({path:new URL(img.src).pathname,width:img.naturalWidth,height:img.naturalHeight})).sort((a,b)=>a.path.localeCompare(b.path))})()`);
+      assert.deepEqual(actual,expected.map(key=>({path:"/"+avatars[key].path,width:160,height:160})).sort((a,b)=>a.path.localeCompare(b.path)));
+    }
     for(const width of [320,390,760,900,1440]){
       await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
       const url=origin+"/promises/";
@@ -162,6 +175,10 @@ try{
       assert.equal(state.count,registry.entries.length);
       assert.ok(!state.overflow&&state.links,"promises readable and safe");
       assert.equal(state.columns,width<=760?1:2);
+      const names={"Илон Маск":"elon-musk","Джек Кларк":"jack-clark"};
+      const avatarKeys=registry.entries.map(e=>e.id==="p-20261227-xu-claude-2027-experiment"?"model-claude":e.track==="neurooracle"?(e.oracle?.model_id?"model-"+e.oracle.model_id:/^Claude(?:\s|$)/i.test(e.oracle?.model||"")?"model-claude":""):names[e.author?.name]||e.author?.id).filter(k=>Object.hasOwn(avatars,k));
+      await checkAvatars(".promises-entry .promises-avatar img",avatarKeys);
+      assert.equal(await evaluate('document.querySelectorAll(".promises-entry .promises-photo-credit").length'),avatarKeys.length);
       if(width===390||width===1440)await preview(width===390?"mobile":"desktop");
       if(registry.entries.some(x=>x.record_type==="candidate"))assert.ok(state.groups.includes("На проверке")&&state.status.includes("На проверке"));
       if(registry.entries.some(x=>x.record_type==="retrospective_statement"))assert.ok(state.groups.includes("Громкие заявления")&&state.status.includes("Заявление, не прогноз"));
@@ -198,8 +215,24 @@ try{
       await call("Page.navigate",{url:origin+"/promises/authors/"});
       await until("authors catalogue",()=>evaluate('location.pathname.endsWith("/authors/")&&!!document.querySelector(".promises-person")'));
       assert.equal(await evaluate('document.querySelectorAll(".promises-person").length'),new Set(humanRows.map(e=>e.author.id||e.author.name)).size);
+      const catalogKeys=await evaluate('Array.from(document.querySelectorAll(".promises-person h2 a"),a=>new URL(a.href).searchParams.get("id"))');
+      await checkAvatars(".promises-person .promises-avatar img",catalogKeys.filter(k=>Object.hasOwn(avatars,k)));
+      assert.equal(await evaluate('document.querySelectorAll(".promises-person .promises-photo-credit").length'),catalogKeys.filter(k=>Object.hasOwn(avatars,k)).length);
       await preview("catalogue");
+      for(const key of ["elon-musk","jack-clark"].filter(k=>catalogKeys.includes(k))){
+        const url=origin+"/promises/authors/?id="+key;
+        await call("Page.navigate",{url});
+        await until("avatar profile "+key,()=>evaluate(`location.href===${JSON.stringify(url)}&&!!document.querySelector(".promises-profile")`));
+        await checkAvatars(".promises-profile .promises-avatar img",[key]);
+        assert.equal(await evaluate('document.querySelectorAll(".promises-profile .promises-photo-credit a").length'),2);
+      }
     }
+    avatarsUnavailable=true;
+    await call("Page.navigate",{url:origin+"/promises/?avatars=unavailable"});
+    await until("optional avatars unavailable",()=>evaluate('location.search==="?avatars=unavailable"&&!!document.querySelector(".promises-entry")'));
+    assert.equal(await evaluate('document.querySelectorAll(".promises-avatar img").length'),0);
+    assert.equal(await evaluate('document.querySelectorAll(".promises-avatar.placeholder").length'),realRegistry.entries.length);
+    avatarsUnavailable=false;
     const statusLabels=["Ждём","Сбылось","Частично","Не сбылось","Сбылось позже","Непроверяемо"];
     promisesFixture={status:200,data:{schema_version:1,entries:["waiting","fulfilled","partial","missed","fulfilled_late","unverifiable"].map((status,i)=>({
       id:"fixture-"+i,record_type:i===0?"promise":i===1?"goal":"forecast",title:i===0?"<img src=x onerror=alert(1)>":"Test "+i,

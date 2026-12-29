@@ -83,6 +83,9 @@ jobs:
                    'tests/test_search_indexing.py',
                    # Public promises register UI only; registry, articles and inbox remain protected.
                    'assets/promises.css', 'assets/promises.js', 'docs/PROMISES_REGISTER.md',
+                   'assets/promises-authors/catalog.json',
+                   'assets/promises-authors/elon-musk.webp', 'assets/promises-authors/jack-clark.webp',
+                   'assets/promises-authors/model-claude.webp',
                    'promises/index.html', 'promises/authors/index.html',
                    'index.html', 'articles/index.html', 'sitemap.xml',
                    'assets/entities.css', '.github/workflows/entity-directory-safety.yml',

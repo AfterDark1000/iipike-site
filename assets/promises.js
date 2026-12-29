@@ -6,6 +6,8 @@
   const bookURL = new URL(document.body.dataset.promisesView === "authors" ? "../" : "./", location.href);
   const authorsURL = new URL("authors/", bookURL);
   const registryURL = new URL("../data/promises_registry.json", bookURL);
+  const avatarCatalogURL = new URL("../assets/promises-authors/catalog.json", bookURL);
+  let avatarCatalog = Object.create(null);
   const profilePage = document.body.dataset.promisesView === "authors";
   const statuses = Object.freeze({waiting:"Ждём",fulfilled:"Сбылось",partial:"Частично",missed:"Не сбылось",fulfilled_late:"Сбылось позже",unverifiable:"Непроверяемо"});
   const kinds = Object.freeze({forecast:"Прогноз",promise:"Обещание",goal:"Цель",candidate:"Кандидат",retrospective_statement:"Ретроспектива"});
@@ -79,22 +81,45 @@
     if(year)return "В "+year[1]+" году";
     return raw||"Не указан";
   }
-  function avatar(author={}) {
-    const box=el("span",null,"promises-avatar");
-    // Only local, credited artwork with explicitly recorded rights; no remote hotlinks.
-    const photo=author?.photo;
-    if(/^assets\/promises-authors\/[a-z0-9-]+\.(webp|png|jpe?g)$/i.test(string(photo?.path))&&string(photo?.credit)&&string(photo?.license)){
-      const img=el("img");img.alt="";img.loading="lazy";img.src=new URL("../"+photo.path,bookURL).href;
-      box.append(img);box.title=photo.credit+" · "+photo.license;
+  function avatarKey(entry) {
+    if(!oracle(entry))return authorKey(entry);
+    const model=string(entry.oracle?.model_id);
+    if(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(model))return "model-"+model;
+    return legacyOracle.has(entry.id)||/^Claude(?:\s|$)/i.test(string(entry.oracle?.model))?"model-claude":"";
+  }
+  function photo(key) {
+    const p=Object.hasOwn(avatarCatalog,key)?avatarCatalog[key]:null;
+    if(!p||p.path!=="assets/promises-authors/"+key+".webp"||
+       !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key)||
+       !string(p.credit)||!string(p.license)||!string(p.changes)||
+       !safeLink(p.source_url)||!safeLink(p.license_url))return null;
+    return p;
+  }
+  function avatar(key) {
+    const box=el("span",null,"promises-avatar"), p=photo(key);
+    if(p){
+      const img=el("img");img.alt="";img.loading="lazy";img.width=160;img.height=160;
+      img.src=new URL("../"+p.path,bookURL).href;
+      box.append(img);box.title=p.credit+" · "+p.license;
       img.addEventListener("error",()=>{box.replaceChildren();box.classList.add("placeholder");},{once:true});
     }else box.classList.add("placeholder");
     box.setAttribute("aria-hidden","true");
     return box;
   }
-  function credit(parent,author) {
-    const p=author?.photo;
-    if(/^assets\/promises-authors\/[a-z0-9-]+\.(webp|png|jpe?g)$/i.test(string(p?.path))&&string(p?.credit)&&string(p?.license))
-      add(parent,"p","Изображение: "+p.credit+" · "+p.license,"promises-small");
+  function credit(parent,key) {
+    const p=photo(key);if(!p)return;
+    const line=el("p",null,"promises-small promises-photo-credit");
+    line.append("Изображение: "+p.credit+" · ",safeLink(p.source_url,"Источник")," · ",
+      safeLink(p.license_url,p.license)," · "+p.changes);
+    parent.append(line);
+  }
+  async function loadAvatars() {
+    try {
+      const response=await fetch(avatarCatalogURL,{cache:"no-cache"});
+      if(!response.ok)return;
+      const catalog=await response.json();
+      if(catalog&&typeof catalog==="object"&&!Array.isArray(catalog))avatarCatalog=catalog;
+    }catch{} // The book remains usable when the optional image catalog is unavailable.
   }
   function card(entry, inProfile=false) {
     const {author={},source={},horizon={},assessment={},quote,history}=entry;
@@ -106,7 +131,7 @@
     if(id&&!isOracle&&!inProfile)name.append(link(profileURL(id),author.name));
     else add(name,"strong",author?.name||"Автор не указан");
     add(name,"span",date(entry.statement_date),"promises-date");
-    identity.append(avatar(author),name);head.append(identity);
+    identity.append(avatar(avatarKey(entry)),name);head.append(identity);
     article.append(head);
     add(article,"p",author?.role,"promises-role");
     article.append(el("h3",entry.title));
@@ -150,7 +175,7 @@
     if(string(assessment?.criterion)){add(details,"h4","Критерии проверки");add(details,"p",assessment.criterion);}
     add(details,"p",source?.note);
     if(Array.isArray(source?.evidence_urls)&&source.evidence_urls.length){add(details,"h4","Дополнительные источники");links(details,source.evidence_urls);}
-    credit(details,author);
+    credit(details,avatarKey(entry));
     if(Array.isArray(history)&&history.length){
       details.append(el("h4","История"));const list=el("ol");
       for(const item of history){
@@ -207,8 +232,8 @@
     document.getElementById("promises-title").textContent=name;
     const identity=el("section",null,"promises-profile");
     const line=el("div",null,"promises-profile-line");
-    line.append(avatar(person.author),el("p",person.author.role||""));identity.append(line);
-    credit(identity,person.author);
+    line.append(avatar(person.id),el("p",person.author.role||""));identity.append(line);
+    credit(identity,person.id);
     identity.append(el("h2","Объективно проверяемые записи"),stats(person.rows));
     add(identity,"p","В реестре: "+person.rows.length+". Качественных для наблюдения: "+person.rows.filter(observation).length+
       "; на проверке: "+person.rows.filter(e=>e.record_type==="candidate").length+
@@ -227,9 +252,9 @@
     for(const person of people){
       const item=el("article",null,"promises-entry promises-person"), head=el("div",null,"promises-identity"), info=el("div");
       const title=el("h2");title.append(link(profileURL(person.id),person.author.name));info.append(title);
-      add(info,"p",person.author.role,"promises-role");head.append(avatar(person.author),info);item.append(head);
+      add(info,"p",person.author.role,"promises-role");head.append(avatar(person.id),info);item.append(head);
       add(item,"p","Записей: "+person.rows.length,"promises-small");
-      item.append(stats(person.rows));credit(item,person.author);grid.append(item);
+      item.append(stats(person.rows));credit(item,person.id);grid.append(item);
     }
     if(people.length)root.replaceChildren(grid);
     else root.replaceChildren(el("p","В каталоге пока нет прогнозистов."));
@@ -257,7 +282,7 @@
   }
   async function load(){
     try{
-      const response=await fetch(registryURL,{cache:"no-cache"});
+      const [response]=await Promise.all([fetch(registryURL,{cache:"no-cache"}),loadAvatars()]);
       if(!response.ok)throw Error("HTTP "+response.status);
       const doc=await response.json();
       if(doc?.schema_version!==1||!Array.isArray(doc.entries))throw Error("registry schema");
