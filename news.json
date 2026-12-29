@@ -16335,5 +16335,37 @@
       "nvidia"
     ],
     "products": []
+  },
+  {
+    "title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
+    "summary": "На виртуальную поездку по мокрой лесной дороге ушло 6,28 миллиарда токенов. В смету даже не вошла работа видеокарт.",
+    "published": "2026-12-29",
+    "source_url": "https://github.com/NVlabs/nanolize",
+    "cover": "assets/editorial/nvidia-nano-code2video-rally-20261224.webp",
+    "rubric": "made-with-ai",
+    "vk_title": "🎬 NVIDIA подсчитала, во сколько обошлись 40 секунд ИИ-КИНО",
+    "vk_summary": "Агенты создали 40-секундный ролик с гонкой по мокрой дороге, потратив 6,28 млрд токенов. Разработчики оценили стоимость обращений к моделям в $4518,60, не считая работы видеокарт. В опубликованном журнале видно, какие исправления понадобились во время съёмки.",
+    "published_at_utc": "2026-12-29T02:01:18Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-24",
+    "id": "nvidia-nano-code2video-rally-20261224",
+    "url": "articles/nvidia-nano-code2video-rally-20261224/",
+    "topics": [
+      "video",
+      "development",
+      "agents"
+    ],
+    "companies": [
+      "nvidia",
+      "openai",
+      "anthropic",
+      "blender-foundation"
+    ],
+    "products": [
+      "gpt-6",
+      "codex",
+      "claude",
+      "blender"
+    ]
   }
 ]
