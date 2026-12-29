@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-28T10:25:18Z",
+  "generated_at_utc": "2026-12-29T10:02:52Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,62 +9,25 @@
   },
   "videos": [
     {
-      "id": "W6GtDcq4PF0",
-      "url": "https://www.youtube.com/shorts/W6GtDcq4PF0",
-      "title": "Uncle ka technology me kaam Kia part 7😜😂 #comedy #humor #funny #hilarious #entertainment #short￼￼",
-      "channel": "S9COMEDIAN ",
-      "published_at": "2026-12-26T01:29:25Z",
-      "duration_seconds": 44,
-      "views": 1708746,
-      "likes": 12627,
-      "subscribers": 8340,
+      "id": "YBnXz19GSu4",
+      "url": "https://www.youtube.com/shorts/YBnXz19GSu4",
+      "title": "#smartphone #funny #iphone #unboxing #love #automobile#tech#pro#lyrics#technology#moj#comedy #facts",
+      "channel": "AYUSH CHOUHAN",
+      "published_at": "2026-12-25T06:40:41Z",
+      "duration_seconds": 16,
+      "views": 61285,
+      "likes": 255,
+      "subscribers": 56,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-28T10:25:18Z",
+      "statistics_checked_at": "2026-12-29T10:02:52Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 7909.0,
-      "rank_score": 19.96,
+      "growth_views_per_hour": 507.8,
+      "rank_score": 13.47,
       "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Мужчина в зеленой рубашке, повязке на голове и с испачканным лицом держит палку и ведро, подходит к воротам и стучит в дом, где открывает девочка.",
-        "observed_audio": "Звуки ударов, сменяющиеся смехом и репликами действующих лиц.",
-        "hook_0_3s": "Мужчина крупным планом с ведром и палкой обращается к зрителю.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Мужчина в зеленой рубашке держит палку и ведро.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:02",
-            "visible_action": "Мужчина стучит в металлические ворота.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04",
-            "visible_action": "Девочка открывает дверь.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:10",
-            "visible_action": "Мужчина пачкает краской дверь и получает деньги.",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Юмористическая зарисовка с твистом в конце (обмен услугами со скрытым подвохом).",
-        "transfer_to_hpii": "Создание роликов про ИИ-сервисы по механике ложных обещаний: сначала пользователю предлагают 'помощь', а на выходе получается курьезный сбой или месть системы.",
-        "what_not_to_copy": "Напрямую копировать сюжет с покраской ворот и местью через напиток.",
-        "limitations": "Слабый контраст, высокая зашумленность заднего плана, часть мелких деталей лица неразличима при быстром движении.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-28T10:25:23Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "status": "failed",
+      "failure": "API HTTP 503"
     },
     {
       "id": "b05_8ypHGi0",
@@ -73,152 +36,189 @@
       "channel": "Mud & Magic",
       "published_at": "2026-12-24T21:00:00Z",
       "duration_seconds": 19,
-      "views": 30327,
-      "likes": 164,
+      "views": 33449,
+      "likes": 170,
       "subscribers": 82300,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-28T10:25:18Z",
+      "statistics_checked_at": "2026-12-29T10:02:52Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "sensory",
-      "growth_views_per_hour": 31.6,
-      "rank_score": 8.22,
-      "viral_status": "unconfirmed",
-      "status": "failed",
-      "failure": "API HTTP 503"
-    },
-    {
-      "id": "cRUwby6e4kA",
-      "url": "https://www.youtube.com/shorts/cRUwby6e4kA",
-      "title": "3d ai animation sewage treatment hindi  #3danimation #explained #facts #aivideo#aianimation#anime#3d",
-      "channel": "Visual Wonder World",
-      "published_at": "2026-12-27T07:18:11Z",
-      "duration_seconds": 70,
-      "views": 1424,
-      "likes": null,
-      "subscribers": 36,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-28T10:25:18Z",
-      "is_confirmed_short": false,
-      "search_family": "explanation",
-      "format_family_guess": "explanation",
-      "growth_views_per_hour": 57.0,
-      "rank_score": 7.12,
+      "growth_views_per_hour": 132.1,
+      "rank_score": 8.94,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "3D animated explanatory video showing wastewater treatment stages from a toilet flush to purification and return into the river.",
-        "observed_audio": "Voiceover explaining water treatment steps in Hindi, with ambient sounds.",
-        "hook_0_3s": "A toilet flush is shown with bubbling water, immediately transitioning to a stylized city animation with a sewage pipe.",
+        "observed_visuals": "Рука окунает алюминиевую банку в глинистую жижу, покрывая ее слоем глины, затем опускает в таз с водой и демонстрирует превращение в другую банку.",
+        "observed_audio": "Ритмичная музыка с голосовыми возгласами и звуками погружения в воду.",
+        "hook_0_3s": "Быстрое погружение яркой банки с напитком в грязь под звуковой акцент.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Toilet flush bowl with churning water",
-            "editing": "Direct shot",
+            "time": "00:00 - 00:03",
+            "visible_action": "Рука погружает банку Fusee Tea в глину",
+            "editing": "Прямая склейка под ударный звук",
             "confidence": "seen"
           },
           {
-            "time": "00:02",
-            "visible_action": "Pipe draining waste into a blue river next to a 3D cartoon town",
-            "editing": "Jump cut / camera pan",
+            "time": "00:04 - 00:08",
+            "visible_action": "Банка полностью покрывается глиной при вращении",
+            "editing": "Динамичная смена кадров",
             "confidence": "seen"
           },
           {
-            "time": "00:09",
-            "visible_action": "Underground view of sewage pipes and a pump station",
-            "editing": "Cut to underground cross-section view",
+            "time": "00:09 - 00:15",
+            "visible_action": "Банка опускается в таз с водой, глина смывается",
+            "editing": "Переход к кадру с водой",
             "confidence": "seen"
           },
           {
-            "time": "00:19",
-            "visible_action": "Wastewater treatment plant overview and filtration stages (bar screen, grit chamber, tanks, aeration, UV light)",
-            "editing": "Fast sequence of cuts and pans",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:02",
-            "visible_action": "Clean water flowing back into the river",
-            "editing": "Cut to river outlet",
+            "time": "00:16 - 00:18",
+            "visible_action": "Появление другой банки Gorilla Energy Drink",
+            "editing": "Монтажная склейка с заменой объекта",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Step-by-step 3D visual breakdown explaining a complex infrastructure process through cause-and-effect stages.",
-        "transfer_to_hpii": "Break down an AI model training pipeline into animated sequential steps, showing how raw unstructured data goes through filtration, cleaning, and optimization to become clean usable intelligence.",
-        "what_not_to_copy": "Do not copy literal toilet flush animations or wastewater treatment graphics for an AI news video.",
-        "limitations": "Video relies on 3D simulation graphics; some transitions occur too fast to trace individual mechanics without pausing.",
+        "format_mechanic": "Трансформация объекта через скрытую склейку и физическое воздействие (грязь/вода).",
+        "transfer_to_hpii": "Показать старую версию интерфейса или модели ИИ, которая покрывается 'пылью' (серым фильтром), а после омовения в воде превращается в футуристичный интерфейс новой нейросети.",
+        "what_not_to_copy": "Дословное повторение сюжета с банками и грязью, не имеющее отношения к технологиям.",
+        "limitations": "Качество 1 FPS скрывает точные детали микромонтажа смывания глины.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-28T10:25:31Z",
+      "analyzed_at_utc": "2026-12-29T10:02:58Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "_B99fzejRDk",
-      "url": "https://www.youtube.com/shorts/_B99fzejRDk",
-      "title": "Will This Weight Fall or Float? 🤯 Slinky Experiment",
-      "channel": "NVY Discover",
-      "published_at": "2026-12-27T19:12:19Z",
-      "duration_seconds": 17,
-      "views": 840,
-      "likes": 1,
-      "subscribers": 3,
+      "id": "RsaGE9q1who",
+      "url": "https://www.youtube.com/shorts/RsaGE9q1who",
+      "title": "How Do Dams Actually Work? 😱 | Amazing Engineering Explained! #Shorts",
+      "channel": "YAGNIK GYAN",
+      "published_at": "2026-12-28T10:39:31Z",
+      "duration_seconds": 106,
+      "views": 4760,
+      "likes": null,
+      "subscribers": 2,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-28T10:25:18Z",
+      "statistics_checked_at": "2026-12-29T10:02:52Z",
+      "is_confirmed_short": false,
+      "search_family": "explanation",
+      "format_family_guess": "explanation",
+      "growth_views_per_hour": null,
+      "rank_score": 6.72,
+      "viral_status": "unconfirmed",
+      "analysis": {
+        "observed_visuals": "3D animated video demonstrating the process of building a dam step by step, showing water flow, rock placements, creation of walls, spillways, turbines, and generating electricity for a village.",
+        "observed_audio": "Voiceover in Hindi explaining the engineering principles of dam construction, accompanied by background music and sound effects.",
+        "hook_0_3s": "A large stone falls into a flowing river in a 3D animated environment.",
+        "timeline": [
+          {
+            "time": "00:00 - 00:03",
+            "visible_action": "A stone falls into a flowing river and blocks water.",
+            "editing": "Continuous 3D shot with text captions.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:03 - 00:15",
+            "visible_action": "Stones and mud are added to form a wall across the river.",
+            "editing": "Smooth camera panning and zooming.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:15 - 00:32",
+            "visible_action": "Water flows over and cracks appear due to pressure; the wall base is widened.",
+            "editing": "Cross-section animation highlighting water pressure.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:32 - 00:41",
+            "visible_action": "Seepage underneath is solved by adding a cut-off wall.",
+            "editing": "Underground animated cutaway view.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:41 - 01:04",
+            "visible_action": "Monsoon rain adds water, spillway gates release overflow safely, and a stilling basin reduces energy.",
+            "editing": "Rain effect and cross-section water flow simulation.",
+            "confidence": "seen"
+          },
+          {
+            "time": "01:04 - 01:45",
+            "visible_action": "Silt removal is shown, followed by penstock pipes driving a turbine and generator to light up a village.",
+            "editing": "Final pull-back shot revealing powered village homes.",
+            "confidence": "seen"
+          }
+        ],
+        "format_mechanic": "Step-by-step explanatory 3D animation breaking down complex infrastructure into logical, incremental engineering problems and solutions.",
+        "transfer_to_hpii": "Use the same incremental 'problem-solution' breakdown format to explain complex AI breakthroughs, such as how neural networks process multimodal data layer by layer.",
+        "what_not_to_copy": "Do not copy the dam building topic, 3D assets, or Hindi voiceover.",
+        "limitations": "Some fast transitions between underground layers might be less visible at lower frame rates.",
+        "evidence_quality": "observed"
+      },
+      "analyzed_at_utc": "2026-12-29T10:03:02Z",
+      "model": "gemini-3.5-flash-lite",
+      "status": "analyzed"
+    },
+    {
+      "id": "dRKGx6aDsPU",
+      "url": "https://www.youtube.com/shorts/dRKGx6aDsPU",
+      "title": "🌧️ She Put Rainwater Under a Microscope… What She Saw Was Unexpected! 🔬",
+      "channel": "Sakurasuper1",
+      "published_at": "2026-12-28T13:28:53Z",
+      "duration_seconds": 57,
+      "views": 3978,
+      "likes": 199,
+      "subscribers": 12500,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2026-12-29T10:02:52Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
       "growth_views_per_hour": null,
-      "rank_score": 4.52,
+      "rank_score": 5.49,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "3D-анимация пружин на темном фоне. Слева обычная пружина, справа пружина с грузом снизу. Текст с вопросом и вариантами ответа для интерактивного голосования.",
-        "observed_audio": "Мужской голос задает вопрос о физике процесса, объясняет распространение волны натяжения и предлагает сделать выбор.",
-        "hook_0_3s": "Вопрос 'WILL IT FALL?' и демонстрация двух пружин (простой и утяжеленной), провоцирующая зрителя сделать выбор.",
+        "observed_visuals": "Микроскоп, чашка Петри с дождевой водой, капли на стекле, кадры с бегущим человеком в дождь, котята, затем увеличение под микроскопом с демонстрацией микроорганизмов.",
+        "observed_audio": "Динамичная фоновая музыка и закадровый голос на английском языке.",
+        "hook_0_3s": "Крупный план микроскопа в лабораторных условиях с наложенным текстом и стремительным началом демонстрации воды.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Показ двух пружин с надписями 'PLAIN' и 'WEIGHTED', вопрос 'WILL IT FALL?' и варианты 'A HOVER BRIEFLY B DROP NOW'.",
-            "editing": "Статичный кадр с анимированным текстом",
+            "time": "00:00 - 00:03",
+            "visible_action": "Показ микроскопа и чашки Петри с водой в перчатках.",
+            "editing": "Быстрая смена кадров, титры",
             "confidence": "seen"
           },
           {
-            "time": "00:02",
-            "visible_action": "Пружины начинают падать, но утяжеленная зависает в воздухе на мгновение.",
-            "editing": "Плавная анимация замедленной съемки",
+            "time": "00:03 - 00:20",
+            "visible_action": "Сбор дождевой воды, подготовка стекла и настройка микроскопа.",
+            "editing": "Последовательные склейки процесса",
             "confidence": "seen"
           },
           {
-            "time": "00:05",
-            "visible_action": "Объяснение физики процесса: баланс сил между пружиной и гравитацией.",
-            "editing": "Появление текстовых подсказок и стрелок",
+            "time": "00:20 - 00:39",
+            "visible_action": "Вставка отвлеченных кадров с котятами и призывами к подписке.",
+            "editing": "Резкие переходы между котятами и лабораторными кадрами",
             "confidence": "seen"
           },
           {
-            "time": "00:09",
-            "visible_action": "Демонстрация волны натяжения, идущей сверху вниз по пружине.",
-            "editing": "Анимация волны с подсветкой",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:12",
-            "visible_action": "Интерактивный призыв к действию: выбор следующего объекта для падения между цепью и монетами.",
-            "editing": "Смена кадра на два новых объекта с вариантами голосования",
+            "time": "00:39 - 00:56",
+            "visible_action": "Демонстрация микроскопических организмов под увеличением 40x, 100x и 400x.",
+            "editing": "Зум и переходы между разными степенями увеличения",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Научно-популярный интерактивный тест (предсказание физического эксперимента с последующим объяснением).",
-        "transfer_to_hpii": "Использование механики 'предсказание исхода сложного процесса' для новостей об ИИ (например: угадай, какая нейросеть справится с задачей, а какая упадет в ошибку).",
-        "what_not_to_copy": "Прямое визуальное оформление пружин и физические формулы, не относящиеся к сфере искусственного интеллекта.",
-        "limitations": "Анимация является симуляцией, реальные физические эксперименты могут иметь другие визуальные погрешности.",
+        "format_mechanic": "Научно-популярный видеоролик с интригующим началом, отвлечением внимания (пауза вовлечения через котиков) и кульминационным раскрытием микромира в конце.",
+        "transfer_to_hpii": "Использование новости об ИИ или нейросетях: начать с контрастного кадра 'до/после', сделать неожиданную паузу посреди ролика на забавный мем/тренд с ИИ для удержания внимания, а в кульминации показать детальный разбор или сгенерированный результат под микроскопом данных.",
+        "what_not_to_copy": "Не стоит копировать напрямую демонстрацию дождевой воды и использование случайных котов, не имеющих отношения к теме ИИ.",
+        "limitations": "Точный текст закадровой речи не расшифровывался дословно, анализ основан на визуальной структуре.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-28T10:25:40Z",
+      "analyzed_at_utc": "2026-12-29T10:03:08Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
   "errors": [
     {
-      "video_id": "b05_8ypHGi0",
+      "video_id": "YBnXz19GSu4",
       "code": "analysis_failed"
     }
   ]
