@@ -2,11 +2,11 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 530
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 531
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.12.2026 09:02 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **29.12.2026 14:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
@@ -20,15 +20,16 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [ИИ-Деда Мороза попросили закрыть папину ипотеку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/tbank-ai-father-frost-phone-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 09:25 · Срочно | Нет |
 | [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-ai-hackers-agent-conversations-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 09:03 | Нет |
 | [Claude предсказала 18 событий 2027 года с точностью до дня](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-kevin-xu-2027-predictions-20261227.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 10:14 | Нет |
 | [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-desktop-umber-finch-device-check-20261228.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 13:29 | Нет |
+| [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-ai-fleet-root-servers-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 14:35 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [ИИ-Деда Мороза попросили закрыть папину ипотеку](https://iipike.ru/articles/tbank-ai-father-frost-phone-20261223/) | 29.12.2026 14:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tbank-ai-father-frost-phone-20261223.webp) |
 | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://iipike.ru/articles/tinyrink-ai-table-hockey-commentator-20261223/) | 29.12.2026 09:02 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://iipike.ru/articles/nvidia-nano-code2video-rally-20261224/) | 29.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
 | [Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия](https://iipike.ru/articles/china-robot-human-data-workers-20261227/) | 28.12.2026 23:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-human-data-workers-20261227.webp) |
