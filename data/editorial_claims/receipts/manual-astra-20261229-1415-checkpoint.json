@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261229-1415-checkpoint.json",
+  "request_sha256": "80ed11ec8d9b0cf2f595d5082c3fd11868330eebba7c68955e30eb92f547b564",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-4c42f96c94d4b338",
+  "pool_sequence": 1415,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-29T09:52:05.678766+00:00",
+  "note": "Проверено: PNAS DOI 10.1073/pnas.2610278123, авторский PDF и сообщения Cornell/Goldsmiths 9 декабря. Научный сюжет не дубль; 1473 человека (879 авторов, 594 оценщика), 8590 агентов во всех испытаниях. Черновик и соцверсии: https://docs.google.com/document/d/1ovmeOuN9Gl-417QFl_v7Apr_U7ELNYA0ioL4mkohqLk/edit. Ожидает решения главреда."
+}
