@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request": "reject-stale-941-20261229085340127.json",
+  "request_sha256": "260cc2231f560f29e3c18b765d69b9242791d3ef1044d214032b032ff4ce0316",
+  "status": "closed_short",
+  "pool_id": "n-905953afa4aeda2f",
+  "pool_sequence": 941,
+  "lane": "hold",
+  "decision": "reject_after_verification",
+  "priority": "normal",
+  "pool_status": "rejected",
+  "reason": "stale",
+  "human_authorized": true,
+  "removed_candidate": null
+}
