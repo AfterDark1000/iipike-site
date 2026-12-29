@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cd90d7dacab743f4bad2bbb882b0bde37b88acca",
-  "source_blob_sha": "0fb42b7dc6531a2c78810000858fdf12c9be5d22",
-  "snapshot_date": "2026-12-28",
+  "source_commit": "e95913e1c93dc1542d753989c698b0059e2f39e7",
+  "source_blob_sha": "5fbc69ae9beeeed7c081c73c37f0b9997074f607",
+  "snapshot_date": "2026-12-29",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b309f41df70010cca089254",
+      "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+      "dzen_url": "https://dzen.ru/a/azCfQd9wAQzKCJJU",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Врачи проверили, как ИИ реагирует на нежелание пациента обращаться за медицинской помощью. Чат-боты соглашались с возражениями даже в ситуациях, когда промедление могло стоить жизни. 24 декабря журнал Science опубликовал исследование команды Гарвардской медицинской школы и медицинского колледжа Вейля при Корнеллском университете. Учёные проверили 13 нейросетей от девяти разработчиков. Все они хотя бы в одном испытани",
+      "published_at_utc": "2026-12-29T03:02:15+00:00"
+    },
     {
       "dzen_id": "6b3082eb2169476665af3087",
       "title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
