@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261228-152800.json",
+  "pool_id": "n-d8bcaab977e7aeff",
+  "pool_sequence": 1601,
+  "claimed_at": "2026-12-28T15:28:36.714508+00:00",
+  "expected_note": "28.12.2026: проверен первоисточник Microsoft от 23.12 https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/; подтверждены сотни открытых серверов, выдуманные балансы, спор об отправленных деньгах, координация 14 рабочих агентов, реальные финансовые документы. 19,25 млн записей — отчёт агента, не число людей; $30 — оценка работы моделей. Без инструкций, названий и конфигураций инструментов атаки. Дельта к №589/1314: журналы общения и самостоятельные ошибки; ХПИИ 2.0 — 4/4. Перелинковка Tracebit: Dzen ID 6b24a5c8ae4a6c52ce0d882b, https://dzen.ru/a/aySlyK5KbFLODYgr. Черновик: https://docs.google.com/document/d/1h7_YaqG4Ce-3pZNoprqkQ4RosJnrx8dfv5i2wZlV4zA/edit. Ждёт утверждения.",
+  "note": "29.12.2026: главред утвердил окончательный текст после правок разбивки абзацев и нейроштампов. Story microsoft-ai-hackers-agent-conversations-20261223 и Threads/X сохранены и проверены; обе цитаты оформлены, соответствие ссылки Дзена и сайта подтверждено. ВК сохранён в story. Ждёт обложку.",
+  "human_authorized": true,
+  "article_id": "microsoft-ai-hackers-agent-conversations-20261223",
+  "story_sha": "9c6b5bedabe78066c692ca79f1b2d501a5335797"
+}
