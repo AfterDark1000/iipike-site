@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 533
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 534
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.12.2026 19:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **29.12.2026 21:16 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-desktop-umber-finch-device-check-20261228.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 21:07 (Усть-Катав)**; пауза до 29.12.2026 21:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-desktop-umber-finch-device-check-20261228.webp) |
-| **2** | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-ai-fleet-root-servers-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 23:07 (Усть-Катав)**; пауза до 29.12.2026 21:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-ai-fleet-root-servers-20261217.webp) |
+| **1** | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-ai-fleet-root-servers-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 23:22 (Усть-Катав)**; пауза до 29.12.2026 23:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-ai-fleet-root-servers-20261217.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -29,6 +28,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [В приложении Claude обнаружили скрытую проверку компьютера](https://iipike.ru/articles/claude-desktop-umber-finch-device-check-20261228/) | 29.12.2026 21:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-desktop-umber-finch-device-check-20261228.webp) |
 | [Claude предсказала 18 событий 2027 года с точностью до дня](https://iipike.ru/articles/claude-kevin-xu-2027-predictions-20261227/) | 29.12.2026 19:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-kevin-xu-2027-predictions-20261227.webp) |
 | [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://iipike.ru/articles/microsoft-ai-hackers-agent-conversations-20261223/) | 29.12.2026 16:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-hackers-agent-conversations-20261223.webp) |
 | [ИИ-Деда Мороза попросили закрыть папину ипотеку](https://iipike.ru/articles/tbank-ai-father-frost-phone-20261223/) | 29.12.2026 14:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tbank-ai-father-frost-phone-20261223.webp) |
