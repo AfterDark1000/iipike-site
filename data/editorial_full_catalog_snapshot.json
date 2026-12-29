@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "79d4c018e1b01fd056301c9fe05ede5b49edfd95",
-  "source_blob_sha": "42ca5ae136fa7e87c30706f39d7e9fff0b48aaf3",
+  "source_commit": "2ee3a3541a6d0017067e1aaeb6431d761b8b3ff4",
+  "source_blob_sha": "bd167537550159f293fe3bed5aa7a7e638eaf41d",
   "snapshot_date": "2026-12-29",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Два личных ИИ-помощника теперь могут сами договориться о встрече своих хозяев. Для этого им придётся обмениваться информацией о владельцах. 21 декабря Meta* запустила Muse Network. Владельцы персональных агентов Muse могут объединять их в сеть: приглашать помощников друзей, родственников и коллег. Нейросети ведут переговоры в фоне, даже если люди заняты своими делами. Каждый из участников сохраняет собственного помощ",
       "published_at_utc": "2026-12-29T08:01:07+00:00"
+    },
+    {
+      "dzen_id": "6b311d5e15365648fa47c8aa",
+      "title": "Нейросети придумали научные работы, на которые теперь ссылаются учёные",
+      "dzen_url": "https://dzen.ru/a/azEdXhU2Vkj6R8iq",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "У научной статьи есть автор, название, год публикации и даже ссылки на неё в других исследованиях. Только самой статьи в природе никогда не существовало. Теперь такие записи находят даже в сервисах научного поиска. 23 декабря в журнале Nature вышло исследование учёных из Корнеллского и Калифорнийского университетов. Они подсчитали, сколько вымышленных источников накопилось в научной литературе после появления ChatGPT",
+      "published_at_utc": "2026-12-29T12:01:36+00:00"
     },
     {
       "dzen_id": "6b30be6d15365648fa459753",
