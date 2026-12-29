@@ -1209,6 +1209,30 @@
           "source_url": "https://www.raspberrypi.com/about/"
         }
       ]
+    },
+    {
+      "key": "t-bank",
+      "name": "Т-Банк",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "tbank-ai-father-frost-phone-20261223",
+          "source_url": "https://www.tbank.ru/about/news/23122026-6767-t-bank-has-reopened-its-father-frost-phone-line/"
+        }
+      ]
+    },
+    {
+      "key": "rostelecom",
+      "name": "Ростелеком",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "tbank-ai-father-frost-phone-20261223",
+          "source_url": "https://www.company.rt.ru/press/news/d480763/"
+        }
+      ]
     }
   ],
   "products": [
@@ -3562,6 +3586,45 @@
         {
           "article_id": "tinyrink-ai-table-hockey-commentator-20261223",
           "source_url": "https://simedw.com/2026/12/10/skiva-retro-console/"
+        }
+      ]
+    },
+    {
+      "key": "t-pro",
+      "name": "T-Pro",
+      "company": "t-bank",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "tbank-ai-father-frost-phone-20261223",
+          "source_url": "https://huggingface.co/t-tech/T-pro-it-2.1"
+        }
+      ]
+    },
+    {
+      "key": "voicekit",
+      "name": "VoiceKit",
+      "company": "t-bank",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "tbank-ai-father-frost-phone-20261223",
+          "source_url": "https://www.tbank.ru/about/news/23122026-6767-t-bank-has-reopened-its-father-frost-phone-line/"
+        }
+      ]
+    },
+    {
+      "key": "t-bank-father-frost-phone",
+      "name": "Телефон Деда Мороза",
+      "company": "t-bank",
+      "status": "candidate",
+      "first_seen": "2026-12-29",
+      "evidence": [
+        {
+          "article_id": "tbank-ai-father-frost-phone-20261223",
+          "source_url": "https://max.ru/tbank/AaKnmcx9CUM"
         }
       ]
     }
