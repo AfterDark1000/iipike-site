@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 530 · **В каталоге Дзена подтверждены:** 521 · **Не подтверждены, уже на сайте:** 7 · **Не подтверждены, ждут сайт:** 2
+**Всего одобренных:** 530 · **В каталоге Дзена подтверждены:** 521 · **Не подтверждены, уже на сайте:** 8 · **Не подтверждены, ждут сайт:** 1
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -21,6 +21,7 @@
 | 5 | [За дружбу с нейросетью теперь просят $999 в месяц](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/friend-ai-pendant-999-subscription-20261224.md) | 27.12.2026, 11:01 | [На сайте](https://iipike.ru/articles/friend-ai-pendant-999-subscription-20261224/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/friend-ai-pendant-999-subscription-20261224.webp) |
 | 6 | [Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/meta-muse-network-20261221.md) | 27.12.2026, 13:01 | [На сайте](https://iipike.ru/articles/meta-muse-network-20261221/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/meta-muse-network-20261221.webp) |
 | 7 | [Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/china-robot-human-data-workers-20261227.md) | 28.12.2026, 23:16 | [На сайте](https://iipike.ru/articles/china-robot-human-data-workers-20261227/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/china-robot-human-data-workers-20261227.webp) |
+| 8 | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/nvidia-nano-code2video-rally-20261224.md) | 29.12.2026, 07:01 | [На сайте](https://iipike.ru/articles/nvidia-nano-code2video-rally-20261224/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -28,8 +29,7 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/nvidia-nano-code2video-rally-20261224.md) | **Не ранее 29.12.2026 07:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
-| 2 | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tinyrink-ai-table-hockey-commentator-20261223.md) | **Не ранее 29.12.2026 09:07 (Усть-Катав)**; пауза до 29.12.2026 01:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
+| 1 | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tinyrink-ai-table-hockey-commentator-20261223.md) | **Не ранее 29.12.2026 09:07 (Усть-Катав)**; пауза до 29.12.2026 09:01 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 
 ## 3. Подтверждены опубликованными в Дзене
 
