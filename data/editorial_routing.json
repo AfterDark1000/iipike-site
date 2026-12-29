@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-29",
-  "source": "data/editorial_triage/requests/20261229-091720-astra-1623-holiday-hot.json",
+  "source": "data/editorial_triage/requests/20261229-morning-recon-hpii2-routes.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -9502,6 +9502,24 @@
       "pool_id": "n-ccff8951fe9b8077",
       "lane": "long",
       "decision": "bomb"
+    },
+    {
+      "sequence": 1636,
+      "pool_id": "n-6aefcda95e1f9898",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1637,
+      "pool_id": "n-1337f4a050d4cc69",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1638,
+      "pool_id": "n-7eece7a8ff43de84",
+      "lane": "short",
+      "decision": "short"
     }
   ]
 }
