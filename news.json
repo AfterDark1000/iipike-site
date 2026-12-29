@@ -16415,5 +16415,28 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили",
+    "summary": "В распоряжении Microsoft оказались переписки с сотен открытых серверов киберпреступников. Одна нейросеть сочинила банковские балансы, а другая предложила вернуть деньги.",
+    "published": "2026-12-29",
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "cover": "assets/editorial/microsoft-ai-hackers-agent-conversations-20261223.webp",
+    "rubric": "skynet",
+    "vk_title": "🕵️ Хакеры поручили ИИ воровать деньги и запутались в отчётах",
+    "vk_summary": "Microsoft изучила рабочие файлы и разговоры преступников с нейросетями. Агенты выдумывали данные счетов, давали противоречивые ответы и действовали самостоятельно. Среди открытых файлов нашлись настоящие документы клиентов финансовых организаций.",
+    "published_at_utc": "2026-12-29T11:46:09Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-23",
+    "id": "microsoft-ai-hackers-agent-conversations-20261223",
+    "url": "articles/microsoft-ai-hackers-agent-conversations-20261223/",
+    "topics": [
+      "cybersecurity",
+      "agents"
+    ],
+    "companies": [
+      "microsoft"
+    ],
+    "products": []
   }
 ]
