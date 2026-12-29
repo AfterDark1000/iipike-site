@@ -16471,5 +16471,30 @@
     "products": [
       "claude"
     ]
+  },
+  {
+    "title": "В приложении Claude обнаружили скрытую проверку компьютера",
+    "summary": "Модуль мог выяснить, включено ли шифрование диска, какие программы защищают систему и сколько времени пользователь не трогал клавиатуру.",
+    "published": "2026-12-29",
+    "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "cover": "assets/editorial/claude-desktop-umber-finch-device-check-20261228.webp",
+    "rubric": "skynet",
+    "vk_title": "🕵️ В Claude нашли скрытую ПРОВЕРКУ КОМПЬЮТЕРА",
+    "vk_summary": "Исследователь выяснил, что настольное приложение могло изучать оборудование, сетевые настройки и защиту системы. Anthropic подтвердила эксперимент на части аккаунтов и свернула его. Разбираемся, какие данные запрашивались и что удалось подтвердить.",
+    "published_at_utc": "2026-12-29T16:16:07Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-28",
+    "id": "claude-desktop-umber-finch-device-check-20261228",
+    "url": "articles/claude-desktop-umber-finch-device-check-20261228/",
+    "topics": [
+      "cybersecurity",
+      "apps"
+    ],
+    "companies": [
+      "anthropic"
+    ],
+    "products": [
+      "claude"
+    ]
   }
 ]
