@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {createServer} from "node:http";
-import {mkdtemp,readFile,rm} from "node:fs/promises";
+import {mkdtemp,readFile,rm,mkdir,writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join,resolve} from "node:path";
 import {pathToFileURL} from "node:url";
@@ -136,6 +136,29 @@ try{
   try{
     await call("Network.setBlockedURLs",{urls:["https://*"]});
     const origin="http://127.0.0.1:"+server.address().port;
+    // Isolated design snapshot for chief editor approval; no production homepage changes.
+    if(process.env.HOME_886_PREVIEW_DIR){
+      const output=process.env.HOME_886_PREVIEW_DIR;
+      await mkdir(output,{recursive:true});
+      for(const width of [320,390,768,1440]){
+        await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
+        const url=origin+"/lab/design/home-2/";
+        await call("Page.navigate",{url});
+        await until("homepage lab "+width,()=>evaluate(`location.href===${JSON.stringify(url)}&&document.readyState==="complete"&&!!document.querySelector(".home2-focus-grid")`));
+        const s=await evaluate(`(async()=>{const imgs=[...document.querySelectorAll("main img")];await Promise.all(imgs.map(async im=>{im.loading="eager";try{await im.decode()}catch{}}));return {overflow:document.documentElement.scrollWidth>innerWidth,focus:[...document.querySelectorAll(".home2-focus-card")].map(a=>a.dataset.rubric),fresh:[...document.querySelectorAll(".home2-lead,.home2-story")].map(a=>a.href),sections:[...document.querySelectorAll("main section[id]")].map(e=>e.id),images:imgs.every(im=>im.naturalWidth>0),columns:getComputedStyle(document.querySelector(".home2-focus-grid")).gridTemplateColumns.split(" ").length,promises:document.querySelectorAll('main a[href*="promises/"]').length,headings:document.querySelectorAll("main h1").length}})()`);
+        assert.ok(!s.overflow&&s.images,"lab images and layout fit "+width);
+        assert.deepEqual(s.focus,["skynet","what-are-you-doing","quotes","made-with-ai","news"]);
+        assert.deepEqual(s.sections,["focus","archive","short-news","dossier"]);
+        assert.equal(s.fresh.length,5);assert.equal(new Set(s.fresh).size,5);
+        assert.equal(s.promises,0);assert.equal(s.headings,1);assert.equal(s.columns,width<=700?1:width<=1000?3:5);
+        if(width===390||width===1440){
+          const {cssContentSize}=await call("Page.getLayoutMetrics");
+          const {data}=await call("Page.captureScreenshot",{format:"png",captureBeyondViewport:true,clip:{x:0,y:0,width:cssContentSize.width,height:cssContentSize.height,scale:1}});
+          await writeFile(join(output,width===390?"mobile.png":"desktop.png"),Buffer.from(data,"base64"));
+        }
+        console.log("PASS homepage design lab",width,s);
+      }
+    }
     for(const pathname of ["/articles/","/rubrics/skynet/","/topics/agents/","/entities/companies/openai/","/briefs/"]){
       const url=origin+pathname;
       await call("Page.navigate",{url});

@@ -80,6 +80,16 @@ jobs:
         with:
           node-version: '22'
       - name: Verify actual rubric R2 layout in Chrome
+        env:
+          HOME_886_PREVIEW_DIR: ${{ github.event_name == 'pull_request' && github.head_ref == 'feat/home-886-lab' && 'home-886-preview' || '' }}
         run: node tests/rubric-r2-production-browser.mjs
+      - name: Share isolated homepage design screenshots (lab PR only)
+        if: github.event_name == 'pull_request' && github.head_ref == 'feat/home-886-lab'
+        uses: actions/upload-artifact@v4
+        with:
+          name: home-886-preview
+          path: home-886-preview/*.png
+          retention-days: 7
+          if-no-files-found: error
       - name: Verify published A4 article layout on desktop and phones
         run: node tests/article-a4-production-browser.mjs
