@@ -140,7 +140,7 @@ try{
     if(process.env.HOME_886_PREVIEW_DIR){
       const output=process.env.HOME_886_PREVIEW_DIR;
       await mkdir(output,{recursive:true});
-      for(const width of [320,390,768,1440]){
+      for(const width of [320,390,701,768,900,1000,1440]){
         await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
         const url=origin+"/lab/design/home-2/";
         await call("Page.navigate",{url});
@@ -153,11 +153,34 @@ try{
         assert.deepEqual(s.focus,["skynet","what-are-you-doing","quotes","made-with-ai","news"]);
         assert.deepEqual(s.sections,["focus","archive","short-news","dossier"]);
         assert.equal(s.fresh.length,5);assert.equal(new Set(s.fresh).size,5);
-        assert.equal(s.promises,0);assert.equal(s.headings,1);assert.equal(s.columns,width<=700?1:width<=1000?3:5);
-        if(width===390||width===1440){
+        assert.equal(s.promises,0);assert.equal(s.headings,1);assert.equal(s.columns,width<=700?1:width<=1000?6:5);
+        if(width>700&&width<=1000){
+          const grid=await evaluate(`(()=>{const g=document.querySelector(".home2-focus-grid"),box=g.getBoundingClientRect(),cards=[...g.children].map(c=>{const r=c.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,width:r.width}});return {left:box.left,right:box.right,cards}})()`);
+          const c=grid.cards;
+          assert.ok(c[0].top===c[1].top&&c[1].top===c[2].top&&c[3].top===c[4].top&&c[3].top>c[0].top,"tablet 3+2 rows");
+          assert.ok(Math.abs(c[3].left-grid.left)<1&&Math.abs(c[4].right-grid.right)<1&&Math.abs(c[3].width-c[4].width)<1&&c[3].width>c[0].width,"tablet second row fills both halves");
+        }
+        if(width===390||width===768||width===1440){
           const {cssContentSize}=await call("Page.getLayoutMetrics");
           const {data}=await call("Page.captureScreenshot",{format:"png",captureBeyondViewport:true,clip:{x:0,y:0,width:cssContentSize.width,height:cssContentSize.height,scale:1}});
-          await writeFile(join(output,width===390?"mobile.png":"desktop.png"),Buffer.from(data,"base64"));
+          await writeFile(join(output,width===390?"mobile.png":width===768?"tablet.png":"desktop.png"),Buffer.from(data,"base64"));
+        }
+        if(width===1440){
+          const selectors=[".home-menu a:first-child",'.rubric-navigation a[href$="/skynet/"]','.rubric-navigation a[href$="/made-with-ai/"]'];
+          const colors=[];
+          for(const selector of selectors){
+            await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:1,y:1});
+            await sleep(180);
+            const before=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);return {x:r.x+r.width/2,y:r.y+r.height/2,w:r.width,h:r.height,color:s.color,bg:s.backgroundColor}})()`);
+            await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:before.x,y:before.y});
+            await sleep(180);
+            const after=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);return {w:r.width,h:r.height,color:s.color,bg:s.backgroundColor,hover:a.matches(":hover")}})()`);
+            assert.ok(after.hover&&after.color!==before.color&&after.bg!==before.bg&&after.w===before.w&&after.h===before.h,"subtle menu hover without reflow");
+            colors.push(after.color);
+          }
+          assert.equal(new Set(colors).size,3,"distinct accent colours");
+          const {data}=await call("Page.captureScreenshot",{format:"png",clip:{x:0,y:0,width:1425,height:180,scale:1}});
+          await writeFile(join(output,"hover.png"),Buffer.from(data,"base64"));
         }
         console.log("PASS homepage design lab",width,s);
       }

@@ -37,8 +37,18 @@
 .home-lab-886 .home2-models{margin:18px auto 0}
 .home-lab-886 .home2-models a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-block:1px solid var(--line);font-weight:700;color:var(--ink)}
 .home-lab-886 .home2-models a:hover{color:var(--red)}
+@media(min-width:701px) and (max-width:1000px){
+ .home-lab-886 .home2-focus-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+ .home-lab-886 .home2-focus-card{grid-column:span 2}
+ /* Three cards above and two equal-width cards below; no blank grid cell. */
+ .home-lab-886 .home2-focus-card:nth-child(4):nth-last-child(2),
+ .home-lab-886 .home2-focus-card:nth-child(5):last-child{grid-column:span 3}
+ /* If a rubric has no published articles, 4 becomes 2+2, 2 becomes 2 across. */
+ .home-lab-886 .home2-focus-grid:has(>.home2-focus-card:nth-child(4):last-child)>.home2-focus-card,
+ .home-lab-886 .home2-focus-grid:has(>.home2-focus-card:nth-child(2):last-child)>.home2-focus-card{grid-column:span 3}
+ .home-lab-886 .home2-focus-card:only-child{grid-column:1/-1}
+}
 @media(max-width:1000px){
- .home-lab-886 .home2-focus-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
  .home-lab-886 .home2-briefs .brief-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .home-lab-886 .home2-dossier-grid{grid-template-columns:1fr;gap:11px}
  .home-lab-886 .home2-dossier-item{grid-template-columns:110px minmax(0,1fr);padding-bottom:10px;border-bottom:1px solid #526a58}
@@ -47,6 +57,7 @@
 @media(max-width:700px){
  .home-lab-886 .home2-block{padding-block:16px 7px}
  .home-lab-886 .home2-focus-grid{grid-template-columns:1fr;gap:0}
+ .home-lab-886 .home2-focus-grid>.home2-focus-card:nth-child(n){grid-column:1/-1}
  .home-lab-886 .home2-focus-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
  .home-lab-886 .home2-focus-card:first-child{padding-top:0}
  .home-lab-886 .home2-focus-copy{margin:0}
@@ -63,3 +74,27 @@
 /* Supplied HPII mark: display the badge only, never the exterior black corners. */
 .home-lab-886 .logo .home2-brand-mark{display:block;width:56px;height:56px;flex:none;object-fit:contain;clip-path:ellipse(48.65% 49.2% at 49.5% 49.95%)}
 @media(max-width:700px){.home-lab-886 .logo .home2-brand-mark{width:52px;height:52px}}
+
+
+/* Quiet navigation accents: no geometry changes, no permanent multicolour menu. */
+.home-lab-886 .home-menu a,.home-lab-886 .rubric-navigation a{
+ --nav-accent:#88482d;--nav-wash:#eaded0;
+ border-radius:3px;transition:color .14s ease,background-color .14s ease,box-shadow .14s ease
+}
+.home-lab-886 .rubric-navigation a[href$="/skynet/"]{--nav-accent:#934b42;--nav-wash:#ecdeda}
+.home-lab-886 .rubric-navigation a[href$="/what-are-you-doing/"]{--nav-accent:#8a662b;--nav-wash:#eee5cf}
+.home-lab-886 .rubric-navigation a[href$="/quotes/"]{--nav-accent:#74536d;--nav-wash:#e9dfe7}
+.home-lab-886 .rubric-navigation a[href$="/made-with-ai/"]{--nav-accent:#3d6855;--nav-wash:#e0e7dd}
+.home-lab-886 .rubric-navigation a[href$="/news/"]{--nav-accent:#48667e;--nav-wash:#dfe7eb}
+@media(hover:hover){
+ .home-lab-886 .home-menu a:hover,.home-lab-886 .rubric-navigation a:hover{
+   color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash)
+ }
+}
+.home-lab-886 .home-menu a:focus-visible,.home-lab-886 .rubric-navigation a:focus-visible{
+ color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash);
+ outline:2px solid var(--nav-accent);outline-offset:4px
+}
+@media(prefers-reduced-motion:reduce){
+ .home-lab-886 .home-menu a,.home-lab-886 .rubric-navigation a{transition:none}
+}
