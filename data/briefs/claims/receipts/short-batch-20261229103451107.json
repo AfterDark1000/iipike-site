@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-batch-20261229103451107.json",
+  "request_sha256": "1594fe7f700f8f43c069ad22ac907f43510ba0bd983004de089322be556cc51c",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-386ff05b8a39781c",
+      "pool_sequence": 1148,
+      "title": "Embo показала, как робот репетирует домашние дела в своей симуляции",
+      "source_url": "https://embo.com/dream",
+      "claimed_at": "2026-12-29T10:35:17+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-cb963eb1c89e9cb0",
+      "pool_sequence": 1169,
+      "title": "Suno собирается маркировать песни, в которых действительно участвовал человек",
+      "source_url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "claimed_at": "2026-12-29T10:35:17+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-147ae1dadbd730ee",
+      "pool_sequence": 1170,
+      "title": "Великобритания обнаружила лазейку в законе, которой могут пользоваться чат-боты. Теперь её хотят закрыть",
+      "source_url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+      "claimed_at": "2026-12-29T10:35:17+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-0223611cdc1d390c",
+      "pool_sequence": 1186,
+      "title": "Разработчик создал инструмент, показывающий, что Claude Code на самом деле делает за спиной пользователя",
+      "source_url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security",
+      "claimed_at": "2026-12-29T10:35:17+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-b590213aecbb6f6d",
+      "pool_sequence": 1209,
+      "title": "Энтузиаст придумал физические карточки для управления искусственным интеллектом",
+      "source_url": "https://spell.host/",
+      "claimed_at": "2026-12-29T10:35:17+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
