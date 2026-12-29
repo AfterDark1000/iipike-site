@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-batch-20261229085219857.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-aa2f945543ccfef4",
+      "pool_sequence": 799,
+      "title": "ИИ-агенты двух разных компаний самостоятельно договорились друг с другом за несколько секунд",
+      "source_url": "https://www.einnews.com/pr_news/960084217/ai-agents-from-separate-companies-reach-agreement-in-seconds-in-digital-twin-consortium-negotiation-testbed",
+      "claimed_at": "2026-12-29T08:52:48+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-3e5b60dbed2d30fc",
+      "pool_sequence": 853,
+      "title": "Google научила голосовой Gemini вступать в разговор без приглашения",
+      "source_url": "https://www.testingcatalog.com/google-launches-gemini-4-live-and-gemini-4-live-translate",
+      "claimed_at": "2026-12-29T08:52:48+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-09b77a6db934e251",
+      "pool_sequence": 892,
+      "title": "Преподаватели сами подсаживаются на ИИ из-за чрезмерной рабочей нагрузки",
+      "source_url": "https://www.aaup.org/news/new-report-state-ai-higher-education",
+      "claimed_at": "2026-12-29T08:52:48+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-905953afa4aeda2f",
+      "pool_sequence": 941,
+      "title": "Американский штат подал в суд на Маска и xAI из-за изображений Grok",
+      "source_url": "https://ai.info/daily/2026-12-04",
+      "claimed_at": "2026-12-29T08:52:48+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-db5c6a2a70ec0bfc",
+      "pool_sequence": 1007,
+      "title": "Роботов научили видеть собственные прикосновения",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "claimed_at": "2026-12-29T08:52:48+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
