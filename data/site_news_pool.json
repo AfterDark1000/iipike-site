@@ -24788,6 +24788,22 @@
       "closed_at": null,
       "article_id": null,
       "note": ""
+    },
+    {
+      "id": "n-73de1b25833fd625",
+      "sequence": 1639,
+      "title": "В Claude Desktop обнаружили недокументированный модуль проверки компьютера; Anthropic свернула эксперимент",
+      "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "summary": "27–28 декабря 2026: исследователь описал проверку оборудования, сети и состояния системы; в офлайн-тесте 153 запроса и 136 полей, что не означает отправку всех полей реальным клиентом. Сотрудник Anthropic Эдди Османи подтвердил тест на части аккаунтов против перепродажи доступа и его отключение; модуль удалён из Windows/macOS-клиента 20.3155.2. Чтение переписок не подтверждено.",
+      "origin": "Астра — контроль добытчика ХПИИ 2.0",
+      "priority": "high",
+      "status": "queued",
+      "added_at": "2026-12-29T08:20:08+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-28"
     }
   ]
 }
