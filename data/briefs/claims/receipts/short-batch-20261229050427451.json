@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-batch-20261229050427451.json",
+  "request_sha256": "6f6930949f083f1deb6f33c4ac9e6cdc2bebe692b365fa68a113b95bf950c1ae",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-0b6b96c55f96f5e5",
+      "pool_sequence": 449,
+      "title": "Японский производитель печатей предлагает аутентификацию видео в X",
+      "source_url": "https://asia.nikkei.com/business/companies/japan-stamp-maker-stomps-into-ai-realm-by-authenticating-videos-on-x",
+      "claimed_at": "2026-12-29T05:05:20+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5a8873e04feb5883",
+      "pool_sequence": 474,
+      "title": "Производители ИИ-серверов требуют доплаты до 45% даже после подписания контрактов",
+      "source_url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f",
+      "claimed_at": "2026-12-29T05:05:20+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-71bef6b69b5cab19",
+      "pool_sequence": 548,
+      "title": "The New York Times запретила своим фотографам пользоваться новым Photoshop из-за ИИ",
+      "source_url": "https://www.unite.ai/the-new-york-times-restricts-photoshop-2027-over-ai-metadata",
+      "claimed_at": "2026-12-29T05:05:20+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-d0670d09ee678763",
+      "pool_sequence": 607,
+      "title": "В России появился бизнес по спасению пользователей от блокировок Claude",
+      "source_url": "https://www.cnews.ru/news/top/2026-11-26_rossiyane_nachali_zarabatyvat",
+      "claimed_at": "2026-12-29T05:05:20+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-ea45aa17f7510f24",
+      "pool_sequence": 722,
+      "title": "Deezer покажет слушателям, сколько нейросетевой музыки затесалось в их любимые альбомы",
+      "source_url": "https://newsroom-deezer.com/2026/11/my-deezer-year-global-music",
+      "claimed_at": "2026-12-29T05:05:20+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
