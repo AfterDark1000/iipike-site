@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-batch-20261229093109229.json",
+  "request_sha256": "1594fe7f700f8f43c069ad22ac907f43510ba0bd983004de089322be556cc51c",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-53e1812fdb5f2f50",
+      "pool_sequence": 1008,
+      "title": "Робота научили обращаться с незнакомыми предметами, вспоминая собственные ошибки",
+      "source_url": "https://hysenlabs.com/news/2026-12-04",
+      "claimed_at": "2026-12-29T09:31:38+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-f06aa3bae82d333e",
+      "pool_sequence": 1046,
+      "title": "Роботизированную руку научили крутить ручку между пальцами больше 20 минут",
+      "source_url": "https://www.khe.money/news",
+      "claimed_at": "2026-12-29T09:31:38+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-98686804fc53b119",
+      "pool_sequence": 1110,
+      "title": "Нейросеть построила гоночную ванну с нитроускорителем",
+      "source_url": "https://www.whatpeoplemade.com/day/2026-12-07.html",
+      "claimed_at": "2026-12-29T09:31:38+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-b03c66734a114c8a",
+      "pool_sequence": 1114,
+      "title": "Для Codex создали виртуального питомца, который паникует при ошибках программирования",
+      "source_url": "https://www.whatpeoplemade.com/day/2026-12-07.html",
+      "claimed_at": "2026-12-29T09:31:38+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-7dae7954e0fdf9c2",
+      "pool_sequence": 1133,
+      "title": "Создатели игры про Железного человека убрали предупреждение об использовании ИИ, а затем вернули его",
+      "source_url": "https://www.destructoid.com/ea-iron-man-reportedly-aidisclosure-steam-page-now-its-gone",
+      "claimed_at": "2026-12-29T09:31:38+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
