@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 535 · **В каталоге Дзена подтверждены:** 524 · **Не подтверждены, уже на сайте:** 7 · **Не подтверждены, ждут сайт:** 4
+**Всего одобренных:** 538 · **В каталоге Дзена подтверждены:** 524 · **Не подтверждены, уже на сайте:** 8 · **Не подтверждены, ждут сайт:** 6
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -21,6 +21,7 @@
 | 5 | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/nvidia-nano-code2video-rally-20261224.md) | 29.12.2026, 07:01 | [На сайте](https://iipike.ru/articles/nvidia-nano-code2video-rally-20261224/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
 | 6 | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tinyrink-ai-table-hockey-commentator-20261223.md) | 29.12.2026, 09:02 | [На сайте](https://iipike.ru/articles/tinyrink-ai-table-hockey-commentator-20261223/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 | 7 | [ИИ-Деда Мороза попросили закрыть папину ипотеку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/tbank-ai-father-frost-phone-20261223.md) | 29.12.2026, 14:45 | [На сайте](https://iipike.ru/articles/tbank-ai-father-frost-phone-20261223/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tbank-ai-father-frost-phone-20261223.webp) |
+| 8 | [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/microsoft-ai-hackers-agent-conversations-20261223.md) | 29.12.2026, 16:46 | [На сайте](https://iipike.ru/articles/microsoft-ai-hackers-agent-conversations-20261223/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-hackers-agent-conversations-20261223.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -28,10 +29,12 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-code-ai-fleet-root-servers-20261217.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 2 | [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-desktop-umber-finch-device-check-20261228.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 3 | [Claude предсказала 18 событий 2027 года с точностью до дня](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-kevin-xu-2027-predictions-20261227.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 4 | [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/microsoft-ai-hackers-agent-conversations-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 1 | [Claude предсказала 18 событий 2027 года с точностью до дня](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-kevin-xu-2027-predictions-20261227.md) | **Не ранее 29.12.2026 18:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-kevin-xu-2027-predictions-20261227.webp) |
+| 2 | [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-desktop-umber-finch-device-check-20261228.md) | **Не ранее 29.12.2026 20:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-desktop-umber-finch-device-check-20261228.webp) |
+| 3 | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-code-ai-fleet-root-servers-20261217.md) | **Не ранее 29.12.2026 22:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-ai-fleet-root-servers-20261217.webp) |
+| 4 | [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/human-ai-collective-creativity-story-experiment-20261208.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 5 | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/irregular-ai-agents-monitoring-feedback-20261126.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 6 | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sam-altman-federal-ai-agency-intelligence-limits-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
