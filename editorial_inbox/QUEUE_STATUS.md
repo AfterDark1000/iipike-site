@@ -2,18 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 5 · **Заблокированы:** 0 · **Опубликованы через site-first:** 531
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 532
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.12.2026 14:45 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **29.12.2026 16:46 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/microsoft-ai-hackers-agent-conversations-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 16:52 (Усть-Катав)**; пауза до 29.12.2026 16:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-hackers-agent-conversations-20261223.webp) |
-| **2** | [Claude предсказала 18 событий 2027 года с точностью до дня](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-kevin-xu-2027-predictions-20261227.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 18:52 (Усть-Катав)**; пауза до 29.12.2026 16:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-kevin-xu-2027-predictions-20261227.webp) |
+| **1** | [Claude предсказала 18 событий 2027 года с точностью до дня](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-kevin-xu-2027-predictions-20261227.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 18:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-kevin-xu-2027-predictions-20261227.webp) |
+| **2** | [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-desktop-umber-finch-device-check-20261228.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 20:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-desktop-umber-finch-device-check-20261228.webp) |
+| **3** | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-ai-fleet-root-servers-20261217.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 29.12.2026 22:52 (Усть-Катав)**; пауза до 29.12.2026 18:46 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-ai-fleet-root-servers-20261217.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -21,8 +22,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [В приложении Claude обнаружили скрытую проверку компьютера](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-desktop-umber-finch-device-check-20261228.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 13:29 | Нет |
-| [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-code-ai-fleet-root-servers-20261217.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 14:35 | Нет |
 | [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/human-ai-collective-creativity-story-experiment-20261208.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 15:35 | Нет |
 | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 15:36 | Нет |
 | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 15:56 | Нет |
@@ -31,6 +30,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили](https://iipike.ru/articles/microsoft-ai-hackers-agent-conversations-20261223/) | 29.12.2026 16:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/microsoft-ai-hackers-agent-conversations-20261223.webp) |
 | [ИИ-Деда Мороза попросили закрыть папину ипотеку](https://iipike.ru/articles/tbank-ai-father-frost-phone-20261223/) | 29.12.2026 14:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tbank-ai-father-frost-phone-20261223.webp) |
 | [Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом](https://iipike.ru/articles/tinyrink-ai-table-hockey-commentator-20261223/) | 29.12.2026 09:02 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/tinyrink-ai-table-hockey-commentator-20261223.webp) |
 | [NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт](https://iipike.ru/articles/nvidia-nano-code2video-rally-20261224/) | 29.12.2026 07:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/nvidia-nano-code2video-rally-20261224.webp) |
