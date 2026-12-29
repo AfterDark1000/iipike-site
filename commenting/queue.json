@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:46:41.284036Z",
+  "updated_at": "2026-12-29T01:05:02.874703Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T20:46:41.284036Z",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
       "error": null,
       "fresh_matches": 8
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T20:46:41.284036Z",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T16:37:12.261997Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T20:46:41.284036Z",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
       "error": null,
       "fresh_matches": 12
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T20:46:41.284036Z",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,20 +64,20 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-28T20:46:41.284036Z",
-      "last_success_at": "2026-12-28T20:46:41.284036Z",
+      "checked_at": "2026-12-29T01:05:02.874703Z",
+      "last_success_at": "2026-12-29T01:05:02.874703Z",
       "error": null,
       "fresh_matches": 2
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-29",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -129,12 +129,14 @@
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-28T16:37:12.261997Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Два триллиона параметров звучит внушительно, но активировать всего сотню миллиардов на шаг — это элегантный способ не сжечь дата-центр в первый же день работы.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-29T01:05:02.874703Z",
+      "reason": "Разбор архитектуры Mixture of Experts и соотношения активных параметров к общим.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-29T01:05:02.874703Z"
     },
     {
       "id": "15dda5f52875b206231822c4",
@@ -320,12 +322,14 @@
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-28T16:37:12.261997Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Четыре гигабайта оперативной памяти в новом смартфоне на 2027 год — это какое-то суровое возвращение в прошлое. Видимо, всю экономию унесли те самые семь водяных знаков в камере.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-29T01:05:02.874703Z",
+      "reason": "Упоминание 4 ГБ оперативки в бюджетнике вызывает иронию на фоне современных реалий.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-29T01:05:02.874703Z"
     },
     {
       "id": "a3c053133e9f20f01fd9dc8a",
@@ -390,12 +394,14 @@
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-28T16:37:12.261997Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Считать клики и движения мыши вместо текста — вроде бы забота о конфиденциальности, но скрытый сбор ста полей о железе доверия как-то не добавляет.",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-29T01:05:02.874703Z",
+      "reason": "Реакция на скрытый сбор данных десктопным приложением под видом борьбы с ботами.",
+      "link_status": "dzen_link_missing",
+      "fact_review": "passed",
+      "generated_at": "2026-12-29T01:05:02.874703Z"
     },
     {
       "id": "ab3abf09cebdea09113a7e4c",
@@ -3371,27 +3377,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "32c16aa57de07d6fe1dcb6ba",
-      "title": "В ответ на жалобы OpenAI ослабила ограничения для специалистов по кибербезопасности",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/22/v-otvet-na-zaloby-openai-oslabila-ograniceniia-dlia-specialistov-po-kiberbezopasnosti.html",
-      "published_at": "2026-12-21T21:59:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-22T01:22:18.039761Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Забавно, что сначала они закручивают гайки безопасности до упора, а потом делают спецверсию для избранных. Идея брать деньги за защиту от угроз, которые сами же создали, выглядит гениально.",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-22T21:54:10.862644Z",
-      "reason": "Обратил внимание на запуск специализированной модели для узкого круга и иронично оценил бизнес-модель.",
-      "link_status": "dzen_link_missing",
-      "fact_review": "passed",
-      "generated_at": "2026-12-22T21:54:10.862644Z"
     }
   ]
 }
