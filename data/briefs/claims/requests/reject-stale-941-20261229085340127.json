@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "action": "reject_short",
+  "worker": "hpii-short-editor",
+  "pool_id": "n-905953afa4aeda2f",
+  "pool_sequence": 941,
+  "claimed_at": "2026-12-29T08:52:48+00:00",
+  "reason": "stale",
+  "human_authorized": true
+}
