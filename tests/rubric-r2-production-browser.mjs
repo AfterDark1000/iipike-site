@@ -147,6 +147,9 @@ try{
         await until("homepage lab "+width,()=>evaluate(`location.href===${JSON.stringify(url)}&&document.readyState==="complete"&&!!document.querySelector(".home2-focus-grid")`));
         const s=await evaluate(`(async()=>{const imgs=[...document.querySelectorAll("main img")];await Promise.all(imgs.map(async im=>{im.loading="eager";try{await im.decode()}catch{}}));return {overflow:document.documentElement.scrollWidth>innerWidth,focus:[...document.querySelectorAll(".home2-focus-card")].map(a=>a.dataset.rubric),fresh:[...document.querySelectorAll(".home2-lead,.home2-story")].map(a=>a.href),sections:[...document.querySelectorAll("main section[id]")].map(e=>e.id),images:imgs.every(im=>im.naturalWidth>0),columns:getComputedStyle(document.querySelector(".home2-focus-grid")).gridTemplateColumns.split(" ").length,promises:document.querySelectorAll('main a[href*="promises/"]').length,headings:document.querySelectorAll("main h1").length}})()`);
         assert.ok(!s.overflow&&s.images,"lab images and layout fit "+width);
+        const brand=await evaluate(`(async()=>{const im=document.querySelector("header .logo .home2-brand-mark");if(!im)return null;await im.decode();return {width:im.naturalWidth,height:im.naturalHeight,clip:getComputedStyle(im).clipPath,badge:!!document.querySelector("header .logo .badge"),favicon:document.querySelector('link[rel="icon"]')?.getAttribute("href"),size:im.getBoundingClientRect().width}})()`);
+        assert.ok(brand&&brand.width===256&&brand.height===256&&!brand.badge&&brand.clip.startsWith("ellipse(")&&brand.favicon.endsWith("assets/icon.svg"));
+        assert.equal(brand.size,width<=700?52:56);
         assert.deepEqual(s.focus,["skynet","what-are-you-doing","quotes","made-with-ai","news"]);
         assert.deepEqual(s.sections,["focus","archive","short-news","dossier"]);
         assert.equal(s.fresh.length,5);assert.equal(new Set(s.fresh).size,5);

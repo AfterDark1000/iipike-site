@@ -59,3 +59,7 @@
  .home-lab-886 .home2-dossier{padding:14px 16px;margin-top:16px}
  .home-lab-886 .home2-dossier-head h2{font-size:25px}
 }
+
+/* Supplied HPII mark: display the badge only, never the exterior black corners. */
+.home-lab-886 .logo .home2-brand-mark{display:block;width:56px;height:56px;flex:none;object-fit:contain;clip-path:ellipse(48.65% 49.2% at 49.5% 49.95%)}
+@media(max-width:700px){.home-lab-886 .logo .home2-brand-mark{width:52px;height:52px}}
