@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-night-20261230-07-checkpoint.json",
+  "request_sha256": "d3b343030a2bdc4269ddb04825eb42a45863ad4dbd10094372b77f7e2e5b1921",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-1e1cbf4c4fc23ccb",
+  "pool_sequence": 496,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-30T21:37:57.833420+00:00",
+  "note": "Черновик ночной смены 31.12 готов, полный текст сверён через экспорт. Первичный отчёт Cofounder и оригинал ETH Zurich проверены, исход ноябрьского эксперимента не подтверждён. Включены №1052 и №1139; соцверсии, цитата, перелинковка готовы. Ждёт решения Матвея; не утверждён."
+}
