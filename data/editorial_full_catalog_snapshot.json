@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "754d008664677bef68e5249e682a5a94899e3a78",
-  "source_blob_sha": "221b022bd84c9164a835146d6a07d681ae835833",
+  "source_commit": "d3ee0e8f258a78eb8edb812ad57380d60c7b8501",
+  "source_blob_sha": "4df6f1a78981a9783ff2aee9a14ecb8bc98d14fb",
   "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b34c813df70010cca23c16e",
+      "title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
+      "dzen_url": "https://dzen.ru/a/azTIE99wAQzKI8Fu",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил",
+      "published_at_utc": "2026-12-30T09:07:53+00:00"
+    },
     {
       "dzen_id": "6b342da515365648fa5b707b",
       "title": "ИИ-Деда Мороза попросили закрыть папину ипотеку",
