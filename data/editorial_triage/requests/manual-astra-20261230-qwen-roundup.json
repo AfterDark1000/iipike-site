@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261230",
+    "title": "Нейросети дня — новые релизы конца декабря",
+    "state": "collecting",
+    "primary_sequence": 1646,
+    "members": [
+      {
+        "sequence": 1646,
+        "pool_id": "n-05f16bb220d1b8e6"
+      }
+    ],
+    "note": "По решению главреда 30.12 Qwen-Image-3.5 исключительно в подборку релизов, не самостоятельной статьёй. Добавлять свежие уникальные релизы по следующим утверждённым разборам. Уточнить наличие API и веса, заявления о стабильности редактирования атрибутировать Alibaba; даты релизов и публикации выпуска разделять. Готовность — после отдельного утверждения."
+  }
+}
