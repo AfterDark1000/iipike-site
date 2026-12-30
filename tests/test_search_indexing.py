@@ -35,7 +35,7 @@ class SearchIndexingTests(unittest.TestCase):
         expected = ([BASE + "/", BASE + "/articles/"] +
                     ([BASE + "/dossier/"] if (ROOT / "dossier/index.html").is_file() else []) +
                     ([BASE + "/models-of-day/"] if (ROOT / "models-of-day/index.html").is_file() else []) +
-                    [BASE + "/" + rel for rel in ("tools/", "tools/prognoznik/", "tools/prognoznik/android/")
+                    [BASE + "/" + rel for rel in ("promises/", "promises/authors/", "tools/", "tools/prognoznik/", "tools/prognoznik/android/")
                      if (ROOT / rel / "index.html").is_file()] +
                     [BASE + "/rubrics/" + key + "/" for key in populated(self.records)] +
                     ([BASE + "/topics/"] +
@@ -147,6 +147,19 @@ class SearchIndexingTests(unittest.TestCase):
             self.assertNotIn("aggregateRating", app)
             self.assertTrue((ROOT / app["downloadUrl"].removeprefix(BASE + "/")).is_file())
             self.assertIn(f"<loc>{url}</loc>", render_sitemap(self.records, root=ROOT))
+
+    def test_promises_catalog_discovery_and_publication_survival(self):
+        from scripts.publish_approved_article import render_sitemap
+        regenerated = render_sitemap(self.records, root=ROOT)
+        for rel in ("promises/", "promises/authors/"):
+            url = BASE + "/" + rel
+            page = (ROOT / rel / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'rel="canonical" href="{url}"', page)
+            self.assertIn(f'property="og:url" content="{url}"', page)
+            self.assertNotRegex(page.lower(), r"<meta[^>]*name=.robots.[^>]*noindex")
+            self.assertIn(f"<loc>{url}</loc>", regenerated)
+        for path in (ROOT / "rubrics/quotes").glob("*.html"):
+            self.assertIn('href="../../promises/"', path.read_text(encoding="utf-8"))
 
     def test_sitemap_generation_is_up_to_date(self):
         proc = subprocess.run(

@@ -117,6 +117,7 @@ def render_page(key, records):
     nav = "\n".join('<a href="' + rubric_link(k, "../../") + '"' +
                     (' aria-current="page"' if k == key else '') + '>' +
                     escape(m["name"]) + '</a>' for k, m in RUBRICS.items())
+    promises_link = '<p class="rubric-deck"><a href="../../promises/"><strong>Книга обещаний →</strong></a> — сверяем громкие прогнозы с реальностью.</p>' if key == "quotes" else ""
     return f'''<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f3eb">
@@ -131,7 +132,7 @@ def render_page(key, records):
 <nav class="menu home-menu" aria-label="Основное меню"><a href="../../articles/">Все статьи</a><a href="../../briefs/">Коротко</a><a href="../../dossier/">Досье</a><a href="../../entities/">Компании и продукты</a></nav></div></header>
 <div class="home-v1-rubrics"><div class="wrap"><nav class="rubric-navigation" aria-label="Рубрики">{nav}</nav></div></div>
 <main class="wrap rubric-main"><div class="rubric-head"><div><span class="rubric-kicker">ХПИИ / Рубрика</span>
-<h1>{escape(meta["name"])}</h1><p class="rubric-deck">{escape(meta["description"])}</p></div>
+<h1>{escape(meta["name"])}</h1><p class="rubric-deck">{escape(meta["description"])}</p>{promises_link}</div>
 <span class="rubric-count">Материалов: {len(matches)}</span></div>
 {cards}</main>
 <footer class="footer"><div class="wrap home-v1-footer"><span>Хроники Пикирующего ИИ · Новости без истерики</span><nav><a href="../../registry/">Архив Дзена</a><a href="../../drafts/">Лаборатория редакции</a><a href="../../feed.xml">RSS</a></nav></div></footer>
