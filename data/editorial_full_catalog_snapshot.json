@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "00d7544d65aa2d4e16420ae657c0a278faf2c506",
-  "source_blob_sha": "c99dab03da94bb7d13dd2ce30fb11deeb105e952",
+  "source_commit": "57ed0ee5566b9c8c51db89099f596aba1a86a290",
+  "source_blob_sha": "e04b65e95d61e47c106c3c3467dcd0dd3798c505",
   "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей...",
       "published_at_utc": "2026-12-30T04:57:26+00:00"
+    },
+    {
+      "dzen_id": "6b33dce7df70010cca1db100",
+      "title": "Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом",
+      "dzen_url": "https://dzen.ru/a/azPc599wAQzKHbEA",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Симон Эдвардссон обыграл сына в настольный хоккей со счётом 3:2. Однако электронный судья засчитал только шайбы ребёнка. 23 декабря сооснователь V7 рассказал, как проводит рождественские каникулы на севере Швеции. Из-за травмы ноги он не мог покататься на лыжах вместе с семьёй, поэтому занялся подаренным детям настольным хоккеем. После нескольких партий отец решил устроить им настоящую спортивную трансляцию с коммент",
+      "published_at_utc": "2026-12-30T15:01:39+00:00"
     },
     {
       "dzen_id": "6b33c08bdf70010cca1cd751",
