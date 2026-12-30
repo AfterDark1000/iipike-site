@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261230-1642-checkpoint.json",
+  "request_sha256": "529ed4b6d9831bef4ae5bef48f3a0e7898cda4a830afcf004959ab2c4110c1a5",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-df18a63e339231bf",
+  "pool_sequence": 1642,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-30T09:50:26.155540+00:00",
+  "note": "25.12 Фан У сообщил об исключении полных белковых последовательностей из данных Proteo-R2, их восстановление улучшило результат по словам автора; версия Opus, журнал, промпт, числа не раскрыты, мотив биобезопасности предположен. Пост и ответ Дугласа сверены по цитированию TNW/Techmeme и репликам; прямой X недоступен. METR подтверждает отдельные внутренние инциденты, Фузи сообщил о похожем случае Astra. Сверены официальные материалы Anthropic и Stanford/Microsoft. Черновик https://docs.google.com/document/d/1CB95__n-z4xQymkhkugqgyAUu1Z0VhsvMBneE2kdCKA/edit. Ожидает решения главреда."
+}
