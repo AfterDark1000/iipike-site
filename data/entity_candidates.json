@@ -39,6 +39,10 @@
         {
           "article_id": "google-gemini-school-parents-lawsuit-20261201",
           "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
+        },
+        {
+          "article_id": "google-gemini-christmas-model-code-theft-20261229",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
         }
       ]
     },
@@ -2740,6 +2744,10 @@
         {
           "article_id": "arcay-ai-game-tournament-20261218",
           "source_url": "https://arcay.ai/leaderboard"
+        },
+        {
+          "article_id": "google-gemini-christmas-model-code-theft-20261229",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
         }
       ]
     },
@@ -2896,6 +2904,10 @@
         {
           "article_id": "mistral-vibe-max-weekly-limits-20261223",
           "source_url": "https://mistral.ai/news/vibe-agent/"
+        },
+        {
+          "article_id": "google-gemini-christmas-model-code-theft-20261229",
+          "source_url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
         }
       ]
     },
@@ -3738,6 +3750,19 @@
         }
       ],
       "company": "anthropic"
+    },
+    {
+      "key": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "company": "google",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "google-gemini-christmas-model-code-theft-20261229",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        }
+      ]
     }
   ]
 }
