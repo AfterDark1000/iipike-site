@@ -16648,5 +16648,31 @@
       "epic-games"
     ],
     "products": []
+  },
+  {
+    "title": "На Рождество хакер украл код двух нейросетей Google",
+    "summary": "Одну из этих моделей поначалу доверяли лишь специалистам по кибербезопасности. Теперь компания выясняет, что именно унесли из её облака.",
+    "published": "2026-12-30",
+    "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "cover": "assets/editorial/google-gemini-christmas-model-code-theft-20261229.webp",
+    "rubric": "skynet",
+    "vk_title": "На Рождество хакер украл код двух нейросетей Google",
+    "vk_summary": "В рождественские праздники злоумышленник проник в облачную тестовую среду Google и скопировал код Gemini 4 Hydrogen и Carbon. Разбираемся, почему особенно интересна вторая модель и что пока известно о масштабах утечки.",
+    "published_at_utc": "2026-12-30T15:16:50Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-29",
+    "id": "google-gemini-christmas-model-code-theft-20261229",
+    "url": "articles/google-gemini-christmas-model-code-theft-20261229/",
+    "topics": [
+      "cybersecurity",
+      "models"
+    ],
+    "companies": [
+      "google",
+      "mistral"
+    ],
+    "products": [
+      "gemini"
+    ]
   }
 ]
