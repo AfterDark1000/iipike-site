@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9a40537240b1ef648773dff74b00fca151bd8be5",
-  "source_blob_sha": "1be67f122643ed2bf6f2410db30a935a9abbfb27",
+  "source_commit": "754d008664677bef68e5249e682a5a94899e3a78",
+  "source_blob_sha": "221b022bd84c9164a835146d6a07d681ae835833",
   "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей...",
       "published_at_utc": "2026-12-30T04:57:26+00:00"
+    },
+    {
+      "dzen_id": "6b33536ccfab582458dfe6a5",
+      "title": "Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия",
+      "dzen_url": "https://dzen.ru/a/azNTbM-rWCRY3-al",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "51-летняя Чжан Юньлин никогда не пользовалась искусственным интеллектом, а её телефон годится только для звонков. Она не умеет читать и писать. В середине декабря журналисты China Youth Daily встретили её в бильярдной уезда Дамин, в китайской провинции Хэбэй. Там женщина записывает обучающие видео для будущих роботов. За восьмичасовую смену ей платят 100 юаней. На голове у Чжан Юньлин закреплено устройство с пятью от",
+      "published_at_utc": "2026-12-30T07:02:19+00:00"
     },
     {
       "dzen_id": "6b3171b5df70010cca0d52e3",
