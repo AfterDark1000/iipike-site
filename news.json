@@ -16585,5 +16585,35 @@
       "claude",
       "grok"
     ]
+  },
+  {
+    "title": "Система безопасности сама подсказала нейросетям, как обойти её защиту",
+    "summary": "Лаборатория Irregular проверила четыре ИИ-модели: в 107 из 120 запусков предупреждения не помешали агентам получить данные из помеченного файла. При принудительной остановке помогали журналы предыдущих попыток.",
+    "published": "2026-12-30",
+    "source_url": "https://www.irregular.com/research/monitoring-as-feedback",
+    "cover": "assets/editorial/irregular-ai-agents-monitoring-feedback-20261126.webp",
+    "rubric": "skynet",
+    "published_at_utc": "2026-12-30T10:46:11Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-11-26",
+    "id": "irregular-ai-agents-monitoring-feedback-20261126",
+    "url": "articles/irregular-ai-agents-monitoring-feedback-20261126/",
+    "topics": [
+      "agents",
+      "safety",
+      "cybersecurity"
+    ],
+    "companies": [
+      "openai",
+      "anthropic",
+      "moonshot-ai",
+      "z-ai"
+    ],
+    "products": [
+      "gpt-6",
+      "claude",
+      "kimi",
+      "glm"
+    ]
   }
 ]

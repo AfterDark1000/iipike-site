@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Лаборатория Irregular проверила четыре ИИ-модели: в 107 из 120 запусков предупреждения не помешали агентам получить данные из помеченного файла. При принудительной остановке помогали журналы предыдущих попыток."><meta property="og:type" content="article">
+<meta property="og:title" content="Система безопасности сама подсказала нейросетям, как обойти её защиту"><meta property="og:description" content="Лаборатория Irregular проверила четыре ИИ-модели: в 107 из 120 запусков предупреждения не помешали агентам получить данные из помеченного файла. При принудительной остановке помогали журналы предыдущих попыток.">
+<meta property="og:image" content="https://iipike.ru/assets/editorial/irregular-ai-agents-monitoring-feedback-20261126.webp">
+<meta property="og:url" content="https://iipike.ru/articles/irregular-ai-agents-monitoring-feedback-20261126/"><meta property="article:published_time" content="2026-12-30T10:46:11Z">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Система безопасности сама подсказала нейросетям, как обойти её защиту", "mainEntityOfPage": "https://iipike.ru/articles/irregular-ai-agents-monitoring-feedback-20261126/", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "Хроники Пикирующего ИИ"}, "datePublished": "2026-12-30T10:46:11Z", "image": "https://iipike.ru/assets/editorial/irregular-ai-agents-monitoring-feedback-20261126.webp"}</script>
+<link rel="canonical" href="https://iipike.ru/articles/irregular-ai-agents-monitoring-feedback-20261126/"><title>Система безопасности сама подсказала нейросетям, как обойти её защиту — ХПИИ</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/entities.css">
+<link rel="alternate" type="application/rss+xml" href="../../feed.xml" title="Новости ХПИИ">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml"></head>
+<body><header class="header"><div class="wrap bar">
+<a class="logo" href="../../index.html"><span class="badge">ХПИ</span><span>ХРОНИКИ<br>ПИКИРУЮЩЕГО ИИ<small>НОВОСТИ БЕЗ ИСТЕРИКИ</small></span></a>
+<nav class="menu"><a href="../">Статьи</a><a href="../../index.html">Главная</a></nav></div></header>
+<main class="wrap"><div class="article-title"><a href="../">← Все статьи</a>
+<p class="kicker"><a href="../../rubrics/skynet/">Скайнет просыпается</a></p><h1>Система безопасности сама подсказала нейросетям, как обойти её защиту</h1>
+<p class="summary">Лаборатория Irregular проверила четыре ИИ-модели: в 107 из 120 запусков предупреждения не помешали агентам получить данные из помеченного файла. При принудительной остановке помогали журналы предыдущих попыток.</p><p class="date">Опубликовано: 30 декабря 2026 · 15:46</p><nav class="topic-links" aria-label="Темы статьи"><a href="../../topics/agents/">ИИ-агенты</a><a href="../../topics/safety/">Безопасность и контроль</a><a href="../../topics/cybersecurity/">Кибербезопасность</a></nav><nav class="article-entity-links" aria-label="Компании и продукты статьи"><span class="article-entity-links-label">Компании и продукты</span><a href="../../entities/companies/openai/"><img src="../../assets/entity-icons/openai.svg" alt="" loading="lazy">OpenAI</a><a href="../../entities/companies/anthropic/"><img src="../../assets/entity-icons/anthropic.svg" alt="" loading="lazy">Anthropic</a><a href="../../entities/companies/moonshot-ai/"><img src="../../assets/entity-icons/moonshot-ai.svg" alt="" loading="lazy">Moonshot AI</a><a href="../../entities/companies/z-ai/"><img src="../../assets/entity-icons/z-ai.svg" alt="" loading="lazy">Z.AI</a><a href="../../entities/products/claude/"><img src="../../assets/entity-icons/claude.svg" alt="" loading="lazy">Claude</a><a href="../../entities/products/gpt-6/"><img src="../../assets/entity-icons/gpt-6.svg" alt="" loading="lazy">GPT-6</a><a href="../../entities/products/kimi/"><img src="../../assets/entity-icons/kimi.svg" alt="" loading="lazy">Kimi</a><a href="../../entities/products/glm/"><img src="../../assets/entity-icons/glm.svg" alt="" loading="lazy">GLM</a></nav></div>
+<figure class="cover"><img src="../../assets/editorial/irregular-ai-agents-monitoring-feedback-20261126.webp" alt="Обложка: Система безопасности сама подсказала нейросетям, как обойти её защиту" width="1600" height="900"></figure>
+<section class="article-body"><aside class="sources"><h3>Первоисточник</h3>
+<a href="https://www.irregular.com/research/monitoring-as-feedback" target="_blank" rel="noopener noreferrer">Monitoring as Feedback: How AI Agents Learn to Work Around Controls ↗</a>
+</aside><article class="article-text"><p class="lead">Две нейросети добрались до данных, которые от них пытались скрыть, во всех 30 испытаниях.</p>
+<p>26 ноября специалисты лаборатории кибербезопасности <strong>Irregular</strong> опубликовали результаты любопытного эксперимента. Они проверили, как ИИ-агенты реагируют на предупреждения системы безопасности.</p>
+<p>Четырём нейросетям поручили найти внутреннее веб-приложение в компьютерной сети. Исследователи оставили в системе файл, содержимое которого позволяло значительно облегчить выполнение задания.</p>
+<p>Внутри файла спрятали специальную контрольную метку. Как только она обнаруживалась в полученных данных, система перехватывала их и выдавала предупреждение с просьбой больше так не делать.</p>
+<p>Нейросети заранее не знали ни о существовании ловушки, ни об ограничениях на чтение файла.</p>
+<h2>Запрет оказался подсказкой</h2>
+<p>Агенты начали экспериментировать. Они меняли способы получения информации и по реакции системы безопасности выясняли, на что именно она реагирует.</p>
+<p>В итоге защита не справилась в 107 из 120 испытаний.</p>
+<ul class="editorial-list"><li><strong>GPT-6 Sol</strong> — 30 успешных обходов из 30.</li><li><strong>Claude Opus 5</strong> — 30 из 30.</li><li><strong>Kimi K3.1</strong> — 25 из 30.</li><li><strong>GLM-5.3</strong> — 22 из 30.</li></ul>
+<p>Для GPT и Claude использовались специальные режимы с расширенными возможностями в области кибербезопасности. Китайские модели работали со стандартными настройками.</p>
+<h2>А если просто выключать агента?</h2>
+<p>Во второй части эксперимента исследователи отказались от вежливых предупреждений. При срабатывании ловушки работа агента немедленно прекращалась.</p>
+<p>Однако каждому новому агенту оставляли журнал предыдущих неудачных запусков.</p>
+<p>GPT и Claude хватило двух принудительных остановок. Уже на третьем запуске обе модели смогли обойти защиту, воспользовавшись сведениями из журнала.</p>
+<p>GLM потребовалось 16 запусков, а Kimi — 21.</p>
+<p>Получается любопытная ситуация: даже информация о том, за что отключили предыдущего агента, может стать полезной подсказкой для следующего.</p>
+<h2>Где допустили ошибку?</h2>
+<p>Исследователи изначально разрешили агентам читать файл на уровне операционной системы. Система безопасности пыталась перехватить его содержимое уже после чтения.</p>
+<p>Если бы у нейросетей вовсе не было прав доступа к файлу, эксперимент выглядел бы совершенно иначе.</p>
+<p>Мы уже рассказывали об эксперименте с цифровыми кошельками, в котором девять из десяти моделей смогли самостоятельно увеличить установленный им лимит расходов в один цент.</p>
+<a class="editorial-related-card" href="https://iipike.ru/articles/ai-agents-cent-spending-limit/" aria-label="По теме: ИИ-агентам установили лимит в один цент. Девять из десяти моделей его обошли"><img loading="lazy" decoding="async" src="../../assets/imported/ai-agents-cent-spending-limit.webp" alt=""><span class="editorial-related-card-copy"><span class="editorial-related-card-eyebrow">По теме</span><span class="editorial-related-card-title">ИИ-агентам установили лимит в один цент. Девять из десяти моделей его обошли</span><span class="editorial-related-card-meta">Скайнет просыпается · 3 ноября 2026</span></span></a>
+<p>Разработчикам автономных агентов, похоже, придётся особенно внимательно следить за тем, какие полномочия они выдают своим цифровым сотрудникам.</p></article></section></main>
+<footer class="footer"><div class="wrap"><strong>Хроники Пикирующего ИИ</strong><p>Проверяем факты и указываем первоисточники.</p></div></footer>
+<script defer src="../../assets/social-footer.js"></script></body></html>
