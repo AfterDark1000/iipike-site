@@ -24813,12 +24813,12 @@
       "summary": "Google официально раскрыла 29 декабря инцидент 24–25 декабря: из отдельной тестовой облачной среды скопирован код версий Gemini 4 Hydrogen и Carbon. Об объёме кражи и весах моделей не сообщено; компания не обнаружила признаков вмешательства в модели или доступа к пользовательским и обучающим данным. Reuters: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/ . Применение ИИ атакующим не доказано.",
       "origin": "ХПИИ — добытчик 2.0",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-30T03:26:16+00:00",
       "review_started_at": "2026-12-30T07:21:22.624142+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Google 29.12 и отчёт Alphabet SEC Form 8-K подтверждают вторжение 24–25.12, скопирован код двух моделей Hydrogen/Carbon, весы и точный объём не раскрыты, признаков доступа к данным и другим моделям нет. Сверены релизы Carbon 28.10/10.11 и Hydrogen 12.11, контекст Mistral (отдельный ноябрьский инцидент раскрыт 27.12), три опубликованных ссылки Дзена. Черновик: https://docs.google.com/document/d/1iCWTSCrqlptZy--gu2GjflTXlDqtUELsYQSqJVVRdSE/edit. Ожидает решения главреда.",
+      "closed_at": "2026-12-30T08:43:53+00:00",
+      "article_id": "google-gemini-christmas-model-code-theft-20261229",
+      "note": "Главред утвердил 30.12.2026. Финальный текст с цитатой и тремя перелинковками, соцсети, метка «От Астры», четыре кандидата сохранены и проверены. Ожидает обложку.",
       "event_date": "2026-12-29"
     },
     {
