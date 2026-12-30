@@ -18715,12 +18715,12 @@
       "summary": "9 декабря: законопроект TRACE Act. Проверить точные критерии идентификации и сферу применения; инициатива прежде всего касается мощных моделей и инструментов, связанных со странами, которые США считают противниками.",
       "origin": "ХПИИ — добытчик новостей",
       "priority": "high",
-      "status": "in_review",
+      "status": "approved",
       "added_at": "2026-12-11T02:09:00+00:00",
       "review_started_at": "2026-12-30T10:25:20.765853+00:00",
-      "closed_at": null,
-      "article_id": null,
-      "note": "Проверены H.R.11301 (09.12, только внесён и передан в комитет, GovInfo; не все открытые модели), письмо OIF 16.12 и закрытие подписей, первичная позиция OSI 22.12, официальный отчёт Hugging Face 16.07. Коалиция 23.12 по Semafor через TNW 25.12; исходный Semafor и X не открылись, имена подписантов атрибутированы TNW. 3.01 заканчивается 119-й Конгресс. №1460 — связанный вторичный участник группы trace_act_open_models_20261216, включён в текст. Черновик https://docs.google.com/document/d/1o7hNahiAFrJnx8ITLKoae6ft93aMJfXlVXKiuOgY3E4/edit . Ожидает утверждения главреда."
+      "closed_at": "2026-12-30T10:32:58+00:00",
+      "article_id": "trace-act-open-models-identity-coalition-20261223",
+      "note": "Проверены H.R.11301 (09.12, только внесён и передан в комитет, GovInfo; не все открытые модели), письмо OIF 16.12 и закрытие подписей, первичная позиция OSI 22.12, официальный отчёт Hugging Face 16.07. Коалиция 23.12 по Semafor через TNW 25.12; исходный Semafor и X не открылись, имена подписантов атрибутированы TNW. 3.01 заканчивается 119-й Конгресс. №1460 — связанный вторичный участник группы trace_act_open_models_20261216, включён в текст. Черновик https://docs.google.com/document/d/1o7hNahiAFrJnx8ITLKoae6ft93aMJfXlVXKiuOgY3E4/edit . Главред утвердил финальную редакцию 30.12; соцверсии, кандидаты и метка Астры сохранены. Ожидает обложку."
     },
     {
       "id": "n-3ac70b86c0c6f108",
@@ -21939,12 +21939,12 @@
       "summary": "16 декабря 2026. Инициатива Open Intelligence Foundation призывает отклонить законопроект H.R. 11301, ссылаясь на Первую поправку; тема вышла в топ Hacker News (свыше 1100 баллов). В тот же день в топ HN попал open-source проект **Opensky** — бесплатная альтернатива OpenAI Skydive, а также **AMDA** (Show HN: запуск CUDA-бинарников на GPU AMD без ROCm, чистый Rust, 10 МБ).",
       "origin": "ХПИИ — добытчик Gemini",
       "priority": "normal",
-      "status": "queued",
+      "status": "approved",
       "added_at": "2026-12-17T11:02:45+00:00",
       "review_started_at": null,
-      "closed_at": null,
-      "article_id": null,
-      "note": "",
+      "closed_at": "2026-12-30T10:32:58+00:00",
+      "article_id": "trace-act-open-models-identity-coalition-20261223",
+      "note": "Объединено с №1249, article_id=trace-act-open-models-identity-coalition-20261223",
       "event_date": "2026-12-16"
     },
     {
