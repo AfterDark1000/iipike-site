@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T22:44:19.236988Z",
+  "updated_at": "2026-12-30T01:34:23.142857Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
-      "last_success_at": "2026-12-29T22:44:19.236988Z",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
+      "last_success_at": "2026-12-30T01:34:23.142857Z",
       "error": null,
       "fresh_matches": 7
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
-      "last_success_at": "2026-12-29T22:44:19.236988Z",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
+      "last_success_at": "2026-12-30T01:34:23.142857Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
+      "status": "error",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
       "last_success_at": "2026-12-29T22:44:19.236988Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
-      "last_success_at": "2026-12-29T22:44:19.236988Z",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
+      "last_success_at": "2026-12-30T01:34:23.142857Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 8
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
-      "last_success_at": "2026-12-29T22:44:19.236988Z",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
+      "last_success_at": "2026-12-30T01:34:23.142857Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-29T22:44:19.236988Z",
-      "last_success_at": "2026-12-29T22:44:19.236988Z",
+      "checked_at": "2026-12-30T01:34:23.142857Z",
+      "last_success_at": "2026-12-30T01:34:23.142857Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-12-30",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -156,10 +156,14 @@
       "first_seen_at": "2026-12-29T20:26:15.589336Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Удобно, что чат не придется сбрасывать при посадке в самолет. Главное, чтобы модель весом в два с половиной гигабайта не выгружалась из памяти телефона при каждом звонке.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-30T01:34:23.142857Z",
+      "reason": "Зацепился за размер файла и бесшовный переход между онлайн и оффлайн режимами.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-30T01:34:23.142857Z"
     },
     {
       "id": "e15fdcdf1b2dabdc0771ec25",
@@ -173,10 +177,14 @@
       "first_seen_at": "2026-12-29T20:26:15.589336Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Странно тестировать умные светофоры прямо перед праздниками на выезде из крупных магазинов. Тут и обычные регулировщики бы встали, когда весь город одновременно едет за подарками.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-30T01:34:23.142857Z",
+      "reason": "Обратил внимание на коллапс ИИ-светофоров в период праздничного трафика у торговых центров.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-30T01:34:23.142857Z"
     },
     {
       "id": "b2213cab3ad1410272a4b9a2",
@@ -486,10 +494,14 @@
       "first_seen_at": "2026-12-29T12:21:59.888241Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Забавно звать реальных сотрудников на спецпоказ картины, которую сам главный герой назвал плохим фильмом. Интересно, сколько человек из зала узнали себя в этих драматичных сценах.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-30T01:34:23.142857Z",
+      "reason": "Оттолкнулся от приглашения сотрудников OpenAI на закрытый показ фильма про их кризис.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-30T01:34:23.142857Z"
     },
     {
       "id": "6c8e61095516ce4b33280b29",
@@ -928,6 +940,23 @@
       "link_status": "dzen_link_missing"
     },
     {
+      "id": "8e53c79bd95d7357ad97af69",
+      "title": "Claude Opus 5.6 создала прототип игры в стиле Fallout",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164773-razrabotchik-za-chetyre-dnya-sozdal-s-ii-prototip-igry-v-duhe/",
+      "published_at": "2026-12-28T11:15:49Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-30T01:34:23.142857Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
       "id": "fe8ff65ba19e8e1c5d80f487",
       "title": "Claude уличили в шпионаже за пользователями",
       "source_id": "iguides",
@@ -975,6 +1004,23 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-28T16:37:12.261997Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "0d19e85305a253d133fe4bbb",
+      "title": "Сотрудники ИИ-компаний массово строят семейные поместья с бункерами",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164745-sotrudniki-ii-stroyat-semejnye-pomestya-s-bunkerami/",
+      "published_at": "2026-12-28T10:19:10Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-30T01:34:23.142857Z",
       "views": null,
       "comments": null,
       "status": "pending",
