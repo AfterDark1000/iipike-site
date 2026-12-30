@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-30",
-  "source": "data/editorial_triage/requests/manual-astra-20261230-qwen-roundup.json",
+  "source": "data/editorial_triage/requests/manual-astra-20261230-evening-routes.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
-  "note": "Chief-approved collection transition; no publication.",
+  "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
     {
       "sequence": 55,
@@ -9528,6 +9528,74 @@
       "decision": "defer",
       "group": "ai_models_day_20261230",
       "group_primary": 1646
+    },
+    {
+      "sequence": 1647,
+      "pool_id": "n-e2cd39569fba1203",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1648,
+      "pool_id": "n-f4a3e8bf28a26c28",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1649,
+      "pool_id": "n-3d555aef275b1743",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1650,
+      "pool_id": "n-c00d83085579cd16",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1651,
+      "pool_id": "n-029fbfc7af58c229",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1652,
+      "pool_id": "n-d0e7df704230cf4f",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1653,
+      "pool_id": "n-943b088e4a7f36bf",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1654,
+      "pool_id": "n-ae1755249fa065a3",
+      "lane": "hold",
+      "decision": "linked_secondary",
+      "group": "ai_models_day_20261230",
+      "group_primary": 1646
+    },
+    {
+      "sequence": 1655,
+      "pool_id": "n-a22bfa4272c07438",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1656,
+      "pool_id": "n-e7eb93c2eace4583",
+      "lane": "long",
+      "decision": "full"
+    },
+    {
+      "sequence": 1657,
+      "pool_id": "n-b765b0a51d60e532",
+      "lane": "long",
+      "decision": "hot"
     }
   ]
 }
