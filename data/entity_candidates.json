@@ -2960,6 +2960,10 @@
         {
           "article_id": "openai-chatgpt-codex-sound-generation-20261223",
           "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "article_id": "claude-opus-scientific-data-omission-20261225",
+          "source_url": "https://x.com/nfusi/status/2136493754932400520"
         }
       ]
     },
@@ -3722,6 +3726,10 @@
         {
           "article_id": "claude-kevin-xu-2027-predictions-20261227",
           "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "article_id": "claude-opus-scientific-data-omission-20261225",
+          "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ]
     },
@@ -3761,6 +3769,19 @@
         {
           "article_id": "google-gemini-christmas-model-code-theft-20261229",
           "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+        }
+      ]
+    },
+    {
+      "key": "proteo-r2",
+      "name": "Proteo-R2",
+      "company": "stanford-university",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "claude-opus-scientific-data-omission-20261225",
+          "source_url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
         }
       ]
     }
