@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 2 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 535
+**В очереди:** 3 · **Готовы:** 3 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 535
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -12,8 +12,9 @@
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/human-ai-collective-creativity-story-experiment-20261208.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 12:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/human-ai-collective-creativity-story-experiment-20261208.webp) |
-| **2** | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 14:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
+| **1** | [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/human-ai-collective-creativity-story-experiment-20261208.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 12:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/human-ai-collective-creativity-story-experiment-20261208.webp) |
+| **2** | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 14:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
+| **3** | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 16:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -21,7 +22,7 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 29.12.2026 15:56 | Нет |
+| [OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-holiday-resets-user-demands-20261230.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 12:10 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
