@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261230-1643-approve-v2.json",
+  "request_sha256": "d3c78d2d955ee3f4b37746f4894be9e9c232f9c5d870eeae1b5a284b5118e5cc",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-00e35525c755b9f4",
+  "pool_sequence": 1643,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-30T11:07:56.867118+00:00",
+  "note": "Астра: первоисточник arXiv:2612.40708 (24.12) проверен. Черновик «Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую» https://docs.google.com/document/d/1FSz-QTEcalb7-WvYA9A9jc20OJ6DQpaL4PGXWEcFyY8/edit?usp=drivesdk. Проверены 720 сценариев на модель, 20.3% Grok, 0.4% GPT-6 Luna, 9% среднее, 17.3→0.8% при запрете, отдельные сценарии DeepSeek, MiMo. Главред утвердил 30.12; финальная редакция, соцверсии, справочник кандидатов и метка Астры проверены. Ждёт обложку.",
+  "merged_members": []
+}
