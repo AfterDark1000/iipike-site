@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "d72eeb5171b0cfb52d6b3ac226daa67432a1da53",
-  "source_blob_sha": "a5a561860bdfbdd84880afe491bfcff81a01156b",
+  "source_commit": "9a40537240b1ef648773dff74b00fca151bd8be5",
+  "source_blob_sha": "1be67f122643ed2bf6f2410db30a935a9abbfb27",
   "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b342da515365648fa5b707b",
+      "title": "ИИ-Деда Мороза попросили закрыть папину ипотеку",
+      "dzen_url": "https://dzen.ru/a/azQtpRU2Vkj6W3B7",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей...",
+      "published_at_utc": "2026-12-30T04:57:26+00:00"
+    },
     {
       "dzen_id": "6b3171b5df70010cca0d52e3",
       "title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
