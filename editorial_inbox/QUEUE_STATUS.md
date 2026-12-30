@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 537
+**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 537
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -15,6 +15,7 @@
 | **1** | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 15:52 (Усть-Катав)**; пауза до 30.12.2026 15:40 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
 | **2** | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 17:52 (Усть-Катав)**; пауза до 30.12.2026 15:40 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
 | **3** | [На Рождество хакер украл код двух нейросетей Google](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-christmas-model-code-theft-20261229.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 19:52 (Усть-Катав)**; пауза до 30.12.2026 15:40 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-christmas-model-code-theft-20261229.webp) |
+| **4** | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wyoming-ai-cyberattacks-emergency-20261228.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 21:52 (Усть-Катав)**; пауза до 30.12.2026 15:40 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -22,8 +23,8 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wyoming-ai-cyberattacks-emergency-20261228.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 14:28 | Нет |
 | [Учёные доверили Claude научные данные и обнаружили, что часть из них пропала](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-opus-scientific-data-omission-20261225.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 15:04 | Нет |
+| [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cryptographers-ai-research-restrictions-open-letter-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 15:16 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
