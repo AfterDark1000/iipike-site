@@ -76,23 +76,25 @@
 @media(max-width:700px){.home-lab-886 .logo .home2-brand-mark{width:52px;height:52px}}
 
 
-/* Quiet navigation accents: no geometry changes, no permanent multicolour menu. */
-.home-lab-886 .home-menu a,.home-lab-886 .rubric-navigation a{
+/* Quiet navigation accents: the visible highlight is also the actual hit area. */
+.home-lab-886.home-v1 .home-menu{gap:4px 4px}
+.home-lab-886.home-v1 .rubric-navigation{gap:6px;padding:7px 0}
+.home-lab-886.home-v1 .home-menu a,.home-lab-886.home-v1 .rubric-navigation a{
  --nav-accent:#88482d;--nav-wash:#eaded0;
- border-radius:3px;transition:color .14s ease,background-color .14s ease,box-shadow .14s ease
+ display:inline-flex;align-items:center;flex:none;padding:5px 9px;border-radius:4px;
+ text-decoration:none;cursor:pointer
 }
 .home-lab-886 .rubric-navigation a[href$="/skynet/"]{--nav-accent:#934b42;--nav-wash:#ecdeda}
 .home-lab-886 .rubric-navigation a[href$="/what-are-you-doing/"]{--nav-accent:#8a662b;--nav-wash:#eee5cf}
 .home-lab-886 .rubric-navigation a[href$="/quotes/"]{--nav-accent:#74536d;--nav-wash:#e9dfe7}
 .home-lab-886 .rubric-navigation a[href$="/made-with-ai/"]{--nav-accent:#3d6855;--nav-wash:#e0e7dd}
 .home-lab-886 .rubric-navigation a[href$="/news/"]{--nav-accent:#48667e;--nav-wash:#dfe7eb}
-.home-lab-886 .home-menu a:hover,.home-lab-886 .rubric-navigation a:hover{
- color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash)
+.home-lab-886.home-v1 .home-menu a:is(:hover,:focus-visible),
+.home-lab-886.home-v1 .rubric-navigation a:is(:hover,:focus-visible){
+ color:var(--nav-accent);background-color:var(--nav-wash);
+ box-shadow:inset 0 -2px 0 var(--nav-accent)
 }
-.home-lab-886 .home-menu a:focus-visible,.home-lab-886 .rubric-navigation a:focus-visible{
- color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash);
- outline:2px solid var(--nav-accent);outline-offset:4px
-}
-@media(prefers-reduced-motion:reduce){
- .home-lab-886 .home-menu a,.home-lab-886 .rubric-navigation a{transition:none}
+.home-lab-886.home-v1 .home-menu a:focus-visible,
+.home-lab-886.home-v1 .rubric-navigation a:focus-visible{
+ outline:2px solid var(--nav-accent);outline-offset:-2px
 }
