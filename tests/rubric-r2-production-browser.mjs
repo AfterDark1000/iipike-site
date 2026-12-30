@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {createServer} from "node:http";
-import {mkdtemp,readFile,rm} from "node:fs/promises";
+import {mkdtemp,readFile,rm,mkdir,writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import {join,resolve} from "node:path";
 import {pathToFileURL} from "node:url";
@@ -136,6 +136,58 @@ try{
   try{
     await call("Network.setBlockedURLs",{urls:["https://*"]});
     const origin="http://127.0.0.1:"+server.address().port;
+    // Isolated design snapshot for chief editor approval; no production homepage changes.
+    if(process.env.HOME_886_PREVIEW_DIR){
+      const output=process.env.HOME_886_PREVIEW_DIR;
+      await mkdir(output,{recursive:true});
+      for(const width of [320,390,701,768,900,1000,1440]){
+        await call("Emulation.setDeviceMetricsOverride",{width,height:844,deviceScaleFactor:1,mobile:false});
+        const url=origin+"/lab/design/home-2/";
+        await call("Page.navigate",{url});
+        await until("homepage lab "+width,()=>evaluate(`location.href===${JSON.stringify(url)}&&document.readyState==="complete"&&!!document.querySelector(".home2-focus-grid")`));
+        const s=await evaluate(`(async()=>{const imgs=[...document.querySelectorAll("main img")];await Promise.all(imgs.map(async im=>{im.loading="eager";try{await im.decode()}catch{}}));return {overflow:document.documentElement.scrollWidth>innerWidth,focus:[...document.querySelectorAll(".home2-focus-card")].map(a=>a.dataset.rubric),fresh:[...document.querySelectorAll(".home2-lead,.home2-story")].map(a=>a.href),sections:[...document.querySelectorAll("main section[id]")].map(e=>e.id),images:imgs.every(im=>im.naturalWidth>0),columns:getComputedStyle(document.querySelector(".home2-focus-grid")).gridTemplateColumns.split(" ").length,promises:document.querySelectorAll('main a[href*="promises/"]').length,headings:document.querySelectorAll("main h1").length}})()`);
+        assert.ok(!s.overflow&&s.images,"lab images and layout fit "+width);
+        const brand=await evaluate(`(async()=>{const im=document.querySelector("header .logo .home2-brand-mark");if(!im)return null;await im.decode();return {width:im.naturalWidth,height:im.naturalHeight,clip:getComputedStyle(im).clipPath,badge:!!document.querySelector("header .logo .badge"),favicon:document.querySelector('link[rel="icon"]')?.getAttribute("href"),size:im.getBoundingClientRect().width}})()`);
+        assert.ok(brand&&brand.width===256&&brand.height===256&&!brand.badge&&brand.clip.startsWith("ellipse(")&&brand.favicon.endsWith("assets/icon.svg"));
+        assert.equal(brand.size,width<=700?52:56);
+        assert.deepEqual(s.focus,["skynet","what-are-you-doing","quotes","made-with-ai","news"]);
+        assert.deepEqual(s.sections,["focus","archive","short-news","dossier"]);
+        assert.equal(s.fresh.length,5);assert.equal(new Set(s.fresh).size,5);
+        assert.equal(s.promises,0);assert.equal(s.headings,1);assert.equal(s.columns,width<=700?1:width<=1000?6:5);
+        if(width>700&&width<=1000){
+          const grid=await evaluate(`(()=>{const g=document.querySelector(".home2-focus-grid"),box=g.getBoundingClientRect(),cards=[...g.children].map(c=>{const r=c.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,width:r.width}});return {left:box.left,right:box.right,cards}})()`);
+          const c=grid.cards;
+          assert.ok(c[0].top===c[1].top&&c[1].top===c[2].top&&c[3].top===c[4].top&&c[3].top>c[0].top,"tablet 3+2 rows");
+          assert.ok(Math.abs(c[3].left-grid.left)<1&&Math.abs(c[4].right-grid.right)<1&&Math.abs(c[3].width-c[4].width)<1&&c[3].width>c[0].width,"tablet second row fills both halves");
+        }
+        if(width===390||width===768||width===1440){
+          const {cssContentSize}=await call("Page.getLayoutMetrics");
+          const {data}=await call("Page.captureScreenshot",{format:"png",captureBeyondViewport:true,clip:{x:0,y:0,width:cssContentSize.width,height:cssContentSize.height,scale:1}});
+          await writeFile(join(output,width===390?"mobile.png":width===768?"tablet.png":"desktop.png"),Buffer.from(data,"base64"));
+        }
+        if(width===1440){
+          const selectors=[".home-menu a:first-child",...["skynet","what-are-you-doing","quotes","made-with-ai","news"].map(key=>'.rubric-navigation a[href$="/'+key+'/"]')];
+          const colors=[];
+          await evaluate("window.scrollTo(0,0)");
+          for(const selector of selectors){
+            await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:1,y:1});
+            const snapshot=()=>evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);const probe=document.createElement("span");probe.style.color=s.getPropertyValue("--nav-accent").trim();probe.style.backgroundColor=s.getPropertyValue("--nav-wash").trim();document.body.append(probe);const p=getComputedStyle(probe),expectedColor=p.color,expectedBg=p.backgroundColor;probe.remove();return {x:r.x+r.width/2,y:r.y+r.height/2,w:r.width,h:r.height,color:s.color,bg:s.backgroundColor,expectedColor,expectedBg,hover:a.matches(":hover"),mediaHover:matchMedia("(hover:hover)").matches,hit:a.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}})()`);
+            const before=await until("menu reset "+selector,async()=>{const s=await snapshot();return !s.hover&&s.color!==s.expectedColor&&s.bg!==s.expectedBg?s:null},3000);
+            assert.ok(before.hit,"navigation link is visible: "+JSON.stringify({selector,before}));
+            await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:before.x,y:before.y});
+            await sleep(200);
+            console.log("Menu hover diagnostic",selector,await snapshot());
+            const after=await until("menu accent "+selector,async()=>{const s=await snapshot();return s.hover&&s.color===s.expectedColor&&s.bg===s.expectedBg?s:null},3000);
+            assert.ok(after.color!==before.color&&after.bg!==before.bg&&after.w===before.w&&after.h===before.h,"subtle menu hover without reflow: "+JSON.stringify({selector,before,after}));
+            colors.push(after.color);
+          }
+          assert.equal(new Set(colors).size,selectors.length,"distinct accent colours");
+          const {data}=await call("Page.captureScreenshot",{format:"png",clip:{x:0,y:0,width:1425,height:180,scale:1}});
+          await writeFile(join(output,"hover.png"),Buffer.from(data,"base64"));
+        }
+        console.log("PASS homepage design lab",width,s);
+      }
+    }
     for(const pathname of ["/articles/","/rubrics/skynet/","/topics/agents/","/entities/companies/openai/","/briefs/"]){
       const url=origin+pathname;
       await call("Page.navigate",{url});
