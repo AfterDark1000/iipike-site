@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "request": "short-batch-20261230084641746.json",
+  "request_sha256": "1594fe7f700f8f43c069ad22ac907f43510ba0bd983004de089322be556cc51c",
+  "status": "reserved",
+  "count": 5,
+  "items": [
+    {
+      "pool_id": "n-054868e34e5dcf5e",
+      "pool_sequence": 1266,
+      "title": "В Европе хотят запретить нейросетям увольнять людей",
+      "source_url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+      "claimed_at": "2026-12-30T08:47:29+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-5d49fb6c0774efdf",
+      "pool_sequence": 1290,
+      "title": "В Новой Зеландии полностью сгенерированным песням закрывают дорогу в музыкальные чарты",
+      "source_url": "https://recordedmusic.co.nz/news/official-aotearoa-music-charts-adopts-principles-for-the-eligibility-of-recordings-developed-using-ai",
+      "claimed_at": "2026-12-30T08:47:29+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-652ecccee7e98fa2",
+      "pool_sequence": 1311,
+      "title": "GigaChat уже написал сотни отчётов за российских космонавтов на МКС",
+      "source_url": "https://scientica.ru/news/gigachat-na-mks-sekonomil-kosmonavtam-tysyachi-2026-12-11",
+      "claimed_at": "2026-12-30T08:47:29+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-f9ba7e8008eba964",
+      "pool_sequence": 1341,
+      "title": "Владелец дома рассказал, как Claude помогла ему сэкономить $1400 на налогах",
+      "source_url": "https://newscrawler.org/en/e/homeowner-used-claude-win-property-tax-appeal-cutting",
+      "claimed_at": "2026-12-30T08:47:29+00:00",
+      "worker": "hpii-short-editor"
+    },
+    {
+      "pool_id": "n-cbb044ab50205705",
+      "pool_sequence": 1346,
+      "title": "В РПЦ назвали грехом попытки наделить нейросеть личностью",
+      "source_url": "https://vz.ru/news/2026/12/13/1488267.html",
+      "claimed_at": "2026-12-30T08:47:29+00:00",
+      "worker": "hpii-short-editor"
+    }
+  ]
+}
