@@ -2787,6 +2787,10 @@
         {
           "article_id": "ai-models-day-20261224",
           "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        },
+        {
+          "article_id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
         }
       ]
     },
@@ -3730,6 +3734,10 @@
         {
           "article_id": "claude-opus-scientific-data-omission-20261225",
           "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "article_id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+          "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ]
     },
@@ -3782,6 +3790,19 @@
         {
           "article_id": "claude-opus-scientific-data-omission-20261225",
           "source_url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+        }
+      ]
+    },
+    {
+      "key": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+          "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ]
     }
