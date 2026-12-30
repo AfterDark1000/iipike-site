@@ -1301,6 +1301,42 @@
           "source_url": "https://www.irregular.com/research/monitoring-as-feedback"
         }
       ]
+    },
+    {
+      "key": "mozilla",
+      "name": "Mozilla",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "trace-act-open-models-identity-coalition-20261223",
+          "source_url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face"
+        }
+      ]
+    },
+    {
+      "key": "open-intelligence-foundation",
+      "name": "Open Intelligence Foundation",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "trace-act-open-models-identity-coalition-20261223",
+          "source_url": "https://openintelligence.foundation/protect-open-models/"
+        }
+      ]
+    },
+    {
+      "key": "open-source-initiative",
+      "name": "Open Source Initiative",
+      "status": "candidate",
+      "first_seen": "2026-12-30",
+      "evidence": [
+        {
+          "article_id": "trace-act-open-models-identity-coalition-20261223",
+          "source_url": "https://opensource.org/blog/the-trace-act-would-chill-open-source-development-stifle-competition"
+        }
+      ]
     }
   ],
   "products": [
