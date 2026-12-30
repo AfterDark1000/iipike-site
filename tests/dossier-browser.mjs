@@ -58,57 +58,49 @@ try{
   await call("Network.setBlockedURLs",{urls:["http://*","https://*"]});
   await call("Emulation.setDeviceMetricsOverride",{width:390,height:844,deviceScaleFactor:1,mobile:false});
   await call("Emulation.setEmulatedMedia",{features:[{name:"prefers-reduced-motion",value:"reduce"}]});
-  await call("Page.navigate",{url:pathToFileURL(resolve(process.argv[2])).href});
-  const stateExpr=String.raw`(()=>{
-    const g=document.getElementById("dossier");
-    if(!g)return null;
-    const t=g.querySelector(".dossier-showcase");
-    return {visible:!g.querySelector(".dossier-controls").hidden,
-      count:g.querySelector(".dossier-count").textContent,
-      prev:g.querySelector("[data-dossier-prev]").disabled,
-      next:g.querySelector("[data-dossier-next]").disabled,
-      left:t.scrollLeft, width:t.clientWidth, total:t.scrollWidth,
-      page:document.documentElement.scrollWidth,viewport:innerWidth,active:Array.from(g.querySelectorAll(".dossier-thumb")).findIndex(a=>a.getAttribute("aria-current")==="true"),n:g.querySelectorAll(".dossier-slide").length};
-  })()`;
-  const state=()=>evaluate(stateExpr);
-  await until("gallery initialized",async()=>{const s=await state();return s?.visible?s:null});
-  let s=await state();
-  console.log("initial",s);
-  assert.ok(s.n>=2);const n=s.n;assert.equal(s.count,"1 / "+n);assert.equal(s.prev,true);assert.equal(s.next,false);
-  assert.ok(s.total>s.width && s.page<=s.viewport,"gallery must not widen the article");
-  await evaluate('document.querySelector("[data-dossier-next]").click()');
-  async function expectFrame(number){
-    const expected=number+" / "+n;
-    let last;
-    try{
-      await until("frame "+number,async()=>{
-        last=await state();
-        return last?.count===expected && Math.abs(last.left-(number-1)*last.width)<=2 &&
-          last.prev===(number===1)&&last.next===(number===n)&&last.active===number-1?last:null;
-      },5000);
-    }catch(e){throw Error(e.message+"; last state "+JSON.stringify(last))}
-    console.log("frame",number,last);
+  const homeUrl=pathToFileURL(resolve(process.argv[2])).href;
+  const layout=()=>evaluate(String.raw`(()=>{
+    const g=document.getElementById("dossier"), f=document.querySelector(".home2-focus-grid");
+    if(document.readyState!=="complete"||!g||!f)return null;
+    const cards=[...f.querySelectorAll(".home2-focus-card")];
+    const boxes=cards.map(c=>{const r=c.getBoundingClientRect();return {top:Math.round(r.top),left:r.left,right:r.right,width:r.width}});
+    const logo=document.querySelector(".home2-brand-mark");
+    const dossier=g.querySelector(".home2-dossier-grid");
+    return {url:location.href,width:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth,
+      focus:boxes,focusWidth:f.clientWidth,rows:new Set(boxes.map(c=>c.top)).size,
+      dossier:g.querySelectorAll(".home2-dossier-item").length,
+      dossierHeight:g.offsetHeight,columns:getComputedStyle(dossier).gridTemplateColumns.split(" ").length,
+      logo:logo?.naturalWidth>0,clip:getComputedStyle(logo).clipPath,
+      promises:!!document.querySelector('a[href*="promises/"]'),
+      briefs:document.querySelectorAll(".brief-home-link").length,
+      fresh:document.querySelectorAll(".home2-lead,.home2-story").length};
+  })()`);
+  await call("Page.navigate",{url:homeUrl});
+  for(const width of [320,390,768,1000,1440]){
+    await call("Emulation.setDeviceMetricsOverride",{width,height:900,deviceScaleFactor:1,mobile:false});
+    const s=await until("homepage "+width,async()=>{const x=await layout();return x?.url===homeUrl&&x.width===width?x:null});
+    assert.ok(!s.overflow&&s.logo&&s.clip.startsWith("ellipse(")&&!s.promises,"approved homepage fits and logo is clipped");
+    assert.equal(s.focus.length,5);assert.equal(s.fresh,5);assert.equal(s.briefs,6);assert.equal(s.dossier,3);
+    assert.equal(s.rows,width<=700?5:width<=1000?2:1);
+    assert.equal(s.columns,width<=1000?1:3);
+    if(width>700&&width<=1000){
+      assert.equal(s.focus[0].top,s.focus[2].top);
+      assert.equal(s.focus[3].top,s.focus[4].top);
+      assert.ok(Math.abs(s.focus[3].width-s.focus[4].width)<2);
+      assert.ok(Math.abs(s.focus[4].right-s.focus[2].right)<2,"second tablet row fills width");
+    }
+    if(width===1440){
+      assert.ok(s.dossierHeight<400,"compact dossier");
+      const links=await evaluate('Array.from(document.querySelectorAll(".home-menu a,.rubric-navigation a")).map(a=>{const r=a.getBoundingClientRect(),s=getComputedStyle(a);return {x:r.left+3,y:r.top+3,bg:s.backgroundColor}})');
+      assert.equal(links.length,10);
+      for(let i=0;i<links.length;i++){
+        await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:links[i].x,y:links[i].y});
+        const hover=await until("navigation hover "+i,async()=>evaluate(`(()=>{const a=document.querySelectorAll(".home-menu a,.rubric-navigation a")[${i}];const s=getComputedStyle(a);return a.matches(":hover")&&s.boxShadow.includes("inset")?s.backgroundColor:null})()`));
+        assert.notEqual(hover,links[i].bg);
+      }
+    }
+    console.log("PASS homepage",width,s.rows,s.columns);
   }
-  await expectFrame(2);
-  await evaluate('document.querySelectorAll(".dossier-thumb")[0].click()');
-  await expectFrame(1);
-  await evaluate('document.querySelectorAll(".dossier-thumb")[1].click()');
-  await expectFrame(2);
-  await evaluate('document.querySelector(".dossier-showcase").dispatchEvent(new KeyboardEvent("keydown",{key:"Home",bubbles:true}))');
-  await expectFrame(1);
-  // Verify native scroll independently of buttons/keyboard.
-  await evaluate('(()=>{const t=document.querySelector(".dossier-showcase");t.scrollLeft=t.scrollWidth;})()');
-  await expectFrame(n);
-  await evaluate('document.querySelector("[data-dossier-prev]").click()');
-  await expectFrame(n-1);
-  console.log("PASS: Dossier manual navigation at 390px");
-  await call("Emulation.setDeviceMetricsOverride",{width:1440,height:900,deviceScaleFactor:1,mobile:false});
-  await until("desktop layout",async()=>{const v=await state();return v?.viewport===1440?v:null});
-  await evaluate('document.querySelectorAll(".dossier-thumb")[0].click()');
-  await expectFrame(1);
-  const desktop=await evaluate('(()=>{const g=document.getElementById("dossier");return {height:g.offsetHeight,cover:g.querySelector(".dossier-card-art").offsetHeight,wide:document.documentElement.scrollWidth>innerWidth}})()');
-  console.log("desktop showcase",desktop);
-  assert.ok(desktop.height<500&&!desktop.wide,"desktop showcase must be compact");
   await call("Page.navigate",{url:pathToFileURL(resolve(process.argv[3])).href});
   const archiveExpr='(()=>{const g=document.querySelector(".dossier-archive .dossier-grid");if(!g)return null;const cards=Array.from(g.querySelectorAll(".dossier-card"));return {n:cards.length,columns:getComputedStyle(g).gridTemplateColumns.split(" ").length,empty:cards.map(c=>{const art=c.querySelector(".dossier-card-art");return Math.abs(art.clientHeight-art.querySelector("img").clientHeight)})}})()';
   await until("archive document and stylesheet loaded",async()=>evaluate('document.readyState==="complete" && !!document.querySelector(".dossier-archive .dossier-grid")'));

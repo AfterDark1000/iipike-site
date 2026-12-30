@@ -5,14 +5,16 @@ from pathlib import Path
 import re
 from scripts.site_dossier import plan_home_dossier
 from scripts.home_images import plan_home_images
-from scripts.site_models_day import START as MODELS_START, END as MODELS_END, model_rows, home_section as models_section
-from scripts.site_rubrics import RUBRICS, publication_date, publication_date_caps, publication_sort_key, publication_label
+from scripts.site_models_day import START as MODELS_START, END as MODELS_END
+from scripts.site_rubrics import RUBRICS, publication_sort_key, publication_label
 
 START = "<!-- HPII_PUBLISHED_SECTION_START -->"
 END = "<!-- HPII_PUBLISHED_SECTION_END -->"
 FOCUS_START = "<!-- HPII_FOCUS_SECTION_START -->"
 FOCUS_END = "<!-- HPII_FOCUS_SECTION_END -->"
 FOCUS_PATH = "data/home_focus.json"
+FOCUS_RUBRICS = ("skynet", "what-are-you-doing", "quotes", "made-with-ai", "news")
+COVER_PATTERN = re.compile(r"assets/[a-zA-Z0-9_/-]+\.(?:webp|png|jpg|jpeg|svg)\Z")
 ID_PATTERN = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 
 
@@ -49,133 +51,107 @@ def load_focus_items(root):
     return items
 
 
-def active_focus_ids(records, focus_items):
-    by_id = {row["id"]: row for row in records}
-    return [item["id"] for item in focus_items
-            if item["id"] in by_id and
-            by_id[item["id"]].get("url") == "articles/" + item["id"] + "/" and
-            by_id[item["id"]].get("cover", "").startswith("assets/")]
+def public_home_rows(records):
+    """The publisher passes only the canonical public catalog (including the
+    atomically staged new article). Never consult drafts, the pool or old pins."""
+    return [row for row in sorted_published(records)
+            if ID_PATTERN.fullmatch(row.get("id", "")) and
+            row.get("url") == "articles/" + row["id"] + "/" and
+            COVER_PATTERN.fullmatch(row.get("cover", "")) and
+            row.get("rubric", "news") in FOCUS_RUBRICS]
 
 
-def render_focus_section(records, focus_items):
-    """Only already published first-party records can appear in curated picks."""
-    by_id = {row["id"]: row for row in records}
+def latest_by_rubric(records):
+    latest = {}
+    for row in public_home_rows(records):
+        latest.setdefault(row.get("rubric", "news"), row)
+    return [latest[key] for key in FOCUS_RUBRICS if key in latest]
+
+
+def image(row, *, eager=False):
+    return ('<img src="' + escape(row["cover"], quote=True) +
+            '" alt="Обложка: ' + escape(row["title"], quote=True) +
+            '" width="640" height="360" loading="' + ("eager" if eager else "lazy") +
+            '"' + (' fetchpriority="high"' if eager else ' decoding="async"') + '>')
+
+
+def rubric(row):
+    return '<span class="home2-rubric">' + escape(RUBRICS[row.get("rubric", "news")]["name"]) + '</span>'
+
+
+def stamp(row):
+    return '<time class="home2-time">' + escape(publication_label(row)) + '</time>'
+
+
+def render_focus_section(records):
     cards = []
-    for item in focus_items:
-        sid = item["id"]
-        row = by_id.get(sid)
-        if not row or row.get("url") != "articles/" + sid + "/" or not (
-                isinstance(row.get("cover"), str) and row["cover"].startswith("assets/")):
-            continue
-        kind = item["kind"]
-        image_load = "eager" if not cards else "lazy"
+    selected = latest_by_rubric(records)
+    has_fresh = any(row["id"] not in {r["id"] for r in selected}
+                    for row in public_home_rows(records))
+    for row in selected:
         cards.append(
-            '<a class="home-focus-card home-focus-' + kind + '" href="' +
-            escape(row["url"], quote=True) + '">' +
-            '<span class="home-focus-image"><img src="' +
-            escape(row["cover"], quote=True) +
-            '" loading="' + image_load + '" alt="Обложка: ' +
-            escape(row["title"], quote=True) + '"></span>' +
-            '<span class="home-focus-body">' +
-            '<small class="home-focus-tag">' + escape(item["label"]) + '</small>' +
-            '<strong class="home-focus-title">' + escape(row["title"]) + '</strong>' +
-            '<span class="home-focus-date">' +
-            escape(publication_label(row)) + ' · ' +
-            escape(RUBRICS[row.get("rubric", "news")]["name"]) +
-            '</span></span><span class="home-focus-arrow" aria-hidden="true">↗</span></a>'
-        )
+            '<a class="home2-focus-card" data-rubric="' + row.get("rubric", "news") +
+            '" href="' + escape(row["url"], quote=True) + '">' +
+            image(row, eager=not cards and not has_fresh) +
+            '<span class="home2-focus-copy">' + rubric(row) +
+            '<strong class="home2-focus-title">' + escape(row["title"]) + '</strong>' +
+            stamp(row) + '</span></a>')
     if not cards:
         return ""
-    return '''  <section class="home-focus wrap" id="focus" aria-labelledby="home-focus-heading">
-    <div class="home-section-head">
-      <h2 id="home-focus-heading">В фокусе</h2>
-      <span class="home-focus-note">Выбор редакции</span>
-    </div>
-    <div class="home-focus-grid" data-count="''' + str(len(cards)) + '''">
-''' + "\n".join(cards) + '''
-    </div>
-  </section>'''
+    return (
+        '  <section class="wrap home2-block" id="focus" aria-labelledby="home2-focus-heading">\n'
+        '    <div class="home-section-head"><h2 id="home2-focus-heading">В фокусе</h2></div>\n'
+        '    <div class="home2-focus-grid" data-count="' + str(len(cards)) + '">\n'
+        + "\n".join(cards) + '\n    </div>\n  </section>')
 
 
-def render_home_section(records, focus_items=(), excluded=()):
-    """Return current first-party stories, avoiding duplication of pinned items."""
-    pinned = set(active_focus_ids(records, focus_items)) | set(excluded)
-    ordered = [row for row in sorted_published(records) if row["id"] not in pinned]
-    if not ordered:
-        ordered = sorted_published(records)
-    if not ordered:
-        raise ValueError("At least one published site article is required")
-    featured, others = ordered[0], ordered[1:5]
-    url = escape(featured["url"], quote=True)
-    art = escape(featured["cover"], quote=True)
-    title = escape(featured["title"])
-    brief = escape(featured["summary"])
-    rubric = escape(RUBRICS[featured.get("rubric", "news")]["name"].upper())
-    label = escape(publication_label(featured).upper())
-    related = "\n".join(
-        '<a class="home-site-post" href="' + escape(row["url"], quote=True) + '">'
-        '<img loading="lazy" alt="Обложка статьи" src="' + escape(row["cover"], quote=True) + '">'
-        '<span><h3>' + escape(row["title"]) + '</h3>'
-        '<small class="date">' + escape(publication_label(row))
-        + ' · ' + escape(RUBRICS[row.get("rubric", "news")]["name"]) + '</small>'
-        '<span class="home-site-read">Читать материал ↗</span></span></a>'
-        for row in others
-    )
+def render_home_section(records):
+    """Five most recent published stories not already in the focus strip."""
+    pinned = {row["id"] for row in latest_by_rubric(records)}
+    ordered = [row for row in public_home_rows(records) if row["id"] not in pinned][:5]
+    lead = ""
+    related = ""
+    if ordered:
+        row = ordered[0]
+        lead = ('<a class="home2-lead" href="' + escape(row["url"], quote=True) + '">' +
+                image(row, eager=True) + '<div class="home2-lead-copy">' + rubric(row) +
+                stamp(row) + '<h3>' + escape(row["title"]) + '</h3><p>' +
+                escape(row["summary"]) + '</p></div></a>')
+        related = "\n".join(
+            '<a class="home2-story" href="' + escape(r["url"], quote=True) + '">' +
+            image(r) + '<div>' + rubric(r) + '<h3>' + escape(r["title"]) +
+            '</h3>' + stamp(r) + '</div></a>' for r in ordered[1:])
     count = len(records)
-    return f'''  <section class="wrap home-feature" id="archive" aria-labelledby="home-feature-heading">
-    <div class="home-section-head home-feature-head">
-      <h2 id="home-feature-heading">Свежие публикации</h2>
-      <a class="home-text-link" href="articles/">Все {count} материалов <span aria-hidden="true">↗</span></a>
-    </div>
-    <a class="home-feature-link" href="{url}">
-      <div class="home-feature-image">
-        <img src="{art}" width="1672" height="941" alt="Обложка: {title}" loading="lazy">
-      </div>
-      <div class="home-feature-copy">
-        <span class="home-section-index">{label} / {rubric}</span>
-        <h3>{title}</h3>
-        <p>{brief}</p>
-        <span class="home-feature-cta">Читать материал <span aria-hidden="true">↗</span></span>
-      </div>
-    </a>
-    <div class="home-site-posts" aria-label="Другие материалы на сайте">
-{related}
-    </div>
-  </section>'''
+    grid = ('<div class="home2-fresh-grid">' + lead +
+            '<div class="home2-story-list">' + related + '</div></div>') if lead else ""
+    return (
+        '  <section class="wrap home2-block" id="archive" aria-labelledby="home2-fresh-heading">\n'
+        '    <div class="home-section-head"><h2 id="home2-fresh-heading">Свежие публикации</h2>'
+        f'<a class="home-text-link" href="articles/">Все {count} материалов ↗</a></div>\n'
+        + grid + '\n  </section>')
+
+
+def models_link():
+    return ('<div class="wrap home2-models" id="models-day">'
+            '<a href="models-of-day/">Подборки нейросетей <span aria-hidden="true">↗</span></a></div>')
 
 
 def plan_home(existing_html, records, *, root=None, generate=False, regenerate=frozenset()):
     """Plan canonical homepage HTML and optional new derivatives without writes."""
     if root is None:
         root = Path(__file__).resolve().parents[1]
-    focus_items = load_focus_items(root)
-    if focus_items:
-        # Fixed editorial layout: exactly one verified published story per rubric.
-        expected_rubrics = ("skynet", "news", "what-are-you-doing", "quotes")
-        by_id = {row["id"]: row for row in records}
-        for item, rubric in zip(focus_items, expected_rubrics):
-            sid = item["id"]
-            row = by_id.get(sid)
-            if not row or (row.get("rubric") != rubric
-                           or row.get("url") != "articles/" + sid + "/"
-                           or not isinstance(row.get("cover"), str)
-                           or not row["cover"].startswith("assets/")):
-                raise ValueError("Focus pick must be a published article of its rubric: " + sid)
-            if item["label"] != RUBRICS[rubric]["name"]:
-                raise ValueError("Focus pick label must equal its rubric name: " + sid)
     for first, last in ((START, END), (FOCUS_START, FOCUS_END)):
         if existing_html.count(first) != 1 or existing_html.count(last) != 1:
             raise ValueError("Homepage section boundaries must be unique: " + first)
     outputs = {}
     updated = existing_html
     models_enabled = MODELS_START in existing_html or MODELS_END in existing_html
-    excluded = {r['id'] for r in model_rows(records)} if models_enabled else set()
-    sections = [(START, END, render_home_section(records, focus_items, excluded)),
-                (FOCUS_START, FOCUS_END, render_focus_section(records, focus_items))]
+    sections = [(START, END, render_home_section(records)),
+                (FOCUS_START, FOCUS_END, render_focus_section(records))]
     if models_enabled:
         if existing_html.count(MODELS_START) != 1 or existing_html.count(MODELS_END) != 1:
             raise ValueError('Models-of-day section boundaries must be unique')
-        sections.append((MODELS_START, MODELS_END, models_section(records, active_focus_ids(records, focus_items))))
+        sections.append((MODELS_START, MODELS_END, models_link()))
     for first, last, section in sections:
         projected, images = plan_home_images(root, section, records, generate=generate,
                                             regenerate=regenerate)

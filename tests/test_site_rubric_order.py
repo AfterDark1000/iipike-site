@@ -7,7 +7,7 @@ import unittest
 from scripts.site_rubrics import RUBRICS, render_page, publication_sort_key, publication_label
 from itertools import groupby
 from scripts.site_rubrics import paginate_listing, listing_markup, listing_days, read_listing_pages
-from scripts.site_home import load_focus_items, update_home
+from scripts.site_home import latest_by_rubric, FOCUS_RUBRICS, update_home
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -57,17 +57,16 @@ class RubricOrderingTests(unittest.TestCase):
                 self.assertIn(f"Материалов: {len(records)}", html)
                 self.assertNotIn("Демонстрационный снимок", html)
 
-    def test_editorial_selection_is_published_one_per_rubric(self):
-        config = load_focus_items(ROOT)
-        self.assertEqual(len(config), 4)
-        by_id = {row["id"]: row for row in self.records}
-        expected_keys = ["skynet", "news", "what-are-you-doing", "quotes"]
-        self.assertEqual([by_id[entry["id"]]["rubric"] for entry in config],
-                         expected_keys)
+    def test_automatic_focus_is_latest_published_one_per_rubric(self):
+        rows = latest_by_rubric(self.records)
+        expected = [max((r for r in self.records if r.get("rubric", "news") == key),
+                        key=publication_sort_key) for key in FOCUS_RUBRICS
+                    if any(r.get("rubric", "news") == key for r in self.records)]
+        self.assertEqual(rows, expected)
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertEqual(update_home(html, self.records, root=ROOT), html)
-        for entry in config:
-            self.assertIn('href="articles/' + entry["id"] + '/"', html)
+        for row in rows:
+            self.assertIn('href="' + row["url"] + '"', html)
 
     def test_same_day_order_uses_hour_not_slug(self):
         rows = [
