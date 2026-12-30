@@ -168,6 +168,41 @@ jobs:
                   assert series_extras <= added, 'Series rebuild must not replace existing thumbnails'
                   verify_new_derivatives(Path('.'), series_extras)
                   exact.update(series_scope | series_extras)
+          # #886: the approved homepage-only rollout may introduce its exact
+          # renderer/test changes, the already approved laboratory logo and
+          # additive, canonical responsive derivatives. No article/feed/catalog,
+          # editorial data, directory or historical thumbnail edits are allowed.
+          home886_scope = {
+              'index.html', 'assets/site.css', 'assets/hpii-logo.webp',
+              'scripts/site_home.py', 'scripts/site_dossier.py', 'scripts/home_images.py',
+              'tests/test_homepage.py', 'tests/test_homepage_focus.py',
+              'tests/test_site_archive_order.py', 'tests/test_site_rubric_order.py',
+              'tests/test_models_day.py', 'tests/test_site_dossier.py',
+              'tests/test_approved_publisher.py', 'tests/dossier-browser.mjs',
+              'tests/test_search_indexing.py',
+              '.github/workflows/entity-directory-safety.yml',
+          }
+          home886_required = {'index.html', 'assets/site.css', 'assets/hpii-logo.webp',
+                              'scripts/site_home.py', 'scripts/site_dossier.py',
+                              'scripts/home_images.py', 'tests/test_homepage_focus.py'}
+          if home886_required <= set(changed):
+              from pathlib import Path
+              from scripts.home_images import is_home_derivative, verify_new_derivatives
+              from scripts.site_home import update_home
+              extras = set(changed) - home886_scope
+              if all(is_home_derivative(path) for path in extras):
+                  added = set(subprocess.check_output(
+                      ['git', 'diff', '--no-renames', '--diff-filter=A', '--name-only',
+                       'origin/main...HEAD'], text=True).splitlines())
+                  assert extras <= added, 'Homepage may add but never replace or delete thumbnails'
+                  assert 'assets/hpii-logo.webp' in added, 'New logo must be an addition'
+                  assert Path('assets/hpii-logo.webp').read_bytes() == subprocess.check_output(
+                      ['git', 'show', 'origin/main:lab/design/home-2/hpii-logo.webp'])
+                  rows = json.loads(Path('news.json').read_text(encoding='utf-8'))
+                  home = Path('index.html').read_text(encoding='utf-8')
+                  assert home == update_home(home, rows, root=Path('.')), 'Noncanonical homepage'
+                  verify_new_derivatives(Path('.'), extras)
+                  exact.update(home886_scope | extras)
           # Reviewed public tools landing page: only this exact navigation patch.
           tools_navigation_scope = {
               'tools/index.html', 'index.html', 'sitemap.xml',

@@ -16,7 +16,9 @@ class ModelsDayTests(unittest.TestCase):
         self.assertGreaterEqual(len(issues), 4)
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         section = home.split(START, 1)[1].split(END, 1)[0]
-        self.assertEqual(section.count('class="models-day-card"'), 3)
+        self.assertEqual(section.count('class="models-day-card"'), 0)
+        self.assertIn('href="models-of-day/"', section)
+        self.assertIn("Подборки нейросетей", section)
         self.assertEqual(home, update_home(home, rows, root=ROOT))
         archive = (ROOT / "models-of-day/index.html").read_text(encoding="utf-8")
         self.assertEqual(archive, render_archive(rows))
@@ -27,7 +29,7 @@ class ModelsDayTests(unittest.TestCase):
         self.assertNotIn("/lab/", archive)
         self.assertIn('id="models-day"', home)
         self.assertLess(home.index('id="short-news"'), home.index('id="models-day"'))
-        self.assertLess(home.index('id="models-day"'), home.index('id="dossier"'))
+        self.assertLess(home.index('id="dossier"'), home.index('id="models-day"'))
 
     def test_future_issue_and_unsafe_record(self):
         rows = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))

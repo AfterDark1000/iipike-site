@@ -16,6 +16,10 @@ ROLES = {
     "models": ((320, 480, 800), "(max-width: 700px) calc((100vw - 32px)*0.4), (max-width: 1320px) calc((100vw - 100px)/3), 407px"),
     "focus": ((240, 480, 640), "(max-width: 700px) calc((100vw - 44px)/2), (max-width: 1000px) calc((100vw - 62px)/2), (max-width: 1320px) calc((100vw - 118px)/4), 301px"),
     "dossier": ((480, 768, 1200), "(max-width: 760px) calc(100vw - 76px), 360px"),
+    "home2_focus": ((160, 320, 640), "(max-width: 700px) 104px, (max-width: 1000px) calc((100vw - 72px)/2), 207px"),
+    "home2_lead": ((480, 768, 1200), "(max-width: 700px) calc(100vw - 56px), (max-width: 1160px) calc((100vw - 84px)/2), 538px"),
+    "home2_story": ((160, 320, 640), "(max-width: 700px) 104px, (max-width: 1300px) 12vw, 156px"),
+    "home2_dossier": ((160, 320), "110px"),
     "switch": ((160, 240), "(max-width: 760px) 70px, 86px"),
 }
 
@@ -24,9 +28,11 @@ NAME = re.compile(r"[a-f0-9]{64}-[1-9][0-9]{0,3}x[1-9][0-9]{0,4}\.webp\Z")
 IMAGE = re.compile(r'<img\b[^>]*>')
 SRC = re.compile(r'\bsrc="([^"]+)"')
 ATTR = re.compile(r'\s(?:src|srcset|sizes|width|height|loading|fetchpriority|decoding)="[^"]*"')
-ROLE = re.compile(r'class="(home-feature-image|home-site-post|home-focus-image|models-day-card|dossier-card-art|dossier-thumb)(?:\s|")')
+ROLE = re.compile(r'class="(home-feature-image|home-site-post|home-focus-image|models-day-card|dossier-card-art|dossier-thumb|home2-focus-card|home2-lead|home2-story|home2-dossier-item)(?:\s|")')
 ROLE_MAP = dict(zip(("home-feature-image","home-site-post","home-focus-image","models-day-card","dossier-card-art","dossier-thumb"),
                     ("feature","small","focus","models","dossier","switch")))
+ROLE_MAP.update({"home2-focus-card":"home2_focus", "home2-lead":"home2_lead",
+                 "home2-story":"home2_story", "home2-dossier-item":"home2_dossier"})
 
 def enabled(root):
     """Missing config means OFF; malformed config fails safe, never blocks release."""
@@ -113,13 +119,15 @@ def plan_home_images(root, markup, records, *, generate=False, force=None, regen
             variants, new = cache[key]
             outputs.update(new)
             default,w,h = variants[0]
+            eager = role in ("feature", "home2_lead") or (
+                role == "home2_focus" and 'fetchpriority="high"' in tag)
             attrs = [
                 'src="'+default+'"',
                 'srcset="'+", ".join(url+" "+str(width)+"w" for url,width,_ in variants)+'"',
                 'sizes="'+html.escape(ROLES[role][1],quote=True)+'"',
                 'width="'+str(w)+'"', 'height="'+str(h)+'"',
-                'loading="'+("eager" if role=="feature" else "lazy")+'"',
-                'fetchpriority="high"' if role=="feature" else 'decoding="async"',
+                'loading="'+("eager" if eager else "lazy")+'"',
+                'fetchpriority="high"' if eager else 'decoding="async"',
             ]
             return ATTR.sub("",tag)[:-1]+" "+" ".join(attrs)+">"
         except Exception as error:

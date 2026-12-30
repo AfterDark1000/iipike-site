@@ -37,11 +37,11 @@ class FirstPartyChronologyTests(unittest.TestCase):
     def test_big_home_cover_uses_natural_proportions_without_letterboxing(self):
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         css = (ROOT / "assets/site.css").read_text(encoding="utf-8")
-        self.assertEqual(html.count('class="home-feature-image"'), 1)
-        self.assertIn('<div class="home-feature-image">', html)
+        self.assertEqual(html.count('class="home2-lead"'), 1)
+        self.assertIn('<a class="home2-lead"', html)
         self.assertNotIn('--feature-art', html)
         self.assertNotIn('background-image:var(--feature-art)', css)
-        rules = css.split(".home-feature-image img{", 1)[1].split("}", 1)[0]
+        rules = css.split(".home-v2 .home2-lead img{", 1)[1].split("}", 1)[0]
         self.assertIn("aspect-ratio:16/9", rules)
         self.assertIn("height:auto", rules)
         self.assertIn("object-fit:contain", rules)

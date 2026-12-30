@@ -145,7 +145,11 @@ class SearchIndexingTests(unittest.TestCase):
             self.assertEqual(app["url"], BASE + "/tools/prognoznik/")
             self.assertEqual(app["offers"]["price"], 0)
             self.assertNotIn("aggregateRating", app)
-            self.assertTrue((ROOT / app["downloadUrl"].removeprefix(BASE + "/")).is_file())
+            # The published extension now installs through its official
+            # Chrome Web Store listing, not a hand-installed repository ZIP.
+            store = "https://chromewebstore.google.com/detail/klifiknmlkggghbmcgldodpealmekjkh"
+            self.assertEqual(app["downloadUrl"], store)
+            self.assertIn(f'href="{store}"', page)
             self.assertIn(f"<loc>{url}</loc>", render_sitemap(self.records, root=ROOT))
 
     def test_sitemap_generation_is_up_to_date(self):

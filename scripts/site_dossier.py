@@ -46,38 +46,24 @@ def card(row,prefix=""):
             +'</span><span class="dossier-summary">'+escape(row["summary"])
             +'</span><span class="dossier-read">Читать материал ↗</span></span></a>')
 
-HOME_LIMIT = 6
+HOME_LIMIT = 3
 
 
-def home_section(records,ids):
-    rows=rows_for(records,ids)
+def home_section(records, ids):
+    rows = rows_for(records, ids)[:HOME_LIMIT]
     if not rows:
         return ""
-    visible=rows[:HOME_LIMIT]
-    slides="\n".join(
-        '<div class="dossier-slide" id="dossier-slide-'+str(i)+'">'+card(row)+'</div>'
-        for i,row in enumerate(visible,1))
-    navigation=""
-    if len(visible)>1:
-        thumbs="\n".join(
-            '<a class="dossier-thumb" href="#dossier-slide-'+str(i)+'" data-dossier-index="'+str(i-1)+
-            '" aria-label="Показать: '+escape(row["title"],quote=True)+'">'+
-            '<img loading="lazy" src="'+escape(row["cover"],quote=True)+'" alt="Обложка: '+escape(row["title"],quote=True)+'">'+
-            '<span>'+escape(row["title"])+'</span></a>'
-            for i,row in enumerate(visible,1))
-        navigation=(
-            '<div class="dossier-nav"><div class="dossier-thumbs" aria-label="Материалы Досье">'+thumbs+
-            '</div><div class="dossier-controls" hidden>'+
-            '<button type="button" data-dossier-prev aria-label="Предыдущий материал">←</button>'+
-            '<span class="dossier-count" aria-live="polite">1 / '+str(len(visible))+'</span>'+
-            '<button type="button" data-dossier-next aria-label="Следующий материал">→</button></div></div>'+
-            '<script defer src="assets/dossier-showcase.js"></script>')
-    return ('  <section class="wrap dossier-home" id="dossier" aria-labelledby="dossier-heading">\n'
-            '    <div class="dossier-head"><div><span class="dossier-label">ХПИИ / СПЕЦПРОЕКТ</span>'
-            '<h2 id="dossier-heading">Досье</h2><p>'+DESCRIPTION+'</p></div>'
-            '<a href="dossier/">Все материалы ↗</a></div>\n'
-            '    <div class="dossier-showcase" tabindex="0" aria-label="Витрина Досье">'+slides+'</div>\n'
-            +navigation+'\n  </section>')
+    cards = "\n".join(
+        '<a class="home2-dossier-item" href="' + escape(row["url"], quote=True) + '">'
+        '<img src="' + escape(row["cover"], quote=True) + '" alt="Обложка: ' +
+        escape(row["title"], quote=True) + '" width="640" height="360" loading="lazy" decoding="async">'
+        '<span><strong>' + escape(row["title"]) + '</strong><time class="home2-time">' +
+        escape(publication_label(row)) + '</time></span></a>'
+        for row in rows)
+    return ('<div class="wrap"><section class="home2-dossier" id="dossier" aria-labelledby="home2-dossier-heading">'
+            '<div class="home2-dossier-head"><h2 id="home2-dossier-heading">Досье</h2>'
+            '<a href="dossier/">Все материалы ↗</a></div><div class="home2-dossier-grid">' +
+            cards + '</div></section></div>')
 
 
 def plan_home_dossier(html,records,root,*,generate=False,regenerate=frozenset()):
