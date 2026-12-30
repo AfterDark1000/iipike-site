@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-night-20261230-04-checkpoint.json",
+  "request_sha256": "b0e8126e26781bf155034f340c4db48303597892dcbe1a32178d3ed917124278",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-501779953880397b",
+  "pool_sequence": 1419,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-30T19:41:00.038244+00:00",
+  "note": "Ночная смена 30–31.12: сохранён полный черновик обзора METR, AISI, Anthropic и OpenAI (№1419 + №907, №1450, №1507), фактчекинг и соцверсии проверены в отдельной папке Google Диска. Ожидается вычитка и явное утверждение главреда; не публиковать."
+}
