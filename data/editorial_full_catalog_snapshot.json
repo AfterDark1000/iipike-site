@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "cd88e35367824d0a95d0db7155eae9fa7de7247a",
-  "source_blob_sha": "5e5b3347be307266b5a87c94feac1f7629e375a7",
-  "snapshot_date": "2026-12-29",
+  "source_commit": "d72eeb5171b0cfb52d6b3ac226daa67432a1da53",
+  "source_blob_sha": "a5a561860bdfbdd84880afe491bfcff81a01156b",
+  "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "Два личных ИИ-помощника теперь могут сами договориться о встрече своих хозяев. Для этого им придётся обмениваться информацией о владельцах. 21 декабря Meta* запустила Muse Network. Владельцы персональных агентов Muse могут объединять их в сеть: приглашать помощников друзей, родственников и коллег. Нейросети ведут переговоры в фоне, даже если люди заняты своими делами. Каждый из участников сохраняет собственного помощ",
       "published_at_utc": "2026-12-29T08:01:07+00:00"
+    },
+    {
+      "dzen_id": "6b31562115365648fa490274",
+      "title": "За дружбу с нейросетью теперь просят $999 в месяц",
+      "dzen_url": "https://dzen.ru/a/azFWIRU2Vkj6SQJ0",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Американский стартап Friend превратил свой ИИ-кулон за $249 в подписку за $999 в месяц. За эти деньги нейросеть будет слушать разговоры владельца, запоминать их и сама писать ему сообщения в течение дня. За год такой друг обойдётся почти в 12 тысяч долларов. 22 декабря основатель Friend Ави Шиффман объявил о перезапуске сервиса. А 24 декабря в интервью Business Insider объяснил, почему установил именно такую цену. Fr",
+      "published_at_utc": "2026-12-30T02:00:56+00:00"
     },
     {
       "dzen_id": "6b3139adcfab582458d90c14",
