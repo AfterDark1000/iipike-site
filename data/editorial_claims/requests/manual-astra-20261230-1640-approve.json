@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-20261230-072100.json",
+  "pool_id": "n-a086fe2d2e529233",
+  "pool_sequence": 1640,
+  "claimed_at": "2026-12-30T07:21:22.624142+00:00",
+  "expected_note": "Google 29.12 и отчёт Alphabet SEC Form 8-K подтверждают вторжение 24–25.12, скопирован код двух моделей Hydrogen/Carbon, весы и точный объём не раскрыты, признаков доступа к данным и другим моделям нет. Сверены релизы Carbon 28.10/10.11 и Hydrogen 12.11, контекст Mistral (отдельный ноябрьский инцидент раскрыт 27.12), три опубликованных ссылки Дзена. Черновик: https://docs.google.com/document/d/1iCWTSCrqlptZy--gu2GjflTXlDqtUELsYQSqJVVRdSE/edit. Ожидает решения главреда.",
+  "note": "Главред утвердил 30.12.2026. Финальный текст с цитатой и тремя перелинковками, соцсети, метка «От Астры», четыре кандидата сохранены и проверены. Ожидает обложку.",
+  "human_authorized": true,
+  "article_id": "google-gemini-christmas-model-code-theft-20261229",
+  "story_sha": "dff1e069357f0af32e98f476aaf7558c79635bd3"
+}
