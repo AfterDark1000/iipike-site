@@ -7410,8 +7410,8 @@
     {
       "sequence": 1311,
       "pool_id": "n-652ecccee7e98fa2",
-      "decision": "short",
-      "lane": "short"
+      "decision": "reject_after_verification",
+      "lane": "hold"
     },
     {
       "sequence": 1312,

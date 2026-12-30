@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request": "short-reject-1311-20261230084855448.json",
+  "request_sha256": "1eeaf2b210032c1e6089d2d6fb7b7ed0d8a9f3c6371760290e81f808d94b622e",
+  "status": "closed_short",
+  "pool_id": "n-652ecccee7e98fa2",
+  "pool_sequence": 1311,
+  "lane": "hold",
+  "decision": "reject_after_verification",
+  "priority": "normal",
+  "pool_status": "rejected",
+  "reason": "stale",
+  "human_authorized": true,
+  "removed_candidate": null
+}
