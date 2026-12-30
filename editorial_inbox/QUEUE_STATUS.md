@@ -2,18 +2,17 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 539
+**В очереди:** 1 · **Готовы:** 0 · **Ждут интервал:** 1 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 4 · **Заблокированы:** 0 · **Опубликованы через site-first:** 540
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **30.12.2026 18:01 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **30.12.2026 20:16 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [На Рождество хакер украл код двух нейросетей Google](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/google-gemini-christmas-model-code-theft-20261229.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 20:07 (Усть-Катав)**; пауза до 30.12.2026 20:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-christmas-model-code-theft-20261229.webp) |
-| **2** | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wyoming-ai-cyberattacks-emergency-20261228.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 22:07 (Усть-Катав)**; пауза до 30.12.2026 20:01 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
+| **1** | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/wyoming-ai-cyberattacks-emergency-20261228.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 22:22 (Усть-Катав)**; пауза до 30.12.2026 22:16 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -30,6 +29,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [На Рождество хакер украл код двух нейросетей Google](https://iipike.ru/articles/google-gemini-christmas-model-code-theft-20261229/) | 30.12.2026 20:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-christmas-model-code-theft-20261229.webp) |
 | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://iipike.ru/articles/sam-altman-federal-ai-agency-intelligence-limits-20261223/) | 30.12.2026 18:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
 | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://iipike.ru/articles/irregular-ai-agents-monitoring-feedback-20261126/) | 30.12.2026 15:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
 | [OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ](https://iipike.ru/articles/openai-holiday-resets-user-demands-20261230/) | 30.12.2026 13:40 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-holiday-resets-user-demands-20261230.webp) |
