@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261230-1640-checkpoint.json",
+  "request_sha256": "8b964d34be3cb52340fc86339144b82a2500a7d41d82740ee0bebec9f708870e",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-a086fe2d2e529233",
+  "pool_sequence": 1640,
+  "pool_status": "in_review",
+  "claimed_at": "2026-12-30T07:21:22.624142+00:00",
+  "note": "Google 29.12 и отчёт Alphabet SEC Form 8-K подтверждают вторжение 24–25.12, скопирован код двух моделей Hydrogen/Carbon, весы и точный объём не раскрыты, признаков доступа к данным и другим моделям нет. Сверены релизы Carbon 28.10/10.11 и Hydrogen 12.11, контекст Mistral (отдельный ноябрьский инцидент раскрыт 27.12), три опубликованных ссылки Дзена. Черновик: https://docs.google.com/document/d/1iCWTSCrqlptZy--gu2GjflTXlDqtUELsYQSqJVVRdSE/edit. Ожидает решения главреда."
+}
