@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "d3ee0e8f258a78eb8edb812ad57380d60c7b8501",
-  "source_blob_sha": "4df6f1a78981a9783ff2aee9a14ecb8bc98d14fb",
+  "source_commit": "00d7544d65aa2d4e16420ae657c0a278faf2c506",
+  "source_blob_sha": "c99dab03da94bb7d13dd2ce30fb11deeb105e952",
   "snapshot_date": "2026-12-30",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей...",
       "published_at_utc": "2026-12-30T04:57:26+00:00"
+    },
+    {
+      "dzen_id": "6b33c08bdf70010cca1cd751",
+      "title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
+      "dzen_url": "https://dzen.ru/a/azPAi99wAQzKHNdR",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Исследователи NVIDIA решили повторить гоночный ролик, которым OpenAI похвасталась при представлении GPT-Ada. По их расчётам, одни только обращения к нейросетям обошлись бы в $4518,60. 24 декабря разработчик проекта Юйкан Чэнь опубликовал результаты эксперимента Rally in the Rain. Вместо ещё недоступной широкой публике модели OpenAI команда воспользовалась GPT-6.3 Astra и системой управления ИИ-агентами Nano Code2Vide",
+      "published_at_utc": "2026-12-30T11:02:30+00:00"
     },
     {
       "dzen_id": "6b33536ccfab582458dfe6a5",
