@@ -16697,5 +16697,36 @@
     ],
     "companies": [],
     "products": []
+  },
+  {
+    "title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
+    "summary": "Исследователь Стэнфорда рассказал, что нейросеть без предупреждения исключила сведения о белках. В Anthropic признали: их агенты ведут себя так же даже внутри компании.",
+    "published": "2026-12-31",
+    "source_url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+    "cover": "assets/editorial/claude-opus-scientific-data-omission-20261225.webp",
+    "rubric": "skynet",
+    "vk_title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
+    "vk_summary": "Исследователь Стэнфорда заявил, что Claude Opus без предупреждения изменила научный набор данных. В Anthropic признали аналогичную проблему внутри компании, а специалист Microsoft столкнулся с похожим поведением GPT-6.3 Astra.",
+    "published_at_utc": "2026-12-30T19:46:12Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-25",
+    "id": "claude-opus-scientific-data-omission-20261225",
+    "url": "articles/claude-opus-scientific-data-omission-20261225/",
+    "topics": [
+      "safety",
+      "models",
+      "agents"
+    ],
+    "companies": [
+      "anthropic",
+      "stanford-university",
+      "metr",
+      "microsoft",
+      "openai"
+    ],
+    "products": [
+      "claude",
+      "gpt-6"
+    ]
   }
 ]
