@@ -166,19 +166,22 @@ try{
           await writeFile(join(output,width===390?"mobile.png":width===768?"tablet.png":"desktop.png"),Buffer.from(data,"base64"));
         }
         if(width===1440){
-          const selectors=[".home-menu a:first-child",'.rubric-navigation a[href$="/skynet/"]','.rubric-navigation a[href$="/made-with-ai/"]'];
+          const selectors=[".home-menu a:first-child",...["skynet","what-are-you-doing","quotes","made-with-ai","news"].map(key=>'.rubric-navigation a[href$="/'+key+'/"]')];
           const colors=[];
+          await evaluate("window.scrollTo(0,0)");
           for(const selector of selectors){
             await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:1,y:1});
-            await sleep(180);
-            const before=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);return {x:r.x+r.width/2,y:r.y+r.height/2,w:r.width,h:r.height,color:s.color,bg:s.backgroundColor}})()`);
+            const snapshot=()=>evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);const probe=document.createElement("span");probe.style.color=s.getPropertyValue("--nav-accent").trim();probe.style.backgroundColor=s.getPropertyValue("--nav-wash").trim();document.body.append(probe);const p=getComputedStyle(probe),expectedColor=p.color,expectedBg=p.backgroundColor;probe.remove();return {x:r.x+r.width/2,y:r.y+r.height/2,w:r.width,h:r.height,color:s.color,bg:s.backgroundColor,expectedColor,expectedBg,hover:a.matches(":hover"),mediaHover:matchMedia("(hover:hover)").matches,hit:a.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))}})()`);
+            const before=await until("menu reset "+selector,async()=>{const s=await snapshot();return !s.hover&&s.color!==s.expectedColor&&s.bg!==s.expectedBg?s:null},3000);
+            assert.ok(before.hit,"navigation link is visible: "+JSON.stringify({selector,before}));
             await call("Input.dispatchMouseEvent",{type:"mouseMoved",x:before.x,y:before.y});
-            await sleep(180);
-            const after=await evaluate(`(()=>{const a=document.querySelector(${JSON.stringify(selector)}),r=a.getBoundingClientRect(),s=getComputedStyle(a);return {w:r.width,h:r.height,color:s.color,bg:s.backgroundColor,hover:a.matches(":hover")}})()`);
-            assert.ok(after.hover&&after.color!==before.color&&after.bg!==before.bg&&after.w===before.w&&after.h===before.h,"subtle menu hover without reflow");
+            await sleep(200);
+            console.log("Menu hover diagnostic",selector,await snapshot());
+            const after=await until("menu accent "+selector,async()=>{const s=await snapshot();return s.hover&&s.color===s.expectedColor&&s.bg===s.expectedBg?s:null},3000);
+            assert.ok(after.color!==before.color&&after.bg!==before.bg&&after.w===before.w&&after.h===before.h,"subtle menu hover without reflow: "+JSON.stringify({selector,before,after}));
             colors.push(after.color);
           }
-          assert.equal(new Set(colors).size,3,"distinct accent colours");
+          assert.equal(new Set(colors).size,selectors.length,"distinct accent colours");
           const {data}=await call("Page.captureScreenshot",{format:"png",clip:{x:0,y:0,width:1425,height:180,scale:1}});
           await writeFile(join(output,"hover.png"),Buffer.from(data,"base64"));
         }

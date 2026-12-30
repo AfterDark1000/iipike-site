@@ -86,10 +86,8 @@
 .home-lab-886 .rubric-navigation a[href$="/quotes/"]{--nav-accent:#74536d;--nav-wash:#e9dfe7}
 .home-lab-886 .rubric-navigation a[href$="/made-with-ai/"]{--nav-accent:#3d6855;--nav-wash:#e0e7dd}
 .home-lab-886 .rubric-navigation a[href$="/news/"]{--nav-accent:#48667e;--nav-wash:#dfe7eb}
-@media(hover:hover){
- .home-lab-886 .home-menu a:hover,.home-lab-886 .rubric-navigation a:hover{
-   color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash)
- }
+.home-lab-886 .home-menu a:hover,.home-lab-886 .rubric-navigation a:hover{
+ color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash)
 }
 .home-lab-886 .home-menu a:focus-visible,.home-lab-886 .rubric-navigation a:focus-visible{
  color:var(--nav-accent);background-color:var(--nav-wash);box-shadow:0 0 0 4px var(--nav-wash);
