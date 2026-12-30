@@ -2,19 +2,19 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 3 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 535
+**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 536
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **29.12.2026 23:31 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **30.12.2026 12:31 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/human-ai-collective-creativity-story-experiment-20261208.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 12:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/human-ai-collective-creativity-story-experiment-20261208.webp) |
-| **2** | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 14:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
-| **3** | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | 🟢 Готова к выпуску | **Не ранее 30.12.2026 16:22 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
+| **1** | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/irregular-ai-agents-monitoring-feedback-20261126.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 14:37 (Усть-Катав)**; пауза до 30.12.2026 14:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
+| **2** | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/sam-altman-federal-ai-agency-intelligence-limits-20261223.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 16:37 (Усть-Катав)**; пауза до 30.12.2026 14:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
+| **3** | [OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-holiday-resets-user-demands-20261230.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 30.12.2026 18:37 (Усть-Катав)**; пауза до 30.12.2026 14:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-holiday-resets-user-demands-20261230.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -22,12 +22,13 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-holiday-resets-user-demands-20261230.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 12:10 | Нет |
+| — | Нет проблемных материалов | — | — | — |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Нейросети обошли людей по креативности благодаря одному сюжетному трюку](https://iipike.ru/articles/human-ai-collective-creativity-story-experiment-20261208/) | 30.12.2026 12:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/human-ai-collective-creativity-story-experiment-20261208.webp) |
 | [Администратор доверил Claude управление тремя сотнями рабочих серверов](https://iipike.ru/articles/claude-code-ai-fleet-root-servers-20261217/) | 29.12.2026 23:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-code-ai-fleet-root-servers-20261217.webp) |
 | [В приложении Claude обнаружили скрытую проверку компьютера](https://iipike.ru/articles/claude-desktop-umber-finch-device-check-20261228/) | 29.12.2026 21:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-desktop-umber-finch-device-check-20261228.webp) |
 | [Claude предсказала 18 событий 2027 года с точностью до дня](https://iipike.ru/articles/claude-kevin-xu-2027-predictions-20261227/) | 29.12.2026 19:01 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-kevin-xu-2027-predictions-20261227.webp) |
