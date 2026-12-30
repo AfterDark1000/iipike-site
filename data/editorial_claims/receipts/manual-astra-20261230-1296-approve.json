@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-20261230-1296-approve.json",
+  "request_sha256": "3b75966392358ddba9d500dac9f7f5da3c01524d062923d89565a101ec2f24d5",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-38933a5d29294780",
+  "pool_sequence": 1296,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-29T11:00:26.887125+00:00",
+  "note": "Сверены письмо 11.12 (более 300 подписантов к 24.12), Axios 14.12 (задержка по анонимному источнику), официальные правила Anthropic 08.12 и OpenAI 17.12, новые заявления 21.12 о пилоте Daybreak и перенаправлении задач к старым Claude. №1370 включён в самостоятельную статью вместе с №1296; №1019/1530 не дубль, новые протест и реакция. Книга обещаний не предлагается (без срока). Черновик: https://docs.google.com/document/d/1r7Z1MAFTROk9t28eDZiEBOQr4Kfq2TIcwWrkO_mc1IM/edit. Главред утвердил 30.12.2026: финальный текст и соцверсии сохранены, №1370 включён в статью. Метка Астры и кандидаты сохранены. Ожидает обложку.",
+  "merged_members": [
+    {
+      "pool_id": "n-3e8316e1b0ec6237",
+      "pool_sequence": 1370,
+      "article_id": "cryptographers-ai-research-restrictions-open-letter-20261211"
+    }
+  ]
+}
