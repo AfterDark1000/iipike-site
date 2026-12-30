@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 545 · **В каталоге Дзена подтверждены:** 532 · **Не подтверждены, уже на сайте:** 8 · **Не подтверждены, ждут сайт:** 5
+**Всего одобренных:** 545 · **В каталоге Дзена подтверждены:** 532 · **Не подтверждены, уже на сайте:** 9 · **Не подтверждены, ждут сайт:** 4
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -22,6 +22,7 @@
 | 6 | [Система безопасности сама подсказала нейросетям, как обойти её защиту](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/irregular-ai-agents-monitoring-feedback-20261126.md) | 30.12.2026, 15:46 | [На сайте](https://iipike.ru/articles/irregular-ai-agents-monitoring-feedback-20261126/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/irregular-ai-agents-monitoring-feedback-20261126.webp) |
 | 7 | [Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/sam-altman-federal-ai-agency-intelligence-limits-20261223.md) | 30.12.2026, 18:01 | [На сайте](https://iipike.ru/articles/sam-altman-federal-ai-agency-intelligence-limits-20261223/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/sam-altman-federal-ai-agency-intelligence-limits-20261223.webp) |
 | 8 | [На Рождество хакер украл код двух нейросетей Google](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/google-gemini-christmas-model-code-theft-20261229.md) | 30.12.2026, 20:16 | [На сайте](https://iipike.ru/articles/google-gemini-christmas-model-code-theft-20261229/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-christmas-model-code-theft-20261229.webp) |
+| 9 | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/wyoming-ai-cyberattacks-emergency-20261228.md) | 30.12.2026, 22:31 | [На сайте](https://iipike.ru/articles/wyoming-ai-cyberattacks-emergency-20261228/) | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
 
 ## 2. Утверждены, ещё в редакционной очереди сайта
 
@@ -29,11 +30,10 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/wyoming-ai-cyberattacks-emergency-20261228.md) | **Не ранее 30.12.2026 22:22 (Усть-Катав)**; пауза до 30.12.2026 22:16 (Усть-Катав) | Пока в очереди сайта | [Открыть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
-| 2 | [Учёные доверили Claude научные данные и обнаружили, что часть из них пропала](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-opus-scientific-data-omission-20261225.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 3 | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/cryptographers-ai-research-restrictions-open-letter-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 4 | [Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/fofbench-ai-agent-reward-hacking-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 5 | [В США разгорелась борьба за право скачивать нейросети анонимно](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/trace-act-open-models-identity-coalition-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 1 | [Учёные доверили Claude научные данные и обнаружили, что часть из них пропала](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/claude-opus-scientific-data-omission-20261225.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 2 | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/cryptographers-ai-research-restrictions-open-letter-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 3 | [Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/fofbench-ai-agent-reward-hacking-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 4 | [В США разгорелась борьба за право скачивать нейросети анонимно](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/trace-act-open-models-identity-coalition-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
