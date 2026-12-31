@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "110fed2ae355e273f2d81c1ee00e574155d92e29",
-  "source_blob_sha": "fbacf57f5e359d7d41c66e04c575005c67dfc749",
+  "source_commit": "8c1161b718b8727f8961f4e47741caa87fe824e8",
+  "source_blob_sha": "80a9f47618d1ad322f0d3abbbc6f4c30f5b76ed0",
   "snapshot_date": "2026-12-31",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил",
       "published_at_utc": "2026-12-30T09:07:53+00:00"
+    },
+    {
+      "dzen_id": "6b34691ecfab582458e39c85",
+      "title": "Claude предсказала 18 событий 2027 года с точностью до дня",
+      "dzen_url": "https://dzen.ru/a/azRpHs-rWCRY45yF",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "27 декабря Кевин Сюй, руководитель компании Alpha AI, выложил в X минутный ролик с новостями следующего года. Для каждой нейросеть Claude Opus 5.6 указала день и вероятность события. Сам Сюй утверждает, что на подготовку прогноза ушло семь часов. «Я попросил Opus 5.6 предсказать 2027 год», — написал Сюй. Ролик оформлен как дайджест будущих событий: на экране сменяются даты и заголовки, за кадром голос читает новости.",
+      "published_at_utc": "2026-12-31T07:36:14+00:00"
     },
     {
       "dzen_id": "6b3449f2df70010cca207552",
