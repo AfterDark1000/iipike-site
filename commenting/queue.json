@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:27:36.361634Z",
+  "updated_at": "2026-12-31T01:01:31.030661Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
-      "last_success_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
+      "last_success_at": "2026-12-31T01:01:31.030661Z",
       "error": null,
-      "fresh_matches": 9
+      "fresh_matches": 12
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
-      "last_success_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
+      "last_success_at": "2026-12-31T01:01:31.030661Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,9 +31,9 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
       "last_success_at": "2026-12-30T11:49:11.794779Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
     },
     {
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
-      "last_success_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
+      "last_success_at": "2026-12-31T01:01:31.030661Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 11
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
-      "last_success_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
+      "last_success_at": "2026-12-31T01:01:31.030661Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-30T22:27:36.361634Z",
-      "last_success_at": "2026-12-30T22:27:36.361634Z",
+      "checked_at": "2026-12-31T01:01:31.030661Z",
+      "last_success_at": "2026-12-31T01:01:31.030661Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -77,10 +77,65 @@
   },
   "usage": {
     "date": "2026-12-31",
-    "attempted": 6
+    "attempted": 9
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "86af892ce0acba9aaf1e04b9",
+      "title": "Искусственный интеллект съедает рабочие места: число вакансий для выпускников в Британии рухнуло на 80%",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/31/iskusstvennyi-intellekt-sieedaet-rabocie-mesta-cislo-vakansii-dlia-vypusknikov-v-britanii-ruxnulo-na-80.html",
+      "published_at": "2026-12-31T00:30:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T01:01:31.030661Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как теперь вчерашним студентам нарабатывать тот самый обязательный опыт, если даже на ввод данных больше не зовут людей. Получается замкнутый круг для входа в профессию.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-31T01:01:31.030661Z",
+      "reason": "Реплика про сокращение вакансий для выпускников и проблему входа в профессию.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T01:01:31.030661Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "a29767f5d163d187d9c47f4a",
+      "title": "Broadcom готовит чудовищные ИИ-ускорители: 6000 мм² кремния, 12 стеков памяти HBM и потребление 3000 Вт",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/31/broadcom-gotovit-cudovishhnye-ii-uskoriteli-6000-mm2-kremniia-12-stekov-pamiati-hbm-i-i-potreblenie-3000-vt.html",
+      "published_at": "2026-12-31T00:19:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T01:01:31.030661Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "137e05f7a2257e646d36afac",
+      "title": "Представлен ИИ-переводчик Pocketalk Z, который переводит на 34 языка без Wi-Fi, Bluetooth и мобильной связи",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2026/12/31/predstavlen-ii-perevodcik-pocketalk-z-kotoryi-perevodit-na-34-iazyka-bez-wi-fi-bluetooth-i-mobilnoi-sviazi.html",
+      "published_at": "2026-12-30T23:47:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T01:01:31.030661Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "4d280af4fa69318160af47ae",
       "title": "Акции SpaceX упали более чем на 3% после сообщений об использовании Claude для обучения Grok",
@@ -232,10 +287,14 @@
       "first_seen_at": "2026-12-30T16:32:01.415847Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T01:01:31.030661Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-31T01:01:31.030661Z"
     },
     {
       "id": "3180d6ea8c48063b5de9157b",
@@ -249,10 +308,14 @@
       "first_seen_at": "2026-12-30T16:32:01.415847Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T01:01:31.030661Z",
+      "reason": "Подборка базовых сервисов без новых функций или поводов для обсуждения.",
+      "fact_review": "not_requested",
+      "generated_at": "2026-12-31T01:01:31.030661Z"
     },
     {
       "id": "be97cb5a7dcb86cfe60ff5d2",
@@ -3370,44 +3433,6 @@
       "comment": "",
       "attempts": 0,
       "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "d6722b7b9dca125713613fbd",
-      "title": "Игрушки с ИИ заговорили с детьми об оружии и сексе",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/social/2026/12/24/igrushki-s-ii-zagovorili-s-detmi-ob-oruzhii-i-sekse.html",
-      "published_at": "2026-12-23T23:58:29Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T01:50:49.597788Z",
-      "views": null,
-      "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-24T08:44:10.349417Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9696d94f203f32392f8ac51e",
-      "title": "Глава OpenAI призвал власти США взять ИИ под контроль",
-      "source_id": "mk",
-      "source_name": "МК",
-      "source_url": "https://www.mk.ru/science/2026/12/24/glava-openai-prizval-vlasti-ssha-vzyat-ii-pod-kontrol.html",
-      "published_at": "2026-12-23T22:53:23Z",
-      "channel_url": "https://dzen.ru/mk.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T01:50:49.597788Z",
-      "views": null,
-      "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-25T01:45:10.264932Z",
-      "reason": "Не удалось подготовить комментарий"
     }
   ]
 }
