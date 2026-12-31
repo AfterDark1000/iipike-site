@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:21:57.051760Z",
+  "updated_at": "2026-12-31T18:39:07.579398Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
+      "last_success_at": "2026-12-31T18:39:07.579398Z",
       "error": null,
       "fresh_matches": 6
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
+      "last_success_at": "2026-12-31T18:39:07.579398Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
+      "status": "error",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
       "last_success_at": "2026-12-31T16:21:57.051760Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Некорректный XML (ParseError, строка 1, позиция 3086)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
+      "last_success_at": "2026-12-31T18:39:07.579398Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 5
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
+      "last_success_at": "2026-12-31T18:39:07.579398Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T16:21:57.051760Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
+      "checked_at": "2026-12-31T18:39:07.579398Z",
+      "last_success_at": "2026-12-31T18:39:07.579398Z",
       "error": null,
       "fresh_matches": 4
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2026-12-31",
-    "attempted": 21
+    "attempted": 24
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -114,10 +114,14 @@
       "first_seen_at": "2026-12-31T16:21:57.051760Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Пару тысяч байт кода от нейросетей — и китайский хаб заменяет фирменную док-станцию. Любопытно, сколько попыток ушло бы у человека без пары разных моделей на подхвате.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T18:39:07.579398Z",
+      "reason": "Акцент на размере патча и роли моделей в его создании.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T18:39:07.579398Z"
     },
     {
       "id": "095b9c9180c75c30480e596d",
@@ -154,6 +158,48 @@
       "link_status": "dzen_link_missing"
     },
     {
+      "id": "62b4787a546137915c15f1db",
+      "title": "Инженеры Nintendo запатентовали сжатие игр с помощью ИИ без потери графики",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164095-inzhenery-nintendo-zapatentovali-szhatie-igr-s-pomoshchyu-ii-bez-poteri-grafiki/",
+      "published_at": "2026-12-31T12:37:31Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T18:39:07.579398Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Забавно, что гигантские релизы теперь хотят упаковывать крошечными модельками по двадцать килобайт. Главное, чтобы на распаковку такого архива не уходило больше времени, чем длится сама загрузка уровня.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-31T18:39:07.579398Z",
+      "reason": "Зацепился за размер микросетей и усомнился в практической пользе на лету.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T18:39:07.579398Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "c2efb73928514fce3956ece6",
+      "title": "С помощью нейросети Claude разгадали давнюю загадку акул",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164381-sluchajnoe-otkrytie-polzovateli-s-pomoshyu-nejroseti-claude-razgadali-zagadku-akul/",
+      "published_at": "2026-12-31T11:38:39Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T18:39:07.579398Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-31T18:39:07.579398Z",
+      "reason": "Не прошёл проверку: В статье не упоминается, что грантовая программа составляет 8,3 млрд рублей (такой суммы в тексте нет).",
+      "fact_review": "rejected",
+      "generated_at": "2026-12-31T18:39:07.579398Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
       "id": "a1b652cf38fc37eea842cf49",
       "title": "ИИ читает астрономические дневники Вавилона, а звездное небо проверяет его ошибки",
       "source_id": "techinsider",
@@ -172,6 +218,57 @@
       "reason": "Деталь про проверку выводов ИИ реальной астрономической моделью.",
       "fact_review": "passed",
       "generated_at": "2026-12-31T16:21:57.051760Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "cbe4db1b8c5efc3a96c16790",
+      "title": "Gemini Live сможет управлять приложениями на Android по голосовым командам",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/165180-gemini-live-mozhet-nauchitsya-upravlyat-prilozheniyami-na/",
+      "published_at": "2026-12-31T09:15:25Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T18:39:07.579398Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "93b42b3566bb93ffc78a4feb",
+      "title": "Инженеры предсказали возвращение аналоговых чипов в 2027 году ради спасения прожорливых дата-центров ИИ",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/165069-inzheneryi-predskazali-vozvraschenie-analogovyih-chipov-v-2027-godu-radi-spaseniya-prozhorlivyih-data-tsentrov-ii/",
+      "published_at": "2026-12-31T09:13:40Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T18:39:07.579398Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "71438db557548b6439920ea5",
+      "title": "Прогноз Дженсена Хуанга: что может помешать развитию ИИ в 2027 году",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/articles/165185-prognoz-dzhensena-huanga-2027-god/",
+      "published_at": "2026-12-31T09:00:00Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T18:39:07.579398Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
       "link_status": "dzen_link_missing"
     },
     {
