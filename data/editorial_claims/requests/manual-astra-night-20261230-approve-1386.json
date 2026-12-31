@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "claim_request": "manual-astra-night-20261230-05.json",
+  "pool_id": "n-062ab09e0119b326",
+  "pool_sequence": 1386,
+  "claimed_at": "2026-12-30T20:38:15.359867+00:00",
+  "expected_note": "Черновик ночной смены 31.12 готов и перечитан; источники, цитата, перелинковка, редакционная карточка и соцверсии проверены. Включён №1369 как связанный источник; ждёт решения Матвея. Не утверждён.",
+  "note": "Главред утвердил 31.12.2026; полный текст сохранён в editorial-intake с органичной перелинковкой.",
+  "article_id": "openai-preserving-human-understanding-20261214",
+  "story_sha": "9adb3280b07b47924def6fc822395fd61d0acb76",
+  "included_pool_ids": [
+    "n-dc3d34a17c0b6ac0"
+  ]
+}
