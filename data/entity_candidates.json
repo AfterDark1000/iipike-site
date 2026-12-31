@@ -1373,6 +1373,102 @@
           "source_url": "https://arxiv.org/abs/2612.40708"
         }
       ]
+    },
+    {
+      "key": "stencil-labs",
+      "name": "Stencil Labs",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+          "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "safedep",
+      "name": "SafeDep",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+          "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "tesla",
+      "name": "Tesla",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "musk-spacex-claude-grok-distillation-20261230",
+          "source_url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "key": "general-intelligence-company-of-new-york",
+      "name": "General Intelligence Company of New York",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "cofounder-seven-ai-businesses-20261207",
+          "source_url": "https://www.generalintelligencecompany.com/"
+        }
+      ]
+    },
+    {
+      "key": "cert-in",
+      "name": "CERT-In",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "india-bank-cyberattacks-ai-security-20261230",
+          "source_url": "https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0058&pageid=PUBVLNOTES02"
+        }
+      ]
+    },
+    {
+      "key": "reserve-bank-of-india",
+      "name": "Reserve Bank of India",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "india-bank-cyberattacks-ai-security-20261230",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0"
+        }
+      ]
+    },
+    {
+      "key": "sand-ai",
+      "name": "Sand AI",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261231",
+          "source_url": "https://github.com/SandAI-org/MAGI-2"
+        }
+      ]
+    },
+    {
+      "key": "shanghai-innovation-institute",
+      "name": "Shanghai Innovation Institute",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261231",
+          "source_url": "https://github.com/OpenGWM/GWM-Elysium"
+        }
+      ]
     }
   ],
   "products": [
@@ -2742,6 +2838,10 @@
         {
           "article_id": "arcay-ai-game-tournament-20261218",
           "source_url": "https://arcay.ai/leaderboard"
+        },
+        {
+          "article_id": "aaos-ai-agent-permissions-security-20261221",
+          "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         }
       ]
     },
@@ -3970,6 +4070,110 @@
         {
           "article_id": "fofbench-ai-agent-reward-hacking-20261224",
           "source_url": "https://arxiv.org/abs/2612.40708"
+        }
+      ]
+    },
+    {
+      "key": "oh-my-pi",
+      "name": "Oh My Pi",
+      "company": "stencil-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+          "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "roboomp",
+      "name": "roboomp",
+      "company": "stencil-labs",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+          "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "claude-ship",
+      "name": "Claude Ship",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+          "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026"
+        }
+      ]
+    },
+    {
+      "key": "aws-greenlight",
+      "name": "AWS Greenlight",
+      "company": "amazon",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "aaos-ai-agent-permissions-security-20261221",
+          "source_url": "https://aws.amazon.com/greenlight/"
+        }
+      ]
+    },
+    {
+      "key": "cofounder-3",
+      "name": "Cofounder 3",
+      "company": "general-intelligence-company-of-new-york",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "cofounder-seven-ai-businesses-20261207",
+          "source_url": "https://cofounder.co/research/autonomous-companies"
+        }
+      ]
+    },
+    {
+      "key": "magi-2",
+      "name": "MAGI-2",
+      "company": "sand-ai",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261231",
+          "source_url": "https://huggingface.co/sand-ai/MAGI-2"
+        }
+      ]
+    },
+    {
+      "key": "qwen-image-3-5",
+      "name": "Qwen-Image-3.5",
+      "company": "alibaba",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261231",
+          "source_url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        }
+      ]
+    },
+    {
+      "key": "gwm-elysium-v1",
+      "name": "GWM-Elysium-v1",
+      "company": "shanghai-innovation-institute",
+      "status": "candidate",
+      "first_seen": "2026-12-31",
+      "evidence": [
+        {
+          "article_id": "ai-models-day-20261231",
+          "source_url": "https://github.com/OpenGWM/GWM-Elysium"
         }
       ]
     }
