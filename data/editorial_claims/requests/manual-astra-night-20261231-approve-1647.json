@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-night-20261230-01.json",
+  "pool_id": "n-e2cd39569fba1203",
+  "pool_sequence": 1647,
+  "claimed_at": "2026-12-30T18:37:55.968552+00:00",
+  "expected_note": "Ночная смена 30–31.12: готов полный черновик, фактчекинг и соцверсии сохранены в отдельной папке Google Диска. Ожидается вычитка и явное утверждение главреда; не публиковать.",
+  "note": "Матвей утвердил текст 31.12.2026; передан в редакционную очередь. Не опубликован.",
+  "human_authorized": true,
+  "article_id": "mustafa-suleyman-ai-predictions-2027-20261229",
+  "story_sha": "0ad305112d065912efcd256ee6f5f71f91a68c12"
+}
