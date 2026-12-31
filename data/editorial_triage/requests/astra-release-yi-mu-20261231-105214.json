@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261231_next",
+    "title": "Нейросети дня: следующий выпуск",
+    "state": "collecting",
+    "primary_sequence": 1668,
+    "members": [
+      {
+        "sequence": 1668,
+        "pool_id": "n-814c3eb417df769d"
+      }
+    ],
+    "note": "Главред принял все находки контрольного прогона 31.12.2026, включая YiMu именно в подборку релизов. Первый кандидат новой подборки, предыдущий выпуск уже утверждён. Проверить лицензии, доступность, требования и демо; пополнять свежими содержательными релизами. Пока не готово к открытию редактору."
+  }
+}
