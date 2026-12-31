@@ -2,79 +2,95 @@
   "schema_version": 1,
   "articles": [
     {
-      "url": "https://dzen.ru/a/axvzHU---Tvz2Z23",
-      "title": "Что значит «нейросеть переобучилась». Почему на новых примерах всё пошло иначе",
-      "published_at": "2026-12-30T11:02:30.000Z",
+      "url": "https://dzen.ru/a/axMAV9doK1z4zTsK",
+      "title": "Как нейросеть слышит голос и отвечает вслух",
+      "published_at": "2026-12-31T11:03:29.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-30T11:37:01.544Z",
+      "first_seen_at": "2026-12-31T11:58:18.010Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axO3Tn59_VgmYanW",
-      "title": "Нейросеть для отчётов: как собрать итоги рабочей недели из списка задач",
-      "published_at": "2026-12-30T09:01:49.000Z",
-      "source_name": "GPTнул",
-      "first_seen_at": "2026-12-30T11:37:01.544Z",
+      "url": "https://dzen.ru/a/azVxwT6ZQlUwiy2F",
+      "title": "Немного про Новый год - 2027",
+      "published_at": "2026-12-31T09:32:51.000Z",
+      "source_name": "Блог НЕгуры",
+      "first_seen_at": "2026-12-31T11:58:18.747Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axvwqKNy9yWe7u1w",
-      "title": "Нейросеть для коллажей. Как собрать семейные фотографии на одном листе",
-      "published_at": "2026-12-30T07:02:21.000Z",
+      "url": "https://dzen.ru/a/axfaEzAedkP8F-mI",
+      "title": "Нейросеть для удаления объектов с фото: как убрать прохожего и сохранить фон",
+      "published_at": "2026-12-31T09:01:57.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-30T11:37:01.544Z",
+      "first_seen_at": "2026-12-31T11:58:18.010Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/axO2AXxTfV9KwJXU",
-      "title": "Нейросеть для ландшафтного дизайна: как спланировать дачный участок по схеме и фото",
-      "published_at": "2026-12-30T05:01:43.000Z",
+      "url": "https://dzen.ru/a/axvzdz7QWWfpO525",
+      "title": "Что такое дообучение нейросети. Зачем ей показывают готовые ответы",
+      "published_at": "2026-12-31T07:03:22.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-30T11:37:01.544Z",
+      "first_seen_at": "2026-12-31T11:58:18.010Z",
       "source": "dzen_launcher_more"
     },
     {
-      "url": "https://dzen.ru/a/ayQRCpcubT0oB9We",
-      "title": "ChatGPT и Gemini составили гороскоп на январь 2027. Где совпали советы",
-      "published_at": "2026-12-30T03:01:24.000Z",
+      "url": "https://dzen.ru/a/axvzlQ8rfmegWW9G",
+      "title": "Что такое бенчмарк нейросетей. Как читать таблицу, где у одной модели 90 баллов",
+      "published_at": "2026-12-31T05:02:13.000Z",
       "source_name": "GPTнул",
-      "first_seen_at": "2026-12-30T11:37:01.544Z",
+      "first_seen_at": "2026-12-31T11:58:18.010Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/ayQR14ye1igkMRuP",
+      "title": "Куда поехать в 2027 году. ChatGPT подобрал 12 маршрутов по России для знаков зодиака",
+      "published_at": "2026-12-31T03:03:29.000Z",
+      "source_name": "GPTнул",
+      "first_seen_at": "2026-12-31T11:58:18.010Z",
+      "source": "dzen_launcher_more"
+    },
+    {
+      "url": "https://dzen.ru/a/azT4pyjl50qxe1Ms",
+      "title": "Плагины ChatGPT: как создать собственного ИИ-сотрудника за 5 минут",
+      "published_at": "2026-12-30T12:50:04.000Z",
+      "source_name": "Наташа Нагорнова",
+      "first_seen_at": "2026-12-31T11:58:19.091Z",
       "source": "dzen_launcher_more"
     }
   ],
   "polls": {
     "https://dzen.ru/gptnul": {
-      "attempted_at": "2026-12-30T11:37:00.244Z",
+      "attempted_at": "2026-12-31T11:58:16.880Z",
       "failures": 0,
-      "next_at": "2026-12-30T12:37:00.244Z"
+      "next_at": "2026-12-31T12:58:16.880Z"
     },
     "https://dzen.ru/neirospecialist": {
-      "attempted_at": "2026-12-30T11:37:01.544Z",
+      "attempted_at": "2026-12-31T11:58:18.010Z",
       "failures": 0,
-      "next_at": "2026-12-30T12:37:01.544Z"
+      "next_at": "2026-12-31T12:58:18.010Z"
     },
     "https://dzen.ru/negura": {
-      "attempted_at": "2026-12-30T11:37:01.987Z",
+      "attempted_at": "2026-12-31T11:58:18.385Z",
       "failures": 0,
-      "next_at": "2026-12-30T12:37:01.987Z"
+      "next_at": "2026-12-31T12:58:18.385Z"
     },
     "https://dzen.ru/id/657ac898254ced4086f33eda": {
-      "attempted_at": "2026-12-30T11:37:02.353Z",
+      "attempted_at": "2026-12-31T11:58:18.748Z",
       "failures": 0,
-      "next_at": "2026-12-30T12:37:02.353Z"
+      "next_at": "2026-12-31T12:58:18.748Z"
     },
     "https://dzen.ru/neyrosetiya": {
-      "attempted_at": "2026-12-30T11:37:02.755Z",
+      "attempted_at": "2026-12-31T11:58:19.091Z",
       "failures": 0,
-      "next_at": "2026-12-30T12:37:02.755Z"
+      "next_at": "2026-12-31T12:58:19.091Z"
     }
   },
   "blocked": null,
   "last_run": {
-    "id": 52741817007,
+    "id": 52960383330,
     "requests": 5,
     "processed": 5,
     "errors": 0,
-    "added": 5
+    "added": 7
   }
 }
