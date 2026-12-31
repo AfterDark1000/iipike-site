@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-night-20261230-06-approve.json",
+  "request_sha256": "2f7bdb10025c2eab94b0b4710157c61f96180eb3f453f060bfa72488e9434581",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-a86a7a17168fb62c",
+  "pool_sequence": 1241,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-30T20:42:13.073188+00:00",
+  "note": "Главред утвердил 31.12; обновлена перелинковка и соцформат. Утверждённый текст сохранён в editorial-intake.",
+  "merged_members": [
+    {
+      "pool_id": "n-4ab3443b86b01f17",
+      "pool_sequence": 961,
+      "article_id": "aaos-ai-agent-permissions-security-20261221"
+    },
+    {
+      "pool_id": "n-7d4b272d12bedb4b",
+      "pool_sequence": 968,
+      "article_id": "aaos-ai-agent-permissions-security-20261221"
+    },
+    {
+      "pool_id": "n-405742c61e44c0a9",
+      "pool_sequence": 1582,
+      "article_id": "aaos-ai-agent-permissions-security-20261221"
+    }
+  ]
+}

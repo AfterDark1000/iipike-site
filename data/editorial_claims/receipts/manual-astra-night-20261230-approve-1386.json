@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-night-20261230-approve-1386.json",
+  "request_sha256": "541e235021db561389e7d4d193b8567b7fc4163ca11186a421ec288050cb293e",
+  "worker": "hpii-manual-editor",
+  "status": "closed_approved",
+  "pool_id": "n-062ab09e0119b326",
+  "pool_sequence": 1386,
+  "pool_status": "approved",
+  "claimed_at": "2026-12-30T20:38:15.359867+00:00",
+  "note": "Главред утвердил 31.12.2026; полный текст сохранён в editorial-intake с органичной перелинковкой.",
+  "merged_members": [
+    {
+      "pool_id": "n-dc3d34a17c0b6ac0",
+      "pool_sequence": 1369,
+      "article_id": "openai-preserving-human-understanding-20261214"
+    }
+  ]
+}
