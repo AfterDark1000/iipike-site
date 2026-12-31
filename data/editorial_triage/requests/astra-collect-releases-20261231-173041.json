@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261231_next",
+    "title": "Нейросети дня: следующий выпуск",
+    "state": "collecting",
+    "primary_sequence": 1668,
+    "members": [
+      {
+        "sequence": 1668,
+        "pool_id": "n-814c3eb417df769d"
+      },
+      {
+        "sequence": 1670,
+        "pool_id": "n-2c7c3bca149f55cf"
+      },
+      {
+        "sequence": 1671,
+        "pool_id": "n-b9374b63065b50f0"
+      }
+    ],
+    "note": "Главред 31.12.2026 одобрил два новых релиза для следующей подборки: Qwen-Audio-4 и открытые веса MiniCPM-o 5.5. Вместе с YiMu три кандидата; сбор продолжается, не открывать редактору без отдельного решения. Проверить API, лицензии, доступность, требования и демо."
+  }
+}
