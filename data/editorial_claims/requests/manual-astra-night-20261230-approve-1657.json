@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "claim_request": "manual-astra-night-20261230-03.json",
+  "pool_id": "n-b765b0a51d60e532",
+  "pool_sequence": 1657,
+  "claimed_at": "2026-12-30T19:38:01.580604+00:00",
+  "expected_note": "Ночная смена 30–31.12: готов полный черновик, фактчекинг и соцверсии сохранены в отдельной папке Google Диска; добавлен ответ Маска 30.12. Ожидается вычитка и явное утверждение главреда; не публиковать.",
+  "note": "Главред утвердил 31.12.2026; полный текст сохранён в editorial-intake с органичной перелинковкой.",
+  "article_id": "musk-spacex-claude-grok-distillation-20261230",
+  "story_sha": "3b6c33e7b45d8d8404cb6e714be98e4e773a52ff"
+}
