@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "a15cdc92d622facddc68b3d76ceec3f41a9ba764",
-  "source_blob_sha": "b9a36010fa5d614999d425188568cf0073d5258f",
+  "source_commit": "fd7125decfa38e82a32587fa57803efa67a0fc4b",
+  "source_blob_sha": "9cd26bba1ab7fe3d846932faa7508c4731093a42",
   "snapshot_date": "2026-12-31",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил",
       "published_at_utc": "2026-12-30T09:07:53+00:00"
+    },
+    {
+      "dzen_id": "6b34a8eedf70010cca22e5f7",
+      "title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
+      "dzen_url": "https://dzen.ru/a/azSo7t9wAQzKIuX3",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Автор серии материалов на Tproger, публикующийся под ником ai-fleet, обслуживает инфраструктуру двух компаний. Первая предоставляет онлайн-услуги сотням тысяч пользователей, вторая занимается разработкой программного обеспечения. В обоих случаях сотрудникам приходится поддерживать старую технику, разбираться в чужом коде и чинить то, до чего годами не доходили руки. Теперь часть этой работы выполняет Claude Code. В о",
+      "published_at_utc": "2026-12-31T15:02:23+00:00"
     },
     {
       "dzen_id": "6b3488ffcfab582458e4063a",
