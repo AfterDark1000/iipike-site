@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "request": "astra-two-releases-20261231-173041.json",
+  "request_sha256": "b0fd8275d4bcee6e6ad09a8be8f971a31d2fe2925aaa451afb79db51ec950f7b",
+  "status": "imported",
+  "added": [
+    {
+      "sequence": 1670,
+      "id": "n-2c7c3bca149f55cf",
+      "title": "Alibaba представила Qwen-Audio-4: разговорная модель, распознавание и синтез речи"
+    },
+    {
+      "sequence": 1671,
+      "id": "n-b9374b63065b50f0",
+      "title": "OpenBMB выложила открытые веса MiniCPM-o 5.5 после запуска API"
+    }
+  ],
+  "duplicates": [],
+  "error": null
+}

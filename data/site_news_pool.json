@@ -25284,6 +25284,38 @@
       "article_id": null,
       "note": "",
       "event_date": "2026-12-27"
+    },
+    {
+      "id": "n-2c7c3bca149f55cf",
+      "sequence": 1670,
+      "title": "Alibaba представила Qwen-Audio-4: разговорная модель, распознавание и синтез речи",
+      "source_url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "summary": "31.12.2026 объявлены Qwen-Audio-4-Live, ASR и TTS (в журнале Model Studio 30.12). Live поддерживает двусторонний разговор с фоновым выполнением задач и отменой; ASR заявлено 153 языка, TTS 138; тарифы международного API: Live $0.00065/с активного времени, ASR $0.00003/с, TTS $0.2/10 тыс. символов. Доступ зависит от региона; открытые веса не объявлены. Для следующего выпуска «Нейросетей дня».",
+      "origin": "ХПИИ — контрольный прогон Астры",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-31T17:30:40+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-31"
+    },
+    {
+      "id": "n-b9374b63065b50f0",
+      "sequence": 1671,
+      "title": "OpenBMB выложила открытые веса MiniCPM-o 5.5 после запуска API",
+      "source_url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "summary": "29.12.2026 опубликованы веса MiniCPM-o 5.5 (35B-A3B, Apache 2.0) по официальному журналу https://github.com/OpenBMB/MiniCPM-o. Предыдущий выпуск №1576 описывал API без доступных весов; нынешнее отдельное событие — появление скачиваемой модели. Поддерживает одновременное слушание, зрение, речь и вызовы инструментов. Разработчик демонстрирует работу на M4 iPad; требования конкретных вариантов проверить. Для следующего выпуска «Нейросетей дня».",
+      "origin": "ХПИИ — контрольный прогон Астры",
+      "priority": "normal",
+      "status": "queued",
+      "added_at": "2026-12-31T17:30:40+00:00",
+      "review_started_at": null,
+      "closed_at": null,
+      "article_id": null,
+      "note": "",
+      "event_date": "2026-12-29"
     }
   ]
 }
