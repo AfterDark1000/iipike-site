@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-night-20261230-07.json",
+  "pool_id": "n-1e1cbf4c4fc23ccb",
+  "pool_sequence": 496,
+  "claimed_at": "2026-12-30T21:37:57.833420+00:00",
+  "expected_note": "Черновик ночной смены 31.12 готов, полный текст сверён через экспорт. Первичный отчёт Cofounder и оригинал ETH Zurich проверены, исход ноябрьского эксперимента не подтверждён. Включены №1052 и №1139; соцверсии, цитата, перелинковка готовы. Ждёт решения Матвея; не утверждён.",
+  "note": "Главред утвердил 31.12; обновлена перелинковка и соцформат. Утверждённый текст сохранён в editorial-intake.",
+  "human_authorized": true,
+  "article_id": "cofounder-seven-ai-businesses-20261207",
+  "story_sha": "cbb104bfb38b7b05775604f0d70e30a20b27e36a",
+  "included_pool_ids": [
+    "n-1e770f5e37bb40c9",
+    "n-6f9b27812120e7d9"
+  ]
+}
