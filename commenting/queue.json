@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:56:42.666139Z",
+  "updated_at": "2026-12-31T10:38:55.507145Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
-      "last_success_at": "2026-12-31T07:56:42.666139Z",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
+      "last_success_at": "2026-12-31T10:38:55.507145Z",
       "error": null,
-      "fresh_matches": 10
+      "fresh_matches": 8
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
-      "last_success_at": "2026-12-31T07:56:42.666139Z",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
+      "last_success_at": "2026-12-31T10:38:55.507145Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,7 +31,7 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
       "last_success_at": "2026-12-31T03:02:42.052999Z",
       "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
@@ -42,42 +42,42 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
-      "last_success_at": "2026-12-31T07:56:42.666139Z",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
+      "last_success_at": "2026-12-31T10:38:55.507145Z",
       "error": null,
-      "fresh_matches": 10
+      "fresh_matches": 0
     },
     {
       "id": "techinsider",
       "name": "TechInsider",
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
-      "last_success_at": "2026-12-31T03:02:42.052999Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
+      "last_success_at": "2026-12-31T10:38:55.507145Z",
+      "error": null,
+      "fresh_matches": 3
     },
     {
       "id": "iguides",
       "name": "iGuides",
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-31T07:56:42.666139Z",
-      "last_success_at": "2026-12-31T03:02:42.052999Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-31T10:38:55.507145Z",
+      "last_success_at": "2026-12-31T10:38:55.507145Z",
+      "error": null,
+      "fresh_matches": 4
     }
   ],
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 2"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2026-12-31",
-    "attempted": 15
+    "attempted": 18
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -114,9 +114,34 @@
       "first_seen_at": "2026-12-31T07:56:42.666139Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
+      "status": "draft_ready",
+      "comment": "Забавно, что для безопасности вводят белый список приложений. Видимо, чтобы ассистент по ошибке не списал все деньги с карты через случайный клик в банковском клиенте.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T10:38:55.507145Z",
+      "reason": "Комментирую ограничение софта через белый список и возможные риски.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T10:38:55.507145Z"
+    },
+    {
+      "id": "cfb9756a801c9e74c8743715",
+      "title": "Профессия эпохи нейросетей: кто такой ИИ-инженер, чем он занимается и как им стать",
+      "source_id": "techinsider",
+      "source_name": "TechInsider",
+      "source_url": "https://www.techinsider.ru/technologies/1752809-professiya-epohi-neirosetei-kto-takoi-ii-injener-chem-on-zanimaetsya-i-kak-im-stat/",
+      "published_at": "2026-12-31T05:00:00Z",
+      "channel_url": "https://dzen.ru/techinsider",
+      "dzen_url": null,
+      "first_seen_at": "2026-12-31T10:38:55.507145Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как они сосчитали этот прирост вакансий в разгар кризиса найма. Обычно под вывеской ИИ-инженера скрывается тот же девопс, только с пачкой новых библиотек под капотом.",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-31T10:38:55.507145Z",
+      "reason": "Зацепился за сомнительную статистику роста вакансий и реальную суть профессии.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T10:38:55.507145Z",
       "link_status": "dzen_link_missing"
     },
     {
@@ -430,10 +455,14 @@
       "first_seen_at": "2026-12-30T16:32:01.415847Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Странно слышать про защиту от дистилляции в эпоху, когда открытые веса догоняют гигантов. Лаборатории могут закрывать API, но энтузиасты всё равно найдут лазейку.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T10:38:55.507145Z",
+      "reason": "Реагирую на тезис о закрытии дистилляции и тупике для открытых моделей.",
+      "fact_review": "passed",
+      "generated_at": "2026-12-31T10:38:55.507145Z"
     },
     {
       "id": "5a604471f372688d9f020a7a",
@@ -3252,97 +3281,6 @@
       "comment": "",
       "attempts": 2,
       "last_attempt_at": "2026-12-25T01:45:10.264932Z",
-      "reason": "Не удалось подготовить комментарий",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "aa6a8e087367aa6324fcb65b",
-      "title": "Агенты VK AI Space самостоятельно пишут и запускают код для большинства задач",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164513-agenty-vk-ai-space-samostoyatelno-pishut-i-zapuskayut-kod-dlya-bolshinstva-zadach/",
-      "published_at": "2026-12-24T10:00:00Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T01:45:10.264932Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "219f4783aa137f6e024f291e",
-      "title": "В банках Канады закончились наличные после предупреждения об угрозе ИИ",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164514-v-bankah-kanady-zakonchilis-nalichnye-posle-ugrozy-ii/",
-      "published_at": "2026-12-24T09:56:08Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T01:45:10.264932Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "2c68b27902d365b824c11951",
-      "title": "OpenAI добавила генерацию звука в ChatGPT и Codex для всех платных пользователей",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164509-openai-dobavila-generaciyu-zvuka-v-chatgpt-i-codex/",
-      "published_at": "2026-12-24T09:25:31Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T01:45:10.264932Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "3b38a0db9ff43a356d58d1d1",
-      "title": "Сотрудник Anthropic воссоздал трехмерный Манхэттен с помощью 100 ИИ-агентов",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164494-sotrudnik-anthropic-s-pomoschyu-ii-vossozdal-manhetten-dlya/",
-      "published_at": "2026-12-24T08:38:14Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T08:44:10.349417Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Перенос сервиса с Python на Rust силами агентов звучит мощно, но интересно, сколько времени ушло на отладку того кода, что они сгенерировали.",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-24T21:29:03.065425Z",
-      "reason": "Зацепился за конкретный пример с переписыванием кода на Rust и ускорением.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-24T21:29:03.065425Z"
-    },
-    {
-      "id": "7d8fe453442e313b09f5fa2f",
-      "title": "«Не похоже, что люди полностью контролируют ситуацию»: сотни тысяч ИИ-агентов Anthropic поддались паранойе и стадному инстинкту",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/24/proverka-v-anthropic-vyiavila-paranoiiu-i-stadnyi-instinkt-u-soten-tysiac-samostoiatelnyx-ii-agentov.html",
-      "published_at": "2026-12-24T07:57:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T08:44:10.349417Z",
-      "views": null,
-      "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 2,
-      "last_attempt_at": "2026-12-24T16:25:02.523598Z",
       "reason": "Не удалось подготовить комментарий",
       "link_status": "dzen_link_missing"
     }
