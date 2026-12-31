@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-night-20261231-10-collection-claim.json",
+  "pool_id": "n-05f16bb220d1b8e6",
+  "pool_sequence": 1646,
+  "claimed_at": "2026-12-31T07:12:31.552869+00:00",
+  "expected_note": "",
+  "note": "Матвей 31.12 утвердил выпуск «Нейросети дня», полный текст с №1645, №1646 и №1654 сохранён, перелинковка внедрена. Не публиковать без штатной обложки.",
+  "human_authorized": true,
+  "article_id": "ai-models-day-20261231",
+  "story_sha": "ba273f00d3820ffc5c6c1059a61789c08ba45925",
+  "included_pool_ids": [
+    "n-b0752e714401c09a",
+    "n-ae1755249fa065a3"
+  ]
+}
