@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:39:07.579398Z",
+  "updated_at": "2026-12-31T22:39:20.663206Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T18:39:07.579398Z",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
       "error": null,
-      "fresh_matches": 6
+      "fresh_matches": 5
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T18:39:07.579398Z",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T16:21:57.051760Z",
-      "error": "Некорректный XML (ParseError, строка 1, позиция 3086)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T18:39:07.579398Z",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 4
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T18:39:07.579398Z",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,20 +64,20 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T18:39:07.579398Z",
-      "last_success_at": "2026-12-31T18:39:07.579398Z",
+      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "last_success_at": "2026-12-31T22:39:20.663206Z",
       "error": null,
       "fresh_matches": 4
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Extra data: line 1 column 16 (char 15)"
   },
   "usage": {
-    "date": "2026-12-31",
-    "attempted": 24
+    "date": "2027-01-01",
+    "attempted": 3
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -135,10 +135,12 @@
       "first_seen_at": "2026-12-31T16:21:57.051760Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "15c2efb8b46aea196c3be954",
@@ -152,10 +154,12 @@
       "first_seen_at": "2026-12-31T16:21:57.051760Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "62b4787a546137915c15f1db",
@@ -232,10 +236,12 @@
       "first_seen_at": "2026-12-31T18:39:07.579398Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "93b42b3566bb93ffc78a4feb",
@@ -3255,44 +3261,6 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "7ff3834312fe655396ed706f",
-      "title": "ИИ лишает людей работы, а создатели ChatGPT зовут их на зарплаты до 423 тысяч долларов в обычный офлайн",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/24/ii-lisaet-liudei-raboty-a-sozdateli-chatgpt-zovut-ix-na-zarplaty-do-423-tysiac-dollarov-v-obycnyi-oflain.html",
-      "published_at": "2026-12-24T19:52:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T21:29:03.065425Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как они будут оформлять витрины для гаджета, о котором вообще ничего не известно. Четыреста тысяч долларов шефу розницы платят явно не за скромные стенды в углу.",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-25T08:55:31.820659Z",
-      "reason": "OpenAI нанимает людей в офлайн-розницу для продажи загадочного устройства от Джони Айва.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-25T08:55:31.820659Z"
-    },
-    {
-      "id": "e071a86e10d7830cda3f6566",
-      "title": "ChatGPT теперь может управлять бытовой техникой Samsung",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/24/chatgpt-teper-mozet-upravliat-bytovoi-texnikoi-samsung.html",
-      "published_at": "2026-12-24T19:04:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-24T21:29:03.065425Z",
       "views": null,
       "comments": null,
       "status": "pending",
