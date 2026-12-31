@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "approved_date": "2026-12-31",
-  "source": "data/editorial_triage/requests/manual-astra-20261231-night-release-collection.json",
+  "source": "data/editorial_triage/requests/astra-release-yi-mu-20261231-105214.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
   "note": "Chief-approved collection transition; no publication.",
   "items": [
@@ -9604,6 +9604,14 @@
       "pool_id": "n-b765b0a51d60e532",
       "lane": "long",
       "decision": "hot"
+    },
+    {
+      "sequence": 1668,
+      "pool_id": "n-814c3eb417df769d",
+      "lane": "hold",
+      "decision": "defer",
+      "group": "ai_models_day_20261231_next",
+      "group_primary": 1668
     }
   ]
 }
