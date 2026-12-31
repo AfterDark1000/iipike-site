@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 3 · **Заблокированы:** 0 · **Опубликованы через site-first:** 542
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 542
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -23,6 +23,14 @@
 | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cryptographers-ai-research-restrictions-open-letter-20261211.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 15:16 | Нет |
 | [В США разгорелась борьба за право скачивать нейросети анонимно](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/trace-act-open-models-identity-coalition-20261223.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 15:32 | Нет |
 | [Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/fofbench-ai-agent-reward-hacking-20261224.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 30.12.2026 16:16 | Нет |
+| [Глава Microsoft AI предсказал, что в 2027 году нейросети начнут сами оплачивать своё существование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mustafa-suleyman-ai-predictions-2027-20261229.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:10 | Нет |
+| [ИИ-проверяющий попросил помощи человека за 26 дней до взлома собственной защиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/oh-my-pi-ai-review-bot-security-20261228.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [После кражи пяти миллиардов рупий индийские банки готовят к атакам нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/india-bank-cyberattacks-ai-security-20261230.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/musk-spacex-claude-grok-distillation-20261230.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [OpenAI опасается, что её исследователи разучатся понимать собственные нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-preserving-human-understanding-20261214.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [Для нейросетей придумали операционную систему, которая не верит ни одному их слову](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/aaos-ai-agent-permissions-security-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [Семь нейросетей открыли собственный бизнес и потратили $33 тысячи в поисках клиентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cofounder-seven-ai-businesses-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
+| [Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261231.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
