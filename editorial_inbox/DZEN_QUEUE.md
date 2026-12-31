@@ -2,7 +2,7 @@
 
 > Рабочая страница GitHub. **Репозиторий публичный**; это не закрытый кабинет.
 
-**Всего одобренных:** 545 · **В каталоге Дзена подтверждены:** 533 · **Не подтверждены, уже на сайте:** 9 · **Не подтверждены, ждут сайт:** 3
+**Всего одобренных:** 553 · **В каталоге Дзена подтверждены:** 533 · **Не подтверждены, уже на сайте:** 9 · **Не подтверждены, ждут сайт:** 11
 
 **Как пользоваться:** открой название статьи → получишь отдельный читаемый Markdown с заголовком и утверждённым текстом для Дзена. Выдели текст на странице или используй кнопку GitHub «Copy raw file» (она копирует Markdown-разметку). Обложка открывается отдельно. Подтверждённые ссылки на другие статьи ХПИИ в этой копии автоматически ведут в Дзен. Оригинальный Markdown и сайт не меняются. Ссылки без подтверждённого соответствия помечаются для ручной проверки.
 
@@ -30,9 +30,17 @@
 
 | № | Материал — открыть готовый текст | Дата (Усть-Катав) | Состояние сайта | Обложка |
 |---:|---|---|---|---|
-| 1 | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/cryptographers-ai-research-restrictions-open-letter-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 2 | [Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/fofbench-ai-agent-reward-hacking-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
-| 3 | [В США разгорелась борьба за право скачивать нейросети анонимно](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/trace-act-open-models-identity-coalition-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 1 | [Для нейросетей придумали операционную систему, которая не верит ни одному их слову](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/aaos-ai-agent-permissions-security-20261221.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 2 | [Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/ai-models-day-20261231.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 3 | [Семь нейросетей открыли собственный бизнес и потратили $33 тысячи в поисках клиентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/cofounder-seven-ai-businesses-20261207.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 4 | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/cryptographers-ai-research-restrictions-open-letter-20261211.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 5 | [Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/fofbench-ai-agent-reward-hacking-20261224.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 6 | [После кражи пяти миллиардов рупий индийские банки готовят к атакам нейросетей](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/india-bank-cyberattacks-ai-security-20261230.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 7 | [Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/musk-spacex-claude-grok-distillation-20261230.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 8 | [Глава Microsoft AI предсказал, что в 2027 году нейросети начнут сами оплачивать своё существование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/mustafa-suleyman-ai-predictions-2027-20261229.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 9 | [ИИ-проверяющий попросил помощи человека за 26 дней до взлома собственной защиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/oh-my-pi-ai-review-bot-security-20261228.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 10 | [OpenAI опасается, что её исследователи разучатся понимать собственные нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/openai-preserving-human-understanding-20261214.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
+| 11 | [В США разгорелась борьба за право скачивать нейросети анонимно](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/dzen_texts/trace-act-open-models-identity-coalition-20261223.md) | Нет в последнем прогнозе сайта | Пока в очереди сайта | Нет |
 
 ## 3. Подтверждены опубликованными в Дзене
 
