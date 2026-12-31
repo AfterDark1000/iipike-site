@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "claim_request": "manual-astra-night-20261230-02.json",
+  "pool_id": "n-f4a3e8bf28a26c28",
+  "pool_sequence": 1648,
+  "claimed_at": "2026-12-30T18:41:15.401132+00:00",
+  "expected_note": "Ночная смена 30–31.12: готов полный черновик, фактчекинг и соцверсии сохранены в отдельной папке Google Диска. Ожидается вычитка и явное утверждение главреда; не публиковать.",
+  "note": "Матвей утвердил текст 31.12.2026; передан в редакционную очередь. Не опубликован.",
+  "human_authorized": true,
+  "article_id": "oh-my-pi-ai-review-bot-security-20261228",
+  "story_sha": "fec57672689e6c60dcdefdc403c05b7f3f30c0cb"
+}
