@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "action": "collection_upsert",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "collection": {
+    "group": "ai_models_day_20261230",
+    "title": "Нейросети дня, 28–30 декабря: три релиза",
+    "state": "ready_for_editor",
+    "primary_sequence": 1646,
+    "members": [
+      {
+        "sequence": 1645,
+        "pool_id": "n-b0752e714401c09a"
+      },
+      {
+        "sequence": 1646,
+        "pool_id": "n-05f16bb220d1b8e6"
+      },
+      {
+        "sequence": 1654,
+        "pool_id": "n-ae1755249fa065a3"
+      }
+    ],
+    "note": "Матвей утвердил 31.12 общий выпуск, в котором три релиза: MAGI-2, Qwen-Image-3.5 и GWM-Elysium-v1. Все проверены, полноценный текст готов."
+  }
+}
