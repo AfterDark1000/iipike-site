@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2026-12-29T10:02:52Z",
+  "generated_at_utc": "2026-12-31T09:53:24Z",
   "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
@@ -9,216 +9,158 @@
   },
   "videos": [
     {
-      "id": "YBnXz19GSu4",
-      "url": "https://www.youtube.com/shorts/YBnXz19GSu4",
-      "title": "#smartphone #funny #iphone #unboxing #love #automobile#tech#pro#lyrics#technology#moj#comedy #facts",
-      "channel": "AYUSH CHOUHAN",
-      "published_at": "2026-12-25T06:40:41Z",
-      "duration_seconds": 16,
-      "views": 61285,
-      "likes": 255,
-      "subscribers": 56,
+      "id": "W6GtDcq4PF0",
+      "url": "https://www.youtube.com/shorts/W6GtDcq4PF0",
+      "title": "Uncle ka technology me kaam Kia part 7😜😂 #comedy #humor #funny #hilarious #entertainment #short￼￼",
+      "channel": "S9COMEDIAN ",
+      "published_at": "2026-12-26T01:29:25Z",
+      "duration_seconds": 44,
+      "views": 2044659,
+      "likes": 14894,
+      "subscribers": 9370,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-29T10:02:52Z",
+      "statistics_checked_at": "2026-12-31T09:53:24Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 507.8,
-      "rank_score": 13.47,
+      "growth_views_per_hour": 5159.7,
+      "rank_score": 19.12,
       "viral_status": "candidate_verified_stats",
       "status": "failed",
       "failure": "API HTTP 503"
     },
     {
-      "id": "b05_8ypHGi0",
-      "url": "https://www.youtube.com/shorts/b05_8ypHGi0",
-      "title": "Green Tea ➜ Energy Drink?! 🍵⚡ The Muddy Water Surprise!#shorts #satisfying #greentea",
-      "channel": "Mud & Magic",
-      "published_at": "2026-12-24T21:00:00Z",
-      "duration_seconds": 19,
-      "views": 33449,
-      "likes": 170,
-      "subscribers": 82300,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-29T10:02:52Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "sensory",
-      "growth_views_per_hour": 132.1,
-      "rank_score": 8.94,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Рука окунает алюминиевую банку в глинистую жижу, покрывая ее слоем глины, затем опускает в таз с водой и демонстрирует превращение в другую банку.",
-        "observed_audio": "Ритмичная музыка с голосовыми возгласами и звуками погружения в воду.",
-        "hook_0_3s": "Быстрое погружение яркой банки с напитком в грязь под звуковой акцент.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Рука погружает банку Fusee Tea в глину",
-            "editing": "Прямая склейка под ударный звук",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04 - 00:08",
-            "visible_action": "Банка полностью покрывается глиной при вращении",
-            "editing": "Динамичная смена кадров",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:09 - 00:15",
-            "visible_action": "Банка опускается в таз с водой, глина смывается",
-            "editing": "Переход к кадру с водой",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:16 - 00:18",
-            "visible_action": "Появление другой банки Gorilla Energy Drink",
-            "editing": "Монтажная склейка с заменой объекта",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Трансформация объекта через скрытую склейку и физическое воздействие (грязь/вода).",
-        "transfer_to_hpii": "Показать старую версию интерфейса или модели ИИ, которая покрывается 'пылью' (серым фильтром), а после омовения в воде превращается в футуристичный интерфейс новой нейросети.",
-        "what_not_to_copy": "Дословное повторение сюжета с банками и грязью, не имеющее отношения к технологиям.",
-        "limitations": "Качество 1 FPS скрывает точные детали микромонтажа смывания глины.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2026-12-29T10:02:58Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "RsaGE9q1who",
-      "url": "https://www.youtube.com/shorts/RsaGE9q1who",
-      "title": "How Do Dams Actually Work? 😱 | Amazing Engineering Explained! #Shorts",
-      "channel": "YAGNIK GYAN",
-      "published_at": "2026-12-28T10:39:31Z",
-      "duration_seconds": 106,
-      "views": 4760,
+      "id": "bqtqUlA6aVU",
+      "url": "https://www.youtube.com/shorts/bqtqUlA6aVU",
+      "title": "how submarine works #submarine#shorts#howitworks #hindifacts #विज्ञान#hindi#underwater#navy#पनडुब्बी",
+      "channel": "Visual Wonder World",
+      "published_at": "2026-12-31T06:50:55Z",
+      "duration_seconds": 67,
+      "views": 1055,
       "likes": null,
-      "subscribers": 2,
+      "subscribers": 41,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-29T10:02:52Z",
+      "statistics_checked_at": "2026-12-31T09:53:24Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
       "growth_views_per_hour": null,
-      "rank_score": 6.72,
+      "rank_score": 6.43,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "3D animated video demonstrating the process of building a dam step by step, showing water flow, rock placements, creation of walls, spillways, turbines, and generating electricity for a village.",
-        "observed_audio": "Voiceover in Hindi explaining the engineering principles of dam construction, accompanied by background music and sound effects.",
-        "hook_0_3s": "A large stone falls into a flowing river in a 3D animated environment.",
+        "observed_visuals": "3D-анимация погружения и всплытия подводной лодки, демонстрирующая внутреннее устройство и балластные цистерны с поясняющими подписями на английском языке.",
+        "observed_audio": "Мужской голос за кадром на языке хинди и звуковые эффекты пузырьков воды и работы механизмов.",
+        "hook_0_3s": "3D-модель корабля на поверхности воды под анимационным текстом с вопросом о том, как спрятаться под водой.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "A stone falls into a flowing river and blocks water.",
-            "editing": "Continuous 3D shot with text captions.",
+            "time": "00:00",
+            "visible_action": "Корабль на поверхности воды в разрезе.",
+            "editing": "Статичный план с появлением текста",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:15",
-            "visible_action": "Stones and mud are added to form a wall across the river.",
-            "editing": "Smooth camera panning and zooming.",
+            "time": "00:06",
+            "visible_action": "Лодка погружается под воду на дно.",
+            "editing": "Плавный наплыв камеры",
             "confidence": "seen"
           },
           {
-            "time": "00:15 - 00:32",
-            "visible_action": "Water flows over and cracks appear due to pressure; the wall base is widened.",
-            "editing": "Cross-section animation highlighting water pressure.",
+            "time": "00:14",
+            "visible_action": "Появление балластных цистерн по бокам лодки.",
+            "editing": "Монтажная склейка на разрез внутренних отсеков",
             "confidence": "seen"
           },
           {
-            "time": "00:32 - 00:41",
-            "visible_action": "Seepage underneath is solved by adding a cut-off wall.",
-            "editing": "Underground animated cutaway view.",
+            "time": "00:30",
+            "visible_action": "Заполнение цистерн водой и погружение.",
+            "editing": "Анимация движения воды и всплывающих пузырей",
             "confidence": "seen"
           },
           {
-            "time": "00:41 - 01:04",
-            "visible_action": "Monsoon rain adds water, spillway gates release overflow safely, and a stilling basin reduces energy.",
-            "editing": "Rain effect and cross-section water flow simulation.",
-            "confidence": "seen"
-          },
-          {
-            "time": "01:04 - 01:45",
-            "visible_action": "Silt removal is shown, followed by penstock pipes driving a turbine and generator to light up a village.",
-            "editing": "Final pull-back shot revealing powered village homes.",
+            "time": "00:57",
+            "visible_action": "Выпуск сжатого воздуха для вытеснения воды и всплытия.",
+            "editing": "Динамическое приближение к клапанам и трубам",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Step-by-step explanatory 3D animation breaking down complex infrastructure into logical, incremental engineering problems and solutions.",
-        "transfer_to_hpii": "Use the same incremental 'problem-solution' breakdown format to explain complex AI breakthroughs, such as how neural networks process multimodal data layer by layer.",
-        "what_not_to_copy": "Do not copy the dam building topic, 3D assets, or Hindi voiceover.",
-        "limitations": "Some fast transitions between underground layers might be less visible at lower frame rates.",
+        "format_mechanic": "Образовательная 3D-анимация с пошаговым разбором физического процесса и текстовыми подсказками-метками.",
+        "transfer_to_hpii": "Использовать пошаговую 3D-схему со скрытыми блоками для визуализации принципа работы сложной нейросети.",
+        "what_not_to_copy": "Не использовать закадровый голос на хинди и тему подводных лодок при подаче новостей об искусственном интеллекте.",
+        "limitations": "Сложность качественной 3D-визуализации абстрактных алгоритмов ИИ в сравнении с понятной физикой судов.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-29T10:03:02Z",
+      "analyzed_at_utc": "2026-12-31T09:53:41Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     },
     {
-      "id": "dRKGx6aDsPU",
-      "url": "https://www.youtube.com/shorts/dRKGx6aDsPU",
-      "title": "🌧️ She Put Rainwater Under a Microscope… What She Saw Was Unexpected! 🔬",
-      "channel": "Sakurasuper1",
-      "published_at": "2026-12-28T13:28:53Z",
-      "duration_seconds": 57,
-      "views": 3978,
-      "likes": 199,
-      "subscribers": 12500,
+      "id": "rmtWZLxyITk",
+      "url": "https://www.youtube.com/shorts/rmtWZLxyITk",
+      "title": "What's Inside an LED Bulb The Science Will Surprise You!",
+      "channel": "The Forgotten Ledger",
+      "published_at": "2026-12-29T06:15:20Z",
+      "duration_seconds": 54,
+      "views": 1379,
+      "likes": 11,
+      "subscribers": 1,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2026-12-29T10:02:52Z",
+      "statistics_checked_at": "2026-12-31T09:53:24Z",
       "is_confirmed_short": false,
       "search_family": "experiment",
       "format_family_guess": "experiment",
       "growth_views_per_hour": null,
-      "rank_score": 5.49,
+      "rank_score": 4.02,
       "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "Микроскоп, чашка Петри с дождевой водой, капли на стекле, кадры с бегущим человеком в дождь, котята, затем увеличение под микроскопом с демонстрацией микроорганизмов.",
-        "observed_audio": "Динамичная фоновая музыка и закадровый голос на английском языке.",
-        "hook_0_3s": "Крупный план микроскопа в лабораторных условиях с наложенным текстом и стремительным началом демонстрации воды.",
+        "observed_visuals": "3D анимация настольной лампы, демонстрация ее устройства, желтых квадратов на плате, синего чипа, процессов излучения фотонов и их преобразования желтым фосфором в белый свет.",
+        "observed_audio": "Голос за кадром на английском языке объясняет устройство светодиодной лампы и физику появления белого света.",
+        "hook_0_3s": "Крупный план настольной лампы на столе и утверждение о том, что белые светодиодные лампы на самом деле не излучают белый свет.",
         "timeline": [
           {
-            "time": "00:00 - 00:03",
-            "visible_action": "Показ микроскопа и чашки Петри с водой в перчатках.",
-            "editing": "Быстрая смена кадров, титры",
+            "time": "00:00 - 00:04",
+            "visible_action": "Показ настольной лампы на деревянном столе.",
+            "editing": "Плавный наезд камеры на лампу.",
             "confidence": "seen"
           },
           {
-            "time": "00:03 - 00:20",
-            "visible_action": "Сбор дождевой воды, подготовка стекла и настройка микроскопа.",
-            "editing": "Последовательные склейки процесса",
+            "time": "00:04 - 00:09",
+            "visible_action": "Снятие пластикового купола, демонстрация желтых элементов внутри.",
+            "editing": "Анимация демонтажа колбы.",
             "confidence": "seen"
           },
           {
-            "time": "00:20 - 00:39",
-            "visible_action": "Вставка отвлеченных кадров с котятами и призывами к подписке.",
-            "editing": "Резкие переходы между котятами и лабораторными кадрами",
+            "time": "00:09 - 00:17",
+            "visible_action": "Приближение к желтым квадратам и демонстрация скрытого под ними синего чипа.",
+            "editing": "Зум анимации на плату.",
             "confidence": "seen"
           },
           {
-            "time": "00:39 - 00:56",
-            "visible_action": "Демонстрация микроскопических организмов под увеличением 40x, 100x и 400x.",
-            "editing": "Зум и переходы между разными степенями увеличения",
+            "time": "00:17 - 00:47",
+            "visible_action": "Графическая демонстрация движения электронов, испускания синего света и преобразования фосфором в желтый цвет для получения белого света.",
+            "editing": "Смена плана на схематическую 3D-анимацию процессов на уровне атомов и фотонов.",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:47 - 00:53",
+            "visible_action": "Возврат к общему виду работающей настольной лампы.",
+            "editing": "Отдаление камеры.",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Научно-популярный видеоролик с интригующим началом, отвлечением внимания (пауза вовлечения через котиков) и кульминационным раскрытием микромира в конце.",
-        "transfer_to_hpii": "Использование новости об ИИ или нейросетях: начать с контрастного кадра 'до/после', сделать неожиданную паузу посреди ролика на забавный мем/тренд с ИИ для удержания внимания, а в кульминации показать детальный разбор или сгенерированный результат под микроскопом данных.",
-        "what_not_to_copy": "Не стоит копировать напрямую демонстрацию дождевой воды и использование случайных котов, не имеющих отношения к теме ИИ.",
-        "limitations": "Точный текст закадровой речи не расшифровывался дословно, анализ основан на визуальной структуре.",
+        "format_mechanic": "Разрушение стереотипа и детальный разбор устройства привычного предмета через понятную 3D-анимацию и микрофизику процесса.",
+        "transfer_to_hpii": "Разбор принципа работы ИИ: показать, что за сложной нейросетью стоят простые базовые матрицы весов и скалярные произведения, которые в сумме создают иллюзию 'разума'.",
+        "what_not_to_copy": "Не копировать тему физики светодиодов и дословный сценарий лампы.",
+        "limitations": "Анализ основывается на сгенерированной 3D-анимации предмета.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2026-12-29T10:03:08Z",
+      "analyzed_at_utc": "2026-12-31T09:54:16Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
     }
   ],
   "errors": [
     {
-      "video_id": "YBnXz19GSu4",
+      "video_id": "W6GtDcq4PF0",
       "code": "analysis_failed"
     }
   ]
