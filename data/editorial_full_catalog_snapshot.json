@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "57ed0ee5566b9c8c51db89099f596aba1a86a290",
-  "source_blob_sha": "e04b65e95d61e47c106c3c3467dcd0dd3798c505",
-  "snapshot_date": "2026-12-30",
+  "source_commit": "110fed2ae355e273f2d81c1ee00e574155d92e29",
+  "source_blob_sha": "fbacf57f5e359d7d41c66e04c575005c67dfc749",
+  "snapshot_date": "2026-12-31",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил",
       "published_at_utc": "2026-12-30T09:07:53+00:00"
+    },
+    {
+      "dzen_id": "6b3449f2df70010cca207552",
+      "title": "Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили",
+      "dzen_url": "https://dzen.ru/a/azRJ8t9wAQzKIHVS",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Хакер потребовал от ИИ стопроцентной уверенности в том, что кража останется незамеченной, но получил отчёт об опустошении всего кошелька торговца. Затем программа поинтересовалась, не вернуть ли деньги обратно. Оператор возмутился: исчезновение всей суммы сразу заметят. Нейросеть отчиталась о возврате. Что происходило с деньгами на самом деле, по этой переписке установить нельзя. 23 декабря специалисты Microsoft опуб",
+      "published_at_utc": "2026-12-31T03:03:28+00:00"
     },
     {
       "dzen_id": "6b342da515365648fa5b707b",
