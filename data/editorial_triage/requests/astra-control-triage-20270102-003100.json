@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "action": "apply_approved_triage",
+  "worker": "hpii-morning-triage",
+  "approval": "explicit_chief_editor_chat_command",
+  "items": [
+    {
+      "sequence": 1675,
+      "pool_id": "n-d59d8da9730c0806",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1676,
+      "pool_id": "n-d5a76f7938d8fe86",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1677,
+      "pool_id": "n-54f4481e5754137b",
+      "lane": "long",
+      "decision": "bomb"
+    },
+    {
+      "sequence": 1678,
+      "pool_id": "n-b06f7f9e3e4c46b9",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1679,
+      "pool_id": "n-70b02e42f347b43a",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1680,
+      "pool_id": "n-56f568719578211f",
+      "lane": "long",
+      "decision": "hot"
+    },
+    {
+      "sequence": 1681,
+      "pool_id": "n-f3f3607cc80298f6",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1682,
+      "pool_id": "n-bd9980bea6647d2d",
+      "lane": "short",
+      "decision": "short"
+    },
+    {
+      "sequence": 1683,
+      "pool_id": "n-16938f6747d1cf96",
+      "lane": "long",
+      "decision": "full"
+    }
+  ]
+}
