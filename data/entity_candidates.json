@@ -1481,6 +1481,18 @@
           "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
         }
       ]
+    },
+    {
+      "key": "sift",
+      "name": "Sift",
+      "status": "candidate",
+      "first_seen": "2027-01-02",
+      "evidence": [
+        {
+          "article_id": "anthropic-claude-chat-titles-sift-20270101",
+          "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        }
+      ]
     }
   ],
   "products": [
@@ -1832,6 +1844,10 @@
         {
           "article_id": "ai-models-day-20261210-14",
           "source_url": "https://claude.com/changelog?account=individual"
+        },
+        {
+          "article_id": "anthropic-claude-chat-titles-sift-20270101",
+          "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
         }
       ]
     },
