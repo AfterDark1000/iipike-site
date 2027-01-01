@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "approved_date": "2026-12-31",
-  "source": "data/editorial_triage/requests/astra-grok5-short-20261231-180530.json",
+  "approved_date": "2027-01-01",
+  "source": "data/editorial_triage/requests/astra-river1-full-20270101-115411.json",
   "source_pool_sha": "a7b3e8fdfefea1c7d7b41935df2ac073516b4c21",
   "note": "Approved decisions merged by immutable GitHub triage request; no publishing.",
   "items": [
@@ -9634,6 +9634,12 @@
       "pool_id": "n-0ff1478b8381e527",
       "lane": "short",
       "decision": "short"
+    },
+    {
+      "sequence": 1673,
+      "pool_id": "n-37ed4be5160f9311",
+      "lane": "long",
+      "decision": "full"
     }
   ]
 }
