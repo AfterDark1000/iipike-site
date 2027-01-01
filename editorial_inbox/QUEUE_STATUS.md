@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 10 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 10 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 544
+**В очереди:** 11 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 11 · **Ждут обложку:** 0 · **Заблокированы:** 0 · **Опубликованы через site-first:** 544
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -22,6 +22,7 @@
 | **8** | [ИИ-проверяющий попросил помощи человека за 26 дней до взлома собственной защиты](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/oh-my-pi-ai-review-bot-security-20261228.json) | 🌙 Ночная пауза | **Не ранее 02.01.2027 21:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/oh-my-pi-ai-review-bot-security-20261228.webp) |
 | **9** | [Для нейросетей придумали операционную систему, которая не верит ни одному их слову](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/aaos-ai-agent-permissions-security-20261221.json) | 🌙 Ночная пауза | **Не ранее 02.01.2027 23:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/aaos-ai-agent-permissions-security-20261221.webp) |
 | **10** | [OpenAI пошутила про шпионское ПО за три дня до скандала с собственным приложением](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-codex-local-code-analytics-20261231.json) | 🌙 Ночная пауза | **Не ранее 03.01.2027 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-codex-local-code-analytics-20261231.webp) |
+| **11** | [Anthropic два с половиной года передавала сторонней компании темы личных чатов Claude](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-chat-titles-sift-20270101.json) | 🌙 Ночная пауза | **Не ранее 03.01.2027 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-chat-titles-sift-20270101.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -29,7 +30,7 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [Anthropic два с половиной года передавала сторонней компании темы личных чатов Claude](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-chat-titles-sift-20270101.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.01.2027 00:58 | Нет |
+| — | Нет проблемных материалов | — | — | — |
 
 ## Опубликованы через site-first — новые сверху
 
