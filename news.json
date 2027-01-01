@@ -16736,5 +16736,32 @@
       "claude",
       "gpt-6"
     ]
+  },
+  {
+    "title": "Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде",
+    "summary": "Sand AI открыла веса своего большого видеогенератора, Alibaba удешевила создание картинок через API, а исследователи из Шанхая предлагают менять происходящее в ролике прямо во время его генерации.",
+    "published": "2027-01-01",
+    "source_url": "https://huggingface.co/sand-ai/MAGI-2",
+    "cover": "assets/editorial/ai-models-day-20261231.webp",
+    "rubric": "news",
+    "vk_title": "Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде",
+    "vk_summary": "Три релиза 28–30 декабря: MAGI-2, Qwen-Image-3.5 и GWM-Elysium-v1. Разобрали цены, требования к железу и лицензии.",
+    "published_at_utc": "2027-01-01T16:31:12Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-30",
+    "id": "ai-models-day-20261231",
+    "url": "articles/ai-models-day-20261231/",
+    "topics": [
+      "models",
+      "video",
+      "audio"
+    ],
+    "companies": [
+      "alibaba",
+      "minimax"
+    ],
+    "products": [
+      "minimax-h3"
+    ]
   }
 ]
