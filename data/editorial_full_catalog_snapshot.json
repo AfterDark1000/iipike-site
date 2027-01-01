@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "fd7125decfa38e82a32587fa57803efa67a0fc4b",
-  "source_blob_sha": "9cd26bba1ab7fe3d846932faa7508c4731093a42",
-  "snapshot_date": "2026-12-31",
+  "source_commit": "7a88387512de600eadb056f76d126038aebe87e6",
+  "source_blob_sha": "2296b8db40a207bfd6f58dcf5de2b9f730c38b3b",
+  "snapshot_date": "2027-01-01",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b3563342169476665bee461",
+      "title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
+      "dzen_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Джон никак не мог найти ключи от дома. Выяснилось, что с ними играл его кот. С этой незамысловатой истории начался научный эксперимент, результаты которого 8 декабря опубликовал журнал PNAS. Исследователи...",
+      "published_at_utc": "2027-01-01T11:39:10+00:00"
+    },
     {
       "dzen_id": "6b34c813df70010cca23c16e",
       "title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
