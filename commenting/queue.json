@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T22:39:20.663206Z",
+  "updated_at": "2027-01-01T00:21:55.583968Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
-      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
+      "last_success_at": "2027-01-01T00:21:55.583968Z",
       "error": null,
-      "fresh_matches": 5
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
-      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
+      "last_success_at": "2027-01-01T00:21:55.583968Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
+      "status": "error",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
       "last_success_at": "2026-12-31T22:39:20.663206Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
-      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
+      "last_success_at": "2027-01-01T00:21:55.583968Z",
       "error": null,
       "fresh_matches": 4
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
-      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
+      "last_success_at": "2027-01-01T00:21:55.583968Z",
       "error": null,
       "fresh_matches": 2
     },
@@ -64,23 +64,65 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2026-12-31T22:39:20.663206Z",
-      "last_success_at": "2026-12-31T22:39:20.663206Z",
+      "checked_at": "2027-01-01T00:21:55.583968Z",
+      "last_success_at": "2027-01-01T00:21:55.583968Z",
       "error": null,
       "fresh_matches": 4
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Extra data: line 1 column 16 (char 15)"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2027-01-01",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "69b3b02acdb9e06f43a380a8",
+      "title": "Claude шпионил за пользователями — владельцы платных и бесплатных аккаунтов подали в суд",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/01/claude-spionil-za-polzovateliami-vladelcy-platnyx-i-besplatnyx-akkauntov-podali-v-sud.html",
+      "published_at": "2026-12-31T23:54:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-01T00:21:55.583968Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "В компании признали, что утилита умела гораздо больше, чем требовалось для поиска фарм. Интересно, сколько еще таких полезных вещиц запрятано в обновлениях софта.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-01T00:21:55.583968Z",
+      "reason": "Зацепка за признание компании о расширенных возможностях скрытого компонента.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T00:21:55.583968Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "140f5dc905ee21b935f53c9e",
+      "title": "Xiaomi выпускает кондиционер каждые 6,5 секунды и проверяет каждое устройство с помощью ИИ — доля брака при первом контроле составляет всего 0,02%",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/01/xiaomi-vypuskaet-kondicioner-kazdye-65-sekundy-i-proveriaet-kazdoe-ustroistvo-s-pomoshhiu-ii-dolia-braka-pri-pervom-kontrole-sostavliaet-vsego-002.html",
+      "published_at": "2026-12-31T23:43:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-01T00:21:55.583968Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Системы и правда находят дефекты в один пиксель на деталях корпусов. Главное, чтобы эта точность сборки не сказывалась на ремонтопригодности самих устройств.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-01T00:21:55.583968Z",
+      "reason": "Комментарий к деталям работы камер и ИИ на конвейере.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T00:21:55.583968Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "bb09cbe0a7c3ebd6709285db",
       "title": "Claude тайно сливал данные переписок своих пользователей (в том числе корпоративных) стороннему сервису",
@@ -255,10 +297,14 @@
       "first_seen_at": "2026-12-31T18:39:07.579398Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Стартапы обещают выпустить первые образцы уже к концу года. Посмотрим, как эти чипы справятся с реальным нагревом в стойках дата-центров.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-01T00:21:55.583968Z",
+      "reason": "Реплика про сроки и реальные испытания аналоговых чипов в дата-центрах.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T00:21:55.583968Z"
     },
     {
       "id": "71438db557548b6439920ea5",
