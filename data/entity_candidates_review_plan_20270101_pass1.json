@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2027-01-01",
+  "base_commit": "797920c392d3a28a2aa67853e9849bc50ce7980d",
+  "status": "staged_not_published",
+  "scope": "Первая партия из 40 кандидатов компаний по опубликованным материалам. Сверка с текстами публикаций и реестром; внешние источники независимо не перепроверялись.",
+  "instructions": "До merge: обновить ветку от актуального main; сверить связи и aliases, создать иконки, штатно пересобрать справочник, навигацию затронутых статей и sitemap, проверить полный diff и CI. Только после подтверждения регистрации архивировать обработанные доказательства. Не изменять тексты, news.json, RSS или даты публикаций. Кандидаты со статусом verify_* и incidental_mention оставлены до окончательного решения.",
+  "decisions": [
+    {
+      "candidate": {
+        "key": "sber",
+        "name": "Сбер",
+        "status": "candidate",
+        "first_seen": "2026-11-27",
+        "evidence": [
+          {
+            "article_id": "sber-kandinsky-6-5-20261126",
+            "source_url": "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
+          },
+          {
+            "article_id": "ai-models-day-20261225",
+            "source_url": "https://github.com/ai-forever/SignFlow-SLT"
+          }
+        ]
+      },
+      "decision": "existing_partial",
+      "note": "Опубликованная связь SignFlow-SLT уже есть в sber; второе доказательство относится к ID, отсутствующему в текущем news.json. Не удалять запись целиком."
+    },
+    {
+      "candidate": {
+        "key": "glory-wave",
+        "name": "Glory Wave",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "meomuru-inkigayo-ai-song-20261129",
+            "source_url": "https://news.sbs.co.kr/english/article.do?news_id=N1008869703"
+          }
+        ]
+      },
+      "decision": "verify_source",
+      "note": "В опубликованном тексте Glory Wave не названа; необходимо проверить её роль в первоисточнике SBS. Не создавать карточку по одному URL."
+    },
+    {
+      "candidate": {
+        "key": "alphabet",
+        "name": "Alphabet",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "google-gemini-school-parents-lawsuit-20261201",
+            "source_url": "https://techjusticelaw.org/wp-content/uploads/2026/12/Google-AI-Class-Action-Complaint-PDF.pdf"
+          },
+          {
+            "article_id": "google-gemini-christmas-model-code-theft-20261229",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "alphabet",
+        "name": "Alphabet",
+        "description": "Материнская компания Google: корпоративные решения, отчётность и судебные дела, непосредственно связанные с искусственным интеллектом.",
+        "article_ids": [
+          "google-gemini-school-parents-lawsuit-20261201",
+          "google-gemini-christmas-model-code-theft-20261229"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "clientearth",
+        "name": "ClientEarth",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "openai-un-climate-complaint-20261203",
+            "source_url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "clientearth",
+        "name": "ClientEarth",
+        "description": "Экологическая юридическая организация ClientEarth: правовые инициативы, связанные с воздействием инфраструктуры ИИ на окружающую среду.",
+        "article_ids": [
+          "openai-un-climate-complaint-20261203"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "leitmotiv",
+        "name": "Leitmotiv",
+        "status": "candidate",
+        "first_seen": "2026-12-07",
+        "evidence": [
+          {
+            "article_id": "openai-un-climate-complaint-20261203",
+            "source_url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "leitmotiv",
+        "name": "Leitmotiv",
+        "description": "Аналитический центр Leitmotiv: исследования экологических последствий развития вычислительной инфраструктуры ИИ.",
+        "article_ids": [
+          "openai-un-climate-complaint-20261203"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "mats",
+        "name": "MATS",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "pretrainbench-ai-trains-ai-20261204",
+            "source_url": "https://www.matsprogram.org/research/pretrainbench"
+          }
+        ]
+      },
+      "decision": "verify_source",
+      "note": "В тексте PreTrainBench названа международная группа исследователей, MATS не названа. Требуется подтвердить роль организации и владельца продукта PreTrainBench."
+    },
+    {
+      "candidate": {
+        "key": "arc-prize",
+        "name": "ARC Prize",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "arc-prize-2026-fields-model-20261204",
+            "source_url": "https://arcprize.org/competitions/2026"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "ARC Prize в тексте — название соревнования; требуется установить точное название организации-владельца ARC-AGI."
+    },
+    {
+      "candidate": {
+        "key": "fields-model",
+        "name": "Fields Model",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "arc-prize-2026-fields-model-20261204",
+            "source_url": "https://arcprize.org/competitions/2026"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "Fields Model назван проектом участника соревнования. Требуется установить, подходит ли он как отдельная организация или проект."
+    },
+    {
+      "candidate": {
+        "key": "htsecurity",
+        "name": "htsecurity (разработчик AbueloOS)",
+        "status": "candidate",
+        "first_seen": "2026-12-08",
+        "evidence": [
+          {
+            "article_id": "claude-abueloos-grandparents-smartphone-20261206",
+            "source_url": "https://github.com/htsecurity/movil-abuelos"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "В статье AbueloOS представлен как проект пользователя под псевдонимом; htsecurity — имя GitHub-аккаунта. Не выдавать аккаунт за компанию; требуется согласовать владельца карточки AbueloOS."
+    },
+    {
+      "candidate": {
+        "key": "university-of-toronto",
+        "name": "University of Toronto",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "claude-dwarf-planet-tess-tno-2-20261208",
+            "source_url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+          }
+        ]
+      },
+      "decision": "verify_role",
+      "note": "Аспирант Университета Торонто провёл эксперимент; университетская принадлежность подтверждена текстом, институциональное участие отдельно не установлено."
+    },
+    {
+      "candidate": {
+        "key": "game-science",
+        "name": "Game Science",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "feng-ji-ai-civilization-dividends-20261127",
+            "source_url": "https://www.waytoagi.com/kb/columns/o027wbnoiimebokqb86cichwnkc"
+          },
+          {
+            "article_id": "gpt-63-astra-autonomous-films-20261212",
+            "source_url": "https://www.zaobao.com.sg/en/news/china/chinese-tech-executive-uses-new-gpt-model-recreate-honor-kings-five-minutes"
+          }
+        ]
+      },
+      "decision": "incidental_mention",
+      "note": "В обеих публикациях описаны личные высказывания и эксперименты основателя, а не разработка или решение студии. Предложение не создавать карточку по этим связям."
+    },
+    {
+      "candidate": {
+        "key": "ubtech",
+        "name": "UBTech",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "ubtech-walker-s3-home-robots-20261129",
+            "source_url": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "ubtech",
+        "name": "UBTech",
+        "description": "Разработка человекоподобных роботов UBTech для промышленности и других сфер применения.",
+        "article_ids": [
+          "ubtech-walker-s3-home-robots-20261129"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "valve",
+        "name": "Valve",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "steam-ai-games-discoverability-20261202",
+            "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "valve",
+        "name": "Valve",
+        "description": "Решения Valve в отношении игровых разработок и применения искусственного интеллекта на платформе Steam.",
+        "article_ids": [
+          "steam-ai-games-discoverability-20261202"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "alinea-analytics",
+        "name": "Alinea Analytics",
+        "status": "candidate",
+        "first_seen": "2026-12-09",
+        "evidence": [
+          {
+            "article_id": "steam-ai-games-discoverability-20261202",
+            "source_url": "https://alineaanalytics.substack.com/p/steams-discoverability-crisis"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "alinea-analytics",
+        "name": "Alinea Analytics",
+        "description": "Исследования игровой индустрии Alinea Analytics, включая влияние генеративного ИИ на выпуск и распространение игр.",
+        "article_ids": [
+          "steam-ai-games-discoverability-20261202"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "mcclatchy",
+        "name": "McClatchy",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "mcclatchy-journalists-mandatory-ai-20261208",
+            "source_url": "https://nitter.gq/IdahoNewsGuild/status/2129969802244751673"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "mcclatchy",
+        "name": "McClatchy",
+        "description": "Применение генеративного ИИ в редакциях издательской компании McClatchy.",
+        "article_ids": [
+          "mcclatchy-journalists-mandatory-ai-20261208"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "silverfort",
+        "name": "Silverfort",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "silverfort-ai-attack-lab-20261207",
+            "source_url": "https://www.silverfort.com/the-ai-attack-lab-report/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "silverfort",
+        "name": "Silverfort",
+        "description": "Исследования Silverfort в области безопасности корпоративных сетей и угроз, связанных с ИИ-агентами.",
+        "article_ids": [
+          "silverfort-ai-attack-lab-20261207"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "mazda",
+        "name": "Mazda",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "mazda-openai-automotive-design-20261209",
+            "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "mazda",
+        "name": "Mazda",
+        "description": "Использование искусственного интеллекта при инженерном проектировании автомобилей Mazda.",
+        "article_ids": [
+          "mazda-openai-automotive-design-20261209"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "penza-state-university",
+        "name": "Пензенский государственный университет",
+        "status": "candidate",
+        "first_seen": "2026-12-10",
+        "evidence": [
+          {
+            "article_id": "chatgpt-ancient-woman-reconstruction-20261207",
+            "source_url": "https://pnzgu.ru/news/2026/12/7/13193956"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "penza-state-university",
+        "name": "Пензенский государственный университет",
+        "description": "Исследования и экспериментальное применение искусственного интеллекта в Пензенском государственном университете.",
+        "article_ids": [
+          "chatgpt-ancient-woman-reconstruction-20261207"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "ntechlab",
+        "name": "NtechLab",
+        "status": "candidate",
+        "first_seen": "2026-12-11",
+        "evidence": [
+          {
+            "article_id": "ntechlab-findface-missing-people-brics-20261209",
+            "source_url": "https://ntechlab.ru/iskusstvennyy-intellekt-ntechlab-pomog"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "ntechlab",
+        "name": "NtechLab",
+        "description": "Разработка систем компьютерного зрения, распознавания лиц и видеоаналитики NtechLab.",
+        "article_ids": [
+          "ntechlab-findface-missing-people-brics-20261209"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "sensetime",
+        "name": "SenseTime",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+          },
+          {
+            "article_id": "ai-models-day-20261214",
+            "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+          },
+          {
+            "article_id": "ai-models-day-20261225",
+            "source_url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "sensetime",
+        "name": "SenseTime",
+        "description": "Мультимодальные модели, генерация видео и другие разработки искусственного интеллекта SenseTime.",
+        "article_ids": [
+          "ai-models-day-20261210-14",
+          "ai-models-day-20261214",
+          "ai-models-day-20261225"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "tether",
+        "name": "Tether",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "tether",
+        "name": "Tether",
+        "description": "Разработки искусственного интеллекта Tether, включая модели локальной обработки речи.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "skywork-ai",
+        "name": "Skywork AI",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://github.com/SkyworkAI/SkyAudio-V1"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "skywork-ai",
+        "name": "Skywork AI",
+        "description": "Разработки Skywork AI, включая нейросети для создания, анализа и редактирования звука.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "callable",
+        "name": "Callable",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://research.callable.com.ai/lipsync"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "В статье названа модель callable-lipsync; организация-разработчик по тексту не установлена, проверить её точное наименование."
+    },
+    {
+      "candidate": {
+        "key": "grafana-labs",
+        "name": "Grafana Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://grafana.com/blog/introducing-gavel-1"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "grafana-labs",
+        "name": "Grafana Labs",
+        "description": "Инструменты Grafana Labs для анализа и оценки работы ИИ-агентов.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "techno-speech",
+        "name": "Techno-Speech",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://voisona.com/song/news_detail/197"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "techno-speech",
+        "name": "Techno-Speech",
+        "description": "Разработки Techno-Speech в области синтеза речи и пения.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "kakao",
+        "name": "Kakao",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "kakao",
+        "name": "Kakao",
+        "description": "Языковые и мультимодальные модели Kakao.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "cerebras",
+        "name": "Cerebras",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://www.cerebras.ai/blog/inkling-2"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "cerebras",
+        "name": "Cerebras",
+        "description": "Вычислительная инфраструктура и облачные сервисы Cerebras для искусственного интеллекта.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "aleph-alpha",
+        "name": "Aleph Alpha",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "aleph-alpha",
+        "name": "Aleph Alpha",
+        "description": "Языковые модели и исследования искусственного интеллекта Aleph Alpha.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "latent-labs",
+        "name": "Latent Labs",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261210-14",
+            "source_url": "https://www.latentlabs.com/latent-x3"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "latent-labs",
+        "name": "Latent Labs",
+        "description": "Модели Latent Labs для проектирования белков и антител.",
+        "article_ids": [
+          "ai-models-day-20261210-14"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "gitlab",
+        "name": "GitLab",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "gitlab-hidden-ai-instructions-20261210",
+            "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "gitlab",
+        "name": "GitLab",
+        "description": "Инструменты GitLab для разработки программного обеспечения с использованием искусственного интеллекта.",
+        "article_ids": [
+          "gitlab-hidden-ai-instructions-20261210"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "cekura",
+        "name": "Cekura",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+            "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "cekura",
+        "name": "Cekura",
+        "description": "Тестирование и оценка голосовых систем искусственного интеллекта компанией Cekura.",
+        "article_ids": [
+          "cekura-voice-ai-emotional-intelligence-20261211"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "phonic",
+        "name": "Phonic",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "cekura-voice-ai-emotional-intelligence-20261211",
+            "source_url": "https://benchmarks.cekura.ai/speech-to-speech/eq"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "В таблице испытаний названа система Phonic 1.1, но не её разработчик. Проверить владельца перед добавлением компании."
+    },
+    {
+      "candidate": {
+        "key": "openface",
+        "name": "OpenFace",
+        "status": "candidate",
+        "first_seen": "2026-12-14",
+        "evidence": [
+          {
+            "article_id": "openface-torrent-ai-archive-20261211",
+            "source_url": "https://openface.co/"
+          }
+        ]
+      },
+      "decision": "verify_owner",
+      "note": "OpenFace в статье назван некоммерческим проектом и программой, отдельная компания не установлена. Решить классификацию проекта и продукта."
+    },
+    {
+      "candidate": {
+        "key": "unitree",
+        "name": "Unitree Robotics",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "unitree-robotskills-claude-sandwich-20261211",
+            "source_url": "https://github.com/unitreerobotics/unitree_robotskills"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "unitree",
+        "name": "Unitree Robotics",
+        "description": "Робототехника и программные инструменты Unitree Robotics для управления роботами с помощью ИИ.",
+        "article_ids": [
+          "unitree-robotskills-claude-sandwich-20261211"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "peking-university",
+        "name": "Peking University",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "unitree-robotskills-claude-sandwich-20261211",
+            "source_url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "peking-university",
+        "name": "Peking University",
+        "description": "Исследования искусственного интеллекта и робототехники Пекинского университета.",
+        "article_ids": [
+          "unitree-robotskills-claude-sandwich-20261211"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "wikimedia-foundation",
+        "name": "Wikimedia Foundation",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "wikimedia-ai-hardware-costs-20261211",
+            "source_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "wikimedia-foundation",
+        "name": "Wikimedia Foundation",
+        "description": "Влияние искусственного интеллекта на инфраструктуру Wikimedia Foundation и применение ИИ в её проектах.",
+        "article_ids": [
+          "wikimedia-ai-hardware-costs-20261211"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "spawn",
+        "name": "Spawn",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "gpt-63-astra-aftershock-game-20261211",
+            "source_url": "https://www.spawn.co/@mattshumer/aftershock"
+          }
+        ]
+      },
+      "decision": "incidental_mention",
+      "note": "Spawn — площадка публикации Aftershock; прямой вклад платформы в разработку игры в статье не установлен. Предложение не создавать карточку по этой связи."
+    },
+    {
+      "candidate": {
+        "key": "brox",
+        "name": "Brox",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "brox-ai-doctor-clones-20261214",
+            "source_url": "https://brox.ai/pharma/"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "brox",
+        "name": "Brox",
+        "description": "Системы Brox для создания цифровых двойников и проведения маркетинговых исследований с помощью ИИ.",
+        "article_ids": [
+          "brox-ai-doctor-clones-20261214"
+        ]
+      }
+    },
+    {
+      "candidate": {
+        "key": "pfizer",
+        "name": "Pfizer",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "brox-ai-doctor-clones-20261214",
+            "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+          }
+        ]
+      },
+      "decision": "incidental_mention",
+      "note": "Pfizer назван клиентом Brox, но конкретные собственные ИИ-разработки или отдельная инициатива в этой статье не описаны. Предложение не создавать карточку по этой связи."
+    },
+    {
+      "candidate": {
+        "key": "cognition",
+        "name": "Cognition",
+        "status": "candidate",
+        "first_seen": "2026-12-15",
+        "evidence": [
+          {
+            "article_id": "ai-models-day-20261214",
+            "source_url": "https://devin.ai/blog/outcomes-and-budgets"
+          }
+        ]
+      },
+      "decision": "proposed_registration",
+      "proposed_registry_entry": {
+        "key": "cognition",
+        "name": "Cognition",
+        "description": "Разработки Cognition в области автономных ИИ-агентов для программирования.",
+        "article_ids": [
+          "ai-models-day-20261214"
+        ]
+      }
+    }
+  ]
+}
