@@ -2,11 +2,11 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 11 · **Заблокированы:** 0 · **Опубликованы через site-first:** 542
+**В очереди:** 0 · **Готовы:** 0 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 10 · **Заблокированы:** 0 · **Опубликованы через site-first:** 543
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **31.12.2026 00:46 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **01.01.2027 21:31 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
@@ -30,12 +30,12 @@
 | [OpenAI опасается, что её исследователи разучатся понимать собственные нейросети](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-preserving-human-understanding-20261214.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
 | [Для нейросетей придумали операционную систему, которая не верит ни одному их слову](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/aaos-ai-agent-permissions-security-20261221.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
 | [Семь нейросетей открыли собственный бизнес и потратили $33 тысячи в поисках клиентов](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cofounder-seven-ai-businesses-20261207.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
-| [Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/ai-models-day-20261231.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 31.12.2026 12:11 | Нет |
 
 ## Опубликованы через site-first — новые сверху
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде](https://iipike.ru/articles/ai-models-day-20261231/) | 01.01.2027 21:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261231.webp) |
 | [Учёные доверили Claude научные данные и обнаружили, что часть из них пропала](https://iipike.ru/articles/claude-opus-scientific-data-omission-20261225/) | 31.12.2026 00:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-opus-scientific-data-omission-20261225.webp) |
 | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://iipike.ru/articles/wyoming-ai-cyberattacks-emergency-20261228/) | 30.12.2026 22:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
 | [На Рождество хакер украл код двух нейросетей Google](https://iipike.ru/articles/google-gemini-christmas-model-code-theft-20261229/) | 30.12.2026 20:16 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/google-gemini-christmas-model-code-theft-20261229.webp) |
