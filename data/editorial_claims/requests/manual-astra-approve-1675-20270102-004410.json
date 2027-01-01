@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "claim_request": "manual-astra-20270102-003435.json",
+  "pool_id": "n-d59d8da9730c0806",
+  "pool_sequence": 1675,
+  "claimed_at": "2027-01-01T19:35:24.952042+00:00",
+  "expected_note": "ASTRA: черновик №1675 готов и проверен; Mooth 31.12, независимый тест Linux #71902, заявления Тибо 31.12 и обновление 01.01 об оценке удаления в пять дней; Дзен/Threads/X/ВК. Ждёт вычитки и явного решения главреда. Публикации нет.",
+  "note": "ASTRA: утверждено главредом 02.01.2027. Сохранена финальная версия из Google Docs, соцверсии и отметка Астры сверены; ждёт обложку.",
+  "article_id": "openai-codex-local-code-analytics-20261231",
+  "story_sha": "b893fea5b44c4c017ca522e3d5298dbc1b97d9c8",
+  "included_pool_ids": []
+}
