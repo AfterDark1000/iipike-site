@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-night2-f-checkpoint-1604.json",
+  "request_sha256": "cc10f67abcb4bc8e6df79ab4829c0a7cf6dc058eb8b5def5bdcc127717d53906",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-24f8a43af1fc7ded",
+  "pool_sequence": 1604,
+  "pool_status": "in_review",
+  "claimed_at": "2027-01-01T20:12:16.901230+00:00",
+  "note": "ASTRA: ночной черновик №1604 готов и проверен; первоисточник Бориса Черни 21.12.2026, официальный постмортем Anthropic, Дзен/Threads/X/ВК. Google Doc: https://docs.google.com/document/d/1jP3Qlpr480TBQ9PUscxbyDjo9aSJKdT2wUwXxQ1ah0c/edit. Ждёт вычитки и явного решения главреда. Публикации нет."
+}
