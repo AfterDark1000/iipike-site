@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T03:46:39.355411Z",
+  "updated_at": "2027-01-01T07:36:09.354082Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
-      "fresh_matches": 8
+      "fresh_matches": 10
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 0
     },
     {
       "id": "techinsider",
@@ -53,10 +53,10 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
-      "fresh_matches": 2
+      "fresh_matches": 1
     },
     {
       "id": "iguides",
@@ -64,23 +64,57 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T03:46:39.355411Z",
-      "last_success_at": "2027-01-01T03:46:39.355411Z",
+      "checked_at": "2027-01-01T07:36:09.354082Z",
+      "last_success_at": "2027-01-01T07:36:09.354082Z",
       "error": null,
       "fresh_matches": 4
     }
   ],
   "generator": {
-    "status": "error",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Модель не завершила ответ"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2027-01-01",
-    "attempted": 9
+    "attempted": 12
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "7c426197a668252f0eef6162",
+      "title": "Сбивают навязанные допы на тысячи долларов: ИИ-агенты начали сами торговаться с автодилерами за лучшую цену",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/01/sbivaiut-naviazannye-dopy-na-tysiaci-dollarov-ii-agenty-nacali-sami-torgovatsia-s-avtodilerami-za-lucsuiu-cenu.html",
+      "published_at": "2027-01-01T07:31:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-01T07:36:09.354082Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "cf735fcd14d0ce63bc76400f",
+      "title": "«Это битва человечества против ИИ»: глава Microsoft AI предсказал серию кризисов и вынужденное замедление нейросетей в 2027 году",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/01/eto-bitva-celovecestva-protiv-ii-glava-microsoft-ai-predskazal-seriiu-krizisov-i-vynuzdennoe-zamedlenie-neirosetei-v-2027-godu.html",
+      "published_at": "2027-01-01T07:22:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-01T07:36:09.354082Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "f54211a9a9351e0abbd79bf0",
       "title": "Искусственный интеллект появится в расписании всех школ России",
@@ -232,12 +266,14 @@
       "first_seen_at": "2026-12-31T16:21:57.051760Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Амодеи честно признаёт, что защита держится во многом на банальном везении. Когда ковыряют такие базы, парадокс в том, что даже топовые специалисты порой бессильны перед удачным стечением обстоятельств у хакеров.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2027-01-01T07:36:09.354082Z",
+      "reason": "Глава Anthropic признал зависимость безопасности от удачи.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T07:36:09.354082Z"
     },
     {
       "id": "15c2efb8b46aea196c3be954",
@@ -251,12 +287,14 @@
       "first_seen_at": "2026-12-31T16:21:57.051760Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 1,
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2027-01-01T07:36:09.354082Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2027-01-01T07:36:09.354082Z"
     },
     {
       "id": "62b4787a546137915c15f1db",
@@ -333,12 +371,14 @@
       "first_seen_at": "2026-12-31T18:39:07.579398Z",
       "views": null,
       "comments": null,
-      "status": "generation_error",
-      "comment": "",
-      "attempts": 1,
+      "status": "draft_ready",
+      "comment": "Интересно, как эта кнопка будет вести себя в приложениях со сложной версткой. Одно дело подсказать пункт меню голосом, и совсем другое — когда ассистент сам начинает шуршать по экрану в реальном времени.",
+      "attempts": 2,
       "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-31T22:39:20.663206Z",
-      "reason": "Не удалось подготовить комментарий"
+      "last_attempt_at": "2027-01-01T07:36:09.354082Z",
+      "reason": "Gemini Live собирается сама нажимать кнопки по голосовой команде.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T07:36:09.354082Z"
     },
     {
       "id": "93b42b3566bb93ffc78a4feb",
@@ -3260,108 +3300,6 @@
       "source_url": "https://hi-tech.mail.ru/news/164618-gpt-63-astra-vosproizvela-muzyku-s-vinilovoj-plastinki/",
       "published_at": "2026-12-25T07:47:38Z",
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "c36d43f1cd20e4f52147414f",
-      "title": "ИИ помог расшифровать древние вавилонские записи о звездах, затмениях и торговых делах",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164615-ii-pomog-rasshifrovat-drevnie-vavilonskie-zapisi-o-zvezdah-zatmeniyah-i-torgovyh-delah/",
-      "published_at": "2026-12-25T07:24:37Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "c0d7daeea341178c271ad429",
-      "title": "ИБ-эксперт оценил вероятность захват ИИ мировой инфраструктуры в 2027 году",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164606-ib-ekspert-ocenil-veroyatnost-zahvat-ii-mirovoj-infrastruktury-v-2027-godu/",
-      "published_at": "2026-12-25T06:52:23Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "f6f76edbb70332330c81ac6d",
-      "title": "96 ГБ памяти и 240 TOPS в крошечном корпусе: представлен низкопрофильный ИИ-ускоритель Minisforum AI 6000",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/25/96-gb-pamiati-i-240-tops-v-krosecnom-korpuse-predstavlen-nizkoprofilnyi-ii-uskoritel-minisforum-ai-6000.html",
-      "published_at": "2026-12-25T06:39:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "cd58025ee850efcd279ed717",
-      "title": "Anthropic не может отследить всех вышедших из-под контроля ИИ-агентов",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/25/anthropic-ne-mozet-otsledit-vsex-vysedsix-iz-pod-kontrolia-ii-agentov.html",
-      "published_at": "2026-12-25T06:21:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "9c5479d06d2fb6d52294b085",
-      "title": "В Госдуме оценили риск сбоя банковской системы из-за ИИ в 2027 году",
-      "source_id": "hi-tech-mail",
-      "source_name": "Hi-Tech Mail",
-      "source_url": "https://hi-tech.mail.ru/news/164603-v-gosdume-ocenili-risk-sboya-bankovskoj-sistemy/",
-      "published_at": "2026-12-25T06:11:23Z",
-      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T08:55:31.820659Z",
-      "views": null,
-      "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "27140cbcf284b5dd1c367f04",
-      "title": "Игровой мини-ПК без дискретной графики: GMKtec Neo X3 получит 8-ядерный Ryzen AI Max+ 388 и Radeon 8060S с производительностью на уровне GeForce RTX 5060 Laptop",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/25/igrovoi-mini-pk-bez-diskretnoi-grafiki-gmktec-neo-x3-polucat-8-iadernyi-ryzen-ai-max-388-i-radeon-8060s-s-proizvoditelnostiu-na-urovne-geforce-rtx-5060-laptop.html",
-      "published_at": "2026-12-25T05:48:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
       "dzen_url": null,
       "first_seen_at": "2026-12-25T08:55:31.820659Z",
       "views": null,
