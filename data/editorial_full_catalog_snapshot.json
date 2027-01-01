@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "02c65d62c6143bc776e495a258b7da42bfe2cc28",
-  "source_blob_sha": "45286a4a448225022e40493372241b5f854655a4",
+  "source_commit": "3a28e2595b58608696997b3c522266204d6ddf2d",
+  "source_blob_sha": "9d8696f88407aab59aaad3f0e0ea776d9523a86e",
   "snapshot_date": "2027-01-01",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b37ff7adf70010cca36c773",
+      "title": "Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде",
+      "dzen_url": "https://dzen.ru/a/azf_et9wAQzKNsdz",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "В этот выпуск «Нейросетей дня» вошли три крупных обновления инструментов для работы с изображениями и видео. На одном конце спектра — модель, для которой разработчики рекомендуют восемь дорогих серверных видеокарт...",
+      "published_at_utc": "2027-01-01T20:48:41+00:00"
+    },
     {
       "dzen_id": "6b35cc66df70010cca2a7e7a",
       "title": "На Рождество хакер украл код двух нейросетей Google",
