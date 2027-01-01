@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:51:34.587018Z",
+  "updated_at": "2027-01-01T22:12:46.975534Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T20:51:34.587018Z",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
       "error": null,
       "fresh_matches": 7
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T20:51:34.587018Z",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "error",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T16:03:22.131862Z",
-      "error": "Лента недоступна или не распознана (URLError)",
-      "fresh_matches": null
+      "status": "ok",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "error": null,
+      "fresh_matches": 0
     },
     {
       "id": "hi-tech-mail",
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T20:51:34.587018Z",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T20:51:34.587018Z",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T20:51:34.587018Z",
-      "last_success_at": "2027-01-01T20:51:34.587018Z",
+      "checked_at": "2027-01-01T22:12:46.975534Z",
+      "last_success_at": "2027-01-01T22:12:46.975534Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -77,7 +77,7 @@
   },
   "usage": {
     "date": "2027-01-02",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
@@ -219,10 +219,14 @@
       "first_seen_at": "2027-01-01T07:36:09.354082Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Интересно, как дилеры будут отбиваться от ботов, которые сыплют лизинговыми терминами вроде «капитального коэффициента». Салонам теперь придётся нанимать отдельного инженера для общения с чужими алгоритмами.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-01T22:12:46.975534Z",
+      "reason": "Зацепился за детальное описание того, как именно роботов выдает терминология, и прикинул последствия для автосалонов.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T22:12:46.975534Z"
     },
     {
       "id": "cf735fcd14d0ce63bc76400f",
@@ -236,10 +240,14 @@
       "first_seen_at": "2027-01-01T07:36:09.354082Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Идея ввести «налог на токены» звучит любопытно, но пока непонятно, как чиновники будут замерять объём вычислений у закрытых систем. Похоже на красивый жест для трибуны, а не на рабочий план.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-01T22:12:46.975534Z",
+      "reason": "Взял необычное предложение про налог на токены и усомнился в его реализуемости.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T22:12:46.975534Z"
     },
     {
       "id": "f54211a9a9351e0abbd79bf0",
@@ -293,10 +301,14 @@
       "first_seen_at": "2027-01-01T03:46:39.355411Z",
       "views": null,
       "comments": null,
-      "status": "pending",
-      "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "status": "draft_ready",
+      "comment": "Двести долларов в месяц за подписку Ultra — ценник ощутимый, но если бот реально экономит часы на отладке софта, разработчики отобьют его за пару дней.",
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-01T22:12:46.975534Z",
+      "reason": "Обратил внимание на стоимость подписки и сопоставил её с практической пользой для программистов.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-01T22:12:46.975534Z"
     },
     {
       "id": "69b3b02acdb9e06f43a380a8",
@@ -3028,27 +3040,6 @@
       "reason": "Зацепился за огромный масштаб кластера и отказ от старого стека в пользу самописного на C и C++.",
       "fact_review": "passed",
       "generated_at": "2026-12-26T01:43:51.950639Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "dd3757092e7b1f4ba7f925e0",
-      "title": "Еще больше обязательного софта: Минцифры хочет обязать производителей смартфонов предустанавливать российские ИИ-помощники",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/26/eshhe-bolse-obiazatelnogo-softa-mincifry-xocet-obiazat-proizvoditelei-smartfonov-predustanavlivat-rossiiskie-ii-pomoshhniki.html",
-      "published_at": "2026-12-25T21:11:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-25T21:33:33.955594Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как к 2028 году будут определять эту самую суверенность моделей под капотом.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-25T21:33:33.955594Z",
-      "reason": "Интересно, как к 2028 году будут определять эту самую суверенность моделей под капотом.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-25T21:33:33.955594Z",
       "link_status": "dzen_link_missing"
     }
   ]
