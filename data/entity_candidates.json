@@ -1469,6 +1469,18 @@
           "source_url": "https://github.com/OpenGWM/GWM-Elysium"
         }
       ]
+    },
+    {
+      "key": "mooth",
+      "name": "Mooth",
+      "status": "candidate",
+      "first_seen": "2027-01-02",
+      "evidence": [
+        {
+          "article_id": "openai-codex-local-code-analytics-20261231",
+          "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        }
+      ]
     }
   ],
   "products": [
