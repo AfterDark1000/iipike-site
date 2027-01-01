@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "7a88387512de600eadb056f76d126038aebe87e6",
-  "source_blob_sha": "2296b8db40a207bfd6f58dcf5de2b9f730c38b3b",
+  "source_commit": "a6bcd23cac6b0f5f5118a8c4e84edc01efb78e2f",
+  "source_blob_sha": "30a44a7169f8b5e2669bfbf827d2ec03f9423990",
   "snapshot_date": "2027-01-01",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b35cc66df70010cca2a7e7a",
+      "title": "На Рождество хакер украл код двух нейросетей Google",
+      "dzen_url": "https://dzen.ru/a/azXMZt9wAQzKKn56",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "29 декабря Google сообщила о взломе собственной облачной инфраструктуры. Пока в США праздновали Рождество, злоумышленник проник в отдельную среду, где компания тестировала нейросети, и скопировал код двух моделей семейства Gemini 4: Hydrogen и Carbon...",
+      "published_at_utc": "2027-01-01T14:51:34+00:00"
+    },
     {
       "dzen_id": "6b3563342169476665bee461",
       "title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
