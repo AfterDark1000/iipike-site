@@ -16769,5 +16769,36 @@
     "products": [
       "minimax-h3"
     ]
+  },
+  {
+    "title": "Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok",
+    "summary": "СМИ утверждают, что сотрудники SpaceX больше года учили свою нейросеть на ответах конкурента. Маск назвал масштабы такого обучения ничтожными и сообщил о новом соглашении с Anthropic. Эти же компании связаны контрактами на сумму до 120,5 млрд долларов.",
+    "published": "2027-01-01",
+    "source_url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+    "cover": "assets/editorial/musk-spacex-claude-grok-distillation-20261230.webp",
+    "rubric": "news",
+    "vk_title": "Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok",
+    "vk_summary": "По данным NYT, инженеры SpaceX использовали Claude для обучения Grok. Маск заявил, что сам отключил доступ своим сотрудникам и вскоре восстановил его. Разбираемся, из-за чего поспорили конкуренты.",
+    "published_at_utc": "2027-01-01T18:45:55Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-30",
+    "id": "musk-spacex-claude-grok-distillation-20261230",
+    "url": "articles/musk-spacex-claude-grok-distillation-20261230/",
+    "topics": [
+      "models",
+      "business",
+      "infrastructure"
+    ],
+    "companies": [
+      "spacex",
+      "anthropic",
+      "xai",
+      "nvidia"
+    ],
+    "products": [
+      "grok",
+      "claude",
+      "claude-code"
+    ]
   }
 ]
