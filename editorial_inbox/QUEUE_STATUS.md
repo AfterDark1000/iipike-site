@@ -2,19 +2,18 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 3 · **Ждут интервал:** 0 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 7 · **Заблокированы:** 0 · **Опубликованы через site-first:** 543
+**В очереди:** 2 · **Готовы:** 0 · **Ждут интервал:** 2 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 7 · **Заблокированы:** 0 · **Опубликованы через site-first:** 544
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
-Последний выпуск на сайте из редакционной очереди: **01.01.2027 21:31 (Усть-Катав)**.
+Последний выпуск на сайте из редакционной очереди: **01.01.2027 23:45 (Усть-Катав)**.
 
 ## Следующие выпуски — прогноз по текущей очереди
 
 | № | Материал | Статус | Ориентир / ограничение | Обложка |
 |---:|---|---|---|---|
-| **1** | [Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/musk-spacex-claude-grok-distillation-20261230.json) | 🟢 Готова к выпуску | **Не ранее 01.01.2027 23:37 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/musk-spacex-claude-grok-distillation-20261230.webp) |
-| **2** | [Глава Microsoft AI предсказал, что в 2027 году нейросети начнут сами оплачивать своё существование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mustafa-suleyman-ai-predictions-2027-20261229.json) | 🟢 Готова к выпуску | **Не ранее 02.01.2027 07:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mustafa-suleyman-ai-predictions-2027-20261229.webp) |
-| **3** | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cryptographers-ai-research-restrictions-open-letter-20261211.json) | 🟢 Готова к выпуску | **Не ранее 02.01.2027 09:07 (Усть-Катав)** | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cryptographers-ai-research-restrictions-open-letter-20261211.webp) |
+| **1** | [Глава Microsoft AI предсказал, что в 2027 году нейросети начнут сами оплачивать своё существование](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/mustafa-suleyman-ai-predictions-2027-20261229.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 02.01.2027 07:07 (Усть-Катав)**; пауза до 02.01.2027 01:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/mustafa-suleyman-ai-predictions-2027-20261229.webp) |
+| **2** | [Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/cryptographers-ai-research-restrictions-open-letter-20261211.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 02.01.2027 09:07 (Усть-Катав)**; пауза до 02.01.2027 01:45 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/cryptographers-ai-research-restrictions-open-letter-20261211.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -34,6 +33,7 @@
 
 | Материал | Время выхода (Усть-Катав) | Обложка |
 |---|---|---|
+| [Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok](https://iipike.ru/articles/musk-spacex-claude-grok-distillation-20261230/) | 01.01.2027 23:45 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/musk-spacex-claude-grok-distillation-20261230.webp) |
 | [Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде](https://iipike.ru/articles/ai-models-day-20261231/) | 01.01.2027 21:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/ai-models-day-20261231.webp) |
 | [Учёные доверили Claude научные данные и обнаружили, что часть из них пропала](https://iipike.ru/articles/claude-opus-scientific-data-omission-20261225/) | 31.12.2026 00:46 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/claude-opus-scientific-data-omission-20261225.webp) |
 | [В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями](https://iipike.ru/articles/wyoming-ai-cyberattacks-emergency-20261228/) | 30.12.2026 22:31 | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/wyoming-ai-cyberattacks-emergency-20261228.webp) |
