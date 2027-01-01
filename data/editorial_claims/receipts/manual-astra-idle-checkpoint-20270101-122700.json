@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "request": "manual-astra-idle-checkpoint-20270101-122700.json",
+  "request_sha256": "f94e3c65934b7148a0db520766820d589624385f1bd4e67607f092920907e2cd",
+  "worker": "hpii-manual-editor",
+  "status": "checkpointed",
+  "pool_id": "n-116037802bdf8519",
+  "pool_sequence": 1661,
+  "pool_status": "in_review",
+  "claimed_at": "2027-01-01T07:24:42.954955+00:00",
+  "note": "ASTRA: черновик готов и проверен, первоисточник — судебное постановление ECF 53 от 30.12.2026; подготовлены Дзен/Threads/X/ВК; ждёт вычитки и явного решения главреда. Обвинения не установлены, публикации нет."
+}
