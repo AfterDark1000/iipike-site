@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "prepared_at": "2027-01-01T11:52:45.820025+00:00",
-  "valid_until": "2027-01-01T13:22:45.820025+00:00",
+  "prepared_at": "2027-01-01T12:44:14.317957+00:00",
+  "valid_until": "2027-01-01T14:14:14.317957+00:00",
   "status": "ready",
   "counts": {
     "reserved_24h": 0,
@@ -10,7 +10,7 @@
   },
   "job": {
     "kind": "new",
-    "request": "dispatch-20270101-115245.json",
+    "request": "dispatch-20270101-124414.json",
     "candidate": {
       "id": "n-b9d1ddbff2a1f270",
       "sequence": 483,
@@ -33,7 +33,7 @@
       "priority": "normal",
       "title": "Claude помогла сделать музыкальный инструмент, на котором играют руками прямо в воздухе",
       "source_url": "https://www.reddit.com/r/ClaudeAI/comments/1y1xtu9/i_built_a_musical_instrument_you_play_in_thin_air",
-      "claimed_at": "2027-01-01T11:52:45.820025+00:00",
+      "claimed_at": "2027-01-01T12:44:14.317957+00:00",
       "worker": "hpii-auto-editor"
     },
     "route": {
@@ -44,8 +44,8 @@
     }
   },
   "main_guard": {
-    "data/site_news_pool.json": "9e23d32846ddf760421d158f6ffa3df66069fd3a",
-    "data/editorial_routing.json": "effa3096c790797ba6bd52ca858e0c7d097a3c70",
+    "data/site_news_pool.json": "a161d2c9acb44bfa4498d98cc7911850b5059eb2",
+    "data/editorial_routing.json": "dffd07fb1cb1c1b5ad5e541ac947f1b5bcf72656",
     "data/auto_editor/requests": "b5641ec3d0e846403a9f8038c4a06277976bae06",
     "data/auto_editor/receipts": "c1b7c9ac944e1ae4644d45a25495a4601be75e1a",
     "news.json": "552af5ecf7921d8b2c82553d98a53c78862a2156"
