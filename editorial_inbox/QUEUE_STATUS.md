@@ -2,7 +2,7 @@
 
 > Служебный журнал GitHub, не страница iipike.ru. **Репозиторий публичный, поэтому содержимое журнала не является конфиденциальным.**
 
-**В очереди:** 3 · **Готовы:** 0 · **Ждут интервал:** 3 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 2 · **Заблокированы:** 0 · **Опубликованы через site-first:** 552
+**В очереди:** 4 · **Готовы:** 0 · **Ждут интервал:** 4 · **Срочная очередь:** 0 · **Назначено время:** 0 · **Ночная пауза:** 0 · **Ждут обложку:** 1 · **Заблокированы:** 0 · **Опубликованы через site-first:** 552
 
 Проверка каждые 15 минут; не более одной статьи за запуск. Срочная очередь впереди обычной, вместе они делят двухчасовые слоты. Выпуск по назначенному времени не сдвигает очередь. Стандартный интервал — 120 минут. Автоматический выпуск приостанавливается ежедневно с 01:00 до 07:00 (Усть-Катав), очередь сохраняется и продолжается утром. Порядок — по времени готовности текста и обложки, если не назначено более позднее время. **Прогноз — не обещание публикации в указанную минуту:** GitHub Actions, Pages, ручные срочные выпуски и новые материалы могут его изменить.
 
@@ -15,6 +15,7 @@
 | **1** | [Для нейросетей придумали операционную систему, которая не верит ни одному их слову](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/aaos-ai-agent-permissions-security-20261221.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 03.01.2027 00:37 (Усть-Катав)**; пауза до 03.01.2027 00:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/aaos-ai-agent-permissions-security-20261221.webp) |
 | **2** | [OpenAI пошутила про шпионское ПО за три дня до скандала с собственным приложением](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/openai-codex-local-code-analytics-20261231.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 03.01.2027 07:07 (Усть-Катав)**; пауза до 03.01.2027 00:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/openai-codex-local-code-analytics-20261231.webp) |
 | **3** | [Anthropic два с половиной года передавала сторонней компании темы личных чатов Claude](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/anthropic-claude-chat-titles-sift-20270101.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 03.01.2027 09:07 (Усть-Катав)**; пауза до 03.01.2027 00:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/anthropic-claude-chat-titles-sift-20270101.webp) |
+| **4** | [В камбоджийском центре мошенников человека оценили в $15 тысяч, и он написал в ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatgpt-cambodia-scam-compound-cheng-20261231.json) | ⏳ Ждёт двухчасовой интервал | **Не ранее 03.01.2027 11:07 (Усть-Катав)**; пауза до 03.01.2027 00:31 (Усть-Катав) | [Есть](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/covers/chatgpt-cambodia-scam-compound-cheng-20261231.webp) |
 
 ## Требуют внимания — не участвуют в выборе
 
@@ -22,7 +23,6 @@
 
 | Материал | Состояние | Причина | Поступление текста (Усть-Катав) | Обложка |
 |---|---|---|---|---|
-| [В камбоджийском центре мошенников человека оценили в $15 тысяч, и он написал в ChatGPT](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/chatgpt-cambodia-scam-compound-cheng-20261231.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.01.2027 23:07 | Нет |
 | [Две нейросети получили по $10 в день и сами выбрали, чем заняться до своего отключения](https://github.com/AfterDark1000/iipike-site/blob/editorial-intake/editorial_inbox/stories/claude-two-agents-astronomy-20261227.json) | 🖼️ Ждёт обложку | Текст или обложка ещё не готовы | 02.01.2027 23:07 | Нет |
 
 ## Опубликованы через site-first — новые сверху
