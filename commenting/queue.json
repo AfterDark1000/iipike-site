@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T22:12:46.975534Z",
+  "updated_at": "2027-01-02T01:58:43.524271Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
-      "fresh_matches": 7
+      "fresh_matches": 4
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 3
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-01T22:12:46.975534Z",
-      "last_success_at": "2027-01-01T22:12:46.975534Z",
+      "checked_at": "2027-01-02T01:58:43.524271Z",
+      "last_success_at": "2027-01-02T01:58:43.524271Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -73,14 +73,35 @@
   "generator": {
     "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Обработано статей: 1"
   },
   "usage": {
     "date": "2027-01-02",
-    "attempted": 6
+    "attempted": 7
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "a8dabe49a09de887baf8e9d5",
+      "title": "ИИ помог учёным повысить эффективность сверхпроводящих магнитов в 15 раз",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/ii-pomog-ucenym-povysit-effektivnost-sverxprovodiashhix-magnitov-v-15-raz.html",
+      "published_at": "2027-01-01T23:12:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T01:58:43.524271Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "В симуляциях они подняли показатели в пятнадцать раз по сравнению со случайным мусором в структуре. Жаль только, что в железе такие точечные дефекты пока никто не вырезал.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T01:58:43.524271Z",
+      "reason": "Есть конкретная цифра про симуляции и честная оговорка о переносе в реальность.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-02T01:58:43.524271Z",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "258845fee55c627cd225e1ea",
       "title": "Приложение ChatGPT Codex отправляло данные даже с отключенной аналитикой",
@@ -3019,27 +3040,6 @@
       "reason": "Комментарий к позиции Яндекса насчет свободы выбора моделей.",
       "fact_review": "passed",
       "generated_at": "2026-12-26T08:33:14.035023Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "73a024dffb7112b566408c11",
-      "title": "20 дней вместо 6 месяцев: SpaceX в 9 раз ускорила обучение мощной ИИ-модели Grok на 3,6 трлн параметров",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/26/20-dnei-vmesto-6-mesiacev-spacex-v-9-raz-uskorila-obucenie-moshhnoi-ii-modeli-grok-na-36-trln-parametrov.html",
-      "published_at": "2026-12-25T23:20:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-26T01:43:51.950639Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Двести двадцать тысяч свежих ускорителей на один кластер — цифра дикая. Интересно, сколько из них реально молотит полезную работу, а сколько уходит на синхронизацию.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T01:43:51.950639Z",
-      "reason": "Зацепился за огромный масштаб кластера и отказ от старого стека в пользу самописного на C и C++.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-26T01:43:51.950639Z",
       "link_status": "dzen_link_missing"
     }
   ]
