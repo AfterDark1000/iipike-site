@@ -17022,5 +17022,32 @@
     "products": [
       "codex"
     ]
+  },
+  {
+    "title": "Для нейросетей придумали операционную систему, которая не верит ни одному их слову",
+    "summary": "Китайские исследователи проверили пять ИИ-моделей в серии опасных заданий. Разработанная ими система AaOS не позволяла агентам выходить за пределы разрешений, даже когда те пытались это сделать.",
+    "published": "2027-01-03",
+    "source_url": "https://arxiv.org/abs/2612.14107",
+    "cover": "assets/editorial/aaos-ai-agent-permissions-security-20261221.webp",
+    "rubric": "skynet",
+    "vk_title": "Для нейросетей придумали операционную систему, которая не верит ни одному их слову",
+    "vk_summary": "В испытаниях экспериментальная AaOS остановила все заданные опасные действия пяти моделей. Google уже внедряет собственную систему надзора за агентами, а Amazon представила ещё один способ формализовать разрешения.",
+    "published_at_utc": "2027-01-02T19:46:05Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-21",
+    "id": "aaos-ai-agent-permissions-security-20261221",
+    "url": "articles/aaos-ai-agent-permissions-security-20261221/",
+    "topics": [
+      "agents",
+      "cybersecurity",
+      "safety"
+    ],
+    "companies": [
+      "google",
+      "amazon"
+    ],
+    "products": [
+      "gemini"
+    ]
   }
 ]
