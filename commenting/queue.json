@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T16:13:44.098497Z",
+  "updated_at": "2027-01-02T17:04:39.404793Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,8 +9,8 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
       "fresh_matches": 13
     },
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,10 +31,10 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 2
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
-      "fresh_matches": 1
+      "fresh_matches": 2
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,8 +64,8 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T16:13:44.098497Z",
-      "last_success_at": "2027-01-02T16:13:44.098497Z",
+      "checked_at": "2027-01-02T17:04:39.404793Z",
+      "last_success_at": "2027-01-02T17:04:39.404793Z",
       "error": null,
       "fresh_matches": 0
     }
@@ -77,10 +77,48 @@
   },
   "usage": {
     "date": "2027-01-02",
-    "attempted": 15
+    "attempted": 18
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "239fbc39e93054d96a8bf88b",
+      "title": "На Западе предсказали 12 перемен из-за ИИ в 2027 году",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2027/01/02/na-zapade-predskazali-12-peremen-iz-za-ii-v-2027-godu.html",
+      "published_at": "2027-01-02T16:50:42Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T17:04:39.404793Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как они собираются платить людям за их навыки. Обучение моделей на чужих знаниях пока выглядит как серая зона с авторскими правами.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T17:04:39.404793Z",
+      "reason": "Зацепился за монетизацию человеческих знаний для обучения ИИ.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-02T17:04:39.404793Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "49c4202b0d0a36506b699a1a",
+      "title": "Хакеры с ИИ взломали портал Госуслуг Литвы за полчаса",
+      "source_id": "mk",
+      "source_name": "МК",
+      "source_url": "https://www.mk.ru/social/2027/01/02/khakery-s-ii-vzlomali-portal-gosuslug-litvy-za-polchasa.html",
+      "published_at": "2027-01-02T16:13:43Z",
+      "channel_url": "https://dzen.ru/mk.ru",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T17:04:39.404793Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "b871081506570d0de2b11bdc",
       "title": "Очень необычный мини-ПК: представлен Edatec ED-IPC3400 Raspberry Pi Compute Module 5, работающий при -20 °C и поддерживающий ускорение ИИ",
@@ -93,9 +131,34 @@
       "first_seen_at": "2027-01-02T16:13:44.098497Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "skipped_by_editor",
       "comment": "",
-      "attempts": 0,
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-02T17:04:39.404793Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2027-01-02T17:04:39.404793Z"
+    },
+    {
+      "id": "91d703379306922099082c4e",
+      "title": "С помощью ИИ нашли след китайского ядерного взрыва на архивных фото «Аполлона-8» 1968 года",
+      "source_id": "hi-tech-mail",
+      "source_name": "Hi-Tech Mail",
+      "source_url": "https://hi-tech.mail.ru/news/164977-issledovateli-s-pomoschyu-ii-nashli-sled-kitajskogo-yadernogo-vzryiva-na-arhivnyih-foto-apollona-8-1968-goda/",
+      "published_at": "2027-01-02T13:54:43Z",
+      "channel_url": "https://dzen.ru/hi-tech.mail.ru",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T17:04:39.404793Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Фотографии лежали в архиве почти шестьдесят лет, пока нейросеть не ткнула в них пальцем. Отличный пример того, сколько всего мы не заметили на старых снимках.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T17:04:39.404793Z",
+      "reason": "Обсуждаю архивные фото и роль ИИ в их неожиданном анализе.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-02T17:04:39.404793Z",
       "link_status": "dzen_link_missing"
     },
     {
