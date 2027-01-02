@@ -16828,5 +16828,34 @@
     "products": [
       "copilot"
     ]
+  },
+  {
+    "title": "Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам",
+    "summary": "Больше трёхсот специалистов по шифрованию требуют доступа к самым мощным моделям ИИ. OpenAI уже готовит для них специальную программу.",
+    "published": "2027-01-02",
+    "source_url": "https://cryptography-letter.ai/",
+    "cover": "assets/editorial/cryptographers-ai-research-restrictions-open-letter-20261211.webp",
+    "rubric": "skynet",
+    "vk_title": "🔐 Учёные предупреждают: ограничения нейросетей могут навредить защите интернета",
+    "vk_summary": "Больше 300 криптографов подписали письмо к OpenAI и Anthropic. Исследователи объясняют, почему запреты на поиск слабостей шифрования способны сыграть на руку преступникам. Обе компании уже признали проблему ложных блокировок, OpenAI готовит пилот доступа.",
+    "published_at_utc": "2027-01-02T04:16:17Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-11",
+    "id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+    "url": "articles/cryptographers-ai-research-restrictions-open-letter-20261211/",
+    "topics": [
+      "cybersecurity",
+      "safety",
+      "models"
+    ],
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "products": [
+      "claude",
+      "gpt-6",
+      "openai-daybreak"
+    ]
   }
 ]
