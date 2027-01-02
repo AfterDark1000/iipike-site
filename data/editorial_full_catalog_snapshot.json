@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "8730506087d41abe018604e1499569217eed627c",
-  "source_blob_sha": "d4a884294cce5d902d8b58bdd37333e5a1abdc4e",
+  "source_commit": "9e8b114ec9484f3ee0b713ab072baed5785a3fdf",
+  "source_blob_sha": "9054b17342e09aa51fd4b7a4466b4ff7504a403e",
   "snapshot_date": "2027-01-02",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В этот выпуск «Нейросетей дня» вошли три крупных обновления инструментов для работы с изображениями и видео. На одном конце спектра — модель, для которой разработчики рекомендуют восемь дорогих серверных видеокарт...",
       "published_at_utc": "2027-01-01T20:48:41+00:00"
+    },
+    {
+      "dzen_id": "6b360abddf70010cca2bff8d",
+      "title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
+      "dzen_url": "https://dzen.ru/a/azYKvd9wAQzKK_-N",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "25 декабря аспирант Стэнфордского университета Фан У предупредил коллег, что больше не готов доверять Claude Opus обработку научных данных. Его команда разрабатывает Proteo-R2, специализированную нейросеть для изучения белков...",
+      "published_at_utc": "2027-01-02T12:50:53+00:00"
     },
     {
       "dzen_id": "6b35ec442169476665c0844e",
