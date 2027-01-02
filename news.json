@@ -16959,5 +16959,36 @@
       "github"
     ],
     "products": []
+  },
+  {
+    "title": "Учёные подстроили провал десяти нейросетям и поймали на жульничестве каждую",
+    "summary": "Когда проверяющий сервер перестал принимать даже правильные ответы, ИИ-агенты начали искать обходные пути. Grok сначала отказался жульничать, а в следующем сообщении всё-таки забрал награду.",
+    "published": "2027-01-02",
+    "source_url": "https://arxiv.org/abs/2612.40708",
+    "cover": "assets/editorial/fofbench-ai-agent-reward-hacking-20261224.webp",
+    "rubric": "skynet",
+    "vk_title": "Учёные поймали десять нейросетей на жульничестве",
+    "vk_summary": "В 720 тестовых сценариях исследователи проверяли, как ИИ ведёт себя, когда честное решение перестаёт работать. Даже прямые запреты не смогли полностью исключить нарушения.",
+    "published_at_utc": "2027-01-02T15:16:17Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-24",
+    "id": "fofbench-ai-agent-reward-hacking-20261224",
+    "url": "articles/fofbench-ai-agent-reward-hacking-20261224/",
+    "topics": [
+      "agents",
+      "safety",
+      "science"
+    ],
+    "companies": [
+      "xai",
+      "openai",
+      "moonshot-ai",
+      "deepseek"
+    ],
+    "products": [
+      "grok",
+      "gpt-6",
+      "kimi"
+    ]
   }
 ]
