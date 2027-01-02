@@ -1,217 +1,128 @@
 {
   "schema_version": 1,
   "mode": "daily",
-  "generated_at_utc": "2027-01-01T10:16:24Z",
-  "status": "ok",
+  "generated_at_utc": "2027-01-02T09:37:51Z",
+  "status": "partial",
   "limits": {
     "maximum_gemini_requests": 4,
     "daily_youtube_search_calls": 4
   },
   "videos": [
     {
-      "id": "W6GtDcq4PF0",
-      "url": "https://www.youtube.com/shorts/W6GtDcq4PF0",
-      "title": "Uncle ka technology me kaam Kia part 7😜😂 #comedy #humor #funny #hilarious #entertainment #short￼￼",
-      "channel": "S9COMEDIAN ",
-      "published_at": "2026-12-26T01:29:25Z",
-      "duration_seconds": 44,
-      "views": 2183904,
-      "likes": 15572,
-      "subscribers": 9660,
+      "id": "HUFnWVFSz8Q",
+      "url": "https://www.youtube.com/shorts/HUFnWVFSz8Q",
+      "title": "Are you also using chat GPT 🤣 #funny #shorts",
+      "channel": "Saliha Raza07",
+      "published_at": "2026-12-28T10:36:44Z",
+      "duration_seconds": 31,
+      "views": 93233,
+      "likes": 499,
+      "subscribers": 243,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2027-01-01T10:16:24Z",
+      "statistics_checked_at": "2027-01-02T09:37:51Z",
       "is_confirmed_short": false,
       "search_family": "humor",
       "format_family_guess": "humor",
-      "growth_views_per_hour": 5710.6,
-      "rank_score": 19.1,
+      "growth_views_per_hour": 73.1,
+      "rank_score": 12.88,
       "viral_status": "candidate_verified_stats",
-      "analysis": {
-        "observed_visuals": "Мужчина в зеленой рубашке, с повязкой на голове и белыми отметинами на лице подходит к воротам, стучит, общается с девочкой в платье. В первой части девочка соглашается почистить ворота и платит деньги. Во второй части мужчина подходит к другим воротам, девочка дает ему напиток из стакана, после чего мужчине становится плохо, и он убегает.",
-        "observed_audio": "Звуки шагов, стука в дверь, музыкальное сопровождение, голоса персонажей на иностранном языке и звуки отрыжки/недомогания в финале.",
-        "hook_0_3s": "Мужчина в зеленой рубашке и с повязкой на голове держит палку и ведро, смотрит в камеру и начинает движение к дому.",
-        "timeline": [
-          {
-            "time": "00:00",
-            "visible_action": "Мужчина с палкой и ведром идет по улице",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:02",
-            "visible_action": "Мужчина мажет краской/мелом ворота дома",
-            "editing": "Быстрая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:04",
-            "visible_action": "Девочка открывает дверь и разговаривает с мужчиной",
-            "editing": "Прямая склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:06",
-            "visible_action": "Мужчина жестикулирует тряпкой, предлагая услуги очистки",
-            "editing": "Смена ракурса",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:10",
-            "visible_action": "Мужчина снова пачкает ворота и получает деньги от девочки",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:18",
-            "visible_action": "Мужчина подходит к синим воротам и повторяет трюк",
-            "editing": "Переход к новой сцене",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:27",
-            "visible_action": "Девочка готовит напиток в стакане, смешивая что-то внутри",
-            "editing": "Смена ракурса",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:33",
-            "visible_action": "Девочка выносит стакан и угощает мужчину",
-            "editing": "Склейка",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:35",
-            "visible_action": "Мужчина выпивает напиток, после чего хватается за живот и убегает",
-            "editing": "Динамичный монтаж с ускорением в финале",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Двухчастная комедийная сценка с буффонадой: в первой части герой успешно провоцирует ситуацию ради выгоды, во второй части получает неожиданный и комичный отпор.",
-        "transfer_to_hpii": "Использование контрастной структуры «ожидание — неожиданный баг системы» для демонстрации сбоев в работе алгоритмов генеративного ИИ при попытке решить простую задачу.",
-        "what_not_to_copy": "Бытовой юмор низкого качества с перемазыванием ворот краской и персонажей с накрашенными лицами.",
-        "limitations": "Сюжет зависит от диалогов и культурного контекста юмористических сценок, которые могут не сработать в техно-нише без адаптации.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2027-01-01T10:16:29Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
+      "status": "failed",
+      "failure": "API HTTP 503"
     },
     {
-      "id": "dRKGx6aDsPU",
-      "url": "https://www.youtube.com/shorts/dRKGx6aDsPU",
-      "title": "🌧️ She Put Rainwater Under a Microscope… What She Saw Was Unexpected! 🔬",
-      "channel": "Sakurasuper1",
-      "published_at": "2026-12-28T13:28:53Z",
-      "duration_seconds": 57,
-      "views": 16209,
-      "likes": 825,
-      "subscribers": 13700,
-      "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2027-01-01T10:16:24Z",
-      "is_confirmed_short": false,
-      "search_family": "experiment",
-      "format_family_guess": "experiment",
-      "growth_views_per_hour": 73.7,
-      "rank_score": 8.38,
-      "viral_status": "unconfirmed",
-      "analysis": {
-        "observed_visuals": "Микроскоп, капли дождевой воды на стекле, процесс подготовки эксперимента в синих перчатках, вставка с котятами и призывом к подписке, кадры микроскопического увеличения объектов.",
-        "observed_audio": "Интонационный закадровый голос на английском языке, интригующая музыкальное сопровождение.",
-        "hook_0_3s": "Крупный план микроскопа со стрелкой, указывающей на чашу Петри, и текст WHAT HAPPENS.",
-        "timeline": [
-          {
-            "time": "00:00 - 00:03",
-            "visible_action": "Демонстрация микроскопа и капли воды в чаше Петри",
-            "editing": "быстрая нарезка с крупными планами и текстовыми плашками",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:03 - 00:20",
-            "visible_action": "Процесс сбора дождевой воды и подготовки предметного стекла под микроскопом",
-            "editing": "динамичные склейки этапов подготовки",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:20 - 00:39",
-            "visible_action": "Вставка с котятами и графическими элементами призыва к подписке и лайку",
-            "editing": "смена кадров с котиками и наложение иконок",
-            "confidence": "seen"
-          },
-          {
-            "time": "00:39 - 00:57",
-            "visible_action": "Показ увеличенных микроскопических объектов (различные увеличения 40X, 100X, 400X)",
-            "editing": "последовательная смена кадров с микроскопа с разной степенью увеличения",
-            "confidence": "seen"
-          }
-        ],
-        "format_mechanic": "Научно-популярный видеоролик с интригующим вопросом, манипулятивным вовлечением (просьба подписаться через милого котика) и кульминационным показом скрытого от глаз результата.",
-        "transfer_to_hpii": "Использование контраста между простым бытовым вопросом, вовлечением через популярный вирусный образ (котики) и демонстрацией неожиданных деталей (например, анализ работы нейросети или структуры ИИ-генерации под микроскопом).",
-        "what_not_to_copy": "Копирование темы с дождевой водой и использование конкретных вставок с котятами для манипуляции подписками.",
-        "limitations": "Зависимость от качества исходных микроскопических кадров и удержания внимания зрителя до момента кульминации.",
-        "evidence_quality": "observed"
-      },
-      "analyzed_at_utc": "2027-01-01T10:16:35Z",
-      "model": "gemini-3.5-flash-lite",
-      "status": "analyzed"
-    },
-    {
-      "id": "RsaGE9q1who",
-      "url": "https://www.youtube.com/shorts/RsaGE9q1who",
-      "title": "How Do Dams Actually Work? 😱 | Amazing Engineering Explained! #Shorts",
-      "channel": "YAGNIK GYAN",
-      "published_at": "2026-12-28T10:39:31Z",
-      "duration_seconds": 106,
-      "views": 10752,
+      "id": "bqtqUlA6aVU",
+      "url": "https://www.youtube.com/shorts/bqtqUlA6aVU",
+      "title": "how submarine works #submarine#shorts#howitworks #hindifacts #विज्ञान#hindi#underwater#navy#पनडुब्बी",
+      "channel": "Visual Wonder World",
+      "published_at": "2026-12-31T06:50:55Z",
+      "duration_seconds": 67,
+      "views": 2566,
       "likes": null,
-      "subscribers": 14,
+      "subscribers": 41,
       "statistics_source": "YouTube Data API v3",
-      "statistics_checked_at": "2027-01-01T10:16:24Z",
+      "statistics_checked_at": "2027-01-02T09:37:51Z",
       "is_confirmed_short": false,
       "search_family": "explanation",
       "format_family_guess": "explanation",
-      "growth_views_per_hour": 4.0,
-      "rank_score": 7.67,
-      "viral_status": "candidate_verified_stats",
+      "growth_views_per_hour": 18.2,
+      "rank_score": 6.73,
+      "viral_status": "unconfirmed",
       "analysis": {
-        "observed_visuals": "3D-анимация процесса проектирования и работы плотины: река, камни, падение воды, появление трещин в стене, добавление элементов плотины (водосбросы, затворы, турбины) и подача электричества в дома.",
-        "observed_audio": "Мужской голос на английском языке объясняет принципы постройки дамбы и вывода электричества, сопровождаемый закадровой фоновой музыкой и звуковыми эффектами воды.",
-        "hook_0_3s": "Камень падает в текущую реку в 3D-анимации, создавая преграду потоку.",
+        "observed_visuals": "3D-анимация демонстрации устройства корабля, погружающегося под воду и превращающегося в подводную лодку. Показываются отсеки, резервуары, балластные цистерны, клапаны и анимация движения воды с пузырьками воздуха, сопровождаемая всплывающими плашками с английским текстом.",
+        "observed_audio": "Мужской голос за кадром на иностранном языке с закадровым повествованием, звуковые эффекты пузырьков и механизмов.",
+        "hook_0_3s": "Крупный план модели судна под водой, озвучка вопроса о том, как утопить корабль, появление первой плашки со словом STEEL BOAT.",
         "timeline": [
           {
-            "time": "00:00",
-            "visible_action": "Камень падает в реку в 3D-анимации.",
-            "editing": "Прямая смена кадра без склейки",
+            "time": "00:00 - 00:02",
+            "visible_action": "Модель корабля на поверхности воды с видом на подводную часть",
+            "editing": "Статичный план с наплывом",
             "confidence": "seen"
           },
           {
-            "time": "00:10",
-            "visible_action": "Добавление камней и грязи в стену.",
-            "editing": "Плавная анимационная трансформация",
+            "time": "00:02 - 00:09",
+            "visible_action": "Появление плашки STEEL BOAT, корабль начинает погружаться",
+            "editing": "Плавный зум",
             "confidence": "seen"
           },
           {
-            "time": "00:22",
-            "visible_action": "Появление трещин на плотине под давлением воды.",
-            "editing": "Анимационные эффекты разрушения",
+            "time": "00:09 - 00:20",
+            "visible_action": "Разрез корпуса, демонстрация внутренних отсеков и балластных танков",
+            "editing": "Монтажная склейка на внутреннюю схему",
             "confidence": "seen"
           },
           {
-            "time": "01:28",
-            "visible_action": "Вращение турбины и загорающиеся огни в деревне.",
-            "editing": "Монтажный переход к энергообеспечению",
+            "time": "00:20 - 00:30",
+            "visible_action": "Открытие клапанов, поступление воды в цистерны с пузырьками",
+            "editing": "Крупный план на балластный отсек",
+            "confidence": "seen"
+          },
+          {
+            "time": "00:30 - 01:06",
+            "visible_action": "Процесс погружения, выравнивания веса, стабилизации на глубине и всплытия за счет сжатого воздуха",
+            "editing": "Последовательность 3D-анимационных планов с текстовыми пояснениями",
             "confidence": "seen"
           }
         ],
-        "format_mechanic": "Пошаговая 3D-демонстрация инженерного процесса от проблемы к решению.",
-        "transfer_to_hpii": "Показать пошаговое обучение нейросети на ИИ-новости: от хаотичных данных до стабильной генерации результата.",
-        "what_not_to_copy": "Не повторять конкретную тему плотин, воды и физических сооружений в новости об ИИ.",
-        "limitations": "Анимация условная, демонстрирует только базовую концепцию инженерии.",
+        "format_mechanic": "Пошаговая 3D-инфографика с разрезом объекта, текстовыми плашками-терминами и закадровым объяснением физических принципов работы механизма.",
+        "transfer_to_hpii": "Применить визуальную механику пошагового разреза сложного объекта для объяснения принципа работы алгоритма ИИ (например, как нейросеть обрабатывает запрос по слоям).",
+        "what_not_to_copy": "Не копировать тему подводных лодок, дизайн 3D-моделей корабля и англоязычные плашки.",
+        "limitations": "Анализ основывается на визуальной последовательности 3D-анимации, точный перевод речи не требуется для драматургического разбора.",
         "evidence_quality": "observed"
       },
-      "analyzed_at_utc": "2027-01-01T10:16:41Z",
+      "analyzed_at_utc": "2027-01-02T09:38:00Z",
       "model": "gemini-3.5-flash-lite",
       "status": "analyzed"
+    },
+    {
+      "id": "rmtWZLxyITk",
+      "url": "https://www.youtube.com/shorts/rmtWZLxyITk",
+      "title": "What's Inside an LED Bulb The Science Will Surprise You!",
+      "channel": "The Forgotten Ledger",
+      "published_at": "2026-12-29T06:15:20Z",
+      "duration_seconds": 54,
+      "views": 1392,
+      "likes": 11,
+      "subscribers": 1,
+      "statistics_source": "YouTube Data API v3",
+      "statistics_checked_at": "2027-01-02T09:37:51Z",
+      "is_confirmed_short": false,
+      "search_family": "experiment",
+      "format_family_guess": "experiment",
+      "growth_views_per_hour": 0.4,
+      "rank_score": 3.61,
+      "viral_status": "unconfirmed",
+      "status": "failed",
+      "failure": "API HTTP 503"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "video_id": "HUFnWVFSz8Q",
+      "code": "analysis_failed"
+    },
+    {
+      "video_id": "rmtWZLxyITk",
+      "code": "analysis_failed"
+    }
+  ]
 }
