@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T02:54:57.628969Z",
+  "updated_at": "2027-01-02T09:02:47.929717Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
-      "fresh_matches": 4
+      "fresh_matches": 6
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,8 +31,8 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
-      "fresh_matches": 0
+      "fresh_matches": 3
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,103 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T02:54:57.628969Z",
-      "last_success_at": "2027-01-02T02:54:57.628969Z",
+      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "last_success_at": "2027-01-02T09:02:47.929717Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "idle",
+    "status": "ok",
     "model": "gemini-3.5-flash-lite",
-    "message": "Новых статей для подготовки нет"
+    "message": "Обработано статей: 3"
   },
   "usage": {
     "date": "2027-01-02",
-    "attempted": 7
+    "attempted": 10
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "2356149036daeccb4ce0d3d6",
+      "title": "Спутники с ИИ переходят от экспериментов к серийному производству: Китай подготовил ещё 9 спутников с вычислительными мощностями для ИИ",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/sputniki-s-ii-perexodiat-ot-eksperimentov-k-seriinomu-proizvodstvu-kitai-podgotovil-eshhe-9-sputnikov-s-vycislitelnymi-moshhnostiami-dlia-ii.html",
+      "published_at": "2027-01-02T08:58:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T09:02:47.929717Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Интересно, как они собираются гонять модель Qwen3-32B при таком охлаждении. Сорок пять минут на один цикл обучения в космосе звучат бодро, но ресурс этих радиаторов на орбите никто не отменял.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T09:02:47.929717Z",
+      "reason": "Упоминание конкретной модели и времени обучения на орбите цепляет внимание.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-02T09:02:47.929717Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "964cb47c4cac48c28b797ad8",
+      "title": "FCC разрешила создать орбитальный ИИ-дата-центр из 88 000 спутников",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/fcc-razresila-sozdat-orbitalnyi-ii-data-centr-iz-88-000-sputnikov.html",
+      "published_at": "2027-01-02T08:48:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T09:02:47.929717Z",
+      "views": null,
+      "comments": null,
+      "status": "draft_ready",
+      "comment": "Сроки впечатляют: первый аппарат запустят только к концу 2033 года, а закончат вообще в 2040-м. Бумажное разрешение выдали с запасом на целую эпоху.",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T09:02:47.929717Z",
+      "reason": "Долгие сроки развёртывания группировки показывают реальный масштаб бюрократии и планов.",
+      "fact_review": "passed",
+      "generated_at": "2027-01-02T09:02:47.929717Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "139434e9da346f63decadfed",
+      "title": "Мечта всех, кто устал от «лопат» и выпирающих камер: Meizu раскрыла характеристики квадратного AI Square",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/mecta-vsex-kto-ustal-ot-lopat-i-vypiraiushhix-kamer-meizu-raskryla-xarakteristiki-kvadratnogo-ai-square.html",
+      "published_at": "2027-01-02T05:21:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T09:02:47.929717Z",
+      "views": null,
+      "comments": null,
+      "status": "skipped_by_editor",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T09:02:47.929717Z",
+      "reason": "Модель не дала точную опору на текст статьи",
+      "fact_review": "rejected",
+      "generated_at": "2027-01-02T09:02:47.929717Z",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "61e177febb3ce8bf272fea08",
+      "title": "Конец игровым движкам? Grok 5 за пару часов собрал в прямом эфире 3D-шутер на 300 к/с прямо в браузере",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/konec-igrovym-dvizkam-grok-5-za-paru-casov-sobral-v-priamom-efire-3d-suter-na-300-ks-priamo-v-brauzere.html",
+      "published_at": "2027-01-02T05:11:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T09:02:47.929717Z",
+      "views": null,
+      "comments": null,
+      "status": "pending",
+      "comment": "",
+      "attempts": 0,
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "a8dabe49a09de887baf8e9d5",
       "title": "ИИ помог учёным повысить эффективность сверхпроводящих магнитов в 15 раз",
@@ -2999,48 +3079,6 @@
       "reason": "деталь о том, что модели сами начали творчество, а человек подключился позже, меняет восприятие истории со свадьбой.",
       "fact_review": "passed",
       "generated_at": "2026-12-28T01:39:59.936796Z"
-    },
-    {
-      "id": "a866edbbcc79f1de01fc7d41",
-      "title": "Сотни миллионов долларов на «раздевающие» нейросети и ботов 18+ потратил инвестор xAI и Grok Илона Маска",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/26/sotni-millionov-dollarov-na-razdevaiushhie-neiroseti-i-botov-18-potratil-investor-xai-i-grok-ilona-maska.html",
-      "published_at": "2026-12-26T07:05:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-26T08:33:14.035023Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Интересно, как в фонде будут объяснять инвесторам эти вложения, если стартап сносят из магазинов приложений. Обычно там долго проверяют репутацию перед сделкой.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T08:33:14.035023Z",
-      "reason": "Зацепка за удаленное приложение и реакцию фондов на скандалы с сомнительным контентом.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-26T08:33:14.035023Z",
-      "link_status": "dzen_link_missing"
-    },
-    {
-      "id": "80b77f97be72542089f805df",
-      "title": "Не надо навязывать российский ИИ вместо зарубежных нейросетей. Идею Минцифры раскритиковал «Яндекс»",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/26/ne-nado-naviazyvat-rossiiskii-ii-vmesto-zarubeznyx-neirosetei-ideiu-mincifry-raskritikoval-iandeks.html",
-      "published_at": "2026-12-26T06:01:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-26T08:33:14.035023Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Понятно, что крупным игрокам выгоднее оставлять выбор за собой, особенно когда под капотом всё равно сборная солянка из разных решений.",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-26T08:33:14.035023Z",
-      "reason": "Комментарий к позиции Яндекса насчет свободы выбора моделей.",
-      "fact_review": "passed",
-      "generated_at": "2026-12-26T08:33:14.035023Z",
-      "link_status": "dzen_link_missing"
     }
   ]
 }
