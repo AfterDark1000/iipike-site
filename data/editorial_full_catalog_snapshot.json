@@ -1,11 +1,21 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "9e8b114ec9484f3ee0b713ab072baed5785a3fdf",
-  "source_blob_sha": "9054b17342e09aa51fd4b7a4466b4ff7504a403e",
+  "source_commit": "ecb6b6993385fb9ae0b54eae1b2117c3a7d7ad1f",
+  "source_blob_sha": "866e0c1a41858052b509dc9f95057241adb66416",
   "snapshot_date": "2027-01-02",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
+    {
+      "dzen_id": "6b38a0db15365648fa74e22d",
+      "title": "Маск объяснил, почему сам отключил Claude своим инженерам после спора об обучении Grok",
+      "dzen_url": "https://dzen.ru/a/azig2xU2Vkj6dOIt",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "30 декабря The New York Times рассказала, что разработчики Grok в компании SpaceX тайно использовали модели Anthropic для обучения собственного искусственного интеллекта. Газета ссылается на нынешних и бывших сотрудников компании и внутренние документы. По данным издания, когда претензии дошли до руководства SpaceX, в ноябре доступ сотрудников к нейросетям Anthropic отключили. Ограничение затронуло также инженеров Te",
+      "published_at_utc": "2027-01-02T17:47:51+00:00"
+    },
     {
       "dzen_id": "6b37ff7adf70010cca36c773",
       "title": "Нейросети дня, 28–30 декабря: видеогенератор на терабайт, 500 переодеваний Моны Лизы и миры по команде",
