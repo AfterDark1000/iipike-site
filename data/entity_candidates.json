@@ -1493,6 +1493,18 @@
           "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
         }
       ]
+    },
+    {
+      "key": "docker",
+      "name": "Docker",
+      "status": "candidate",
+      "first_seen": "2027-01-02",
+      "evidence": [
+        {
+          "article_id": "claude-two-agents-astronomy-20261227",
+          "source_url": "https://github.com/denniscorsi/resident-archive"
+        }
+      ]
     }
   ],
   "products": [
@@ -4094,6 +4106,32 @@
         {
           "article_id": "ai-models-day-20261231",
           "source_url": "https://github.com/OpenGWM/GWM-Elysium"
+        }
+      ]
+    },
+    {
+      "key": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "company": "anthropic",
+      "status": "candidate",
+      "first_seen": "2027-01-02",
+      "evidence": [
+        {
+          "article_id": "claude-two-agents-astronomy-20261227",
+          "source_url": "https://news.ycombinator.com/item?id=51077773"
+        }
+      ]
+    },
+    {
+      "key": "docker",
+      "name": "Docker",
+      "company": "docker",
+      "status": "candidate",
+      "first_seen": "2027-01-02",
+      "evidence": [
+        {
+          "article_id": "claude-two-agents-astronomy-20261227",
+          "source_url": "https://github.com/denniscorsi/resident-archive"
         }
       ]
     }
