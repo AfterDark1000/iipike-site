@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "action": "approve",
+  "worker": "hpii-manual-editor",
+  "human_authorized": true,
+  "claim_request": "manual-night2-a-1669.json",
+  "pool_id": "n-02350c633f93df19",
+  "pool_sequence": 1669,
+  "claimed_at": "2027-01-01T20:11:08.559708+00:00",
+  "expected_note": "ASTRA: ночной черновик №1669 готов: https://docs.google.com/document/d/1WKKIFP0MVuQLfI5zQXr3oV9XTfM_5ng6gbFIwC4Kqls/edit — Дзен/Threads/X/ВК; ждёт вычитки и явного решения главреда. Публикации нет.",
+  "note": "ASTRA: утверждено главредом 02.01.2027. Финальная версия Google Docs, соцверсии и метка Астры сохранены; ждёт обложку.",
+  "article_id": "claude-two-agents-astronomy-20261227",
+  "story_sha": "52e52c9790b1cf66768ca92ca11e9f1c719e2866",
+  "included_pool_ids": []
+}
