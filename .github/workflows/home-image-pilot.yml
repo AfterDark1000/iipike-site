@@ -1,0 +1,69 @@
+name: HPII homepage image pilot (NO PUBLICATION)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'lab/home-image-pilot/**'
+      - '.github/workflows/home-image-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install isolated tools
+        run: |
+          python3 -m pip install --disable-pip-version-check Pillow
+          npm install --prefix "$RUNNER_TEMP/hpii-tools" --no-save playwright lighthouse@12
+      - name: Generate lab-only images and compare in Chromium
+        env:
+          NODE_PATH: ${{ runner.temp }}/hpii-tools/node_modules
+        run: |
+          set -euo pipefail
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          OUT="$RUNNER_TEMP/hpii-home-pilot"
+          REPORT="$RUNNER_TEMP/hpii-report"
+          mkdir -p "$REPORT"
+          python3 lab/home-image-pilot/generate.py "$OUT"
+          cp "$OUT/images.json" "$REPORT/"
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory "$OUT" >"$REPORT/server.log" 2>&1 &
+          trap 'kill $! 2>/dev/null || true' EXIT
+          sleep 2
+          node lab/home-image-pilot/compare.cjs http://127.0.0.1:8765 "$REPORT"
+          for profile in mobile desktop; do
+            for mode in baseline optimized; do
+              extra=()
+              if [ "$profile" = desktop ]; then extra+=(--preset=desktop); fi
+              "$RUNNER_TEMP/hpii-tools/node_modules/.bin/lighthouse" "http://127.0.0.1:8765/$mode/" "${extra[@]}" \
+                --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+                --blocked-url-patterns='https://*' --output=json --output-path="$REPORT/lh-$profile-$mode.json" --quiet
+            done
+          done
+          python3 - "$REPORT" <<'PY'
+          import json, sys
+          from pathlib import Path
+          for p in sorted(Path(sys.argv[1]).glob("lh-*.json")):
+              d=json.loads(p.read_text())
+              a=d["audits"]
+              print("PILOT_LIGHTHOUSE",p.stem,json.dumps({
+                "scores":{k:v["score"] for k,v in d["categories"].items()},
+                "lcp_ms":a["largest-contentful-paint"]["numericValue"],
+                "cls":a["cumulative-layout-shift"]["numericValue"],
+                "total_bytes":a["total-byte-weight"]["numericValue"],
+                "lcp_element":a.get("largest-contentful-paint-element",{}).get("details",{}),
+                "contrast":a.get("color-contrast",{}).get("details",{}),
+                "heading_order":a.get("heading-order",{}).get("details",{})
+              },ensure_ascii=False))
+          PY
+          git diff --exit-code
+      - name: Upload isolated comparison reports and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hpii-home-image-pilot
+          path: ${{ runner.temp }}/hpii-report/
+          retention-days: 7
