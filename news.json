@@ -16994,5 +16994,33 @@
       "gpt-6",
       "kimi"
     ]
+  },
+  {
+    "title": "ИИ-проверяющий попросил помощи человека за 26 дней до взлома собственной защиты",
+    "summary": "Бот заметил, что решение об изменении важных механизмов безопасности должен принять программист. Разработчики пропустили его сообщение, а в конце декабря специалист по кибербезопасности показал, чем это могло закончиться.",
+    "published": "2027-01-02",
+    "source_url": "https://corgea.com/research/oh-my-pi-roboomp-ai-review-bot-pr-to-main-memory-poisoning-december-2026",
+    "cover": "assets/editorial/oh-my-pi-ai-review-bot-security-20261228.webp",
+    "rubric": "skynet",
+    "vk_title": "ИИ-проверяющий попросил помощи человека за 26 дней до взлома собственной защиты",
+    "vk_summary": "Разработчики Oh My Pi пропустили предупреждение ИИ-бота. Через 26 дней исследователь показал, что от имени проверяющего можно менять основную версию проекта; на следующий день проверил защиту памяти.",
+    "published_at_utc": "2027-01-02T17:31:14Z",
+    "site_release_mode": "standard",
+    "event_date": "2026-12-28",
+    "id": "oh-my-pi-ai-review-bot-security-20261228",
+    "url": "articles/oh-my-pi-ai-review-bot-security-20261228/",
+    "topics": [
+      "safety",
+      "agents",
+      "development"
+    ],
+    "companies": [
+      "github",
+      "openai",
+      "anthropic"
+    ],
+    "products": [
+      "codex"
+    ]
   }
 ]
