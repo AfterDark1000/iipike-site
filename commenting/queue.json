@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T20:46:20.476726Z",
+  "updated_at": "2027-01-02T21:37:03.722551Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
-      "last_success_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
+      "last_success_at": "2027-01-02T21:37:03.722551Z",
       "error": null,
-      "fresh_matches": 16
+      "fresh_matches": 19
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
-      "last_success_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
+      "last_success_at": "2027-01-02T21:37:03.722551Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -31,9 +31,9 @@
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
       "status": "error",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
       "last_success_at": "2027-01-02T17:04:39.404793Z",
-      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "error": "Лента недоступна или не распознана (URLError)",
       "fresh_matches": null
     },
     {
@@ -42,8 +42,8 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
-      "last_success_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
+      "last_success_at": "2027-01-02T21:37:03.722551Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
-      "last_success_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
+      "last_success_at": "2027-01-02T21:37:03.722551Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -64,23 +64,80 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T20:46:20.476726Z",
-      "last_success_at": "2027-01-02T20:46:20.476726Z",
+      "checked_at": "2027-01-02T21:37:03.722551Z",
+      "last_success_at": "2027-01-02T21:37:03.722551Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 2"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2027-01-03",
-    "attempted": 3
+    "attempted": 6
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "6f0583cb57eb277610befeb5",
+      "title": "Искусственный интеллект придумал новый математический аппарат, который ставит в тупик даже ведущих математиков",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/03/iskusstvennyi-intellekt-pridumal-novyi-matematiceskii-apparat-kotoryi-stavit-v-tupik-daze-vedushhix-matematikov.html",
+      "published_at": "2027-01-02T21:30:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T21:37:03.722551Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T21:37:03.722551Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "a2fc8b06b1d7b45ccdf1f32f",
+      "title": "Глава Xbox предсказала резкий рост числа игр благодаря ИИ и заявила, что гейминг поможет развитию сверхразума",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/03/glava-xbox-predskazala-rezkii-rost-cisla-igr-blagodaria-ii-i-zaiavila-cto-geiming-pomozet-razvitiiu-sverxrazuma.html",
+      "published_at": "2027-01-02T21:14:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T21:37:03.722551Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T21:37:03.722551Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
+    {
+      "id": "084a4d5c0e9bfbf3ee24a00a",
+      "title": "Claude Opus за 9 дней собрал играбельную версию «Ведьмака 4» по двум трейлерам",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/03/claude-opus-za-9-dnei-sobral-igrabelnuiu-versiiu-vedmaka-4-po-dvum-treileram.html",
+      "published_at": "2027-01-02T21:07:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T21:37:03.722551Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T21:37:03.722551Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "9740bd05fe19faa5f542beb2",
       "title": "Отключённая аналитика не спасала: Codex тайно отправлял OpenAI содержимое файлов с компьютера",
@@ -3152,27 +3209,6 @@
       "last_attempt_at": "2026-12-27T10:06:18.779707Z",
       "reason": "Зацепился за использование нейросети для анализа архивов вместо человека.",
       "link_status": "dzen_link_missing",
-      "fact_review": "passed",
-      "generated_at": "2026-12-27T10:06:18.779707Z"
-    },
-    {
-      "id": "5d5755acc8849ffa700e054e",
-      "title": "Google готовит новый формат рекламы в ИИ-поиске: Gemini будет объяснять выбор товара",
-      "source_id": "ixbt",
-      "source_name": "iXBT.com",
-      "source_url": "https://www.ixbt.com/news/2026/12/26/google-gotovit-novyi-format-reklamy-v-ii-poiske-gemini-budet-obieiasniat-vybor-tovara.html",
-      "published_at": "2026-12-26T20:59:00Z",
-      "channel_url": "https://dzen.ru/ixbt.com",
-      "dzen_url": null,
-      "first_seen_at": "2026-12-26T23:36:55.729573Z",
-      "views": null,
-      "comments": null,
-      "status": "draft_ready",
-      "comment": "Удобно: ИИ сам за тебя решит, что тебе купить, и сам же сочинит оправдание, почему этот утюг лучше остальных. Реклама теперь даже не притворяется мнением живого человека.",
-      "attempts": 2,
-      "link_status": "dzen_link_missing",
-      "last_attempt_at": "2026-12-27T10:06:18.779707Z",
-      "reason": "Реплика про подмену честного поиска рекламными аргументами от нейросети.",
       "fact_review": "passed",
       "generated_at": "2026-12-27T10:06:18.779707Z"
     }
