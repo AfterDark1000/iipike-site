@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "2f2d70142ad47385fdcbec3f0662edf7639ba8cf",
-  "source_blob_sha": "7b79dfac162a178e9fa0a9cf0177a4ec9261f6ed",
+  "source_commit": "8730506087d41abe018604e1499569217eed627c",
+  "source_blob_sha": "d4a884294cce5d902d8b58bdd37333e5a1abdc4e",
   "snapshot_date": "2027-01-02",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
@@ -15,6 +15,16 @@
       "source": "editorial_archive.json",
       "excerpt": "В этот выпуск «Нейросетей дня» вошли три крупных обновления инструментов для работы с изображениями и видео. На одном конце спектра — модель, для которой разработчики рекомендуют восемь дорогих серверных видеокарт...",
       "published_at_utc": "2027-01-01T20:48:41+00:00"
+    },
+    {
+      "dzen_id": "6b35ec442169476665c0844e",
+      "title": "В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями",
+      "dzen_url": "https://dzen.ru/a/azXsRCFpR2ZlwIRO",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Власти штата Вайоминг теперь принимают часть государственных документов по электронной почте и на бумаге. Даже официальный сайт губернатора пришлось отключить. 28 декабря губернатор Марк Гордон подписал указ о чрезвычайном положении № 2026-0013...",
+      "published_at_utc": "2027-01-02T07:15:19+00:00"
     },
     {
       "dzen_id": "6b35cc66df70010cca2a7e7a",
