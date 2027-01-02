@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "AfterDark1000/dzen-telegram-crosspost/editorial_full_catalog.json",
-  "source_commit": "3a28e2595b58608696997b3c522266204d6ddf2d",
-  "source_blob_sha": "9d8696f88407aab59aaad3f0e0ea776d9523a86e",
-  "snapshot_date": "2027-01-01",
+  "source_commit": "2f2d70142ad47385fdcbec3f0662edf7639ba8cf",
+  "source_blob_sha": "7b79dfac162a178e9fa0a9cf0177a4ec9261f6ed",
+  "snapshot_date": "2027-01-02",
   "purpose": "Read-only verified Dzen links. Retain previously proven links if upstream later loses titles; never promote derived or unverified URLs.",
   "entries": [
     {
@@ -25,6 +25,16 @@
       "source": "editorial_archive.json",
       "excerpt": "29 декабря Google сообщила о взломе собственной облачной инфраструктуры. Пока в США праздновали Рождество, злоумышленник проник в отдельную среду, где компания тестировала нейросети, и скопировал код двух моделей семейства Gemini 4: Hydrogen и Carbon...",
       "published_at_utc": "2027-01-01T14:51:34+00:00"
+    },
+    {
+      "dzen_id": "6b35ad3915365648fa64f59b",
+      "title": "Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей",
+      "dzen_url": "https://dzen.ru/a/azWtORU2Vkj6ZPWb",
+      "url_evidence": "recorded_in_editorial_archive",
+      "title_evidence": "recorded",
+      "source": "editorial_archive.json",
+      "excerpt": "Глава OpenAI Сэм Альтман 23 декабря опубликовал в X предложение по регулированию самых развитых систем искусственного интеллекта. Он считает, что машины уже превосходят людей в отдельных важных областях, и этот факт требует вмешательства федеральных властей США...",
+      "published_at_utc": "2027-01-02T03:47:42+00:00"
     },
     {
       "dzen_id": "6b358d5ccfab582458e77b37",
