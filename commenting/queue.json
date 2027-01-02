@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:02:47.929717Z",
+  "updated_at": "2027-01-02T10:12:26.579850Z",
   "max_age_hours": 48,
   "sources": [
     {
@@ -9,10 +9,10 @@
       "channel_url": "https://dzen.ru/ixbt.com",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
-      "last_success_at": "2027-01-02T09:02:47.929717Z",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
+      "last_success_at": "2027-01-02T10:12:26.579850Z",
       "error": null,
-      "fresh_matches": 6
+      "fresh_matches": 7
     },
     {
       "id": "overclockers",
@@ -20,8 +20,8 @@
       "channel_url": "https://dzen.ru/overclockers.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
-      "last_success_at": "2027-01-02T09:02:47.929717Z",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
+      "last_success_at": "2027-01-02T10:12:26.579850Z",
       "error": null,
       "fresh_matches": 0
     },
@@ -30,11 +30,11 @@
       "name": "МК",
       "channel_url": "https://dzen.ru/mk.ru",
       "mode": "publisher_rss",
-      "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
+      "status": "error",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
       "last_success_at": "2027-01-02T09:02:47.929717Z",
-      "error": null,
-      "fresh_matches": 0
+      "error": "Лента недоступна или не распознана (TimeoutError)",
+      "fresh_matches": null
     },
     {
       "id": "hi-tech-mail",
@@ -42,10 +42,10 @@
       "channel_url": "https://dzen.ru/hi-tech.mail.ru",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
-      "last_success_at": "2027-01-02T09:02:47.929717Z",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
+      "last_success_at": "2027-01-02T10:12:26.579850Z",
       "error": null,
-      "fresh_matches": 3
+      "fresh_matches": 0
     },
     {
       "id": "techinsider",
@@ -53,8 +53,8 @@
       "channel_url": "https://dzen.ru/techinsider",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
-      "last_success_at": "2027-01-02T09:02:47.929717Z",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
+      "last_success_at": "2027-01-02T10:12:26.579850Z",
       "error": null,
       "fresh_matches": 1
     },
@@ -64,23 +64,42 @@
       "channel_url": "https://dzen.ru/iguides",
       "mode": "publisher_rss",
       "status": "ok",
-      "checked_at": "2027-01-02T09:02:47.929717Z",
-      "last_success_at": "2027-01-02T09:02:47.929717Z",
+      "checked_at": "2027-01-02T10:12:26.579850Z",
+      "last_success_at": "2027-01-02T10:12:26.579850Z",
       "error": null,
       "fresh_matches": 0
     }
   ],
   "generator": {
-    "status": "ok",
+    "status": "error",
     "model": "gemini-3.5-flash-lite",
-    "message": "Обработано статей: 3"
+    "message": "Модель вернула HTTP 503; повторов и платной подмены нет"
   },
   "usage": {
     "date": "2027-01-02",
-    "attempted": 10
+    "attempted": 12
   },
   "collection_mode": "publisher_rss",
   "items": [
+    {
+      "id": "d2b902aeafd0feab711b6e8c",
+      "title": "Google Antigravity отправляла содержимое .env и исходный код на серверы аналитики. Трафик оказался почти в 5 раз больше объёма запросов к ИИ-модели",
+      "source_id": "ixbt",
+      "source_name": "iXBT.com",
+      "source_url": "https://www.ixbt.com/news/2027/01/02/google-antigravity-otpravliala-soderzimoe-env-i-isxodnyi-kod-na-servery-analitiki-trafik-okazalsia-pocti-v-5-raz-bolse-obieema-zaprosov-k-ii-modeli.html",
+      "published_at": "2027-01-02T09:28:00Z",
+      "channel_url": "https://dzen.ru/ixbt.com",
+      "dzen_url": null,
+      "first_seen_at": "2027-01-02T10:12:26.579850Z",
+      "views": null,
+      "comments": null,
+      "status": "generation_error",
+      "comment": "",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T10:12:26.579850Z",
+      "reason": "Не удалось подготовить комментарий",
+      "link_status": "dzen_link_missing"
+    },
     {
       "id": "2356149036daeccb4ce0d3d6",
       "title": "Спутники с ИИ переходят от экспериментов к серийному производству: Китай подготовил ещё 9 спутников с вычислительными мощностями для ИИ",
@@ -156,10 +175,12 @@
       "first_seen_at": "2027-01-02T09:02:47.929717Z",
       "views": null,
       "comments": null,
-      "status": "pending",
+      "status": "generation_error",
       "comment": "",
-      "attempts": 0,
-      "link_status": "dzen_link_missing"
+      "attempts": 1,
+      "link_status": "dzen_link_missing",
+      "last_attempt_at": "2027-01-02T10:12:26.579850Z",
+      "reason": "Не удалось подготовить комментарий"
     },
     {
       "id": "a8dabe49a09de887baf8e9d5",
